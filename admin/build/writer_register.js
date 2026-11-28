@@ -1,6 +1,7 @@
 // The writer register: one journalist agent at a time (the editor's rule, 31 October 2026,
-// admin/notes/2026-10-31__one-writer/memo-01.md), or two as twins on different accounts since the editor's word of
-// 22 November 2026 (admin/notes/2026-11-22__newsroom.d-twin/memo-01.md). Used by validate.js as check 15.
+// admin/notes/2026-10-31__one-writer/memo-01.md), then twins on different accounts (22 November 2026,
+// admin/notes/2026-11-22__newsroom.d-twin/memo-01.md), and since 28 November 2026 as many as there are accounts,
+// one per account (admin/notes/2026-11-28__writer-13/memo-01.md). Used by validate.js as check 15.
 //
 // admin/writer/register.json lists every writer registration. A registration is opened only at the
 // editor's word, with a new ed25519 key made by the session; the private half never leaves the
@@ -9,7 +10,7 @@
 //
 // Checked here:
 //   - ids and key fingerprints are unique, so a closed key cannot come back under a new id;
-//   - at most max_open registrations are open (1, or 2 or 3 with the editor's approval on file), each on its own account
+//   - at most max_open registrations are open (1, more or no cap with the editor's approval on file), each on its own account
 //     when there is more than one, and each has a key and the editor's approval on file;
 //   - every fingerprint matches its public key;
 //   - when the commit being built is a writer's ("@newsroom.writer:"), it names the open
@@ -98,12 +99,14 @@ function check(root, errors) {
   }
   const open = list.filter(r => !r.closed);
   // How many may be open: one, unless the editor raised it (two since 22 November 2026, twins on different accounts;
-  // three since the same evening, one per account, admin/notes/2026-11-22__newsroom.c-twin/memo-01.md).
+  // three since the same evening, admin/notes/2026-11-22__newsroom.c-twin/memo-01.md; no cap since 28 November 2026,
+  // one per account, admin/notes/2026-11-28__writer-13/memo-01.md). null means no cap; anything but 1 needs approval.
   let max = 1;
   if (reg.max_open !== undefined) {
-    if (!Number.isInteger(reg.max_open) || reg.max_open < 1 || reg.max_open > 3) errors.push(`${REL}: max_open must be 1, 2 or 3`);
-    else if (reg.max_open > 1 && (!reg.max_open_approved || !fs.existsSync(path.join(root, reg.max_open_approved)))) errors.push(`${REL}: max_open ${reg.max_open} does not point at the editor's approval in the repository`);
-    else max = reg.max_open;
+    const n = reg.max_open;
+    if (n !== null && (!Number.isInteger(n) || n < 1)) errors.push(`${REL}: max_open must be null (no cap) or a whole number of 1 or more`);
+    else if (n !== 1 && (!reg.max_open_approved || !fs.existsSync(path.join(root, reg.max_open_approved)))) errors.push(`${REL}: max_open ${n} does not point at the editor's approval in the repository`);
+    else max = n === null ? Infinity : n;
   }
   if (open.length > max) errors.push(`${REL}: ${open.length} registrations are open (${open.map(r => r.id).join(', ')}); at most ${max}, and only the editor decides otherwise`);
   if (open.length > 1) {

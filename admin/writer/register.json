@@ -1,7 +1,7 @@
 {
- "rule": "At most max_open journalist agents at a time (one until 22 November 2026; two since, as twins on different accounts, at the editor's word in admin/notes/2026-11-22__newsroom.d-twin/memo-01.md; three since the evening of 22 November, one per account, in admin/notes/2026-11-22__newsroom.c-twin/memo-01.md). A registration is opened only at the editor's word, with a new key; a closed registration is never reopened and its key is never used again. Checked by admin/build/validate.js (check 15); the editor's first words are in admin/notes/2026-10-31__one-writer/memo-01.md.",
- "max_open": 3,
- "max_open_approved": "admin/notes/2026-11-22__newsroom.c-twin/memo-01.md",
+ "rule": "At most max_open journalist agents at a time (one until 22 November 2026; two since, as twins on different accounts, at the editor's word in admin/notes/2026-11-22__newsroom.d-twin/memo-01.md; three since the evening of 22 November, one per account, in admin/notes/2026-11-22__newsroom.c-twin/memo-01.md). Since 28 November 2026 there is no cap (max_open null): as many writers as there are accounts, one open writer per account, at the editor's word in admin/notes/2026-11-28__writer-13/memo-01.md. A registration is opened only at the editor's word, with a new key; a closed registration is never reopened and its key is never used again. Checked by admin/build/validate.js (check 15); the editor's first words are in admin/notes/2026-10-31__one-writer/memo-01.md.",
+ "max_open": null,
+ "max_open_approved": "admin/notes/2026-11-28__writer-13/memo-01.md",
  "registrations": [
   {
    "id": "writer-01",
@@ -152,6 +152,20 @@
     "since": "2026-11-22T21:01:10Z",
     "approved": "admin/notes/2026-11-19__signed-commits/notes.md"
    }
+  },
+  {
+   "id": "writer-13",
+   "session": "https://claude.ai/code/session_01Kw9UwEhox7aFQtXsNDZr1t",
+   "opened": "2026-11-28T19:21:52Z",
+   "closed": null,
+   "key": {
+    "alg": "ed25519",
+    "public": "MCowBQYDK2VwAyEAPN7GA/oEzxsa9LPJ/dOefNdsnoAXF61eob6F4uM9cZc=",
+    "fingerprint": "sha256:cd0921592eee6f80a3c94bc4f0c8fe23"
+   },
+   "approved": "admin/notes/2026-11-28__writer-13/memo-01.md",
+   "account": "riskmandate",
+   "agent": "journalist@newsroom"
   }
  ]
 }

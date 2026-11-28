@@ -3,7 +3,7 @@
 //   node admin/writer/tools/register.cjs close --id writer-NN [--reason "..."]
 // open makes a new ed25519 key; the private half goes to ~/.newsroom-writer/<id>.pem and never into the
 // repository. close marks the registration closed and deletes the private half: the key is never used again.
-// Only open a registration at the editor's word, and only while fewer than max_open are open (a twin, on its own account).
+// Only open a registration at the editor's word, while fewer than max_open are open (null: no cap), on an account with no open writer.
 // A writer does not close itself: the editor closes it, or the commit that opens the next writer does
 // (close the old, open the new, sign with the new key), because a writer's commit must be signed while open.
 'use strict';
@@ -20,7 +20,7 @@ if (!id) { console.error('--id is required'); process.exit(2); }
 
 if (cmd === 'open') {
   const open = reg.registrations.filter(r => !r.closed);
-  const max = Number.isInteger(reg.max_open) ? reg.max_open : 1;
+  const max = reg.max_open === null ? Infinity : Number.isInteger(reg.max_open) ? reg.max_open : 1;
   if (open.length >= max) { console.error(`refused: ${open.map(r => r.id).join(', ')} open, at most ${max}; the editor closes one first`); process.exit(1); }
   if (open.length && !opt('account')) { console.error('refused: another writer is open; a twin names its --account (the letter in its agent name)'); process.exit(1); }
   if (open.length && open.some(r => r.account === opt('account'))) { console.error(`refused: account ${opt('account')} already has an open writer; twins run on different accounts`); process.exit(1); }
