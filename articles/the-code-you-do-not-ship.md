@@ -132,6 +132,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-code-y
 
 ### Continued by
 
+- [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](liability-or-asset-on-the-map.md) Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.
 - [Selling less code: the economics of customised open source, where the customer pays for the features they use, the maker certifies what it ships, and the pipeline is finally tied to revenue](selling-less-code.md) The economics of customised open source: the customer pays for the features they use, the maker certifies it, and the pipeline is tied to revenue.
 - [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](the-attack-surface-you-do-not-have.md) Every CVE makes me smile: moving to the client side took my servers out of the news, and the constraint turned out to be speed.
 - [The Open Security Summit and its debt: how a summit that treated every participant as a presenter stalled on its own website, what the code shows, and why agents make it worth restarting](the-open-security-summit-and-its-debt.md) How technical debt stalled the Open Security Summit's website and follow-up, what the repositories show, and why agents make a restart worthwhile.

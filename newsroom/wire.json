@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-11-23",
+  "generated": "2026-11-28",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,38 @@
     }
   ],
   "articles": [
+    {
+      "slug": "liability-or-asset-on-the-map",
+      "title": "Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners",
+      "date": "2026-11-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/liability-or-asset-on-the-map.html",
+      "markdown": "https://newsroom.sgit.ai/articles/liability-or-asset-on-the-map.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/liability-or-asset-on-the-map.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/liability-or-asset-on-the-map.json",
+      "teaser": "Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.",
+      "summary": "John Crickett posted that everyone seems to have forgotten that code is a liability, not an asset, so producing thousands of lines you did not read is something to worry about, not to celebrate. The point behind it is that more code means more liability, and that the flood of vibe-coded software is buying technical debt, not value. I agree, and I said so in a comment on Ben Dickson's share of it, but I added that the liability versus asset line depends on where the code sits on the Wardley map's evolution scale, explorer, villager or town planner. Jon Ayre asked how. This is the answer. Explorer code, the vibe-coded app, is a liability, not an asset. It is a brief: a working brief, the way a spreadsheet was a working model, and nobody should be reading its code, because what matters is what it does. That is amazing, and it is still a liability, and a bigger one the moment it is put into production. Then there is an inversion point. When the code moves to villagers, it starts to be read, used, repeated and given some quality, and the liability starts to turn into an asset. By the time it reaches town planners, with people who read every line, refactor, remove moving parts, keep it simple, effective and reliable, and keep models out of the line, the tables have turned: there is more asset than liability. And the more of the non-functional requirements are met, maintainability, reliability, security, performance and the rest, the less liability there is and the more understanding. And the town planner's work includes removing code: live features and live code that nobody uses are a liability at any stage, which is why what I sell is customised open source with less code and fewer features than the main version. Code is not a liability by nature. Unread, unowned and unused code is.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "wardley-maps",
+        "explorers",
+        "villagers",
+        "town-planners",
+        "software-engineering",
+        "explorer-coding",
+        "technical-debt",
+        "nfrs",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "out-of-the-box",
       "title": "Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac, and how the Factory can do every one of them once, so that the sovereign website appliance just works when it is plugged in and scales to many units the same way",

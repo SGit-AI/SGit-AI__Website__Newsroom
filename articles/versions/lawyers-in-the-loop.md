@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-23 | minor | 2,616 | +383 / −6 words; 5 changed, 7 added, 0 removed paragraphs | this release | [what changed](lawyers-in-the-loop/v1.1.0.md) · [current](../lawyers-in-the-loop.md) |
+| **v1.1.0** | 2026-11-23 | minor | 2,616 | +383 / −6 words; 5 changed, 7 added, 0 removed paragraphs | [`6876970e1`](https://github.com/SGit-AI/SGit-AI__Website/commit/6876970e1aea7f8c9639647b4b3864e9262216f6) | [what changed](lawyers-in-the-loop/v1.1.0.md) · [current](../lawyers-in-the-loop.md) |
 | **v1.0.0** | 2026-11-22 | published | 2,239 | first published | [`50827d71a`](https://github.com/SGit-AI/SGit-AI__Website/commit/50827d71a70518224a9080d93f3f5d1f938ddaed) |  |
 
 [← Back to the article](../lawyers-in-the-loop.md) · [All articles](../index.md)

@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 75,
+   "count": 76,
    "secondary_count": 111,
    "series": [
     "agent-team",
@@ -179,7 +179,7 @@
     }
    ],
    "count": 117,
-   "secondary_count": 77,
+   "secondary_count": 78,
    "series": [
     "startup-loop"
    ]
@@ -189,9 +189,9 @@
   "agents-and-policy": 324,
   "vaults-and-method": 128,
   "news-and-evidence": 81,
-  "startups-and-strategy": 217,
+  "startups-and-strategy": 218,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 144
+  "site-and-engineering": 145
  },
  "vocabulary": [
   {
@@ -744,7 +744,7 @@
     ],
     [
      "reply",
-     7
+     8
     ],
     [
      "summary",
@@ -763,7 +763,7 @@
      1
     ]
    ],
-   "count": 21
+   "count": 22
   },
   {
    "id": "connectors",
@@ -1034,7 +1034,7 @@
     ],
     [
      "nfrs",
-     3
+     4
     ],
     [
      "knowing-when-to-stop",
@@ -1069,7 +1069,7 @@
      1
     ]
    ],
-   "count": 30
+   "count": 31
   },
   {
    "id": "custom-interfaces",
@@ -1656,7 +1656,7 @@
    "absorbs": [
     [
      "wardley-maps",
-     36
+     37
     ],
     [
      "wardley",
@@ -1671,7 +1671,7 @@
      2
     ]
    ],
-   "count": 35
+   "count": 36
   },
   {
    "id": "open-source",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   527,
+   528,
    "format"
   ],
   [
@@ -3041,7 +3041,7 @@
   ],
   [
    "explorer-coding",
-   10
+   11
   ],
   [
    "explorer-villager",
@@ -3049,7 +3049,7 @@
   ],
   [
    "explorers",
-   5
+   6
   ],
   [
    "explorers-villagers",
@@ -4528,6 +4528,10 @@
    2
   ],
   [
+   "software-engineering",
+   1
+  ],
+  [
    "software-factory",
    1
   ],
@@ -4705,7 +4709,7 @@
   ],
   [
    "technical-debt",
-   3
+   4
   ],
   [
    "templates",
@@ -4765,7 +4769,7 @@
   ],
   [
    "town-planners",
-   8
+   9
   ],
   [
    "traffic",
@@ -4885,7 +4889,7 @@
   ],
   [
    "villagers",
-   11
+   12
   ],
   [
    "visual-explanation",
@@ -5366,18 +5370,50 @@
    "analysis": 458,
    "business-plan": 6,
    "rfc": 1,
-   "response": 25,
+   "response": 26,
    "how-to": 15,
    "interview": 1,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1096,
-  "uses": 4701,
-  "singletons": 600
+  "distinct": 1097,
+  "uses": 4711,
+  "singletons": 601
  },
  "articles": {
+  "liability-or-asset-on-the-map": {
+   "desk": "building",
+   "desk2": "strategy",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next Strategy & startups 4",
+   "tags": [
+    "wardley-maps",
+    "shipping",
+    "agentic-email"
+   ],
+   "products": [],
+   "series": [],
+   "format": "response",
+   "format_label": "Answer",
+   "format_by": "title or teaser says \"an answer to\"",
+   "words": 1889,
+   "minutes": 8,
+   "headings": [
+    "In short",
+    "The thread",
+    "Code is a liability, until it is not",
+    "Explorer code: a working brief, and a liability",
+    "The inversion point: villagers",
+    "Town planners: more asset than liability",
+    "Removing code is town planner work",
+    "The non-functional requirements turn the balance",
+    "So, Jon",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "out-of-the-box": {
    "desk": "strategy",
    "desk2": "building",
