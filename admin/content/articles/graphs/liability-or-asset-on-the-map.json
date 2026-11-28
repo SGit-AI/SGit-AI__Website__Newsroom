@@ -1,0 +1,38 @@
+{
+ "slug": "liability-or-asset-on-the-map",
+ "teaser": "Is code a liability or an asset? It depends where it sits on the Wardley map: an explorer's probe, a villager's product or a town planner's commodity.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "A line of code is a liability or an asset depending on who depends on it, which is set by where it sits on the Wardley map: explorer code is a cheap probe whose asset is what it teaches, villager code is a liability where the solution is the asset, and town planner code is an asset when shared and owned, while unneeded commodity code is the worst liability; the danger is code in the wrong place, and AI makes the distinction matter more.",
+ "nodes": [
+  {"id": "thread", "label": "John Crickett, Ben Dickson, Jon Ayre", "kind": "question", "summary": "Code is a liability; does it depend on the map? How so?"},
+  {"id": "map", "label": "Evolution changes the code", "kind": "concept", "summary": "Wardley: as things evolve, how we manage them must change."},
+  {"id": "explorer", "label": "Explorer code is a probe", "kind": "claim", "summary": "Nobody depends on it; its asset is what it teaches."},
+  {"id": "villager", "label": "Villager code: John is right", "kind": "claim", "summary": "Every line tested, secured, maintained; the solution is the asset."},
+  {"id": "townplanner", "label": "Town planner code is the asset", "kind": "claim", "summary": "Shared, read and owned; the unneeded line is the worst liability."},
+  {"id": "bites", "label": "Where the liability bites", "kind": "claim", "summary": "Explorer code in line, unneeded commodity code, owning what you could rent."},
+  {"id": "handover", "label": "The handover on purpose", "kind": "method", "summary": "Villagers take over from explorers, town planners from villagers."},
+  {"id": "ai", "label": "What AI changes", "kind": "claim", "summary": "Explorer code is almost free; villager and town planner code is not."},
+  {"id": "measure", "label": "428 of 1,500 files", "kind": "example", "summary": "One use case of sgit ran 428 files."}
+ ],
+ "edges": [
+  {"from": "thread", "to": "map", "rel": "leads-to"},
+  {"from": "map", "to": "explorer", "rel": "produces"},
+  {"from": "map", "to": "villager", "rel": "produces"},
+  {"from": "map", "to": "townplanner", "rel": "produces"},
+  {"from": "explorer", "to": "villager", "rel": "contrasts"},
+  {"from": "bites", "to": "handover", "rel": "leads-to"},
+  {"from": "measure", "to": "townplanner", "rel": "example-of"},
+  {"from": "ai", "to": "explorer", "rel": "extends"},
+  {"from": "thread", "to": "bites", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["explorer-coding", "villager-services-for-explorer-coders", "town-planners-for-mission-critical-code", "ephemeral-town-planner-services", "the-code-you-do-not-ship", "maintaining-the-core-platforms"],
+  "pages": [],
+  "sites": ["https://blog.gardeviance.org/2023/12/how-to-organise-yourself-dangerous-path.html"]
+ },
+ "quotes": [
+  {"text": "The asset is the solution, not the code.", "why": "John Crickett's closing line, right for villager code."},
+  {"text": "They show you wonder but they fail a lot.", "why": "Wardley on explorers: why their code is a probe."},
+  {"text": "a line of code is not a liability or an asset in itself", "why": "The answer to Jon Ayre in one sentence."}
+ ]
+}
