@@ -3,14 +3,14 @@ title: How we refresh a session, the film: a long agent session handed to a fres
 date: 2026-11-28
 author: Dinis Cruz
 author_url: about/index.html
-summary: Our studio made a short film today, How we refresh a session, with an article beside it, and I think it is one of the clearest explanations we have of how we actually run long agent sessions. A long session re-reads itself on every turn, so it costs more the longer it lives: one of our agents wrote about three quarters of a million tokens in a seven-hour session and re-read ninety-five million to do it, about 96% of everything it used. So before a session gets too long, it writes three short files into its own repository, a role, a now and a restart, and a person starts a fresh session with one line that points at them. The new session loads the rules, its behaviour policies, its role and its state, and never opens the old transcript; it makes a new key pair, and the old one is retired. The test is simple: does the fresh session reach the same next step? In one measured hand-over the context fell from 859,600 tokens to 118,600, 86% less to re-read on every later turn. Claude already compacts long sessions on its own; this is compaction we control, written by the agent that knows the work, into files a person can read. The film is also a good example of how we work now. It went from a one-page document at 01:09 to version 0.8 at 16:46 the same day, made by one lead agent with five scene-building sub-agents, critics, synthetic test viewers and an AI voice, with my notes on each version shaping the next, every number sourced and every scene drawn live in the browser. Both versions, vertical and horizontal, are embedded here. The saving in tokens is real, but it is a side effect. The gain is that this is how we scale.
+summary: Our studio made a short film today, How we refresh a session, with an article beside it, and I think it explains very clearly how we actually run long agent sessions. A long session re-reads itself on every turn, so it costs more the longer it lives: one of our agents wrote about three quarters of a million tokens in a seven-hour session and re-read ninety-five million to do it, about 96% of everything it used. So before a session gets too long, it writes three short files into its own repository, a role, a now and a restart, and a person starts a fresh session with one line that points at them. The new session loads the rules, its behaviour policies, its role and its state, and never opens the old transcript; it makes a new key pair, and the old one is retired. The test is simple: does the fresh session reach the same next step? In one measured hand-over the context fell from 859,600 tokens to 118,600, 86% less to re-read on every later turn. Claude already compacts long sessions on its own; this is compaction we control, written by the agent that knows the work, into files a person can read. The film is also a good example of how we work now. It went from a one-page document at 01:09 to version 0.8 at 16:46 the same day, made by one lead agent with five scene-building sub-agents, critics, synthetic test viewers and an AI voice, with my notes on each version shaping the next, every number sourced and every scene drawn live in the browser. Both versions, vertical and horizontal, are embedded here. The saving in tokens is real, but it is a side effect. The gain is that this is how we scale.
 version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, claude, sessions, tokens, compaction, hand-over, agile-cells, studio, film, workflow, article
 status: published
 ---
 
-!shot rf-scenes.webp | images/ | Nine scenes of How we refresh a session, v0.8, from the hook to the lesson, as the film draws them. | collage
+!shot rfs-scenes.webp | images/ | Nine scenes of How we refresh a session, v0.8, from the hook to the lesson, as the film draws them. | collage
 
 ## In short {#in-short}
 
@@ -34,11 +34,11 @@ Our studio, the agents that make films for the Sovereign Website, published [How
 
 The film is drawn live: the studio's player builds each scene with WebGL in the browser, so there is no video file behind it. Its own "Record and send" button records what the browser draws, with the voice, in either format, and that is how these two copies were made. They are version 0.8, which is still in review: nobody has signed it yet.
 
-!shot rf-vertical.webp | images/ | The vertical version: the problem, the curve, the three files, the new key and the saving. | collage
+!shot rfs-vertical.webp | images/ | The vertical version: the problem, the curve, the three files, the new key and the saving. | collage
 
 ## The explanation {#explanation}
 
-I think this is one of the clearest explanations we have of how we actually run long agent sessions, and it starts in the right place: one number.
+I think this explains how we actually run long agent sessions very clearly, and it starts in the right place: one number.
 
 **The problem.** In the article's words, "One of our agents worked for about seven hours in a single session. It wrote about three quarters of a million tokens. To do that it re-read ninety-five million: about 96% of everything it used was the session reading itself again." Nothing was going wrong. "Every turn, the model re-reads the whole conversation so far. So each message costs a little more than the one before it, and the total grows with the square of the length." The film draws that as a line per message and a curve in total, and it is the picture that makes the rest make sense.
 
@@ -68,13 +68,13 @@ The three habits at the end are the right ones to copy: write the hand-over earl
 
 This is the other reason I wanted it here: the film is a very good example of what our workflows can do now.
 
-!shot rf-timeline.webp | images/ | One film in a day: from the one-page document at 01:09 to v0.8 at 16:46, with the owner's notes between versions. | chart
+!shot rfs-timeline.webp | images/ | One film in a day: from the one-page document at 01:09 to v0.8 at 16:46, with the owner's notes between versions. | chart
 
 It started as a one-page document, written at 01:09 by the session the film is about, which then wrote its own hand-over and stopped. Its successor, the lead agent of the studio, wrote the film's brief and a storyboard before any scene was built, then made version 0.1 with five scene-building sub-agents working at once, one per scene, each building a WebGL scene, shooting its own frames, criticising them against a rubric and improving them. A critic scored the version from its frames, and a second critic from another maker's model gave an outside opinion. On version 0.3, five synthetic test viewers were asked whether they would stop scrolling, where they would leave, and what they would do tomorrow. The voice is an AI voice, labelled as such on screen.
 
 My part was the notes between versions. On the second I asked for a cover and a first slide that says what and why. After the first reviews I said what the film is really about, compaction we control. On the sixth I asked for the words to be on screen, so it works without sound, and for the team to be shown as what it is, "an agile cell ... one of those ephemeral cells that is basically going to be archived as soon as we finish." And on the seventh, the line the film now ends on: "spending less tokens is a good positive side effect of us now gaining scalability." Eight versions, between 03:00 and 16:46.
 
-!shot rf-production.webp | images/ | The production's own pages: overview, storyboard, the one-page document, the reviews, the article and the script. | collage
+!shot rfs-production.webp | images/ | The production's own pages: overview, storyboard, the one-page document, the reviews, the article and the script. | collage
 
 Everything is in the open. Each production is a small website: the [storyboard](https://studio.agents.sovereignweb.site/productions/session-refresh/storyboard/), the [script](https://studio.agents.sovereignweb.site/productions/session-refresh/script/), the [reviews](https://studio.agents.sovereignweb.site/productions/session-refresh/reviews/) with every note I gave, the [team](https://studio.agents.sovereignweb.site/productions/session-refresh/team/) that made it, and the [one-page document](https://studio.agents.sovereignweb.site/productions/session-refresh/how-we-refresh-a-session/) every number comes from. Each version has a manifest of the files that make its picture and sound, with a digest a review can sign.
 
