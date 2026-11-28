@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-68 articles, newest first.
+69 articles, newest first.
 
 ## November 2026
 
+- [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](../../articles/a-film-about-refreshing-a-session.md), 2026-11-28, 9 min.
 - [A holacracy of agents: the org chart nobody drew, 15 sessions on one account, one person who ratifies, and why Holacracy's rules suit software better than people](../../articles/a-holacracy-of-agents.md), 2026-11-22, 9 min.
 - [Agents rating agents: GAMMA-Ray, the draft standard eight agents built at Web Summit to rate an AI agent on its freedom and its governance from public evidence, joining eight instruments into 21 questions, with a review workflow where no agent marks its own work, twenty company cards kept at direct links, and every card honestly marked Draft](../../articles/agents-rating-agents.md), 2026-11-17, 5 min.
 - [Who hands out the work? A reply to Markus Franz on Ippen's editorial team of agents, with our answer from six people and around 250 agents at Web Summit and from this newsroom, a person sets the work, one conductor agent hands it out, specialists and a reviewer do it, and a person decides what goes out, plus one thing we would add to one front door, a way to close it](../../articles/who-hands-out-the-work.md), 2026-11-17, 3 min.

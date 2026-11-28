@@ -1,0 +1,169 @@
+{
+  "slug": "a-film-about-refreshing-a-session",
+  "teaser": "How we refresh a long agent session: three files, one line, 86% less to re-read; and the film about it, made in one day by an agile cell, embedded.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "A long agent session re-reads itself every turn, so before it gets too long it writes role, now and restart files and a fresh session starts from them, never the old transcript, with a new key; one measured hand-over cut the context 86%; it is compaction we control, and the film explaining it, made in a day by an agile cell with the owner's notes between versions, shows that the gain is scale and the saving a side effect.",
+  "nodes": [
+    {
+      "id": "problem",
+      "label": "A session re-reads itself",
+      "kind": "claim",
+      "summary": "745,255 tokens written, 95,247,818 re-read, about 96%."
+    },
+    {
+      "id": "rule",
+      "label": "The 300,000 rule, broken",
+      "kind": "example",
+      "summary": "Evidenced hand-overs happened at 484,000 to 845,000."
+    },
+    {
+      "id": "files",
+      "label": "Three files and one line",
+      "kind": "method",
+      "summary": "Role, now and restart; a fresh session reads them, never the transcript."
+    },
+    {
+      "id": "keys",
+      "label": "A key for one session",
+      "kind": "concept",
+      "summary": "The old key is retired; the new session makes its own."
+    },
+    {
+      "id": "test",
+      "label": "The same next step",
+      "kind": "method",
+      "summary": "If the fresh session would differ, a file is missing."
+    },
+    {
+      "id": "compaction",
+      "label": "Compaction we control",
+      "kind": "concept",
+      "summary": "Written by the agent that knows the work, readable by a person."
+    },
+    {
+      "id": "saving",
+      "label": "86% less to re-read",
+      "kind": "example",
+      "summary": "859,600 to 118,600 tokens of context, a floor of about 75,000."
+    },
+    {
+      "id": "notsaved",
+      "label": "What it did not save",
+      "kind": "claim",
+      "summary": "Cost follows the workload first and the context second."
+    },
+    {
+      "id": "cell",
+      "label": "An agile cell made the film",
+      "kind": "example",
+      "summary": "A lead agent, five scene-builders, critics, test viewers, a voice."
+    },
+    {
+      "id": "scale",
+      "label": "This is how we scale",
+      "kind": "claim",
+      "summary": "Saving tokens is the side effect; scale is the gain."
+    }
+  ],
+  "edges": [
+    {
+      "from": "problem",
+      "to": "files",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rule",
+      "to": "problem",
+      "rel": "example-of"
+    },
+    {
+      "from": "files",
+      "to": "test",
+      "rel": "produces"
+    },
+    {
+      "from": "keys",
+      "to": "files",
+      "rel": "extends"
+    },
+    {
+      "from": "files",
+      "to": "compaction",
+      "rel": "example-of"
+    },
+    {
+      "from": "compaction",
+      "to": "saving",
+      "rel": "produces"
+    },
+    {
+      "from": "notsaved",
+      "to": "saving",
+      "rel": "contrasts"
+    },
+    {
+      "from": "cell",
+      "to": "scale",
+      "rel": "example-of"
+    },
+    {
+      "from": "compaction",
+      "to": "scale",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [],
+    "pages": [],
+    "sites": [
+      "https://studio.agents.sovereignweb.site/productions/session-refresh/",
+      "https://studio.agents.sovereignweb.site/productions/session-refresh/article/",
+      "https://studio.agents.sovereignweb.site/productions/session-refresh/v0.8/",
+      "https://studio.agents.sovereignweb.site/productions/session-refresh/reviews/",
+      "https://github.com/SovereignWebsite/Site__Agent__Studio"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "It never opens the old transcript.",
+      "why": "What makes the fresh session cheap."
+    },
+    {
+      "text": "we don't control it, and this is where hallucinations happen",
+      "why": "Why automatic compaction is not enough."
+    },
+    {
+      "text": "spending less tokens is a good positive side effect of us now gaining scalability",
+      "why": "The film's ending, in one line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rfs-scenes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rfs-scenes.webp",
+      "caption": "Nine scenes of How we refresh a session, v0.8, from the hook to the lesson, as the film draws them.",
+      "kind": "collage"
+    },
+    {
+      "file": "rfs-vertical.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rfs-vertical.webp",
+      "caption": "The vertical version: the problem, the curve, the three files, the new key and the saving.",
+      "kind": "collage"
+    },
+    {
+      "file": "rfs-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rfs-timeline.webp",
+      "caption": "One film in a day: from the one-page document at 01:09 to v0.8 at 16:46, with the owner's notes between versions.",
+      "kind": "chart"
+    },
+    {
+      "file": "rfs-production.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rfs-production.webp",
+      "caption": "The production's own pages: overview, storyboard, the one-page document, the reviews, the article and the script.",
+      "kind": "collage"
+    }
+  ]
+}

@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-535 of 535 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+536 of 536 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-535 articles, 2753 links between them (4457 mentions in all). 473 articles cite an earlier one; 135 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [Fractal Semantic Graphs](#introducing-fractal-semantic-graphs) (42 articles link to it). Most linking: [Always-on agents at team scale](#always-on-agents-at-team-scale) (22 links out). 24 articles not yet linked either way.
+536 articles, 2753 links between them (4457 mentions in all). 473 articles cite an earlier one; 135 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [Fractal Semantic Graphs](#introducing-fractal-semantic-graphs) (42 articles link to it). Most linking: [Always-on agents at team scale](#always-on-agents-at-team-scale) (22 links out). 25 articles not yet linked either way.
+
+## [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](a-film-about-refreshing-a-session.md)
+
+2026-11-28 · Agents & policySite & engineering
+
+A long agent session re-reads itself every turn, so before it gets too long it writes role, now and restart files and a fresh session starts from them, never the old transcript, with a new key; one measured hand-over cut the context 86%; it is compaction we control, and the film explaining it, made in a day by an agile cell with the owner's notes between versions, shows that the gain is scale and the saving a side effect.
+
+*[diagram]*
+**concept**claim**method**example
+
+**10 nodes, 9 edges**
+
+- **A session re-reads itself** (claim) 745,255 tokens written, 95,247,818 re-read, about 96%.
+- **The 300,000 rule, broken** (example) Evidenced hand-overs happened at 484,000 to 845,000.
+- **Three files and one line** (method) Role, now and restart; a fresh session reads them, never the transcript.
+- **A key for one session** (concept) The old key is retired; the new session makes its own.
+- **The same next step** (method) If the fresh session would differ, a file is missing.
+- **Compaction we control** (concept) Written by the agent that knows the work, readable by a person.
+- **86% less to re-read** (example) 859,600 to 118,600 tokens of context, a floor of about 75,000.
+- **What it did not save** (claim) Cost follows the workload first and the context second.
+- **An agile cell made the film** (example) A lead agent, five scene-builders, critics, test viewers, a voice.
+- **This is how we scale** (claim) Saving tokens is the side effect; scale is the gain.
+
+> It never opens the old transcript. What makes the fresh session cheap.
+
+> we don't control it, and this is where hallucinations happen Why automatic compaction is not enough.
 
 ## [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](liability-or-asset-on-the-map.md)
 

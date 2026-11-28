@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-28 | published | 2,242 | first published | this release | [current](../liability-or-asset-on-the-map.md) |
+| **v1.0.0** | 2026-11-28 | published | 2,242 | first published | [`b47ce35b3`](https://github.com/SGit-AI/SGit-AI__Website/commit/b47ce35b3647a409daccdd93863e502ce196f39e) | [current](../liability-or-asset-on-the-map.md) |
 
 [← Back to the article](../liability-or-asset-on-the-map.md) · [All articles](../index.md)
 
