@@ -106,6 +106,10 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#workflo
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](llms-write-software-not-be-software.md) We use LLMs to write software, not to be software: our 112-second film takes about 5,000 times less energy to draw than to generate, and every change widens the gap.
 - [The email agentic cell: why connecting Gmail to agents the usual way is a security mess, and the architecture we will build instead, with one gateway agent that alone touches Gmail, a digital twin of the mailbox in a vault that people and agents work on together, signed proposals, approvals and even reads on append lanes, and behaviour policies at five altitudes](the-email-agentic-cell.md) Our own email connector: one gateway agent touches Gmail, everyone else works on a signed twin of the mailbox in a vault, with policies at five altitudes.
 
+### Continued by
+
+- [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](open-ontologies-reviewed.md) Open Ontologies brings plan, apply and rollback to ontologies, with proofs a separate checker verifies: where it meets our ideas, and how to integrate.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 542 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=542)

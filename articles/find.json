@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 79,
+   "count": 80,
    "secondary_count": 112,
    "series": [
     "agent-team",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 103,
-   "secondary_count": 101,
+   "secondary_count": 102,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 329,
+  "agents-and-policy": 330,
   "vaults-and-method": 128,
   "news-and-evidence": 81,
   "startups-and-strategy": 218,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 150
+  "site-and-engineering": 151
  },
  "vocabulary": [
   {
@@ -785,7 +785,7 @@
     ],
     [
      "mcp",
-     12
+     13
     ],
     [
      "integrations",
@@ -804,7 +804,7 @@
      10
     ]
    ],
-   "count": 33
+   "count": 34
   },
   {
    "id": "agent-isolation",
@@ -1214,7 +1214,7 @@
    "absorbs": [
     [
      "provenance",
-     43
+     44
     ],
     [
      "evidence",
@@ -1237,7 +1237,7 @@
      6
     ]
    ],
-   "count": 61
+   "count": 62
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1681,7 +1681,7 @@
    "absorbs": [
     [
      "open-source",
-     55
+     56
     ],
     [
      "long-tail",
@@ -1720,7 +1720,7 @@
      1
     ]
    ],
-   "count": 68
+   "count": 69
   },
   {
    "id": "strategy",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   533,
+   534,
    "format"
   ],
   [
@@ -2329,7 +2329,7 @@
   ],
   [
    "behaviour-policies",
-   29
+   30
   ],
   [
    "behaviour-policy",
@@ -3144,6 +3144,10 @@
    2
   ],
   [
+   "formal-verification",
+   1
+  ],
+  [
    "fractal",
    2
   ],
@@ -3469,7 +3473,7 @@
   ],
   [
    "knowledge-graphs",
-   6
+   7
   ],
   [
    "knowledge-management",
@@ -3509,6 +3513,10 @@
   ],
   [
    "layoffs",
+   1
+  ],
+  [
+   "lean",
    1
   ],
   [
@@ -3861,7 +3869,7 @@
   ],
   [
    "ontologies",
-   3
+   4
   ],
   [
    "open-banking",
@@ -3877,6 +3885,10 @@
   ],
   [
    "open-models",
+   1
+  ],
+  [
+   "open-ontologies",
    1
   ],
   [
@@ -3934,6 +3946,10 @@
   [
    "owasp",
    4
+  ],
+  [
+   "owl",
+   1
   ],
   [
    "own-key",
@@ -4220,6 +4236,10 @@
    1
   ],
   [
+   "rdf",
+   1
+  ],
+  [
    "reach",
    2
   ],
@@ -4333,7 +4353,7 @@
   ],
   [
    "review",
-   8
+   9
   ],
   [
    "reviews",
@@ -5029,7 +5049,7 @@
   ],
   [
    "workflows",
-   7
+   8
   ],
   [
    "world-news-day",
@@ -5419,17 +5439,50 @@
    "business-plan": 6,
    "rfc": 1,
    "response": 26,
-   "how-to": 15,
+   "how-to": 16,
    "interview": 1,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1109,
-  "uses": 4770,
-  "singletons": 603
+  "distinct": 1114,
+  "uses": 4784,
+  "singletons": 608
  },
  "articles": {
+  "open-ontologies-reviewed": {
+   "desk": "building",
+   "desk2": "vaults",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 3, next Vaults & provenance 3",
+   "tags": [
+    "provenance",
+    "connectors",
+    "open-source"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 2160,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "What it is",
+    "One triple, 901 consequences",
+    "A proof you can check without trusting it",
+    "Honest about its limits",
+    "How it is built and published",
+    "Where our ideas meet",
+    "Where we differ",
+    "How we could integrate",
+    "What we can learn",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "workflows-locked-in-code": {
    "desk": "building",
    "desk2": "security",

@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-72 articles, newest first.
+73 articles, newest first.
 
 ## November 2026
 
+- [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](../../articles/open-ontologies-reviewed.md), 2026-11-29, 9 min.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](../../articles/workflows-locked-in-code.md), 2026-11-29, 7 min.
 - [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](../../articles/a-crm-to-run-agile-cells.md), 2026-11-29, 7 min.
 - [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](../../articles/we-use-ai-to-write-the-film.md), 2026-11-29, 9 min.

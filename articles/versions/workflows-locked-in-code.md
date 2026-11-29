@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-29 | published | 1,865 | first published | this release | [current](../workflows-locked-in-code.md) |
+| **v1.0.0** | 2026-11-29 | published | 1,865 | first published | [`dfb768ec0`](https://github.com/SGit-AI/SGit-AI__Website/commit/dfb768ec0e6eeeeb086919425459bead21df9f86) | [current](../workflows-locked-in-code.md) |
 
 [← Back to the article](../workflows-locked-in-code.md) · [All articles](../index.md)
 

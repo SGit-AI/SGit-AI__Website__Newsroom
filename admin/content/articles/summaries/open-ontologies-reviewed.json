@@ -1,0 +1,58 @@
+{
+ "slug": "open-ontologies-reviewed",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "A Terraform for ontologies, with proofs",
+   "para": "Open Ontologies plans, applies, watches and rolls back changes to ontologies, shows every consequence, and writes certificates a separate Lean 4 checker verifies. It is close to our ideas, and the gap is the gate on apply."
+  },
+  "in-short": {
+   "line": "Eight lines from the tool to the integration",
+   "para": "A Terraform for ontologies; one triple and 901 consequences; a proof checked without trust; honest limits; tested words; close to our ideas; the gate as the gap; and the integration we propose."
+  },
+  "what": {
+   "line": "Plan, apply, drift, rollback",
+   "para": "MIT, Rust, about 3,060 stars. The plan reports blast radius, conservativity and logic; apply has safe, migrate and force modes; monitors can block or roll back; every operation goes into a lineage. It is not an editor."
+  },
+  "901": {
+   "line": "One triple, 901 consequences",
+   "para": "One rdfs:domain triple: nothing added or removed, blast radius zero, and 901 new consequences, on a 900-individual test fixture re-measured on every build."
+  },
+  "proof": {
+   "line": "Certificates and an independent checker",
+   "para": "Derivations are written as files and re-derived by a Lean 4 checker sharing no code with the engine: certified, opinion or unasked. Independent Isabelle, Rocq, Dafny and Aeneas work adds more checks, and found real ambiguities."
+  },
+  "limits-theirs": {
+   "line": "Almost none of the engine is verified, and it says so",
+   "para": "A trusted computing base that names the small pieces carrying the weight, an assurance architecture that names its boundary, a measured SHACL result and benchmarks that say tools buy auditability, not accuracy."
+  },
+  "published": {
+   "line": "Tested words, named decisions, provable releases",
+   "para": "Simplified English enforced by a test, generated and gated tool reference, decision records naming their failures, determinism as a rule, agents as first-class readers, about 70% of commits co-written by an AI agent, and attested releases."
+  },
+  "align": {
+   "line": "Where our ideas meet, nearly word for word",
+   "para": "A checker outside the engine and our control test; certificates as files and our signed files; re-measured headlines and our sourced numbers; profiles and our behaviour policies; a server with no model and AI that writes software."
+  },
+  "differ": {
+   "line": "The gate on apply",
+   "para": "Apply checks only its monitor, skipped in force mode, which the caller can choose; locks and policies are advisory tools. Lineage is an unsigned SQLite log and the default store is in memory."
+  },
+  "integrate": {
+   "line": "Five ways to integrate",
+   "para": "Its plan and certificate as states in our workflow with a signed approval and a gateway; a behaviour policy for its 124 tools; certificates as files in vaults; its vocabulary in our provenance; our graphs as its first inputs."
+  },
+  "learn": {
+   "line": "What we can learn",
+   "para": "Test our own words, publish a trusted computing base for each platform, name the failure each rule prevents, and re-measure every headline on every build."
+  },
+  "limits": {
+   "line": "Read, not run",
+   "para": "The repository was read from a clone, not run; commit counts come from a shallow clone; the integration is a proposal not yet discussed with the maintainer; the apply gap is a design choice."
+  },
+  "sources": {
+   "line": "The repository, and my request",
+   "para": "My request with the LinkedIn post; the project's files read on 29 November 2026 with a research sub-agent, key quotes checked; and the related articles on locked workflows, Cedar, memory and knowledge graphs."
+  }
+ }
+}
