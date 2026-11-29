@@ -41,7 +41,7 @@
     }
    ],
    "count": 169,
-   "secondary_count": 132,
+   "secondary_count": 133,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 117,
+   "count": 118,
    "secondary_count": 78,
    "series": [
     "startup-loop"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 326,
+  "agents-and-policy": 327,
   "vaults-and-method": 128,
   "news-and-evidence": 81,
   "startups-and-strategy": 218,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 147
+  "site-and-engineering": 148
  },
  "vocabulary": [
   {
@@ -1656,7 +1656,7 @@
    "absorbs": [
     [
      "wardley-maps",
-     37
+     38
     ],
     [
      "wardley",
@@ -1671,7 +1671,7 @@
      2
     ]
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "open-source",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   530,
+   531,
    "format"
   ],
   [
    "agents",
-   255,
+   256,
    "too broad to choose from"
   ],
   [
@@ -1861,6 +1861,11 @@
    "format"
   ],
   [
+   "llms",
+   2,
+   "too broad to choose from"
+  ],
+  [
    "metrics",
    2,
    "too broad to choose from"
@@ -1909,11 +1914,6 @@
    "lets",
    1,
    "unclear or one-off word"
-  ],
-  [
-   "llms",
-   1,
-   "too broad to choose from"
   ],
   [
    "mermaid",
@@ -2405,7 +2405,7 @@
   ],
   [
    "build-not-run",
-   1
+   2
   ],
   [
    "build-or-buy",
@@ -2549,6 +2549,10 @@
   ],
   [
    "commanders-intent",
+   1
+  ],
+  [
+   "commoditisation",
    1
   ],
   [
@@ -2885,7 +2889,7 @@
   ],
   [
    "determinism",
-   2
+   3
   ],
   [
    "developers",
@@ -2961,7 +2965,7 @@
   ],
   [
    "energy",
-   1
+   2
   ],
   [
    "engaged-time",
@@ -3097,7 +3101,7 @@
   ],
   [
    "film",
-   2
+   3
   ],
   [
    "final-cut-pro",
@@ -4649,7 +4653,7 @@
   ],
   [
    "studio",
-   2
+   3
   ],
   [
    "sub-agents",
@@ -4681,7 +4685,7 @@
   ],
   [
    "sustainability",
-   1
+   2
   ],
   [
    "swarm",
@@ -4909,7 +4913,7 @@
   ],
   [
    "video",
-   10
+   11
   ],
   [
    "views",
@@ -5403,7 +5407,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 460,
+   "analysis": 461,
    "business-plan": 6,
    "rfc": 1,
    "response": 26,
@@ -5413,11 +5417,43 @@
   }
  },
  "raw_tags": {
-  "distinct": 1106,
-  "uses": 4734,
-  "singletons": 607
+  "distinct": 1107,
+  "uses": 4746,
+  "singletons": 604
  },
  "articles": {
+  "llms-write-software-not-be-software": {
+   "desk": "strategy",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 3, next Agent security & policy 2",
+   "tags": [
+    "wardley-maps"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2289,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "The positioning",
+    "The film, played by the studio's player",
+    "One play: about 5,000 times",
+    "The making, not just the playing",
+    "A small change is a small cost",
+    "Deterministic, so no fighting the model",
+    "The LLM cost is in both columns",
+    "Faster is also cheaper",
+    "This money was never in the system",
+    "Every film commoditises its parts",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "we-use-ai-to-write-the-film": {
    "desk": "security",
    "desk2": "building",
@@ -5430,7 +5466,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2117,
+   "words": 2118,
    "minutes": 9,
    "headings": [
     "In short",

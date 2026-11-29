@@ -1,0 +1,133 @@
+{
+  "slug": "llms-write-software-not-be-software",
+  "teaser": "We use LLMs to write software, not to be software: our 112-second film takes about 5,000 times less energy to draw than to generate, and every change widens the gap.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Using LLMs to write code that then runs, rather than running a model on every use, is the strategic way to use them: our film's picture costs about 2,271 Wh to generate with the largest open video model measured against under 0.45 Wh for a tablet to draw it, the gap widens with every cut, retake and change, the LLM work is in both columns, the money was never in the system, and every film commoditises its parts for the next.",
+  "nodes": [
+    {
+      "id": "position",
+      "label": "Write software, not be software",
+      "kind": "claim",
+      "summary": "The model writes the code and steps away; the code runs."
+    },
+    {
+      "id": "per-play",
+      "label": "One play: about 5,000 times",
+      "kind": "claim",
+      "summary": "About 2,271 Wh generated against 0.45 Wh drawn for 112.5 seconds."
+    },
+    {
+      "id": "percent",
+      "label": "500,000%, not 1,000%",
+      "kind": "example",
+      "summary": "1,000% more is eleven times; drawing uses 0.02% of the energy."
+    },
+    {
+      "id": "making",
+      "label": "Five cuts, each generated again",
+      "kind": "claim",
+      "summary": "About 11.4 to 34 kWh generated, against about 23 Wh drawn."
+    },
+    {
+      "id": "change",
+      "label": "A small change is a small cost",
+      "kind": "method",
+      "summary": "A few lines of code, then one play."
+    },
+    {
+      "id": "determinism",
+      "label": "Deterministic, so no fighting the model",
+      "kind": "concept",
+      "summary": "The same code draws the same frame every time."
+    },
+    {
+      "id": "llm-cost",
+      "label": "LLM cost in both columns",
+      "kind": "claim",
+      "summary": "Paid once with code; its result keeps working."
+    },
+    {
+      "id": "money",
+      "label": "Money never in the system",
+      "kind": "claim",
+      "summary": "Without agents, this film would not exist."
+    },
+    {
+      "id": "map",
+      "label": "Every film commoditises its parts",
+      "kind": "concept",
+      "summary": "Scenes, the player and the embeddable player move right on the map."
+    }
+  ],
+  "edges": [
+    {
+      "from": "position",
+      "to": "per-play",
+      "rel": "produces"
+    },
+    {
+      "from": "percent",
+      "to": "per-play",
+      "rel": "example-of"
+    },
+    {
+      "from": "per-play",
+      "to": "making",
+      "rel": "extends"
+    },
+    {
+      "from": "change",
+      "to": "making",
+      "rel": "example-of"
+    },
+    {
+      "from": "determinism",
+      "to": "change",
+      "rel": "leads-to"
+    },
+    {
+      "from": "position",
+      "to": "llm-cost",
+      "rel": "extends"
+    },
+    {
+      "from": "position",
+      "to": "money",
+      "rel": "leads-to"
+    },
+    {
+      "from": "position",
+      "to": "map",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "wsn-per-play.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wsn-per-play.webp",
+      "caption": "One play of a 112-second film: about 5,000 times the energy to generate it as to draw it on a tablet.",
+      "kind": "chart"
+    },
+    {
+      "file": "wsn-making.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wsn-making.webp",
+      "caption": "The making: five cuts of the film, generated again for each or drawn again for each, on a log scale.",
+      "kind": "chart"
+    },
+    {
+      "file": "wsn-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wsn-map.webp",
+      "caption": "Every film pushes its parts to the right of the map: scenes, the player and the embeddable player.",
+      "kind": "diagram"
+    }
+  ]
+}

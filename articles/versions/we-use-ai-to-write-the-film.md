@@ -10,13 +10,15 @@
 
 # Versions of: We use AI to write the film, not to be the film
 
-1 published version of [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](../we-use-ai-to-write-the-film.md). The current one is **v1.0.0**.
+3 published versions of [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](../we-use-ai-to-write-the-film.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-29 | published | 2,370 | first published | this release | [current](../we-use-ai-to-write-the-film.md) |
+| **v1.1.0** | 2026-11-29 | minor | 2,374 | +4 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](we-use-ai-to-write-the-film/v1.1.0.md) · [current](../we-use-ai-to-write-the-film.md) |
+| **v1.0.1** | 2026-11-29 | patch | 2,370 | front matter only (the text is unchanged) | [`42c323276`](https://github.com/SGit-AI/SGit-AI__Website/commit/42c3232760a247aa56bb520b66dfd32a33b77547) | [what changed](we-use-ai-to-write-the-film/v1.0.1.md) |
+| **v1.0.0** | 2026-11-29 | published | 2,370 | first published | [`daea4e1b7`](https://github.com/SGit-AI/SGit-AI__Website/commit/daea4e1b7d75b08f2762534a6d7b54699cbe3e6b) |  |
 
 [← Back to the article](../we-use-ai-to-write-the-film.md) · [All articles](../index.md)
 

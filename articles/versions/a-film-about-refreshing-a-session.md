@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-29 | minor | 2,290 | +21 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](a-film-about-refreshing-a-session/v1.1.0.md) · [current](../a-film-about-refreshing-a-session.md) |
+| **v1.1.0** | 2026-11-29 | minor | 2,290 | +21 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`daea4e1b7`](https://github.com/SGit-AI/SGit-AI__Website/commit/daea4e1b7d75b08f2762534a6d7b54699cbe3e6b) | [what changed](a-film-about-refreshing-a-session/v1.1.0.md) · [current](../a-film-about-refreshing-a-session.md) |
 | **v1.0.0** | 2026-11-28 | published | 2,269 | first published | [`66d52b8b2`](https://github.com/SGit-AI/SGit-AI__Website/commit/66d52b8b201bd0144774c6a0367d8d39f7211270) |  |
 
 [← Back to the article](../a-film-about-refreshing-a-session.md) · [All articles](../index.md)

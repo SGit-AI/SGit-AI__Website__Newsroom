@@ -14,13 +14,36 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-537 of 537 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+538 of 538 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-537 articles, 2755 links between them (4459 mentions in all). 474 articles cite an earlier one; 135 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [Fractal Semantic Graphs](#introducing-fractal-semantic-graphs) (42 articles link to it). Most linking: [Always-on agents at team scale](#always-on-agents-at-team-scale) (22 links out). 24 articles not yet linked either way.
+538 articles, 2756 links between them (4460 mentions in all). 475 articles cite an earlier one; 135 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [Fractal Semantic Graphs](#introducing-fractal-semantic-graphs) (42 articles link to it). Most linking: [Always-on agents at team scale](#always-on-agents-at-team-scale) (22 links out). 24 articles not yet linked either way.
+
+## [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](llms-write-software-not-be-software.md)
+
+2026-11-29 · Agents & policySite & engineering
+
+Using LLMs to write code that then runs, rather than running a model on every use, is the strategic way to use them: our film's picture costs about 2,271 Wh to generate with the largest open video model measured against under 0.45 Wh for a tablet to draw it, the gap widens with every cut, retake and change, the LLM work is in both columns, the money was never in the system, and every film commoditises its parts for the next.
+
+*[diagram]*
+**concept**claim**method**example
+
+**9 nodes, 8 edges**
+
+- **Write software, not be software** (claim) The model writes the code and steps away; the code runs.
+- **One play: about 5,000 times** (claim) About 2,271 Wh generated against 0.45 Wh drawn for 112.5 seconds.
+- **500,000%, not 1,000%** (example) 1,000% more is eleven times; drawing uses 0.02% of the energy.
+- **Five cuts, each generated again** (claim) About 11.4 to 34 kWh generated, against about 23 Wh drawn.
+- **A small change is a small cost** (method) A few lines of code, then one play.
+- **Deterministic, so no fighting the model** (concept) The same code draws the same frame every time.
+- **LLM cost in both columns** (claim) Paid once with code; its result keeps working.
+- **Money never in the system** (claim) Without agents, this film would not exist.
+- **Every film commoditises its parts** (concept) Scenes, the player and the embeddable player move right on the map.
+
+builds on [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](#we-use-ai-to-write-the-film).
 
 ## [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](we-use-ai-to-write-the-film.md)
 
@@ -47,7 +70,7 @@ Our films are written by AI agents but drawn by code on the viewer's device, as 
 
 > Ours stopped when the code was written. Every play after costs no tokens. Build, not inline.
 
-builds on [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](#liability-or-asset-on-the-map), [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](#a-film-about-refreshing-a-session).
+builds on [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](#liability-or-asset-on-the-map), [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](#a-film-about-refreshing-a-session); continued by [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](#llms-write-software-not-be-software).
 
 ## [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](a-film-about-refreshing-a-session.md)
 
