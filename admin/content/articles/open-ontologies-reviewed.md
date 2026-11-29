@@ -10,7 +10,7 @@ tags: open-ontologies, ontologies, knowledge-graphs, rdf, owl, lean, formal-veri
 status: published
 ---
 
-!shot oo-integration.webp | images/ | Where Open Ontologies fits in a workflow locked in code: its plan, certificate and checker, then a signed approval and one path to apply. | diagram
+!shot oo-integration.webp | images/ | Open Ontologies in a workflow locked in code: plan, certificate, checker, signed approval, one path to apply. | diagram
 
 ## In short {#in-short}
 
