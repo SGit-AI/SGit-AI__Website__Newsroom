@@ -4,7 +4,7 @@ date: 2026-11-29
 author: Dinis Cruz
 author_url: about/index.html
 summary: We use LLMs to write software, not to be software. I think that is the right way to use them, and our studio's last film lets me put numbers on it. The film is 112.5 seconds long and every frame of it is drawn by code on the viewer's own device, the way games are drawn. By our estimate from published measurements, generating that picture with the largest open video model measured would take about 2,271 Wh, and with a mid-sized one about 480 Wh; a tablet draws ours in under half a watt-hour. That is about 5,000 times, or about 1,000 times for the smaller model: in percent, half a million percent more, not the 1,000% I first guessed. But the bigger gap is in the making, not the playing. The film had five cuts in 78 minutes, and every one of them, in a generated pipeline, is a full generation again, with retakes because the model does not do the same thing twice. Ours is recorded again. A small change is a few lines of code, and the LLM writes only those lines. The LLM work is in both columns, because a generated film still needs a script, prompts and reviews; with code it is paid once and its result keeps working. And this money was never in the system: without agents, a film like this would not exist at all. Every film also leaves parts behind, scenes, a player and tonight an embeddable player, so the next costs less. That is a Wardley map in practice: we commoditise the pieces and build higher on them.
-version: v999.0.0
+version: v0.14.218
 license: https://creativecommons.org/licenses/by/4.0/
 tags: llms, energy, sustainability, video, film, wardley-maps, commoditisation, determinism, agents, studio, build-not-run, article
 status: published
