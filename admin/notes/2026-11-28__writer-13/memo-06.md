@@ -19,3 +19,7 @@ The editor's words, as transcribed, in this session:
 > In fact, if you want the video will be online in a bit. If that makes it easier.
 
 The brief is `brief__ai-writes-the-film.md` beside this memo. The film's record was read from the studio's public repository on 29 November 2026: start prompt 22:41, storyboard 22:55, v0.1 23:17, v0.2 23:30, v0.2-horizontal 23:34, v0.3 and v0.3-horizontal 23:59 (28 November, UTC). The stills are frames of a recording of v0.3-horizontal made only to take them; it is not published.
+
+## 29 November 2026: the film plays in the studio's own player
+
+Dinis Cruz: "Why don't you embed the actual vertical and horizontal? ... Note that we can ... allow list some of our domains, because this is our domain. So we control this. So it's okay to load scripts from one of our domains." The studio then built an embeddable player (studio site v0.1.128, `productions/embed/?film=<id>&cut=<cut>`). This site adds `!film <id> <cut> | caption` (admin/build/film_embed.py, sync_newsroom.py item 16): an iframe sandboxed with allow-scripts only, so the player runs with no origin. Tested in headless Chromium: frame origin null, video plays. The YouTube placeholder in we-use-ai-to-write-the-film.md is replaced by `!film build-not-run horizontal`; the player lists only the horizontal cut of build-not-run today.
