@@ -1,21 +1,21 @@
 ---
-title: A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them
+title: A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them
 date: 2026-11-29
 author: Dinis Cruz
 author_url: about/index.html
-summary: I think custom CRMs are how we will manage projects, teams and now Agile Cells, and the reason is a Wardley map. Six pieces of technology that we built or adopted separately are now on tap, and they intersect. A CRM manages contacts, messages, tasks and workflows. An email cell sends at scale, with one gateway agent and a twin of the mailbox. Digital twins give us an abstraction layer, a backup of the data and its versions. Vaults distribute that data at scale, encrypted and versioned. Markdown and git already hold the history of what every person and every agent did, the harness included. And Agent Behaviour Policies keep each agent in its lane, because a setup this powerful can go off-piste in crazy ways. Where pieces intersect, you can build something above them, and what we can now build is the management of Agile Cells: small teams of agents, some of them mini cells that live for one task, whose work only scales if their communication is effective. Agents can do the collecting, the maintenance and the synchronisation of that data. What is missing today is visibility: the setup is good, but people cannot see it well, and a CRM is a view a person already understands. And one rule on top: the workflows themselves, such as sending an email, should be written in code, as state machines, not left to agents alone. Agents write and read; code moves a thing from one state to the next, and only along the allowed paths. We use AI to write the software, not to be the software, and that applies to our own processes too.
+summary: I think custom CRMs are how we will manage projects, teams and now Agile Cells, and the reason is a Wardley map. Six pieces of technology, some in use and some designed, now meet. A CRM manages contacts, messages, tasks and workflows. An email cell, still a design, will send at scale through one gateway agent and a twin of the mailbox. Digital twins give us an abstraction layer, a backup of the data and its versions. Vaults distribute that data at scale, encrypted and versioned. Markdown and git already hold the history of what every person and every agent did, the harness included. And Agent Behaviour Policies keep each agent in its lane, because a setup this powerful can go off-piste in crazy ways. Where pieces intersect, you can build something above them, and what we can now build is the management of Agile Cells: small teams of agents, some of them mini cells that live for one task, whose work only scales if their communication is effective. Agents can do the collecting, the maintenance and the synchronisation of that data. What is missing today is visibility: the setup is good, but people cannot see it well, and a CRM is a view a person already understands. And one rule on top: the workflows themselves, such as sending an email, should be written in code, as state machines, not left to agents alone. Agents write and read; code moves a thing from one state to the next, and only along the allowed paths. We use AI to write the software, not to be the software, and that applies to our own processes too.
 version: v0.14.219
 license: https://creativecommons.org/licenses/by/4.0/
 tags: crm, agile-cells, project-management, wardley-maps, email, digital-twins, vaults, git, behaviour-policies, state-machines, workflows, article
 status: published
 ---
 
-!shot ccm-map.webp | images/ | A Wardley map: six pieces now on tap, and the management of Agile Cells above where they meet. | diagram
+!shot ccm-map.webp | images/ | A Wardley map: six pieces, in use or designed, and the management of Agile Cells above where they meet. | diagram
 
 ## In short {#in-short}
 
 - **Custom CRMs are how we will manage projects, teams and Agile Cells.** A CRM manages contacts, messages, tasks and workflows, which is what a project is.
-- **Six pieces are now on tap, and they intersect.** The CRM, email, digital twins, vaults, Markdown and git, and Agent Behaviour Policies.
+- **Six pieces now meet, some in use and some designed.** The CRM, email, digital twins, vaults, Markdown and git, and Agent Behaviour Policies.
 - **Where pieces meet, you build above them.** That is the Wardley map lesson, and what we can now build is cell management.
 - **Cells only scale if their communication does.** Agents can collect, maintain and synchronise the data; mini cells come and go.
 - **The missing piece is visibility.** The setup is good; people cannot see it well. A CRM is a view people already understand.
@@ -27,9 +27,9 @@ When you look at what managing a project actually is, it is managing contacts, m
 
 I have built several CRMs before, and in [a CRM for us and for our agents](/articles/a-crm-for-us-and-our-agents.html) I wrote why the next one matters: after Web Summit we had many people to follow up and no single place that connected the dots. The idea in that article that matters most now is the last one: we build it by using it first on ourselves, and "managing a fleet of agents is relationship management". This article is about what that turns into once the CRM meets the other pieces we have.
 
-## Six pieces, now on tap {#pieces}
+## Six pieces, in use or designed {#pieces}
 
-Each of these was built, or adopted, for its own reason. Each is now something we can use without thinking about it.
+Each of these was built, adopted or designed for its own reason. Vaults, Markdown and git, and behaviour policies are in use every day; digital twins are in use for testing; the CRM is being built by using it on ourselves; and email through one gateway agent is still a design.
 
 | Piece | What it gives a cell |
 |---|---|
@@ -46,7 +46,7 @@ The last two deserve a word. We already have the storage: every role, every stat
 
 This is a typical Wardley map moment. When several components evolve far enough to the right, from custom-built towards product and utility, they stop being projects in their own right and become things you build on. And where they intersect, a new thing becomes possible above them that was not possible before, because it needed all of them at once.
 
-Here, what becomes possible is project management, team management and, in our case, the management of Agile Cells. None of the six pieces does that on its own. A CRM without the email cell cannot act; email without a twin is a security mess; a twin without a vault cannot be shared; none of it without git has a history; and all of it without behaviour policies is a risk. Together, they are the base of a cell management system that we did not have to build from scratch.
+Here, what becomes possible is project management, team management and, in our case, the management of Agile Cells. None of the six pieces does that on its own. A CRM without the email cell cannot act; email without a twin is a security mess; a twin without a vault cannot be shared; none of it without git has a history; and all of it without behaviour policies is a risk. Together, they are the base of a cell management system, and most of it we already have.
 
 ## Why cells need it {#cells}
 
@@ -78,6 +78,7 @@ There is also a film coming: the same idea, drawn by code, for people who manage
 
 ## What this does not claim {#limits}
 
+- **Corrected on 29 November 2026.** The first version said all six pieces were "now on tap". The email cell and the mailbox twin are designs, as the lead of this article's film found when it checked with the CRM agent. The wording now says which pieces are in use and which are designed.
 - **The map is drawn to show the argument.** It is not plotted from data, and the positions are my judgement.
 - **Not every piece is finished.** The email cell is a design; the CRM is being built by using it on ourselves; the state machines are the next step, not a shipped product.
 - **Visibility is the open problem.** This article says what is missing; it does not claim to have solved it yet.
