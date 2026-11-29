@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.221 · 541 articles since 2026-08-17; the newest is 2026-11-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 541 articles since 2026-08-17; the newest is 2026-11-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -13,7 +13,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ## Five more
 
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), Working with agents, 2026-11-29, 7 min.
-- [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](articles/a-crm-to-run-agile-cells.md), Working with agents, 2026-11-29, 7 min.
+- [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), Working with agents, 2026-11-29, 8 min.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), Startups & strategy, 2026-11-29, 10 min.
 - [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](articles/we-use-ai-to-write-the-film.md), Working with agents, 2026-11-29, 9 min.
 - [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](articles/a-film-about-refreshing-a-session.md), Working with agents, 2026-11-28, 9 min.
@@ -24,7 +24,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 - Working with agents: [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 9 min.
 - Working with agents: [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), 7 min.
-- Working with agents: [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](articles/a-crm-to-run-agile-cells.md), 7 min.
+- Working with agents: [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), 8 min.
 - Startups & strategy: [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), 10 min.
 - Working with agents: [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](articles/we-use-ai-to-write-the-film.md), 9 min.
 
@@ -84,7 +84,7 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 2026-11-29.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), 2026-11-29.
-- [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](articles/a-crm-to-run-agile-cells.md), 2026-11-29.
+- [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), 2026-11-29.
 - [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](articles/we-use-ai-to-write-the-film.md), 2026-11-29.
 - [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](articles/a-film-about-refreshing-a-session.md), 2026-11-28.
 

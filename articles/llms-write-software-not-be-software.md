@@ -141,7 +141,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#llms-wr
 ### Continued by
 
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](workflows-locked-in-code.md) A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.
-- [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](a-crm-to-run-agile-cells.md) Six pieces now on tap, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with the workflows in code.
+- [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](a-crm-to-run-agile-cells.md) Six pieces, in use or designed, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with workflows in code.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

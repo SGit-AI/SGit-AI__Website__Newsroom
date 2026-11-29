@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-29 | minor | 2,451 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](open-ontologies-reviewed/v1.1.0.md) · [current](../open-ontologies-reviewed.md) |
+| **v1.1.0** | 2026-11-29 | minor | 2,451 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`baeff71a2`](https://github.com/SGit-AI/SGit-AI__Website/commit/baeff71a28bacd8946fb43730b06a2e16f84cd69) | [what changed](open-ontologies-reviewed/v1.1.0.md) · [current](../open-ontologies-reviewed.md) |
 | **v1.0.0** | 2026-11-29 | published | 2,451 | first published | [`c322596bb`](https://github.com/SGit-AI/SGit-AI__Website/commit/c322596bbcc62a094b04bc8adbe3198191fc274c) |  |
 
 [← Back to the article](../open-ontologies-reviewed.md) · [All articles](../index.md)
