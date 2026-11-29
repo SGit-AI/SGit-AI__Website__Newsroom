@@ -1,0 +1,96 @@
+{
+ "slug": "a-crm-to-run-agile-cells",
+ "teaser": "Six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the Agile Cell management we can build above them, with the workflows in code.",
+ "topics": [
+  "agents-and-policy",
+  "site-and-engineering"
+ ],
+ "core_idea": "Custom CRMs are how we will manage projects, teams and Agile Cells: six pieces built separately are now on tap and intersect, so cell management can be built above them; cells scale only if communication does, agents can keep the record true, visibility is the missing piece, and the workflows themselves, such as sending an email, belong in code as state machines.",
+ "nodes": [
+  {
+   "id": "crm",
+   "label": "A project is a CRM",
+   "kind": "claim",
+   "summary": "Contacts, messages, tasks and workflows."
+  },
+  {
+   "id": "pieces",
+   "label": "Six pieces on tap",
+   "kind": "concept",
+   "summary": "CRM, email, digital twins, vaults, Markdown and git, behaviour policies."
+  },
+  {
+   "id": "map",
+   "label": "Build above the intersection",
+   "kind": "concept",
+   "summary": "The Wardley map lesson: evolved pieces become a base."
+  },
+  {
+   "id": "cells",
+   "label": "Cells scale through communication",
+   "kind": "claim",
+   "summary": "Mini cells come and go; agents keep the record true."
+  },
+  {
+   "id": "visibility",
+   "label": "Visibility is missing",
+   "kind": "claim",
+   "summary": "The setup is good; a CRM is a view people understand."
+  },
+  {
+   "id": "abp",
+   "label": "Lanes for a powerful system",
+   "kind": "method",
+   "summary": "Behaviour policies keep agents from going off-piste."
+  },
+  {
+   "id": "code",
+   "label": "Workflows in code",
+   "kind": "method",
+   "summary": "Sending an email as a state machine: agents write, code moves the state."
+  },
+  {
+   "id": "next",
+   "label": "Started on ourselves",
+   "kind": "example",
+   "summary": "A CRM cell is mapping our cells onto CRM records."
+  }
+ ],
+ "edges": [
+  {
+   "from": "crm",
+   "to": "pieces",
+   "rel": "extends"
+  },
+  {
+   "from": "pieces",
+   "to": "map",
+   "rel": "leads-to"
+  },
+  {
+   "from": "map",
+   "to": "cells",
+   "rel": "produces"
+  },
+  {
+   "from": "cells",
+   "to": "visibility",
+   "rel": "leads-to"
+  },
+  {
+   "from": "abp",
+   "to": "pieces",
+   "rel": "example-of"
+  },
+  {
+   "from": "code",
+   "to": "cells",
+   "rel": "extends"
+  },
+  {
+   "from": "next",
+   "to": "crm",
+   "rel": "example-of"
+  }
+ ]
+}
