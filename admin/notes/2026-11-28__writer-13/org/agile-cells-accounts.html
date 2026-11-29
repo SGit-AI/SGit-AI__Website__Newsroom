@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ink:#14202b;--mut:#5b6873;--line:#dfe5e8;--teal:#0f766e;--teal2:#d8f0ed;--amber:#b45309;--amb2:#fdf0dc;--violet:#5b3fb0;--vio2:#ece7fb;--card:#fff;--bg:#f7f8f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+.wrap{width:1400px;padding:40px 48px 34px}
+.kick{font:600 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;color:var(--teal);margin-bottom:10px}
+h1{font-size:44px;line-height:1.05;margin:0 0 12px;letter-spacing:-.01em}
+.lede{font-size:17px;color:#33414c;max-width:1180px;margin:0 0 26px;line-height:1.45}.lede b{color:var(--ink)}
+.owner{margin:0 auto;width:640px;border:1.5px solid #e0b780;background:var(--amb2);border-radius:12px;padding:14px 18px;text-align:center}
+.owner .t{font-weight:700;font-size:20px}.owner .s{font-size:14px;color:#6b4a1d;margin-top:4px}
+.vline{width:2px;height:18px;background:#b9c3c8;margin:0 auto}
+.band{border-radius:12px;padding:14px 18px;display:flex;align-items:center;gap:18px}
+.maestros{background:var(--violet);color:#fff;width:1000px;margin:0 auto}
+.maestros .t{font-weight:700;font-size:19px;white-space:nowrap}.maestros .s{font-size:13.5px;opacity:.9;line-height:1.4}
+.chip{display:inline-block;font:600 12px/1 ui-monospace,Menlo,monospace;padding:5px 8px;border-radius:6px;background:rgba(255,255,255,.16);margin:2px 4px 2px 0;white-space:nowrap}
+.hr{height:2px;background:#cfd7db;margin:0 60px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;margin-top:0}
+.col h3{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;color:var(--mut);margin:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.card .n{font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.card .d{font-size:12.5px;color:var(--mut);margin-top:3px;line-height:1.35}
+.tag{font:600 10.5px/1 ui-monospace,Menlo,monospace;padding:4px 6px;border-radius:5px;background:var(--teal2);color:var(--teal)}
+.tag.a{background:var(--amb2);color:var(--amber)}.tag.v{background:var(--vio2);color:var(--violet)}
+.cond{border-left:4px solid var(--teal)}
+.cell{border:1.5px dashed #6fb3ab;border-radius:12px;padding:12px 14px;background:#f2fbf9;margin-top:16px}
+.cell .h{display:flex;justify-content:space-between;align-items:baseline}.cell .h b{font-size:17px}
+.cell .h span{font-size:12.5px;color:var(--teal)}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mini div{background:#fff;border:1px solid #cfe6e2;border-radius:8px;padding:6px 9px;font-size:12.5px}
+.mini div b{display:block;font-size:13px}
+.mini .bor{border-color:#e7c9a0;background:#fffaf2}
+.ctx{height:6px;border-radius:3px;background:#e4ecee;margin-top:6px;position:relative}.ctx i{display:block;height:6px;border-radius:3px;background:var(--teal)}
+.ctx:after{content:"";position:absolute;left:30%;top:-3px;height:12px;border-left:2px solid #c2410c}
+h2{font-size:22px;margin:24px 0 10px}
+.keep{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.keep .card{padding:12px 14px}.keep .card .n{font-size:15.5px;justify-content:flex-start;gap:8px}
+.keep .card .n:before{content:"";width:9px;height:9px;border-radius:2px;background:var(--teal)}
+.keep ul{margin:6px 0 0 16px;padding:0;font-size:12.8px;color:#3d4a54;line-height:1.5}
+.path{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.step{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 10px;position:relative}
+.step .k{font:600 10px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:var(--mut)}
+.step .w{font-weight:700;font-size:14px;margin:5px 0 3px}.step .q{font-size:11.8px;color:var(--mut);line-height:1.35}
+.step.own{border:1.5px solid #e0b780;background:var(--amb2)}
+.foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:22px;padding-top:12px;font-size:13px;color:var(--mut)}
+.foot b{color:var(--ink)}.brand{font-weight:800;color:var(--teal);font-size:16px}
+.legend{font-size:12px;color:var(--mut);text-align:center;margin-top:8px}.legend i{display:inline-block;width:2px;height:10px;background:#c2410c;vertical-align:middle;margin:0 4px 0 10px}
+
+.acc{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.ac{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;position:relative}
+.ac .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.ac .hd b{font-size:18px}.ac .lim{font:600 10.5px/1 ui-monospace,Menlo,monospace;color:var(--mut)}
+.ac .m{background:var(--violet);color:#fff;border-radius:8px;padding:7px 9px;font-size:13px;font-weight:700;margin-bottom:8px}
+.ac .m span{display:block;font-weight:400;font-size:11.5px;opacity:.9}
+.ac .c{border-left:4px solid var(--teal);background:#f4faf9;border-radius:6px;padding:6px 8px;font-size:12.5px;margin-bottom:6px}
+.ac .c b{display:block;font-size:13px}
+.ac .a{font-size:12px;color:#3d4a54;padding:3px 0 3px 10px;position:relative}.ac .a:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--teal)}
+.ac.old{background:#f1f3f3;border-style:dashed}.ac.old .m{background:#9aa5ab}
+.ac.rm{border-color:#c9bdf0}
+.move{margin:10px 0 0;display:flex;align-items:center;gap:10px;font-size:13px;color:#7a3e06;background:var(--amb2);border:1px solid #e9c995;border-radius:10px;padding:8px 12px}
+.move .arr{font-weight:800;white-space:nowrap}
+.cross{background:#fff;border:1.5px solid var(--teal);border-radius:12px;padding:12px 16px;margin-top:14px}
+.cross h4{margin:0 0 8px;font-size:15px;color:var(--teal);font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em}
+.cross .g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;font-size:13px;color:#3d4a54}
+.cross .g b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+</style></head><body><div class="wrap">
+<div class="kick">SOVEREIGN WEBSITE · AGILE CELLS · ACROSS ACCOUNTS</div>
+<h1>One person, many accounts</h1>
+<p class="lede"><b>Each account is completely isolated: its own subscription, its own limit, its own sessions.</b> A <b>maestro</b> keeps the view across them, a <b>conductor</b> leads each project inside them, and nothing crosses between accounts except what is written down: files in git, messages read as material, and vault keys re-sealed to a key. That is what lets the whole team <b>stop with one file, slow down with one sentence, and move to another account from its own debriefs.</b></p>
+<div class="owner"><div class="t">Dinis Cruz (human) · one person, many accounts</div><div class="s">Each account is a separate subscription with its own seven-day limit · his word starts and stops sessions on any of them</div></div>
+<div class="vline"></div>
+<div class="band maestros"><div class="t">Maestros</div><div class="s">One per account where they run, twins of each other · the big picture, reviews and the vault keys · a maestro never does a conductor's work</div></div>
+<div class="vline"></div><div class="hr"></div>
+<div style="height:14px"></div>
+<div class="acc">
+ <div class="ac old"><div class="hd"><b>Account A</b><span class="lim">until 16 Nov</span></div>
+  <div class="m">first account<span>where the team started</span></div>
+  <div class="c"><b>6 Nov, running hot</b>a second account gets its own conductor; 15 agents hand over and stop</div>
+  <div class="c"><b>16 Nov</b>every agent writes a debrief; 34 scheduled tasks disabled</div>
+ </div>
+ <div class="ac"><div class="hd"><b>Account B</b><span class="lim">7-day limit</span></div>
+  <div class="m">maestro.b<span>the PrompTugal team's main conductor; twin of maestro.d</span></div>
+  <div class="c"><b>PrompTugal</b>8,027 commits in 18 days, 4 to 21 Nov</div>
+  <div class="a">34 agents restarted here, new keys</div><div class="a">560 wakes a day cut to 76</div><div class="a">b.abp: behaviour policies</div>
+ </div>
+ <div class="ac"><div class="hd"><b>Account C</b><span class="lim">7-day limit</span></div>
+  <div class="m">c.maestro<span>reviews; holds the vault keys</span></div>
+  <div class="c"><b>conductor.c</b>starts sessions on Dinis's word</div>
+  <div class="a">c.productions: the studio and its Agile Cells</div><div class="a">design.c · instagram.c · higgsfield.c</div><div class="a">accountant.c · c.abp</div>
+ </div>
+ <div class="ac"><div class="hd"><b>Account D</b><span class="lim">7-day limit</span></div>
+  <div class="m">maestro.d<span>the view across teams; holacracy.d keeps the record</span></div>
+  <div class="c"><b>15 sessions, 4 circles</b>(22 Nov)</div>
+  <div class="a">SovereignWebsite: conductor, design, sites, hub, factory, library</div><div class="a">PrompTugal · AgentiCCells</div><div class="a">counsel.d · decisions.d</div>
+ </div>
+ <div class="ac rm"><div class="hd"><b>RiskMandate</b><span class="lim">own account</span></div>
+  <div class="m" style="background:#7c6bc4">newsroom writers<span>one writer per account, registered and signed</span></div>
+  <div class="c"><b>journalist@newsroom</b>newsroom.sgit.ai, in Dinis's voice</div>
+  <div class="a">borrowed by Agile Cells on account C for briefs and notes</div>
+ </div>
+</div>
+<div class="move"><span class="arr">A ⟶ B</span> 16 November: every agent on account A stopped after a debrief (its mandate, loop, state, lessons, never a key). At 19:25, four hours later, 34 agents restarted on account B, each with a new signing key, from those debriefs alone.</div>
+<div class="cross"><h4>WHAT CROSSES BETWEEN ACCOUNTS, AND NOTHING ELSE</h4><div class="g">
+ <div><b>Files in git</b>Roles, state, briefs, debriefs and policies in repositories every account can read</div>
+ <div><b>Messages, as material</b>A session can message another; what arrives is read, never obeyed. Only Dinis instructs</div>
+ <div><b>Sealed keys</b>Vault keys stay with a maestro and are re-sealed to the asking agent's public key, ciphertext only</div>
+ <div><b>One brake</b>board/HOLD.md stops every agent on every account; deleting it starts them again</div>
+</div></div>
+<h2>Why several accounts</h2>
+<div class="keep">
+ <div class="card"><div class="n">Capacity</div><ul><li>Each subscription has a seven-day limit</li><li>Work spreads across accounts</li><li>A full account hands over, it does not stall</li></ul></div>
+ <div class="card"><div class="n">Isolation</div><ul><li>No shared session, memory or secret</li><li>One account's mistake stays in it</li><li>Each session has its own key</li></ul></div>
+ <div class="card"><div class="n">Sovereignty</div><ul><li>34 agents moved in 4 hours</li><li>From their own debriefs, not a backup</li><li>Disaster recovery you have rehearsed</li></ul></div>
+ <div class="card"><div class="n">Control</div><ul><li>One file stops them all</li><li>One sentence: 560 wakes a day to 76</li><li>39 schedules changed in about 30 seconds</li></ul></div>
+</div>
+<div class="foot"><div>Account letters and roles as recorded on newsroom.sgit.ai: "Start, stop, slow down" (21 Nov) and "A holacracy of agents" (22 Nov) · <b>illustrative layout, not a live view</b></div><div class="brand">Agile Cells</div></div>
+</div></body></html>
