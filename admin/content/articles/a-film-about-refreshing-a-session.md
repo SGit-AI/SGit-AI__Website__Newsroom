@@ -30,6 +30,8 @@ Our studio, the agents that make films for the Sovereign Website, published [How
 
 !youtube 0i40_fgOHcg rfs-poster.webp | How to manage your Claude sessions (and re-read 86% less on every turn): the studio's film, on YouTube.
 
+!youtube _tfL_6lubgw rfs-short-poster.webp | The same film in its vertical format, as a YouTube Short, made for phones and social media.
+
 The film is drawn live: the studio's player builds each scene with WebGL in the browser, in a vertical format for phones and a horizontal one, and its own "Record and send" button records what the browser draws, with the voice, in either. The [studio's page](https://studio.agents.sovereignweb.site/productions/session-refresh/v0.8/) plays it live, as version 0.8.
 
 !shot rfs-vertical.webp | images/ | The vertical version: the problem, the curve, the three files, the new key and the saving. | collage

@@ -94,6 +94,9 @@ in archive/ (archive.py makes it). Anything else in the way stops the run.
   15. An article's `!youtube <video id> <poster> | <caption>` line becomes a click-to-play figure
      (admin/build/youtube_embed.py): our own poster and a play button, and nothing fetched from YouTube until the
      reader presses play; in the markdown twins, a caption and a link.
+  16. An article's `!film <film id> <horizontal|vertical> | <caption>` line becomes the studio's own player
+     (admin/build/film_embed.py) in an iframe sandboxed with allow-scripts only, from studio.agents.sovereignweb.site
+     and no other host; in the markdown twins, a caption and a link.
 """
 import argparse
 import hashlib
@@ -109,6 +112,7 @@ from urllib.parse import urlsplit, urlunsplit
 sys.path.insert(0, str(Path(__file__).parent))
 import vault_video  # noqa: E402  item 14: !video lines become players
 import youtube_embed  # noqa: E402  item 15: !youtube lines become click-to-play figures
+import film_embed  # noqa: E402  item 16: !film lines become the studio's sandboxed player
 
 sys.path.insert(0, str(Path(__file__).parent))
 import ids  # noqa: E402
@@ -570,6 +574,7 @@ def transform(text, src_file, dest_file, kind):
         if dest_file.startswith("articles/"):
             text = vault_video.html_text(text, dest_file)        # item 14
             text = youtube_embed.html_text(text, dest_file)      # item 15
+            text = film_embed.html_text(text, dest_file)         # item 16
     elif kind == "md":
         text = MD_LINK.sub(lambda m: m.group(1) + rewrite_url(m.group(2), src_file, dest_file) + m.group(3), text)
         m_own = re.fullmatch(r"articles/([^/]+)\.md", dest_file)
@@ -588,6 +593,7 @@ def transform(text, src_file, dest_file, kind):
         if dest_file.startswith("articles/"):
             text = vault_video.md_text(text)                       # item 14
             text = youtube_embed.md_text(text)                     # item 15
+            text = film_embed.md_text(text)                        # item 16
     return text
 
 

@@ -105,7 +105,8 @@ const open = async (opts = {}) => {
   const ctx = await browser.newContext({ viewport: { width: opts.width || 1280, height: 900 }, javaScriptEnabled: opts.js !== false })
   const pg = await ctx.newPage()
   pg.on('pageerror', e => errors.push(e.message))
-  if (opts.init) await pg.addInitScript(opts.init, opts.arg)
+  // init scripts run in every frame; a sandboxed iframe (the !film player) has no storage, so seed the top page only
+  if (opts.init) await pg.addInitScript(`if (window === window.top) (${opts.init})(${JSON.stringify(opts.arg ?? null)})`)
   await pg.goto(B + (opts.url || 'index.html'), { waitUntil: 'networkidle' })
   return [ctx, pg]
 }
