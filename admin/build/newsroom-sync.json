@@ -18,6 +18,7 @@
    "admin/content/articles/a-career-website-not-a-cv.md": "c2f9fb2231361d167654c5f7c2e0fa4effe18ebd2f29ed785d3807fdf365dcf3",
    "admin/content/articles/a-composers-agent.md": "1ab97d51e1c691d1b837dd2b5c7cd90e8836e38c95f8af91ecd5aba219a7478c",
    "admin/content/articles/a-crm-for-us-and-our-agents.md": "44c37ffdeed5db43f125021f6076a999ca805176104bc95842cb4d89787e7853",
+   "admin/content/articles/a-crm-to-run-agile-cells.md": "02972a2c4f0630fcb479b8665b7021f2f8a2fbe9516a1d9c361a720312efcfc0",
    "admin/content/articles/a-custom-firefox-of-my-own.md": "e824d254bb90a816f7f51a0d10364c168bbda201c15dbc15dc9b27453e79a374",
    "admin/content/articles/a-desk-anyone-can-open.md": "c039cacca98481b8c407481a670b60c45ab653be2f53c70ee3a54448df97096d",
    "admin/content/articles/a-directory-of-people-and-keys.md": "42feae1af77c1212b3e5ad2616fac0bc95830053d691dbbf7536a3a26a8ae786",
@@ -166,6 +167,7 @@
    "admin/content/articles/graphs/a-career-website-not-a-cv.json": "e7da13be3401b177cfda5734e0739ca1e157cb41161c63c303e45b5abd8d6e2d",
    "admin/content/articles/graphs/a-composers-agent.json": "ce456731845ef4125cef9580d8ad12370f4699d86646ab9a4a633ae828a112e0",
    "admin/content/articles/graphs/a-crm-for-us-and-our-agents.json": "8e4a02f7c13af69a2b91caa076afe552d3cc54b6680f985a69da9736d72c2a78",
+   "admin/content/articles/graphs/a-crm-to-run-agile-cells.json": "40542c643cc14f7f3d46a28d3a883982732fe343b14070f0d4a8db5fa59df490",
    "admin/content/articles/graphs/a-custom-firefox-of-my-own.json": "da451e398c88dbc5819d8ef79c0518c8aa49a42814e9ef9092580ef69f9e3621",
    "admin/content/articles/graphs/a-desk-anyone-can-open.json": "b8a1ac71a1c049b08ec34efa69e1cad4c211328c6770ce7ba39971743421a2c4",
    "admin/content/articles/graphs/a-directory-of-people-and-keys.json": "b1cbda92c1af10644c21a21ce9941b6117c3987a9323561cb4248e61c4f4332e",
@@ -586,6 +588,7 @@
    "admin/content/articles/graphs/who-will-fix-your-mess.json": "de271faf71a38b79db401e1d95668b2a6921e053f0222374a4861ce1ffa2aea1",
    "admin/content/articles/graphs/whose-event-is-it.json": "4ab4c11bece488ef304b302b355521b9080829ae46d0d91e0de23ada95ab864a",
    "admin/content/articles/graphs/why-agent-loops-are-hard.json": "9136f2466a2f0d222efb3edb82cbd19e254ec176e80c0276788aa3c9e314d82f",
+   "admin/content/articles/graphs/workflows-locked-in-code.json": "af9815745e1b6d18c562788faa450205658899b2e898d29542c13cf0d5dc712e",
    "admin/content/articles/graphs/working-with-wizpress.json": "7f273a30de0f2988d8514619fc9684ac2e9550eae10a069817d24719b32cc2bd",
    "admin/content/articles/graphs/would-you-pay-to-plug-this-newsroom-in.json": "a7e9a318de8c4b752c5561637ed8d7a9bf9b87243fdc3bb8ad4a2056e647fab5",
    "admin/content/articles/graphs/wso2-agent-manager-and-behaviour-policies.json": "39fb0ae19b544637970e4fe478f4ffd312ebf77018aa4a6a086b51c3d99195e4",
@@ -735,6 +738,8 @@
    "admin/content/articles/images/cbp-path.webp": "32c9305455c23eb5d389536fd7829b0435f5491d5d57a71de4b3a2bd657a3a69",
    "admin/content/articles/images/cbp-policy.webp": "be5409df8ca7d971a78994a505dd20881d01840cd57744f866622e5ef77c0470",
    "admin/content/articles/images/cc-map.webp": "b0d3e7fc5e7f7418f4a3575ed62e7fe55176afab30c8f1fcb56e604b00cf8db8",
+   "admin/content/articles/images/ccm-email-flow.webp": "d2fbcfc6b82fbd842184a0d0ad60418a305bb007425b3d63b8fdc66a2d6b5af0",
+   "admin/content/articles/images/ccm-map.webp": "c852b6233f863bb266f06bb13d1c710feac112206070b724b4d5aaf986eb4615",
    "admin/content/articles/images/cd-crosswalk.webp": "fa0ff6c267090d1492cfbebf426ee28f40a1382eef90ebed0c2fd1de942edb88",
    "admin/content/articles/images/cd-doors.webp": "d08549b40cc9d5c89e6ba090fe2e4f886d1be6072893d7b42b45fddddb4ee5d9",
    "admin/content/articles/images/cd-dots.webp": "57746eeae022979337b638dae1dc4129f8d11df9db35bb7d5d9f04b23dd9744a",
@@ -1903,6 +1908,7 @@
    "admin/content/articles/images/wk-handshake.webp": "d9d904eecf4e6da2ea782289e121facb2bc51c6303dacc78058fdbac1112caee",
    "admin/content/articles/images/wk-pipeline.webp": "9070a6b2c6b9689e4bbeb050624ecd9786a9978de3f5f6b4a992a8fabf34c843",
    "admin/content/articles/images/wk-state.webp": "c82405235e1c4e01f94d7aaf53ff0a9979baa41a16adc7d8ccb72b36c5516e12",
+   "admin/content/articles/images/wlc-fractal.webp": "200bc2c0c303f2f1673c8654a797944b279e5b5797e1b1d8940959cf7c95f4a0",
    "admin/content/articles/images/wm-certify.webp": "71cfcab3430a3213441a72cfad76a0f258404439218655224568529786d70a62",
    "admin/content/articles/images/wm-three.webp": "f3700a74ce42492b22002bf39ecff452edcf270093ba3cc54708aa68bc701c8d",
    "admin/content/articles/images/wn-offer.webp": "119233b1ab0f29de365349ffcbdca6d2e013c6115ac28a6ed9d072985899ae8c",
@@ -1985,7 +1991,7 @@
    "admin/content/articles/learning-from-wikipedia.md": "2eb481de7e94e746d4e2308fc3f75d62544595108447d039e9a88b998d01cace",
    "admin/content/articles/legal-on-demand-for-startups.md": "73b14791678f88959d563a88b2e6cfc5b21df091ba45e4e1fadfa3eea9ddadcb",
    "admin/content/articles/liability-or-asset-on-the-map.md": "075c24ad773575d4939da40746da030d5369358f906ec24459e66cef4690c2ca",
-   "admin/content/articles/llms-write-software-not-be-software.md": "cfaed651ff66bc87f4de2601bcb756c70694b98806dfec27f792786c9422e083",
+   "admin/content/articles/llms-write-software-not-be-software.md": "5dc27b963d3f567bce7da8a860a6969f740696734f424d783114613c9148d75f",
    "admin/content/articles/local-trust-certified-upwards.md": "4f3eae69582ec900f877c03b4f74751b9bddc984463c76fb9b2effcafc4c9885",
    "admin/content/articles/lovable-with-sharness.md": "cbfb160c608844a60ba13b98b6185b1f320f4dc0cb707af4d1a78746805c9ac5",
    "admin/content/articles/maintaining-the-core-platforms.md": "936207cfe795fd82a0e89e4d337247106373155f32f7f95e31d21ec19d22e6af",
@@ -2127,6 +2133,7 @@
    "admin/content/articles/summaries/a-career-website-not-a-cv.json": "9cfa70a343e2449691cb9214ad311b3cbf5a3ad4df7f65d71dd15be668624980",
    "admin/content/articles/summaries/a-composers-agent.json": "d9b122d416805955ab1e27fd7f6a4856aefd246dd4ad39cbed5ff4412a7584f5",
    "admin/content/articles/summaries/a-crm-for-us-and-our-agents.json": "bc47d103a4698026480049a2b4a9a1d386f304e210caad9ec7c5e3f373cc0ab2",
+   "admin/content/articles/summaries/a-crm-to-run-agile-cells.json": "701227d556157a58de7526fae0aa4ddc86c7e192225bcfee11a7978d3aaddcf0",
    "admin/content/articles/summaries/a-custom-firefox-of-my-own.json": "2626b08cf31feb113bbf3d421ce496811cfd8371b9e401a692848210bbb1356b",
    "admin/content/articles/summaries/a-desk-anyone-can-open.json": "cbda654ed23a6b87b50c78ea56cab6e3e32376a8bbd62fc0f883491a629621cf",
    "admin/content/articles/summaries/a-directory-of-people-and-keys.json": "318a2527e70b52e809be69af570592f0d02ea71be68dd8955c127e1d3bda5169",
@@ -2644,6 +2651,7 @@
    "admin/content/articles/summaries/why-agent-loops-are-hard.json": "bc7abad12ef8a33cfd42e3fdb166bace85fa9a75851b642cea21d46e00b9ebb9",
    "admin/content/articles/summaries/why-i-love-wardley-maps.json": "86eb7fd0da49c36e2733758e4c96a50543f658183327baacda331cf4023469d3",
    "admin/content/articles/summaries/why-my-agents-do-not-run-on-my-laptop.json": "b96cc9344eae4af5d681e4afae2fa9b4716669c78df95170fcfbcaeeac3ffd8a",
+   "admin/content/articles/summaries/workflows-locked-in-code.json": "aa8c8dd7493b7ebdd15aba800e21e525f75dcd5dbd8f3865cca6858f0f5700f8",
    "admin/content/articles/summaries/working-with-wizpress.json": "3fb609647b477c4f0c6508a38877639971140fead52a2dae718378038995415b",
    "admin/content/articles/summaries/would-you-pay-to-plug-this-newsroom-in.json": "b70e44007fe235e6ca85c454441928b4e46a1540d8b85f4a1344e00319188495",
    "admin/content/articles/summaries/wso2-agent-manager-and-behaviour-policies.json": "db8da9af6cebcbd47c57df5c6495cabb955e26e51ef98021b1732a26c83576dd",
@@ -2756,7 +2764,7 @@
    "admin/content/articles/villager-services-for-explorer-coders.md": "f8ebae62468caf8255793a1145587387a8c5018826f7823f56bce8a4d8a58a45",
    "admin/content/articles/voicedebrief-relaunch.md": "b2999253767a73804e4120e2fc271e9ff5872af9ebf713727a03a521abad14cd",
    "admin/content/articles/watch-your-website-being-built.md": "1d669517221c3bddcdcb214157fad06dac484f64c86e4062cd3368d6544e7208",
-   "admin/content/articles/we-use-ai-to-write-the-film.md": "7f78f28e2988b483ce4f4627567322729d14958c40476878a526ac038f84cc0c",
+   "admin/content/articles/we-use-ai-to-write-the-film.md": "dd7ce847fb8d79ac5cc1d31580dc156385c403effaf7746dcbf1a4e90e7dd0d2",
    "admin/content/articles/web-summit-2026-the-plan.md": "6e63587f874a61461ae2da2d8f69a324e7c327474b8b016703c25d729db6bb0d",
    "admin/content/articles/web-summit-how-we-work.md": "cc4a79e7d6a4686292f892d65024eb5ba74d61747cb312f169e4a6bbb0e3d250",
    "admin/content/articles/web-summit-humans-and-their-agents.md": "94150572126d1eb1b46b39e76d7c7b173caacb269b074c49fe61ec58dd18d206",
@@ -2792,6 +2800,7 @@
    "admin/content/articles/who-will-fix-your-mess.md": "608d1593c5d4e98e7240447b86598501ccb23be3a07ac2d5c439522a1c7b111d",
    "admin/content/articles/whose-event-is-it.md": "1ee2e9a6df631f98683eae7e1c51d91369fbac4f79bae357b99e9d2b6eab5390",
    "admin/content/articles/why-agent-loops-are-hard.md": "8ba37a15580b60c2e11da0b4f32d93486176473fde86c4c308816240c13d517f",
+   "admin/content/articles/workflows-locked-in-code.md": "c4fd3cdd9786d4ea37e60067d091a13830f3e56ea4d7b73d85f921a993a5e509",
    "admin/content/articles/working-with-wizpress.md": "0a2b179cf320c5f55418fae8c4d31ecdc343358cad30e7f33bf012aa822905a8",
    "admin/content/articles/would-you-pay-to-plug-this-newsroom-in.md": "e320e80996235fd6adc6f6c63fc6fc99c16bb1e3237a6ed8a342b90ecdd8bd78",
    "admin/content/articles/wso2-agent-manager-and-behaviour-policies.md": "c837310ebcbdaa824721bac727b79b0fa787b7546606430293d2c02eeaee87e2",
@@ -2904,10 +2913,10 @@
   }
  ],
  "counts": {
-  "files": 7588,
-  "pages": 1752,
-  "articles": 538,
-  "verbatim": 3545,
+  "files": 7607,
+  "pages": 1756,
+  "articles": 540,
+  "verbatim": 3554,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -3010,13 +3019,13 @@
   },
   "articles/a-briefing-for-the-ciso-summit.html": {
    "from": "articles/a-briefing-for-the-ciso-summit.html",
-   "sha256_source": "924db3ac5ccd533d6a919e73a22866fb50c412692d85f3d8419938d155bfe1c8",
-   "sha256": "eb129df397f850b0a9b32c2122d09c752d10d934a2e6099cb1adae1efa604075"
+   "sha256_source": "2f6c5f367d85dcf5e21abc9c780dbd05c3e30a211b9017d3a58c3b6dee3e7ef3",
+   "sha256": "58dbd5b7d2fa5e1e6c720ec87311d334552b9c6bb61ce6634842434811637d13"
   },
   "articles/a-briefing-for-the-ciso-summit.md": {
    "from": "articles/a-briefing-for-the-ciso-summit.md",
-   "sha256_source": "f22aee09da9aef5ead1591b652e9d7ca3117cf5161a8c89eef19e297a24212ab",
-   "sha256": "8c7e4f22f4e0fe71c28cd84c02dc8ed0d6d6641c426696396be7393c48cd668b"
+   "sha256_source": "65ed615f532c028474e9d106033aa53680d8525b79c00f0999c311c86fb9b8ef",
+   "sha256": "52115920c28364f475dfcc8c980e43cf6a0283959ce259449940640c6608ebbf"
   },
   "articles/a-browser-for-one.html": {
    "from": "articles/a-browser-for-one.html",
@@ -3060,13 +3069,23 @@
   },
   "articles/a-crm-for-us-and-our-agents.html": {
    "from": "articles/a-crm-for-us-and-our-agents.html",
-   "sha256_source": "eef6d979cc66364e46851a5f76ec9fb712cd3c0b75c0987a571a1dc9be01ab0d",
-   "sha256": "8192d951ef1eacb839db9bf0d7dbd6482cd095f40d5c62545922bda7c8f63a9f"
+   "sha256_source": "ab94d09901fd9482c9d96b43a231f5c5ec4e10bc7695c6aa2d10b6c9c65e3771",
+   "sha256": "a2749473cf386da87de207269aa7265b930cf11b50e614228b390b9fbd5d6cdc"
   },
   "articles/a-crm-for-us-and-our-agents.md": {
    "from": "articles/a-crm-for-us-and-our-agents.md",
-   "sha256_source": "07ecaee12ccee6b8f7d7b9d329c759663aa68475ff101f3d0e686ef96a83ee4c",
-   "sha256": "d1102b95859262b9258eee664ad19a923a8c270ea4501a0f7c91ba00802204e0"
+   "sha256_source": "b4f3ba187d0a139eddbf40c1ccd961840e2faf2a432c021319a5f1a826e8fd47",
+   "sha256": "09f92787af10823798d2ba24c648957c122b3ac6d52dd494e0976b81d4af4cb7"
+  },
+  "articles/a-crm-to-run-agile-cells.html": {
+   "from": "articles/a-crm-to-run-agile-cells.html",
+   "sha256_source": "950081b363ae4a2ce4da348dcbadc1c15e96d381ead423161bcf6be4e5942bee",
+   "sha256": "0f19aa2d798d1a8f951c10f36da67a01fa1d0b9396100ffea023e587eef22909"
+  },
+  "articles/a-crm-to-run-agile-cells.md": {
+   "from": "articles/a-crm-to-run-agile-cells.md",
+   "sha256_source": "f12a374c90db751e1843be953d1a6f3d9b1dc37fa84611b51d922a167e1d4038",
+   "sha256": "79332022348fb78897b42ea350a52d6a8b9c1be5387ed9c73de0e91d84ec0fbc"
   },
   "articles/a-custom-firefox-of-my-own.html": {
    "from": "articles/a-custom-firefox-of-my-own.html",
@@ -3920,8 +3939,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "3440f8017db5d342170879fe4aae8c6611880c03944d38bab80a85fc8c43ba4e",
-   "sha256": "3440f8017db5d342170879fe4aae8c6611880c03944d38bab80a85fc8c43ba4e"
+   "sha256_source": "896c6ec5f65a4f4aa472c0980fcc65fcbd246627582b65fa73e889f9fa119f02",
+   "sha256": "896c6ec5f65a4f4aa472c0980fcc65fcbd246627582b65fa73e889f9fa119f02"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -4012,6 +4031,11 @@
    "from": "articles/banners/a-crm-for-us-and-our-agents.jpg",
    "sha256_source": "759332b0af57a2a40c62ec66d57ba2222411193554c55c69d3f2f87da1d231fa",
    "sha256": "759332b0af57a2a40c62ec66d57ba2222411193554c55c69d3f2f87da1d231fa"
+  },
+  "articles/banners/a-crm-to-run-agile-cells.jpg": {
+   "from": "articles/banners/a-crm-to-run-agile-cells.jpg",
+   "sha256_source": "43d441d9c3426dbd488ccfc619aa38d1eae54f34471b7077eb52afdb3f547376",
+   "sha256": "43d441d9c3426dbd488ccfc619aa38d1eae54f34471b7077eb52afdb3f547376"
   },
   "articles/banners/a-custom-firefox-of-my-own.jpg": {
    "from": "articles/banners/a-custom-firefox-of-my-own.jpg",
@@ -5140,8 +5164,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "6ffca1cc272e330f6002a7b235213742040da0cb3a6d5c5242bd54a8f7580156",
-   "sha256": "6ffca1cc272e330f6002a7b235213742040da0cb3a6d5c5242bd54a8f7580156"
+   "sha256_source": "ec0b2f9fbd6573eaed856e1a5b54bbafa919d4173d950c691d042a52b2686a94",
+   "sha256": "ec0b2f9fbd6573eaed856e1a5b54bbafa919d4173d950c691d042a52b2686a94"
   },
   "articles/banners/meetscribe.jpg": {
    "from": "articles/banners/meetscribe.jpg",
@@ -5815,8 +5839,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "d14e7c7382bd63ab51763e8e520557bdd1a1a1faed693b00bac7854523ae95b5",
-   "sha256": "d14e7c7382bd63ab51763e8e520557bdd1a1a1faed693b00bac7854523ae95b5"
+   "sha256_source": "73b8e3dbd46b9476e19b1d5f151303587b36ff02608f6635dba0b8a90b5225d4",
+   "sha256": "73b8e3dbd46b9476e19b1d5f151303587b36ff02608f6635dba0b8a90b5225d4"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -6678,6 +6702,11 @@
    "sha256_source": "19e5e1821db98f9c776b9431c4df74c4182b8361a6c32bbaa950cc3119b99e90",
    "sha256": "19e5e1821db98f9c776b9431c4df74c4182b8361a6c32bbaa950cc3119b99e90"
   },
+  "articles/banners/workflows-locked-in-code.jpg": {
+   "from": "articles/banners/workflows-locked-in-code.jpg",
+   "sha256_source": "9b1f0126cd71b74f2095c9b2286e1252bdf0e1479131cdb0ccba7b06b92cee61",
+   "sha256": "9b1f0126cd71b74f2095c9b2286e1252bdf0e1479131cdb0ccba7b06b92cee61"
+  },
   "articles/banners/working-with-wizpress.jpg": {
    "from": "articles/banners/working-with-wizpress.jpg",
    "sha256_source": "ce863cbed62a6cc272fe3df7e9740f8cc3c9bf2d6eca76647cb013cd8461ba63",
@@ -6892,6 +6921,11 @@
    "from": "articles/cards/a-crm-for-us-and-our-agents.webp",
    "sha256_source": "fa524a0712fd0bf5dc2bd691a9fe140cae3386bd0ba9bfe87682707d4bad51a9",
    "sha256": "fa524a0712fd0bf5dc2bd691a9fe140cae3386bd0ba9bfe87682707d4bad51a9"
+  },
+  "articles/cards/a-crm-to-run-agile-cells.webp": {
+   "from": "articles/cards/a-crm-to-run-agile-cells.webp",
+   "sha256_source": "10371ad47291734172a229690a909032ac02f12180e45d3c4d74b64910db1a0f",
+   "sha256": "10371ad47291734172a229690a909032ac02f12180e45d3c4d74b64910db1a0f"
   },
   "articles/cards/a-custom-firefox-of-my-own.webp": {
    "from": "articles/cards/a-custom-firefox-of-my-own.webp",
@@ -9488,6 +9522,11 @@
    "sha256_source": "f2be3791a07c10f67041f0342ab4e389185220a2abdac62b5f99583a59069b88",
    "sha256": "f2be3791a07c10f67041f0342ab4e389185220a2abdac62b5f99583a59069b88"
   },
+  "articles/cards/workflows-locked-in-code.webp": {
+   "from": "articles/cards/workflows-locked-in-code.webp",
+   "sha256_source": "045cb1d0f4f06b1c0ba054dc54dbe029e525b3ac3198ab5bea83f1e99b84ec43",
+   "sha256": "045cb1d0f4f06b1c0ba054dc54dbe029e525b3ac3198ab5bea83f1e99b84ec43"
+  },
   "articles/cards/working-with-wizpress.webp": {
    "from": "articles/cards/working-with-wizpress.webp",
    "sha256_source": "20192b5a6597971adaa93dc1e136cca2f4a4075c70406284626964d7a456ee16",
@@ -9660,13 +9699,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "097bd49afc8bbfb0bc79d4744814c9acf9e34958fee98626c0f2de780247f8a8",
-   "sha256": "e1ab6274342b7f7559081a91532ad857017bc29c705fe038539595ba7328e790"
+   "sha256_source": "edee87c0222acb332198e0ecbb1c741bf549af6cd9caa80adaeaf2f4902c9fbc",
+   "sha256": "790a33ba2668c0e010e0a74fb21acb89a71864e3e40ef90897349b6797a49370"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "70888dd22726718e5a1000d60dd684a4e85e2b16b5731bcf0d96aecd81ac15d2",
-   "sha256": "1a249802f8f39f7bd86dfa5ae90d691d2dfdbc0c6e14e33799f92fb6e85e7b7e"
+   "sha256_source": "de8643a85b272f4ee79750279afdaae94a710f4b7079506c9cffdfac47996b69",
+   "sha256": "17ca0b4d867a9c74e780f46aefcbb661481a99f5f0310f57bd1729c14f043a41"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -9900,13 +9939,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "0437d56ae7eddff1532aa60883d859b970138fdbb4f18d61ec582f4ad992ac91",
-   "sha256": "074f91bb8fc2a95dccef4aac07a633d6fcd59c1491eed41e242d68c3d0f45ed8"
+   "sha256_source": "6c562006923221ab6805e3b532ccaf013d0bf17117d618e171b3b335a31ae99f",
+   "sha256": "bc366295a310f9c298d2ff8e8a72ed4ace35ae6ba96e75a0a12c4e0ef06fee71"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "055c423bc9d230715f6d2c0fce1a1f2eb4a764438847bdfef9151aadc58e59ea",
-   "sha256": "2f9466e23db19e8a0eac4e7d5fba32c91c8f36143f7bb60ec68e5470947ee2e9"
+   "sha256_source": "5d6ae3a2065253609832036effb27d5a5ac8bb1a46d030c3d39abcda34860cdb",
+   "sha256": "7cc76b90af109fb214de81a47a638cac5176c72853a15969a6b700734c94bbba"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -10100,8 +10139,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "1859141d8626e5121b579019c666249d11170940413c78189bd0a661d138e61f",
-   "sha256": "5aa6915e03422cb95e282f3c04a19362c5d10585867f9af3c7d4c3116e97a294"
+   "sha256_source": "0a080129c1b02f5e6f29d9627b9574c93bf81f2e4ecda6acbd7e659ccf91d037",
+   "sha256": "045a3110035e0d53a60435fdc2ae2f2251902505f066318dc2762611226d3c38"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -10365,18 +10404,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "ea0a9d5569aa6ec0fa7c2dbb9b4a98dc1ce9a4250256a530e1513713ad273bd8",
-   "sha256": "2b5ce020840e815240db51f7a37e78faf6a9d1f0f6e4f2778a4bebd915cfb0bf"
+   "sha256_source": "5cc6f6b23ae9b1aea9af38e73ec1ba1799f815068031367dcff0f282930dbe78",
+   "sha256": "f1225dddd96ab8815061fb660065061275d9191201b1827889ec21dc1145f541"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "9388c09a019897f2d8c18c44740840cacac852c5fc8c242f73f3a70b162629aa",
-   "sha256": "c06710067daa455ef441c93e6eae4a6981ed0cc6abdfd1ebbe3a46a727650fe9"
+   "sha256_source": "9c43b1e482e6b35607fa69ede25fbc717d135372bd37be7523655720597e3944",
+   "sha256": "3b97f4b28cb8af94916da30460ec52a2d6ca68decca57b3bd41f037a8cd30875"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "5f1649e61d009e667b2fd4ae124c2370740a3ed063e27ec84f3b30d9f955db1b",
-   "sha256": "a3c202db9a66c359e5fcc72055be72c22c49c820e9187fb16e0f4f046ba3bdcb"
+   "sha256_source": "a4258cda29af2d1489b7100b0429b47fcec3cd400c4f84f056ceb2642cab6cf7",
+   "sha256": "326b92f9e872118ddb9950cadc4e4cc86e0fa57c763768d743de9bfa450f2dc4"
   },
   "articles/graphs/a-book-for-one-reader.json": {
    "from": "articles/graphs/a-book-for-one-reader.json",
@@ -10422,6 +10461,11 @@
    "from": "articles/graphs/a-crm-for-us-and-our-agents.json",
    "sha256_source": "6a446b500b0fb3c02ed5a0289aeb5eaac66d19c32f78aa7794914d516c0b814c",
    "sha256": "e4f561231b99ea75c14b7b986aba3a806bfda5644bde4502a8f1595429a755a6"
+  },
+  "articles/graphs/a-crm-to-run-agile-cells.json": {
+   "from": "articles/graphs/a-crm-to-run-agile-cells.json",
+   "sha256_source": "89bf1bc50c22ecb52eaf2821190d174a2c1495653cfe2ad1f8c44944f397d88e",
+   "sha256": "bd82462f2f173e4b41bb78b968863023862efb044597d8c1eba36481f1fc363f"
   },
   "articles/graphs/a-custom-firefox-of-my-own.json": {
    "from": "articles/graphs/a-custom-firefox-of-my-own.json",
@@ -13008,6 +13052,11 @@
    "sha256_source": "3baba92974a8c72a6419a2265fe115dcc51fc50b853f34a6002b82771f95fb5d",
    "sha256": "ad316ca0410a86e66998407afeb92c9cf42b98143349ae2af73b9822a756cc53"
   },
+  "articles/graphs/workflows-locked-in-code.json": {
+   "from": "articles/graphs/workflows-locked-in-code.json",
+   "sha256_source": "33e0da273ceacec3c704327b797727e0125d232d14da854cb954befd40133497",
+   "sha256": "ce12a30e45ff242d6d8e5dd8b5638b01ce7a48a42a19dea1fe9bd9dd66a673d3"
+  },
   "articles/graphs/working-with-wizpress.json": {
    "from": "articles/graphs/working-with-wizpress.json",
    "sha256_source": "cfba8c7e028b409c934baf2e56f01463b4996bccae0ec225001993577115c533",
@@ -13160,13 +13209,13 @@
   },
   "articles/how-a-vault-works.html": {
    "from": "articles/how-a-vault-works.html",
-   "sha256_source": "2757ade2e432d70811a9d7b4a5bf98ba8cd483c56a035ca1089f8bbc73c6ebf8",
-   "sha256": "3f0d99e049a63abaff7ffaff0fb91580ddea46f239500a190b89db6d2f6d09f3"
+   "sha256_source": "4f2aa5ffe5f8f695fcdc8b9bd6fb49d085a146ade7a3cc7dc3c3f614713af89c",
+   "sha256": "db52c7fe9cb362b5f461b67e8b6018996b83d3a2402d3c1e0980f3d41a6feac9"
   },
   "articles/how-a-vault-works.md": {
    "from": "articles/how-a-vault-works.md",
-   "sha256_source": "87d836571c7c4499ac975d9747d277b8b9d61256a21d28f49a6fced73badf06d",
-   "sha256": "eeee856561683ee8c96f4108fc989b3a940390d51cdc35ca8ecb8c6e0fdb35b7"
+   "sha256_source": "9a160910ad89f8c392c2330963bc166ee0361706b1a2e4a71e9c8643c8d8a1a5",
+   "sha256": "0887a9d5f08ce1c8f46f856f74ab786f408802bae7594552c7bbf3173da997de"
   },
   "articles/how-an-agent-team-briefs-its-people.html": {
    "from": "articles/how-an-agent-team-briefs-its-people.html",
@@ -14177,6 +14226,16 @@
    "from": "articles/images/cc-map.webp",
    "sha256_source": "b0d3e7fc5e7f7418f4a3575ed62e7fe55176afab30c8f1fcb56e604b00cf8db8",
    "sha256": "b0d3e7fc5e7f7418f4a3575ed62e7fe55176afab30c8f1fcb56e604b00cf8db8"
+  },
+  "articles/images/ccm-email-flow.webp": {
+   "from": "articles/images/ccm-email-flow.webp",
+   "sha256_source": "d2fbcfc6b82fbd842184a0d0ad60418a305bb007425b3d63b8fdc66a2d6b5af0",
+   "sha256": "d2fbcfc6b82fbd842184a0d0ad60418a305bb007425b3d63b8fdc66a2d6b5af0"
+  },
+  "articles/images/ccm-map.webp": {
+   "from": "articles/images/ccm-map.webp",
+   "sha256_source": "c852b6233f863bb266f06bb13d1c710feac112206070b724b4d5aaf986eb4615",
+   "sha256": "c852b6233f863bb266f06bb13d1c710feac112206070b724b4d5aaf986eb4615"
   },
   "articles/images/cd-crosswalk.webp": {
    "from": "articles/images/cd-crosswalk.webp",
@@ -21713,6 +21772,11 @@
    "sha256_source": "c82405235e1c4e01f94d7aaf53ff0a9979baa41a16adc7d8ccb72b36c5516e12",
    "sha256": "c82405235e1c4e01f94d7aaf53ff0a9979baa41a16adc7d8ccb72b36c5516e12"
   },
+  "articles/images/wlc-fractal.webp": {
+   "from": "articles/images/wlc-fractal.webp",
+   "sha256_source": "200bc2c0c303f2f1673c8654a797944b279e5b5797e1b1d8940959cf7c95f4a0",
+   "sha256": "200bc2c0c303f2f1673c8654a797944b279e5b5797e1b1d8940959cf7c95f4a0"
+  },
   "articles/images/wm-best-of.webp": {
    "from": "articles/images/wm-best-of.webp",
    "sha256_source": "d37468be26d0c64717e169a4a61b7bf8774cd2e10cd81a27969ece7f75831a1f",
@@ -22015,13 +22079,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "209d9f7db2118e21612efb6ebf365fbe317ba82bfc4de8c98f1edf3850a78130",
-   "sha256": "fe8ef0f6392a5117e425dbc5b9690a56e8905bfefdbd93e4d9da58cb3b8bc35c"
+   "sha256_source": "a51c2b4575325f9e8d6b0b14321f3d0cbdcc372fb9b24a66afc53e55045a5a33",
+   "sha256": "7d63aab60c22b5ecc7b3d3c1eeb6905ff1d06efe33c1ed22700155eabf8710a4"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "cddcbdb41727a085fddabd8bd0f56cdd8badae185f98c031223d83b621fb694a",
-   "sha256": "c765400c23e3f9eff4b3bf5a25f6d1e434687e1085c8a81e2489fc98878ef2a2"
+   "sha256_source": "611ba22e52ab7ca89dab6cac2a43d1f53356c7c7816708e91cf99d598c533ac8",
+   "sha256": "ea2c171440282f96b40eb3f7a961ab7cb6dad6e1636fd9b5adf697d9b1dd6305"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -22065,13 +22129,13 @@
   },
   "articles/inside-the-northstar-twin.html": {
    "from": "articles/inside-the-northstar-twin.html",
-   "sha256_source": "b07311bd801bf0adc698131bbacae40e0a881b21c1eb03c6742d7f9cd7e54b65",
-   "sha256": "af9370d420d20edbc219221057a76745210af6bacbcc6a2c49f61b0d62b39433"
+   "sha256_source": "fb194fb7f435e666c48c6caefa8092c2b2a499062a8769de5365ca6a409b9c0b",
+   "sha256": "c52f02171a78d022130ad2798832aa8839d92b890cfd9f2ba4e9dcefb069ed67"
   },
   "articles/inside-the-northstar-twin.md": {
    "from": "articles/inside-the-northstar-twin.md",
-   "sha256_source": "6b0038f6879a0d7f9af5d9340ccb35d484970dd943f69e0750460901a362574f",
-   "sha256": "8f2277d4bedf4f47c9f059ef239a68f5a90a2330e10d0a2293702e4a00d65740"
+   "sha256_source": "5d6ac029bb0ace7c19564c12af43f0fa142fef2b3751c0d480993490192a23fd",
+   "sha256": "0ea1dd5268e7ccf05f77e22fec9451737bb13ce6701eb4e60a507bcf8819738f"
   },
   "articles/inside-the-pellbridge-agents.html": {
    "from": "articles/inside-the-pellbridge-agents.html",
@@ -22315,13 +22379,13 @@
   },
   "articles/llms-write-software-not-be-software.html": {
    "from": "articles/llms-write-software-not-be-software.html",
-   "sha256_source": "95fca80ef3c240d3510498cd9ba803a0d4f194d8746093ee3c360c5688f14667",
-   "sha256": "235b822d19395b5a76dd64d52abb46c40823dfb6b4c896a92c80ed8dd55197e3"
+   "sha256_source": "514fcb18cc52bb249b51dbd6b8a2ad17d0164df8ca1088a6cf2fc02beaae48fa",
+   "sha256": "ab6cb202a473ab1908778a4820ed522f83672d0189e05e48632dc5e9a025ba99"
   },
   "articles/llms-write-software-not-be-software.md": {
    "from": "articles/llms-write-software-not-be-software.md",
-   "sha256_source": "cd85d18d847883e97fea37b5d4ff46451749d5c6bbc7c2a93cc6e667707b33a1",
-   "sha256": "83b43ac64cc3f32a49eeb937f87426ac9052caa2b64489ad12cb895feff3aa81"
+   "sha256_source": "0f111a5b7e2f932880ef40ec2ae60673e776478294d80f13745dfa9ad8d3e78e",
+   "sha256": "bfafbd9e453ee231d362e8e5f0c65f9eb9a91502b2029ff5b900b2b7944b0bd4"
   },
   "articles/local-trust-certified-upwards.html": {
    "from": "articles/local-trust-certified-upwards.html",
@@ -22385,13 +22449,13 @@
   },
   "articles/messaging-fs.html": {
    "from": "articles/messaging-fs.html",
-   "sha256_source": "e95622d3f1082a3ba8eb3df07342ca8475a7ed52f15d824646b502f5eed66cb5",
-   "sha256": "d467fd7a6e52868a563dde1e6ba818251f1f94abcc1c3d238f2fddb18d1cb01c"
+   "sha256_source": "97ebeac04f1b198b79cc9d8ccf0afc48ab651335f5d3c93dca45cd4464b9a750",
+   "sha256": "0e2ab58d893a9b588ecad16c041b8de0b8ea5b30237b52805856a949bca80489"
   },
   "articles/messaging-fs.md": {
    "from": "articles/messaging-fs.md",
-   "sha256_source": "78b169154e1a748e4254b3278aaf5418e9c7b87f643889d833eba588aa8195a9",
-   "sha256": "f444431e4f678c4b41362b5dea935d49ff47de31d7da30c9a23d678077116b86"
+   "sha256_source": "a94c85b8fa5c477330a125199cf33511fae929a4119f14d541b91fa1a46d66c2",
+   "sha256": "7a1985a5949748318c1b7f6c6172138296444e5bdc9961a6b1e46693ea6e6bfd"
   },
   "articles/meta-terms-and-the-news.html": {
    "from": "articles/meta-terms-and-the-news.html",
@@ -22535,13 +22599,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "fab5f0348d9b787d357afdf44ed9baf492f20125a0e80e3a88ef3c46cb81babf",
-   "sha256": "3e4a862506177760dfed36f9a88e75f0bc217717727499fc4f05253195fb434e"
+   "sha256_source": "227832fc33d8504ec985fe2528afc176c4a280821128b8edf4f398d48d289b97",
+   "sha256": "4f2a85e020144d29c6754854ea07d2de9df3d7f0b81cf3454df1258f83d87757"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "096f8c274775c2e4482aed26c9d39e84b7aecb031b24896a8bba614941177e98",
-   "sha256": "f491a12effe93bac4ed0fa9d62d3d3ef6e4028926a78a71db025100c70a84d54"
+   "sha256_source": "61a66bbf4614285f814101a245bd17994eef603864b655a18ceadf3dd5498794",
+   "sha256": "4e1d8d2cc782f744f3ae72ea712faca68ce681136a15d49bc5f43bf448d25fc3"
   },
   "articles/newsrooms-on-open-data.html": {
    "from": "articles/newsrooms-on-open-data.html",
@@ -24105,13 +24169,13 @@
   },
   "articles/the-email-agentic-cell.html": {
    "from": "articles/the-email-agentic-cell.html",
-   "sha256_source": "38f2bd906e0cc69092b327a8ed604e82a77b09081c515ce089541ced9d792b4c",
-   "sha256": "adf9a2270bd17575cd4bbb5a536742d879bbe07cd6016eb0d26ccc06c58722df"
+   "sha256_source": "61b907c8690aaacac7b56886d18e54b126e37a2b7fc1a55673c5c7c223461131",
+   "sha256": "8e0aabd57a5afc194c790bc3079f057dd2188de27574b90637f8df3101677666"
   },
   "articles/the-email-agentic-cell.md": {
    "from": "articles/the-email-agentic-cell.md",
-   "sha256_source": "a3b9bbf953914141ed824ba58152e04d673ed9701cb6908fd8e79a0b8c167650",
-   "sha256": "8d93f3dce03f2d604fdaea994b5545f820640b6c39b0c527c4063ca41360f7c5"
+   "sha256_source": "d2be838c67cd197cde171ca0b29a31d98ea59605c59b2fa182b85e82076a3eec",
+   "sha256": "f618f408497030191e4899dffa2812d6727998b65dec7cd2039b8038595aff63"
   },
   "articles/the-evidence-behind-four-days.html": {
    "from": "articles/the-evidence-behind-four-days.html",
@@ -24875,13 +24939,13 @@
   },
   "articles/three-policies-for-an-agent.html": {
    "from": "articles/three-policies-for-an-agent.html",
-   "sha256_source": "f9e30d61398ca6ffcc01f2535aaa404c3aa957eccda56c3c1ed1147029df8914",
-   "sha256": "945753dbcaa4e4ddb0426fa1f84568585eaaf408683d6889560cd3d1593500a2"
+   "sha256_source": "68f693de97ee3d2950b4b8603647b2595239aad285789d8832d1c1d9e9ac2f2e",
+   "sha256": "aac2865ac50bc3f6cf9fe14e4782b743149330be5c1e5793a1446679ffa247db"
   },
   "articles/three-policies-for-an-agent.md": {
    "from": "articles/three-policies-for-an-agent.md",
-   "sha256_source": "84baea015b097fca3071e98edc63beb789697f617a7507678aad877e3b0d679c",
-   "sha256": "3e63bc7b267db6bc6ad5facba387a23ff3732f45179634ab70decd2804d1055c"
+   "sha256_source": "cd7200ea94b9e47a8f2f7cf2edc5f7d160ad49d39824946de893bc575887ac84",
+   "sha256": "ce3f98804a7e301494fe84e4774956a6c99db328a3703fbcd364f96cb2c85e8c"
   },
   "articles/token-bill-nobody-is-sending.html": {
    "from": "articles/token-bill-nobody-is-sending.html",
@@ -25143,6 +25207,16 @@
    "sha256_source": "c6ecd6a3ae514bc88281a7c8fc69e7515d4718352779134486101beb0c33251d",
    "sha256": "4a589e0e8f8b8d97e4f9b59df53e26a503a8f61a54b508b9bbab1f2e34b961b8"
   },
+  "articles/versions/a-crm-to-run-agile-cells.html": {
+   "from": "articles/versions/a-crm-to-run-agile-cells.html",
+   "sha256_source": "86b81dcfd81e6597742bb3e3dcc22ee9c8f7b5526bfeae1d2c54a0a9265454b7",
+   "sha256": "cfb05b11b4f478081693cd620046391b8437df4a3765f9d3215f7261574de90b"
+  },
+  "articles/versions/a-crm-to-run-agile-cells.md": {
+   "from": "articles/versions/a-crm-to-run-agile-cells.md",
+   "sha256_source": "2b1e9c297e56da7df0e9b395399519c92eaf4a87397c186f6f8e8e2bad733d92",
+   "sha256": "3a4bd1b685c5b0be034393f3900d0e7113af8e9375b54d8581048dcf36daae03"
+  },
   "articles/versions/a-custom-firefox-of-my-own.html": {
    "from": "articles/versions/a-custom-firefox-of-my-own.html",
    "sha256_source": "d8684847adfd41d7cc739e1fdc5b76f2bb348e3b7ac0e7e2288ef4bde27a3834",
@@ -25255,23 +25329,23 @@
   },
   "articles/versions/a-film-about-refreshing-a-session.html": {
    "from": "articles/versions/a-film-about-refreshing-a-session.html",
-   "sha256_source": "f982b8dd9754341e46ab2d0c8f9e852429277e73a34efd0f381db9437fdcca31",
-   "sha256": "782409c2222c4b741e5c0c13f46cc6d7f7d74c654dc57619e493e3d86b83ff27"
+   "sha256_source": "bc205e421c10be5a4071b9dabcfd5ee44fb045e07e911e477c4a0f5ef03c1fe6",
+   "sha256": "3114c74b3eb2b65db961e5260306a5d763edf4e5600a6dcae5bd44704a4a70e3"
   },
   "articles/versions/a-film-about-refreshing-a-session.md": {
    "from": "articles/versions/a-film-about-refreshing-a-session.md",
-   "sha256_source": "c2847f60db5e8d975c917e4d36ab10c8464d1850f686f8d5afa666452ad246c1",
-   "sha256": "e20d7d4a903092dcc1f377c9099bf7a9675370ea8d1a8ebb01f67b244f54c918"
+   "sha256_source": "5d6237096576b51290a2b2e8b1a544a2125266bc648a66e5714d8d0ceb96cb43",
+   "sha256": "13891e571adeac6d38b933d4601a730c0ec1aa03a3cf71b4da3adc830914f711"
   },
   "articles/versions/a-film-about-refreshing-a-session/v1.1.0.html": {
    "from": "articles/versions/a-film-about-refreshing-a-session/v1.1.0.html",
-   "sha256_source": "c336a18653df6365e3c60008a316e6cf7a1990998ec3f0e31afb46687d7cb1c0",
-   "sha256": "1d4efc5a0af965032fc26290fbac87fdcd8a586d34d6df1c7085df520a522c63"
+   "sha256_source": "47b9b706951034fb8a1e54486f88d4f5b370dd2603094393bc43b2e35411c3c7",
+   "sha256": "0b1718afde4ea849a41313414ab10aa041408de208a9aa855a952525aaf6e4ff"
   },
   "articles/versions/a-film-about-refreshing-a-session/v1.1.0.md": {
    "from": "articles/versions/a-film-about-refreshing-a-session/v1.1.0.md",
-   "sha256_source": "e7c1ec36647b0cfed6c91b1f40eea955eeca46e7a19f50f32fcc3c1dbd622e62",
-   "sha256": "88c3653fe18e2a3cc26b574a02c2d11d7097dd27848929484749dbbc2f869c9b"
+   "sha256_source": "642d3e9cb79fdb1e398d5bdd718e9276143b098fee8ca8e11e5a8f9b504eb4a1",
+   "sha256": "f3f84c468b7e9e9b7d9844e49a80ec176801b101785b619dbfaf56078b11c422"
   },
   "articles/versions/a-film-studio-on-a-laptop.html": {
    "from": "articles/versions/a-film-studio-on-a-laptop.html",
@@ -29705,13 +29779,13 @@
   },
   "articles/versions/llms-write-software-not-be-software.html": {
    "from": "articles/versions/llms-write-software-not-be-software.html",
-   "sha256_source": "918e24cf04f5a8e713d902437beb802f1a9539c02e74f96c8f2a0fb063325c29",
-   "sha256": "0aa47773ebaf79abfbe322836294ac01691f51bbb9195263a13ecf9830b4f277"
+   "sha256_source": "319fecfeb38c645f93a31f1073bad082eee250f37b6e2b84e99602c2b1e00781",
+   "sha256": "145668c8c3ef66d3fd8883cf70d4b109d9ce2e739f4368b24f12d311566da660"
   },
   "articles/versions/llms-write-software-not-be-software.md": {
    "from": "articles/versions/llms-write-software-not-be-software.md",
-   "sha256_source": "adf816037cf1ca366b6e643d691d3fe4a2a2a850dbba8a5655020e0af7584e27",
-   "sha256": "2cd0e509175dd2a85931d638c210f8ed1e0f97c21f2363913bfb444e04de904c"
+   "sha256_source": "174504ff9048dad7b31b789e4b68e2bbf8f5f1728bbbbe997d600619d01b9a7f",
+   "sha256": "4a6f8efd2d6f90c03da1027dce6873b47789f092037b4ffb08fdb2457e9c4e28"
   },
   "articles/versions/local-trust-certified-upwards.html": {
    "from": "articles/versions/local-trust-certified-upwards.html",
@@ -35365,33 +35439,33 @@
   },
   "articles/versions/we-use-ai-to-write-the-film.html": {
    "from": "articles/versions/we-use-ai-to-write-the-film.html",
-   "sha256_source": "36ef856c5e91fce627a74148b5e5f78dfa58507b0520abf3647bf0df08c0c6c3",
-   "sha256": "b3d16fbe3eee1956628fd765430a6ee6ed7dbb0b910b175a4154a90c4a0bfd3b"
+   "sha256_source": "9d6cc285ec17e85dcd478888b547ad1ccbdcb71c0dcef0d1179bbf540c3199a6",
+   "sha256": "4ddf57c189021406a973511f8f51ec263b42985c4bf29c9cc0e57b1d79b72234"
   },
   "articles/versions/we-use-ai-to-write-the-film.md": {
    "from": "articles/versions/we-use-ai-to-write-the-film.md",
-   "sha256_source": "f81f8356a55a587a7b003885359521328e030ad7ba46c2913ea963ce8b22d305",
-   "sha256": "52eb3bebdf65053588750ca08c58e3dc56348d96add518b37fac61a2ee9c515e"
+   "sha256_source": "4ad582011ca9b2a5fc3cedef7d28420211188fd995429d3b3d3bef7af59ae2fd",
+   "sha256": "499ab005d5c47cb09ee17c0d3a01d4f398cf0132e43d084d71c6a6fc3b3d2274"
   },
   "articles/versions/we-use-ai-to-write-the-film/v1.0.1.html": {
    "from": "articles/versions/we-use-ai-to-write-the-film/v1.0.1.html",
-   "sha256_source": "d1b53bb056b50cfb5f93e303d0ce68861af74590777a961ca330fafd663495a8",
-   "sha256": "0ea57a15ec71f891670b9ad02ac4cf4d3625ce5b7e7ecfff418b8e6d1cb0504d"
+   "sha256_source": "38a846e79eba58b78bf5532723cb555f7d88a4660318514148562ed185962e1a",
+   "sha256": "3426c24defdce2c98d6958bfbed7e10e65f6df0e154f92f7e690717e3c36d953"
   },
   "articles/versions/we-use-ai-to-write-the-film/v1.0.1.md": {
    "from": "articles/versions/we-use-ai-to-write-the-film/v1.0.1.md",
-   "sha256_source": "ff11836484d0f078f557b603a5786c3eb051c36aad701df0dfd1efed2ee014a4",
-   "sha256": "64931ad6088c00a6bb5b86d6fd69b6bce1c6bffffed64644e347fd29eeba3565"
+   "sha256_source": "41b98de0591eefc4fb100dfcab2bd7ebdce6a15ba145f5d893daa4b5aa56224c",
+   "sha256": "9570ca904fcb4c92bae0b08fc701e6143df0b18ba84cd2f5f3595b5cb6473b4b"
   },
   "articles/versions/we-use-ai-to-write-the-film/v1.1.0.html": {
    "from": "articles/versions/we-use-ai-to-write-the-film/v1.1.0.html",
-   "sha256_source": "22c90512170da9a6659b85e013f085ba8466bdde2e826e95f9553ae99e2eb483",
-   "sha256": "9e86bb77977989f25e7cc9f8d5dfe243fb97fe8ca985ceab134878dd45a30c87"
+   "sha256_source": "73b01bffdaa3e2f897c74ec040605992385cdabf2eced967443cc05088f17c3d",
+   "sha256": "cb6c5591eefa40e4911de50e5ccc8fd8ab84cbb89284d69fb7824f2c0f29e673"
   },
   "articles/versions/we-use-ai-to-write-the-film/v1.1.0.md": {
    "from": "articles/versions/we-use-ai-to-write-the-film/v1.1.0.md",
-   "sha256_source": "c475ad56f1ea76f97a2e871852d532f4a2f7677be991a8b3b208c139269fe80a",
-   "sha256": "af43230e172462a4aa93e86b09f677856ada9bfdb1316889cad636557ef48514"
+   "sha256_source": "36b2062be7a3286d82608369029c229f7d40656e096d16a5dd6118eaddc6e0a0",
+   "sha256": "1d767fefe2cd258d4bda83f603f5db5125681fc46f66bcd4fc5d9874b5196b08"
   },
   "articles/versions/web-summit-2026-the-plan.html": {
    "from": "articles/versions/web-summit-2026-the-plan.html",
@@ -36423,6 +36497,16 @@
    "sha256_source": "e500eaa5686b7a7de42f4fcf931225a899310cef3ad97a57282d3c1c40a1f84d",
    "sha256": "7fa67a3ac8b3e18e965e96648c107e3a5c659759e3315c3fd29ac191e58dda4b"
   },
+  "articles/versions/workflows-locked-in-code.html": {
+   "from": "articles/versions/workflows-locked-in-code.html",
+   "sha256_source": "7fb9c1f698634f3a3443824a112ea180a6722211968e8ed7456593490de454ba",
+   "sha256": "6954008b0a040f10e6740b80ce7e2adba4967201329f67c4f4ccee041880a35d"
+  },
+  "articles/versions/workflows-locked-in-code.md": {
+   "from": "articles/versions/workflows-locked-in-code.md",
+   "sha256_source": "ba47165908db4057b1f6f4ed48127db3c873fd15103c010dcabd25324102fad1",
+   "sha256": "9fd1ea3de91d7e5ff869deaf8f2c3614c39d376fbacd21e26968a187298b1d6e"
+  },
   "articles/versions/working-with-wizpress.html": {
    "from": "articles/versions/working-with-wizpress.html",
    "sha256_source": "845b78f1d306a4eecade3e0007ef39ce857ffd53a8080efc9ab7f73b9ce786cb",
@@ -36990,12 +37074,12 @@
   },
   "articles/we-use-ai-to-write-the-film.html": {
    "from": "articles/we-use-ai-to-write-the-film.html",
-   "sha256_source": "9b5b21cf1b61c197ffeaeff198ca40eaa9fa18b2cd95ea1f2b8d605ac3c46b68",
+   "sha256_source": "f714643dcc81f2334f2e7ab90f329b85ca3144409ed61d9f47eeeed2d948cfff",
    "sha256": "a8454941875119392623c2b2a3ba3916f934c85f0c3d8156bd092c8125e43657"
   },
   "articles/we-use-ai-to-write-the-film.md": {
    "from": "articles/we-use-ai-to-write-the-film.md",
-   "sha256_source": "2015a80c8cc099acbb5601786ceb03cc74baf00969e63bff2910ef7b199e4785",
+   "sha256_source": "3225882c456e44fc77c915d5952083b195924f72154c8abf004dfa33af45d35e",
    "sha256": "3bfb193e57f45aaac70e72339c53514badbfd7a44ec5b0757ab826b7ddc1c8bc"
   },
   "articles/web-summit-2026-the-plan.html": {
@@ -37447,6 +37531,16 @@
    "from": "articles/why-my-agents-do-not-run-on-my-laptop.md",
    "sha256_source": "14a13817162c248b13cdfbac5d7492e4c10b91a0c289922b6b428ad9f720d627",
    "sha256": "b8dd6578b141bbc7f4dc809bf2db4a768415d73c9f7c8c66db55548fa945a294"
+  },
+  "articles/workflows-locked-in-code.html": {
+   "from": "articles/workflows-locked-in-code.html",
+   "sha256_source": "62261145902863762526617d4163e11a525005827b8073371a8a40dcf41e7b84",
+   "sha256": "0d8586636a95ea2f1a060600536aa477c41f3b3d5534089af4b60afb39fd6bae"
+  },
+  "articles/workflows-locked-in-code.md": {
+   "from": "articles/workflows-locked-in-code.md",
+   "sha256_source": "6506804f7bc56789f6704244e907f1fd5ace04e60661c85ea59e79b24a8ad1f4",
+   "sha256": "fc525f9fdb221d0b4a88619899506a9a1f9da19ba40f4c70342e0df27afeb1cb"
   },
   "articles/working-with-wizpress.html": {
    "from": "articles/working-with-wizpress.html",
@@ -38198,13 +38292,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "b542c098904d75ae0d4f202a0590a0ff4fb5924379fcc5041c97ce2a93a03cdd",
-   "sha256": "b16308e130efbbd032bf333ba58ade88f72d4515ae42cbf6896d7f182bbe458a"
+   "sha256_source": "1feeb39f5cff8c776a3003c60c0ed2c73906bb11b8ea01616a5e5a40a2d06a1b",
+   "sha256": "ea4b79a9fc8e6c9eec23e3ede3131c099973ea1e127006fc4a638142a2b6024e"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "f28e0d16fcf7c63d987d7459e13a858e79d9c98a80492bead93ff1f3c821aaf1",
-   "sha256": "01181e8c8e087c3110754c723229817c3ef8afd2ac9b005a8c8dfc3ecec8c89b"
+   "sha256_source": "081d9f84388f070553540e3ae6f9c50d9da135fa37fe7d1fea5f35153452c813",
+   "sha256": "35a032e7bc60ce18829997933c10d2cdb036dd333fc27fb21107962f9b0824a5"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -38298,8 +38392,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "e714c0ccc1017514059d909d8590a53a1c94d4bda0192ff28920d6d327746162",
-   "sha256": "8ffc4e6dad783e988decb407918a48c79c0f9882ec6996f8f4d4dc2735019289"
+   "sha256_source": "e7ea381bf3f3d76417a42537f16a77186d42f5914445d6539e5fdd104b4a07f9",
+   "sha256": "390ac7b6a91358989ad0c478a563a087efdd082980eb5e88a6a032e417b2b4a9"
   },
   "og/a-book-for-one-reader.jpg": {
    "from": "og/a-book-for-one-reader.jpg",
@@ -38345,6 +38439,11 @@
    "from": "og/a-crm-for-us-and-our-agents.jpg",
    "sha256_source": "c914df7770684631be7444017c443355c156e53bfdd9c03e9a31e903a69c54f1",
    "sha256": "c914df7770684631be7444017c443355c156e53bfdd9c03e9a31e903a69c54f1"
+  },
+  "og/a-crm-to-run-agile-cells.jpg": {
+   "from": "og/a-crm-to-run-agile-cells.jpg",
+   "sha256_source": "351d15ba847bb5171a69e805f5155400b94034d5bfc78115a643105f8e0978cc",
+   "sha256": "351d15ba847bb5171a69e805f5155400b94034d5bfc78115a643105f8e0978cc"
   },
   "og/a-custom-firefox-of-my-own.jpg": {
    "from": "og/a-custom-firefox-of-my-own.jpg",
@@ -40940,6 +41039,11 @@
    "from": "og/why-my-agents-do-not-run-on-my-laptop.jpg",
    "sha256_source": "a5294ba9824ba3ba26a5a7d1e724b8fe33499f27443702095c23b1bccccedadf",
    "sha256": "a5294ba9824ba3ba26a5a7d1e724b8fe33499f27443702095c23b1bccccedadf"
+  },
+  "og/workflows-locked-in-code.jpg": {
+   "from": "og/workflows-locked-in-code.jpg",
+   "sha256_source": "fe74d23dbb855f9d7eb6ba474f38b9ac47f4def9422f3ba59c47bbc55c74c02f",
+   "sha256": "fe74d23dbb855f9d7eb6ba474f38b9ac47f4def9422f3ba59c47bbc55c74c02f"
   },
   "og/working-with-wizpress.jpg": {
    "from": "og/working-with-wizpress.jpg",

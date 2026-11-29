@@ -2,10 +2,12 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-70 articles, newest first.
+72 articles, newest first.
 
 ## November 2026
 
+- [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](../../articles/workflows-locked-in-code.md), 2026-11-29, 7 min.
+- [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](../../articles/a-crm-to-run-agile-cells.md), 2026-11-29, 7 min.
 - [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](../../articles/we-use-ai-to-write-the-film.md), 2026-11-29, 9 min.
 - [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](../../articles/a-film-about-refreshing-a-session.md), 2026-11-28, 9 min.
 - [A holacracy of agents: the org chart nobody drew, 15 sessions on one account, one person who ratifies, and why Holacracy's rules suit software better than people](../../articles/a-holacracy-of-agents.md), 2026-11-22, 9 min.

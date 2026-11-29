@@ -152,6 +152,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#inside-the
 
 ### Continued by
 
+- [A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them](a-crm-to-run-agile-cells.md) Six pieces now on tap, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with the workflows in code.
 - [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](approved-business-mandates.md) Companies already have behaviour policies: RiskMandate's job is to turn approved business mandates into tested controls and keep them true.
 - [Allowed is not right: an answer to Ashish Rajan's Northstar, with three policies and a twin you can run](allowed-is-not-right.md) Ashish Rajan's Northstar refund: allowed to refund $200, owed $120, paid $150. His four questions mapped to three policies, and tested on a twin.
 

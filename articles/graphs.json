@@ -55,6 +55,303 @@
   ],
   "articles": [
     {
+      "slug": "workflows-locked-in-code",
+      "title": "Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow",
+      "date": "2026-11-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/workflows-locked-in-code.html",
+      "markdown": "https://newsroom.sgit.ai/articles/workflows-locked-in-code.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/workflows-locked-in-code.webp",
+      "teaser": "A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "crm",
+        "agile-cells",
+        "state-machines",
+        "workflows",
+        "issues-fs",
+        "sgit",
+        "vaults",
+        "behaviour-policies",
+        "determinism",
+        "fractal",
+        "email",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-to-run-agile-cells",
+        "messaging-fs",
+        "how-a-vault-works",
+        "a-briefing-for-the-ciso-summit",
+        "llms-write-software-not-be-software",
+        "the-email-agentic-cell"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wlc-fractal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wlc-fractal.webp",
+          "caption": "CRMs of CRMs: the same records at every level, stored as files, bounded by policies, moved by code.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "workflows-locked-in-code",
+        "teaser": "A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A CRM for every cell uses the file system as its database, sgit vaults with version control and behaviour policies; it is an issue tracker for a cell's traffic and hand-overs; it should be fractal, CRMs of CRMs; and its workflows must be state machines enforced by the component that holds the power, so a tricked or over-enthusiastic agent has no path outside the flow: assurance, not a guarantee, now cheap because agents write the code.",
+        "nodes": [
+          {
+            "id": "files",
+            "label": "The file system is the database",
+            "kind": "concept",
+            "summary": "Issues-FS, Email-FS and Messaging-FS in sgit vaults."
+          },
+          {
+            "id": "tracker",
+            "label": "A CRM is an issue tracker",
+            "kind": "claim",
+            "summary": "Contacts, issues, activities, logging, workflows."
+          },
+          {
+            "id": "fractal",
+            "label": "CRMs of CRMs",
+            "kind": "concept",
+            "summary": "A mini cell feeds a cell, a team, the organisation."
+          },
+          {
+            "id": "lanes",
+            "label": "Specific lanes and paths",
+            "kind": "claim",
+            "summary": "Agents have a wider range than people."
+          },
+          {
+            "id": "code",
+            "label": "Lock the workflow in code",
+            "kind": "method",
+            "summary": "The gateway enforces the state machine; the drafting agent holds no key."
+          },
+          {
+            "id": "assurance",
+            "label": "Assurance, not a guarantee",
+            "kind": "claim",
+            "summary": "A control outside the grant, not proof against every failure."
+          },
+          {
+            "id": "before",
+            "label": "Codifying used to be too costly",
+            "kind": "example",
+            "summary": "Generic platforms instead; now agents write the code."
+          },
+          {
+            "id": "view",
+            "label": "The view makes rules visible",
+            "kind": "claim",
+            "summary": "People see states, paths and who signs next."
+          }
+        ],
+        "edges": [
+          {
+            "from": "files",
+            "to": "tracker",
+            "rel": "produces"
+          },
+          {
+            "from": "tracker",
+            "to": "fractal",
+            "rel": "extends"
+          },
+          {
+            "from": "lanes",
+            "to": "code",
+            "rel": "leads-to"
+          },
+          {
+            "from": "code",
+            "to": "assurance",
+            "rel": "produces"
+          },
+          {
+            "from": "before",
+            "to": "code",
+            "rel": "example-of"
+          },
+          {
+            "from": "code",
+            "to": "view",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "a-crm-to-run-agile-cells",
+      "title": "A CRM to run Agile Cells: six pieces now on tap, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code on top of them",
+      "date": "2026-11-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-crm-to-run-agile-cells.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-crm-to-run-agile-cells.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-crm-to-run-agile-cells.webp",
+      "teaser": "Six pieces now on tap, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with the workflows in code.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "crm",
+        "agile-cells",
+        "project-management",
+        "wardley-maps",
+        "email",
+        "digital-twins",
+        "vaults",
+        "git",
+        "behaviour-policies",
+        "state-machines",
+        "workflows",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-for-us-and-our-agents",
+        "the-email-agentic-cell",
+        "inside-the-northstar-twin",
+        "how-a-vault-works",
+        "three-policies-for-an-agent",
+        "llms-write-software-not-be-software"
+      ],
+      "links_in": [
+        "workflows-locked-in-code"
+      ],
+      "figures": [
+        {
+          "file": "ccm-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ccm-map.webp",
+          "caption": "A Wardley map: six pieces now on tap, and the management of Agile Cells above where they meet.",
+          "kind": "diagram"
+        },
+        {
+          "file": "ccm-email-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ccm-email-flow.webp",
+          "caption": "Sending one email as a state machine: drafted, checked, approved, sent, recorded, and no path that skips a state.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "a-crm-to-run-agile-cells",
+        "teaser": "Six pieces now on tap, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with the workflows in code.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Custom CRMs are how we will manage projects, teams and Agile Cells: six pieces built separately are now on tap and intersect, so cell management can be built above them; cells scale only if communication does, agents can keep the record true, visibility is the missing piece, and the workflows themselves, such as sending an email, belong in code as state machines.",
+        "nodes": [
+          {
+            "id": "crm",
+            "label": "A project is a CRM",
+            "kind": "claim",
+            "summary": "Contacts, messages, tasks and workflows."
+          },
+          {
+            "id": "pieces",
+            "label": "Six pieces on tap",
+            "kind": "concept",
+            "summary": "CRM, email, digital twins, vaults, Markdown and git, behaviour policies."
+          },
+          {
+            "id": "map",
+            "label": "Build above the intersection",
+            "kind": "concept",
+            "summary": "The Wardley map lesson: evolved pieces become a base."
+          },
+          {
+            "id": "cells",
+            "label": "Cells scale through communication",
+            "kind": "claim",
+            "summary": "Mini cells come and go; agents keep the record true."
+          },
+          {
+            "id": "visibility",
+            "label": "Visibility is missing",
+            "kind": "claim",
+            "summary": "The setup is good; a CRM is a view people understand."
+          },
+          {
+            "id": "abp",
+            "label": "Lanes for a powerful system",
+            "kind": "method",
+            "summary": "Behaviour policies keep agents from going off-piste."
+          },
+          {
+            "id": "code",
+            "label": "Workflows in code",
+            "kind": "method",
+            "summary": "Sending an email as a state machine: agents write, code moves the state."
+          },
+          {
+            "id": "next",
+            "label": "Started on ourselves",
+            "kind": "example",
+            "summary": "A CRM cell is mapping our cells onto CRM records."
+          }
+        ],
+        "edges": [
+          {
+            "from": "crm",
+            "to": "pieces",
+            "rel": "extends"
+          },
+          {
+            "from": "pieces",
+            "to": "map",
+            "rel": "leads-to"
+          },
+          {
+            "from": "map",
+            "to": "cells",
+            "rel": "produces"
+          },
+          {
+            "from": "cells",
+            "to": "visibility",
+            "rel": "leads-to"
+          },
+          {
+            "from": "abp",
+            "to": "pieces",
+            "rel": "example-of"
+          },
+          {
+            "from": "code",
+            "to": "cells",
+            "rel": "extends"
+          },
+          {
+            "from": "next",
+            "to": "crm",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
+    {
       "slug": "llms-write-software-not-be-software",
       "title": "We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap",
       "date": "2026-11-29",
@@ -84,7 +381,10 @@
       "links_out": [
         "we-use-ai-to-write-the-film"
       ],
-      "links_in": [],
+      "links_in": [
+        "workflows-locked-in-code",
+        "a-crm-to-run-agile-cells"
+      ],
       "figures": [
         {
           "file": "wsn-per-play.webp",
@@ -16634,6 +16934,8 @@
         "the-inbox-team-as-a-recipe"
       ],
       "links_in": [
+        "workflows-locked-in-code",
+        "a-crm-to-run-agile-cells",
         "sovereign-agentic-website",
         "working-with-wizpress",
         "five-primitives-one-store",
@@ -17300,6 +17602,7 @@
         "specialist-agents-for-every-team"
       ],
       "links_in": [
+        "a-crm-to-run-agile-cells",
         "the-cell-is-the-unit",
         "voicedebrief-relaunch",
         "the-email-agentic-cell",
@@ -26970,6 +27273,8 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "workflows-locked-in-code",
+        "a-crm-to-run-agile-cells",
         "a-sovereign-website-on-a-raspberry-pi",
         "simple-on-top-of-years",
         "your-website-from-a-vault",
@@ -53705,6 +54010,7 @@
         "agent-workflows-on-ephemeral-vaults"
       ],
       "links_in": [
+        "workflows-locked-in-code",
         "the-email-agentic-cell",
         "governed-semi-autonomous-development-read-here",
         "the-attack-surface-you-do-not-have"
@@ -55625,6 +55931,7 @@
         "our-first-customers"
       ],
       "links_in": [
+        "workflows-locked-in-code",
         "an-analysts-blueprint-for-riskmandate",
         "v0-12-in-numbers"
       ],
@@ -65314,6 +65621,7 @@
         "case-law-for-agents"
       ],
       "links_in": [
+        "a-crm-to-run-agile-cells",
         "approved-business-mandates",
         "allowed-is-not-right"
       ],
@@ -66066,6 +66374,7 @@
         "agency-is-not-a-yes"
       ],
       "links_in": [
+        "a-crm-to-run-agile-cells",
         "false-positives-and-the-harness",
         "jose-botas-two-agent-apps",
         "from-lovable-to-your-own-newsroom",

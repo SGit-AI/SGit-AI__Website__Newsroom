@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-29 | published | 2,552 | first published | this release | [current](../llms-write-software-not-be-software.md) |
+| **v1.0.0** | 2026-11-29 | published | 2,552 | first published | [`9108ffe79`](https://github.com/SGit-AI/SGit-AI__Website/commit/9108ffe7976a73f146e5b481c832cbf46f8c0cd7) | [current](../llms-write-software-not-be-software.md) |
 
 [← Back to the article](../llms-write-software-not-be-software.md) · [All articles](../index.md)
 

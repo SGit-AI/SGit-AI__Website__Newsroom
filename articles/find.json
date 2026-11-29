@@ -41,7 +41,7 @@
     }
    ],
    "count": 169,
-   "secondary_count": 133,
+   "secondary_count": 135,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 77,
+   "count": 79,
    "secondary_count": 112,
    "series": [
     "agent-team",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 327,
+  "agents-and-policy": 329,
   "vaults-and-method": 128,
   "news-and-evidence": 81,
   "startups-and-strategy": 218,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 148
+  "site-and-engineering": 150
  },
  "vocabulary": [
   {
@@ -732,7 +732,7 @@
    "absorbs": [
     [
      "email",
-     11
+     13
     ],
     [
      "email-fs",
@@ -763,7 +763,7 @@
      1
     ]
    ],
-   "count": 22
+   "count": 24
   },
   {
    "id": "connectors",
@@ -781,7 +781,7 @@
     ],
     [
      "digital-twins",
-     2
+     3
     ],
     [
      "mcp",
@@ -801,10 +801,10 @@
     ],
     [
      "crm",
-     8
+     10
     ]
    ],
-   "count": 31
+   "count": 33
   },
   {
    "id": "agent-isolation",
@@ -1284,10 +1284,10 @@
     ],
     [
      "issues-fs",
-     1
+     2
     ]
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "publishing-method",
@@ -1656,7 +1656,7 @@
    "absorbs": [
     [
      "wardley-maps",
-     38
+     39
     ],
     [
      "wardley",
@@ -1671,7 +1671,7 @@
      2
     ]
    ],
-   "count": 37
+   "count": 38
   },
   {
    "id": "open-source",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   531,
+   533,
    "format"
   ],
   [
@@ -1782,12 +1782,12 @@
   ],
   [
    "vaults",
-   122,
+   124,
    "too broad to choose from"
   ],
   [
    "sgit",
-   82,
+   83,
    "product"
   ],
   [
@@ -2085,7 +2085,7 @@
   ],
   [
    "agile-cells",
-   2
+   4
   ],
   [
    "ai-adoption",
@@ -2329,7 +2329,7 @@
   ],
   [
    "behaviour-policies",
-   27
+   29
   ],
   [
    "behaviour-policy",
@@ -2889,7 +2889,7 @@
   ],
   [
    "determinism",
-   3
+   4
   ],
   [
    "developers",
@@ -3145,7 +3145,7 @@
   ],
   [
    "fractal",
-   1
+   2
   ],
   [
    "fractal-graphs",
@@ -3205,7 +3205,7 @@
   ],
   [
    "git",
-   3
+   4
   ],
   [
    "github-actions",
@@ -4128,6 +4128,10 @@
    1
   ],
   [
+   "project-management",
+   1
+  ],
+  [
    "prompt-caching",
    1
   ],
@@ -4616,6 +4620,10 @@
    1
   ],
   [
+   "state-machines",
+   2
+  ],
+  [
    "static-hosting",
    3
   ],
@@ -5021,7 +5029,7 @@
   ],
   [
    "workflows",
-   5
+   7
   ],
   [
    "world-news-day",
@@ -5407,7 +5415,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 461,
+   "analysis": 463,
    "business-plan": 6,
    "rfc": 1,
    "response": 26,
@@ -5417,11 +5425,76 @@
   }
  },
  "raw_tags": {
-  "distinct": 1107,
-  "uses": 4746,
-  "singletons": 604
+  "distinct": 1109,
+  "uses": 4770,
+  "singletons": 603
  },
  "articles": {
+  "workflows-locked-in-code": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 5, next Agent security & policy 2",
+   "tags": [
+    "connectors",
+    "vault-design",
+    "agentic-email"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1558,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "This is an expansion",
+    "The file system is the database",
+    "A CRM is an issue tracker",
+    "CRMs of CRMs",
+    "Specific lanes, specific paths",
+    "Lock the workflow in code",
+    "Why it did not happen before",
+    "Why the view matters",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "a-crm-to-run-agile-cells": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 5, next Agent security & policy 2",
+   "tags": [
+    "connectors",
+    "wardley-maps",
+    "agentic-email"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1684,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "Why a CRM",
+    "Six pieces, now on tap",
+    "The map: build above the intersection",
+    "Why cells need it",
+    "The problem is visibility",
+    "The workflows go in code",
+    "What comes next",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "llms-write-software-not-be-software": {
    "desk": "strategy",
    "desk2": "security",
