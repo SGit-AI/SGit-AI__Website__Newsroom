@@ -10,7 +10,7 @@ tags: llms, energy, sustainability, video, film, wardley-maps, commoditisation, 
 status: published
 ---
 
-!shot wsn-per-play.webp | images/ | One play of a 112-second film: about 5,000 times the energy to generate it with the largest open model measured, against a tablet drawing ours. | chart
+!shot wsn-per-play.webp | images/ | One play of a 112-second film: about 5,000 times the energy to generate it as to draw it on a tablet. | chart
 
 ## In short {#in-short}
 
@@ -102,7 +102,7 @@ That matters for the argument about AI and jobs. We are not taking this money fr
 
 The last part of the argument is a Wardley map. Every film we make leaves its parts behind, and each part moves to the right of the map: from something built once for one film, to something shared, to something we no longer think about.
 
-!shot wsn-map.webp | images/ | Every film pushes its parts to the right of the map: scenes, the player and the embeddable player, on the browser and the viewer's own device. | diagram
+!shot wsn-map.webp | images/ | Every film pushes its parts to the right of the map: scenes, the player and the embeddable player. | diagram
 
 - **Scenes.** The studio's lab has 31 scene programs, and films already share them.
 - **One player.** Every feature built once for one film comes to all of them.
