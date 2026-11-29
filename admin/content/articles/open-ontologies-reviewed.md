@@ -31,7 +31,7 @@ The loop is: plan a change, apply it, watch for drift, certify what the engine d
 
 ## One triple, 901 consequences {#901}
 
-The demo the LinkedIn post quoted is the clearest argument for the project. In the README's own words: "One triple. Nothing added, nothing removed, blast radius zero. 901 consequences that were not there before." The change is one `rdfs:domain` triple; every shape-based number says it is safe, and yet it gives a new type to every individual that already used the property.
+The demo the LinkedIn post quoted is a strong argument for the project. In the README's own words: "One triple. Nothing added, nothing removed, blast radius zero. 901 consequences that were not there before." The change is one `rdfs:domain` triple; every shape-based number says it is safe, and yet it gives a new type to every individual that already used the property.
 
 Two details I like. The figure comes from a test fixture of 900 individuals, which the repository states, and it is re-measured on every build: "The figures below are asserted against a live run rather than trusted, because a headline nobody re-measures is the first thing to go stale." That is exactly the discipline we try to keep for every number in our articles. (The post's "zero affected triples" is a paraphrase of the README's "blast radius zero".)
 
