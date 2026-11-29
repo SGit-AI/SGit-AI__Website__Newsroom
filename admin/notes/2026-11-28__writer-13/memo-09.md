@@ -7,3 +7,8 @@
 ("the summit" is Web Summit, Lisbon, November 2026; "be cycling the agents" is recycling them: sessions refreshed, keys retired.)
 
 What this writer does: the brief (brief__abp-film.md), and the cell's plan with a start prompt for its film lead (plan__abp-film-cell.md), sent to conductor.c, which starts sessions on Dinis's word. Then, as the cell's journalist, the notes rounds.
+
+## The cell, and the first round
+
+- c.productions-abp started at Dinis's word in conductor.c's session (session_01Kw9UwCVPXForMuae9ZF1jp). Dinis added there: evidence from both ABP agents and the site; c.abp (account C, session_01Kw9UwBbdHhsqenPXQsZ2x5) is the evidence source because b.abp has no headroom; design.c joins every film.
+- Treatment v0.1 (six chapters, 3 min): signed off from the journalist once two things are fixed. Beat 1.2 overclaims "every one of them" against beat 6.2's agents with no policy yet. Beat 5.2 shows a wall under a "followed and reviewed" badge; it should show the step out of lane logged and turned back at review. Also: a real example policy in chapter 2; the RM-CHAT-ONLY test framed as one test; the scope of 250 and 117 made clear in the voice.
