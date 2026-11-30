@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.223 · 543 articles since 2026-08-17; the newest is 2026-11-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 543 articles since 2026-08-17; the newest is 2026-11-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -12,7 +12,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## Five more
 
-- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 7 min.
+- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 8 min.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), Working with agents, 2026-11-29, 9 min.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), Working with agents, 2026-11-29, 7 min.
 - [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), Working with agents, 2026-11-29, 8 min.
@@ -23,7 +23,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ### Monday 30 November 2026 (2 articles)
 
 - Startups & strategy: [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 5 min.
-- Startups & strategy: [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), 7 min.
+- Startups & strategy: [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), 8 min.
 
 ### Sunday 29 November 2026 (5 articles)
 

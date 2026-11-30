@@ -84,6 +84,8 @@ They do not solve everything. They change the question:
 - **The planned campus is a planning application,** not a building; the comparison with Scotland's homes is at full power, and electricity only.
 - **The Scottish pause is a pause,** until guidance is published, not a ban.
 
+A nine-slide version of this article, drawn by code, is in [the newsroom's carousels vault](https://dev.vault.sgraph.ai/#sgit_public_read_3422d89c160031fa499f7902b4464cacc7cecf63149fafc34e971f4e1c1cc130%3A6uerydpb): the PDF and each slide as an image, readable by anyone, with its read key published here.
+
 If you work on AI, energy or digital policy in Europe and want to argue with any of this, write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai).
 
 ## Where this comes from {#sources}

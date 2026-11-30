@@ -7,7 +7,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 ## November 2026
 
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](../../articles/one-campus-scotlands-homes.md), 2026-11-30, 5 min.
-- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](../../articles/data-centres-are-the-wrong-conversation.md), 2026-11-30, 7 min.
+- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](../../articles/data-centres-are-the-wrong-conversation.md), 2026-11-30, 8 min.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](../../articles/llms-write-software-not-be-software.md), 2026-11-29, 10 min.
 - [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](../../articles/liability-or-asset-on-the-map.md), 2026-11-28, 8 min.
 - [Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac, and how the Factory can do every one of them once, so that the sovereign website appliance just works when it is plugged in and scales to many units the same way](../../articles/out-of-the-box.md), 2026-11-22, 12 min.
