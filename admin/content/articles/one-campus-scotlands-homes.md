@@ -4,7 +4,7 @@ date: 2026-11-30
 author: Dinis Cruz
 author_url: about/index.html
 summary: I was with a young viewer from Generation Z while we planned a film, and she put her generation's worries better than I could. They feel AI is going to take the jobs of people their age, and they are scared of the energy AI uses, in particular the big data centres being planned in Scotland, "the equivalent energy of 2.5 million homes", as she remembered it. We checked. The campus she meant is almost certainly the planned 1 GW campus at Chapelcross, near Annan, in Dumfries and Galloway, a planning application validated in September 2026, not a building. Running flat out for a year, 1 GW is 8.76 TWh of electricity. Scotland's homes used 8.8 TWh of electricity in 2024, and Scotland has just over two and a half million households. So she was close: one planned campus, flat out, could use about as much electricity as every home in Scotland. Campaigners, who assume it would run at 80%, say about 2.2 million homes. It is electricity, not all energy, because homes also burn gas for heat. And she had the answer too: use the energy and the compute we already have. That is our argument: explore with AI, turn what works into efficient code, run it locally, and share it. On jobs, I will not pretend. AI can now do some of the work junior designers used to do. What it cannot do is answer for the work: in our studio, a person chooses and signs off every film. I will not promise jobs; I will say what I am trying to do, which is to bring people into these teams.
-version: v999.0.0
+version: v0.14.223
 license: https://creativecommons.org/licenses/by/4.0/
 tags: data-centres, scotland, energy, gen-z, jobs, ai, fact-check, sustainability, studio, article
 status: published
