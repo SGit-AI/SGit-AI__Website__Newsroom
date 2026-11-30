@@ -1,0 +1,57 @@
+slides = [
+    ("cover", "", "Data centres are the wrong conversation.",
+     "Use AI to explore. Run what works as code. On the computers we already have.",
+     "Dinis Cruz · newsroom.sgit.ai"),
+    ("fig", "THE ASSUMPTION", "The race assumes AI needs more and more power.",
+     "<div class=big>≈ 415 TWh</div><div class=cap>all data centres, worldwide, 2024: about 1.5% of the world's electricity</div>"
+     "<div class=big2>→ ≈ 945 TWh</div><div class=cap>by 2030, in the IEA's base case</div>",
+     "IEA, Energy and AI (2025), as reported"),
+    ("quote", "THE REAL WASTE", "AI is for exploring.",
+     "Rough and inefficient is fine when it is small.<blockquote>“The problem is when you take that and you run that all the time.”</blockquote>",
+     "Dinis Cruz"),
+    ("steps", "THE PATH", "Explore, then industrialise.",
+     "<div class=step><b>Explorers</b> find what works, with AI</div><div class=arrow>↓</div>"
+     "<div class=step><b>Villagers</b> turn it into a product</div><div class=arrow>↓</div>"
+     "<div class=step><b>Town planners</b> industrialise it: plain, efficient code</div>",
+     "Simon Wardley's terms"),
+    ("fig", "OUR OWN EXAMPLE", "AI wrote the code once. A tablet draws every frame.",
+     "<div class=big>45 versions</div><div class=cap>8 productions, about 78 minutes of film, all drawn on a device, none generated</div>"
+     "<div class=cap2>The AI writing used energy we have not measured yet.</div>",
+     "Studio repository, counted 30 Nov 2026"),
+    ("list", "PEOPLE ARE PUSHING BACK", "People are pushing back.",
+     "<div class=item><b>Scotland</b> · Parliament paused decisions on hyperscale data centres (Sept 2026)</div>"
+     "<div class=item><b>Ireland</b> · Dublin limited new grid connections for data centres for years</div><blockquote>“When the population complains this much, they usually have a point.”</blockquote>",
+     "Dinis Cruz · APRS, Euronews; CRU, RTÉ"),
+    ("fig", "EUROPE", "Change the rules. Don't race.",
+     "<div class=split><div><div class=big>45%</div><div class=cap>US share of data-centre electricity, 2024</div></div>"
+     "<div><div class=big>15%</div><div class=cap>Europe's share</div></div></div>"
+     "<div class=cap2>Local models · sovereignty · the compute we already have. And ask who the power goes to.</div>",
+     "IEA (2025), as reported"),
+    ("quote", "OPEN SOURCE", "Open source is energy policy.",
+     "Every team that rebuilds what another team built pays again: in people, compute and energy.<blockquote>Built once. Shared. Used everywhere.</blockquote>",
+     ""),
+    ("cover", "THE BETTER QUESTION", "Not “how much power do we need?”",
+     "<div class=ask>Does this need a model at all?</div><div class=cap2>Large models still need large computers to train. Most repeated work does not need a model at all, once it is code.</div>",
+     "Read the article: newsroom.sgit.ai · sources inside"),
+]
+css = '''@page{size:1080px 1350px;margin:0}body{margin:0;font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:96px 88px;background:#12182a;color:#f3ead8;position:relative;page-break-after:always;overflow:hidden;display:flex;flex-direction:column}
+.k{font:700 26px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#f2b45a;margin-bottom:34px}
+h1{font-family:Georgia,serif;font-size:84px;line-height:1.06;margin:0 0 44px}
+.cover h1{font-size:104px;margin-top:150px}
+.body{font-size:40px;line-height:1.35;color:#d9d2c2}
+.big{font-size:150px;font-weight:800;color:#f2b45a;line-height:1}.big2{font-size:110px;font-weight:800;color:#e2735c;margin-top:30px}
+.cap{font-size:32px;color:#b9c2cf;margin-top:10px}.cap2{font-size:34px;color:#d9d2c2;margin-top:44px;line-height:1.35}
+blockquote{margin:50px 0 0;padding-left:34px;border-left:8px solid #f2b45a;font-family:Georgia,serif;font-size:50px;line-height:1.25;color:#f3ead8}
+.step{font-size:42px;border:3px solid #3a4663;border-radius:20px;padding:26px 30px}.step b{color:#f2b45a}.arrow{font-size:46px;text-align:center;color:#6fb3ab;margin:6px 0}
+.item{font-size:40px;line-height:1.3;border-left:8px solid #6fb3ab;padding:10px 0 10px 28px;margin-bottom:34px}.item b{color:#6fb3ab}
+.split{display:flex;gap:60px}.split>div{flex:1}
+.ask{font-family:Georgia,serif;font-size:96px;line-height:1.1;color:#f2b45a;margin-top:20px}
+.src{position:absolute;left:88px;right:88px;bottom:70px;font-size:26px;color:#8e98aa;display:flex;justify-content:space-between}
+.n{color:#f2b45a}'''
+out = []
+for i, (kind, k, h, b, src) in enumerate(slides, 1):
+    out.append(f'<section class="s {kind}"><div class=k>{k}</div><h1>{h}</h1><div class=body>{b}</div>'
+               f'<div class=src><span>{src}</span><span class=n>{i}/{len(slides)}</span></div></section>')
+open('car.html', 'w').write(f'<!doctype html><html><head><meta charset=utf-8><style>{css}</style></head><body>{"".join(out)}</body></html>')
+print(len(slides))
