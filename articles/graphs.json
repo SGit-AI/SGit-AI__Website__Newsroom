@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,268 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "one-campus-scotlands-homes",
+      "title": "One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs",
+      "date": "2026-11-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/one-campus-scotlands-homes.html",
+      "markdown": "https://newsroom.sgit.ai/articles/one-campus-scotlands-homes.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/one-campus-scotlands-homes.webp",
+      "teaser": "A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "data-centres",
+        "scotland",
+        "energy",
+        "gen-z",
+        "jobs",
+        "ai",
+        "fact-check",
+        "sustainability",
+        "studio",
+        "article"
+      ],
+      "links_out": [
+        "data-centres-are-the-wrong-conversation",
+        "llms-write-software-not-be-software"
+      ],
+      "links_in": [
+        "data-centres-are-the-wrong-conversation"
+      ],
+      "figures": [
+        {
+          "file": "dcs-scotland.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcs-scotland.webp",
+          "caption": "One planned 1 GW campus, flat out, against the electricity of every home in Scotland.",
+          "kind": "chart"
+        }
+      ],
+      "graph": {
+        "slug": "one-campus-scotlands-homes",
+        "teaser": "A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A young viewer's memory that a planned Scottish data centre would match 2.5 million homes is close: the planned 1 GW Chapelcross campus, flat out, would use 8.76 TWh, against 8.8 TWh for all Scotland's homes in 2024; it is electricity, a ceiling and a plan; her answer, using existing energy and compute, is ours; and on jobs, AI does some junior work but a person answers for it, with no promises.",
+        "nodes": [
+          {
+            "id": "viewer",
+            "label": "A young viewer's worries",
+            "kind": "example",
+            "summary": "Jobs, and AI's energy."
+          },
+          {
+            "id": "check",
+            "label": "She was close",
+            "kind": "claim",
+            "summary": "8.76 TWh flat out against 8.8 TWh for all homes."
+          },
+          {
+            "id": "campus",
+            "label": "Chapelcross, planned",
+            "kind": "example",
+            "summary": "A 1 GW planning application, not a building."
+          },
+          {
+            "id": "conditions",
+            "label": "Three conditions",
+            "kind": "method",
+            "summary": "Flat out, electricity not energy, planned."
+          },
+          {
+            "id": "answer",
+            "label": "Use what we have",
+            "kind": "claim",
+            "summary": "Existing energy and compute; code, locally."
+          },
+          {
+            "id": "jobs",
+            "label": "The jobs, honestly",
+            "kind": "claim",
+            "summary": "AI does some junior work; a person answers for it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "viewer",
+            "to": "check",
+            "rel": "leads-to"
+          },
+          {
+            "from": "campus",
+            "to": "check",
+            "rel": "example-of"
+          },
+          {
+            "from": "conditions",
+            "to": "check",
+            "rel": "extends"
+          },
+          {
+            "from": "viewer",
+            "to": "answer",
+            "rel": "produces"
+          },
+          {
+            "from": "viewer",
+            "to": "jobs",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "data-centres-are-the-wrong-conversation",
+      "title": "Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source",
+      "date": "2026-11-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/data-centres-are-the-wrong-conversation.html",
+      "markdown": "https://newsroom.sgit.ai/articles/data-centres-are-the-wrong-conversation.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/data-centres-are-the-wrong-conversation.webp",
+      "teaser": "Data centres are the wrong conversation: explore with AI, turn what works into code, run it on the compute we have, and share it as open source.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "data-centres",
+        "energy",
+        "ai",
+        "wardley-maps",
+        "open-source",
+        "sovereignty",
+        "local-models",
+        "europe",
+        "sustainability",
+        "studio",
+        "article"
+      ],
+      "links_out": [
+        "liability-or-asset-on-the-map",
+        "llms-write-software-not-be-software",
+        "one-campus-scotlands-homes",
+        "sovereignty-you-can-move"
+      ],
+      "links_in": [
+        "one-campus-scotlands-homes"
+      ],
+      "figures": [
+        {
+          "file": "dcw-two-paths.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcw-two-paths.webp",
+          "caption": "Two ways to use AI: keep running the exploration, or turn what works into code that runs locally.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "data-centres-are-the-wrong-conversation",
+        "teaser": "Data centres are the wrong conversation: explore with AI, turn what works into code, run it on the compute we have, and share it as open source.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Talking about data centres shows we still think AI's answer is power; AI is for exploring, and what works should be industrialised as efficient code along Wardley's path, run locally on existing compute and shared as open source; the demand and the public pushback are real, and Europe should change the rules rather than race.",
+        "nodes": [
+          {
+            "id": "wrong",
+            "label": "The wrong conversation",
+            "kind": "claim",
+            "summary": "Assuming AI's answer is power and data capacity."
+          },
+          {
+            "id": "explore",
+            "label": "AI is for exploring",
+            "kind": "method",
+            "summary": "Rough and inefficient is fine when small."
+          },
+          {
+            "id": "wardley",
+            "label": "Explorers, villagers, town planners",
+            "kind": "concept",
+            "summary": "Industrialise what works as code."
+          },
+          {
+            "id": "example",
+            "label": "Our films",
+            "kind": "example",
+            "summary": "AI wrote the code; a tablet draws them."
+          },
+          {
+            "id": "numbers",
+            "label": "The demand is real",
+            "kind": "example",
+            "summary": "About 415 TWh in 2024, 945 TWh by 2030 in the IEA's base case."
+          },
+          {
+            "id": "pushback",
+            "label": "So is the pushback",
+            "kind": "example",
+            "summary": "Scotland's pause; Dublin's rationed connections."
+          },
+          {
+            "id": "europe",
+            "label": "Change the rules",
+            "kind": "claim",
+            "summary": "Local models, sovereignty, the compute we have."
+          },
+          {
+            "id": "oss",
+            "label": "Open source as energy policy",
+            "kind": "claim",
+            "summary": "Build once, share."
+          }
+        ],
+        "edges": [
+          {
+            "from": "wrong",
+            "to": "explore",
+            "rel": "leads-to"
+          },
+          {
+            "from": "explore",
+            "to": "wardley",
+            "rel": "extends"
+          },
+          {
+            "from": "example",
+            "to": "wardley",
+            "rel": "example-of"
+          },
+          {
+            "from": "numbers",
+            "to": "wrong",
+            "rel": "extends"
+          },
+          {
+            "from": "pushback",
+            "to": "europe",
+            "rel": "leads-to"
+          },
+          {
+            "from": "europe",
+            "to": "oss",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
     {
       "slug": "open-ontologies-reviewed",
       "title": "Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn",
@@ -526,6 +788,8 @@
         "we-use-ai-to-write-the-film"
       ],
       "links_in": [
+        "one-campus-scotlands-homes",
+        "data-centres-are-the-wrong-conversation",
         "workflows-locked-in-code",
         "a-crm-to-run-agile-cells"
       ],
@@ -1091,6 +1355,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "data-centres-are-the-wrong-conversation",
         "we-use-ai-to-write-the-film"
       ],
       "figures": [
@@ -8222,6 +8487,7 @@
         "partners-sell-we-build"
       ],
       "links_in": [
+        "data-centres-are-the-wrong-conversation",
         "start-stop-slow-down",
         "the-way-in",
         "what-is-a-sovereign-website",

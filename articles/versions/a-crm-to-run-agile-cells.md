@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-29 | minor | 2,082 | +86 / −4 words; 7 changed, 1 added, 0 removed paragraphs | this release | [what changed](a-crm-to-run-agile-cells/v1.1.0.md) · [current](../a-crm-to-run-agile-cells.md) |
+| **v1.1.0** | 2026-11-29 | minor | 2,082 | +86 / −4 words; 7 changed, 1 added, 0 removed paragraphs | [`50b2f5d4c`](https://github.com/SGit-AI/SGit-AI__Website/commit/50b2f5d4cbf9cd3b49c17083e0e69abebde48e87) | [what changed](a-crm-to-run-agile-cells/v1.1.0.md) · [current](../a-crm-to-run-agile-cells.md) |
 | **v1.0.0** | 2026-11-29 | published | 1,999 | first published | [`dfb768ec0`](https://github.com/SGit-AI/SGit-AI__Website/commit/dfb768ec0e6eeeeb086919425459bead21df9f86) |  |
 
 [← Back to the article](../a-crm-to-run-agile-cells.md) · [All articles](../index.md)

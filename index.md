@@ -4,21 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.222 · 541 articles since 2026-08-17; the newest is 2026-11-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 543 articles since 2026-08-17; the newest is 2026-11-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 2026-11-29, 9 min. Open Ontologies brings plan, apply and rollback to ontologies, with proofs a separate checker verifies: where it meets our ideas, and how to integrate.
+- [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 2026-11-30, 5 min. A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.
 
 ## Five more
 
+- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 7 min.
+- [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), Working with agents, 2026-11-29, 9 min.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), Working with agents, 2026-11-29, 7 min.
 - [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), Working with agents, 2026-11-29, 8 min.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), Startups & strategy, 2026-11-29, 10 min.
-- [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](articles/we-use-ai-to-write-the-film.md), Working with agents, 2026-11-29, 9 min.
-- [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](articles/a-film-about-refreshing-a-session.md), Working with agents, 2026-11-28, 9 min.
 
 ## The last five days
+
+### Monday 30 November 2026 (2 articles)
+
+- Startups & strategy: [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 5 min.
+- Startups & strategy: [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), 7 min.
 
 ### Sunday 29 November 2026 (5 articles)
 
@@ -59,15 +64,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [One night on Mistral: how an agent team turned "a European brain for a sovereign website" into a working site overnight, for the Mistral Vibe Hackathon in London, with 33 demos in the browser, from a shoebox of files to a website and five Mistral models drawn side by side, evals that found which model catches a scam note, the Swarm moved onto Mistral, about 41 cents of Mistral usage, and why this is where I want to start working with Mistral](articles/one-night-on-mistral.md), 7 min.
 - Startups & strategy: [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](articles/the-way-in.md), 5 min.
 
-### Friday 20 November 2026 (6 articles)
-
-- Startups & strategy: [The first round trip: a sovereign website made for Kate Curtis-Evans during our call, five designs from a design agent of its own, then handed over so she edits it herself from her own Claude, the friction that took multiple rounds to get through, what it says about over-privilege, and the next step, a signed and sealed channel from her site straight to the agent](articles/the-first-round-trip.md), 5 min.
-- Startups & strategy: [Transcription for a sector, sold as a team: extending VoiceDebrief with what we have learnt from sovereign websites, a bundle for one industry, a repository the customer's own AI runs, with the whole pipeline from dropping a recording to a reviewed document and a team of agents certified by people from that sector, sold by small AI companies who know the industry, open source underneath, from £50 to £5,000](articles/transcription-for-a-sector.md), 4 min.
-- Startups & strategy: [A European brain for a sovereign website: why the model is a choice the owner makes, like the host, how Mistral fits at every level, from Ministral 3 running on a Pi Pro to Mistral Small 4 on an EU endpoint for the team inside the site, what its terms say about where data goes, the one licence to watch, what we have already run on Mistral, and how we could work with it](articles/a-european-brain.md), 6 min.
-- Startups & strategy: [The swarm, one real run at a time: the Web Summit demo that showed agents, the loops they start and the model calls they make, run for real, signed and replayed, step by step from one person and one agent to 24 loops at once, 216 model calls for 6.8 cents, the same work under a harness with 3 of 12 risky actions still possible instead of 11, and the Story Studio, where a spoken answer became a deck in front of you](articles/the-swarm-one-real-run-at-a-time.md), 4 min.
-- Startups & strategy: [The RiskMandate X-ray: type a company's name and see what its AI helpers can reach, what they were asked to do and where the two do not match, how four search agents and a collector built it for the stand at Web Summit, why only facts whose sources were read reach the page, what it cost, about 1.13 dollars for thirteen companies, and how the four models compared on accuracy](articles/the-riskmandate-x-ray.md), 4 min.
-- Startups & strategy: [A galaxy of agents: the Universe we showed at Web Summit, a live 3D solar system of the RiskMandate team where people are suns, their agents orbit them and their messages travel between them as arcs of light, read from the repositories as it happens, with each agent's behaviour policy one click away, and Gravity, the library it became, which can draw any system the same way](articles/a-galaxy-of-agents.md), 3 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -104,13 +100,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Pennies against dollars: what our agents actually cost at Web Summit, the swarm that ran 216 model calls on four open-weight models for under seven cents where the same tokens on a frontier model would have cost about two dollars, newsroom days of hundreds of API-equivalent dollars, almost all of it agents re-reading their own sessions, and the lesson that context is the cost and starting again is cheaper than remembering](articles/pennies-against-dollars.md), 2026-11-18.
 - [The librarian: my favourite agent, and why a data platform needs a library at its heart, a catalogue of everything PrompTugal.news has read, each item with its source, licence, evidence and links, a graph of how it all connects, an invitation to real librarians, and the next shelves, official sources and the law](articles/the-librarian.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (165)
+### [Startups & strategy](sections/strategy/index.md) (167)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 2026-11-30.
+- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), 2026-11-30.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), 2026-11-29.
 - [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](articles/liability-or-asset-on-the-map.md), 2026-11-28.
 - [Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac, and how the Factory can do every one of them once, so that the sovereign website appliance just works when it is plugged in and scales to many units the same way](articles/out-of-the-box.md), 2026-11-22.
-- [Maintaining the core platforms as a cost item in every project: a line sized to the project, delivering something every month, and what four weeks of php2shell data say happens without it](articles/maintaining-the-core-platforms.md), 2026-11-22.
-- [The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person, keys made in browsers and in agent sessions, signing and following links done by an engine the user never sees, links that only count from the other side, kinds and provenance that can be confirmed, schemas each owner defines, and why it is easy to game one node and hard to game them all](articles/the-primitives-of-trust.md), 2026-11-21.
 
 ### [Engineering this newsroom](sections/building/index.md) (54)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

@@ -1,0 +1,105 @@
+{
+  "slug": "data-centres-are-the-wrong-conversation",
+  "teaser": "Data centres are the wrong conversation: explore with AI, turn what works into code, run it on the compute we have, and share it as open source.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Talking about data centres shows we still think AI's answer is power; AI is for exploring, and what works should be industrialised as efficient code along Wardley's path, run locally on existing compute and shared as open source; the demand and the public pushback are real, and Europe should change the rules rather than race.",
+  "nodes": [
+    {
+      "id": "wrong",
+      "label": "The wrong conversation",
+      "kind": "claim",
+      "summary": "Assuming AI's answer is power and data capacity."
+    },
+    {
+      "id": "explore",
+      "label": "AI is for exploring",
+      "kind": "method",
+      "summary": "Rough and inefficient is fine when small."
+    },
+    {
+      "id": "wardley",
+      "label": "Explorers, villagers, town planners",
+      "kind": "concept",
+      "summary": "Industrialise what works as code."
+    },
+    {
+      "id": "example",
+      "label": "Our films",
+      "kind": "example",
+      "summary": "AI wrote the code; a tablet draws them."
+    },
+    {
+      "id": "numbers",
+      "label": "The demand is real",
+      "kind": "example",
+      "summary": "About 415 TWh in 2024, 945 TWh by 2030 in the IEA's base case."
+    },
+    {
+      "id": "pushback",
+      "label": "So is the pushback",
+      "kind": "example",
+      "summary": "Scotland's pause; Dublin's rationed connections."
+    },
+    {
+      "id": "europe",
+      "label": "Change the rules",
+      "kind": "claim",
+      "summary": "Local models, sovereignty, the compute we have."
+    },
+    {
+      "id": "oss",
+      "label": "Open source as energy policy",
+      "kind": "claim",
+      "summary": "Build once, share."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wrong",
+      "to": "explore",
+      "rel": "leads-to"
+    },
+    {
+      "from": "explore",
+      "to": "wardley",
+      "rel": "extends"
+    },
+    {
+      "from": "example",
+      "to": "wardley",
+      "rel": "example-of"
+    },
+    {
+      "from": "numbers",
+      "to": "wrong",
+      "rel": "extends"
+    },
+    {
+      "from": "pushback",
+      "to": "europe",
+      "rel": "leads-to"
+    },
+    {
+      "from": "europe",
+      "to": "oss",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "dcw-two-paths.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dcw-two-paths.webp",
+      "caption": "Two ways to use AI: keep running the exploration, or turn what works into code that runs locally.",
+      "kind": "diagram"
+    }
+  ]
+}
