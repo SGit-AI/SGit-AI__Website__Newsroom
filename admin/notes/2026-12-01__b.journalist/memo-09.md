@@ -17,3 +17,5 @@ Later the same evening, Dinis Cruz, in this session, word for word:
 > Here in our answer it is very important to put open source and sovereignty at the heart of our response and the work we have been doing
 
 What it changes in humans-in-control-of-ai: the offer becomes what we already do (all our code is open source, anyone can read and use it); open source and sovereignty move to the heart of the reply, near the top and in the summary.
+
+Later, Dinis Cruz, in this session: "yes add the LinkedIn newsletter link to the article", giving https://www.linkedin.com/pulse/humans-control-ai-reply-pms-call-global-safeguards-open-dinis-cruz-94oje/ as his newsletter edition of humans-in-control-of-ai.

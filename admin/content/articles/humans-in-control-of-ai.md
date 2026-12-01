@@ -12,6 +12,8 @@ status: published
 
 !shot hic-principles.webp | images/ | The Prime Minister's four principles, and how one small team practises each one, in the open. | diagram
 
+*Also published as a LinkedIn newsletter: [Humans in control of AI](https://www.linkedin.com/pulse/humans-control-ai-reply-pms-call-global-safeguards-open-dinis-cruz-94oje/).*
+
 ## In short {#in-short}
 
 - **We agree.** "Humans must always remain in control of AI," and progress "cannot mean surrendering human control."
@@ -110,6 +112,7 @@ The Prime Minister has asked the AI Security Institute to work with industry on 
 
 ## Where this comes from {#sources}
 
+- Also published as a LinkedIn newsletter, 1 December 2026: [linkedin.com](https://www.linkedin.com/pulse/humans-control-ai-reply-pms-call-global-safeguards-open-dinis-cruz-94oje/).
 - Andy Burnham, Prime Minister, post on LinkedIn, 30 November 2026, quoted from the post as shown, which the LinkedIn News story links; the LinkedIn News story "Burnham pushes for global AI safeguards": [linkedin.com](https://www.linkedin.com/news/story/burnham-pushes-for-global-ai-safeguards-7832148/).
 - Prime Minister's Office, "We need to draw a line in the sand: humans must remain in control of AI", 30 November 2026: [gov.uk](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai) ; the Prime Minister's letter to the Liaison Committee, 30 November 2026: [assets.publishing.service.gov.uk](https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf)
 - BBC News, 30 November 2026: [bbc.co.uk](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o)

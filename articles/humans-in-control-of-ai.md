@@ -10,11 +10,13 @@
 
 # Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.1.0, 2 versions](versions/humans-in-control-of-ai.md) · [newsroom v0.14.230](https://newsroom.sgit.ai/admin/versions.html) · ai-policyhuman-controlsafeguardsukagentsbehaviour-policiestransparencyverificationopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.2.0, 3 versions](versions/humans-in-control-of-ai.md) · [newsroom v0.14.230](https://newsroom.sgit.ai/admin/versions.html) · ai-policyhuman-controlsafeguardsukagentsbehaviour-policiestransparencyverificationopen-sourcearticle
 
 ***Abstract:** The Prime Minister, Andy Burnham, has called for global safeguards on AI, with a line I agree with: "Humans must always remain in control of AI." He wants Britain to embrace AI, and he is clear that "technological progress cannot mean surrendering human control." His post names four things: understanding when AI is going wrong and stepping in; developers being transparent about the risks; independent experts testing the most powerful models; and technology developed for the benefit of the public. Our message is closely aligned with his, and positive. I run a small team of people and AI agents building open source tools and websites, up to about 250 named agents at our busiest, and we have kept people in control of them in practice. Two things sit at the heart of how: open source, so that anyone can read, test and reuse every piece of it, and sovereignty, so that people and organisations own and can move their own data, sites and keys. This is a walking tour of that work for readers who are new here, including what it does not do. Control: a person says yes to every release, one file is the brake for every agent, and every agent works inside a written behaviour policy. Transparency: a key per agent, signed commits that the checks enforce, every instruction recorded, films published with their sources. Checking our own work: other models, synthetic readers and a story editor, which is not the independent testing of frontier models he means. Benefit: films drawn by code, teams for people rather than replacements, and open source. And none of this needs an offer to share: all our code is open source, so the AI Security Institute and anyone writing standards can already read it and use it.*
 
 The Prime Minister's four principles, and how one small team practises each one, in the open.
+
+*Also published as a LinkedIn newsletter: [Humans in control of AI](https://www.linkedin.com/pulse/humans-control-ai-reply-pms-call-global-safeguards-open-dinis-cruz-94oje/).*
 
 ## In short
 
@@ -113,6 +115,7 @@ The Prime Minister has asked the AI Security Institute to work with industry on 
 
 ## Where this comes from
 
+- Also published as a LinkedIn newsletter, 1 December 2026: [linkedin.com](https://www.linkedin.com/pulse/humans-control-ai-reply-pms-call-global-safeguards-open-dinis-cruz-94oje/).
 - Andy Burnham, Prime Minister, post on LinkedIn, 30 November 2026, quoted from the post as shown, which the LinkedIn News story links; the LinkedIn News story "Burnham pushes for global AI safeguards": [linkedin.com](https://www.linkedin.com/news/story/burnham-pushes-for-global-ai-safeguards-7832148/).
 - Prime Minister's Office, "We need to draw a line in the sand: humans must remain in control of AI", 30 November 2026: [gov.uk](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai) ; the Prime Minister's letter to the Liaison Committee, 30 November 2026: [assets.publishing.service.gov.uk](https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf)
 - BBC News, 30 November 2026: [bbc.co.uk](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o)
