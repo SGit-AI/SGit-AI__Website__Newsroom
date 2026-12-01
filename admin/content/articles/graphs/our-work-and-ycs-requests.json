@@ -1,0 +1,33 @@
+{
+ "slug": "our-work-and-ycs-requests",
+ "teaser": "Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.",
+ "topics": ["startups-and-strategy", "site-and-engineering"],
+ "core_idea": "An honest mapping of our startups and open source stack to Y Combinator's 13 Fall 2026 requests: two close fits, two partial, two adjacent and seven not ours; the stack parts other companies could use; three founder sketches; and why most of these companies would be stronger as open source, which this edition does not mention.",
+ "nodes": [
+  {"id": "rfs", "label": "Requests for Startups, Fall 2026", "kind": "artefact", "summary": "Thirteen kinds of company Y Combinator wants to fund."},
+  {"id": "close", "label": "Close fits", "kind": "claim", "summary": "A cloud for small software; multiplayer AI."},
+  {"id": "partial", "label": "Partial and adjacent", "kind": "claim", "summary": "Proving you are human, consumer AI, compliance, self-maintaining APIs."},
+  {"id": "none", "label": "Not ours", "kind": "claim", "summary": "Defence, compute at sea, ageing, the physical world."},
+  {"id": "stack", "label": "Our open source stack", "kind": "concept", "summary": "Vaults, keys, behaviour policies, cells, synthetic users, versioned sites."},
+  {"id": "founders", "label": "Founder sketches", "kind": "method", "summary": "A tutor on vaults, care on keys, API repair on versioned releases."},
+  {"id": "oss", "label": "The open source angle", "kind": "question", "summary": "Not in this edition; asked for in 2024, 2025 and Summer 2026."},
+  {"id": "fork", "label": "The right to fork", "kind": "concept", "summary": "Protects customers if a company stops executing."}
+ ],
+ "edges": [
+  {"from": "close", "to": "rfs", "rel": "answers"},
+  {"from": "partial", "to": "rfs", "rel": "answers"},
+  {"from": "none", "to": "rfs", "rel": "contrasts"},
+  {"from": "stack", "to": "founders", "rel": "produces"},
+  {"from": "stack", "to": "partial", "rel": "depends-on"},
+  {"from": "oss", "to": "rfs", "rel": "extends"},
+  {"from": "fork", "to": "oss", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["the-site-factory-works", "web-summit-how-we-work", "a-directory-of-people-and-keys", "introducing-sharness", "versioned-api-sites", "voicedebrief-relaunch", "the-fork-next-door", "selling-less-code", "our-companies-and-uth"]
+ },
+ "quotes": [
+  {"text": "The best work tools of the last two decades won by going multiplayer.", "why": "The Multiplayer AI request."},
+  {"text": "Open source companies move more quickly than closed source companies", "why": "Y Combinator, Summer 2024."},
+  {"text": "wired out $25 million", "why": "The Proving You're Human request."}
+ ]
+}

@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-168 articles, newest first.
+169 articles, newest first.
 
 ## December 2026
 
+- [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](../../articles/our-work-and-ycs-requests.md), 2026-12-01, 9 min.
 - [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](../../articles/the-debt-has-come-due.md), 2026-12-01, 11 min.
 
 ## November 2026

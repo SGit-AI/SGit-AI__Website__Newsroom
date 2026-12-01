@@ -41,7 +41,7 @@
     }
    ],
    "count": 172,
-   "secondary_count": 140,
+   "secondary_count": 141,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 120,
+   "count": 121,
    "secondary_count": 78,
    "series": [
     "startup-loop"
@@ -189,9 +189,9 @@
   "agents-and-policy": 335,
   "vaults-and-method": 128,
   "news-and-evidence": 84,
-  "startups-and-strategy": 219,
+  "startups-and-strategy": 220,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 156
+  "site-and-engineering": 157
  },
  "vocabulary": [
   {
@@ -572,7 +572,7 @@
    "absorbs": [
     [
      "identity",
-     17
+     18
     ],
     [
      "identity-platform",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 32
+   "count": 33
   },
   {
    "id": "agent-tooling",
@@ -1590,7 +1590,7 @@
    "absorbs": [
     [
      "startups",
-     39
+     40
     ],
     [
      "founders",
@@ -1613,7 +1613,7 @@
      1
     ]
    ],
-   "count": 58
+   "count": 59
   },
   {
    "id": "pricing",
@@ -1681,7 +1681,7 @@
    "absorbs": [
     [
      "open-source",
-     59
+     60
     ],
     [
      "long-tail",
@@ -1720,7 +1720,7 @@
      1
     ]
    ],
-   "count": 72
+   "count": 73
   },
   {
    "id": "strategy",
@@ -1730,7 +1730,7 @@
    "absorbs": [
     [
      "strategy",
-     27
+     28
     ],
     [
      "saas",
@@ -1745,7 +1745,7 @@
      14
     ]
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "supply-chains",
@@ -1772,17 +1772,17 @@
  "rejected": [
   [
    "article",
-   542,
+   543,
    "format"
   ],
   [
    "agents",
-   258,
+   259,
    "too broad to choose from"
   ],
   [
    "vaults",
-   124,
+   125,
    "too broad to choose from"
   ],
   [
@@ -2609,6 +2609,10 @@
   ],
   [
    "competitive-analysis",
+   1
+  ],
+  [
+   "compliance",
    1
   ],
   [
@@ -4636,6 +4640,10 @@
    1
   ],
   [
+   "small-software",
+   1
+  ],
+  [
    "smes",
    2
   ],
@@ -5144,6 +5152,10 @@
    1
   ],
   [
+   "y-combinator",
+   1
+  ],
+  [
    "youtube",
    1
   ],
@@ -5507,7 +5519,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 469,
+   "analysis": 470,
    "business-plan": 6,
    "rfc": 1,
    "response": 28,
@@ -5517,11 +5529,42 @@
   }
  },
  "raw_tags": {
-  "distinct": 1132,
-  "uses": 4866,
-  "singletons": 618
+  "distinct": 1135,
+  "uses": 4876,
+  "singletons": 621
  },
  "articles": {
+  "our-work-and-ycs-requests": {
+   "desk": "strategy",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 8, next Agent security & policy 1",
+   "tags": [
+    "startups",
+    "open-source",
+    "strategy",
+    "identity-and-secrets"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2066,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "The list",
+    "Where our work fits",
+    "Where we do not fit",
+    "How our stack could help the companies building these",
+    "For founders looking for an idea",
+    "The open source angle",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "humans-in-control-of-ai": {
    "desk": "vaults",
    "desk2": "security",

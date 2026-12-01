@@ -55,6 +55,202 @@
   ],
   "articles": [
     {
+      "slug": "our-work-and-ycs-requests",
+      "title": "Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/our-work-and-ycs-requests.html",
+      "markdown": "https://newsroom.sgit.ai/articles/our-work-and-ycs-requests.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/our-work-and-ycs-requests.webp",
+      "teaser": "Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "y-combinator",
+        "startups",
+        "open-source",
+        "strategy",
+        "agents",
+        "vaults",
+        "compliance",
+        "identity",
+        "small-software",
+        "article"
+      ],
+      "links_out": [
+        "the-site-factory-works",
+        "what-is-a-sovereign-website",
+        "websites-for-the-moment",
+        "the-no-server-startup",
+        "web-summit-how-we-work",
+        "one-vault-ten-agents",
+        "one-person-many-accounts",
+        "a-directory-of-people-and-keys",
+        "a-web-of-trust-for-careers",
+        "voicedebrief-relaunch",
+        "meetscribe",
+        "a-career-website-not-a-cv",
+        "know-the-reach",
+        "introducing-sharness",
+        "agents-rating-agents",
+        "versioned-api-sites",
+        "the-user-keeps-the-meter",
+        "newsrooms-on-open-data",
+        "inside-english-with-ines",
+        "a-book-for-one-reader",
+        "how-a-vault-works",
+        "pki-everywhere",
+        "a-policy-beside-the-prompt",
+        "the-cell-is-the-unit",
+        "synthetic-users-for-your-website",
+        "the-fork-next-door",
+        "selling-less-code",
+        "our-companies-and-uth"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "ycm-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ycm-map.webp",
+          "caption": "Y Combinator's 13 Fall 2026 requests, and how closely our work fits: two close, four partial or adjacent.",
+          "kind": "chart"
+        },
+        {
+          "file": "ycm-stack.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ycm-stack.webp",
+          "caption": "Six parts of our stack, and the Y Combinator requests each one could help with.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "our-work-and-ycs-requests",
+        "teaser": "Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "An honest mapping of our startups and open source stack to Y Combinator's 13 Fall 2026 requests: two close fits, two partial, two adjacent and seven not ours; the stack parts other companies could use; three founder sketches; and why most of these companies would be stronger as open source, which this edition does not mention.",
+        "nodes": [
+          {
+            "id": "rfs",
+            "label": "Requests for Startups, Fall 2026",
+            "kind": "artefact",
+            "summary": "Thirteen kinds of company Y Combinator wants to fund."
+          },
+          {
+            "id": "close",
+            "label": "Close fits",
+            "kind": "claim",
+            "summary": "A cloud for small software; multiplayer AI."
+          },
+          {
+            "id": "partial",
+            "label": "Partial and adjacent",
+            "kind": "claim",
+            "summary": "Proving you are human, consumer AI, compliance, self-maintaining APIs."
+          },
+          {
+            "id": "none",
+            "label": "Not ours",
+            "kind": "claim",
+            "summary": "Defence, compute at sea, ageing, the physical world."
+          },
+          {
+            "id": "stack",
+            "label": "Our open source stack",
+            "kind": "concept",
+            "summary": "Vaults, keys, behaviour policies, cells, synthetic users, versioned sites."
+          },
+          {
+            "id": "founders",
+            "label": "Founder sketches",
+            "kind": "method",
+            "summary": "A tutor on vaults, care on keys, API repair on versioned releases."
+          },
+          {
+            "id": "oss",
+            "label": "The open source angle",
+            "kind": "question",
+            "summary": "Not in this edition; asked for in 2024, 2025 and Summer 2026."
+          },
+          {
+            "id": "fork",
+            "label": "The right to fork",
+            "kind": "concept",
+            "summary": "Protects customers if a company stops executing."
+          }
+        ],
+        "edges": [
+          {
+            "from": "close",
+            "to": "rfs",
+            "rel": "answers"
+          },
+          {
+            "from": "partial",
+            "to": "rfs",
+            "rel": "answers"
+          },
+          {
+            "from": "none",
+            "to": "rfs",
+            "rel": "contrasts"
+          },
+          {
+            "from": "stack",
+            "to": "founders",
+            "rel": "produces"
+          },
+          {
+            "from": "stack",
+            "to": "partial",
+            "rel": "depends-on"
+          },
+          {
+            "from": "oss",
+            "to": "rfs",
+            "rel": "extends"
+          },
+          {
+            "from": "fork",
+            "to": "oss",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-site-factory-works",
+            "web-summit-how-we-work",
+            "a-directory-of-people-and-keys",
+            "introducing-sharness",
+            "versioned-api-sites",
+            "voicedebrief-relaunch",
+            "the-fork-next-door",
+            "selling-less-code",
+            "our-companies-and-uth"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The best work tools of the last two decades won by going multiplayer.",
+            "why": "The Multiplayer AI request."
+          },
+          {
+            "text": "Open source companies move more quickly than closed source companies",
+            "why": "Y Combinator, Summer 2024."
+          },
+          {
+            "text": "wired out $25 million",
+            "why": "The Proving You're Human request."
+          }
+        ]
+      }
+    },
+    {
       "slug": "humans-in-control-of-ai",
       "title": "Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open",
       "date": "2026-12-01",
@@ -860,6 +1056,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "agent-teams-and-ours"
       ],
@@ -3274,7 +3471,9 @@
         "your-own-newsroom",
         "ci-owns-the-version"
       ],
-      "links_in": [],
+      "links_in": [
+        "our-work-and-ycs-requests"
+      ],
       "figures": [
         {
           "file": "vrs-hosts.webp",
@@ -4646,6 +4845,7 @@
         "hired-as-an-agentic-worker"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "person-graph",
         "an-anonymous-profile-vouched-for"
@@ -6664,7 +6864,9 @@
         "launching-the-sovereign-website-appliance",
         "a-sovereign-website-on-a-raspberry-pi"
       ],
-      "links_in": [],
+      "links_in": [
+        "our-work-and-ycs-requests"
+      ],
       "figures": [
         {
           "file": "mom-calendar.webp",
@@ -7787,6 +7989,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "out-of-the-box",
         "the-showroom",
         "a-european-brain",
@@ -10336,6 +10539,7 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "hired-as-an-agentic-worker",
         "fifteen-minutes-of-an-expert"
       ],
@@ -14035,6 +14239,7 @@
         "paid-by-the-read"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "ten-days-to-a-data-platform",
         "from-a-feed-to-meaning"
       ],
@@ -14703,7 +14908,9 @@
         "promptugal-news-by-place",
         "native-apps-by-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "our-work-and-ycs-requests"
+      ],
       "figures": [
         {
           "file": "uthc-map.webp",
@@ -15920,6 +16127,7 @@
         "how-a-vault-works"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "after-the-storm",
         "newsrooms-on-open-data",
         "who-steered-this",
@@ -18136,6 +18344,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "sovereign-websites-the-investment-case",
         "designing-sovereignwebsite-ai",
         "newsrooms-on-open-data",
@@ -18304,6 +18513,7 @@
         "the-email-agentic-cell"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "transcription-for-a-sector",
         "shipping-an-ios-app-with-agents",
         "build-on-voicedebrief"
@@ -19919,6 +20129,7 @@
         "ci-behaviour-policies"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "the-sgit-server-factory",
         "websites-for-the-moment",
@@ -24433,6 +24644,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "our-companies-and-uth",
         "a-portfolio-with-a-film-first",
         "the-intersection",
@@ -27281,6 +27493,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "show-me-the-evidence",
         "fork-it",
@@ -28824,6 +29037,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "workflows-locked-in-code",
         "a-crm-to-run-agile-cells",
         "a-sovereign-website-on-a-raspberry-pi",
@@ -29433,6 +29647,7 @@
         "a-teacher-and-agents-she-can-trust"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "would-you-pay-to-plug-this-newsroom-in",
         "how-a-vault-works",
         "a-teacher-and-agents-she-can-trust"
@@ -29823,6 +30038,7 @@
         "fix-the-page-yourself"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "transcription-for-a-sector",
         "ten-days-at-web-summit"
       ],
@@ -30745,6 +30961,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "always-on-agents-at-team-scale",
         "web-summit-part-five",
         "web-summit-part-four"
@@ -36916,6 +37133,7 @@
         "the-eyeballs-get-cheap"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "the-debt-has-come-due",
         "lovable-with-sharness"
       ],
@@ -37924,6 +38142,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "a-factory-that-films-its-work",
         "riskmandate-and-kosmoy",
         "governance-from-zero",
@@ -56000,6 +56219,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "versioned-api-sites",
         "villager-services-for-explorer-coders",
         "an-ipad-to-review-the-book",
@@ -57315,6 +57535,7 @@
         "the-editors-channel"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "a-web-of-trust-for-careers",
         "patient-vaults-answered",
         "one-writer-one-key",
@@ -58399,6 +58620,7 @@
         "inside-the-no-server-studio"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "no-tech-stack-to-maintain",
         "the-attack-surface-you-do-not-have",
         "inside-the-no-server-studio"
@@ -62220,6 +62442,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "an-ipad-to-review-the-book",
         "v0-12-in-numbers",
         "discovering-the-book",
@@ -63231,6 +63454,7 @@
         "the-man-behind-the-curtain"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "person-graph",
         "a-web-of-trust-for-careers",
@@ -70815,6 +71039,7 @@
         "the-controllable-founder"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "free-to-copy-paid-at-the-source",
         "generation-z-developers-again",
         "who-will-fix-your-mess",
@@ -71966,6 +72191,7 @@
         "scion-and-sgit"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "langgraph-and-us",
         "where-to-invest-in-sgit",
         "three-linkedin-pages",
@@ -84849,6 +85075,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "riskmandate-and-manus",
         "seven-iam-predictions-already-here",

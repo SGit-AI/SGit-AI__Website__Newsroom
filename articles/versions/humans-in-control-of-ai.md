@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-01 | published | 2,255 | first published | this release | [current](../humans-in-control-of-ai.md) |
+| **v1.0.0** | 2026-12-01 | published | 2,255 | first published | [`150dc95e1`](https://github.com/SGit-AI/SGit-AI__Website/commit/150dc95e1d089480324a5119449fd400bdaf40e1) | [current](../humans-in-control-of-ai.md) |
 
 [← Back to the article](../humans-in-control-of-ai.md) · [All articles](../index.md)
 
