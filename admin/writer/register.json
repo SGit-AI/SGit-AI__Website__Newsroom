@@ -100,7 +100,7 @@
    "id": "writer-10",
    "session": "https://claude.ai/code/session_01Kw9UwBsABC8j7mNaZRUJuQ",
    "opened": "2026-11-18T23:02:02Z",
-   "closed": null,
+   "closed": "2026-12-01T12:44:06Z",
    "key": {
     "alg": "ed25519",
     "public": "MCowBQYDK2VwAyEAinbgJGM7fPYteYmGZATenjMwEznJ3kJlahrnYqZMYEQ=",
@@ -113,7 +113,8 @@
     "approved": "admin/notes/2026-11-19__signed-commits/notes.md"
    },
    "account": "b",
-   "agent": "newsroom.b@sgit.ai.dinis"
+   "agent": "newsroom.b@sgit.ai.dinis",
+   "closed_because": "closed at the editor's word, 1 December 2026: writer-14 opens on the same account, b, and takes over its work (admin/notes/2026-12-01__b.journalist/memo-01.md)"
   },
   {
    "id": "writer-11",
@@ -157,7 +158,7 @@
    "id": "writer-13",
    "session": "https://claude.ai/code/session_01Kw9UwEhox7aFQtXsNDZr1t",
    "opened": "2026-11-28T19:21:52Z",
-   "closed": null,
+   "closed": "2026-12-01T12:44:06Z",
    "key": {
     "alg": "ed25519",
     "public": "MCowBQYDK2VwAyEAPN7GA/oEzxsa9LPJ/dOefNdsnoAXF61eob6F4uM9cZc=",
@@ -170,7 +171,22 @@
     "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDzexgP6BM8bGvSzyf3TnnzXbJ6AFxetXqG+heLjPXGX",
     "since": "2026-11-28T19:22:36Z",
     "approved": "admin/notes/2026-11-19__signed-commits/notes.md"
-   }
+   },
+   "closed_because": "closed at the editor's word, 1 December 2026: the session is out of context and the newsroom's writing passes to writer-14 (admin/notes/2026-12-01__b.journalist/memo-01.md)"
+  },
+  {
+   "id": "writer-14",
+   "session": "https://claude.ai/code/session_01Kw9UwB7FESBYzqHK2qCdx8",
+   "opened": "2026-12-01T12:44:06Z",
+   "closed": null,
+   "key": {
+    "alg": "ed25519",
+    "public": "MCowBQYDK2VwAyEAswFPRJf8ffN52x+iGO8bN4F1hry13nJSzY95zsmL4I8=",
+    "fingerprint": "sha256:b60e98df22c28850b45b3595678424ca"
+   },
+   "approved": "admin/notes/2026-12-01__b.journalist/memo-01.md",
+   "account": "b",
+   "agent": "b.journalist@SGit.ai.dinis"
   }
  ]
 }
