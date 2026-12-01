@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting "is driving a majority of what we're seeing". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.
-version: v999.0.0
+version: v0.14.228
 license: https://creativecommons.org/licenses/by/4.0/
 tags: non-functional-requirements, technical-debt, security, vulnerabilities, open-source, economics, legacy, wardley-maps, agents, article
 status: published

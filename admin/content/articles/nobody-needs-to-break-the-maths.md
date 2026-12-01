@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: When a friend sent me a story about Anthropic's encryption "breakthrough" and asked for my take, I answered with a cartoon: XKCD's "Security", where the crypto nerd imagines attackers building a million-dollar cluster to crack his laptop, and in reality they hit him with a five-dollar wrench until he gives them the password. The research is real. Anthropic has published four papers and a Lean 4 formalisation of quantum algorithms, found by an internal research Claude model, for the structured lattice problems under the post-quantum standards ML-KEM and ML-DSA. The papers themselves call the algorithms "galactic": asymptotic, and "not practical for the parameter sets of ML-KEM and ML-DSA". A review group's statement says the attack "falls far short of compromising the current NIST standards". The point is that cryptography is one small layer of security, and usually the strongest one. Attackers go around it: through the application, the credentials, the data that should never have been there. So design applications to minimise sensitive data, use tokens instead of real data, and segment systems so that a stolen secret is not worth much. And remember that the best-funded attackers have been going around the maths for more than a decade, as the Snowden disclosures showed in 2013. The lesson is the same as the vulnerability flood: invest in the non-functional requirements, including the ability to change your cryptography quickly.
-version: v999.0.0
+version: v0.14.228
 license: https://creativecommons.org/licenses/by/4.0/
 tags: security, cryptography, post-quantum, ai, non-functional-requirements, data-minimisation, tokenisation, segmentation, article
 status: published

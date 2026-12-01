@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: When Portugal's security intelligence service, the SIS, warned in November about ARTEX, an open source AI tool that finds and exploits vulnerabilities on its own, a friend asked me in a chat whether we are under attack. My answer was yes, "for the last 10+ years, we are just seeing the next generation of tools". This is the history behind that answer. Code Red infected more than 359,000 machines in fourteen hours in 2001, 31 days after its patch was published. SQL Slammer doubled every 8.5 seconds in 2003 and reached more than 90 percent of vulnerable hosts in ten minutes, six months after its patch. Metasploit turned exploits into modules anyone could select and fire. Exploit kits, ransomware as a service and booter services sold attacks by subscription; Angler alone targeted up to 90,000 victims a day. Mirai built a botnet of up to 600,000 devices from default passwords. WannaCry hit at least 81 NHS trusts in 2017, 59 days after its patch. Each generation lowered the skill needed and raised the scale, and the SIS itself says the AI tools "do not create new forms of attack". The pattern is not perfect, and the exceptions are listed. But the lesson holds: the problem is not the new tools. It is the lack of investment in engineering and non-functional requirements, of which security is one, and the commercial models that never paid for them.
-version: v999.0.0
+version: v0.14.228
 license: https://creativecommons.org/licenses/by/4.0/
 tags: security, history, ai, artex, worms, ransomware, botnets, metasploit, non-functional-requirements, portugal, article
 status: published
