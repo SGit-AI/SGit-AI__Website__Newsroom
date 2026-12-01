@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: In a chat I wrote that we are building "the 1% to 10% of Atlassian, Slack, SalesForce, Gmail and GCalendar that is actually useful and we need". The percentages are my estimate for our own use, not a measurement. The big suites are built for everyone, so each team uses a small part of each and pays for the rest, in seats, settings and complexity. With large language models we can now build the exact screens and workflow one use case needs, on top of those vendors' own APIs and sign-in, and then, as the features settle, let the tool get smaller, until what is left is plain code that runs without anyone opening a screen. Our films are the extreme case: AI writes the code once, and the film is drawn by it. The first examples are our own tools, each with a public site: a CRM that opens its data from the user's own encrypted store, and mail and calendar tools shown on synthetic data. The obvious objection is maintenance: many small tools mean many places for an API change to break. I take it head on: shrinking is what keeps the number of things to maintain down, AI lowers the cost of upkeep, and neither is proven yet at scale. None of this is a verdict on the suites, which are the right choice for many teams. And articles like this one also keep everybody in the team, people and agents, aligned on where we are going.
-version: v999.0.0
+version: v0.14.232
 license: https://creativecommons.org/licenses/by/4.0/
 tags: software, workflow, small-software, llms, crm, email, calendar, sovereign-website, open-source, article
 status: published
