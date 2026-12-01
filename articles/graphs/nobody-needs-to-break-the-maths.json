@@ -1,0 +1,138 @@
+{
+  "slug": "nobody-needs-to-break-the-maths",
+  "teaser": "Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.",
+  "topics": [
+    "site-and-engineering",
+    "news-and-evidence"
+  ],
+  "core_idea": "An AI-found quantum algorithm for the lattices under ML-KEM and ML-DSA moves the research frontier but is not a practical attack; attackers go around cryptography, so the defences that matter are design decisions: minimise data, tokenise, segment, and be able to change algorithms quickly.",
+  "nodes": [
+    {
+      "id": "wrench",
+      "label": "The five-dollar wrench",
+      "kind": "concept",
+      "summary": "XKCD 538: attackers go around the maths."
+    },
+    {
+      "id": "papers",
+      "label": "Anthropic lattice papers",
+      "kind": "artefact",
+      "summary": "Quantum algorithms, found by a Claude model, formalised in Lean 4."
+    },
+    {
+      "id": "galactic",
+      "label": "Not practical",
+      "kind": "claim",
+      "summary": "\"Galactic\", not practical for the standards."
+    },
+    {
+      "id": "layer",
+      "label": "Cryptography is one layer",
+      "kind": "claim",
+      "summary": "Usually the strongest part of a system."
+    },
+    {
+      "id": "design",
+      "label": "Design so data is not worth stealing",
+      "kind": "method",
+      "summary": "Minimise, tokenise, segment."
+    },
+    {
+      "id": "snowden",
+      "label": "Snowden disclosures",
+      "kind": "example",
+      "summary": "State attackers went around the maths, and at the standards."
+    },
+    {
+      "id": "agility",
+      "label": "Crypto agility",
+      "kind": "method",
+      "summary": "Inventory, tests and a pipeline to change algorithms."
+    },
+    {
+      "id": "hndl",
+      "label": "Harvest now, decrypt later",
+      "kind": "question",
+      "summary": "Why key exchange should move now, with hybrids."
+    },
+    {
+      "id": "agent",
+      "label": "An over-permissioned agent",
+      "kind": "example",
+      "summary": "Handed the decrypted data."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wrench",
+      "to": "layer",
+      "rel": "example-of"
+    },
+    {
+      "from": "papers",
+      "to": "galactic",
+      "rel": "produces"
+    },
+    {
+      "from": "galactic",
+      "to": "layer",
+      "rel": "leads-to"
+    },
+    {
+      "from": "design",
+      "to": "layer",
+      "rel": "answers"
+    },
+    {
+      "from": "snowden",
+      "to": "wrench",
+      "rel": "example-of"
+    },
+    {
+      "from": "agility",
+      "to": "hndl",
+      "rel": "answers"
+    },
+    {
+      "from": "agility",
+      "to": "papers",
+      "rel": "answers"
+    },
+    {
+      "from": "agent",
+      "to": "wrench",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-debt-has-come-due",
+      "patch-for-breakfast",
+      "the-next-generation-of-tools"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+      "why": "What the papers themselves say."
+    },
+    {
+      "text": "the reported attack falls far short of compromising the current NIST standards",
+      "why": "The review group on practical impact."
+    },
+    {
+      "text": "burrowed its way into nearly all the security architecture",
+      "why": "Der Spiegel on the NSA catalogue."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fdw-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fdw-layers.webp",
+      "caption": "Cryptography is one layer; attackers go around it, to the application, the identities and the data.",
+      "kind": "diagram"
+    }
+  ]
+}

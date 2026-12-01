@@ -75,7 +75,9 @@ So that is my practical answer to Nadzeya's question. Using third-party services
 
 Startups & strategySite & engineering[This article as a graph →](graphs.md#simplified-or-outsourced)
 
-No other article links here yet.
+### Continued by
+
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](the-debt-has-come-due.md) We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

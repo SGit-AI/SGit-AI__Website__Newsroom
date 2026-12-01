@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom</title>
+<meta name="description" content="For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting "is driving a majority of what we're seeing". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/the-debt-has-come-due.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/the-debt-has-come-due.html">
+<meta property="og:title" content="The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom">
+<meta property="og:description" content="For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting "is driving a majority of what we're seeing". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/the-debt-has-come-due.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/the-debt-has-come-due.jpg">
+<link rel="alternate" type="text/markdown" href="the-debt-has-come-due.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom", "headline": "The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom", "description": "For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting \"is driving a majority of what we're seeing\". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.", "url": "https://newsroom.sgit.ai/articles/the-debt-has-come-due.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/index.html#all">Every article</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../newsroom/index.html">How it runs<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../newsroom/index.html#roles">The roles</a>
+      <a class="sl" href="../newsroom/policies.html">Behaviour policies</a>
+      <a class="sl" href="../newsroom/publish.html">How to publish</a>
+      <a class="sl" href="../newsroom/board.html">The board</a>
+      <a class="sl" href="../newsroom/log.html">The run log</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review: ChatGPT, Perplexity and the gate</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../design/index.html">Design<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../thesis/index.html">The thesis: sell the graph</a>
+      <a class="sl" href="../corrections/index.html">Corrections must propagate</a>
+      <a class="sl" href="../provenance/index.html">Provenance is the product</a>
+      <a class="sl" href="../economics/index.html">Paying the fact creator</a>
+      <a class="sl" href="../rights/index.html">Content rights: CC-Signed</a>
+      <a class="sl" href="../databases/index.html">Databases with no server</a>
+      <a class="sl" href="../shipped/index.html">What runs, what is designed</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../replicate/index.html">Replicate<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../meter/index.html">SG Meter: the reading meter</a>
+      <a class="sl" href="../meter/security.html">The meter's security model</a>
+      <a class="sl" href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+      <a class="sl" href="../demos/vaults/newsroom-synthetic-users/index.html">The study: five readers tested this site</a>
+      <a class="sl" href="../mvps/seed-companies.html">Seed companies</a>
+      <a class="sl" href="../newsroom-api/index.html">The reader API: a map, and a review</a>
+      <a class="sl" href="../passkey/index.html">The passkey lab</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../archive/index.html">The archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../world-news-day/stories/free-to-republish-is-not-a-licence.html">World News Day: free to republish is not a licence</a>
+      <a class="sl" href="../world-news-day/method.html">World News Day: the method</a>
+      <a class="sl" href="../archive/2026-08-22-home.html">The first home page (Aug 2026)</a>
+      <a class="sl" href="../governance/index.html">The Governance Wire (Aug 2026)</a>
+      <a class="sl" href="../portugal/index.html">Portugal Startups (Sep 2026)</a>
+      <a class="sl" href="../documents/index.html">The brief pack (Aug 2026)</a>
+      <a class="sl" href="../library/index.html">The library: prior art (2025)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/participant.html">About<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      <a class="sl" href="../engineering/index.html">Engineering: issues &amp; releases</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us</p>
+ <h1>The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-01 &middot; <a href="versions/the-debt-has-come-due.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">non-functional-requirements</span><span class="chip">technical-debt</span><span class="chip">security</span><span class="chip">vulnerabilities</span><span class="chip">open-source</span><span class="chip">economics</span><span class="chip">legacy</span><span class="chip">wardley-maps</span><span class="chip">agents</span><span class="chip">article</span></p>
+ <p class="abstract"><em><b>Abstract:</b> For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting "is driving a majority of what we're seeing". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.</em></p>
+<figure class="shot" data-shot="tdcd-intersections.webp" data-dir="images/" data-alt="The argument and the articles behind it: a reward system that paid for features, and the debt it left." data-kind="diagram"><figcaption>The argument and the articles behind it: a reward system that paid for features, and the debt it left.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>We rewarded features, not non-functional requirements.</b> Security, reliability and maintainability are invisible on the screen, so nobody paid for them.</li>
+<li><b>Both sides of the market fell short.</b> Commercial software had the money but rewarded lock-in; open source cared about quality but had no money.</li>
+<li><b>Blame the economic model, not the companies.</b> The people who knew where the problems were did not have the seat at the table.</li>
+<li><b>The debt has come due.</b> More than 100,000 CVE identifiers in 2026 by 13 November, more than double 2025, much of it from AI-assisted hunting.</li>
+<li><b>Vulnerabilities are the canaries; the bugs are the problem.</b> What gets disclosed is the part the rules make visible.</li>
+<li><b>Big-bang rewrites are the mistake.</b> Map what depends on the old system and move it off, one function at a time.</li>
+<li><b>In my view, open source with agents is the way out.</b> Tests, pipelines and documentation are now affordable, if the money reaches the maintainers.</li>
+<li><b>This is not a new argument here.</b> The newsroom has made the case since October; the links are below.</li>
+</ul>
+<h2 id="rewarded">What we rewarded</h2>
+<p>The real challenge in software, and one we will see more and more of, is that for decades we rewarded user experience and features over the non-functional requirements. Those are everything a user does not see on the screen: security, reliability, performance, maintainability, the ability to test and change the code. They "were always invisible to the user", and yet users experience them "every day in the quality of the software".</p>
+<p>On the commercial side, the side with the revenue, there has been "a laser-sharp focus" on the product, which is not a bad thing in itself. But a lot of software, explicitly or implicitly, was designed to lock in the customer, and over time you always reward the features that bring more customers, because, in my words, "we didn't create an economic model to pay for that".</p>
+<p>Open source, on the other side, often cared more about these things, but "they didn't have enough revenue streams". This newsroom put a number on that gap in October: Germany spends about €27 million a year on its federal website platform, built on PHP, and contributed about €112,000 a year to PHP's security, a ratio of about 241 to 1 (<a href="the-maintenance-deficit-with-evidence.html">the maintenance deficit, with evidence</a>).</p>
+<p>So the storm came from both sides: no economic model that paid for software to be well maintained, or "paid for software to have less features, not more", and an open source world without the people and money to do the work.</p>
+<h2 id="seat">Who had the seat at the table</h2>
+<p>I do not blame the companies. "I blame the economic model, right? And the reward system."</p>
+<p>Many of the vulnerabilities that get found are not sophisticated. They exist because nobody looked, or, more often, because the people who should have looked, or who already knew, "didn't have enough power in the seat at the table". That is the key premise of this article. The seat went to the products, the features and what the customers asked for, not to the engineers who knew where the weak points were.</p>
+<p>It is also human. "It's never easy to admit your mistakes. It's never easy to admit that you haven't invested in the past, especially when some of the bugs and some of the issues are pretty damning."</p>
+<h2 id="quietly">What gets disclosed, and what does not</h2>
+<p>When a company says it has patched a vulnerability, it says so largely because it has to. In Europe that is now law: since 11 September 2026, manufacturers under the Cyber Resilience Act must report actively exploited vulnerabilities and severe incidents (<a href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">European Commission</a>).</p>
+<p>The question nobody has to answer is the other one: how many bugs are being fixed, and how many other issues are found and quietly put "under the rug". Ordinary bugs have no disclosure regime. The vulnerabilities we hear about are the part of the iceberg the rules make visible. I do not know the answer for any company; that is the point.</p>
+<h2 id="due">The debt has come due</h2>
+<p>When people talk about technical debt, "well, guess what? The debt is expired now", as I put it: the bill has arrived. We have decades of software built under that reward system, and the tools for finding its weaknesses have changed.</p>
+<p>A CVE is a public identifier for one disclosed vulnerability. More than 100,000 CVE identifiers had been published in 2026 by 13 November, "more than double 2025's total", by VulnCheck's count reported in <a href="https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882">The Register</a>; Black Kite counted 100,009 by 18 November (<a href="https://blackkite.com/reports/100k-cve-report-2026">Black Kite</a>). VulnCheck's director of coordinated vulnerability disclosure, Josh Bressers, told The Register: "There's no denying the fact that vulnerability hunting with AI is driving a majority of what we're seeing." Counts also grow for other reasons, such as more organisations assigning identifiers, so the total is a signal, not a measure of risk.</p>
+<p>A separate measure, in different units: Anthropic's Glasswing project reported 23,019 vulnerabilities of all severities found by 22 May, of which it estimated 6,202 high or critical (<a href="https://www.anthropic.com/research/glasswing-initial-update">Anthropic</a>). By 2 November it had disclosed 5,087 across 680 open source projects, and knew of 629 that had been patched (<a href="https://red.anthropic.com/2026/cvd/">Anthropic's disclosure dashboard</a>). Every one of those patches is work for a maintainer, often an unpaid one.</p>
+<p>The flood is not the same as a catastrophe. According to the same report in The Register, about 1.4 percent of 2026's CVEs, 1,363, are in VulnCheck's own catalogue of known exploited vulnerabilities (its KEV list). But the time to exploitation is shrinking, from a median of 120 days in 2025 to 80 in the first half of 2026, and The Register reports CrowdStrike's finding that, from January to June, 88 percent of the exploitation it saw using public proof-of-concept code came within 48 hours of that code's release. The window in which an organisation that cannot patch is safe is closing.</p>
+<p>And the debt was already the biggest line in the budget. The US Government Accountability Office reports that federal agencies spend more than $100 billion a year on IT and cyber investments, and typically about 80 percent of it on operating and maintaining existing systems (<a href="https://www.gao.gov/products/gao-25-107795">GAO-25-107795</a>).</p>
+<h2 id="canaries">The canaries and the bugs</h2>
+<p>I have always seen vulnerabilities as the canaries in the coal mine: edge cases with large implications, and the ones that get the headlines. "But if you really want to look at the real problem, look at the bugs, right? And also look at the type of bugs that we have."</p>
+<p>In my view, software ships bugs that other industries would not accept in their products. We get away with it because customers have little choice: often there is no real competition, or changing is very hard, most people cannot see what is going on and "just click OK", and with SaaS services "it's all done behind the scenes".</p>
+<h2 id="rewrites">Big-bang rewrites are the mistake</h2>
+<p>Replacing the old system in one go is not the answer; it is part of the problem. The economic model was "all based on replacing software", and we made the same mistake over and over. The people who understood a system leave or are let go. A refresh begins with the story that the old one was bad, which is always easy to tell about an under-invested product. And the new project starts on technology that "is going to be legacy by the time you finish it".</p>
+<p>If you try to replace a system you do not understand, without good tests, without non-functional requirements by design, without good CI pipelines, the idea that a new one will work "even if it has better tech, is a dream". It fails when it meets the real world: it does not work, or not as well as the old one, or not for all the cases the old one handled.</p>
+<p>I remember one replacement that was done properly. When the team mapped the legacy system, "there were 456 mission critical business functions that depend on it". So much for just replacing it. They moved those functions off one by one, refactoring each out, until they could unplug the old system. That is the town planner's work, the stage where code is industrialised and where removing code and features is part of the job, as this newsroom described in <a href="liability-or-asset-on-the-map.html">code is a liability, until it is not</a>. It is also why the ability to change safely is the investment that matters, as in <a href="patch-for-breakfast.html">patch for breakfast</a>: without tests and a pipeline, a patch is surgery.</p>
+<h2 id="agents">Foundations not built for agents</h2>
+<p>There is a second debt. Most of our fundamental databases, systems and workflows "were not designed for the agents", which is the argument of <a href="ultimate-insider-three-collisions.html">the ultimate insider</a>. Many databases have no version control, cannot take more than a fixed number of requests per second, and cannot roll back, and they are joined by "interconnections that nobody understands". Agents meet those foundations at a speed and scale no human insider ever did.</p>
+<h2 id="way-out">The way out, in my view</h2>
+<p>The solution "is not to throw more money to this in the way that we've done before, because it's not going to work". I think open source is the key, and that agents open a new period for software development, because they make affordable the work the old model never paid for.</p>
+<p>This rests on my own experience, so I state it as my view, not as a measured result. In the code I work on now, I have never had so much documentation, so many workflows and so many checks in place: so many non-functional requirements. There are still bugs, but "we have a pipeline that allows this to be fixed, and we have all sorts of checks and balances, and this will scale a lot more".</p>
+<p>The money has to reach the people who maintain the code. curl, for one, ended its bug bounty in January 2026, and its maintainer explains why in his own words (<a href="https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/">Daniel Stenberg</a>). This newsroom's proposals for that are a line for maintaining the core platforms in every project's budget, delivering something every month (<a href="maintaining-the-core-platforms.html">maintaining the core platforms</a>), and versions signed off by their maintainers, with buyers who require the signature, so money flows down the chain (<a href="who-maintains-the-php-you-run.html">who maintains the PHP you run?</a>). Selling customised open source with fewer features is another: it ties the pipeline and the non-functional requirements to revenue (<a href="selling-less-code.html">selling less code</a>). I have an interest there, which is stated below.</p>
+<p>Software runs the world, so we have to start doing it properly, and that means knowing which stage a piece of code is at: when to vibe code (explore quickly with AI, knowing the result is a draft), when to productise it, and when to industrialise it. At the last stage the code is read and owned, not generated and forgotten. "It's actually about having proper non-functional requirements."</p>
+<p><b>If you buy software</b>, three questions help: how quickly does the vendor patch, and can it show you; how is the product tested before each release; and how would you leave, with your data, if you had to.</p>
+<h2 id="not-new">It is not new</h2>
+<p>None of this is a new argument here. The figure at the top shows how these pieces connect. In date order:</p>
+<ul>
+<li><a href="the-maintenance-deficit-with-evidence.html">The maintenance deficit, with evidence</a> (23 October): open source's business model fails the people who maintain it, 241 to 1.</li>
+<li><a href="who-maintains-the-php-you-run.html">Who maintains the PHP you run?</a> (23 October): versions signed off by their maintainers, and money that flows down the chain.</li>
+<li><a href="patch-for-breakfast.html">Patch for breakfast</a> (24 October): nobody refuses to patch on purpose; without tests and a pipeline, a patch is surgery.</li>
+<li><a href="simplified-or-outsourced.html">Simplified, or outsourced?</a> (25 October): map the risk before you move it.</li>
+<li><a href="you-can-feel-good-engineering.html">You can feel good engineering</a> (27 October): agent teams make the engineering gaps show.</li>
+<li><a href="selling-less-code.html">Selling less code</a> (30 October): every feature costs maintenance and attack surface.</li>
+<li><a href="town-planners-for-mission-critical-code.html">Town planners for mission-critical code</a> (14 November): read, certify and test every line, and use AI to scale that work.</li>
+<li><a href="maintaining-the-core-platforms.html">Maintaining the core platforms</a> (22 November): a budget line for the platforms every project runs on.</li>
+<li><a href="liability-or-asset-on-the-map.html">Code is a liability, until it is not</a> (28 November): explorers, villagers and town planners.</li>
+<li><a href="ultimate-insider-three-collisions.html">The ultimate insider</a> (first published on sgit.ai): agents, and infrastructure that cannot hold them.</li>
+</ul>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li>It does not say AI-found vulnerabilities are mostly being exploited: about 1.4 percent of 2026's CVEs are in VulnCheck's known-exploited list.</li>
+<li>CVE totals count published identifiers; they differ by source and date, and grow for reasons other than AI.</li>
+<li>It makes no claim about how many bugs any named company fixes quietly; that is the question, not a finding.</li>
+<li>That agents make non-functional requirements affordable is my view from my own projects, not a measured result.</li>
+<li>The 456 business functions are from my own experience; the system and organisation are not named.</li>
+<li>I have an interest: we sell customised open source software and the pipelines described here.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li>Dinis Cruz's words, dictated on 1 December 2026, quoted as recorded or paraphrased where noted.</li>
+<li>The Register, "This year's bug count just passed 100K", Jessica Lyons, 13 November 2026: <a href="https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882">theregister.com</a> (the VulnCheck count, Josh Bressers' words, the KEV share, time to exploitation, CrowdStrike's 48-hour figure).</li>
+<li>Black Kite, 100K CVE report, 18 November 2026: <a href="https://blackkite.com/reports/100k-cve-report-2026">blackkite.com</a></li>
+<li>Anthropic, Glasswing initial update, 22 May 2026: <a href="https://www.anthropic.com/research/glasswing-initial-update">anthropic.com</a> ; disclosure dashboard, updated 2 November 2026: <a href="https://red.anthropic.com/2026/cvd/">red.anthropic.com</a></li>
+<li>European Commission, Cyber Resilience Act reporting: <a href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">digital-strategy.ec.europa.eu</a></li>
+<li>US GAO, GAO-25-107795, 17 July 2025: <a href="https://www.gao.gov/products/gao-25-107795">gao.gov</a></li>
+<li>Daniel Stenberg, "The end of the curl bug-bounty", 26 January 2026: <a href="https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/">daniel.haxx.se</a></li>
+<li>All read on 1 December 2026. First research by writer-10's researcher; every figure checked against its source by this writer's researcher. Before publication the draft was read by a panel of five synthetic readers (a CTO, a CISO, an open source maintainer, a small business owner and a sceptical engineer); this version answers their main points: clearer units, the rewrite claim made precise, the remedy marked as my view, the maintainers' load, plain definitions and questions for buyers.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-01" topics="site-and-engineering startups-and-strategy" title="The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span><span class="tchip">Startups &amp; strategy</span> <a href="graphs.html#the-debt-has-come-due">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="the-maintenance-deficit-with-evidence.html">The maintenance deficit, with evidence: a follow-up to Dion Wiggins on why open source's business model fails the people who maintain it, checked against the PHP story's own data</a> <span class="dim">Dion Wiggins' maintenance deficit ratio, checked, with the PHP story's evidence, and why open source's business model pays the wrong layer.</span></li><li><a href="liability-or-asset-on-the-map.html">Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners</a> <span class="dim">Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.</span></li><li><a href="patch-for-breakfast.html">Patch for breakfast: nobody refuses to patch because they want to, a patch is surgery without tests and a pipeline, and why the PHP crisis is the moment to invest in being able to change</a> <span class="dim">Nobody refuses to patch by choice: without tests and a pipeline a patch is surgery. The PHP crisis is the moment to invest, not patch once.</span></li><li><a href="ultimate-insider-three-collisions.html">The ultimate insider: agents, the infrastructure that cannot hold them, and risk management that cannot keep up</a> <span class="dim">Agents, the infrastructure meant to contain them, and risk management run on spreadsheets are arriving at once, and together they are one scenario.</span></li><li><a href="maintaining-the-core-platforms.html">Maintaining the core platforms as a cost item in every project: a line sized to the project, delivering something every month, and what four weeks of php2shell data say happens without it</a> <span class="dim">Every project should budget for maintaining the platforms it runs on, sized to it and visible monthly; a month of php2shell data shows the gap.</span></li><li><a href="who-maintains-the-php-you-run.html">Who maintains the PHP you run? A version signed off by the people who maintain it, buyers who require that signature, and money that flows down the chain: a follow-up to the maintenance deficit</a> <span class="dim">Versions signed off by their maintainers, buyers who require it, and money that flows down the chain, scaled by Gen AI.</span></li><li><a href="selling-less-code.html">Selling less code: the economics of customised open source, where the customer pays for the features they use, the maker certifies what it ships, and the pipeline is finally tied to revenue</a> <span class="dim">The economics of customised open source: the customer pays for the features they use, the maker certifies it, and the pipeline is tied to revenue.</span></li><li><a href="simplified-or-outsourced.html">Simplified, or outsourced? A reply to Nadzeya Stalbouskaya on removing servers and databases: the risk is real, so map it, move only to real commodities, and ask who would certify what you now depend on</a> <span class="dim">A reply to Nadzeya Stalbouskaya: removing servers simplifies only if you move to real commodities, so map it and ask who would certify it.</span></li><li><a href="you-can-feel-good-engineering.html">You can feel good engineering: the weight, the speed and the smoothness of it, why agent teams make the gaps show, and how to keep a constant velocity</a> <span class="dim">Good engineering has a presence you can feel; agent teams make the gaps show, and pushing the limits shows where to fix.</span></li><li><a href="town-planners-for-mission-critical-code.html">Town planners for mission-critical code: the US ground stop of 13 November is a case for teams that read, certify and test every line, and for using AI to make that work scale, not to skip it</a> <span class="dim">The US ground stop is a case for town planner teams that certify every line, and for AI that makes that work scale.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="the-next-generation-of-tools.html">The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix</a> <span class="dim">From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.</span></li><li><a href="nobody-needs-to-break-the-maths.html">Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security</a> <span class="dim">Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.</span></li></ul></div></div>
+ <p class="small dim"><a href="index.html">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 549 &middot; <a href="../for/make.html#r=549">start a reading list with it</a></p>
+</section>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/the-debt-has-come-due.jpg" download>the-debt-has-come-due.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.</aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="index.html">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="the-debt-has-come-due.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/index.html#all">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

@@ -22,3 +22,6 @@ One line per article, added in the claiming writer's own signed commit before it
 | one-campus-scotlands-homes (article-first for the data-centres film 2, Gen Z, from the checked fact sheet) | writer-13 (journalist@newsroom, account riskmandate) | 30 Nov 2026 | published |
 | agent-teams-and-ours (a reply to Heriberto Madrigal's Sanai agent-team post, with the org chart of 29 Nov, at Dinis's word on 1 Dec 2026) | writer-13 (journalist@newsroom, account riskmandate) | 1 Dec 2026 | published |
 | one-person-many-accounts (how agents are organised across accounts, with the accounts and Web Summit charts, at Dinis's word on 1 Dec 2026) | writer-13 (journalist@newsroom, account riskmandate) | 1 Dec 2026 | published |
+| the-debt-has-come-due (non-functional requirements, the reward system and the CVE flood, at Dinis's word in memo-02 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
+| nobody-needs-to-break-the-maths (Anthropic's lattice papers, the five-dollar wrench, cryptography as one layer, memo-03) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
+| the-next-generation-of-tools (a history of attack tools from Code Red to ARTEX, memo-03) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |

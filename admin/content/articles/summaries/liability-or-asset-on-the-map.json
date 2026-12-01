@@ -4,51 +4,63 @@
  "sections": {
   "top": {
    "line": "Code is a liability, until it is not",
-   "para": "Agreeing with John Crickett that vibe-coded code is a liability, the answer to Jon Ayre is that the balance turns along the Wardley map: explorer code is a working brief, villagers are the inversion point, and town planner code, read, reduced and meeting its non-functional requirements, is a net asset."
+   "para": "Agreeing with John Crickett that vibe-coded code is a liability, the answer to Jon Ayre is that the balance turns along the Wardley map: explorer code is a working brief, villagers are the inversion point, and town planner code, read, reduced and meeting its non-functional requirements, is a net asset.",
+   "hash": "d1381a845f65"
   },
   "in-short": {
    "line": "Eight lines from John's post to what I sell",
-   "para": "John is right about vibe-coded code; code is not a liability by nature; explorer code is a brief; villagers are the inversion point; town planner code has more asset than liability; non-functional requirements turn the balance; unused code stays a liability; and I sell customised open source with less of it."
+   "para": "John is right about vibe-coded code; code is not a liability by nature; explorer code is a brief; villagers are the inversion point; town planner code has more asset than liability; non-functional requirements turn the balance; unused code stays a liability; and I sell customised open source with less of it.",
+   "hash": "390fc4c4c2be"
   },
   "thread": {
    "line": "A post, a comment, and the question How so?",
-   "para": "John Crickett's post, shared by Ben Dickson on 28 November 2026, says more code is more liability and unread code is something to worry about. I agreed but said it depends on the Wardley evolution scale, and Jon Ayre asked how; the three are shown as screenshots."
+   "para": "John Crickett's post, shared by Ben Dickson on 28 November 2026, says more code is more liability and unread code is something to worry about. I agreed but said it depends on the Wardley evolution scale, and Jon Ayre asked how; the three are shown as screenshots.",
+   "hash": "80f501cb6308"
   },
   "inversion": {
    "line": "The balance turns as code evolves",
-   "para": "Wardley says how we handle things must change as they evolve. Code follows the same path: a liability at the explorer end, as John says, an asset at the town planner end when done properly, and an inversion point in between."
+   "para": "Wardley says how we handle things must change as they evolve. Code follows the same path: a liability at the explorer end, as John says, an asset at the town planner end when done properly, and an inversion point in between.",
+   "hash": "5c6edd65f34c"
   },
   "explorer": {
    "line": "Vibe-coded code is a working brief, and a liability",
-   "para": "Explorer code is a brief, not an asset: amazing, the best thing since the spreadsheet, and like a spreadsheet risky and unreviewed. Nobody should read its code, because it is about what it does; its risk grows the moment it goes into production."
+   "para": "Explorer code is a brief, not an asset: amazing, the best thing since the spreadsheet, and like a spreadsheet risky and unreviewed. Nobody should read its code, because it is about what it does; its risk grows the moment it goes into production.",
+   "hash": "cce0445ff0ad"
   },
   "villager": {
    "line": "Villagers are the inversion point",
-   "para": "When code moves to villagers, someone reads it, it is released, locked down, reviewed and tested, it gains users, repeatability and quality, and the liability starts to turn into an asset."
+   "para": "When code moves to villagers, someone reads it, it is released, locked down, reviewed and tested, it gains users, repeatability and quality, and the liability starts to turn into an asset.",
+   "hash": "773c3f2b94f8"
   },
   "town-planner": {
    "line": "Town planner code has more asset than liability",
-   "para": "Town planners read every line as a team, refactor, remove moving parts and keep code simple, effective and reliable, with models around the code and never in line. Done properly the code is understood and depended on, and the balance is positive."
+   "para": "Town planners read every line as a team, refactor, remove moving parts and keep code simple, effective and reliable, with models around the code and never in line. Done properly the code is understood and depended on, and the balance is positive.",
+   "hash": "eb543200d556"
   },
   "remove": {
    "line": "Unused code is the liability that remains, so remove it",
-   "para": "Live features and code nobody uses must still be tested, secured and maintained; Log4j was one. Town planners remove them down to the minimal code path; sgit's one use case ran 428 of 1,500 files. I sell customised open source with less code and fewer features, exactly what the deployed use case needs."
+   "para": "Live features and code nobody uses must still be tested, secured and maintained; Log4j was one. Town planners remove them down to the minimal code path; sgit's one use case ran 428 of 1,500 files. I sell customised open source with less code and fewer features, exactly what the deployed use case needs.",
+   "hash": "8ba1b60b56e2"
   },
   "nfrs": {
    "line": "The non-functional requirements turn the balance",
-   "para": "Maintainability, reliability, security, performance, operability, cost and understanding move code from liability to asset. Explorer code meets almost none, town planner code all. The danger is explorer code treated as town planner code: in production, depended on, never handed over."
+   "para": "Maintainability, reliability, security, performance, operability, cost and understanding move code from liability to asset. Explorer code meets almost none, town planner code all. The danger is explorer code treated as town planner code: in production, depended on, never handed over.",
+   "hash": "e609b5998dd2"
   },
   "answer": {
    "line": "Yes, it depends, and here is how",
-   "para": "Code is a liability where nobody reads, owns or uses it, which is all explorer code; it turns as it is read, reduced, tested and owned, and at the town planner end, with every requirement met, the balance is positive. Well-kept code is part of the solution."
+   "para": "Code is a liability where nobody reads, owns or uses it, which is all explorer code; it turns as it is read, reduced, tested and owned, and at the town planner end, with every requirement met, the balance is positive. Well-kept code is part of the solution.",
+   "hash": "ee5687a9e7cf"
   },
   "limits": {
    "line": "A short thread answered; the curve is an argument",
-   "para": "The thread is quoted from screenshots; the inversion curve is illustrative, not measured; stages are judgements that move; what I sell is described, not audited, with sgit's 428 of 1,500 the one measured number; and town planner code can drift back."
+   "para": "The thread is quoted from screenshots; the inversion curve is illustrative, not measured; stages are judgements that move; what I sell is described, not audited, with sgit's 428 of 1,500 the one measured number; and town planner code can drift back.",
+   "hash": "f83c475f9253"
   },
   "sources": {
    "line": "The thread, my notes, Wardley's post, four articles",
-   "para": "My request, screenshot and notes of 28 November 2026 kept word for word, three crops of the LinkedIn thread, Simon Wardley's post of 7 December 2023, and four earlier articles on explorer coding, villagers, town planners and the code you do not ship."
+   "para": "My request, screenshot and notes of 28 November 2026 kept word for word, three crops of the LinkedIn thread, Simon Wardley's post of 7 December 2023, and four earlier articles on explorer coding, villagers, town planners and the code you do not ship.",
+   "hash": "6faca3dbbc24"
   }
  }
 }

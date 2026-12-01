@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-01 | published | 1,524 | first published | this release | [current](../agent-teams-and-ours.md) |
+| **v1.0.0** | 2026-12-01 | published | 1,524 | first published | [`21a6a5d40`](https://github.com/SGit-AI/SGit-AI__Website/commit/21a6a5d4088c9c4875e5de330f02a4e5aa02c0bf) | [current](../agent-teams-and-ours.md) |
 
 [← Back to the article](../agent-teams-and-ours.md) · [All articles](../index.md)
 

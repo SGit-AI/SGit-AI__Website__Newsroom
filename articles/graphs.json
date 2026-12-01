@@ -55,6 +55,566 @@
   ],
   "articles": [
     {
+      "slug": "the-next-generation-of-tools",
+      "title": "The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-next-generation-of-tools.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-next-generation-of-tools.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-next-generation-of-tools.webp",
+      "teaser": "From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.",
+      "topics": [
+        "news-and-evidence",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "security",
+        "history",
+        "ai",
+        "artex",
+        "worms",
+        "ransomware",
+        "botnets",
+        "metasploit",
+        "non-functional-requirements",
+        "portugal",
+        "article"
+      ],
+      "links_out": [
+        "nobody-needs-to-break-the-maths",
+        "the-debt-has-come-due",
+        "patch-for-breakfast",
+        "maintaining-the-core-platforms"
+      ],
+      "links_in": [
+        "nobody-needs-to-break-the-maths"
+      ],
+      "figures": [
+        {
+          "file": "tngt-timeline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tngt-timeline.webp",
+          "caption": "Twenty-five years of attack tools: each wave cut the skill needed and raised the scale. Most used known flaws.",
+          "kind": "timeline"
+        }
+      ],
+      "graph": {
+        "slug": "the-next-generation-of-tools",
+        "teaser": "From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.",
+        "topics": [
+          "news-and-evidence",
+          "site-and-engineering"
+        ],
+        "core_idea": "Worms, Metasploit, exploit kits, ransomware as a service, botnets and leaked state tools each lowered the skill needed and raised the scale of attacks, mostly against known flaws and weak credentials; AI tools like ARTEX are the next generation, and the root cause is the lack of investment in engineering and non-functional requirements.",
+        "nodes": [
+          {
+            "id": "question",
+            "label": "Are we under attack?",
+            "kind": "question",
+            "summary": "Yes, for more than ten years."
+          },
+          {
+            "id": "artex",
+            "label": "ARTEX",
+            "kind": "example",
+            "summary": "An AI tool: privileged access in under three hours."
+          },
+          {
+            "id": "worms",
+            "label": "Worms",
+            "kind": "example",
+            "summary": "Code Red and Slammer used patched flaws."
+          },
+          {
+            "id": "metasploit",
+            "label": "Metasploit",
+            "kind": "artefact",
+            "summary": "The exploit as a module."
+          },
+          {
+            "id": "services",
+            "label": "Attacks as a service",
+            "kind": "concept",
+            "summary": "Exploit kits, ransomware as a service, booters."
+          },
+          {
+            "id": "botnets",
+            "label": "Botnets",
+            "kind": "example",
+            "summary": "Mirai on default passwords."
+          },
+          {
+            "id": "leaked",
+            "label": "Leaked state tools",
+            "kind": "example",
+            "summary": "EternalBlue and WannaCry."
+          },
+          {
+            "id": "pattern",
+            "label": "The pattern",
+            "kind": "claim",
+            "summary": "Less skill, more scale, known weaknesses."
+          },
+          {
+            "id": "exceptions",
+            "label": "The exceptions",
+            "kind": "claim",
+            "summary": "Zero-days and supply chains."
+          },
+          {
+            "id": "root",
+            "label": "Investment, not tools",
+            "kind": "claim",
+            "summary": "Engineering and non-functional requirements."
+          }
+        ],
+        "edges": [
+          {
+            "from": "artex",
+            "to": "question",
+            "rel": "answers"
+          },
+          {
+            "from": "worms",
+            "to": "pattern",
+            "rel": "example-of"
+          },
+          {
+            "from": "metasploit",
+            "to": "pattern",
+            "rel": "example-of"
+          },
+          {
+            "from": "services",
+            "to": "pattern",
+            "rel": "example-of"
+          },
+          {
+            "from": "botnets",
+            "to": "pattern",
+            "rel": "example-of"
+          },
+          {
+            "from": "leaked",
+            "to": "pattern",
+            "rel": "example-of"
+          },
+          {
+            "from": "exceptions",
+            "to": "pattern",
+            "rel": "contrasts"
+          },
+          {
+            "from": "artex",
+            "to": "pattern",
+            "rel": "extends"
+          },
+          {
+            "from": "pattern",
+            "to": "root",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-debt-has-come-due",
+            "nobody-needs-to-break-the-maths",
+            "patch-for-breakfast",
+            "maintaining-the-core-platforms"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "ARTEX and similar tools do not create new forms of attack.",
+            "why": "The SIS on what the AI tools change."
+          },
+          {
+            "text": "more than 359,000 machines were infected with Code-Red version 2 in just fourteen hours",
+            "why": "The first wave."
+          },
+          {
+            "text": "Infected organisations had unpatched, or unsupported Windows operating systems",
+            "why": "The NAO on WannaCry."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-debt-has-come-due",
+      "title": "The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-debt-has-come-due.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-debt-has-come-due.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-debt-has-come-due.webp",
+      "teaser": "We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "non-functional-requirements",
+        "technical-debt",
+        "security",
+        "vulnerabilities",
+        "open-source",
+        "economics",
+        "legacy",
+        "wardley-maps",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "the-maintenance-deficit-with-evidence",
+        "liability-or-asset-on-the-map",
+        "patch-for-breakfast",
+        "ultimate-insider-three-collisions",
+        "maintaining-the-core-platforms",
+        "who-maintains-the-php-you-run",
+        "selling-less-code",
+        "simplified-or-outsourced",
+        "you-can-feel-good-engineering",
+        "town-planners-for-mission-critical-code"
+      ],
+      "links_in": [
+        "the-next-generation-of-tools",
+        "nobody-needs-to-break-the-maths"
+      ],
+      "figures": [
+        {
+          "file": "tdcd-intersections.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tdcd-intersections.webp",
+          "caption": "The argument and the articles behind it: a reward system that paid for features, and the debt it left.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "the-debt-has-come-due",
+        "teaser": "We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A reward system that paid for features and lock-in, not for non-functional requirements, left decades of under-engineered software; AI-assisted vulnerability hunting is now presenting the bill; the answer is to move functions off old systems one by one and to fund open source built with agent-made tests, pipelines and documentation, with money that reaches the maintainers.",
+        "nodes": [
+          {
+            "id": "reward",
+            "label": "A reward system that paid for features",
+            "kind": "claim",
+            "summary": "Lock-in and features won the seat at the table."
+          },
+          {
+            "id": "oss-money",
+            "label": "Open source without money",
+            "kind": "concept",
+            "summary": "Quality-minded, but no revenue to pay for it."
+          },
+          {
+            "id": "seat",
+            "label": "The seat at the table",
+            "kind": "claim",
+            "summary": "The people who knew the weak points lacked power."
+          },
+          {
+            "id": "due",
+            "label": "The debt has come due",
+            "kind": "example",
+            "summary": "More than 100,000 CVE identifiers in 2026 by 13 November."
+          },
+          {
+            "id": "faster",
+            "label": "Exploitation is faster",
+            "kind": "example",
+            "summary": "Median 120 days in 2025, 80 in the first half of 2026."
+          },
+          {
+            "id": "canaries",
+            "label": "Canaries and bugs",
+            "kind": "concept",
+            "summary": "Disclosure shows only what the rules make visible."
+          },
+          {
+            "id": "rewrites",
+            "label": "Big-bang rewrites fail",
+            "kind": "claim",
+            "summary": "456 functions on one system, moved off one by one."
+          },
+          {
+            "id": "agents",
+            "label": "Foundations not built for agents",
+            "kind": "concept",
+            "summary": "No version control, no rollback."
+          },
+          {
+            "id": "wayout",
+            "label": "Open source with agents",
+            "kind": "method",
+            "summary": "Affordable tests and pipelines, money for maintainers."
+          },
+          {
+            "id": "buyers",
+            "label": "Questions for buyers",
+            "kind": "question",
+            "summary": "Patch speed, testing, and a way out."
+          }
+        ],
+        "edges": [
+          {
+            "from": "reward",
+            "to": "seat",
+            "rel": "produces"
+          },
+          {
+            "from": "reward",
+            "to": "oss-money",
+            "rel": "compared-with"
+          },
+          {
+            "from": "reward",
+            "to": "due",
+            "rel": "leads-to"
+          },
+          {
+            "from": "due",
+            "to": "faster",
+            "rel": "leads-to"
+          },
+          {
+            "from": "due",
+            "to": "canaries",
+            "rel": "example-of"
+          },
+          {
+            "from": "reward",
+            "to": "rewrites",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agents",
+            "to": "due",
+            "rel": "extends"
+          },
+          {
+            "from": "wayout",
+            "to": "reward",
+            "rel": "answers"
+          },
+          {
+            "from": "wayout",
+            "to": "oss-money",
+            "rel": "answers"
+          },
+          {
+            "from": "buyers",
+            "to": "wayout",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-maintenance-deficit-with-evidence",
+            "who-maintains-the-php-you-run",
+            "patch-for-breakfast",
+            "simplified-or-outsourced",
+            "you-can-feel-good-engineering",
+            "selling-less-code",
+            "town-planners-for-mission-critical-code",
+            "maintaining-the-core-platforms",
+            "liability-or-asset-on-the-map"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "I blame the economic model, right? And the reward system.",
+            "why": "The thesis in his words."
+          },
+          {
+            "text": "there were 456 mission critical business functions that depend on it",
+            "why": "Why big-bang rewrites fail."
+          },
+          {
+            "text": "There's no denying the fact that vulnerability hunting with AI is driving a majority of what we're seeing.",
+            "why": "VulnCheck on the cause of the CVE rise."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nobody-needs-to-break-the-maths",
+      "title": "Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/nobody-needs-to-break-the-maths.html",
+      "markdown": "https://newsroom.sgit.ai/articles/nobody-needs-to-break-the-maths.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/nobody-needs-to-break-the-maths.webp",
+      "teaser": "Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.",
+      "topics": [
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "security",
+        "cryptography",
+        "post-quantum",
+        "ai",
+        "non-functional-requirements",
+        "data-minimisation",
+        "tokenisation",
+        "segmentation",
+        "article"
+      ],
+      "links_out": [
+        "the-debt-has-come-due",
+        "the-next-generation-of-tools",
+        "patch-for-breakfast",
+        "ultimate-insider-three-collisions"
+      ],
+      "links_in": [
+        "the-next-generation-of-tools"
+      ],
+      "figures": [
+        {
+          "file": "fdw-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fdw-layers.webp",
+          "caption": "Cryptography is one layer; attackers go around it, to the application, the identities and the data.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "nobody-needs-to-break-the-maths",
+        "teaser": "Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.",
+        "topics": [
+          "site-and-engineering",
+          "news-and-evidence"
+        ],
+        "core_idea": "An AI-found quantum algorithm for the lattices under ML-KEM and ML-DSA moves the research frontier but is not a practical attack; attackers go around cryptography, so the defences that matter are design decisions: minimise data, tokenise, segment, and be able to change algorithms quickly.",
+        "nodes": [
+          {
+            "id": "wrench",
+            "label": "The five-dollar wrench",
+            "kind": "concept",
+            "summary": "XKCD 538: attackers go around the maths."
+          },
+          {
+            "id": "papers",
+            "label": "Anthropic lattice papers",
+            "kind": "artefact",
+            "summary": "Quantum algorithms, found by a Claude model, formalised in Lean 4."
+          },
+          {
+            "id": "galactic",
+            "label": "Not practical",
+            "kind": "claim",
+            "summary": "\"Galactic\", not practical for the standards."
+          },
+          {
+            "id": "layer",
+            "label": "Cryptography is one layer",
+            "kind": "claim",
+            "summary": "Usually the strongest part of a system."
+          },
+          {
+            "id": "design",
+            "label": "Design so data is not worth stealing",
+            "kind": "method",
+            "summary": "Minimise, tokenise, segment."
+          },
+          {
+            "id": "snowden",
+            "label": "Snowden disclosures",
+            "kind": "example",
+            "summary": "State attackers went around the maths, and at the standards."
+          },
+          {
+            "id": "agility",
+            "label": "Crypto agility",
+            "kind": "method",
+            "summary": "Inventory, tests and a pipeline to change algorithms."
+          },
+          {
+            "id": "hndl",
+            "label": "Harvest now, decrypt later",
+            "kind": "question",
+            "summary": "Why key exchange should move now, with hybrids."
+          },
+          {
+            "id": "agent",
+            "label": "An over-permissioned agent",
+            "kind": "example",
+            "summary": "Handed the decrypted data."
+          }
+        ],
+        "edges": [
+          {
+            "from": "wrench",
+            "to": "layer",
+            "rel": "example-of"
+          },
+          {
+            "from": "papers",
+            "to": "galactic",
+            "rel": "produces"
+          },
+          {
+            "from": "galactic",
+            "to": "layer",
+            "rel": "leads-to"
+          },
+          {
+            "from": "design",
+            "to": "layer",
+            "rel": "answers"
+          },
+          {
+            "from": "snowden",
+            "to": "wrench",
+            "rel": "example-of"
+          },
+          {
+            "from": "agility",
+            "to": "hndl",
+            "rel": "answers"
+          },
+          {
+            "from": "agility",
+            "to": "papers",
+            "rel": "answers"
+          },
+          {
+            "from": "agent",
+            "to": "wrench",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-debt-has-come-due",
+            "patch-for-breakfast",
+            "the-next-generation-of-tools"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+            "why": "What the papers themselves say."
+          },
+          {
+            "text": "the reported attack falls far short of compromising the current NIST standards",
+            "why": "The review group on practical impact."
+          },
+          {
+            "text": "burrowed its way into nearly all the security architecture",
+            "why": "Der Spiegel on the NSA catalogue."
+          }
+        ]
+      }
+    },
+    {
       "slug": "one-person-many-accounts",
       "title": "One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys",
       "date": "2026-12-01",
@@ -1633,6 +2193,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "the-debt-has-come-due",
         "data-centres-are-the-wrong-conversation",
         "we-use-ai-to-write-the-film"
       ],
@@ -2612,7 +3173,10 @@
         "who-maintains-the-php-you-run",
         "the-maintenance-deficit-with-evidence"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-next-generation-of-tools",
+        "the-debt-has-come-due"
+      ],
       "figures": [
         {
           "file": "cpl-inventory.webp",
@@ -24104,6 +24668,7 @@
         "ephemeral-town-planner-services"
       ],
       "links_in": [
+        "the-debt-has-come-due",
         "liability-or-asset-on-the-map",
         "decide-then-buy",
         "always-on-agents-at-team-scale"
@@ -36062,6 +36627,7 @@
         "the-eyeballs-get-cheap"
       ],
       "links_in": [
+        "the-debt-has-come-due",
         "lovable-with-sharness"
       ],
       "figures": [
@@ -40788,7 +41354,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "the-debt-has-come-due"
+      ],
       "figures": [
         {
           "file": "ge-loop.webp",
@@ -44009,7 +44577,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "the-debt-has-come-due"
+      ],
       "figures": [
         {
           "file": "nz-thread.webp",
@@ -46647,7 +47217,11 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "the-next-generation-of-tools",
+        "the-debt-has-come-due",
+        "nobody-needs-to-break-the-maths"
+      ],
       "figures": [
         {
           "file": "bx-surgery.webp",
@@ -48577,6 +49151,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-debt-has-come-due",
         "maintaining-the-core-platforms",
         "selling-less-code",
         "who-carries-the-risk"
@@ -48857,6 +49432,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-debt-has-come-due",
         "maintaining-the-core-platforms"
       ],
       "figures": [
@@ -105630,6 +106206,8 @@
         "introducing-fractal-semantic-graphs"
       ],
       "links_in": [
+        "the-debt-has-come-due",
+        "nobody-needs-to-break-the-maths",
         "the-ultimate-insider-case-study",
         "a-policy-beside-the-prompt",
         "the-same-argument-in-our-words",

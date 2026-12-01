@@ -2,7 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-167 articles, newest first.
+168 articles, newest first.
+
+## December 2026
+
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](../../articles/the-debt-has-come-due.md), 2026-12-01, 11 min.
 
 ## November 2026
 

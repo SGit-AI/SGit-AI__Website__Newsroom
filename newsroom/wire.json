@@ -73,6 +73,102 @@
   ],
   "articles": [
     {
+      "slug": "the-next-generation-of-tools",
+      "title": "The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix",
+      "date": "2026-12-01",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-next-generation-of-tools.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-next-generation-of-tools.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-next-generation-of-tools.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-next-generation-of-tools.json",
+      "teaser": "From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.",
+      "summary": "When Portugal's security intelligence service, the SIS, warned in November about ARTEX, an open source AI tool that finds and exploits vulnerabilities on its own, a friend asked me in a chat whether we are under attack. My answer was yes, \"for the last 10+ years, we are just seeing the next generation of tools\". This is the history behind that answer. Code Red infected more than 359,000 machines in fourteen hours in 2001, 31 days after its patch was published. SQL Slammer doubled every 8.5 seconds in 2003 and reached more than 90 percent of vulnerable hosts in ten minutes, six months after its patch. Metasploit turned exploits into modules anyone could select and fire. Exploit kits, ransomware as a service and booter services sold attacks by subscription; Angler alone targeted up to 90,000 victims a day. Mirai built a botnet of up to 600,000 devices from default passwords. WannaCry hit at least 81 NHS trusts in 2017, 59 days after its patch. Each generation lowered the skill needed and raised the scale, and the SIS itself says the AI tools \"do not create new forms of attack\". The pattern is not perfect, and the exceptions are listed. But the lesson holds: the problem is not the new tools. It is the lack of investment in engineering and non-functional requirements, of which security is one, and the commercial models that never paid for them.",
+      "topics": [
+        "news-and-evidence",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "security",
+        "history",
+        "ai",
+        "artex",
+        "worms",
+        "ransomware",
+        "botnets",
+        "metasploit",
+        "non-functional-requirements",
+        "portugal",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "the-debt-has-come-due",
+      "title": "The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us",
+      "date": "2026-12-01",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-debt-has-come-due.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-debt-has-come-due.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-debt-has-come-due.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-debt-has-come-due.json",
+      "teaser": "We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.",
+      "summary": "For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting \"is driving a majority of what we're seeing\". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "non-functional-requirements",
+        "technical-debt",
+        "security",
+        "vulnerabilities",
+        "open-source",
+        "economics",
+        "legacy",
+        "wardley-maps",
+        "agents",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "nobody-needs-to-break-the-maths",
+      "title": "Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security",
+      "date": "2026-12-01",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/nobody-needs-to-break-the-maths.html",
+      "markdown": "https://newsroom.sgit.ai/articles/nobody-needs-to-break-the-maths.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/nobody-needs-to-break-the-maths.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/nobody-needs-to-break-the-maths.json",
+      "teaser": "Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.",
+      "summary": "When a friend sent me a story about Anthropic's encryption \"breakthrough\" and asked for my take, I answered with a cartoon: XKCD's \"Security\", where the crypto nerd imagines attackers building a million-dollar cluster to crack his laptop, and in reality they hit him with a five-dollar wrench until he gives them the password. The research is real. Anthropic has published four papers and a Lean 4 formalisation of quantum algorithms, found by an internal research Claude model, for the structured lattice problems under the post-quantum standards ML-KEM and ML-DSA. The papers themselves call the algorithms \"galactic\": asymptotic, and \"not practical for the parameter sets of ML-KEM and ML-DSA\". A review group's statement says the attack \"falls far short of compromising the current NIST standards\". The point is that cryptography is one small layer of security, and usually the strongest one. Attackers go around it: through the application, the credentials, the data that should never have been there. So design applications to minimise sensitive data, use tokens instead of real data, and segment systems so that a stolen secret is not worth much. And remember that the best-funded attackers have been going around the maths for more than a decade, as the Snowden disclosures showed in 2013. The lesson is the same as the vulnerability flood: invest in the non-functional requirements, including the ability to change your cryptography quickly.",
+      "topics": [
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "security",
+        "cryptography",
+        "post-quantum",
+        "ai",
+        "non-functional-requirements",
+        "data-minimisation",
+        "tokenisation",
+        "segmentation",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "one-person-many-accounts",
       "title": "One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys",
       "date": "2026-12-01",
