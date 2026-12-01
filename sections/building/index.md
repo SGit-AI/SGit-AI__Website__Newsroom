@@ -2,7 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-54 articles, newest first.
+55 articles, newest first.
+
+## December 2026
+
+- [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](../../articles/the-part-we-use.md), 2026-12-01, 7 min.
 
 ## November 2026
 

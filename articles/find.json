@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 81,
+   "count": 82,
    "secondary_count": 115,
    "series": [
     "agent-team",
@@ -179,7 +179,7 @@
     }
    ],
    "count": 121,
-   "secondary_count": 78,
+   "secondary_count": 79,
    "series": [
     "startup-loop"
    ]
@@ -189,9 +189,9 @@
   "agents-and-policy": 335,
   "vaults-and-method": 128,
   "news-and-evidence": 84,
-  "startups-and-strategy": 220,
+  "startups-and-strategy": 221,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 157
+  "site-and-engineering": 158
  },
  "vocabulary": [
   {
@@ -649,10 +649,10 @@
     ],
     [
      "workflow",
-     11
+     12
     ]
    ],
-   "count": 45
+   "count": 46
   },
   {
    "id": "multi-agent",
@@ -732,7 +732,7 @@
    "absorbs": [
     [
      "email",
-     13
+     14
     ],
     [
      "email-fs",
@@ -763,7 +763,7 @@
      1
     ]
    ],
-   "count": 25
+   "count": 26
   },
   {
    "id": "connectors",
@@ -801,10 +801,10 @@
     ],
     [
      "crm",
-     10
+     11
     ]
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "agent-isolation",
@@ -1681,7 +1681,7 @@
    "absorbs": [
     [
      "open-source",
-     60
+     61
     ],
     [
      "long-tail",
@@ -1720,7 +1720,7 @@
      1
     ]
    ],
-   "count": 73
+   "count": 74
   },
   {
    "id": "strategy",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   543,
+   544,
    "format"
   ],
   [
@@ -1846,6 +1846,11 @@
    "format"
   ],
   [
+   "llms",
+   3,
+   "too broad to choose from"
+  ],
+  [
    "sg-meter",
    3,
    "product"
@@ -1859,11 +1864,6 @@
    "business-plan",
    2,
    "format"
-  ],
-  [
-   "llms",
-   2,
-   "too broad to choose from"
   ],
   [
    "metrics",
@@ -2454,6 +2454,10 @@
   [
    "caching",
    4
+  ],
+  [
+   "calendar",
+   1
   ],
   [
    "call-for-help",
@@ -4641,7 +4645,7 @@
   ],
   [
    "small-software",
-   1
+   2
   ],
   [
    "smes",
@@ -4649,7 +4653,7 @@
   ],
   [
    "software",
-   2
+   3
   ],
   [
    "software-engineering",
@@ -4677,7 +4681,7 @@
   ],
   [
    "sovereign-website",
-   28
+   29
   ],
   [
    "specialist-agents",
@@ -5519,7 +5523,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 470,
+   "analysis": 471,
    "business-plan": 6,
    "rfc": 1,
    "response": 28,
@@ -5529,11 +5533,43 @@
   }
  },
  "raw_tags": {
-  "distinct": 1135,
-  "uses": 4876,
+  "distinct": 1136,
+  "uses": 4886,
   "singletons": 621
  },
  "articles": {
+  "the-part-we-use": {
+   "desk": "building",
+   "desk2": "strategy",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 7, next Strategy & startups 3",
+   "tags": [
+    "agent-tooling",
+    "connectors",
+    "agentic-email",
+    "open-source"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1623,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "The part we actually use",
+    "Build exactly the part you need",
+    "Then it shrinks, until it is just code",
+    "Our tools, in public",
+    "The objection: who maintains all of it?",
+    "Not a verdict on the suites",
+    "Why articles like this matter",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "our-work-and-ycs-requests": {
    "desk": "strategy",
    "desk2": "security",

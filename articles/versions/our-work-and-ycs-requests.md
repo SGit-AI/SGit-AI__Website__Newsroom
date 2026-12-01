@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-01 | published | 2,261 | first published | this release | [current](../our-work-and-ycs-requests.md) |
+| **v1.0.0** | 2026-12-01 | published | 2,261 | first published | [`89ec99fa3`](https://github.com/SGit-AI/SGit-AI__Website/commit/89ec99fa38ff4e71a71cc7658cdf8b12f975ff79) | [current](../our-work-and-ycs-requests.md) |
 
 [← Back to the article](../our-work-and-ycs-requests.md) · [All articles](../index.md)
 

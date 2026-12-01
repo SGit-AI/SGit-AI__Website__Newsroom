@@ -27,3 +27,4 @@ One line per article, added in the claiming writer's own signed commit before it
 | the-next-generation-of-tools (a history of attack tools from Code Red to ARTEX, memo-03) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
 | humans-in-control-of-ai (a reply to the Prime Minister's call for AI safeguards, a walking tour of our work, memo-06 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
 | our-work-and-ycs-requests (our work mapped to Y Combinator's Fall 2026 Requests for Startups, with the open source angle, memo-07 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
+| the-part-we-use (the small share of the big suites we build with AI, until it is just code, memo-08 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
