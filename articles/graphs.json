@@ -616,7 +616,7 @@
     },
     {
       "slug": "one-person-many-accounts",
-      "title": "One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys",
+      "title": "One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing",
       "date": "2026-12-01",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/one-person-many-accounts.html",
@@ -641,6 +641,8 @@
       ],
       "links_out": [
         "start-stop-slow-down",
+        "one-night-on-mistral",
+        "deepseek-in-our-workflows",
         "a-holacracy-of-agents",
         "stopping-a-hundred-agents",
         "ten-days-at-web-summit",
@@ -653,9 +655,39 @@
       ],
       "figures": [
         {
+          "file": "opa-view.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-view.webp",
+          "caption": "Many people, many accounts: each person with a team, and only files, messages and sealed keys crossing.",
+          "kind": "diagram"
+        },
+        {
+          "file": "opa-more-people.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-more-people.webp",
+          "caption": "Start with one person and one account; add people, each with their own account, conductor and agents.",
+          "kind": "diagram"
+        },
+        {
+          "file": "opa-why.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-why.webp",
+          "caption": "Why several accounts: capacity across five-hour and seven-day limits, isolation, sovereignty and one brake.",
+          "kind": "concept"
+        },
+        {
+          "file": "opa-platforms.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-platforms.webp",
+          "caption": "The same pattern across platforms: Claude, ChatGPT and Mistral accounts, and narrow tasks through OpenRouter.",
+          "kind": "diagram"
+        },
+        {
           "file": "opa-accounts.webp",
           "url": "https://newsroom.sgit.ai/articles/images/opa-accounts.webp",
           "caption": "One person, many accounts: maestros across them, a conductor per project, and what may cross between them.",
+          "kind": "diagram"
+        },
+        {
+          "file": "opa-crosses.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-crosses.webp",
+          "caption": "Only three things cross between accounts: files in git, messages read as material, and keys sealed to a key.",
           "kind": "diagram"
         },
         {
@@ -793,10 +825,46 @@
       ],
       "figures": [
         {
+          "file": "rat-view.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-view.webp",
+          "caption": "Our setup at a glance: one person, maestros, a conductor per project, standing agents and Agile Cells.",
+          "kind": "diagram"
+        },
+        {
+          "file": "rat-sanai.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-sanai.webp",
+          "caption": "What Heriberto described: a Program Manager agent, roles around it, and four rules.",
+          "kind": "diagram"
+        },
+        {
+          "file": "rat-not-new.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-not-new.webp",
+          "caption": "Agent teams is one lead and a few teammates on one task; what we both run is a standing organisation.",
+          "kind": "comparison"
+        },
+        {
           "file": "rat-org.webp",
           "url": "https://newsroom.sgit.ai/articles/images/rat-org.webp",
           "caption": "Our org chart: one person, maestros across accounts, a conductor per project, standing agents and one Agile Cell.",
           "kind": "diagram"
+        },
+        {
+          "file": "rat-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-rules.webp",
+          "caption": "His four rules beside ours: three the same, and one difference, sessions that are recycled.",
+          "kind": "comparison"
+        },
+        {
+          "file": "rat-add.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-add.webp",
+          "caption": "What we would add: a behaviour policy per agent, a key per session, accounts as walls, one brake, cells.",
+          "kind": "concept"
+        },
+        {
+          "file": "rat-agree.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-agree.webp",
+          "caption": "Where we agree: clear roles, durable memory, human-owned gates, verification; and the trust layer we added.",
+          "kind": "concept"
         }
       ],
       "graph": {
@@ -4500,6 +4568,7 @@
         "free-models-your-own-key"
       ],
       "links_in": [
+        "one-person-many-accounts",
         "learning-from-wikipedia",
         "can-you-find-me"
       ],
@@ -5203,6 +5272,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "one-person-many-accounts",
         "can-you-find-me",
         "deepseek-in-our-workflows",
         "langgraph-and-us",

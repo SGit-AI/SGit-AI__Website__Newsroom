@@ -10,13 +10,14 @@
 
 # Versions of: Agent teams, and how we run ours
 
-1 published version of [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](../agent-teams-and-ours.md). The current one is **v1.0.0**.
+2 published versions of [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](../agent-teams-and-ours.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-01 | published | 1,524 | first published | [`21a6a5d40`](https://github.com/SGit-AI/SGit-AI__Website/commit/21a6a5d4088c9c4875e5de330f02a4e5aa02c0bf) | [current](../agent-teams-and-ours.md) |
+| **v1.1.0** | 2026-12-01 | minor | 1,666 | +143 / −1 words; 1 changed, 6 added, 0 removed paragraphs | this release | [what changed](agent-teams-and-ours/v1.1.0.md) · [current](../agent-teams-and-ours.md) |
+| **v1.0.0** | 2026-12-01 | published | 1,524 | first published | [`21a6a5d40`](https://github.com/SGit-AI/SGit-AI__Website/commit/21a6a5d4088c9c4875e5de330f02a4e5aa02c0bf) |  |
 
 [← Back to the article](../agent-teams-and-ours.md) · [All articles](../index.md)
 

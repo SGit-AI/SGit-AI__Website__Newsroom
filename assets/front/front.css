@@ -130,6 +130,8 @@ html:not([data-view]) .view-switch { display: none; }
 .bs .byline { font: var(--fs-sm)/1.5 var(--font-ui); color: var(--ink-3); margin: 0; }
 .bs .byline b { color: var(--ink); }
 .bs .bs-dev { margin-top: var(--sp-5); }
+.bs .bs-leads { display: grid; gap: var(--sp-6); }
+.bs .bs-leads.has-two .lead-h { font-size: clamp(26px, 5.4cqi, 38px); }
 .bs .bs-dev .dev-strip { margin: 0 0 var(--sp-3); }
 
 .bs .five { margin-top: var(--sp-6); padding-top: var(--sp-4); border-top: 1px solid var(--rule); }
@@ -238,6 +240,8 @@ html:not([data-view]) .view-switch { display: none; }
   .bs .day:not(.day-first) .day-dek { display: block; }
 }
 @container view (min-width: 860px) {
+  .bs .bs-leads.has-two { grid-template-columns: 1fr 1fr; align-items: start; }
+  .bs .bs-leads.has-two .lead-h { font-size: clamp(26px, 2.6cqi, 36px); }
   .bs .bs-top.has-dev { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--sp-6); align-items: start; }
   .bs .bs-dev { margin-top: 0; }
   .bs .five-list { grid-template-columns: repeat(5, 1fr); gap: var(--sp-4); }

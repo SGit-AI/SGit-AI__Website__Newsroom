@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.228 · 548 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 548 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -12,11 +12,11 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## Five more
 
-- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), Startups & strategy, 2026-12-01, 11 min.
 - [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), The future of news, 2026-12-01, 7 min.
-- [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), Working with agents, 2026-12-01, 4 min.
-- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), Working with agents, 2026-12-01, 5 min.
+- [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), Working with agents, 2026-12-01, 6 min.
+- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), Working with agents, 2026-12-01, 6 min.
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), Startups & strategy, 2026-11-30, 5 min.
+- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 8 min.
 
 ## The last five days
 
@@ -25,8 +25,8 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - The future of news: [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 8 min.
 - Startups & strategy: [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), 11 min.
 - The future of news: [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), 7 min.
-- Working with agents: [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), 4 min.
-- Working with agents: [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 5 min.
+- Working with agents: [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), 6 min.
+- Working with agents: [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 6 min.
 
 ### Monday 30 November 2026 (2 articles)
 
@@ -68,7 +68,7 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 
 ### [Working with agents](sections/agents/index.md) (75)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
-- [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), 2026-12-01.
+- [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), 2026-12-01.
 - [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 2026-12-01.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 2026-11-29.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), 2026-11-29.

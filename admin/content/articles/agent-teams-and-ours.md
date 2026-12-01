@@ -10,7 +10,7 @@ tags: agent-teams, claude-code, agile-cells, maestro, conductor, behaviour-polic
 status: published
 ---
 
-!shot rat-org.webp | images/ | Our org chart: one person, maestros across accounts, a conductor per project, standing agents and one Agile Cell. | diagram
+!shot rat-view.webp | images/ | Our setup at a glance: one person, maestros, a conductor per project, standing agents and Agile Cells. | diagram
 
 ## In short {#in-short}
 
@@ -30,13 +30,19 @@ What makes it work for weeks, in his words: agents are long-lived, named session
 
 I agree with almost all of it, and his chart is excellent. Here is ours, drawn the same way.
 
+!shot rat-sanai.webp | images/ | What Heriberto described: a Program Manager agent, roles around it, and four rules. | diagram
+
 ## Agent teams is not new {#not-new}
 
 His post opens "Anthropic just shipped 'agent teams' in Claude Code". It did not just ship. Agent teams first arrived in Claude Code 2.1.32, published on 5 February 2026, as an opt-in research preview behind an experimental setting, and the documentation still says it is "experimental and disabled by default". Later releases have extended it: hooks for idle and finished tasks, a model per teammate, and checks that teammates only take requests from their lead.
 
 That matters for one reason. Agent teams is one lead session with a few teammates on one task, in one place. What Heriberto describes, and what we run, is a standing organisation that lasts for weeks. The primitive is useful; it is not the organisation.
 
+!shot rat-not-new.webp | images/ | Agent teams is one lead and a few teammates on one task; what we both run is a standing organisation. | comparison
+
 ## Our setup in one chart {#chart}
+
+!shot rat-org.webp | images/ | Our org chart: one person, maestros across accounts, a conductor per project, standing agents and one Agile Cell. | diagram
 
 - **One person, me.** Direction, approvals and releases, in my own words, recorded word for word. Nothing is released without my yes.
 - **Maestros.** One per account where they run. They keep the view across accounts and teams, review, and hold the vault keys. A maestro never does a conductor's work.
@@ -53,6 +59,8 @@ The second article today is about how this works across several accounts ([one p
 - **Humans own the merge.** The same. One person says yes, and only a person sends.
 - **Trust, but verify.** The same. Critics score frames and never rewrite; synthetic users test pages as visitors would; a story editor checks every claim against its source before anything is published.
 
+!shot rat-rules.webp | images/ | His four rules beside ours: three the same, and one difference, sessions that are recycled. | comparison
+
 ## What we would add {#add}
 
 - **A behaviour policy per agent.** His roles have playbooks. Ours have Agent Behaviour Policies: "Anything not listed here is not allowed." Deny by default, and the owner's yes for any change.
@@ -61,9 +69,13 @@ The second article today is about how this works across several accounts ([one p
 - **One brake.** One file, `HOLD.md`, stops every agent on every account; one sentence cut 560 wakes a day to 76.
 - **Cells, not only roles.** Standing roles plus a cell per job, archived when it is done.
 
+!shot rat-add.webp | images/ | What we would add: a behaviour policy per agent, a key per session, accounts as walls, one brake, cells. | concept
+
 ## Where we agree most {#agree}
 
 His last line is the one I would underline: if you want agents to be part of your team, borrow from how good engineering organisations already work, "clear roles, durable memory, human-owned gates, and relentless verification". We arrived at the same place from a different start, and the parts we added are about trust: policies, keys and walls.
+
+!shot rat-agree.webp | images/ | Where we agree: clear roles, durable memory, human-owned gates, verification; and the trust layer we added. | concept
 
 ## What this does not claim {#limits}
 

@@ -303,7 +303,10 @@ class Front:
     def five(self):
         """The editor's highlights when front.json names them, otherwise the five newest after the lead."""
         out = [h for h in self.highlights if self.front.get("highlights")]
-        for a in self.newest(10, [self.lead["slug"]], agents=True):
+        second = self.second()
+        skip = [self.lead["slug"]] + ([second["slug"]] if second else [])
+        out = [h for h in out if h["slug"] not in skip]
+        for a in self.newest(12, skip, agents=True):
             if len(out) >= 5:
                 break
             if all(x["slug"] != a["slug"] for x in out):
@@ -338,8 +341,24 @@ class Front:
         return html, "\n".join(md) + "\n"
 
     # ---- A · Broadsheet ----
+    def second_lead(self, a):
+        """The second article at the top, beside the lead (the editor's word of 1 December 2026: two at the top)."""
+        if not a:
+            return ""
+        return (f'<article class="lead lead-2" aria-labelledby="bs-lead2-h">{self.card(a, "")}'
+                f'<p class="kicker">{self.sec_label(a, "lead-sec")} &middot; Also new</p>'
+                f'<h2 class="lead-h lead-h2" id="bs-lead2-h"><a href="{a["url"]}">{esc(a["head"])}</a></h2>'
+                f'<p class="standfirst">{esc(a["dek"] or a["teaser"])}</p>'
+                f'<p class="byline">By <b>{esc(a["author"])}</b> &middot; {day_mid(a["date"])} &middot; {mins(a["minutes"])} read</p></article>')
+
+    def second(self):
+        """The newest article after the lead, shown beside it at the top."""
+        nxt = self.newest(1, [self.lead["slug"]], agents=False)
+        return nxt[0] if nxt else None
+
     def broadsheet(self):
         e, m, lead = self.edition, self.mast, self.lead
+        second = self.second()
         neutral = self.personas[0]
         jump = "".join(f'<a href="#sec-{x["id"]}" style="--sc:{esc(x["colour"])}">{esc(x["label"])}</a>' for x in self.sections)
         five = "".join(
@@ -385,6 +404,7 @@ class Front:
   <nav class="sec-jump" aria-label="The eight sections">{jump}</nav>
 </header>
 <div class="bs-top{" has-dev" if dev else ""}">
+  <div class="bs-leads{" has-two" if second else ""}">
   <article class="lead" aria-labelledby="bs-lead-h">
     {self.card(lead, "")}
     <p class="kicker">{self.sec_label(lead, "lead-sec")} &middot; {"The editor&rsquo;s lead" if lead["by"] == "editor" else "The newest"}</p>
@@ -392,6 +412,8 @@ class Front:
     <p class="standfirst">{esc(lead["dek"] or lead["teaser"])}</p>
     <p class="byline">By <b>{esc(lead["author"])}</b> &middot; {day_mid(lead["date"])} &middot; {mins(lead["minutes"])} read</p>
   </article>
+  {self.second_lead(second)}
+  </div>
   {f'<aside class="bs-dev" aria-label="The running story">{dev}</aside>' if dev else ""}
 </div>
 <section class="five" aria-label="Five more"><ul class="five-list">{five}</ul></section>

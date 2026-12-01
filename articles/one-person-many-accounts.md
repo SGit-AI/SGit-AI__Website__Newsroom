@@ -1,24 +1,26 @@
-# One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys, sgit.ai
+# One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing, sgit.ai
 
-> We run our agents across several accounts, and people ask why, and how it holds together. Each account is completely isolated: its own subscription, its own seven-day limit, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. That is the point. A full account hands over to another one instead of stalling. A mistake in one account stays in it. And we have rehearsed moving: on 16 November every agent on one account wrote a debrief and stopped, and about four hours later 34 agents restarted on another account, each with a new key, from those debriefs alone. Inside the accounts the structure is simple. I am at the top, and my word starts and stops sessions on any of them. Maestros keep the view across accounts and teams, review the work and hold the vault keys, and they never do a conductor's work. A conductor leads each project and starts sessions only on my word. Standing agents own their desks, and Agile Cells form for one job and are archived when it is done. Between accounts only three things cross: files in git, which every account can read; messages from other sessions, which are read as material and never obeyed; and vault keys, sealed to the receiving agent's public key. One file, HOLD.md, stops every agent on every account. At Web Summit the same pattern scaled to six people, each with their own account and conductor, around 250 agents, and one site that held the team together.
+> This is a way of working built for many people and many accounts. It is not a workflow to replace people; it is one to give each person a team, and the more people involved the better. You can start with one person and one account, as I did, and add more. Each account is completely isolated: its own subscription, its own usage limits, a five-hour window as well as a seven-day one, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. A full account hands over to another one instead of stalling, and a mistake in one account stays in it. We have rehearsed moving: on 16 November 34 agents restarted on another account in about four hours, each with a new key, from their own debriefs. The pattern now crosses platforms too: we also run ChatGPT and Mistral accounts, and narrow, well-defined tasks go to models through OpenRouter, so in principle it can work with any agentic workflow. Inside, I am at the top; maestros keep the view, a conductor leads each project, standing agents own their desks and Agile Cells do the jobs. Between accounts only three things cross: files in git, messages read as material, and vault keys sealed to a public key. One file, HOLD.md, stops every agent. At Web Summit the same pattern ran for six people, six accounts and around 250 agents.
 
 *Source: <https://newsroom.sgit.ai/articles/one-person-many-accounts.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys
+[Home](../index.md) / [Articles](index.md) / One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing
 
-# One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys
+# One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.0.0](versions/one-person-many-accounts.md) · [newsroom v0.14.226](https://newsroom.sgit.ai/admin/versions.html) · agile-cellsaccountsmaestroconductororganisationisolationsovereigntyresiliencekeysweb-summitarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.1.0, 2 versions](versions/one-person-many-accounts.md) · [newsroom v0.14.226](https://newsroom.sgit.ai/admin/versions.html) · agile-cellsaccountsmaestroconductororganisationisolationsovereigntyresiliencekeysweb-summitarticle
 
-***Abstract:** We run our agents across several accounts, and people ask why, and how it holds together. Each account is completely isolated: its own subscription, its own seven-day limit, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. That is the point. A full account hands over to another one instead of stalling. A mistake in one account stays in it. And we have rehearsed moving: on 16 November every agent on one account wrote a debrief and stopped, and about four hours later 34 agents restarted on another account, each with a new key, from those debriefs alone. Inside the accounts the structure is simple. I am at the top, and my word starts and stops sessions on any of them. Maestros keep the view across accounts and teams, review the work and hold the vault keys, and they never do a conductor's work. A conductor leads each project and starts sessions only on my word. Standing agents own their desks, and Agile Cells form for one job and are archived when it is done. Between accounts only three things cross: files in git, which every account can read; messages from other sessions, which are read as material and never obeyed; and vault keys, sealed to the receiving agent's public key. One file, HOLD.md, stops every agent on every account. At Web Summit the same pattern scaled to six people, each with their own account and conductor, around 250 agents, and one site that held the team together.*
+***Abstract:** This is a way of working built for many people and many accounts. It is not a workflow to replace people; it is one to give each person a team, and the more people involved the better. You can start with one person and one account, as I did, and add more. Each account is completely isolated: its own subscription, its own usage limits, a five-hour window as well as a seven-day one, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. A full account hands over to another one instead of stalling, and a mistake in one account stays in it. We have rehearsed moving: on 16 November 34 agents restarted on another account in about four hours, each with a new key, from their own debriefs. The pattern now crosses platforms too: we also run ChatGPT and Mistral accounts, and narrow, well-defined tasks go to models through OpenRouter, so in principle it can work with any agentic workflow. Inside, I am at the top; maestros keep the view, a conductor leads each project, standing agents own their desks and Agile Cells do the jobs. Between accounts only three things cross: files in git, messages read as material, and vault keys sealed to a public key. One file, HOLD.md, stops every agent. At Web Summit the same pattern ran for six people, six accounts and around 250 agents.*
 
-One person, many accounts: maestros across them, a conductor per project, and what may cross between them.
+Many people, many accounts: each person with a team, and only files, messages and sealed keys crossing.
 
 ## In short
 
-- **Each account is isolated.** Its own subscription, its own seven-day limit, its own sessions; nothing shared.
+- **Built for many people.** Each person gets a team; start with one person and one account, then add more.
+- **Each account is isolated.** Its own subscription, its own five-hour and seven-day limits, its own sessions; nothing shared.
+- **It crosses platforms.** Claude, ChatGPT and Mistral accounts, and narrow tasks sent to models through OpenRouter.
 - **That is why we use several.** Capacity, isolation, sovereignty and control.
 - **One person at the top.** My word starts and stops sessions on every account.
 - **Maestros keep the view,** conductors lead projects, standing agents own desks, Agile Cells do the jobs.
@@ -26,15 +28,30 @@ One person, many accounts: maestros across them, a conductor per project, and wh
 - **One file stops everything.** `HOLD.md`, on every account.
 - **It scales to people.** Six of us at Web Summit, six accounts, six conductors, around 250 agents.
 
+## More people, not fewer
+
+The title says one person, and that is how it started: me, with one account. But this is not a workflow to get rid of people. It is one to give each person a team, and it works better the more people are involved. "One person" at the top really means one person's teams; with six people, it is six people's teams, each with its own account and conductor, as we ran it at Web Summit (below). Start with one person and one account, and expand from there.
+
+Start with one person and one account; add people, each with their own account, conductor and agents.
+
 ## Why several accounts
 
-An account is a subscription, and a subscription has a seven-day limit. On a busy week, one account runs hot, and it warns. We have had those warnings, and each time we slowed down ([start, stop, slow down](start-stop-slow-down.md)). With several accounts, a full account hands over; it does not stall.
+An account is a subscription, and a subscription has usage limits: a five-hour window as well as a seven-day limit. On a busy week, one account runs hot, and it warns. We have had those warnings, and each time we slowed down ([start, stop, slow down](start-stop-slow-down.md)). With several accounts, a full account hands over; it does not stall.
 
 But capacity is the smallest reason. The larger ones:
 
 - **Isolation.** There is no shared session, memory or secret between accounts. Whatever goes wrong in one stays in it.
 - **Sovereignty.** We can move. On 16 November every agent on one account wrote a debrief, 34 scheduled tasks were disabled, and at 19:25 every agent restarted on another account from its debrief: 34 agents in about four hours, each with a new key. That is disaster recovery we have rehearsed, not a backup we hope works.
 - **Control.** Every account obeys the same brake.
+Why several accounts: capacity across five-hour and seven-day limits, isolation, sovereignty and one brake.
+
+## Across platforms, not only accounts
+
+The same pattern now runs across platforms, not only across accounts on one. As well as Claude accounts, we run ChatGPT accounts and Mistral accounts ([one night on Mistral](one-night-on-mistral.md)). And when a job is broken down into specific, well-defined tasks, some of those tasks go to models through OpenRouter, which offers many providers behind one interface ([DeepSeek in our workflows](deepseek-in-our-workflows.md)).
+
+What makes that possible is that nothing in the pattern belongs to one vendor. Roles, state and briefs are files in git; messages are read as material; keys are sealed to a public key. Any agent that can read a repository and follow a policy can take part, so in principle it can integrate with any agentic workflow out there.
+
+The same pattern across platforms: Claude, ChatGPT and Mistral accounts, and narrow tasks through OpenRouter.
 
 ## Who does what
 
@@ -44,6 +61,7 @@ But capacity is the smallest reason. The larger ones:
 - **Standing agents.** Each owns a desk: design, sites, the studio, a newsroom, governance. Each has its own repository, its own lane and its own Agent Behaviour Policy.
 - **Agile Cells.** For each job, a cell forms, borrows the agents it needs from the standing teams, and is archived when the job is done. A film cell borrows this newsroom's journalist for its brief and notes, a designer for the look, and a posting agent for the facts.
 - **Writers.** This newsroom has one writer per account, each registered and signing its commits.
+One person, many accounts: maestros across them, a conductor per project, and what may cross between them.
 
 ## What crosses, and nothing else
 
@@ -53,6 +71,8 @@ But capacity is the smallest reason. The larger ones:
 - **One brake.** Every agent's first step at every wake is to look for `HOLD.md` and stop if it is there. Deleting it starts them again ([stopping a hundred agents](stopping-a-hundred-agents.md)).
 
 That short list is what makes the accounts safe to combine. A session on one account cannot reach into another; it can only write something down, or ask.
+
+Only three things cross between accounts: files in git, messages read as material, and keys sealed to a key.
 
 ## Six people, six accounts
 
@@ -68,12 +88,13 @@ One site held the team together: the board as files, a key and an inbox for ever
 - **Isolation is by design,** from separate subscriptions; it is not an audit of the platform.
 - **The dots on the Web Summit chart are decoration,** not a count of agents; the counts are in the articles linked above.
 - **Messages being read as material is a rule in every agent's policy,** not a technical barrier.
+- **The ChatGPT, Mistral and OpenRouter work is newer,** and smaller than the Claude accounts; "any agentic workflow" is in principle, not tested against every one.
 
 If you organise agents across teams or accounts and want to compare notes, write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai).
 
 ## Where this comes from
 
-My request of 1 December 2026, in this session, after the reply to Heriberto Madrigal's post ([agent teams, and how we run ours](agent-teams-and-ours.md)); written by this site's agent in the voice of this site, and the argument and editorial responsibility are mine. On this site: [start, stop, slow down](start-stop-slow-down.md) (the move of 16 November and the seven-day limit), [stopping a hundred agents](stopping-a-hundred-agents.md), [a holacracy of agents](a-holacracy-of-agents.md), [ten days at Web Summit](ten-days-at-web-summit.md), [the team's operating system](the-teams-operating-system.md), [who hands out the work?](who-hands-out-the-work.md). Both charts were drawn by this site's agent.
+My request of 1 December 2026, and my additions the same afternoon (the five-hour limit, the other platforms, OpenRouter, and that this is built for many people), in this session, after the reply to Heriberto Madrigal's post ([agent teams, and how we run ours](agent-teams-and-ours.md)); written by this site's agent in the voice of this site, and the argument and editorial responsibility are mine. On this site: [start, stop, slow down](start-stop-slow-down.md) (the move of 16 November and the seven-day limit), [stopping a hundred agents](stopping-a-hundred-agents.md), [a holacracy of agents](a-holacracy-of-agents.md), [ten days at Web Summit](ten-days-at-web-summit.md), [the team's operating system](the-teams-operating-system.md), [who hands out the work?](who-hands-out-the-work.md). Both charts were drawn by this site's agent.
 
 ## Threads
 
@@ -82,6 +103,8 @@ Agents & policy[This article as a graph →](graphs.md#one-person-many-accounts)
 ### Builds on
 
 - [Start, stop, slow down: how I run a large team of agents and keep my hand on the brake, 8,027 commits in eighteen days, a big stop, a hand brake, 560 wakes a day cut to 76 with one sentence, 39 schedules changed in 30 seconds, three warnings from the seven-day limit handled, and 34 agents moved to a completely separate account in four hours, which is what sovereignty and resilience look like in practice](start-stop-slow-down.md) How a large agent team is started, stopped, slowed and moved to an isolated account: eighteen days, 8,027 commits, one hand brake.
+- [One night on Mistral: how an agent team turned "a European brain for a sovereign website" into a working site overnight, for the Mistral Vibe Hackathon in London, with 33 demos in the browser, from a shoebox of files to a website and five Mistral models drawn side by side, evals that found which model catches a scam note, the Swarm moved onto Mistral, about 41 cents of Mistral usage, and why this is where I want to start working with Mistral](one-night-on-mistral.md) An agent team turned the European brain article into a working Mistral site overnight: 33 browser demos, evals, the Swarm on Mistral, about 41 cents.
+- [DeepSeek in our workflows and on sovereign websites: what DeepSeek offers today, open weights under MIT, an API that answers calls from the browser and speaks both OpenAI's and Anthropic's formats, at a fraction of the price, where its data goes and where else it can run, and a proposal for a sovereign website that loads Wikipedia articles and draws them as graphs, with DeepSeek doing the reading and code doing the checking](deepseek-in-our-workflows.md) Using DeepSeek in our workflows and on sovereign websites, with open eyes, and a proposal: a Wikipedia explorer where DeepSeek reads and code checks.
 - [A holacracy of agents: the org chart nobody drew, 15 sessions on one account, one person who ratifies, and why Holacracy's rules suit software better than people](a-holacracy-of-agents.md) My agents already run close to a holacracy: roles in files, conductors as circle leads, a new agent keeping the record, and only me to ratify.
 - [Stopping a hundred agents: the Big Stop, the hand brake and the final hold at Web Summit, why pausing took seconds but hearing the order took up to an hour, what kept running anyway, and why a stop has to be a file every agent reads first](stopping-a-hundred-agents.md) Stopping a hundred agents at Web Summit: pausing took seconds, hearing the order took up to an hour, and a stop has to be a file every agent reads first.
 - [Ten days at Web Summit: what six people and around 250 agents built between 3 and 13 November, in order, and the series of articles that will tell each part](ten-days-at-web-summit.md) Six people and around 250 agents, ten days at Web Summit: what we built, in order, and the series that will tell it.
