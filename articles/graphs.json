@@ -55,6 +55,212 @@
   ],
   "articles": [
     {
+      "slug": "humans-in-control-of-ai",
+      "title": "Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/humans-in-control-of-ai.html",
+      "markdown": "https://newsroom.sgit.ai/articles/humans-in-control-of-ai.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/humans-in-control-of-ai.webp",
+      "teaser": "A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "ai-policy",
+        "human-control",
+        "safeguards",
+        "uk",
+        "agents",
+        "behaviour-policies",
+        "transparency",
+        "verification",
+        "open-source",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-accounts",
+        "stopping-a-hundred-agents",
+        "start-stop-slow-down",
+        "a-policy-beside-the-prompt",
+        "commanders-intent-is-a-behaviour-policy",
+        "workflows-locked-in-code",
+        "agents-have-an-identity-now",
+        "one-writer-one-key",
+        "reviews-on-the-record",
+        "synthetic-users-for-your-website",
+        "we-use-ai-to-write-the-film",
+        "llms-write-software-not-be-software",
+        "data-centres-are-the-wrong-conversation",
+        "open-source-so-you-keep-it",
+        "the-next-generation-of-tools",
+        "the-debt-has-come-due",
+        "nobody-needs-to-break-the-maths",
+        "a-film-about-refreshing-a-session"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "hic-principles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hic-principles.webp",
+          "caption": "The Prime Minister's four principles, and how one small team tries to practise each one.",
+          "kind": "diagram"
+        },
+        {
+          "file": "hic-control.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hic-control.webp",
+          "caption": "Human control at every level: one yes, one brake, a deny-by-default policy per agent, workflows in code.",
+          "kind": "diagram"
+        },
+        {
+          "file": "hic-verify.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hic-verify.webp",
+          "caption": "Checking our own work before anyone sees it: other models, synthetic readers, a story editor and a person.",
+          "kind": "process"
+        }
+      ],
+      "graph": {
+        "slug": "humans-in-control-of-ai",
+        "teaser": "A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "The Prime Minister's four principles (human control, transparency, independent testing, public benefit) align with how one small team runs its agents: a person's yes, one brake, a policy per agent, keys and signed commits, checks before publishing, films drawn by code and open source; with what is enforced by code and what relies on rules, and an offer to help on standards for agent behaviour.",
+        "nodes": [
+          {
+            "id": "pm",
+            "label": "The Prime Minister's call",
+            "kind": "claim",
+            "summary": "Humans must always remain in control of AI."
+          },
+          {
+            "id": "control",
+            "label": "Human control",
+            "kind": "method",
+            "summary": "One yes, one brake, a policy per agent."
+          },
+          {
+            "id": "enforce",
+            "label": "What is enforced",
+            "kind": "question",
+            "summary": "Release checks are code; the brake and policies are rules."
+          },
+          {
+            "id": "transparency",
+            "label": "Transparency",
+            "kind": "method",
+            "summary": "A key per agent, signed commits, instructions on record."
+          },
+          {
+            "id": "checks",
+            "label": "Checking our own work",
+            "kind": "method",
+            "summary": "Other models, synthetic readers, a story editor."
+          },
+          {
+            "id": "good",
+            "label": "For the public good",
+            "kind": "claim",
+            "summary": "Films drawn by code; teams for people; open source."
+          },
+          {
+            "id": "attack",
+            "label": "The DWP attack",
+            "kind": "example",
+            "summary": "\"we believe ... enabled by AI tools\"; how is not yet known."
+          },
+          {
+            "id": "tools",
+            "label": "The next generation of tools",
+            "kind": "concept",
+            "summary": "AI attack tools find what nobody paid to fix."
+          },
+          {
+            "id": "offer",
+            "label": "An offer",
+            "kind": "claim",
+            "summary": "Standards for agent behaviour, as well as model testing."
+          }
+        ],
+        "edges": [
+          {
+            "from": "control",
+            "to": "pm",
+            "rel": "answers"
+          },
+          {
+            "from": "transparency",
+            "to": "pm",
+            "rel": "answers"
+          },
+          {
+            "from": "checks",
+            "to": "pm",
+            "rel": "answers"
+          },
+          {
+            "from": "good",
+            "to": "pm",
+            "rel": "answers"
+          },
+          {
+            "from": "enforce",
+            "to": "control",
+            "rel": "extends"
+          },
+          {
+            "from": "attack",
+            "to": "pm",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tools",
+            "to": "attack",
+            "rel": "compared-with"
+          },
+          {
+            "from": "offer",
+            "to": "pm",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-accounts",
+            "stopping-a-hundred-agents",
+            "start-stop-slow-down",
+            "a-policy-beside-the-prompt",
+            "workflows-locked-in-code",
+            "agents-have-an-identity-now",
+            "one-writer-one-key",
+            "reviews-on-the-record",
+            "synthetic-users-for-your-website",
+            "we-use-ai-to-write-the-film",
+            "the-next-generation-of-tools",
+            "the-debt-has-come-due"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Humans must always remain in control of AI.",
+            "why": "The line we agree with."
+          },
+          {
+            "text": "we believe that this was a deliberate and malicious attack enabled by AI tools",
+            "why": "The Work and Pensions Secretary, in the Commons."
+          },
+          {
+            "text": "Checking our own work",
+            "why": "Not the same as independent model testing."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-next-generation-of-tools",
       "title": "The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix",
       "date": "2026-12-01",
@@ -87,6 +293,7 @@
         "maintaining-the-core-platforms"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "nobody-needs-to-break-the-maths"
       ],
       "figures": [
@@ -278,6 +485,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "the-next-generation-of-tools",
         "nobody-needs-to-break-the-maths"
       ],
@@ -473,6 +681,7 @@
         "ultimate-insider-three-collisions"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "the-next-generation-of-tools"
       ],
       "figures": [
@@ -651,6 +860,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "agent-teams-and-ours"
       ],
       "figures": [
@@ -1112,6 +1322,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "one-campus-scotlands-homes"
       ],
       "figures": [
@@ -1398,6 +1609,7 @@
         "the-email-agentic-cell"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "open-ontologies-reviewed"
       ],
       "figures": [
@@ -1693,6 +1905,7 @@
         "we-use-ai-to-write-the-film"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "one-campus-scotlands-homes",
         "data-centres-are-the-wrong-conversation",
         "workflows-locked-in-code",
@@ -1864,6 +2077,7 @@
         "a-film-about-refreshing-a-session"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "llms-write-software-not-be-software"
       ],
       "figures": [
@@ -2056,6 +2270,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "humans-in-control-of-ai",
         "agent-teams-and-ours",
         "we-use-ai-to-write-the-film"
       ],
@@ -3704,6 +3919,7 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "one-person-many-accounts",
         "agent-teams-and-ours",
         "a-holacracy-of-agents"
@@ -17366,6 +17582,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "one-person-many-accounts",
         "the-agents-that-didnt-get-the-memo",
         "riskmandate-and-kosmoy",
@@ -27064,6 +27281,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "humans-in-control-of-ai",
         "show-me-the-evidence",
         "fork-it",
         "promptugal-news-the-next-phase",
@@ -35039,6 +35257,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "web-summit-part-four",
         "web-summit-how-we-work",
         "agentic-readers"
@@ -38168,6 +38387,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "the-primitives-of-trust",
         "start-stop-slow-down",
         "person-graph",
@@ -59879,6 +60099,7 @@
         "can-you-sell-it"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "integrate-with-whatever-is-on-the-other-side",
         "investor-sgit-ai",
         "where-to-invest-in-sgit",
@@ -65186,6 +65407,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "identity-for-agents-layer-by-layer",
         "becoming-an-official-publication",
         "the-briefs-so-far",
@@ -78866,6 +79088,7 @@
         "policy-as-code-needs-a-policy-first"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "approved-business-mandates",
         "an-analysts-blueprint-for-riskmandate",
         "approve-at-altitude",
@@ -84626,6 +84849,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "humans-in-control-of-ai",
         "riskmandate-and-manus",
         "seven-iam-predictions-already-here",
         "v0-12-in-numbers",

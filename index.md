@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.229 · 548 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 549 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 2026-12-01, 8 min. From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](articles/humans-in-control-of-ai.md), 2026-12-01, 9 min. A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 
 ## Five more
 
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), Startups & strategy, 2026-12-01, 11 min.
 - [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), The future of news, 2026-12-01, 7 min.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), Working with agents, 2026-12-01, 6 min.
 - [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), Working with agents, 2026-12-01, 6 min.
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), Startups & strategy, 2026-11-30, 5 min.
-- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 8 min.
 
 ## The last five days
 
-### Tuesday 1 December 2026 (5 articles)
+### Tuesday 1 December 2026 (6 articles)
 
+- Agent security & behaviour policies: [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](articles/humans-in-control-of-ai.md), 9 min.
 - The future of news: [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 8 min.
 - Startups & strategy: [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), 11 min.
 - The future of news: [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), 7 min.
@@ -58,13 +59,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (99)
+### [Agent security & behaviour policies](sections/policy/index.md) (100)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](articles/humans-in-control-of-ai.md), 2026-12-01.
 - [Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it, and a way to buy a named person's signature when it matters](articles/lawyers-in-the-loop.md), 2026-11-22.
 - [Policies in practice: four places a behaviour policy earns its keep, measured on a real Google key whose reach is five APIs while the feature uses one, a signed policy for the factory's CI changes, requests that carry the policies they act under, and release notes that say what each fix closes and what it must not open](articles/policies-in-practice.md), 2026-11-19.
 - [Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource, so that a feature's policy is also its description, what changed is the difference between two policies, the gap between what a resource can do and what a feature needs is where the vulnerabilities live, and signed policies travelling with each request make a bug or an attack a path that was never supposed to exist](articles/feature-behaviour-policies.md), 2026-11-19.
 - [RiskMandate and Kosmoy: two answers to "who controls the agents?", Kosmoy's self-hosted control plane for regulated enterprises, with an AI gateway, guardrails, a model router, observability and a Kubernetes sandbox for every agent run, and RiskMandate's open behaviour policies, written per agent, checked by hooks and bounded by SHarness, where they overlap, where they differ, and why they fit together](articles/riskmandate-and-kosmoy.md), 2026-11-18.
-- [The email agentic cell: why connecting Gmail to agents the usual way is a security mess, and the architecture we will build instead, with one gateway agent that alone touches Gmail, a digital twin of the mailbox in a vault that people and agents work on together, signed proposals, approvals and even reads on append lanes, and behaviour policies at five altitudes](articles/the-email-agentic-cell.md), 2026-11-16.
 
 ### [Working with agents](sections/agents/index.md) (75)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.

@@ -122,6 +122,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#we-use-
 
 ### Continued by
 
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](humans-in-control-of-ai.md) A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](llms-write-software-not-be-software.md) We use LLMs to write software, not to be software: our 112-second film takes about 5,000 times less energy to draw than to generate, and every change widens the gap.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -314,6 +314,7 @@
    "admin/content/articles/graphs/how-cheap-is-it-to-undo.json": "7a6d8cb815ba668d48b6329972a0d7ed252663a0105e1a1673631c849f7b7877",
    "admin/content/articles/graphs/how-the-newsletter-is-made.json": "7b7f1f09264978552d3bad9793a3c8b5b248ca03f526f99afbf15178e048ceaf",
    "admin/content/articles/graphs/how-to-help.json": "98fb64e758d1cabaee73c622db3a1adaa6b504654421c45ad856ef4d2a55ad08",
+   "admin/content/articles/graphs/humans-in-control-of-ai.json": "4a0d6d3d0b0a7ac8dd6118a03a94e461fdb3f01505516734629c934be4fdd7f9",
    "admin/content/articles/graphs/i-just-want-to-buy-the-article.json": "76b6a16c5c36dc3f64b802b2213d28d910d7b6c33278e0c606ab2cae34936a5a",
    "admin/content/articles/graphs/identity-for-agents-layer-by-layer.json": "9bbb711dc5079aa2a41d8ba5508058eec0f3b0cc72c6bfe177e5af6c7f3ad958",
    "admin/content/articles/graphs/inside-english-with-ines.json": "7e916f075d278693ab18bcb18819e5cf9a7b0e34e24c010c0f70180cad777572",
@@ -623,6 +624,7 @@
    "admin/content/articles/how-cheap-is-it-to-undo.md": "b3505f64ed95de0604767cae3d39228e2801981171f2057b5395cabf7e27e3ed",
    "admin/content/articles/how-the-newsletter-is-made.md": "ef38fb32b4b380c03cacd4abfc08773d3a778b90cbc94aacf1bf156fc3e55c83",
    "admin/content/articles/how-to-help.md": "e8c6870edb3d5cd7bff273d80fc3e881979adbd127671e69d8d928da212b4d93",
+   "admin/content/articles/humans-in-control-of-ai.md": "ffbcbe51348048a7960ee6e8969689a62b29afab204f28a63c4e3c9ef2c9df5b",
    "admin/content/articles/i-just-want-to-buy-the-article.md": "a2f2edf91e2e583700cd0fa7678521566a224995e32c668083a120ab78acda28",
    "admin/content/articles/identity-for-agents-layer-by-layer.md": "1a284bc2a9599c179584148437d718cf4e537ced44bf11bf20b94fb9e117a682",
    "admin/content/articles/images/abr-levels.webp": "336a34bcc6575324f2169f43f6429aba4a06af7896819ca31dee978d2801fd8b",
@@ -985,6 +987,9 @@
    "admin/content/articles/images/hh-brief.webp": "4ab8d36168a62ebc68f73e0f63b2eae11db738abeb3078ade66fb73992906146",
    "admin/content/articles/images/hh-steps.webp": "7672a7c0695a67d0439271bcd87a733d00dabb6a0a9c6f91a88f8bf8166fda25",
    "admin/content/articles/images/hh-winwin.webp": "73be3f7144442c6c144fb12468973036f3e42cbf162a6bbe63a072aee41d3689",
+   "admin/content/articles/images/hic-control.webp": "2ae40e46acbdf882d1aa3071a683cb26fe8c5802e9664c1f4a62e82484fc0f06",
+   "admin/content/articles/images/hic-principles.webp": "cf0cc95eef2ad6690c24bcafdb971bdc6730c1e85fb1d778e8af2616911ecce3",
+   "admin/content/articles/images/hic-verify.webp": "bbcfdf3cae9d36a81cd1da37372838e4c969d8549706fc305d97042f1cae7bc1",
    "admin/content/articles/images/hk-first10.webp": "3868ae0717ae0957b318a651dc154d700ea0c3a93966bbf75c5fcb3f2a23d60c",
    "admin/content/articles/images/hk-maturity.webp": "8776142e4f6bfa91594136843fdfa5c76f7c73f5c23d54b8bdcefd23c49a22fc",
    "admin/content/articles/images/hk-site.webp": "17316fb1d7dc3dca98083b7f280539e401855eab800b012d4de2a62c7166deb2",
@@ -2345,6 +2350,7 @@
    "admin/content/articles/summaries/how-the-voice-works.json": "0d953210549c071b5d80d191f11d75e34520c0cd1b9aa0ce9c8872b5df4ec2f4",
    "admin/content/articles/summaries/how-to-help.json": "fa20e1667f97d72c664a34c0b1eab8064d02115a8a9fd766a75c3a8ef9b533d3",
    "admin/content/articles/summaries/how-to-run-synthetic-users.json": "9b64ccf7e5435cce8a13967a9996ce6beeaeef1c0378d1277a7a0cdd4f41893a",
+   "admin/content/articles/summaries/humans-in-control-of-ai.json": "9c3f397a2120998c85e7dcfc3a5c6d4ee9e23ac8a537cacab6bcfffb8ea9a2ed",
    "admin/content/articles/summaries/i-just-want-to-buy-the-article.json": "89d294bf496ea0971a01d83f83ed8f774801d6831605dc6b944c67b8f31bd0bb",
    "admin/content/articles/summaries/i-miss-it.json": "eb668cc4f49e02d04f97683c47bd6bb422bdf77aba08dee7343f0d11c51d8b94",
    "admin/content/articles/summaries/identity-for-agents-layer-by-layer.json": "49ee62ff16dde88e7e3ebafbc7717a6f7c00c88b893cf8da42bae0269497a73a",
@@ -2406,7 +2412,7 @@
    "admin/content/articles/summaries/one-commit-one-site-one-owner.json": "f5afee58ef88bd3dd506788bf7a853ba4b0ba1f02d6834af82b0807f211cb453",
    "admin/content/articles/summaries/one-human-nine-agents-rc2.json": "b8fb20a36c639c0ae91332e673f87ffc6e377b3bb2ff8b52832190ee5264b0f5",
    "admin/content/articles/summaries/one-night-on-mistral.json": "792a96951327a86ca035fcdd1b6fef7855d87fd3c82e3f7e6739626b6aa77467",
-   "admin/content/articles/summaries/one-person-many-accounts.json": "4e58799095480abaf07a5f8668d2b33a67be2cf28af8d658c05496c64068ccbc",
+   "admin/content/articles/summaries/one-person-many-accounts.json": "4d2ffe9aae31ca696d0a09eb85d8e7941267f1d276b2c94a8708a6d102715198",
    "admin/content/articles/summaries/one-researcher-for-every-newsroom.json": "f40b87e83a806c5b14d57ae723f3ac1a5beb0271c92f4a1ad48b2dc2e31a145c",
    "admin/content/articles/summaries/one-vault-ten-agents.json": "7a4772576aaef850a0db668c2d529730e5a09af6dede36afc1832ecf77f301be",
    "admin/content/articles/summaries/one-writer-one-key.json": "8fe4b251d19a0e29c9d1abb89cda81adcac93ea4931aa0fd4852bc71b352080d",
@@ -2957,10 +2963,10 @@
   }
  ],
  "counts": {
-  "files": 7703,
-  "pages": 1778,
-  "articles": 548,
-  "verbatim": 3598,
+  "files": 7714,
+  "pages": 1780,
+  "articles": 549,
+  "verbatim": 3604,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -3183,13 +3189,13 @@
   },
   "articles/a-film-about-refreshing-a-session.html": {
    "from": "articles/a-film-about-refreshing-a-session.html",
-   "sha256_source": "cae016a39e850fdcdaac114fa009476367b2265068b98ffafecc58e6d13d1202",
-   "sha256": "59367005a8ae64ac682a727658224c3dced69dd872b9b3a09ec0cd3033e5cf55"
+   "sha256_source": "aba94222606cda5e70b9b331546aacad1391a2876dbcffbd5fb8cd6cf722e7a7",
+   "sha256": "0d10dae3aa5a847611b037662eac1c7440bf89b7d7f1032034e522b929a8011f"
   },
   "articles/a-film-about-refreshing-a-session.md": {
    "from": "articles/a-film-about-refreshing-a-session.md",
-   "sha256_source": "776eb8356d958bdff08b2de21a34359153f2e3e805b1e737257067871391f019",
-   "sha256": "7b8d0870d10fc6965e8e110d0547c610da5743217a34352a37723f0dd9ec6566"
+   "sha256_source": "974881b875ebb9ffb82b795e2d766a46e1cc220fb2602f34d93072adc35e7ced",
+   "sha256": "9c43352ae6f4c16409460a27d7649f8ed7002d968c23e8f667d5de27c05cce73"
   },
   "articles/a-film-studio-on-a-laptop.html": {
    "from": "articles/a-film-studio-on-a-laptop.html",
@@ -3383,13 +3389,13 @@
   },
   "articles/a-policy-beside-the-prompt.html": {
    "from": "articles/a-policy-beside-the-prompt.html",
-   "sha256_source": "d30d79eba87dc749a02cc294395de0980c7a57c0e82dea61140cafbc5c474e1d",
-   "sha256": "042cb12cb73343570b014d179fa75a53caa753cd1381c29b01c6df5a9000bbb2"
+   "sha256_source": "d0b2b86366002d6b8dc5e831c8f488d21f94bb3adcaeb7c94120840d60908e24",
+   "sha256": "782fba3538c514aec5d8a891c9fa0dd57b44f87b3f3f5a084586e83463286848"
   },
   "articles/a-policy-beside-the-prompt.md": {
    "from": "articles/a-policy-beside-the-prompt.md",
-   "sha256_source": "6158a4f93bfe4be4d147ac3830f1cfcd320112a75a78b801ddada3627b54b652",
-   "sha256": "1c037114b6c4c271b57bca9b0e210ae5459b548a357c62691c516dcfab46ab94"
+   "sha256_source": "b3374656287c6fc6555fba9e9f31c5397487980a2e5396d8b1750af667f4f396",
+   "sha256": "7eddd7149e2668ed8bb3cf75269ad681196120ffb322d8bc5dc63fef0f8fc419"
   },
   "articles/a-policy-for-every-skill.html": {
    "from": "articles/a-policy-for-every-skill.html",
@@ -3723,13 +3729,13 @@
   },
   "articles/agents-have-an-identity-now.html": {
    "from": "articles/agents-have-an-identity-now.html",
-   "sha256_source": "33380b8911b6147028433f5cf5b88a2b0a9a1ecf1b8800ade6ab23db099ec6db",
-   "sha256": "250f98fb58960c8f81d58459a3115291692c9e0fc2564ed448f20ddbf05b1d7e"
+   "sha256_source": "5e00efd41aaef312b4e6c6c71057cac9227cd3d5ae3bc8940de343c7df130de1",
+   "sha256": "35215a97d19cf093afedd5b1ed8d00dad7c6451bdc525e7788dfdfac870413e1"
   },
   "articles/agents-have-an-identity-now.md": {
    "from": "articles/agents-have-an-identity-now.md",
-   "sha256_source": "60e7d672c80a898efdaefa3530ffa553db430481caa20143fe4667c03cc98ef3",
-   "sha256": "b1209f8116a99b1b9e674343c8a31ec2ae48e9f9bb58d7598ac939566ee7080d"
+   "sha256_source": "4715da686663cf6c287562b2a4b5a0bd11034b952509ffbc632efb4e0dac33a3",
+   "sha256": "4568e5f650814e767ba380e7298d43231e3371a2a2912f0aa320ca38e602141e"
   },
   "articles/agents-need-direction.html": {
    "from": "articles/agents-need-direction.html",
@@ -3993,8 +3999,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "da7dca8e0f0727d89bf7de6e2934fed5f596c978de58d7156a8d9b155635f6aa",
-   "sha256": "da7dca8e0f0727d89bf7de6e2934fed5f596c978de58d7156a8d9b155635f6aa"
+   "sha256_source": "6d5486f77195592c48c371ec89202736c72e4b27936f47a7d7fba0c7605e4907",
+   "sha256": "6d5486f77195592c48c371ec89202736c72e4b27936f47a7d7fba0c7605e4907"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -5041,6 +5047,11 @@
    "sha256_source": "4ebf60568f409b7c415c6eee801afb949adf29961d1885bd15b1b6c8194567cd",
    "sha256": "4ebf60568f409b7c415c6eee801afb949adf29961d1885bd15b1b6c8194567cd"
   },
+  "articles/banners/humans-in-control-of-ai.jpg": {
+   "from": "articles/banners/humans-in-control-of-ai.jpg",
+   "sha256_source": "6e72cff477a84f58dbfbd9ba472de678d6c60e3c7dce627e96d263b313c3deb0",
+   "sha256": "6e72cff477a84f58dbfbd9ba472de678d6c60e3c7dce627e96d263b313c3deb0"
+  },
   "articles/banners/i-just-want-to-buy-the-article.jpg": {
    "from": "articles/banners/i-just-want-to-buy-the-article.jpg",
    "sha256_source": "587506a576a54d35f33a9b726daba367f901c31d38e7f76a9e6a0b6f3d5a4dcc",
@@ -5228,8 +5239,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "c0239406a9e19f46c0dd53d141b3073e1c356909d8cd68275e57da8beb6ddd48",
-   "sha256": "c0239406a9e19f46c0dd53d141b3073e1c356909d8cd68275e57da8beb6ddd48"
+   "sha256_source": "e0c4d43379d3aaddd6c5b0364765b0cc6fd8618c160c06cdd1ae870037a6c63a",
+   "sha256": "e0c4d43379d3aaddd6c5b0364765b0cc6fd8618c160c06cdd1ae870037a6c63a"
   },
   "articles/banners/meetscribe.jpg": {
    "from": "articles/banners/meetscribe.jpg",
@@ -5923,8 +5934,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "0eac84374e1018746ca00f2c965f812655d64684fec20f7bb3be3aebc7846666",
-   "sha256": "0eac84374e1018746ca00f2c965f812655d64684fec20f7bb3be3aebc7846666"
+   "sha256_source": "2875fa3ab015b59b1175136767326403f30de56e0b0494bc9c271180f5538199",
+   "sha256": "2875fa3ab015b59b1175136767326403f30de56e0b0494bc9c271180f5538199"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -7911,6 +7922,11 @@
    "sha256_source": "b53c45cb567bac5edd9bdc7ec580475d737e1893d09b0667e20e802581dcb0d4",
    "sha256": "b53c45cb567bac5edd9bdc7ec580475d737e1893d09b0667e20e802581dcb0d4"
   },
+  "articles/cards/humans-in-control-of-ai.webp": {
+   "from": "articles/cards/humans-in-control-of-ai.webp",
+   "sha256_source": "1e0ddb873df8a4024bcf1ad22d91c2e67809deae46fe63acc96462b1d7e4802f",
+   "sha256": "1e0ddb873df8a4024bcf1ad22d91c2e67809deae46fe63acc96462b1d7e4802f"
+  },
   "articles/cards/i-just-want-to-buy-the-article.webp": {
    "from": "articles/cards/i-just-want-to-buy-the-article.webp",
    "sha256_source": "1d2cc848631e8b9c0edb9ab81768d45df2d53858644b71baae69fdcde6f3dc8d",
@@ -9833,13 +9849,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "a5577d74cc98352e9ee9f91ba606a9486d0262da729187eb1f8b71643bb5e7a0",
-   "sha256": "f25afef3f3643c73fa0eb4d6884856702de56a3f2feb5e44d15b73f6a65752c0"
+   "sha256_source": "2031a8fd3711e52ad41015ef7a89f805362c84e57b74976f8ea9b9cb7b9ef76c",
+   "sha256": "121b83c22642c5952fcb7bb6ce6a9172554683bc9fa259be931ae9a1da5a66af"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "5de1a39131066d1868053ff5d236e1b7fd64935f72b3fde89f597478b9ee8727",
-   "sha256": "a84f5a78a9efb69a80e8d530e55cc1eb4e5f2d6af1fba6da3fad062954450740"
+   "sha256_source": "b813c2feaba3a9f051110eacda1985c0cf2bd75d6619214cdca7f9f1967574d9",
+   "sha256": "b344ec7925082f0859d60dd3d03d7f3b641e969129b284bdb5adb5c2d4e6b713"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -9873,13 +9889,13 @@
   },
   "articles/commanders-intent-is-a-behaviour-policy.html": {
    "from": "articles/commanders-intent-is-a-behaviour-policy.html",
-   "sha256_source": "1f50753fbfbc98d68b77746d7963d7ee8d458c77bab13f0a0304f28ab8703f4b",
-   "sha256": "e6cac9948b4030091554f75dad59c2021d618abf7d453083d5a188546c73c2b6"
+   "sha256_source": "8b06a3ddb7b73e212ab291552f9de069eac2fafbd9f3b6140f5352524f335721",
+   "sha256": "0baa7191aca1bbd04a388251002f095c7f154017e5cf0cb52d5332b6ea4e62fc"
   },
   "articles/commanders-intent-is-a-behaviour-policy.md": {
    "from": "articles/commanders-intent-is-a-behaviour-policy.md",
-   "sha256_source": "66d8408a136dfb086441dca317ae990f65b2c1e203e08b52821e69c81946c86c",
-   "sha256": "671ae033940eb025aa83a99bd94c12b91f0104c7b3edf216bf502ec8d4b69dda"
+   "sha256_source": "8b4114ab90b1158dd571a1bc68550388b3dbc48d9ce9aca990978267f4fbdd8c",
+   "sha256": "0f86a901dc82ef1ff89e86e8a0ddf6ca80334c32545504a04b5ccb4776999f93"
   },
   "articles/connect-your-dots-backwards.html": {
    "from": "articles/connect-your-dots-backwards.html",
@@ -9923,13 +9939,13 @@
   },
   "articles/data-centres-are-the-wrong-conversation.html": {
    "from": "articles/data-centres-are-the-wrong-conversation.html",
-   "sha256_source": "999bbe7827d01dd5a17a222a4d9619c19fcbaf5127af38fd24704006ef7bef2e",
-   "sha256": "3ffde87ad3275e45b80d79ffcacda961470a63eb382cecfa0ef0d97a4119360c"
+   "sha256_source": "e9172636aa4f6bde9df636f69b34d6b681f1894d627fb39440cc695644d07807",
+   "sha256": "c3ea0980e061aa081b9ae00a086bc2efd091e0dc16f3c2ace1b169f6433d0d11"
   },
   "articles/data-centres-are-the-wrong-conversation.md": {
    "from": "articles/data-centres-are-the-wrong-conversation.md",
-   "sha256_source": "a04c18c22f98bf55132405d04f649cd7e648e089e7ccbe2533d5c8dad7d90b7b",
-   "sha256": "1c1b8133b2f3d5908a2e14e0894d0d3577acaf14b0c2aa8a51e0108598a4a567"
+   "sha256_source": "e8ab8086b6d9b67f07554394d31f1b04fdfaf5ca805c3918e7180d63c5a1e7c0",
+   "sha256": "2286f1d515d83ae5de11d1686ab782f578c9a8ca5e0d08a1029ac955ec5bb358"
   },
   "articles/data/a-payout-for-every-row__worked-example.json": {
    "from": "articles/data/a-payout-for-every-row__worked-example.json",
@@ -10083,13 +10099,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "9596caaa9f25a3f4e306c0a314f234cb694241f5c1015b8ac9fa0c70a8b600ad",
-   "sha256": "57c222c4c0c450962cadb534cd52aff072a6d099a2afcdc9ea06e73530518f29"
+   "sha256_source": "e4ebe9379233ae53355d3110cdf1624af6a4ab15e1e5a41aed7584ab2d690748",
+   "sha256": "d8097d5861ea52b5f8a0865a1ace21beee0d19ba8ebc0230000b6cc0c8804b60"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "cd245e89e1090fdaf7cf9324d4457d798c74b99a36f10c266c19b827809bbdd2",
-   "sha256": "4b36bb3521e14b40324e151a49aebdce58625a3fc74d4181894cc38ea5e2fa10"
+   "sha256_source": "def826690df4135cf8675e4ae400bb6b976e0858e414df4f972be525df39c9c8",
+   "sha256": "5c84287e068380bb3a2756f9f56def5d117ff80ea8deab468325d84024b67f04"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -10283,8 +10299,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "8b2368e5158a0d55b4941513b2c4fbce1802edd438953d7859e3d857130f4ada",
-   "sha256": "f7852d92ae8e18d8605d692b617363857ff27419fbe9ae47bdd16c662fa53ac7"
+   "sha256_source": "ed5c820c09d8a3e99e4b100b64ae2c19f5e1037978ff1c356c51aca35c1316c4",
+   "sha256": "8fad50ff4c157b2de57be07f50c9ea50c7c0c9eeb0425e3cea1bf499c5c778f1"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -10548,18 +10564,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "b53c9cbe6959c3cd0ff4468ba7284041c81a2956bcedeed724c875caf92f3828",
-   "sha256": "6b173fe7d320c56d3ab880f74b6a951d50f62816e99b2519a021302db2c7516c"
+   "sha256_source": "613ae596c17ce07d235c71bf61d3d0bce0ee16e53017261d795747a0e2845e72",
+   "sha256": "dcd1528aef50cd7cb729f812321fb89e0cc289ac34a384650529de5164cd21d6"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "4e3772b8c099bb67cc49ddc501f3a5f4548bd9a9e89e551dd4b3c5dc7ed2c216",
-   "sha256": "dbc82af7fb0b2837f1dff5531b3c51aa33c8e09aa2eb0914c6b48b500c8a6e9e"
+   "sha256_source": "7ab911d2c288b4511c8b5b0e68ebdfcda654b50ef3a5f1c421712e60d0cae74c",
+   "sha256": "444081f081ac80bd3c21e597431989fa4ee4a5b16132b39982b6dc686f893e50"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "2238d3c32378cb59f416691a3eeeac669a74c839a19c76bc7bb735753fb7f0d5",
-   "sha256": "f898c9518989d88f99b9c8821f837484189f789a7e02f92c02edeb9460e21e7b"
+   "sha256_source": "10bd85ffe4d7b6f445f218a360698f0fc99e8e28c2633abe038f9de2ed29d045",
+   "sha256": "b882b08b22777ddc06d4f33448b97a0ff91c3139565cbfd5cd0aeec5515aded7"
   },
   "articles/graphs/a-book-for-one-reader.json": {
    "from": "articles/graphs/a-book-for-one-reader.json",
@@ -11495,6 +11511,11 @@
    "from": "articles/graphs/how-to-run-synthetic-users.json",
    "sha256_source": "fc2b015d17a39660c505d6ec2cbfc7abfbb8d7ac3bfe7057a4bb07dd23de4f5a",
    "sha256": "581d555e9e597c605ccb1c3123e641e7875985b6180242e871280b30603a3874"
+  },
+  "articles/graphs/humans-in-control-of-ai.json": {
+   "from": "articles/graphs/humans-in-control-of-ai.json",
+   "sha256_source": "86b3c41595cf243acbc7d9acf324e1dbbb880b5d99ada0dbc5826093e4bbbe2f",
+   "sha256": "3125924d128f4a04cb6bcb15de9e390a4ed18a67f34ac48457f415dbbca30cfc"
   },
   "articles/graphs/i-just-want-to-buy-the-article.json": {
    "from": "articles/graphs/i-just-want-to-buy-the-article.json",
@@ -13490,6 +13511,16 @@
    "from": "articles/how-to-run-synthetic-users.md",
    "sha256_source": "43c2eac44d8de02cde8bceb952dbf8fe88eff4cbedbcb39fb4b6d85725fc80f5",
    "sha256": "2aa790c5d1f6cfd11f18ee76c4371a0a5f2fa96a120f9dde482aeba5a8f72049"
+  },
+  "articles/humans-in-control-of-ai.html": {
+   "from": "articles/humans-in-control-of-ai.html",
+   "sha256_source": "a8c704f3c1b11768d5eb830646490cf729b5bf0fa21133384f3d596f7fa0b0df",
+   "sha256": "a6758aba5df312c5d5c6b0294c26a593ce5dc37bcb1429839b850ee2c128d337"
+  },
+  "articles/humans-in-control-of-ai.md": {
+   "from": "articles/humans-in-control-of-ai.md",
+   "sha256_source": "f3f6d2a282b2f2e287fff3a7a35a6a87844694c0699bf2d8a8986b0025c8ddb4",
+   "sha256": "9982ccce736e01644b0f0d71e8746bb7a3c9a9c028750382f152e3b68e5f36ae"
   },
   "articles/i-just-want-to-buy-the-article.html": {
    "from": "articles/i-just-want-to-buy-the-article.html",
@@ -16015,6 +16046,21 @@
    "from": "articles/images/hh-winwin.webp",
    "sha256_source": "73be3f7144442c6c144fb12468973036f3e42cbf162a6bbe63a072aee41d3689",
    "sha256": "73be3f7144442c6c144fb12468973036f3e42cbf162a6bbe63a072aee41d3689"
+  },
+  "articles/images/hic-control.webp": {
+   "from": "articles/images/hic-control.webp",
+   "sha256_source": "2ae40e46acbdf882d1aa3071a683cb26fe8c5802e9664c1f4a62e82484fc0f06",
+   "sha256": "2ae40e46acbdf882d1aa3071a683cb26fe8c5802e9664c1f4a62e82484fc0f06"
+  },
+  "articles/images/hic-principles.webp": {
+   "from": "articles/images/hic-principles.webp",
+   "sha256_source": "cf0cc95eef2ad6690c24bcafdb971bdc6730c1e85fb1d778e8af2616911ecce3",
+   "sha256": "cf0cc95eef2ad6690c24bcafdb971bdc6730c1e85fb1d778e8af2616911ecce3"
+  },
+  "articles/images/hic-verify.webp": {
+   "from": "articles/images/hic-verify.webp",
+   "sha256_source": "bbcfdf3cae9d36a81cd1da37372838e4c969d8549706fc305d97042f1cae7bc1",
+   "sha256": "bbcfdf3cae9d36a81cd1da37372838e4c969d8549706fc305d97042f1cae7bc1"
   },
   "articles/images/hk-first10.webp": {
    "from": "articles/images/hk-first10.webp",
@@ -22363,13 +22409,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "7344a2e51c3c805675825fb4fd4725e8c84f701bd7952a69175154228fabd64c",
-   "sha256": "43dfdc2e85f4b1122cde25755b899699ee75e3222d627312c694acb03772aad5"
+   "sha256_source": "cd75c84b0c095cce53ec3c86dd9a307d9d4462c3057679ee7b62f6651a0386f5",
+   "sha256": "ce4d936e0907f8b68e4b78075bc5a0fc82393c9734a4a07d2c32cc0f2b346328"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "21d377524791cec5beabc06b8cb91282d20686f92b54a42179faa125a1eb4e41",
-   "sha256": "0cfec67fbe2cc2366840ea6df78fbc7a774f54b0420a8cc89afc832828680b34"
+   "sha256_source": "92168f09164886360e5bcf16d6672676f2913fac35a5ada6dd9696b2d5c3984b",
+   "sha256": "475684cca4aaeb82d309370b4b1782c128a196fa71a0af598715d746e7b469ed"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -22663,13 +22709,13 @@
   },
   "articles/llms-write-software-not-be-software.html": {
    "from": "articles/llms-write-software-not-be-software.html",
-   "sha256_source": "775476fbbda7af9f00544046f758a7b7219bb9ec993d03ec207ba7ee1b7830c7",
-   "sha256": "d3081e96cfe6af552240de434c94c1e7ef7b3d57907dc9fb0ff830a7d6d09312"
+   "sha256_source": "4b7e13ba8fa199206d7036d0a70d7ae2dc81dbb9aa4af3e3cf7d589f1202ae92",
+   "sha256": "80147807fc7ee02b2d99dfb74a287a95b49b3903ea8ed3ceb59b28edf2d99cf2"
   },
   "articles/llms-write-software-not-be-software.md": {
    "from": "articles/llms-write-software-not-be-software.md",
-   "sha256_source": "14c5632d5542e54ade75c980210981780c3fa57965e7b33fc2f7e8aff4d138f3",
-   "sha256": "e60525f97a116951f20ab92731782e7906d54e04469b1f511f42cf1b4cccb172"
+   "sha256_source": "48f6e3181ce893c3c8dc619552788b0b19ba96e3b52c80913ae6e52cc3e18676",
+   "sha256": "51abae342dc2281313fa19b28bd46d68145471a4d777cc2e5231d34755a4c9f7"
   },
   "articles/local-trust-certified-upwards.html": {
    "from": "articles/local-trust-certified-upwards.html",
@@ -22883,13 +22929,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "0010c899c7e241e53c6b71b2e642a0cc4281172ab368c39ee009da1d4e794df8",
-   "sha256": "5f41100f2d989453470eb21c104a67fb33c33be0bad17a58d90e4e4fa608b731"
+   "sha256_source": "6561b5a38aa05879d1c996b37b4800668e1fcdd67f0b79367d4a2f907e5476fb",
+   "sha256": "9147864ddf26d1ae6300e7857fa2f71584ab2e280c4d9d76b2c9cf8704775b78"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "7672b78f4e368765abc9f8febb35bc9156875302a7f7f6a2ed45d9bd7f035e13",
-   "sha256": "86a9f45979d2028992783f53a5855f4eaaa16bac97beab11cfe7e9ff991b9a1f"
+   "sha256_source": "21dc6c0e8578898dea2eacabf77f7687298ac5fee50402532b9db602cb197410",
+   "sha256": "5b7592e3059b4752d970790fe894f610513dcfb403d8098bd043e29cc857b5dc"
   },
   "articles/newsrooms-on-open-data.html": {
    "from": "articles/newsrooms-on-open-data.html",
@@ -22943,13 +22989,13 @@
   },
   "articles/nobody-needs-to-break-the-maths.html": {
    "from": "articles/nobody-needs-to-break-the-maths.html",
-   "sha256_source": "c26d697f6baa0dcaef3395eea98730fc7180c053ede238724f4a5fe00d0257ab",
-   "sha256": "4d4e316af1cfbeedc37d0c74eb9e58f9ef9f9865be17d52b8044b5d29e0b07c0"
+   "sha256_source": "b4eb1a17f61c751769f3446395bba6acf99dcc39210cd6317bff2a375f556198",
+   "sha256": "334669e26d548825dc56b600a9b8861331541576568138e2f29801e6f6f779f4"
   },
   "articles/nobody-needs-to-break-the-maths.md": {
    "from": "articles/nobody-needs-to-break-the-maths.md",
-   "sha256_source": "7f2157c13c9e5497a1073c3b0fba6b2c780716287720cd43c68a836180c2bdfa",
-   "sha256": "67b9d7046de8309567146f3bcd4fbb611502066e726c10468c95e234e1737a0c"
+   "sha256_source": "00246a0bcc534b23554e6a954c0db66580f2fb6e85bcbc669de5b16fe746ef7a",
+   "sha256": "29ba717e706003f120e02cf1f876fa3d9b0e04fd8f1dbd89e49f94848eaa59e8"
   },
   "articles/not-a-straight-line.html": {
    "from": "articles/not-a-straight-line.html",
@@ -23043,13 +23089,13 @@
   },
   "articles/one-person-many-accounts.html": {
    "from": "articles/one-person-many-accounts.html",
-   "sha256_source": "39c76bf211dda4b8e379b2c1dd6cb1e7d5e8195cf119a0c71f01a2f4c21ca0b4",
-   "sha256": "476d7bceabff5ab820cc7ae3dd7e493ae757406442174ffa4af7e00819014a1c"
+   "sha256_source": "2b05c4138e76c4a6b9f2102860b781af1945d352ea99363cb23470d6b57a0993",
+   "sha256": "2f98c90babb101282306e478fd279b663c7f632ef36b52eb3b215c9b5e6711b6"
   },
   "articles/one-person-many-accounts.md": {
    "from": "articles/one-person-many-accounts.md",
-   "sha256_source": "8674a04719941781d3e857e8357a1c991373a2fe1fd1f629712d6fa20e290cde",
-   "sha256": "22428a138f34341fae3b0ada6d9d5cd8740d2c54ad58423ad92ace63aece4d85"
+   "sha256_source": "8fe134b529d4df7faaa2ddeeb827cefdec796065bc05095718f057ea49b7366a",
+   "sha256": "29f3cb70a785fdba6e7a4b42e1e7e385db27d2847cf2b8fd6c991d1dcc0b9df2"
   },
   "articles/one-researcher-for-every-newsroom.html": {
    "from": "articles/one-researcher-for-every-newsroom.html",
@@ -23073,13 +23119,13 @@
   },
   "articles/one-writer-one-key.html": {
    "from": "articles/one-writer-one-key.html",
-   "sha256_source": "634c08ecf9fbe6b3bf7ae899685cb69ffead7faa7a217a963fd4fa360dceba43",
-   "sha256": "9c083fee92f18efb261c29c67c9485d605e8c46818d151ebbaefa15386c573df"
+   "sha256_source": "a75a8515bb3b205b1309bdb380afc00ff62bf760c7f9c806f05fcff0f355e394",
+   "sha256": "6fd69f20430662ce3ff7d46086e2cab89a1110225f0b3cd7c23fc9e067a7e58b"
   },
   "articles/one-writer-one-key.md": {
    "from": "articles/one-writer-one-key.md",
-   "sha256_source": "e1379a9342a04f113a90c8908a8f21946f8fdee3b96b2ef3fb35f63c8bb04166",
-   "sha256": "4527b498c90b934ffd01ffb351b5c48420ad72328760020acc303da6cbeae451"
+   "sha256_source": "a2076186a63a7b228c1e25e28903b4665e37ba85335f466e44e4c31def440938",
+   "sha256": "5196026070caad246bcad5860ae203e620188f45867cee7603c8d46523413c86"
   },
   "articles/open-ontologies-reviewed.html": {
    "from": "articles/open-ontologies-reviewed.html",
@@ -23103,13 +23149,13 @@
   },
   "articles/open-source-so-you-keep-it.html": {
    "from": "articles/open-source-so-you-keep-it.html",
-   "sha256_source": "cc1400306c216210949d03a5f49b19c94ba834638582a56f4cb86be80950e9bc",
-   "sha256": "9aef81bea6c20e5e25c0f8672e1b0d8220a4da580eb5a49043b3c91042dcfc96"
+   "sha256_source": "cc02ae00b081a2887ba98b87678c994b4aab8c5b47ef12d8c696b9840bfd9df0",
+   "sha256": "76e5c95c1b316e11e1c6a6951c834d299791f08122ded05cc68b667f85b6f490"
   },
   "articles/open-source-so-you-keep-it.md": {
    "from": "articles/open-source-so-you-keep-it.md",
-   "sha256_source": "ab91fda1d60f956f3922f57c7ce52c460ceafc70066839f00d1427750d82840b",
-   "sha256": "81e7611da03e99c36fef1c106717af24bc00ee0545a367e843feecc517322fbc"
+   "sha256_source": "4c8c03b136ad4201e18f49854cf7c3317740aa711d9718851afe42ba504fea0a",
+   "sha256": "2ccce3c808aaef82309b8362a010801ef868d4d5a3baeb662b06955037f34569"
   },
   "articles/our-companies-and-uth.html": {
    "from": "articles/our-companies-and-uth.html",
@@ -23583,13 +23629,13 @@
   },
   "articles/reviews-on-the-record.html": {
    "from": "articles/reviews-on-the-record.html",
-   "sha256_source": "d15d29a6db0c41461a3e1cf348404560c4a6edcb9b05ce50fc9d2880d36c191a",
-   "sha256": "34c496a0d6492275dc0f4e6dc2ed5021c13544a400f1f009f1aa22252aa38ca4"
+   "sha256_source": "acad42a4c67b02b8f0cecb18484aa29cd6c70a54f8b9e6dbd0dae9124e7392b6",
+   "sha256": "e789d8bdf9ea98c2f944e0d403f7a0b94ae6432f168fa0d6d6ef1dd7bf63a59f"
   },
   "articles/reviews-on-the-record.md": {
    "from": "articles/reviews-on-the-record.md",
-   "sha256_source": "45ef3348684dc712b46f667387c7f7a207ef09f02a089883965efbfacae27e13",
-   "sha256": "faf1376d0dcabf7b4dc02d17e09a379eb063a8f6b33bbce580b1877421affae5"
+   "sha256_source": "4710354f4654df1e6756cc68e3a6c0bb66d7754cc241aa989f291cca552eaa07",
+   "sha256": "93028bdad0ff116f2e062cfc3eea9e0b3513a6320bf32ebab995a66d7373ef3e"
   },
   "articles/rfc-0001-public-key-cryptography-for-sgit.html": {
    "from": "articles/rfc-0001-public-key-cryptography-for-sgit.html",
@@ -24093,13 +24139,13 @@
   },
   "articles/start-stop-slow-down.html": {
    "from": "articles/start-stop-slow-down.html",
-   "sha256_source": "f84c3e64663d5aa5293c1f53881d05e8e8681479764e03d0c63748c06887120e",
-   "sha256": "f8e02ff3711b2bf85be933126e8e93a76d368b9b3f50ad8ff0d83ff0b9ae21f0"
+   "sha256_source": "eb37ea96d0a400d863f594a53bbb10d1a1f785756367dbc2af4c049a1488801b",
+   "sha256": "594d36175724f7a85a4fbea5dca52de687e43705210b62bef0776a3926f08018"
   },
   "articles/start-stop-slow-down.md": {
    "from": "articles/start-stop-slow-down.md",
-   "sha256_source": "7b61eccdfc484e370e9813edc06e6d3f657654eb3e29ee36da061f550e814f01",
-   "sha256": "df2ba1a5aa3b4f81971b9968f17b68f9223232e6cdcf33328deec221164d9d40"
+   "sha256_source": "1e862f075b0d2c13864f53208b4c6b1783d959133a2f324b4eba4cc030d79704",
+   "sha256": "47a2b7e349447e8d3a327bb5b306886a61dc5d96c801507bedba64bdb75412ca"
   },
   "articles/start-with-an-interview.html": {
    "from": "articles/start-with-an-interview.html",
@@ -24153,13 +24199,13 @@
   },
   "articles/stopping-a-hundred-agents.html": {
    "from": "articles/stopping-a-hundred-agents.html",
-   "sha256_source": "200e0500ed3d901e953847ab0a36d78295cc9f10cb003dc6d6997d91313202dd",
-   "sha256": "2c2c1de7f638124c32d090202864683f4a4297aaed95983bd034953e0e964b54"
+   "sha256_source": "783246a7e71f2c592400c48e5135acae0e2bddb8cac82653c8670174d3b736bc",
+   "sha256": "a0d44ccf887b950fc0464258c41892fe7d079f0e30f1abb35ba284d8ee73d0d9"
   },
   "articles/stopping-a-hundred-agents.md": {
    "from": "articles/stopping-a-hundred-agents.md",
-   "sha256_source": "bc7e37ead4b7033ebf53f77d340ce671c71713f3065166acea11379ed7e0e2aa",
-   "sha256": "9f8e132f7a102d32e8839cd94e7cfbabbb6da05e20c37174e707fc101b7d28d6"
+   "sha256_source": "38e184dd71b1aa047f9b491584270ed90c0d5abecc660ec7b0a00aa09aeb41d1",
+   "sha256": "742f3624590033d4a7f40147a812cace54936721d6cabe709ceb1fdd7f2ec1ea"
   },
   "articles/storm-charles-a-newsroom-built-in-a-night.html": {
    "from": "articles/storm-charles-a-newsroom-built-in-a-night.html",
@@ -24193,13 +24239,13 @@
   },
   "articles/synthetic-users-for-your-website.html": {
    "from": "articles/synthetic-users-for-your-website.html",
-   "sha256_source": "8f8dcbc9ef4a5f403a51b7c0a374a5cf2cd89175630f8f62807cfe0ca10fdbe2",
-   "sha256": "e96e9fb1365627250b3dd70f88a5c3921780aa200300e8668d4082e30ace6e31"
+   "sha256_source": "7be3bdfb72c8d201648a5390de446e77c13dca5ac5a1c519d87b4ab31e6cd0a0",
+   "sha256": "9653fae0f13cbd6b611ade20f982e255c4471f4957ed22ab4a7db5e9b2796c5e"
   },
   "articles/synthetic-users-for-your-website.md": {
    "from": "articles/synthetic-users-for-your-website.md",
-   "sha256_source": "dec1a6e1b9e82cf432568e30133e44b9a9006b4f947935ba4e0c142f996bb11d",
-   "sha256": "1d7703eb03a910cdf89ba7a99b457f367aa54ebce84b7a2b6cb5bd7fe97eaca1"
+   "sha256_source": "da7a010cfd77c39efdc32abe370ba19dcfec10974d68ebbefc58c4c76329f1c6",
+   "sha256": "12239bb32af96e8d74d696f0026deead97003076d2622f8e07481147db962f33"
   },
   "articles/system-prompts-as-behaviour-policies.html": {
    "from": "articles/system-prompts-as-behaviour-policies.html",
@@ -24463,13 +24509,13 @@
   },
   "articles/the-debt-has-come-due.html": {
    "from": "articles/the-debt-has-come-due.html",
-   "sha256_source": "eb554289cac4df04dbded9078015dead253ad7f6787d481f264f93d647429c1a",
-   "sha256": "be17bb5e8ea77ff1042856ea702ce547fa2162cd7ebe601b3f6ad39c617f7759"
+   "sha256_source": "d5a81e30ee27c207bc3d70c6dbca6248895074e8e284aa1670df836550276359",
+   "sha256": "14df56b9412f05c2d7b3abd6e9fa242e1c0ba061b4766d95dc22e7fd81a9eaf1"
   },
   "articles/the-debt-has-come-due.md": {
    "from": "articles/the-debt-has-come-due.md",
-   "sha256_source": "9001f6975ed6ab6ab09aa5a6b755c53082e9f6757f092b349b020d6386109f4c",
-   "sha256": "9140e620b3bc2bb800faec46af6fd1017d0c87a55122a6c3841405747d85aced"
+   "sha256_source": "e62c7886e62ed09aff3dad039a8869a706a06d8fef3c8874b706d775c57c596a",
+   "sha256": "2717006fae002b67fff5395beee2e221965a9ec113b3773027b87dd1a29812d8"
   },
   "articles/the-deck-i-could-not-download.html": {
    "from": "articles/the-deck-i-could-not-download.html",
@@ -24833,13 +24879,13 @@
   },
   "articles/the-next-generation-of-tools.html": {
    "from": "articles/the-next-generation-of-tools.html",
-   "sha256_source": "a43e2ccfa6339ad4bb7d6457282c01920af8246799bf61dd9d98ec98901fefdf",
-   "sha256": "2bfe06f893cfb1ed4f1cf5e010036c601af9507dc17c8b396936532ae74556ee"
+   "sha256_source": "feabc82a64653ba1a489f8a3c2419eda201bed82f4140170f3d56bdd88bee05b",
+   "sha256": "a9774f7631878402350636da19268546eb8d5ebce31ab80f77eefc5f9263979e"
   },
   "articles/the-next-generation-of-tools.md": {
    "from": "articles/the-next-generation-of-tools.md",
-   "sha256_source": "81e27ad11530c1a1e10a318304b051f59d37b65fdfe268be8f01994a8835fe93",
-   "sha256": "b9a2259a4119ebd0fde9b15a4834bfe043b248efe976f3c9ad51e4fac53d0bc5"
+   "sha256_source": "a545b6329bd660727baac39c27d45d95934bf33b7f1464eb2c65d6c4ebc56613",
+   "sha256": "1b8890ca143af19c226bd139c51b603442d71dcc9085dec22963f8e3aef6e278"
   },
   "articles/the-no-server-startup.html": {
    "from": "articles/the-no-server-startup.html",
@@ -26693,23 +26739,23 @@
   },
   "articles/versions/agent-teams-and-ours.html": {
    "from": "articles/versions/agent-teams-and-ours.html",
-   "sha256_source": "75fa16a4c681743438d6e0b3104179969e784321684e374e787f149f7e7c1a60",
-   "sha256": "06b6e0af4703da8db4de735b621618ec273b79846052675a38ad69d47423e786"
+   "sha256_source": "be058e8d586b614f440fe7ea7bbe6dd35a46808fb625d427c7c0698e8d923d4e",
+   "sha256": "a5709cdae0dbccdd75b6651d2daf3212039d490a97b338f4db3481f80c86b5f8"
   },
   "articles/versions/agent-teams-and-ours.md": {
    "from": "articles/versions/agent-teams-and-ours.md",
-   "sha256_source": "a89adead04ddc8d99d61f022552010b1e42f3468f0ec23229005ab8faff22690",
-   "sha256": "5e23432aec23ef8b87c598e306bcc998916493391e49a5109a0d4224e5eec042"
+   "sha256_source": "0f5686f0f2545eb6806a54be7685b4b784db28e7d7846ab150f56e802d126960",
+   "sha256": "e9e05d61e28e839eae637bfd4db637cf1656748123483a26698f0f3232ff7113"
   },
   "articles/versions/agent-teams-and-ours/v1.1.0.html": {
    "from": "articles/versions/agent-teams-and-ours/v1.1.0.html",
-   "sha256_source": "93d1855ae54a8cfe07435bf4acf8f5b00e760aa399c4f4c26afeac7ef653a927",
-   "sha256": "c3cd050b746ef80fba29d4d030f05aab9c8fff23cffec5c680bbdd13102b750a"
+   "sha256_source": "eca8f51381eedec2cd6689e52dad22395edb5f12f60dc14329d8f45fd608f3a5",
+   "sha256": "2437c372ce22596c77104785b7e49d3dc1edf6763940d07e0444e39c60d2e378"
   },
   "articles/versions/agent-teams-and-ours/v1.1.0.md": {
    "from": "articles/versions/agent-teams-and-ours/v1.1.0.md",
-   "sha256_source": "261d7e434c770d71a54f1175a105b21e9caa572a2f3f036c130717824f933c94",
-   "sha256": "3fda73d6f2079f869969ab7c8996fd76b3abff60c9f38f3926297225d050143b"
+   "sha256_source": "4d2a6fa7e0482e260fcbfbdd5f5d4b6dd3011af44c282e223b67604fa2003668",
+   "sha256": "cb41e23ac724bdec354c962febbd8cb980af7d9ca2775c2fc164512c363d5d2e"
   },
   "articles/versions/agent-workflows-on-ephemeral-vaults.html": {
    "from": "articles/versions/agent-workflows-on-ephemeral-vaults.html",
@@ -29501,6 +29547,16 @@
    "sha256_source": "f0a300b4c9f2adbc4636a528e8f69f8e29a414d837a41c8b75cfdd14e844fefd",
    "sha256": "14744962a4b1ab183a6ef1f35a45323837f26f368c61cbbdd07f543c2436e5f8"
   },
+  "articles/versions/humans-in-control-of-ai.html": {
+   "from": "articles/versions/humans-in-control-of-ai.html",
+   "sha256_source": "1c0a2c11d7e24fe401a0a81962be0e9e25f21259c58d0a18619a3126d050257f",
+   "sha256": "1db9afd47a993d482330b7bb307bcf30bacd6c90c195f2c477927c400137499b"
+  },
+  "articles/versions/humans-in-control-of-ai.md": {
+   "from": "articles/versions/humans-in-control-of-ai.md",
+   "sha256_source": "eac5314add86af1d24d955380892fff492befb47b238c39453dc2fd2325de74b",
+   "sha256": "c789dbcc50c5fd40cdb996067b7987480f75a016980a8f98352eacb7311db7d2"
+  },
   "articles/versions/i-just-want-to-buy-the-article.html": {
    "from": "articles/versions/i-just-want-to-buy-the-article.html",
    "sha256_source": "e8beb1ef9071591a411ecb40582ec6e23971892d309beb9461ed7a9ad5a223dd",
@@ -30663,23 +30719,23 @@
   },
   "articles/versions/one-person-many-accounts.html": {
    "from": "articles/versions/one-person-many-accounts.html",
-   "sha256_source": "50c747f13eea99dec3ddb382fa00bc78c634b34092b9803666fc58c437ce1b84",
-   "sha256": "8e72af4dbff6946cdc866caf3bd157a11deb514a87220951c8c5bfb5774967a2"
+   "sha256_source": "0c56ae94bfb8a60efb1d1657b2f8e94f5a83996c874819329c6d3230c5947ba0",
+   "sha256": "767ec8fb5a663e1a4710a4752fb0244550e96d6f759b52aa0a0c4ce212b1093d"
   },
   "articles/versions/one-person-many-accounts.md": {
    "from": "articles/versions/one-person-many-accounts.md",
-   "sha256_source": "2fcd4571889ff5e6f0de689a6dda5aff476bcdaab23abbd67cde96983a6e1870",
-   "sha256": "af282ef1464b2a276ec5a7fb812c36846f8e3a85ba30c65ac9d689a54be05570"
+   "sha256_source": "68b952940d11c734474be1d9153c002896486722bbf7b910ba173eee4084071d",
+   "sha256": "910e91e8b1aa7954f226ebb72cb10e89a9e9b2ce462f1fa58782f34ce41f2462"
   },
   "articles/versions/one-person-many-accounts/v1.1.0.html": {
    "from": "articles/versions/one-person-many-accounts/v1.1.0.html",
-   "sha256_source": "657bb8ac2af1ca70cf8aecc8766700f47fa2c5a5acf0862cf21dc1b0ce37ec0b",
-   "sha256": "4c3152964c977b88812b6f616ba5f73af028e3926f189a4cfbedd288010056c9"
+   "sha256_source": "3d78e3ddceffc16d3cbbeeb87da6b947988e9be06043d9c17f29905f363c9fa4",
+   "sha256": "c4a7cb31cd033722949336502559989040ccb91e97db0c75432644abb3687b9e"
   },
   "articles/versions/one-person-many-accounts/v1.1.0.md": {
    "from": "articles/versions/one-person-many-accounts/v1.1.0.md",
-   "sha256_source": "4b8c8ac3d8b06945dd8d2a2ddab578256e117b73981333a2c6681c5ebda4a3a4",
-   "sha256": "67ea98c954c58e1feb5aee3963cd7d350fe3d65b57aeaef3a8aed525f0c2df9f"
+   "sha256_source": "2a58891fd5246df51a80aa5a9e86c1c852850d07fda693f69fd2b525d3c4b28f",
+   "sha256": "d2a77399e2453a8941dd4cfa3a23011398c0766c3d931597fcd122ae5b0113b4"
   },
   "articles/versions/one-researcher-for-every-newsroom.html": {
    "from": "articles/versions/one-researcher-for-every-newsroom.html",
@@ -37558,13 +37614,13 @@
   },
   "articles/we-use-ai-to-write-the-film.html": {
    "from": "articles/we-use-ai-to-write-the-film.html",
-   "sha256_source": "f714643dcc81f2334f2e7ab90f329b85ca3144409ed61d9f47eeeed2d948cfff",
-   "sha256": "a8454941875119392623c2b2a3ba3916f934c85f0c3d8156bd092c8125e43657"
+   "sha256_source": "5299c46cd16b1e37a0e962bed8defd37df19b7f13e9c0ccba8391abe7853572b",
+   "sha256": "6521685c19b3a9740068cec76d0fa87b87e6129d9f561cec86f47f58cba01113"
   },
   "articles/we-use-ai-to-write-the-film.md": {
    "from": "articles/we-use-ai-to-write-the-film.md",
-   "sha256_source": "3225882c456e44fc77c915d5952083b195924f72154c8abf004dfa33af45d35e",
-   "sha256": "3bfb193e57f45aaac70e72339c53514badbfd7a44ec5b0757ab826b7ddc1c8bc"
+   "sha256_source": "1c16cd0efa2b8e5c5ad206600d4f61c82e81306c79288926cb284aa6d8b78f06",
+   "sha256": "684059379059c0e85d7ff07e92d263cde8f3f5730abc8c4e7df951c1e5bcedb6"
   },
   "articles/web-summit-2026-the-plan.html": {
    "from": "articles/web-summit-2026-the-plan.html",
@@ -38018,13 +38074,13 @@
   },
   "articles/workflows-locked-in-code.html": {
    "from": "articles/workflows-locked-in-code.html",
-   "sha256_source": "05fe356b15fc5794fa1b0614f2ae215b58719ba773b416ceec52cc31574ea306",
-   "sha256": "ebd5cae5c86c7b76ed0796da44c8dc176329cafa79dbd17b6d6054bcf2a73d3d"
+   "sha256_source": "cd132c1c0fefb488c2b08460c1b64fdf0e4d1ce4497453a246a6be7c332d9bbf",
+   "sha256": "f2e30d6387cf6f3bfb9b7f58b72f77f1d25804a8c74820a4c13dc026c7065e9d"
   },
   "articles/workflows-locked-in-code.md": {
    "from": "articles/workflows-locked-in-code.md",
-   "sha256_source": "20e44e509d2890b255de10ffb0858d8ad6d5ce742edf6309c16aee677cce7e33",
-   "sha256": "bdb13ffec7c8eeb14825d8f7ea93efa59624fe29c9dc3c9390fff110944a571f"
+   "sha256_source": "2924d1781752da4378eaeb260dce265875e4fefb65efaaa88735526f9ef080ee",
+   "sha256": "27b2e10ada607e3d1b1fc51da65b4b23e99db147dab01360a3f3af2ac8da0dbd"
   },
   "articles/working-with-wizpress.html": {
    "from": "articles/working-with-wizpress.html",
@@ -38776,13 +38832,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "664652f58867d9df10549e80d42d714158cb849a3f3d41d8135ce292ab6fb035",
-   "sha256": "980808dd3e6113c25896998366f34291edad0f761bdf72c2c94ebe487056d741"
+   "sha256_source": "82dcdc6527e55dc358d71360db8da57dc091cebe830c6bf9d5787088700bdd24",
+   "sha256": "9e54802d1faeb3b4413db9dceabeeabf611c10c579e2ab7d544775f8fa7af04b"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "4ca32a9a4585265927e0c7392415e4989c9c4d59de11ee64ca29670a787c05a3",
-   "sha256": "797af2d4b223ed272e7f5d5e3f7051c711b1fbae7e68a5776c317bf8708ee852"
+   "sha256_source": "69c0c3d45546c044b49d9b4c6199636918ab203b04aa0170f06f329884ed7355",
+   "sha256": "5007f65ce99b09c7a32720d5daadd5508640c5049bcf0215ef18952eb76dc394"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -38876,8 +38932,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "c5c03e5fc6ee84470e988c16902a66f4558e8456a6f1d1d46c812cec0e611e06",
-   "sha256": "d2f12684802ba2d23f6c307062eeae0022d43fd13b650e132387c5653cf85d32"
+   "sha256_source": "f4bbe8d2910945eabbceb459428a5c6598209d3e9ab3cceca34b87bac939e6b1",
+   "sha256": "e217181b898f58d9711027daf0e3233e04d4a649fc57c1019197b87513516370"
   },
   "og/a-book-for-one-reader.jpg": {
    "from": "og/a-book-for-one-reader.jpg",
@@ -39818,6 +39874,11 @@
    "from": "og/how-to-run-synthetic-users.jpg",
    "sha256_source": "bb8be3de32d56c1f8ea0808bb34054dba13d3a38a3941bbec3e11f16ff424c4c",
    "sha256": "bb8be3de32d56c1f8ea0808bb34054dba13d3a38a3941bbec3e11f16ff424c4c"
+  },
+  "og/humans-in-control-of-ai.jpg": {
+   "from": "og/humans-in-control-of-ai.jpg",
+   "sha256_source": "24408cb1c6028fe0bb8cbf539921c12e96c010076abb796f5cac260256d1d73e",
+   "sha256": "24408cb1c6028fe0bb8cbf539921c12e96c010076abb796f5cac260256d1d73e"
   },
   "og/i-just-want-to-buy-the-article.jpg": {
    "from": "og/i-just-want-to-buy-the-article.jpg",

@@ -140,6 +140,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#llms-wr
 
 ### Continued by
 
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](humans-in-control-of-ai.md) A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](one-campus-scotlands-homes.md) A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.
 - [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](data-centres-are-the-wrong-conversation.md) Data centres are the wrong conversation: explore with AI, turn what works into code, run it on the compute we have, and share it as open source.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](workflows-locked-in-code.md) A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.

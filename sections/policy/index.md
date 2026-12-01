@@ -2,7 +2,11 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-99 articles, newest first.
+100 articles, newest first.
+
+## December 2026
+
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](../../articles/humans-in-control-of-ai.md), 2026-12-01, 9 min.
 
 ## November 2026
 
