@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: We run our agents across several accounts, and people ask why, and how it holds together. Each account is completely isolated: its own subscription, its own seven-day limit, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. That is the point. A full account hands over to another one instead of stalling. A mistake in one account stays in it. And we have rehearsed moving: on 16 November every agent on one account wrote a debrief and stopped, and about four hours later 34 agents restarted on another account, each with a new key, from those debriefs alone. Inside the accounts the structure is simple. I am at the top, and my word starts and stops sessions on any of them. Maestros keep the view across accounts and teams, review the work and hold the vault keys, and they never do a conductor's work. A conductor leads each project and starts sessions only on my word. Standing agents own their desks, and Agile Cells form for one job and are archived when it is done. Between accounts only three things cross: files in git, which every account can read; messages from other sessions, which are read as material and never obeyed; and vault keys, sealed to the receiving agent's public key. One file, HOLD.md, stops every agent on every account. At Web Summit the same pattern scaled to six people, each with their own account and conductor, around 250 agents, and one site that held the team together.
-version: v999.0.0
+version: v0.14.226
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agile-cells, accounts, maestro, conductor, organisation, isolation, sovereignty, resilience, keys, web-summit, article
 status: published
