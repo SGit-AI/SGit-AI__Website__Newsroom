@@ -4,21 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.225 · 543 articles since 2026-08-17; the newest is 2026-11-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 545 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 2026-11-30, 5 min. A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.
+- [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), 2026-12-01, 4 min. Why we run agents across isolated accounts, who does what, and the three things that may cross between them.
 
 ## Five more
 
+- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), Working with agents, 2026-12-01, 5 min.
+- [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), Startups & strategy, 2026-11-30, 5 min.
 - [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), Startups & strategy, 2026-11-30, 8 min.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), Working with agents, 2026-11-29, 9 min.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), Working with agents, 2026-11-29, 7 min.
-- [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), Working with agents, 2026-11-29, 8 min.
-- [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), Startups & strategy, 2026-11-29, 10 min.
 
 ## The last five days
+
+### Tuesday 1 December 2026 (2 articles)
+
+- Working with agents: [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), 4 min.
+- Working with agents: [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 5 min.
 
 ### Monday 30 November 2026 (2 articles)
 
@@ -46,24 +51,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Engineering this newsroom: [Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes, and the two places the rule did not reach](articles/versioned-api-sites.md), 10 min.
 - Startups & strategy: [Maintaining the core platforms as a cost item in every project: a line sized to the project, delivering something every month, and what four weeks of php2shell data say happens without it](articles/maintaining-the-core-platforms.md), 9 min.
 
-### Saturday 21 November 2026 (15 articles)
-
-- Startups & strategy: [The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person, keys made in browsers and in agent sessions, signing and following links done by an engine the user never sees, links that only count from the other side, kinds and provenance that can be confirmed, schemas each owner defines, and why it is easy to game one node and hard to game them all](articles/the-primitives-of-trust.md), 5 min.
-- Startups & strategy: [Programmatic stories: how the PrompTugal bulletins went from a 30-second text bulletin to twelve synthetic presenters on one 3D stage in two days, movies made by code instead of rendered by hand, every frame a function of time and data, what that makes possible, from live data and real voices to an animated summary for every article, the story of how Vicky Wang ran her agents, a morning briefing I would actually watch, and an invitation to filmmakers](articles/programmatic-stories.md), 6 min.
-- Startups & strategy: [Start, stop, slow down: how I run a large team of agents and keep my hand on the brake, 8,027 commits in eighteen days, a big stop, a hand brake, 560 wakes a day cut to 76 with one sentence, 39 schedules changed in 30 seconds, three warnings from the seven-day limit handled, and 34 agents moved to a completely separate account in four hours, which is what sovereignty and resilience look like in practice](articles/start-stop-slow-down.md), 5 min.
-- Startups & strategy: [Person Graph: one picture of what we have been building, people and their agents with their own keys and repositories, links that count only both ways, kinds of link from "real" to "vouch to hire", groups as centres of gravity, countersigned claims, anonymous personas, a check for re-identification, all done through each person's own Claude, with mock-ups of the site and a simulation of 150 people and 40 fake accounts that shows why two-way links make bad actors cheap to spot](articles/person-graph.md), 6 min.
-- Startups & strategy: [Learning from Wikipedia, with DeepSeek, a plan: a sovereign website built around a tool made of many small tools, a site for each topic from atoms to dinosaurs to maths, every one its own repository, made from Wikipedia with DeepSeek doing the reading, an agent team that verifies, checks quality and reviews for the right age under behaviour policies, a person approving every publish, and the natural next step for sovereign websites, into education](articles/learning-from-wikipedia.md), 4 min.
-- Startups & strategy: [Can you find me? A service that checks whether an anonymous profile can be traced back to its person before it is published, an agent team of six steps with several models attacking the draft on their own, the truth sealed with the owner and compared only in code, a rewriter that closes what leaked, run in a Claude session or in the browser, and who would use it](articles/can-you-find-me.md), 4 min.
-- Startups & strategy: [An anonymous profile, vouched for: how someone who needs to leave their job without going public can publish a persona that shows the depth of their work but not their name, how the web of trust lets people who know them vouch for it, with different kinds of connection from "this is a real person" to "I would hire them", how an employer reaches them, and the one risk to test, triangulation](articles/an-anonymous-profile-vouched-for.md), 4 min.
-- Startups & strategy: [A web of trust for careers: everyone with their own keys and their own repository, links that count only when both sides sign them, companies and universities countersigning who worked and studied where, link lists instead of revocation lists, an agent that checks any of it by following the graph, a business that somebody should build, and names for it, with Europe in mind](articles/a-web-of-trust-for-careers.md), 6 min.
-- Startups & strategy: [DeepSeek in our workflows and on sovereign websites: what DeepSeek offers today, open weights under MIT, an API that answers calls from the browser and speaks both OpenAI's and Anthropic's formats, at a fraction of the price, where its data goes and where else it can run, and a proposal for a sovereign website that loads Wikipedia articles and draws them as graphs, with DeepSeek doing the reading and code doing the checking](articles/deepseek-in-our-workflows.md), 5 min.
-- Startups & strategy: [LangGraph and us: how the way we build agent pipelines maps to LangChain, LangGraph, LangSmith and the agent testing toolkits, what is the same, what we do differently, code for each function and every step saved to a vault, what we can learn from them, and where they could run inside our own pipelines](articles/langgraph-and-us.md), 6 min.
-- Startups & strategy: [The SGit Server Factory, a brief: an agent and a pipeline that deploy SG/Send and sgit servers the way the site factory makes websites, a request file in and a live, tested server out, in any AWS region and any account, as an ephemeral Lambda, a Lambda on S3, an EC2 appliance or Fargate, with one bootstrap stack to onboard a new account and no keys anywhere](articles/the-sgit-server-factory.md), 5 min.
-- Startups & strategy: [Hired as an agentic worker: what a sovereign website offers someone looking for a job, from a better CV that shows the depth of your work, you in action and a video of you talking, to a site you change with your own AI, a team of agents you work with, and a crash course in being an agentic worker served on a plate, four levels of involvement, each one a choice](articles/hired-as-an-agentic-worker.md), 4 min.
-- Startups & strategy: [The showroom: what the Sovereign Website hub shows after its first days, 33 live sites from one pipeline, people's portfolios with five designs each, independent brochures for our startups, a provider guide, tools that run on the owner's own key, made-up businesses, a family of news sites, and the theme that is emerging across all of them, a site that is yours, says how it was made and can be worked on by your own AI](articles/the-showroom.md), 4 min.
-- Startups & strategy: [One night on Mistral: how an agent team turned "a European brain for a sovereign website" into a working site overnight, for the Mistral Vibe Hackathon in London, with 33 demos in the browser, from a shoebox of files to a website and five Mistral models drawn side by side, evals that found which model catches a scam note, the Swarm moved onto Mistral, about 41 cents of Mistral usage, and why this is where I want to start working with Mistral](articles/one-night-on-mistral.md), 7 min.
-- Startups & strategy: [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](articles/the-way-in.md), 5 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -76,13 +63,13 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 - [RiskMandate and Kosmoy: two answers to "who controls the agents?", Kosmoy's self-hosted control plane for regulated enterprises, with an AI gateway, guardrails, a model router, observability and a Kubernetes sandbox for every agent run, and RiskMandate's open behaviour policies, written per agent, checked by hooks and bounded by SHarness, where they overlap, where they differ, and why they fit together](articles/riskmandate-and-kosmoy.md), 2026-11-18.
 - [The email agentic cell: why connecting Gmail to agents the usual way is a security mess, and the architecture we will build instead, with one gateway agent that alone touches Gmail, a digital twin of the mailbox in a vault that people and agents work on together, signed proposals, approvals and even reads on append lanes, and behaviour policies at five altitudes](articles/the-email-agentic-cell.md), 2026-11-16.
 
-### [Working with agents](sections/agents/index.md) (73)
+### [Working with agents](sections/agents/index.md) (75)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](articles/one-person-many-accounts.md), 2026-12-01.
+- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 2026-12-01.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 2026-11-29.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](articles/workflows-locked-in-code.md), 2026-11-29.
 - [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](articles/a-crm-to-run-agile-cells.md), 2026-11-29.
-- [We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener](articles/we-use-ai-to-write-the-film.md), 2026-11-29.
-- [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](articles/a-film-about-refreshing-a-session.md), 2026-11-28.
 
 ### [sgit & vaults](sections/vaults/index.md) (41)
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.

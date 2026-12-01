@@ -73,6 +73,69 @@
   ],
   "articles": [
     {
+      "slug": "one-person-many-accounts",
+      "title": "One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys",
+      "date": "2026-12-01",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/one-person-many-accounts.html",
+      "markdown": "https://newsroom.sgit.ai/articles/one-person-many-accounts.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/one-person-many-accounts.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/one-person-many-accounts.json",
+      "teaser": "Why we run agents across isolated accounts, who does what, and the three things that may cross between them.",
+      "summary": "We run our agents across several accounts, and people ask why, and how it holds together. Each account is completely isolated: its own subscription, its own seven-day limit, its own sessions. Nothing is shared between them, not a session, not a memory, not a secret. That is the point. A full account hands over to another one instead of stalling. A mistake in one account stays in it. And we have rehearsed moving: on 16 November every agent on one account wrote a debrief and stopped, and about four hours later 34 agents restarted on another account, each with a new key, from those debriefs alone. Inside the accounts the structure is simple. I am at the top, and my word starts and stops sessions on any of them. Maestros keep the view across accounts and teams, review the work and hold the vault keys, and they never do a conductor's work. A conductor leads each project and starts sessions only on my word. Standing agents own their desks, and Agile Cells form for one job and are archived when it is done. Between accounts only three things cross: files in git, which every account can read; messages from other sessions, which are read as material and never obeyed; and vault keys, sealed to the receiving agent's public key. One file, HOLD.md, stops every agent on every account. At Web Summit the same pattern scaled to six people, each with their own account and conductor, around 250 agents, and one site that held the team together.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agile-cells",
+        "accounts",
+        "maestro",
+        "conductor",
+        "organisation",
+        "isolation",
+        "sovereignty",
+        "resilience",
+        "keys",
+        "web-summit",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "agent-teams-and-ours",
+      "title": "Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes",
+      "date": "2026-12-01",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/agent-teams-and-ours.html",
+      "markdown": "https://newsroom.sgit.ai/articles/agent-teams-and-ours.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/agent-teams-and-ours.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/agent-teams-and-ours.json",
+      "teaser": "Our reply to Sanai's agent team: maestros across accounts, a conductor per project, Agile Cells per job, and three things we would add.",
+      "summary": "Heriberto Madrigal, founder and CTO of Sanai, shared how his company runs an AI agent team: one human captain, a Program Manager Office agent that coordinates, long-lived role agents, and four rules that keep it working for weeks, not hours. He asked others to share their experience or setup, so this is ours. First, a small correction to the framing: \"agent teams\" in Claude Code is not new. It shipped as an experimental research preview in February 2026, and its documentation still calls it experimental and disabled by default. It is a good primitive for spinning up a few agents on one task, as he says. What he describes, and what we run, is something else: an organisation of agents. Our version has one person at the top, me, then maestros that keep the view across several isolated accounts, a conductor for each project, standing agents that own their desks, and Agile Cells that form for one job, borrow the agents they need and are archived when it is done. Three of his four rules are ours too: memory that outlives any session, a human who owns the gate, and verification that never repeats an agent's \"it's ready\". Where we differ is the first. His agents are long-lived and take breaks; ours are recycled, handing over to a fresh session, with a new key, long before their context fills up. And we would add three things: an Agent Behaviour Policy for every agent, deny by default; a key per session, so every commit is signed; and accounts as walls, so one account's mistake stays in it. The bottleneck moved, as he says. It is now the framework you can trust.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agent-teams",
+        "claude-code",
+        "agile-cells",
+        "maestro",
+        "conductor",
+        "behaviour-policies",
+        "organisation",
+        "linkedin",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "one-campus-scotlands-homes",
       "title": "One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs",
       "date": "2026-11-30",

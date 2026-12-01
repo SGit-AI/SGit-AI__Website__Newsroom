@@ -1,0 +1,104 @@
+{
+  "slug": "one-person-many-accounts",
+  "teaser": "Why we run agents across isolated accounts, who does what, and the three things that may cross between them.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Each account is an isolated subscription with its own limit, which gives capacity, isolation, sovereignty and control; one person starts and stops sessions, maestros keep the view, conductors lead projects, standing agents own desks and Agile Cells do the jobs; only files in git, messages read as material and sealed keys cross between accounts, and one file stops every agent; the same pattern ran six people's accounts at Web Summit.",
+  "nodes": [
+    {
+      "id": "isolated",
+      "label": "Each account is isolated",
+      "kind": "concept",
+      "summary": "Its own subscription, limit and sessions."
+    },
+    {
+      "id": "why",
+      "label": "Why several",
+      "kind": "claim",
+      "summary": "Capacity, isolation, sovereignty, control."
+    },
+    {
+      "id": "move",
+      "label": "34 agents moved in four hours",
+      "kind": "example",
+      "summary": "From their own debriefs, on 16 November."
+    },
+    {
+      "id": "roles",
+      "label": "Who does what",
+      "kind": "method",
+      "summary": "One person, maestros, conductors, standing agents, cells."
+    },
+    {
+      "id": "crosses",
+      "label": "What crosses",
+      "kind": "method",
+      "summary": "Files in git, messages as material, sealed keys."
+    },
+    {
+      "id": "brake",
+      "label": "One brake",
+      "kind": "artefact",
+      "summary": "HOLD.md stops every agent on every account."
+    },
+    {
+      "id": "people",
+      "label": "Six people, six accounts",
+      "kind": "example",
+      "summary": "Web Summit: six conductors, around 250 agents, one site."
+    }
+  ],
+  "edges": [
+    {
+      "from": "isolated",
+      "to": "why",
+      "rel": "produces"
+    },
+    {
+      "from": "why",
+      "to": "move",
+      "rel": "example-of"
+    },
+    {
+      "from": "isolated",
+      "to": "crosses",
+      "rel": "depends-on"
+    },
+    {
+      "from": "roles",
+      "to": "crosses",
+      "rel": "depends-on"
+    },
+    {
+      "from": "crosses",
+      "to": "brake",
+      "rel": "extends"
+    },
+    {
+      "from": "roles",
+      "to": "people",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "opa-accounts.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/opa-accounts.webp",
+      "caption": "One person, many accounts: maestros across them, a conductor per project, and what may cross between them.",
+      "kind": "diagram"
+    },
+    {
+      "file": "opa-six.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/opa-six.webp",
+      "caption": "Web Summit, Lisbon: six people, six conductors on their own accounts, around 250 agents, one site.",
+      "kind": "diagram"
+    }
+  ]
+}

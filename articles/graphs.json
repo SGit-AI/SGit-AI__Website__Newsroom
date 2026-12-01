@@ -55,6 +55,282 @@
   ],
   "articles": [
     {
+      "slug": "one-person-many-accounts",
+      "title": "One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/one-person-many-accounts.html",
+      "markdown": "https://newsroom.sgit.ai/articles/one-person-many-accounts.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/one-person-many-accounts.webp",
+      "teaser": "Why we run agents across isolated accounts, who does what, and the three things that may cross between them.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agile-cells",
+        "accounts",
+        "maestro",
+        "conductor",
+        "organisation",
+        "isolation",
+        "sovereignty",
+        "resilience",
+        "keys",
+        "web-summit",
+        "article"
+      ],
+      "links_out": [
+        "start-stop-slow-down",
+        "a-holacracy-of-agents",
+        "stopping-a-hundred-agents",
+        "ten-days-at-web-summit",
+        "the-teams-operating-system",
+        "who-hands-out-the-work",
+        "agent-teams-and-ours"
+      ],
+      "links_in": [
+        "agent-teams-and-ours"
+      ],
+      "figures": [
+        {
+          "file": "opa-accounts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-accounts.webp",
+          "caption": "One person, many accounts: maestros across them, a conductor per project, and what may cross between them.",
+          "kind": "diagram"
+        },
+        {
+          "file": "opa-six.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/opa-six.webp",
+          "caption": "Web Summit, Lisbon: six people, six conductors on their own accounts, around 250 agents, one site.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "one-person-many-accounts",
+        "teaser": "Why we run agents across isolated accounts, who does what, and the three things that may cross between them.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Each account is an isolated subscription with its own limit, which gives capacity, isolation, sovereignty and control; one person starts and stops sessions, maestros keep the view, conductors lead projects, standing agents own desks and Agile Cells do the jobs; only files in git, messages read as material and sealed keys cross between accounts, and one file stops every agent; the same pattern ran six people's accounts at Web Summit.",
+        "nodes": [
+          {
+            "id": "isolated",
+            "label": "Each account is isolated",
+            "kind": "concept",
+            "summary": "Its own subscription, limit and sessions."
+          },
+          {
+            "id": "why",
+            "label": "Why several",
+            "kind": "claim",
+            "summary": "Capacity, isolation, sovereignty, control."
+          },
+          {
+            "id": "move",
+            "label": "34 agents moved in four hours",
+            "kind": "example",
+            "summary": "From their own debriefs, on 16 November."
+          },
+          {
+            "id": "roles",
+            "label": "Who does what",
+            "kind": "method",
+            "summary": "One person, maestros, conductors, standing agents, cells."
+          },
+          {
+            "id": "crosses",
+            "label": "What crosses",
+            "kind": "method",
+            "summary": "Files in git, messages as material, sealed keys."
+          },
+          {
+            "id": "brake",
+            "label": "One brake",
+            "kind": "artefact",
+            "summary": "HOLD.md stops every agent on every account."
+          },
+          {
+            "id": "people",
+            "label": "Six people, six accounts",
+            "kind": "example",
+            "summary": "Web Summit: six conductors, around 250 agents, one site."
+          }
+        ],
+        "edges": [
+          {
+            "from": "isolated",
+            "to": "why",
+            "rel": "produces"
+          },
+          {
+            "from": "why",
+            "to": "move",
+            "rel": "example-of"
+          },
+          {
+            "from": "isolated",
+            "to": "crosses",
+            "rel": "depends-on"
+          },
+          {
+            "from": "roles",
+            "to": "crosses",
+            "rel": "depends-on"
+          },
+          {
+            "from": "crosses",
+            "to": "brake",
+            "rel": "extends"
+          },
+          {
+            "from": "roles",
+            "to": "people",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "agent-teams-and-ours",
+      "title": "Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes",
+      "date": "2026-12-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/agent-teams-and-ours.html",
+      "markdown": "https://newsroom.sgit.ai/articles/agent-teams-and-ours.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/agent-teams-and-ours.webp",
+      "teaser": "Our reply to Sanai's agent team: maestros across accounts, a conductor per project, Agile Cells per job, and three things we would add.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agent-teams",
+        "claude-code",
+        "agile-cells",
+        "maestro",
+        "conductor",
+        "behaviour-policies",
+        "organisation",
+        "linkedin",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-to-run-agile-cells",
+        "one-person-many-accounts",
+        "a-film-about-refreshing-a-session",
+        "start-stop-slow-down",
+        "a-holacracy-of-agents",
+        "who-hands-out-the-work"
+      ],
+      "links_in": [
+        "one-person-many-accounts"
+      ],
+      "figures": [
+        {
+          "file": "rat-org.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rat-org.webp",
+          "caption": "Our org chart: one person, maestros across accounts, a conductor per project, standing agents and one Agile Cell.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "agent-teams-and-ours",
+        "teaser": "Our reply to Sanai's agent team: maestros across accounts, a conductor per project, Agile Cells per job, and three things we would add.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Agent teams in Claude Code is an experimental primitive from February 2026 for a few agents on one task; what Sanai and we run is an organisation of agents; we share memory outside the session, a human-owned gate and verification, differ by recycling sessions instead of keeping them long-lived, and would add a behaviour policy per agent, a key per session and accounts as walls.",
+        "nodes": [
+          {
+            "id": "sanai",
+            "label": "Sanai's agent team",
+            "kind": "example",
+            "summary": "A PMO agent, role agents, four rules for weeks of work."
+          },
+          {
+            "id": "not-new",
+            "label": "Agent teams is not new",
+            "kind": "claim",
+            "summary": "Shipped in February 2026, still experimental."
+          },
+          {
+            "id": "ours",
+            "label": "Our org chart",
+            "kind": "artefact",
+            "summary": "One person, maestros, conductors, standing agents, Agile Cells."
+          },
+          {
+            "id": "rules",
+            "label": "Three rules shared",
+            "kind": "claim",
+            "summary": "Memory outside the session, a human gate, verification."
+          },
+          {
+            "id": "recycle",
+            "label": "Recycled, not long-lived",
+            "kind": "method",
+            "summary": "Hand over before 300,000 tokens, with a new key."
+          },
+          {
+            "id": "add",
+            "label": "What we would add",
+            "kind": "claim",
+            "summary": "A policy per agent, a key per session, accounts as walls, one brake."
+          },
+          {
+            "id": "bottleneck",
+            "label": "The bottleneck moved",
+            "kind": "concept",
+            "summary": "A framework you can trust."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sanai",
+            "to": "not-new",
+            "rel": "contrasts"
+          },
+          {
+            "from": "sanai",
+            "to": "ours",
+            "rel": "compared-with"
+          },
+          {
+            "from": "ours",
+            "to": "rules",
+            "rel": "produces"
+          },
+          {
+            "from": "rules",
+            "to": "recycle",
+            "rel": "contrasts"
+          },
+          {
+            "from": "ours",
+            "to": "add",
+            "rel": "extends"
+          },
+          {
+            "from": "add",
+            "to": "bottleneck",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": []
+      }
+    },
+    {
       "slug": "one-campus-scotlands-homes",
       "title": "One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs",
       "date": "2026-11-30",
@@ -638,6 +914,7 @@
         "llms-write-software-not-be-software"
       ],
       "links_in": [
+        "agent-teams-and-ours",
         "workflows-locked-in-code"
       ],
       "figures": [
@@ -1151,6 +1428,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "agent-teams-and-ours",
         "we-use-ai-to-write-the-film"
       ],
       "figures": [
@@ -1962,6 +2240,8 @@
         "start-stop-slow-down"
       ],
       "links_in": [
+        "one-person-many-accounts",
+        "agent-teams-and-ours",
         "lawyers-in-the-loop"
       ],
       "figures": [
@@ -2792,6 +3072,8 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "one-person-many-accounts",
+        "agent-teams-and-ours",
         "a-holacracy-of-agents"
       ],
       "figures": [
@@ -14946,6 +15228,8 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "one-person-many-accounts",
+        "agent-teams-and-ours",
         "langgraph-and-us",
         "partners-sell-we-build"
       ],
@@ -16448,6 +16732,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "one-person-many-accounts",
         "the-agents-that-didnt-get-the-memo",
         "riskmandate-and-kosmoy",
         "a-guide-born-in-a-storm",
@@ -23449,6 +23734,7 @@
         "web-summit-part-five"
       ],
       "links_in": [
+        "one-person-many-accounts",
         "the-riskmandate-x-ray",
         "a-galaxy-of-agents",
         "websites-for-the-moment",
@@ -23991,6 +24277,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "one-person-many-accounts",
         "the-agents-that-didnt-get-the-memo",
         "agents-that-retire-themselves",
         "pennies-against-dollars",

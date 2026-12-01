@@ -1,0 +1,98 @@
+{
+  "slug": "agent-teams-and-ours",
+  "teaser": "Our reply to Sanai's agent team: maestros across accounts, a conductor per project, Agile Cells per job, and three things we would add.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Agent teams in Claude Code is an experimental primitive from February 2026 for a few agents on one task; what Sanai and we run is an organisation of agents; we share memory outside the session, a human-owned gate and verification, differ by recycling sessions instead of keeping them long-lived, and would add a behaviour policy per agent, a key per session and accounts as walls.",
+  "nodes": [
+    {
+      "id": "sanai",
+      "label": "Sanai's agent team",
+      "kind": "example",
+      "summary": "A PMO agent, role agents, four rules for weeks of work."
+    },
+    {
+      "id": "not-new",
+      "label": "Agent teams is not new",
+      "kind": "claim",
+      "summary": "Shipped in February 2026, still experimental."
+    },
+    {
+      "id": "ours",
+      "label": "Our org chart",
+      "kind": "artefact",
+      "summary": "One person, maestros, conductors, standing agents, Agile Cells."
+    },
+    {
+      "id": "rules",
+      "label": "Three rules shared",
+      "kind": "claim",
+      "summary": "Memory outside the session, a human gate, verification."
+    },
+    {
+      "id": "recycle",
+      "label": "Recycled, not long-lived",
+      "kind": "method",
+      "summary": "Hand over before 300,000 tokens, with a new key."
+    },
+    {
+      "id": "add",
+      "label": "What we would add",
+      "kind": "claim",
+      "summary": "A policy per agent, a key per session, accounts as walls, one brake."
+    },
+    {
+      "id": "bottleneck",
+      "label": "The bottleneck moved",
+      "kind": "concept",
+      "summary": "A framework you can trust."
+    }
+  ],
+  "edges": [
+    {
+      "from": "sanai",
+      "to": "not-new",
+      "rel": "contrasts"
+    },
+    {
+      "from": "sanai",
+      "to": "ours",
+      "rel": "compared-with"
+    },
+    {
+      "from": "ours",
+      "to": "rules",
+      "rel": "produces"
+    },
+    {
+      "from": "rules",
+      "to": "recycle",
+      "rel": "contrasts"
+    },
+    {
+      "from": "ours",
+      "to": "add",
+      "rel": "extends"
+    },
+    {
+      "from": "add",
+      "to": "bottleneck",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "rat-org.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rat-org.webp",
+      "caption": "Our org chart: one person, maestros across accounts, a conductor per project, standing agents and one Agile Cell.",
+      "kind": "diagram"
+    }
+  ]
+}

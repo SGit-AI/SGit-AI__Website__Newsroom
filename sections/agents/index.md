@@ -2,7 +2,12 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-73 articles, newest first.
+75 articles, newest first.
+
+## December 2026
+
+- [One person, many accounts: how we organise our agents across isolated subscriptions, with a maestro for the view, a conductor per project, and nothing crossing between accounts but files, messages and sealed keys](../../articles/one-person-many-accounts.md), 2026-12-01, 4 min.
+- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](../../articles/agent-teams-and-ours.md), 2026-12-01, 5 min.
 
 ## November 2026
 
