@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.14.232",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -580,8 +580,8 @@
    "what": "A number for every article: the contract reading lists are built on",
    "from": "this site, generated",
    "lines": 7772,
-   "bytes": 357759,
-   "sha256": "3b6abd8b642fbab851079ae70c5710e388646235857ef4f3ce72c97617be867b",
+   "bytes": 357762,
+   "sha256": "852eb34a70bcadf710f22953652c01fa8472cdf06cf206cddeec63721ba75f4e",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -611,9 +611,9 @@
    "path": "articles/graphs.json",
    "what": "The feed the picks and the graph read: every article with topics, tags and citations",
    "from": "sgit.ai, imported",
-   "lines": 111745,
-   "bytes": 4146837,
-   "sha256": "82b9509efa6ef3a7123a0321d3b19c5a7c28fe527aa4ec7f95e9b2bfde8eb310",
+   "lines": 111765,
+   "bytes": 4147704,
+   "sha256": "caf683bfddb06c9e94db6e3285eb5975bddc0a3afd435b1944cd1df132a97f4e",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -1410,7 +1410,7 @@
   {
    "path": "admin/build/sync_newsroom.py",
    "what": "the import: re-points the meter to v1.5.0, applies the text rules, prints the article number",
-   "lines": 742
+   "lines": 775
   },
   {
    "path": "admin/build/newsroom-meter.json",
@@ -1549,7 +1549,7 @@
  "loader": {
   "lines": 17,
   "sha256": "f114004ba2928d82754ef83afff66b889bed92db083064323e78440d488e1e91",
-  "pages_that_eval": 1784
+  "pages_that_eval": 1785
  },
  "frozen": [
   {
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 2504,
+  "page": 2506,
   "personas": 1,
   "share": 1,
   "topped-up": 1,

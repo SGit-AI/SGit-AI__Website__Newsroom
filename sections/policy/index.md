@@ -6,7 +6,7 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 
 ## December 2026
 
-- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open](../../articles/humans-in-control-of-ai.md), 2026-12-01, 9 min.
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](../../articles/humans-in-control-of-ai.md), 2026-12-01, 11 min.
 
 ## November 2026
 

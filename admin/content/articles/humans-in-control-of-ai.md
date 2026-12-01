@@ -1,29 +1,32 @@
 ---
-title: Humans in control of AI: a reply to the Prime Minister's call for global safeguards, and a walking tour of how one small team keeps people in control of its agents, in the open
+title: Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents
 date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
-summary: The Prime Minister, Andy Burnham, has called for global safeguards on AI, with a line I agree with: "Humans must always remain in control of AI." He wants Britain to embrace AI, and he is clear that "technological progress cannot mean surrendering human control." His post names four things: understanding when AI is going wrong and stepping in; developers being transparent about the risks; independent experts testing the most powerful models; and technology developed for the benefit of the public. Our message is closely aligned with his, and positive. I run a small team of people and AI agents building open source tools and websites, up to about 250 named agents at our busiest, and we have been trying to keep people in control of them in practice. This is a walking tour of that work for readers who are new here, including what it does not do. Control: a person says yes to every release, one file is the brake for every agent, and every agent works inside a written behaviour policy. Transparency: a key per agent, signed commits that the checks enforce, every instruction recorded, films published with their sources. Checking our own work: other models, synthetic readers and a story editor, which is not the independent testing of frontier models he means. Benefit: films drawn by code, teams for people rather than replacements, and open source. And an offer to share what we have learnt with those writing the standards.
+summary: The Prime Minister, Andy Burnham, has called for global safeguards on AI, with a line I agree with: "Humans must always remain in control of AI." He wants Britain to embrace AI, and he is clear that "technological progress cannot mean surrendering human control." His post names four things: understanding when AI is going wrong and stepping in; developers being transparent about the risks; independent experts testing the most powerful models; and technology developed for the benefit of the public. Our message is closely aligned with his, and positive. I run a small team of people and AI agents building open source tools and websites, up to about 250 named agents at our busiest, and we have kept people in control of them in practice. Two things sit at the heart of how: open source, so that anyone can read, test and reuse every piece of it, and sovereignty, so that people and organisations own and can move their own data, sites and keys. This is a walking tour of that work for readers who are new here, including what it does not do. Control: a person says yes to every release, one file is the brake for every agent, and every agent works inside a written behaviour policy. Transparency: a key per agent, signed commits that the checks enforce, every instruction recorded, films published with their sources. Checking our own work: other models, synthetic readers and a story editor, which is not the independent testing of frontier models he means. Benefit: films drawn by code, teams for people rather than replacements, and open source. And none of this needs an offer to share: all our code is open source, so the AI Security Institute and anyone writing standards can already read it and use it.
 version: v0.14.230
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai-policy, human-control, safeguards, uk, agents, behaviour-policies, transparency, verification, open-source, article
 status: published
 ---
 
-!shot hic-principles.webp | images/ | The Prime Minister's four principles, and how one small team tries to practise each one. | diagram
+!shot hic-principles.webp | images/ | The Prime Minister's four principles, and how one small team practises each one, in the open. | diagram
 
 ## In short {#in-short}
 
 - **We agree.** "Humans must always remain in control of AI," and progress "cannot mean surrendering human control."
-- **Here is one small team's working attempt.** Up to about 250 agents at our busiest, across many people and accounts.
+- **One small team has done it.** Up to about 250 agents at our busiest, across many people and accounts, with people in control.
+- **Open source and sovereignty are at the heart of it.** Anyone can read and reuse every piece; people own and can move their data, sites and keys.
 - **Control:** one person says yes, one file stops every agent, and every agent has a policy that denies by default.
 - **Transparency:** a key per agent, every commit signed, every instruction recorded, films published with their sources.
 - **Checking our own work:** other models, synthetic readers and a story editor; not the same as independent model testing.
 - **For the public good:** AI writes the code once and a tablet draws the film; built to give people teams, not replace them.
 - **On attacks in general:** AI-enabled attack tools are the next generation of a long line, and engineering is the defence.
-- **An offer:** we would gladly share what we have learnt with the AI Security Institute and anyone working on standards.
+- **Already shared:** all our code is open source, so the AI Security Institute and anyone writing standards can use it today.
 
 ## What the Prime Minister said {#said}
+
+!shot hic-post.webp | images/ | The Prime Minister's post on LinkedIn, 30 November 2026: "Humans must always remain in control of AI." | medium | aside
 
 In a post on LinkedIn, the Prime Minister set out where he stands. "AI has enormous potential to change our country for the better," he wrote, and "alongside the opportunities, we have to confront the risks honestly." His concern is a tipping point "where increasingly powerful AI systems are able to improve themselves with little or no human direction", and his answer is direct: "Humans must always remain in control of AI."
 
@@ -34,6 +37,16 @@ He spelt out what that means: "being able to understand when AI is going wrong a
 I agree with it, and I think our message is closely aligned with his, and positive. I want Britain, and Europe, to embrace AI, and I want people to stay in control of it. Those are not in tension.
 
 For readers who are new here: I run a small team of people and AI agents that builds open source tools and websites, and this newsroom is one of them. An agent here is an AI session with a role, a set of tools and a written policy; at our busiest, around Web Summit, we had about 250 named agents across six people's accounts. The whole design rests on keeping people in control. Here is how it works, principle by principle, with the articles and films that show it, and with what is enforced by code and what relies on the agents following their rules.
+
+## Open source and sovereignty, at the heart {#heart}
+
+Two choices run under everything that follows, and I think they matter as much for the Prime Minister's goals as any single control.
+
+**Open source.** All our code is open source. That is the strongest form of transparency there is: not a developer describing its risks, but the code itself, open for anyone to read, test, fork and reuse. Independent experts do not have to ask us for access; they already have it. It also means nobody has to build the same thing twice, and that what we have learnt about keeping agents under control is already available to the AI Security Institute, to other governments and to anyone writing standards ([open source what you build](/articles/open-source-so-you-keep-it.html), [the fork next door](/articles/the-fork-next-door.html)).
+
+**Sovereignty.** Human control is not only about stopping an agent. It is about who owns the data, the keys and the systems the agents work on. Our sites are sovereign websites: owned by the person or organisation they belong to, and movable, with no lock-in ([what is a sovereign website](/articles/what-is-a-sovereign-website.html)). Sovereignty is not where the data is hosted; it is being able to move the site, the data and the keys ([sovereignty you can move](/articles/sovereignty-you-can-move.html)). The model is a choice the owner makes too, including European and local ones ([a European brain for a sovereign website](/articles/a-european-brain.html)). For a country, that is the difference between using AI and depending on whoever runs it.
+
+!shot hic-heart.webp | images/ | Open source and sovereignty at the heart: anyone can read every piece, and owners keep their data, sites and keys. | concept
 
 ## Human control, at every level {#control}
 
@@ -83,9 +96,9 @@ If you are new here, these are a good place to start. Each is drawn by code in y
 - **We use AI to write the film, not to be the film:** the film that explains how our films are made ([the article](/articles/we-use-ai-to-write-the-film.html)).
 - **Agile Cells,** **The story of Agile** and **One page, one door, two worlds:** how small teams of people and agents do one job each, and where that idea comes from ([the studio](https://studio.agents.sovereignweb.site/productions/)).
 
-## An offer {#offer}
+## Already shared {#offer}
 
-The Prime Minister has asked the AI Security Institute to work with industry on international standards. I would add one thing to that list: standards for how agents are allowed to behave, as well as for how models are tested. A behaviour policy beside every agent, a key per agent, a record of every instruction, and a brake that works. We publish all of ours, and we would gladly share what we have learnt.
+The Prime Minister has asked the AI Security Institute to work with industry on international standards. We do not need to offer to share what we have learnt, because it is already shared: all our code is open source, along with the behaviour policies, the checks and the records of how we use them. I would add one thing to the standards list: standards for how agents are allowed to behave, as well as for how models are tested. A behaviour policy beside every agent, a key per agent, a record of every instruction, and a brake that works. Ours are there for anyone to read, use and improve.
 
 ## What this does not claim {#limits}
 

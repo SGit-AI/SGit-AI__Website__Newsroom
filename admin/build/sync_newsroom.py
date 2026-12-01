@@ -234,6 +234,38 @@ VERBATIM = re.compile(r"\.(js|css|tpl|mjs)$|^\.well-known/")
 TEXT     = re.compile(r"\.(html|md|xml|json|txt)$")
 FRONT    = ("articles/index.html", "articles/index.md")    # was also written to the root until v0.12.60; now admin/build/front.py writes the root
 
+# The "Every article" page lists every article with a thumbnail: 550 cards and about 14 MB of images when
+# read to the end (measured 1 December 2026). At the editor's word that evening (admin/notes/2026-12-01__b.journalist/
+# memo-09.md) it keeps thumbnails on the newest 12 cards only and shows the newest 48 until the reader searches,
+# picks a topic or asks for all; every card stays in the page, so search and the topic chips still cover them all.
+INDEX_THUMBS, INDEX_SHOWN = 12, 48
+
+def lighten_index(text):
+    n = [0]
+    def fig(m):
+        n[0] += 1
+        return m.group(0) if n[0] <= INDEX_THUMBS else ""
+    text = re.sub(r'<figure class="shot cardshot"[^>]*></figure>', fig, text)
+    total = text.count('<a class="acard"')
+    if total <= INDEX_SHOWN or 'id="agrid"' not in text:
+        return text
+    text = text.replace('<div class="agrid" id="agrid">', '<div class="agrid is-short" id="agrid">', 1)
+    more = (f'<p class="amore-p"><button type="button" class="amore" id="amore">Show all {total} articles</button> '
+            f'<span class="dim">The newest {INDEX_SHOWN} are shown; search and the topics cover every one.</span></p>'
+            '<style>.agrid.is-short .acard:nth-child(n+' + str(INDEX_SHOWN + 1) + '){display:none}.amore-p{margin:1.2rem 0}</style>'
+            '<script>(function(){var g=document.getElementById("agrid"),b=document.getElementById("amore");if(!g||!b)return;'
+            'function all(){g.classList.remove("is-short");if(b.parentNode)b.parentNode.hidden=true}'
+            'b.addEventListener("click",all);var q=document.querySelector(".asearch");if(q)q.addEventListener("input",all);'
+            '[].forEach.call(document.querySelectorAll(".achip"),function(c){c.addEventListener("click",all)})}());</script>')
+    i = text.find('<div class="agrid is-short" id="agrid">')
+    depth, j = 0, i
+    for m in re.finditer(r'<div\b|</div>', text[i:]):
+        depth += 1 if m.group(0).startswith('<div') else -1
+        if depth == 0:
+            j = i + m.end(); break
+    return text[:j] + more + text[j:]
+
+
 REAL_TAG = re.compile(r"<[a-zA-Z][^<>]*>")
 # data-dir and data-trail-img are read by assets/shots.js, which sets img.src from them at runtime
 # (sgit.ai's authoring contract forbids a declarative <img src>). They are URLs as much as href is,
@@ -565,6 +597,7 @@ def transform(text, src_file, dest_file, kind):
             text = re.sub(r'("topup": \{"amount": \d+, "link": )""', lambda m: m.group(1) + json.dumps(link), text)
         text = retitle(text, front=(src_file == "articles/index.html"))
         if src_file == "articles/index.html":
+            text = lighten_index(text)
             # One front page at two addresses names one canonical address: the root.
             text = re.sub(r'(<link rel="canonical" href=")[^"]*(")', rf'\1https://{HOST}/\2', text, count=1)
             text = re.sub(r'(<meta property="og:url" content=")[^"]*(")', rf'\1https://{HOST}/\2', text, count=1)
