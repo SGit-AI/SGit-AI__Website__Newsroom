@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Dinis Cruz
 author_url: about/index.html
 summary: Y Combinator's Requests for Startups for Fall 2026 lists 13 kinds of company it wants to fund. I mapped our own work against it, honestly. Two are close to what we already build and run: a cloud for small software, and multiplayer AI. Two are partial: proving you are human, where we have keys for people and agents but not signed video calls, and consumer AI, where we have a few consumer apps. Two are adjacent: compliance, where our work is compliance of AI agents rather than financial compliance, and self-maintaining APIs, where we have versioned releases rather than repairs. Seven are not ours: defence, compute at sea, the ageing population and operating systems for the physical world have no match, and the AI tutor, crypto and real-world data only loose ones. Each item is tagged as live, in use or a design. Then two practical parts: the parts of our open source stack that companies building these could use, explained in plain words, and three sketches for founders looking for an idea, with who pays and how to start. Finally, open source. It is not among this edition's thirteen, although Y Combinator asked for open source companies in 2024, in 2025 and in Summer 2026, has funded 163 of them by its own count, and has written that open source companies move more quickly. I think most of the thirteen would be stronger as open source, and I say which and why.
-version: v999.0.0
+version: v0.14.231
 license: https://creativecommons.org/licenses/by/4.0/
 tags: y-combinator, startups, open-source, strategy, agents, vaults, compliance, identity, small-software, article
 status: published
