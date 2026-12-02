@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-02 | published | 1,710 | first published | this release | [current](../who-owns-the-record.md) |
+| **v1.0.0** | 2026-12-02 | published | 1,710 | first published | [`198939096`](https://github.com/SGit-AI/SGit-AI__Website/commit/1989390968dcf07d501f54964035f05f5be47c07) | [current](../who-owns-the-record.md) |
 
 [← Back to the article](../who-owns-the-record.md) · [All articles](../index.md)
 

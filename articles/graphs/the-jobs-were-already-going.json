@@ -1,0 +1,134 @@
+{
+  "slug": "the-jobs-were-already-going",
+  "teaser": "Journalism jobs were falling long before AI news tools. Why paying for journalism by use, not by rent, could create work for journalists.",
+  "topics": [
+    "news-and-evidence",
+    "startups-and-strategy"
+  ],
+  "core_idea": "Journalism jobs fell steeply in the US, the UK and Portugal long before AI news tools, for reasons the sources name as advertising, the move online and consolidation; AI and search now add pressure on traffic; blocking crawlers is leverage but pays for no reporting; paying for journalism by use, tested in simulation at PrompTugal.news, could create work for journalists.",
+  "nodes": [
+    {
+      "id": "question",
+      "label": "How will journalists react?",
+      "kind": "question",
+      "summary": "The comment that keeps coming back."
+    },
+    {
+      "id": "decline",
+      "label": "The decline came first",
+      "kind": "claim",
+      "summary": "US newspaper newsrooms down 57%, 2008 to 2020."
+    },
+    {
+      "id": "portugal",
+      "label": "Portugal and the Algarve",
+      "kind": "example",
+      "summary": "Cards down 8% since 2021; 170 of 308 municipalities with news scarcity."
+    },
+    {
+      "id": "ai",
+      "label": "AI adds pressure",
+      "kind": "claim",
+      "summary": "Search traffic to news sites down 33% in a year."
+    },
+    {
+      "id": "blocking",
+      "label": "Blocking crawlers",
+      "kind": "concept",
+      "summary": "Leverage for licensing, not a business model."
+    },
+    {
+      "id": "use",
+      "label": "Pay by use",
+      "kind": "method",
+      "summary": "Per read, money to the sources; a simulation today."
+    },
+    {
+      "id": "roles",
+      "label": "What agents do",
+      "kind": "claim",
+      "summary": "Monitoring and production; people do the journalism."
+    },
+    {
+      "id": "invite",
+      "label": "An invitation",
+      "kind": "claim",
+      "summary": "Shape it with the people who run small outlets."
+    }
+  ],
+  "edges": [
+    {
+      "from": "decline",
+      "to": "question",
+      "rel": "answers"
+    },
+    {
+      "from": "portugal",
+      "to": "decline",
+      "rel": "example-of"
+    },
+    {
+      "from": "ai",
+      "to": "decline",
+      "rel": "extends"
+    },
+    {
+      "from": "blocking",
+      "to": "ai",
+      "rel": "answers"
+    },
+    {
+      "from": "use",
+      "to": "blocking",
+      "rel": "contrasts"
+    },
+    {
+      "from": "roles",
+      "to": "use",
+      "rel": "depends-on"
+    },
+    {
+      "from": "invite",
+      "to": "use",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "promptugal-news-the-newsroom-we-ran",
+      "paid-by-the-read",
+      "paying-the-sources",
+      "promptugal-news-the-next-phase"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "a loss of about 30,000 jobs",
+      "why": "Pew on US newsrooms, 2008 to 2020."
+    },
+    {
+      "text": "employ around 3,000 journalists today compared with 9,000 in 2007",
+      "why": "Press Gazette on the three biggest UK local publishers."
+    },
+    {
+      "text": "Some 50 million Americans have limited to no access to local news",
+      "why": "Medill, 2025."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tjwag-decline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tjwag-decline.webp",
+      "caption": "Journalism jobs falling for years: four measures from the US, the UK and Portugal, from the sources in the article.",
+      "kind": "chart"
+    },
+    {
+      "file": "tjwag-model.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tjwag-model.webp",
+      "caption": "Rent or use: the old model sells attention and subscriptions; ours pays per read, and the money reaches the sources.",
+      "kind": "comparison"
+    }
+  ]
+}

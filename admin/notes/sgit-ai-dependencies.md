@@ -4,53 +4,53 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 1800 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 1235 | 5594 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
-| words | 2371 | 14958 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 1803 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 1235 | 4137 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
+| words | 2374 | 15030 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 120 | 345 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 1125 × `sgit.ai/about/index.html`
-- 550 × `sgit.ai/about/index.md`
-- 222 × `sgit.ai/admin/versions.html`
+- 1107 × `sgit.ai/about/index.html`
+- 551 × `sgit.ai/about/index.md`
+- 142 × `sgit.ai/admin/versions.html`
 - 98 × `sgit.ai/admin/versions.md`
-- 95 × `sgit.ai/why/index.html`
-- 95 × `sgit.ai/team/index.html`
-- 78 × `sgit.ai/demos/fractal-graphs/performance.html`
-- 74 × `sgit.ai/network/index.html`
 - 72 × `pki.sgit.ai/`
-- 72 × `sgit.ai/demos/vaults/index.html`
-- 72 × `sgit.ai/security/index.html`
-- 66 × `sgit.ai/skills/index.html`
-- 64 × `sgit.ai/docs/index.html`
-- 64 × `sgit.ai/compare/index.html`
-- 63 × `sgit.ai/docs/guidance/index.html`
-- 62 × `sgit.ai/docs/vault/index.html`
-- 62 × `sgit.ai/docs/briefs/index.html`
-- 62 × `sgit.ai/case-studies/index.html`
-- 62 × `sgit.ai/use-cases/index.html`
-- 62 × `sgit.ai/admin/index.html`
 - 54 × `sgit.ai/`
-- 50 × `sgit.ai/docs/credentials.html`
-- 45 × `sgit.ai/startups/business-plans.html`
-- 45 × `sgit.ai/updates/index.html`
-- 40 × `sgit.ai/demos/fractal-graphs/index.html`
-- 39 × `sgit.ai/docs/surfaces.html`
 - 39 × `graphs.sgit.ai/`
-- 38 × `sgit.ai/docs/vault/sub-vaults.html`
-- 38 × `sgit.ai/docs/limitations.html`
-- 37 × `sgit.ai/docs/vault/vault-from-javascript.html`
-- 37 × `sgit.ai/docs/vault/vault-apps.html`
-- 37 × `sgit.ai/docs/vault/static-hosting.html`
+- 38 × `sgit.ai/demos/fractal-graphs/performance.html`
 - 36 × `sgit.ai/api/append-lanes.html`
-- 35 × `sgit.ai/docs/quickstart.html`
-- 35 × `sgit.ai/docs/vault/sg-bridge.html`
-- 34 × `sgit.ai/docs/what-is-sgit.html`
-- 34 × `sgit.ai/docs/agents.html`
-- 33 × `sgit.ai/try/index.html`
-- 33 × `sgit.ai/catalogue/index.html`
-- 33 × `sgit.ai/network/graphs.html`
+- 35 × `sgit.ai/why/index.html`
+- 35 × `sgit.ai/team/index.html`
+- 34 × `sgit.ai/network/index.html`
+- 32 × `sgit.ai/security/index.html`
+- 32 × `sgit.ai/demos/vaults/index.html`
+- 30 × `sgit.ai/docs/credentials.html`
+- 26 × `sgit.ai/skills/index.html`
+- 25 × `sgit.ai/startups/business-plans.html`
+- 25 × `sgit.ai/updates/index.html`
+- 24 × `sgit.ai/docs/index.html`
+- 24 × `sgit.ai/compare/index.html`
+- 23 × `sgit.ai/docs/guidance/index.html`
+- 22 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
+- 22 × `sgit.ai/docs/append-lane-messaging.html`
+- 22 × `sgit.ai/docs/vault/index.html`
+- 22 × `sgit.ai/docs/briefs/index.html`
+- 22 × `sgit.ai/case-studies/index.html`
+- 22 × `sgit.ai/use-cases/index.html`
+- 22 × `sgit.ai/admin/index.html`
+- 20 × `sgit.ai/demos/fractal-graphs/index.html`
+- 19 × `sgit.ai/docs/surfaces.html`
+- 19 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
+- 18 × `sgit.ai/docs/vault/sub-vaults.html`
+- 18 × `sgit.ai/docs/limitations.html`
+- 18 × `sgit.ai/docs/append-lane-messaging.md`
+- 17 × `sgit.ai/docs/vault/vault-from-javascript.html`
+- 17 × `sgit.ai/docs/vault/vault-apps.html`
+- 17 × `sgit.ai/docs/vault/static-hosting.html`
+- 17 × `nhi.sgit.ai/`
+- 16 × `graphs.sgit.ai/v2/books/index.html`
+- 16 × `sgit.ai/demos/vaults/regulation-graph/index.html`
 
 ## Network links in pages this site writes itself
 
@@ -134,6 +134,8 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `admin/notes/2026-10-11__newsroom-api-map-and-review.md` (11)
 - `admin/notes/2026-10-30__handover__newsroom-writer.md` (11)
 - `admin/notes/articles-to-write.md` (11)
+- `desks/building.html` (11)
+- `desks/security.html` (11)
 - `admin/build/newsroom-text.json` (10)
 - `articles/find.json` (10)
 - `articles/summaries/aws-from-the-vault.json` (10)
@@ -149,8 +151,6 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `articles/summaries/versioned-api-sites.json` (8)
 - `assets/site.css` (8)
 - `databases/index.html` (8)
-- `desks/building.html` (8)
-- `desks/security.html` (8)
 - `engineering/issues.json` (8)
 - `engineering/issues/091.html` (8)
 - `engineering/releases/v0.12.10.html` (8)

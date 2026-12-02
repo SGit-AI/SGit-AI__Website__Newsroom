@@ -114,6 +114,10 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#prompt
 - [Synthetic users for your website: how to set up five invented visitors who read your site one screenshot at a time, with Claude, a sub-agent per persona, and an encrypted vault you can publish anywhere](synthetic-users-for-your-website.md) Onboarding for synthetic users: invented personas, a sub-agent each, a real browser one screenshot at a time, all in a vault you publish.
 - [Don't micromanage your agents: what changed for Vicky Wang when she stopped reading everything her agents did and started managing them, how her team was backed by agents from another team, and why every company will want specialist agents that support all its teams](dont-micromanage-your-agents.md) Vicky Wang stopped reading everything her agents did and started managing them, backed by specialist agents from another team: a model for companies.
 
+### Continued by
+
+- [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](the-jobs-were-already-going.md) Journalism jobs were falling long before AI news tools. Why paying for journalism by use, not by rent, could create work for journalists.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 431 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=431)
