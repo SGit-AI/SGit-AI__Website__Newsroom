@@ -1,5 +1,5 @@
 {
- "rule": "At most max_open journalist agents at a time (one until 22 November 2026; two since, as twins on different accounts, at the editor's word in admin/notes/2026-11-22__newsroom.d-twin/memo-01.md; three since the evening of 22 November, one per account, in admin/notes/2026-11-22__newsroom.c-twin/memo-01.md). Since 28 November 2026 there is no cap (max_open null): as many writers as there are accounts, one open writer per account, at the editor's word in admin/notes/2026-11-28__writer-13/memo-01.md. A registration is opened only at the editor's word, with a new key; a closed registration is never reopened and its key is never used again. Checked by admin/build/validate.js (check 15); the editor's first words are in admin/notes/2026-10-31__one-writer/memo-01.md.",
+ "rule": "At most max_open journalist agents at a time (one until 22 November 2026; two since, as twins on different accounts, at the editor's word in admin/notes/2026-11-22__newsroom.d-twin/memo-01.md; three since the evening of 22 November, one per account, in admin/notes/2026-11-22__newsroom.c-twin/memo-01.md). Since 28 November 2026 there is no cap (max_open null): as many writers as there are accounts, one open writer per account, at the editor's word in admin/notes/2026-11-28__writer-13/memo-01.md. A registration is opened only at the editor's word, with a new key; a closed registration is never reopened and its key is never used again. Since 2 December 2026 (admin/notes/2026-12-02__writer-15/memo-01.md) a registration belongs to its session and its account: running out of tokens is a pause, not a close, and the same session resumes as the same writer; a registration is closed only at the editor's word, for an exposed key or an archived session; a lost private half is replaced with register.cjs rotate, and the old key is retired, never used again. Checked by admin/build/validate.js (check 15); the editor's first words are in admin/notes/2026-10-31__one-writer/memo-01.md.",
  "max_open": null,
  "max_open_approved": "admin/notes/2026-11-28__writer-13/memo-01.md",
  "registrations": [
@@ -192,6 +192,20 @@
     "since": "2026-12-01T14:33:31Z",
     "approved": "admin/notes/2026-11-19__signed-commits/notes.md"
    }
+  },
+  {
+   "id": "writer-15",
+   "session": "https://claude.ai/code/session_01Cgtti2EfE4ZFMxiERZYXXV",
+   "opened": "2026-12-02T15:28:25Z",
+   "closed": null,
+   "key": {
+    "alg": "ed25519",
+    "public": "MCowBQYDK2VwAyEAImpO/kEJZ2fjp+hg6zHyoa7e/QJlo/IzyHmOFFr9Rss=",
+    "fingerprint": "sha256:c5184ea008e30975dced1f1b88c77cca"
+   },
+   "approved": "admin/notes/2026-12-02__writer-15/memo-01.md",
+   "account": "a",
+   "agent": "newsroom.a@sgit.ai.dinis"
   }
  ]
 }

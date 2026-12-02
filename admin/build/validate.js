@@ -38,9 +38,10 @@
 //      or a draft is at most 120 characters: what the image is, not the data or the argument.
 //      Long captions overflowed the page beside a figure and could not be carried into a LinkedIn
 //      article or newsletter (the editor's rule, 27 October 2026; admin/build/captions.py lists them).
-//  15. one writer at a time — admin/writer/register.json has at most one open registration, keys are
-//      never reused, and a writer's commit is signed by the open registration's key over its tree
-//      (the editor's rule, 31 October 2026; admin/build/writer_register.js has the details).
+//  15. the writer register, admin/writer/register.json: one open writer per account (no cap since 28 November
+//      2026), keys never reused (retired keys included), and a writer's commit is signed by its open registration's
+//      key over its tree (the editor's rule, 31 October 2026, revised 28 November and 2 December 2026;
+//      admin/build/writer_register.js has the details).
 // Any failure exits 1: no tag, no publish.
 'use strict';
 const fs   = require('fs');

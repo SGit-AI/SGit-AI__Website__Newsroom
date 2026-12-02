@@ -7,9 +7,13 @@
 // editor's word, with a new ed25519 key made by the session; the private half never leaves the
 // session's machine. A registration that is closed stays closed, and its key is never used again;
 // the same Claude session may be given a new registration, with a new key, never the old one back.
+// Since 2 December 2026 (admin/notes/2026-12-02__writer-15/memo-01.md) a registration belongs to its session and its
+// account: running out of tokens is a pause, not a close, and the same session resumes as the same writer. When its
+// private half is lost, the registration is rotated (register.cjs rotate): a new key, the old one in retired_keys and
+// never used again. Commits are checked against the key in their parent's register, so older commits keep verifying.
 //
 // Checked here:
-//   - ids and key fingerprints are unique, so a closed key cannot come back under a new id;
+//   - ids and key fingerprints are unique, retired keys included, so a closed or retired key cannot come back;
 //   - at most max_open registrations are open (1, more or no cap with the editor's approval on file), each on its own account
 //     when there is more than one, and each has a key and the editor's approval on file;
 //   - every fingerprint matches its public key;
@@ -95,6 +99,12 @@ function check(root, errors) {
       if (fingerprint(r.key.public) !== r.key.fingerprint) errors.push(`${REL}: ${r.id}'s fingerprint does not match its public key`);
       if (fps.has(r.key.fingerprint)) errors.push(`${REL}: ${r.id} reuses a key; a key is never used again`);
       fps.add(r.key.fingerprint);
+    }
+    for (const k of r.retired_keys || []) {
+      if (!k.public || fingerprint(k.public) !== k.fingerprint) errors.push(`${REL}: ${r.id} has a retired key whose fingerprint does not match`);
+      if (fps.has(k.fingerprint)) errors.push(`${REL}: ${r.id} reuses a retired key; a key is never used again`);
+      fps.add(k.fingerprint);
+      if (!k.retired) errors.push(`${REL}: ${r.id} has a retired key with no retired time`);
     }
   }
   const open = list.filter(r => !r.closed);

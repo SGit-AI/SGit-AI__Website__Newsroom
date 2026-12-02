@@ -1,0 +1,16 @@
+# Memo 01, 2 December 2026: a paused writer is not a closed writer; writer-15 opens as account A's standing writer
+
+The editor, Dinis Cruz, in the session `session_01Cgtti2EfE4ZFMxiERZYXXV` (account A; it wrote as writer-01, writer-08 and writer-09, all closed), 2 December 2026, after being told that this session has no open registration and that writer-09 is closed for good. His words, as transcribed:
+
+> Okay, so a couple of things. First of all, let's change the rules, right, about these journalists keep adding, because you can see the problem, right? Basically, you do a bunch of work and then we run out of bandwidth, tokens, right? And then we basically you stop, and then once you come back after you have bandwidth, you start a new session. It doesn't make sense, right? So basically now, if you look at it, in a way, this is a legacy from the previous time where we mainly had one account, where now we're swapping accounts all the time. So which basically means that the whole thing is designed to be worked in parallel. So basically what it means that you should just basically be reactivating the other session. In fact, your session fundamentally should kind of be active even from before. Does that make sense?
+
+Then, after the change below was proposed to him in this session (pause is not close; close only for real reasons; rotate a lost key; one standing writer per account in parallel; this session opens as writer-15), his answer: "Okay."
+
+## What it changes
+
+- **A paused writer is not a closed writer.** A registration belongs to its session and its account. When the account runs out of tokens, the registration stays open; when the tokens come back, the same session carries on as the same writer. Writers are not closed to make way for a writer on another account: every account keeps its own standing writer, and they work in parallel.
+- **Close only for real reasons:** the editor's word, a key that is exposed, or a session that is archived. A closed registration is still never reopened, and its key is never used again.
+- **Rotate a lost key.** When a session's private half is lost (its container was reset, as writer-08's was), `register.cjs rotate --id writer-NN --reason "..."` gives the open registration a new key; the old one moves to `retired_keys` and is never used again. `admin/build/writer_register.js` (check 15) treats retired keys like any other: unique, never reused, fingerprints checked. Commits are checked against their parent's register, so commits signed before a rotation keep verifying.
+- **Work in flight moves between writers** on a handoff branch, re-committed by the writer that publishes it (writers never merge), and the paused writer resumes later.
+- This session opens as **writer-15**, account `a`, with a new key made here (private half in `~/.newsroom-writer/`, never committed, never printed). From now on it pauses and resumes; it is not closed when account A runs out. writer-09 stays closed; its stale private half, left on this machine when it was closed elsewhere on 18 November, is deleted here.
+- As writer-13 and writer-14 opened: this commit is not a writer commit and is git-signed by writer-15's key; the next commit, a writer commit, publishes writer-15's `git_signing` line.

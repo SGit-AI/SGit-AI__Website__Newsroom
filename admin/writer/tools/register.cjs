@@ -1,8 +1,12 @@
 // The writer register (admin/writer/register.json; the rule is in admin/build/writer_register.js).
 //   node admin/writer/tools/register.cjs open  --id writer-NN --session <claude session url> --approved <path to the editor's words> [--account <letter> --agent <name>]
 //   node admin/writer/tools/register.cjs close --id writer-NN [--reason "..."]
+//   node admin/writer/tools/register.cjs rotate --id writer-NN --reason "..."
 // open makes a new ed25519 key; the private half goes to ~/.newsroom-writer/<id>.pem and never into the
 // repository. close marks the registration closed and deletes the private half: the key is never used again.
+// rotate keeps an open registration open with a new key, when its private half is lost (a container reset): the old key
+// moves to retired_keys and is never used again. Running out of tokens is a pause, not a reason to close: the same
+// session resumes as the same writer (the editor's word of 2 December 2026, admin/notes/2026-12-02__writer-15/memo-01.md).
 // Only open a registration at the editor's word, while fewer than max_open are open (null: no cap), on an account with no open writer.
 // A writer does not close itself: the editor closes it, or the commit that opens the next writer does
 // (close the old, open the new, sign with the new key), because a writer's commit must be signed while open.
@@ -43,5 +47,22 @@ if (cmd === 'open') {
   r.closed = now; if (opt('reason')) r.closed_because = opt('reason');
   fs.rmSync(path.join(KEYS, id + '.pem'), { force: true });
   console.log(`closed ${id}; its key is never used again`);
-} else { console.error('usage: register.cjs open|close --id ...'); process.exit(2); }
+} else if (cmd === 'rotate') {
+  const r = reg.registrations.find(x => x.id === id);
+  if (!r || r.closed) { console.error(`refused: ${id} is not open; a closed registration is never reopened`); process.exit(1); }
+  if (!opt('reason')) { console.error('refused: --reason is required (why the old key is retired)'); process.exit(1); }
+  const { publicKey, privateKey } = crypto.generateKeyPairSync('ed25519');
+  const pub = publicKey.export({ format: 'der', type: 'spki' }).toString('base64');
+  (r.retired_keys = r.retired_keys || []).push(Object.assign({}, r.key, { retired: now, because: opt('reason') }));
+  r.key = { alg: 'ed25519', public: pub, fingerprint: fingerprint(pub) };
+  if (r.git_signing) {
+    const raw = Buffer.from(publicKey.export({ format: 'jwk' }).x, 'base64url');
+    const s = b => { const l = Buffer.alloc(4); l.writeUInt32BE(b.length); return Buffer.concat([l, b]); };
+    r.git_signing.ssh = 'ssh-ed25519 ' + Buffer.concat([s(Buffer.from('ssh-ed25519')), s(raw)]).toString('base64');
+    r.git_signing.rotated = now;
+  }
+  fs.mkdirSync(KEYS, { recursive: true, mode: 0o700 });
+  fs.writeFileSync(path.join(KEYS, id + '.pem'), privateKey.export({ format: 'pem', type: 'pkcs8' }), { mode: 0o600 });
+  console.log(`rotated ${id}: new key ${fingerprint(pub)}; the old key is retired and never used again`);
+} else { console.error('usage: register.cjs open|close|rotate --id ...'); process.exit(2); }
 fs.writeFileSync(FILE, JSON.stringify(reg, null, 1) + '\n');
