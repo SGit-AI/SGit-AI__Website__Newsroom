@@ -110,6 +110,7 @@ Agents & policy[This article as a graph →](graphs.md#drift-is-the-mandate-movi
 
 ### Continued by
 
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](who-owns-the-record.md) An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.
 - [The delegation record: RiskMandate's go-to-market plan, one workflow taken from an existing business rule to evidence that still holds after a change, starting with our own inbox](the-delegation-record.md) RiskMandate's go-to-market plan: one workflow from an existing business rule to evidence that still holds after a change, starting with our own inbox.
 - [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](approved-business-mandates.md) Companies already have behaviour policies: RiskMandate's job is to turn approved business mandates into tested controls and keep them true.
 

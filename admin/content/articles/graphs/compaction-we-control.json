@@ -1,0 +1,29 @@
+{
+ "slug": "compaction-we-control",
+ "teaser": "Claude Code now auto-compacts near 400K tokens; we wrote our 300K hand-over rule three weeks earlier. The two, side by side.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "An automatic compaction caps what a long session re-reads, but a hand-over written on purpose by the agent that knows the work, into files, with a new session, a new key and a test, keeps control of what is lost and learns between sessions.",
+ "nodes": [
+  {"id": "autocompact", "label": "Auto-compact near 400K", "kind": "concept", "summary": "Claude Code's new default."},
+  {"id": "rule", "label": "Hand over at 300K", "kind": "method", "summary": "Our rule since 11 November."},
+  {"id": "files", "label": "Role, now, restart", "kind": "method", "summary": "Three files in the agent's repository."},
+  {"id": "test", "label": "Same next step", "kind": "method", "summary": "The hand-over's test."},
+  {"id": "rereading", "label": "Re-reading cost", "kind": "concept", "summary": "99.4% of a long session."}
+ ],
+ "edges": [
+  {"from": "rule", "to": "autocompact", "rel": "compared-with"},
+  {"from": "rereading", "to": "rule", "rel": "leads-to"},
+  {"from": "rereading", "to": "autocompact", "rel": "leads-to"},
+  {"from": "rule", "to": "files", "rel": "depends-on"},
+  {"from": "test", "to": "files", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["agents-that-retire-themselves", "a-film-about-refreshing-a-session", "pennies-against-dollars", "the-conductors-are-conducting"],
+  "pages": [],
+  "sites": ["https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"]
+ },
+ "quotes": [
+  {"text": "When your context passes about 300,000 tokens, say so and ask the conductor for a fresh session started from your pack.", "why": "The Storm Charles briefing pack, 11 November 2026."},
+  {"text": "we don't control it, and this is where hallucinations happen", "why": "Dinis Cruz, to the studio, 28 November 2026."}
+ ]
+}

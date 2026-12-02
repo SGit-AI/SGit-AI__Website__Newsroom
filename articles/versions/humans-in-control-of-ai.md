@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-01 | minor | 2,692 | +22 / −0 words; 0 changed, 2 added, 0 removed paragraphs | this release | [what changed](humans-in-control-of-ai/v1.2.0.md) · [current](../humans-in-control-of-ai.md) |
+| **v1.2.0** | 2026-12-01 | minor | 2,692 | +22 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`9bc1e175b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9bc1e175bf923027ce46ce215e2fb9e930c668b1) | [what changed](humans-in-control-of-ai/v1.2.0.md) · [current](../humans-in-control-of-ai.md) |
 | **v1.1.0** | 2026-12-01 | minor | 2,670 | +436 / −22 words; 6 changed, 8 added, 1 removed paragraphs | [`b51918c30`](https://github.com/SGit-AI/SGit-AI__Website/commit/b51918c302a7de93739f904c4fda5ea479bdd710) | [what changed](humans-in-control-of-ai/v1.1.0.md) |
 | **v1.0.0** | 2026-12-01 | published | 2,255 | first published | [`150dc95e1`](https://github.com/SGit-AI/SGit-AI__Website/commit/150dc95e1d089480324a5119449fd400bdaf40e1) |  |
 

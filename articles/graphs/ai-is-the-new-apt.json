@@ -1,0 +1,102 @@
+{
+  "slug": "ai-is-the-new-apt",
+  "teaser": "\"It was AI\" risks becoming the new \"it was an APT\": why the DWP attack's real story is fragility, and why the post-mortem should be published.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Attributing an attack to AI, like attributing it to an APT, can end the conversation; if a precautionary shutdown is the main damage, the story is the fragility of the systems, and publishing the post-mortem is how others learn before attacks scale.",
+  "nodes": [
+    {
+      "id": "label",
+      "label": "\"It was AI\"",
+      "kind": "claim",
+      "summary": "A label, not an explanation."
+    },
+    {
+      "id": "apt",
+      "label": "\"It was an APT\"",
+      "kind": "example",
+      "summary": "The old version."
+    },
+    {
+      "id": "fragility",
+      "label": "Fragile systems",
+      "kind": "concept",
+      "summary": "A precaution takes them offline for days."
+    },
+    {
+      "id": "fundamentals",
+      "label": "Fundamentals",
+      "kind": "concept",
+      "summary": "Hard, not simple."
+    },
+    {
+      "id": "postmortem",
+      "label": "Public post-mortem",
+      "kind": "method",
+      "summary": "So others learn."
+    }
+  ],
+  "edges": [
+    {
+      "from": "label",
+      "to": "apt",
+      "rel": "compared-with"
+    },
+    {
+      "from": "label",
+      "to": "fragility",
+      "rel": "contrasts"
+    },
+    {
+      "from": "fragility",
+      "to": "fundamentals",
+      "rel": "depends-on"
+    },
+    {
+      "from": "postmortem",
+      "to": "fragility",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-ultimate-insider-case-study",
+      "the-book-is-on-leanpub",
+      "attacks-rewritten-as-mandates",
+      "resilience-when-the-workforce-includes-agents",
+      "the-false-positives-are-the-next-incident"
+    ],
+    "pages": [],
+    "sites": [
+      "https://the-ultimate-insider.presentation.sgit.ai/index.html",
+      "https://leanpub.com/one-human-nine-agents-nineteen-hours",
+      "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "The access vector and the attacker remain unknown.",
+      "why": "BleepingComputer, 1 December 2026."
+    },
+    {
+      "text": "many systems will remain vulnerable to attack from AI-cyber tools",
+      "why": "The NCSC's assessment, 3 November 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "apt-questions.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/apt-questions.webp",
+      "caption": "The DWP attack: what ministers and the department said, and the questions that are still open.",
+      "kind": "figure"
+    },
+    {
+      "file": "apt-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/apt-loop.webp",
+      "caption": "The loop: an attack, a name for the attacker, energy and reviews, no post-mortem, and hope.",
+      "kind": "figure"
+    }
+  ]
+}

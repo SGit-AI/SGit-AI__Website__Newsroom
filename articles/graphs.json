@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,572 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "who-owns-the-record",
+      "title": "Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow",
+      "date": "2026-12-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/who-owns-the-record.html",
+      "markdown": "https://newsroom.sgit.ai/articles/who-owns-the-record.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/who-owns-the-record.webp",
+      "teaser": "An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "riskmandate",
+        "abp",
+        "mandates",
+        "banking",
+        "cert-in",
+        "rbi",
+        "accountability",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "attacks-rewritten-as-mandates",
+        "approved-business-mandates",
+        "a-policy-beside-the-prompt",
+        "drift-is-the-mandate-moving",
+        "a-trusted-framework-for-agentic-finance"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "kil-post.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kil-post.webp",
+          "caption": "Nitin Pandya's post on LinkedIn: kill switches for AI, and attackers who never touched the model.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "kil-infographic.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kil-infographic.webp",
+          "caption": "The post's own summary: the attack path, the impact, the real gap and the accountability question.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "kil-control.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kil-control.webp",
+          "caption": "Sign the record and check it outside the workflow: a change with no valid mandate does not release money.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "who-owns-the-record",
+        "teaser": "An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "When a valid workflow moves money on a tampered record, the missing control is a signed mandate for every change that can release money, checked by a verifier outside the workflow, which also answers who is accountable.",
+        "nodes": [
+          {
+            "id": "record",
+            "label": "Tampered record",
+            "kind": "example",
+            "summary": "A mule account in place of the borrower's."
+          },
+          {
+            "id": "kill",
+            "label": "Kill switch",
+            "kind": "concept",
+            "summary": "Stops a model, not a workflow."
+          },
+          {
+            "id": "mandate",
+            "label": "Signed mandate",
+            "kind": "method",
+            "summary": "Who, under which grant, what scope."
+          },
+          {
+            "id": "verifier",
+            "label": "Outside verifier",
+            "kind": "method",
+            "summary": "Checks before release."
+          },
+          {
+            "id": "owner",
+            "label": "Accountability",
+            "kind": "concept",
+            "summary": "The key that signed."
+          }
+        ],
+        "edges": [
+          {
+            "from": "kill",
+            "to": "record",
+            "rel": "contrasts"
+          },
+          {
+            "from": "mandate",
+            "to": "record",
+            "rel": "answers"
+          },
+          {
+            "from": "verifier",
+            "to": "mandate",
+            "rel": "depends-on"
+          },
+          {
+            "from": "mandate",
+            "to": "owner",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "attacks-rewritten-as-mandates",
+            "approved-business-mandates",
+            "drift-is-the-mandate-moving",
+            "a-policy-beside-the-prompt",
+            "a-trusted-framework-for-agentic-finance"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.medianama.com/2026/11/223-ai-hackers-approved-loans-nbfc/",
+            "https://cyble.com/blog/crafty-falcon-ai-assisted-financial-threat-actor/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Nothing refused it. Only Dinis noticed.",
+            "why": "Our incident note, 22 November 2026."
+          },
+          {
+            "text": "An agent acts only on a signed record that it has checked.",
+            "why": "The decisions agent's site."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-conductors-are-conducting",
+      "title": "The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less",
+      "date": "2026-12-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-conductors-are-conducting.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-conductors-are-conducting.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-conductors-are-conducting.webp",
+      "teaser": "How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "real-time",
+        "conductor",
+        "maestro",
+        "decisions",
+        "abp",
+        "promptugal",
+        "crm",
+        "claude",
+        "article"
+      ],
+      "links_out": [
+        "start-stop-slow-down",
+        "a-crm-for-us-and-our-agents",
+        "a-film-about-refreshing-a-session",
+        "the-agent-team-as-it-runs",
+        "lawyers-in-the-loop",
+        "the-primitives-of-trust",
+        "a-holacracy-of-agents"
+      ],
+      "links_in": [
+        "compaction-we-control"
+      ],
+      "figures": [
+        {
+          "file": "rtm-tree.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtm-tree.webp",
+          "caption": "Account 6 in real-time mode: a maestro, three conductors, governance peers and watchers.",
+          "kind": "figure"
+        },
+        {
+          "file": "rtm-modes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtm-modes.webp",
+          "caption": "From timers to messages: the CRM team's model, and what account 6 adds for a bigger team.",
+          "kind": "figure"
+        },
+        {
+          "file": "rtm-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtm-flow.webp",
+          "caption": "One fix: the agent tells its conductor, the conductor wakes dev, security passes it, I see only what changed.",
+          "kind": "figure"
+        },
+        {
+          "file": "rtm-panel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtm-panel.webp",
+          "caption": "The decision panel's nine steps: five signed voices, abp applies, and new roles or one-way doors go to me.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-conductors-are-conducting",
+        "teaser": "How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "When sessions can wake each other by message, a conductor can stop doing the work and start conducting: agents wake only when there is work, each layer talks only to its neighbours, and a panel of keyed agents decides the routine so the person decides less.",
+        "nodes": [
+          {
+            "id": "timers",
+            "label": "Scheduled wakes",
+            "kind": "concept",
+            "summary": "Woken whether or not there is work."
+          },
+          {
+            "id": "messages",
+            "label": "Wake by message",
+            "kind": "method",
+            "summary": "One clear item to an agent's own session."
+          },
+          {
+            "id": "conductor",
+            "label": "The conductor",
+            "kind": "concept",
+            "summary": "Routes, orders, records."
+          },
+          {
+            "id": "tree",
+            "label": "The tree",
+            "kind": "method",
+            "summary": "Each layer talks only to its neighbours."
+          },
+          {
+            "id": "panel",
+            "label": "Decision panel",
+            "kind": "method",
+            "summary": "Five voices, each signed."
+          },
+          {
+            "id": "crm",
+            "label": "The CRM team",
+            "kind": "example",
+            "summary": "Went first, on account 1."
+          }
+        ],
+        "edges": [
+          {
+            "from": "messages",
+            "to": "timers",
+            "rel": "contrasts"
+          },
+          {
+            "from": "messages",
+            "to": "conductor",
+            "rel": "produces"
+          },
+          {
+            "from": "crm",
+            "to": "messages",
+            "rel": "example-of"
+          },
+          {
+            "from": "tree",
+            "to": "conductor",
+            "rel": "depends-on"
+          },
+          {
+            "from": "panel",
+            "to": "conductor",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "start-stop-slow-down",
+            "a-crm-for-us-and-our-agents",
+            "lawyers-in-the-loop",
+            "a-holacracy-of-agents",
+            "a-film-about-refreshing-a-session"
+          ],
+          "pages": [],
+          "sites": [
+            "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/conductor.crm/modes.md",
+            "https://github.com/PrompTugal/PrompTugal__News__Website"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "why don't you wake the required agent on demand?",
+            "why": "Dinis Cruz, to the CRM conductor, 2 December 2026."
+          },
+          {
+            "text": "basically you become the center of all conversations and actions.",
+            "why": "Dinis Cruz, 2 December 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "compaction-we-control",
+      "title": "Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary",
+      "date": "2026-12-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/compaction-we-control.html",
+      "markdown": "https://newsroom.sgit.ai/articles/compaction-we-control.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/compaction-we-control.webp",
+      "teaser": "Claude Code now auto-compacts near 400K tokens; we wrote our 300K hand-over rule three weeks earlier. The two, side by side.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "claude",
+        "sessions",
+        "tokens",
+        "compaction",
+        "hand-over",
+        "conductor",
+        "article"
+      ],
+      "links_out": [
+        "agents-that-retire-themselves",
+        "a-film-about-refreshing-a-session",
+        "the-conductors-are-conducting",
+        "pennies-against-dollars"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cmp-timeline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cmp-timeline.webp",
+          "caption": "Our rule to hand over at about 300K on 11 November; Claude Code's 400K default on 1 December.",
+          "kind": "figure"
+        },
+        {
+          "file": "cmp-mapping.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cmp-mapping.webp",
+          "caption": "Auto-compact and our refresh: who writes the summary, where it goes, who is told, and how it is checked.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "compaction-we-control",
+        "teaser": "Claude Code now auto-compacts near 400K tokens; we wrote our 300K hand-over rule three weeks earlier. The two, side by side.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "An automatic compaction caps what a long session re-reads, but a hand-over written on purpose by the agent that knows the work, into files, with a new session, a new key and a test, keeps control of what is lost and learns between sessions.",
+        "nodes": [
+          {
+            "id": "autocompact",
+            "label": "Auto-compact near 400K",
+            "kind": "concept",
+            "summary": "Claude Code's new default."
+          },
+          {
+            "id": "rule",
+            "label": "Hand over at 300K",
+            "kind": "method",
+            "summary": "Our rule since 11 November."
+          },
+          {
+            "id": "files",
+            "label": "Role, now, restart",
+            "kind": "method",
+            "summary": "Three files in the agent's repository."
+          },
+          {
+            "id": "test",
+            "label": "Same next step",
+            "kind": "method",
+            "summary": "The hand-over's test."
+          },
+          {
+            "id": "rereading",
+            "label": "Re-reading cost",
+            "kind": "concept",
+            "summary": "99.4% of a long session."
+          }
+        ],
+        "edges": [
+          {
+            "from": "rule",
+            "to": "autocompact",
+            "rel": "compared-with"
+          },
+          {
+            "from": "rereading",
+            "to": "rule",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rereading",
+            "to": "autocompact",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rule",
+            "to": "files",
+            "rel": "depends-on"
+          },
+          {
+            "from": "test",
+            "to": "files",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "agents-that-retire-themselves",
+            "a-film-about-refreshing-a-session",
+            "pennies-against-dollars",
+            "the-conductors-are-conducting"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "When your context passes about 300,000 tokens, say so and ask the conductor for a fresh session started from your pack.",
+            "why": "The Storm Charles briefing pack, 11 November 2026."
+          },
+          {
+            "text": "we don't control it, and this is where hallucinations happen",
+            "why": "Dinis Cruz, to the studio, 28 November 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ai-is-the-new-apt",
+      "title": "AI is the new APT: why \"the attack on the DWP was enabled by AI\" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn",
+      "date": "2026-12-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/ai-is-the-new-apt.html",
+      "markdown": "https://newsroom.sgit.ai/articles/ai-is-the-new-apt.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/ai-is-the-new-apt.webp",
+      "teaser": "\"It was AI\" risks becoming the new \"it was an APT\": why the DWP attack's real story is fragility, and why the post-mortem should be published.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "security",
+        "ai",
+        "incidents",
+        "post-mortem",
+        "government",
+        "dwp",
+        "resilience",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "every-risk-is-already-accepted",
+        "the-ultimate-insider-case-study",
+        "the-book-is-on-leanpub",
+        "attacks-rewritten-as-mandates",
+        "resilience-when-the-workforce-includes-agents",
+        "the-false-positives-are-the-next-incident"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "apt-questions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/apt-questions.webp",
+          "caption": "The DWP attack: what ministers and the department said, and the questions that are still open.",
+          "kind": "figure"
+        },
+        {
+          "file": "apt-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/apt-loop.webp",
+          "caption": "The loop: an attack, a name for the attacker, energy and reviews, no post-mortem, and hope.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "ai-is-the-new-apt",
+        "teaser": "\"It was AI\" risks becoming the new \"it was an APT\": why the DWP attack's real story is fragility, and why the post-mortem should be published.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Attributing an attack to AI, like attributing it to an APT, can end the conversation; if a precautionary shutdown is the main damage, the story is the fragility of the systems, and publishing the post-mortem is how others learn before attacks scale.",
+        "nodes": [
+          {
+            "id": "label",
+            "label": "\"It was AI\"",
+            "kind": "claim",
+            "summary": "A label, not an explanation."
+          },
+          {
+            "id": "apt",
+            "label": "\"It was an APT\"",
+            "kind": "example",
+            "summary": "The old version."
+          },
+          {
+            "id": "fragility",
+            "label": "Fragile systems",
+            "kind": "concept",
+            "summary": "A precaution takes them offline for days."
+          },
+          {
+            "id": "fundamentals",
+            "label": "Fundamentals",
+            "kind": "concept",
+            "summary": "Hard, not simple."
+          },
+          {
+            "id": "postmortem",
+            "label": "Public post-mortem",
+            "kind": "method",
+            "summary": "So others learn."
+          }
+        ],
+        "edges": [
+          {
+            "from": "label",
+            "to": "apt",
+            "rel": "compared-with"
+          },
+          {
+            "from": "label",
+            "to": "fragility",
+            "rel": "contrasts"
+          },
+          {
+            "from": "fragility",
+            "to": "fundamentals",
+            "rel": "depends-on"
+          },
+          {
+            "from": "postmortem",
+            "to": "fragility",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-ultimate-insider-case-study",
+            "the-book-is-on-leanpub",
+            "attacks-rewritten-as-mandates",
+            "resilience-when-the-workforce-includes-agents",
+            "the-false-positives-are-the-next-incident"
+          ],
+          "pages": [],
+          "sites": [
+            "https://the-ultimate-insider.presentation.sgit.ai/index.html",
+            "https://leanpub.com/one-human-nine-agents-nineteen-hours",
+            "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+            "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The access vector and the attacker remain unknown.",
+            "why": "BleepingComputer, 1 December 2026."
+          },
+          {
+            "text": "many systems will remain vulnerable to attack from AI-cyber tools",
+            "why": "The NCSC's assessment, 3 November 2026."
+          }
+        ]
+      }
+    },
     {
       "slug": "the-part-we-use",
       "title": "The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code",
@@ -2657,6 +3223,8 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-conductors-are-conducting",
+        "compaction-we-control",
         "humans-in-control-of-ai",
         "agent-teams-and-ours",
         "we-use-ai-to-write-the-film"
@@ -3292,7 +3860,9 @@
         "a-holacracy-of-agents",
         "the-primitives-of-trust"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-conductors-are-conducting"
+      ],
       "figures": [
         {
           "file": "law-loop.webp",
@@ -3472,6 +4042,7 @@
         "start-stop-slow-down"
       ],
       "links_in": [
+        "the-conductors-are-conducting",
         "one-person-many-accounts",
         "agent-teams-and-ours",
         "lawyers-in-the-loop"
@@ -4035,6 +4606,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "the-conductors-are-conducting",
         "lawyers-in-the-loop"
       ],
       "figures": [
@@ -4309,6 +4881,7 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "the-conductors-are-conducting",
         "humans-in-control-of-ai",
         "one-person-many-accounts",
         "agent-teams-and-ours",
@@ -11012,6 +11585,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "compaction-we-control",
         "the-agents-that-didnt-get-the-memo",
         "ten-days-at-web-summit"
       ],
@@ -11152,6 +11726,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "compaction-we-control",
         "deepseek-in-our-workflows",
         "one-night-on-mistral",
         "a-european-brain",
@@ -19553,6 +20128,7 @@
         "specialist-agents-for-every-team"
       ],
       "links_in": [
+        "the-conductors-are-conducting",
         "a-crm-to-run-agile-cells",
         "the-cell-is-the-unit",
         "voicedebrief-relaunch",
@@ -25207,6 +25783,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "ai-is-the-new-apt",
         "websites-for-the-moment",
         "where-to-sell-the-book-and-the-appliances",
         "when-a-publisher-asks",
@@ -28282,6 +28859,7 @@
         "research-delivered-as-a-vault"
       ],
       "links_in": [
+        "ai-is-the-new-apt",
         "selling-at-the-right-altitude"
       ],
       "figures": [
@@ -39028,6 +39606,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "ai-is-the-new-apt",
         "selling-mini-agentic-teams",
         "always-on-agents-at-team-scale",
         "one-human-nine-agents-rc2",
@@ -49646,7 +50225,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "ai-is-the-new-apt"
+      ],
       "figures": [
         {
           "file": "qn-grossman-post.webp",
@@ -52252,6 +52833,7 @@
         "our-first-customers"
       ],
       "links_in": [
+        "who-owns-the-record",
         "a-solution-not-a-problem",
         "a-payout-for-every-row",
         "the-delegation-record",
@@ -52473,6 +53055,7 @@
         "behaviour-policies-from-the-checks"
       ],
       "links_in": [
+        "who-owns-the-record",
         "the-delegation-record",
         "approved-business-mandates"
       ],
@@ -59365,6 +59948,7 @@
         "the-graph-companies"
       ],
       "links_in": [
+        "who-owns-the-record",
         "a-briefing-for-the-ciso-summit",
         "inside-the-pellbridge-agents"
       ],
@@ -83793,6 +84377,8 @@
         "two-agents-one-vault"
       ],
       "links_in": [
+        "who-owns-the-record",
+        "ai-is-the-new-apt",
         "the-key-is-not-the-risk",
         "a-briefing-for-the-ciso-summit",
         "chainguard-mapped",
@@ -85275,6 +85861,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "who-owns-the-record",
         "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "riskmandate-and-manus",
@@ -102532,6 +103119,7 @@
         "the-identity-we-wanted-to-give-the-agents"
       ],
       "links_in": [
+        "the-conductors-are-conducting",
         "a-book-for-one-reader",
         "the-man-behind-the-curtain",
         "from-send-to-sgit",
@@ -108372,6 +108960,7 @@
         "introducing-fractal-semantic-graphs"
       ],
       "links_in": [
+        "ai-is-the-new-apt",
         "a-briefing-for-the-ciso-summit",
         "a-trusted-framework-for-agentic-finance",
         "ten-questions-one-graph",

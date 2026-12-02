@@ -154,6 +154,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#a-trust
 
 ### Continued by
 
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](who-owns-the-record.md) An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.
 - [A briefing for the WestCap CISO Summit: what RiskMandate and Agent Behaviour Policies are, said for each kind of person in the room, where we add value, and what to read next](a-briefing-for-the-ciso-summit.md) A briefing for the WestCap CISO Summit: Agent Behaviour Policies and RiskMandate, said for six kinds of person in the room, with what to read next.
 - [Inside the Pellbridge agents: six behaviour policies with the FCA's four elements filled in, one day of their work replayed through the gate, and the files that make it](inside-the-pellbridge-agents.md) Six invented bank agents with the FCA's four elements filled in, one day replayed through the gate: every incident came from a gap row.
 

@@ -107,7 +107,9 @@ Jeremiah Grossman's [LinkedIn post](https://www.linkedin.com/posts/grossmanjerem
 
 News & evidence[This article as a graph →](graphs.md#the-false-positives-are-the-next-incident)
 
-No other article links here yet.
+### Continued by
+
+- [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](ai-is-the-new-apt.md) "It was AI" risks becoming the new "it was an APT": why the DWP attack's real story is fragility, and why the post-mortem should be published.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

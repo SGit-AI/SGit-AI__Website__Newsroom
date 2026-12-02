@@ -4,21 +4,28 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.235 · 551 articles since 2026-08-17; the newest is 2026-12-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 555 articles since 2026-08-17; the newest is 2026-12-02. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), 2026-12-01, 7 min. Build with AI only the small share of the big work suites a team needs, on the vendors' APIs, then let it shrink until it is just code.
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](articles/who-owns-the-record.md), 2026-12-02, 7 min. An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.
 
 ## Five more
 
+- [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), Startups & strategy, 2026-12-02, 6 min.
+- [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](articles/ai-is-the-new-apt.md), Startups & strategy, 2026-12-02, 7 min.
+- [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), Engineering this newsroom, 2026-12-01, 7 min.
+- [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](articles/our-work-and-ycs-requests.md), Startups & strategy, 2026-12-01, 9 min.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](articles/humans-in-control-of-ai.md), Agent security & behaviour policies, 2026-12-01, 11 min.
-- [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), The future of news, 2026-12-01, 8 min.
-- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), Startups & strategy, 2026-12-01, 11 min.
-- [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), The future of news, 2026-12-01, 7 min.
-- [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), Working with agents, 2026-12-01, 6 min.
 
 ## The last five days
+
+### Wednesday 2 December 2026 (4 articles)
+
+- Startups & strategy: [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](articles/who-owns-the-record.md), 7 min.
+- Startups & strategy: [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](articles/the-conductors-are-conducting.md), 8 min.
+- Startups & strategy: [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), 6 min.
+- Startups & strategy: [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](articles/ai-is-the-new-apt.md), 7 min.
 
 ### Tuesday 1 December 2026 (8 articles)
 
@@ -48,14 +55,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 - Working with agents: [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](articles/a-film-about-refreshing-a-session.md), 9 min.
 - Startups & strategy: [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](articles/liability-or-asset-on-the-map.md), 8 min.
-
-### Sunday 22 November 2026 (5 articles)
-
-- Startups & strategy: [Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac, and how the Factory can do every one of them once, so that the sovereign website appliance just works when it is plugged in and scales to many units the same way](articles/out-of-the-box.md), 12 min.
-- Agent security & behaviour policies: [Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it, and a way to buy a named person's signature when it matters](articles/lawyers-in-the-loop.md), 11 min.
-- Working with agents: [A holacracy of agents: the org chart nobody drew, 15 sessions on one account, one person who ratifies, and why Holacracy's rules suit software better than people](articles/a-holacracy-of-agents.md), 9 min.
-- Engineering this newsroom: [Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes, and the two places the rule did not reach](articles/versioned-api-sites.md), 10 min.
-- Startups & strategy: [Maintaining the core platforms as a cost item in every project: a line sized to the project, delivering something every month, and what four weeks of php2shell data say happens without it](articles/maintaining-the-core-platforms.md), 9 min.
 
 ## Sections
 
@@ -93,13 +92,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 - [Agents that retire themselves: how the Storm Charles team's agents handed their roles to fresh sessions 106 times in 147 sessions, each one leaving a hand-over note and starting again from a short pack written by the librarian, why a fresh session read 53% to 84% less on every call, the one hand-over that broke something, and why starting again is cheaper than remembering](articles/agents-that-retire-themselves.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (169)
+### [Startups & strategy](sections/strategy/index.md) (173)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](articles/who-owns-the-record.md), 2026-12-02.
+- [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](articles/the-conductors-are-conducting.md), 2026-12-02.
+- [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), 2026-12-02.
+- [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](articles/ai-is-the-new-apt.md), 2026-12-02.
 - [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](articles/our-work-and-ycs-requests.md), 2026-12-01.
-- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), 2026-12-01.
-- [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](articles/one-campus-scotlands-homes.md), 2026-11-30.
-- [Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source](articles/data-centres-are-the-wrong-conversation.md), 2026-11-30.
-- [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](articles/llms-write-software-not-be-software.md), 2026-11-29.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

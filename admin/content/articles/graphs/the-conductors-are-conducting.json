@@ -1,0 +1,30 @@
+{
+ "slug": "the-conductors-are-conducting",
+ "teaser": "How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "When sessions can wake each other by message, a conductor can stop doing the work and start conducting: agents wake only when there is work, each layer talks only to its neighbours, and a panel of keyed agents decides the routine so the person decides less.",
+ "nodes": [
+  {"id": "timers", "label": "Scheduled wakes", "kind": "concept", "summary": "Woken whether or not there is work."},
+  {"id": "messages", "label": "Wake by message", "kind": "method", "summary": "One clear item to an agent's own session."},
+  {"id": "conductor", "label": "The conductor", "kind": "concept", "summary": "Routes, orders, records."},
+  {"id": "tree", "label": "The tree", "kind": "method", "summary": "Each layer talks only to its neighbours."},
+  {"id": "panel", "label": "Decision panel", "kind": "method", "summary": "Five voices, each signed."},
+  {"id": "crm", "label": "The CRM team", "kind": "example", "summary": "Went first, on account 1."}
+ ],
+ "edges": [
+  {"from": "messages", "to": "timers", "rel": "contrasts"},
+  {"from": "messages", "to": "conductor", "rel": "produces"},
+  {"from": "crm", "to": "messages", "rel": "example-of"},
+  {"from": "tree", "to": "conductor", "rel": "depends-on"},
+  {"from": "panel", "to": "conductor", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["start-stop-slow-down", "a-crm-for-us-and-our-agents", "lawyers-in-the-loop", "a-holacracy-of-agents", "a-film-about-refreshing-a-session"],
+  "pages": [],
+  "sites": ["https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/conductor.crm/modes.md", "https://github.com/PrompTugal/PrompTugal__News__Website"]
+ },
+ "quotes": [
+  {"text": "why don't you wake the required agent on demand?", "why": "Dinis Cruz, to the CRM conductor, 2 December 2026."},
+  {"text": "basically you become the center of all conversations and actions.", "why": "Dinis Cruz, 2 December 2026."}
+ ]
+}

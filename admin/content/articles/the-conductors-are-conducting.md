@@ -1,0 +1,95 @@
+---
+title: The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less
+date: 2026-12-02
+author: Dinis Cruz
+author_url: about/index.html
+summary: Until today most of our agents woke on a timer, whether or not there was work. On 2 December two teams changed that. First the CRM team on account 1, at about 12:25 UTC, then PrompTugal.news's team of about forty agents on account 6, forty minutes later. In real-time mode a small set still runs on a schedule, a heartbeat and some safety nets, and every other agent is woken by a message sent to its own session, by a conductor, with one clear item. When I talk to an agent directly, it tells its conductor at once, with my words and the time. This uses something Claude sessions can now do, send messages to each other, and it means that the conductors are finally conducting: they route, order and record, and the work happens in the agents' own sessions. The bigger team needed more structure, so account 6 has a tree in which each layer talks only to its neighbours, and a decision panel of five real agents, each signing with its own key, for the routine asks that used to wait for me. This is the model, the trees, one worked example and what is not running yet.
+version: v0.14.236
+license: https://creativecommons.org/licenses/by/4.0/
+tags: agents, real-time, conductor, maestro, decisions, abp, promptugal, crm, claude, article
+status: published
+---
+
+!shot rtm-tree.webp | images/ | Account 6 in real-time mode: a maestro, three conductors, governance peers and watchers. | figure
+
+## In short {#in-short}
+
+- **From timers to messages:** a few agents still run on a schedule; every other agent is woken by a message to its own session.
+- **The CRM team went first,** on account 1 at about 12:25 UTC; account 6 followed at about 13:05 UTC.
+- **The conductors are conducting:** they route, order and record, and delegate to existing sessions, not to sub-agents.
+- **A tree protects context:** each layer talks only to the layer next to it.
+- **A panel of five agents** will decide routine asks; new roles and one-way doors stay with me.
+
+## Why change {#why}
+
+Until today, most of our agents woke on a schedule. On account 6, the account that runs PrompTugal.news, about forty agents woke twice a day whether or not there was work. A wake with nothing to do still costs: it spends the account's limit and fills the agent's context. And a fix could wait hours to be seen, because the agent that had to act on it was asleep until its next slot. On the CRM team, on account 1, 16 scheduled wakes and a conductor that woke every hour meant a fix could wait up to an hour.
+
+Starting, stopping and slowing agents down is a skill we have been learning all month ([start, stop, slow down](/articles/start-stop-slow-down.html)). This is the next step: an agent wakes when there is work for it, not when a timer fires.
+
+## The CRM team went first {#crm}
+
+!shot rtm-modes.webp | images/ | From timers to messages: the CRM team's model, and what account 6 adds for a bigger team. | figure
+
+The model came from the CRM team on account 1 ([a CRM for us and our agents](/articles/a-crm-for-us-and-our-agents.html)). I asked its conductor a simple question: "why don't you wake the required agent on demand?" and then "in principle all agents can be woken up, by you". The part that matters most is the workflow I asked for: "we should have a workflow where I can be talking with any agent, which should have instructions to keep you aware of what we are talking about and keep waking you up", and "basically you become the center of all conversations and actions."
+
+At 12:40 UTC I added the rule that makes it work: "in this 'real-time' mode it is CRITICAL that you do the least amount of work possible (since we need to keep your context low) ... you are now becoming a real conductor where delegate just about everything (to existing sessions, not sub-agents, unless ...)".
+
+That is the change I have been waiting for. Until now our conductors were often doing the work themselves, because it was quicker than waiting for the right agent's next wake. Now the conductor's loop is short. For each event: read all notifications, sort them, land each patch after its checks, wake the next agent with one item, and tell me only what changed, with decisions recommended first. When its context gets heavy, it writes its state, starts a new session from its restart file, sends every live agent its new session id, and stops ([how we refresh a session](/articles/a-film-about-refreshing-a-session.html)).
+
+## Sessions that talk to each other {#messages}
+
+What makes this possible is simple to say: a Claude session can now send a message to another session, and that message wakes it. So a conductor does not need a timer to reach an agent, and an agent does not need to wait for the conductor's next wake to report. Each agent keeps its own context, its own repository and its own key, and the conductor carries only the routing and the order. Nothing is woken "just in case".
+
+The agents' rule is short, in account 6's version: when I talk to an agent directly, it messages its conductor "at once with his words quoted and the time, what it will do, and anything that needs another agent or a decision"; it messages again when it is done or blocked; "otherwise stays quiet." Agents also message each other directly for work already agreed, such as briefs and reviews.
+
+## A bigger team needs a tree {#tree}
+
+The CRM team is small. Account 6 has about forty agents, so one conductor at the centre of everything would fill its context in hours. I asked for real-time mode "in both you and one (or more conductors) since we have quite a lot of agents here and we need to protect yours and the conductors context".
+
+The answer is the tree at the top of this page. In the maestro's own words, "each layer talks only to the layer next to it":
+
+- **The maestro** has a heartbeat every four hours and talks only to me, the three conductors and governance, never to individual workers.
+- **Three conductors,** one for what readers see (the site), one for what we publish and from where (content, run by the Editor), one for feeds and London (data). Regions have their own leads, which act as sub-conductors: the Algarve over Loulé and Faro, Lisbon and the Tagus valley over Lisbon.
+- **Governance** sits beside the tree as peers that anyone may ask directly: behaviour policies (abp), rights, two security agents, decisions and infrastructure.
+- **Watchers** report to the maestro only: two observability agents and telemetry, for what the agents cost.
+
+The small scheduled set is the maestro's heartbeat, the observability agents once a day, security reviewing every push twice a day as a safety net, the data collectors, and the two London agents, which I kept on for my meetings. Each conductor knows only its own branch, and refreshes itself into a new session when its context gets heavy.
+
+## One fix, end to end {#example}
+
+!shot rtm-flow.webp | images/ | One fix: the agent tells its conductor, the conductor wakes dev, security passes it, I see only what changed. | figure
+
+Say I tell the home page agent "fix the header". It tells its conductor at once: my words, the time and its plan. The conductor wakes the developer, the only agent that writes to the website, with one clear item. The developer builds, security reviews and passes it, and the change is pushed to dev, signed. Done or blocked goes back up the branch as one message, and I see only what changed, with a link. The maestro hears one line, and only if another branch or I am needed.
+
+This is the shape I wanted from the start: I can talk to any agent, at any time, and the structure keeps itself informed without me having to brief everyone ([the agent team as it runs](/articles/the-agent-team-as-it-runs.html)).
+
+## A panel that decides, so that I decide less {#panel}
+
+!shot rtm-panel.webp | images/ | The decision panel's nine steps: five signed voices, abp applies, and new roles or one-way doors go to me. | figure
+
+The second change is about who decides. Until 30 November, account 6's decisions agent could decide routine matters under an endorsement from account B's decisions agent; that endorsement expired, and since then every grant, start and wake has waited for me. Account B solved this on 24 November, when I said: "I should be approving less, right? And I think a lot of this stuff, like, look, even if you make a little mistake, we'll catch it, right?" ([lawyers in the loop](/articles/lawyers-in-the-loop.html)).
+
+Today I asked for the same on account 6: "we need a decision agent here that has the delegated power ... there is good data to make a decision, we just need to make sure there are no blind spots and the decision is made with the right context and in the right place". It works like this:
+
+- **Five voices on every decision:** security for the website, keys and pages; security for infrastructure; rights, for terms and licences; the maestro, for the account's view and blind spots; telemetry, for what the decision will cost. The Editor, a conductor or observability join when a decision touches them.
+- **Real agents, real keys.** Each member signs its opinion with its own key, in its own repository: agree, agree with conditions, or disagree, with reasons. A sub-agent inside another session holds no key and does not count.
+- **All agree, or me.** When all agree, the decisions agent signs a record with its scope, commit and expiry, and the abp agent, which keeps the agents' grants, checks the chain and applies it. Any disagreement comes to me with each opinion and a recommendation. abp drafts grants but never votes on its own drafts.
+- **Caught afterwards.** Every record and opinion is public, so a mistake is found and reversed, and the lesson goes into the rules ([the primitives of trust](/articles/the-primitives-of-trust.html)).
+
+The panel may decide grants to read a named source or to narrow access, starting, refreshing and waking agents in roles that already exist, home repositories for roles I have named, and attaching an agent's own repository. What stays with me is new roles and the one-way doors: trust in keys, cloud and GitHub privileges, money, legal commitments, private people's details, deleting things, connectors, and the rules themselves.
+
+## Finally, conducting {#conducting}
+
+We have called these agents conductors for weeks, and a lot of the time they were really doing the work, or waiting on a timer to find out what had happened. Today they started to conduct: they hear from the agents as things happen, wake the right one with one item, keep the order and the record, and come to me only with what changed and what needs my word. The team around them is now closer to an orchestra than a queue, and it is the same structure an agent checked against Holacracy a few weeks ago, roles and circles with their own authority ([a holacracy of agents](/articles/a-holacracy-of-agents.html)).
+
+## What is not running yet {#limits}
+
+- **Two of the three conductors are proposed,** for the site and for data; on 2 December only the Editor conducts its branch.
+- **The panel's delegation is not yet in force.** It takes force when I give it in the decisions agent's own session, because widening that agent's powers is one of my one-way doors.
+- **Two agents still wake on a timer,** the home page and abp, because turning their wakes off was refused by the maestro session's permission check at 13:02 UTC.
+- **Permission prompts are still mine:** a prompt inside an agent's own session is answered by me in that session; no record can answer it for me.
+- **It is one day old.** There are no measurements yet of what it saves.
+
+## Where this comes from {#sources}
+
+The maestro's note [Real-time mode and the decision panel](https://github.com/PrompTugal/PrompTugal__News__Website/blob/da18af56c5f60b72421ca6e225b9ceb0086d0ee9/content/newsroom/notes/2026-12-02-real-time-mode-and-the-decision-panel.md) in PrompTugal__News__Website (da18af56c); the CRM conductor's [modes page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/conductor.crm/modes.md); Site__Agent__Maestro__Claude__6's `site/factory/dinis-cruz/account-f/modes.md` (ca8d5ad) and `now.md`, read on 2 December 2026; account B's decisions records `2026-11-24__panel-real-agents` and `2026-11-24__offboarding-approved`. Related: [start, stop, slow down](/articles/start-stop-slow-down.html), [a CRM for us and our agents](/articles/a-crm-for-us-and-our-agents.html), [the agent team as it runs](/articles/the-agent-team-as-it-runs.html), [lawyers in the loop](/articles/lawyers-in-the-loop.html), [a holacracy of agents](/articles/a-holacracy-of-agents.html), [how we refresh a session](/articles/a-film-about-refreshing-a-session.html).

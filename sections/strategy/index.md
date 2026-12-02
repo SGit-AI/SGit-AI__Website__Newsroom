@@ -2,10 +2,14 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-169 articles, newest first.
+173 articles, newest first.
 
 ## December 2026
 
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](../../articles/who-owns-the-record.md), 2026-12-02, 7 min.
+- [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](../../articles/the-conductors-are-conducting.md), 2026-12-02, 8 min.
+- [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](../../articles/compaction-we-control.md), 2026-12-02, 6 min.
+- [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](../../articles/ai-is-the-new-apt.md), 2026-12-02, 7 min.
 - [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](../../articles/our-work-and-ycs-requests.md), 2026-12-01, 9 min.
 - [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](../../articles/the-debt-has-come-due.md), 2026-12-01, 11 min.
 

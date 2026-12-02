@@ -1,0 +1,76 @@
+---
+title: Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary
+date: 2026-12-02
+author: Dinis Cruz
+author_url: about/index.html
+summary: This week Claude Code told me that auto-compact now defaults to about 400K tokens instead of 1M, because quality should stay the same at lower usage and cost on long sessions. It shipped in version 2.1.334 on 1 December. We wrote our own version of that rule on 11 November, hand over at about 300,000 tokens, after our accountant measured that a long session spent 99.4% of its tokens re-reading itself. Great minds think alike, and it is a good sign when the best players arrive at the same number range. The new default will help us, as a safety net. But our refresh does more than a compaction. The agent that knows the work writes what matters, on purpose, into three files in its own repository; a fresh session starts from them with a new key and never opens the old transcript; the conductor tells every agent the new session id; and we can test it, because the fresh session must reach the same next step. This is the mapping, side by side, and what we will change because of the new default.
+version: v0.14.236
+license: https://creativecommons.org/licenses/by/4.0/
+tags: agents, claude, sessions, tokens, compaction, hand-over, conductor, article
+status: published
+---
+
+!shot cmp-timeline.webp | images/ | Our rule to hand over at about 300K on 11 November; Claude Code's 400K default on 1 December. | figure
+
+## In short {#in-short}
+
+- **Claude Code now auto-compacts near 400K tokens** on most 1M-context models, from version 2.1.334 on 1 December.
+- **We wrote "hand over at about 300,000 tokens" on 11 November,** after measuring that long sessions mostly re-read themselves.
+- **Same direction, same range:** it is a good sign when the best players arrive where we did.
+- **Our refresh does more than compact:** written on purpose, into files, a new session, a new key, a test.
+- **The new default is a safety net** for the hand-overs we make too late.
+
+## What changed in Claude Code {#claude}
+
+This week a notice appeared in my Claude sessions: "Autocompact now defaults to 400K tokens. Auto will now compact near 400K tokens instead of 1M. Quality should stay the same for most tasks at lower usage and cost, especially on long sessions." The change is in Claude Code's changelog for version 2.1.334, published on 1 December at 18:55 UTC: auto-compact's per-model setting moves "to near 400K on most current 1M models, `-p` and SDK runs too", rolling out, and you can change it with `/autocompact`, or keep 1M for a session.
+
+The reasoning is the same one we found the hard way. A session re-reads its whole context on every turn, so each turn costs more than the one before, and a session with a million tokens of room will happily use them.
+
+## We got there on 11 November {#ours}
+
+On 11 November, at about 02:50, I said one sentence about cost on the Storm Charles team: that the librarian saves tokens and implements memory in a much more effective way. Within six minutes the librarian had a briefing pack, and the accountant measured the first long session: 327 million tokens in 758 calls, 99.4% of them the session reading its own context again ([agents that retire themselves](/articles/agents-that-retire-themselves.html)). The pack's rule, written that day, says: "When your context passes about 300,000 tokens, say so and ask the conductor for a fresh session started from your pack."
+
+By 18 November, 106 of that team's 147 sessions had ended that way. On 24 November every agent got its own repository, with a role, a now and a restart file on its own site. On 28 November our studio made a film of the method, with one measured hand-over: 859,600 tokens of context before, 118,600 after, 86% less to re-read on every later turn ([how we refresh a session](/articles/a-film-about-refreshing-a-session.html)).
+
+So when the notice arrived, my first reaction was a smile: great minds think alike. I have no idea whether our work had anything to do with it, and I am not claiming it did; many teams running long sessions will have seen the same curve. But it is always a good sign when what we do is also what the best players in town decide to do, and 300K and 400K are the same idea.
+
+## Side by side {#mapping}
+
+!shot cmp-mapping.webp | images/ | Auto-compact and our refresh: who writes the summary, where it goes, who is told, and how it is checked. | figure
+
+Both stop a session from re-reading itself forever. The difference is who decides what is kept, and what happens around it.
+
+- **Who writes it.** Auto-compact summarises the conversation at the moment the session fills. Our hand-over is written by the agent that knows the work, on purpose, while it still has room. As I told the studio, the trouble with automatic compaction is that "we don't control it, and this is where hallucinations happen": a summary made at the last moment cannot know which detail must not be lost.
+- **Where it goes.** A compaction stays inside the session. Our hand-over goes into three files in the agent's own repository: a role ("who I am and my rules"), a now ("what is done, what is open, what comes next") and a restart ("what to read, in what order, and what dies with the session"). They are Markdown, versioned, signed, and on the agent's own site, so I can read them from my phone.
+- **A clean start.** The fresh session "never opens the old transcript". It loads the rules, the agent behaviour policies that bind it, its role and its state, and nothing else.
+- **A new identity.** The old session's key is retired and the new session makes its own; vault keys are resealed to it. When the maestro on account 6 reset itself today, its vault was resealed to the new key, checked, and the old session was archived with its cost recorded.
+- **Everyone is told.** In real-time mode, the CRM conductor's refresh ends by sending every live agent its new session id, so messages reach the right session ([the conductors are conducting](/articles/the-conductors-are-conducting.html)).
+- **It can be tested.** Our test is in the studio's words: "does the fresh session reach the same next step as the old one? If not, a file is missing, so fix the file." A compaction has no such check.
+
+## Why ours is more strategic {#strategic}
+
+The saving is real, but it is not the main point. A session whose state lives in files can be handed over, restarted on another account, reviewed and audited. A conductor can decide when each of its agents refreshes, so that no two agents on the same branch hand over in the middle of the same piece of work. And because the hand-over is a document, every mistake in it becomes a fix to the file, which the next hand-over inherits. One fresh session once rewrote a night's record from a shallow copy, put it back three minutes later, and its tools now refuse a shallow copy; one could not reach a vault because a secret cannot travel in a note, so now the conductor holds a sealed copy of each vault key for the next session. A compaction learns nothing between one session and the next. Our method does.
+
+That is what I said when the film was made: "a formalized workflow for compacting is the key message here", and "spending less tokens is a good positive side effect of us now gaining scalability."
+
+## How the new default helps us {#helps}
+
+I want to be honest about our own record. Our rule is 300K, and the hand-overs we can evidence happened later, at 484,000 to 845,000 tokens, when the session was already at its most expensive. With the old default of 1M, a session that missed our rule simply kept growing. With the new default, it will be compacted near 400K, so the cost curve is capped even when we are late.
+
+That changes what we should do:
+
+- **Keep 300K as the hand-over point.** A hand-over written before 400K is ours; one written after it may be written from a summary.
+- **Write the now file continuously,** not at the end, so a compaction loses little even if it comes first.
+- **Use the hook Claude Code already has.** A pre-compaction hook could tell the agent to write its hand-over before the summary runs. We have not built this yet; it is the obvious next step.
+- **Apply the 400K default** in our sessions, rather than keeping 1M.
+
+## What this does not claim {#limits}
+
+- **No link is claimed** between our rule and Claude Code's default; the timeline is all we know.
+- **We have not measured auto-compact's quality** on our own sessions; the comparison is of method, not results.
+- **The 86% is one hand-over,** and less to re-read per turn, not 86% less cost: cost follows the workload first.
+- **The new default is rolling out,** per the changelog; not every session may have it yet.
+
+## Where this comes from {#sources}
+
+Claude Code's [CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), version 2.1.334, and the npm registry's publish time for that version (1 December 2026, 18:55 UTC); the notice in Claude Code shown to me on 2 December. The Storm Charles repository's `library/pack/start.md` and `accounts/savings.md` (11 November). The newsroom's [agents that retire themselves](/articles/agents-that-retire-themselves.html) (18 November) and [how we refresh a session](/articles/a-film-about-refreshing-a-session.html) (28 November); the CRM conductor's [modes page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/conductor.crm/modes.md) and Site__Agent__Maestro__Claude__6's `now.md`, read on 2 December 2026. Related: [pennies against dollars](/articles/pennies-against-dollars.html), [the conductors are conducting](/articles/the-conductors-are-conducting.html).
