@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.238 · 558 articles since 2026-08-17; the newest is 2026-12-02. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 558 articles since 2026-08-17; the newest is 2026-12-02. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -12,7 +12,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## Five more
 
-- [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), The future of news, 2026-12-02, 8 min.
+- [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), The future of news, 2026-12-02, 9 min.
 - [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](articles/who-owns-the-record.md), Startups & strategy, 2026-12-02, 7 min.
 - [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](articles/the-conductors-are-conducting.md), Startups & strategy, 2026-12-02, 8 min.
 - [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), Startups & strategy, 2026-12-02, 6 min.
@@ -24,7 +24,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 - Startups & strategy: [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](articles/bigid-tech-debrief.md), 6 min.
 - Agent security & behaviour policies: [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](articles/assume-they-get-in.md), 6 min.
-- The future of news: [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), 8 min.
+- The future of news: [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), 9 min.
 - Startups & strategy: [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](articles/who-owns-the-record.md), 7 min.
 - Startups & strategy: [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](articles/the-conductors-are-conducting.md), 8 min.
 - Startups & strategy: [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), 6 min.

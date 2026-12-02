@@ -6,7 +6,7 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 
 ## December 2026
 
-- [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](../../articles/the-jobs-were-already-going.md), 2026-12-02, 8 min.
+- [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](../../articles/the-jobs-were-already-going.md), 2026-12-02, 9 min.
 - [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](../../articles/the-next-generation-of-tools.md), 2026-12-01, 8 min.
 - [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](../../articles/nobody-needs-to-break-the-maths.md), 2026-12-01, 7 min.
 
