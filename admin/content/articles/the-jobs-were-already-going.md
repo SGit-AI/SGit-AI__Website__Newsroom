@@ -4,7 +4,7 @@ date: 2026-12-02
 author: Dinis Cruz
 author_url: about/index.html
 summary: When I share what we are doing with PrompTugal.news, a newsroom run by AI agents with every fact sourced, one comment keeps coming back: how are journalists going to react? My answer starts with the record: the decline in journalism jobs began long before these tools, and real people lost those jobs. In the United States, newspaper newsroom jobs fell from about 71,000 in 2008 to about 31,000 in 2020, and local newspapers have lost more than three-quarters of their jobs since 2005. In the United Kingdom, the three biggest local publishers employ around 3,000 journalists, against 9,000 in 2007. In Portugal, the number of professional journalist's cards fell from 5,419 in 2021 to 4,986 today, and 170 of 308 municipalities have some level of news scarcity. The causes the sources name are advertising, the move online and consolidation; search and AI are now a new pressure on traffic, and I do not pretend otherwise. Many publishers block AI crawlers, which gives them leverage for licensing but does not by itself pay for new reporting. I think the jobs will keep going unless the industry moves to paying for journalism by use, not by rent. We are testing that, in simulation today: readers paying per read, money flowing back to the sources, agents doing the monitoring so that people can do the journalism. I think that could create work for journalists, and I invite them to help shape it.
-version: v999.0.0
+version: v0.14.237
 license: https://creativecommons.org/licenses/by/4.0/
 tags: journalism, jobs, news-industry, local-news, portugal, promptugal, business-models, ai-crawlers, pay-per-use, article
 status: published
