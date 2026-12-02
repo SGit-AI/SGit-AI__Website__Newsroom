@@ -6,3 +6,4 @@ Drafted in session_01Cgtti2EfE4ZFMxiERZYXXV (account A); not published, because 
 - `compaction-we-control.md`: Claude Code's near-400K auto-compact default (2.1.334, 1 Dec) mapped against our refresh (300K rule since 11 Nov). Images: cmp-timeline, cmp-mapping.
 
 Both link to each other. Wording check: 0 hits on both. Version line is a placeholder; set it at release.
+- `ai-is-the-new-apt.md`: the DWP attack and AI as the new APT; publish the post-mortem. Images: apt-questions, apt-loop.
