@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-02 | published | 1,928 | first published | this release | [current](../the-jobs-were-already-going.md) |
+| **v1.0.0** | 2026-12-02 | published | 1,928 | first published | [`4c396e8fb`](https://github.com/SGit-AI/SGit-AI__Website/commit/4c396e8fb90b2d10a0d97365638617c91b1234c2) | [current](../the-jobs-were-already-going.md) |
 
 [← Back to the article](../the-jobs-were-already-going.md) · [All articles](../index.md)
 

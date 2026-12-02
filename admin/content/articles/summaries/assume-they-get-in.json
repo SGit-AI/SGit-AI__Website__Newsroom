@@ -1,0 +1,51 @@
+{
+ "slug": "assume-they-get-in",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "Assume they get in",
+   "para": "If an AI agent's credentials were exposed, what could they unlock? For most rollouts, everything. How we design our agents so the answer is very little.",
+   "hash": "b368815469c6"
+  },
+  "in-short": {
+   "line": "Eight lines on exposed agent credentials",
+   "para": "The right question; why the answer is usually everything; no tokens in the agent; keys that expire; write-only tokens; a policy; walls, a brake and a scan; what is already exposed.",
+   "hash": "d61d54f68cb9"
+  },
+  "question": {
+   "line": "The question",
+   "para": "Not whether a credential leaked, but what an attacker can do with it, and what credentials they find next.",
+   "hash": "44408c8c05b2"
+  },
+  "worse": {
+   "line": "Why agents make it worse",
+   "para": "Agents are over-permissioned by default, and enterprise data is full of passwords, keys and tokens an agent can read.",
+   "hash": "7f2e784df354"
+  },
+  "layers": {
+   "line": "How we answer it, layer by layer",
+   "para": "A proxy adds tokens the agent never sees; a key per session; write-only tokens; sealed keys; a behaviour policy; accounts as walls; one brake and a leak scan.",
+   "hash": "0e935d25d3ca"
+  },
+  "exposed": {
+   "line": "The other half: what is already exposed",
+   "para": "Secrets already scattered across drives, wikis and repositories must be found and ranked by what they unlock; that is the job of DSPM tools.",
+   "hash": "2cb825a08198"
+  },
+  "rollouts": {
+   "line": "Safer rollouts of assistants",
+   "para": "Six steps: rotate exposed secrets first, grant by task, write the reach down, keep tokens out of the agent, wall it off, practise the stop.",
+   "hash": "19f428c3a91f"
+  },
+  "limits": {
+   "line": "What this does not claim",
+   "para": "Much control rests on agents following written rules; a leak scan finds only what it looks for; one small team's setup; no product recommended.",
+   "hash": "eb8ff80a6cad"
+  },
+  "sources": {
+   "line": "Where this comes from",
+   "para": "Dinis Cruz's words and our practice, the earlier articles, and the SIS alert on ARTEX.",
+   "hash": "3c1ba9d61888"
+  }
+ }
+}

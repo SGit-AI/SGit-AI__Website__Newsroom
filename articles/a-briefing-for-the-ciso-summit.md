@@ -119,6 +119,7 @@ Agents & policy[This article as a graph →](graphs.md#a-briefing-for-the-ciso-s
 
 ### Continued by
 
+- [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](bigid-tech-debrief.md) BigID finds and ranks the data and secrets an AI agent could reach; our policies and keys shrink it. And we can help make the business case.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](workflows-locked-in-code.md) A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.
 - [An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer](an-analysts-blueprint-for-riskmandate.md) An analyst's blueprint for RiskMandate from the WestCap CISO Summit, the vendors already moving, and our answer.
 - [v0.12 in numbers: 159 releases in eight days, 131 articles, 292,000 words, and what the data says about how an agent-run newsroom works](v0-12-in-numbers.md) v0.12 in numbers: 159 versions in eight days, 131 articles, 292,000 words, a graph for every article, and the mistakes the data shows.

@@ -1,0 +1,30 @@
+{
+ "slug": "bigid-tech-debrief",
+ "teaser": "BigID finds and ranks the data and secrets an AI agent could reach; our policies and keys shrink it. And we can help make the business case.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "BigID discovers and classifies sensitive data and secrets, and has moved fast on AI agents with an MCP server, AI access governance and AgentIQ, whose permissions are enforced below the prompt; that is where it meets our work: BigID finds it, our behaviour policies, keys and vaults shrink it; and our agent teams can help make the business case for security companies like BigID.",
+ "nodes": [
+  {"id": "what", "label": "What BigID is", "kind": "concept", "summary": "A data security company founded in 2016."},
+  {"id": "does", "label": "Discovery and DSPM", "kind": "concept", "summary": "Find, classify and remediate data and secrets."},
+  {"id": "agents", "label": "BigID and AI agents", "kind": "concept", "summary": "MCP server, AI access governance, AgentIQ."},
+  {"id": "below", "label": "Enforced below the prompt", "kind": "claim", "summary": "Permissions at the API and MCP layer."},
+  {"id": "meets", "label": "Find it, then shrink it", "kind": "claim", "summary": "The data view and the agent view."},
+  {"id": "together", "label": "Ways to work together", "kind": "method", "summary": "Findings into policy, agent-level exposure, a joint demo."},
+  {"id": "case", "label": "The business case", "kind": "method", "summary": "Exposure into a decision a board can act on."}
+ ],
+ "edges": [
+  {"from": "does", "to": "what", "rel": "extends"},
+  {"from": "agents", "to": "does", "rel": "extends"},
+  {"from": "below", "to": "agents", "rel": "example-of"},
+  {"from": "meets", "to": "below", "rel": "depends-on"},
+  {"from": "together", "to": "meets", "rel": "leads-to"},
+  {"from": "case", "to": "together", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["assume-they-get-in", "the-grant-not-the-prompt", "a-policy-beside-the-prompt", "what-can-your-agent-reach", "the-riskmandate-x-ray", "inside-the-pellbridge-agents", "a-briefing-for-the-ciso-summit", "who-carries-the-risk"]
+ },
+ "quotes": [
+  {"text": "Agents inherit the requesting user's permissions, enforced at the API and MCP layer rather than in a system prompt.", "why": "BigID, on AgentIQ."},
+  {"text": "acts as a governed bridge between AI agents and BigID's data intelligence", "why": "BigID, on its MCP server."}
+ ]
+}

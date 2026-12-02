@@ -1,0 +1,78 @@
+{
+ "slug": "assume-they-get-in",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 266,
+   "line": "Assume they get in",
+   "para": "If an AI agent's credentials were exposed, what could they unlock? For most rollouts, everything. How we design our agents so the answer is very little.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 135,
+   "line": "Eight lines on exposed agent credentials",
+   "para": "The right question; why the answer is usually everything; no tokens in the agent; keys that expire; write-only tokens; a policy; walls, a brake and a scan; what is already exposed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "question",
+   "label": "The question",
+   "words": 95,
+   "line": "The question",
+   "para": "Not whether a credential leaked, but what an attacker can do with it, and what credentials they find next.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "worse",
+   "label": "Why agents make the answer worse",
+   "words": 172,
+   "line": "Why agents make it worse",
+   "para": "Agents are over-permissioned by default, and enterprise data is full of passwords, keys and tokens an agent can read.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "layers",
+   "label": "How we answer it, layer by layer",
+   "words": 385,
+   "line": "How we answer it, layer by layer",
+   "para": "A proxy adds tokens the agent never sees; a key per session; write-only tokens; sealed keys; a behaviour policy; accounts as walls; one brake and a leak scan.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "exposed",
+   "label": "The other half: what is already exposed",
+   "words": 120,
+   "line": "The other half: what is already exposed",
+   "para": "Secrets already scattered across drives, wikis and repositories must be found and ranked by what they unlock; that is the job of DSPM tools.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "rollouts",
+   "label": "Safer rollouts of Copilot, Claude and other assistants",
+   "words": 155,
+   "line": "Safer rollouts of assistants",
+   "para": "Six steps: rotate exposed secrets first, grant by task, write the reach down, keep tokens out of the agent, wall it off, practise the stop.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 95,
+   "line": "What this does not claim",
+   "para": "Much control rests on agents following written rules; a leak scan finds only what it looks for; one small team's setup; no product recommended.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 49,
+   "line": "Where this comes from",
+   "para": "Dinis Cruz's words and our practice, the earlier articles, and the SIS alert on ARTEX.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

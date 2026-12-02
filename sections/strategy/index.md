@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-173 articles, newest first.
+174 articles, newest first.
 
 ## December 2026
 
+- [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](../../articles/bigid-tech-debrief.md), 2026-12-02, 6 min.
 - [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](../../articles/who-owns-the-record.md), 2026-12-02, 7 min.
 - [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](../../articles/the-conductors-are-conducting.md), 2026-12-02, 8 min.
 - [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](../../articles/compaction-we-control.md), 2026-12-02, 6 min.

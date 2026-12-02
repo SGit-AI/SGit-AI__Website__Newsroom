@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 174,
+   "count": 175,
    "secondary_count": 143,
    "series": [
     "nadella-answer",
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 84,
+   "count": 85,
    "secondary_count": 116,
    "series": [
     "agent-team",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 104,
-   "secondary_count": 102,
+   "secondary_count": 103,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -179,17 +179,17 @@
     }
    ],
    "count": 121,
-   "secondary_count": 80,
+   "secondary_count": 81,
    "series": [
     "startup-loop"
    ]
   }
  ],
  "topics_today": {
-  "agents-and-policy": 339,
-  "vaults-and-method": 128,
+  "agents-and-policy": 341,
+  "vaults-and-method": 129,
   "news-and-evidence": 85,
-  "startups-and-strategy": 222,
+  "startups-and-strategy": 223,
   "graphs-and-knowledge": 52,
   "site-and-engineering": 158
  },
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     45
+     46
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "ai-governance",
@@ -584,7 +584,7 @@
     ],
     [
      "secrets",
-     9
+     10
     ],
     [
      "passkeys",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 33
+   "count": 34
   },
   {
    "id": "agent-tooling",
@@ -785,7 +785,7 @@
     ],
     [
      "mcp",
-     13
+     14
     ],
     [
      "integrations",
@@ -804,7 +804,7 @@
      12
     ]
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "agent-isolation",
@@ -1635,7 +1635,7 @@
     ],
     [
      "business-case",
-     1
+     2
     ],
     [
      "hypotheses",
@@ -1646,7 +1646,7 @@
      1
     ]
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "wardley-maps",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   549,
+   551,
    "format"
   ],
   [
@@ -2097,7 +2097,7 @@
   ],
   [
    "ai-agents",
-   2
+   4
   ],
   [
    "ai-coding",
@@ -2296,6 +2296,10 @@
    1
   ],
   [
+   "assumed-breach",
+   1
+  ],
+  [
    "assurance",
    4
   ],
@@ -2345,7 +2349,7 @@
   ],
   [
    "behaviour-policies",
-   32
+   33
   ],
   [
    "behaviour-policy",
@@ -2353,6 +2357,10 @@
   ],
   [
    "beta",
+   1
+  ],
+  [
+   "bigid",
    1
   ],
   [
@@ -2733,7 +2741,7 @@
   ],
   [
    "credentials",
-   1
+   3
   ],
   [
    "crowdfunding",
@@ -2845,6 +2853,10 @@
   ],
   [
    "data-protection",
+   1
+  ],
+  [
+   "data-security",
    1
   ],
   [
@@ -2970,6 +2982,10 @@
   [
    "drift",
    1
+  ],
+  [
+   "dspm",
+   2
   ],
   [
    "durable-objects",
@@ -3513,7 +3529,7 @@
   ],
   [
    "keys",
-   11
+   12
   ],
   [
    "kgell",
@@ -3589,7 +3605,7 @@
   ],
   [
    "least-privilege",
-   2
+   3
   ],
   [
    "legacy",
@@ -4053,7 +4069,7 @@
   ],
   [
    "partnerships",
-   4
+   5
   ],
   [
    "patching",
@@ -4880,6 +4896,10 @@
    6
   ],
   [
+   "tech-debrief",
+   1
+  ],
+  [
    "technical",
    1
   ],
@@ -5559,7 +5579,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 475,
+   "analysis": 477,
    "business-plan": 6,
    "rfc": 1,
    "response": 29,
@@ -5569,11 +5589,68 @@
   }
  },
  "raw_tags": {
-  "distinct": 1145,
-  "uses": 4932,
-  "singletons": 626
+  "distinct": 1150,
+  "uses": 4952,
+  "singletons": 628
  },
  "articles": {
+  "bigid-tech-debrief": {
+   "desk": "building",
+   "desk2": "strategy",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 3, next Strategy & startups 3",
+   "tags": [
+    "connectors",
+    "pricing"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1470,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "What BigID is",
+    "What it does",
+    "BigID and AI agents",
+    "Where BigID meets our work",
+    "Ways we could work together",
+    "We can help make the business case",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "assume-they-get-in": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 7, next Vaults & provenance 1",
+   "tags": [
+    "threat-modelling",
+    "identity-and-secrets"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1360,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "The question",
+    "Why agents make the answer worse",
+    "How we answer it, layer by layer",
+    "The other half: what is already exposed",
+    "Safer rollouts of Copilot, Claude and other assistants",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "the-jobs-were-already-going": {
    "desk": "news",
    "desk2": "strategy",

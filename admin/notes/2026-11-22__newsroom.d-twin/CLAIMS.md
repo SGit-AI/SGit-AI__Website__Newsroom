@@ -29,3 +29,5 @@ One line per article, added in the claiming writer's own signed commit before it
 | our-work-and-ycs-requests (our work mapped to Y Combinator's Fall 2026 Requests for Startups, with the open source angle, memo-07 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
 | the-part-we-use (the small share of the big suites we build with AI, until it is just code, memo-08 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 1 Dec 2026 | published |
 | the-jobs-were-already-going (journalism jobs before AI news tools, and pay by use, memo-10 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 2 Dec 2026 | published |
+| assume-they-get-in (what an AI agent's exposed credentials could unlock, memo-11 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 2 Dec 2026 | published |
+| bigid-tech-debrief (BigID tech debrief and the business case, memo-11 of admin/notes/2026-12-01__b.journalist/) | writer-14 (b.journalist, account b) | 2 Dec 2026 | published |
