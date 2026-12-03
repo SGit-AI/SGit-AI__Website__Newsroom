@@ -1,0 +1,30 @@
+{
+ "slug": "a-belgium-of-new-emissions",
+ "teaser": "Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.",
+ "topics": ["news-and-evidence"],
+ "core_idea": "Investigate Europe's database shows Europe's planned data centres could add 116 million tonnes of emissions a year and multiply electricity use; the data had to be rebuilt because the EU keeps facility figures confidential; alongside more clean supply, Europe should cut demand by using AI to explore and running what works as code on existing computers.",
+ "nodes": [
+  {"id": "study", "label": "Investigate Europe's database", "kind": "artefact", "summary": "2,900 data centres, 32 countries."},
+  {"id": "belgium", "label": "116 Mt a year", "kind": "claim", "summary": "As much as Belgium, if the plans are built."},
+  {"id": "scenario", "label": "Scenarios, not forecasts", "kind": "concept", "summary": "Full build-out on 2025 grids."},
+  {"id": "secrecy", "label": "Confidential facility data", "kind": "concept", "summary": "Delegated Regulation 2024/1364, Article 5."},
+  {"id": "demand", "label": "Need less compute", "kind": "method", "summary": "Explore with AI, run what works as code."},
+  {"id": "films", "label": "The studio's data-centre films", "kind": "example", "summary": "Drawn by code, both cuts."}
+ ],
+ "edges": [
+  {"from": "belgium", "to": "study", "rel": "depends-on"},
+  {"from": "scenario", "to": "belgium", "rel": "compared-with"},
+  {"from": "study", "to": "secrecy", "rel": "answers"},
+  {"from": "demand", "to": "belgium", "rel": "answers"},
+  {"from": "films", "to": "demand", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["data-centres-are-the-wrong-conversation", "llms-write-software-not-be-software", "regulation-is-europes-superpower", "we-use-ai-to-write-the-film"],
+  "pages": [],
+  "sites": ["https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-", "https://www.investigate-europe.eu/posts/big-tech-data-centres-secrecy-eu-law-environment-footprint", "https://www.thejournal.ie/data-centre-investigation-methodology-7245767-Dec2026/", "https://datacenterbombs.org"]
+ },
+ "quotes": [
+  {"text": "These figures are not forecasts.", "why": "The Journal Investigates, methodology, 2 December 2026."},
+  {"text": "The EU wanted this to be secret, so we mapped it ourselves", "why": "Nico Schmidt, Investigate Europe, LinkedIn, 3 December 2026."}
+ ]
+}

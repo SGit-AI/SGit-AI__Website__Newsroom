@@ -10,7 +10,7 @@ tags: regulation, europe, ecso, nis2, cra, ai-act, compliance, fractal-semantic-
 status: published
 ---
 
-!shot reg-roundtrip.webp | images/ | The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once. | figure
+!shot reg-hero.webp | images/ | One law for a continent, applied in every company's context by people and agents together. | figure
 
 ## In short {#in-short}
 
@@ -29,13 +29,19 @@ The superpower has a cost, and the critics are right to name it. Mario Draghi's 
 
 I think the argument is usually framed the wrong way round. The problem is not that Europe has rules. It is that each rule is published as a flat document, the same for everyone, and every company, from a bank to a five-person software firm, has to work out on its own what applies to it, in its context, and then prove it. A large company pays a team for that. A small one either does not, or stops doing what the rule was meant to protect. That is not a property of regulation; it is a property of how we apply it, and that is the part that can now change.
 
+!shot reg-flat-vs-graph.webp | images/ | The same law applied two ways: flat, the same for everyone, or as a graph in each company's context. | figure
+
 ## Why it never scaled {#never-scaled}
+
+!shot reg-roundtrip.webp | images/ | The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once. | figure
 
 Compliance with a security regulation is a non-functional requirement. It is not what a product does but how well it does it: securely, reliably, accountably. And for decades we have rewarded features over the non-functional requirements, because users see features and only feel the rest ([the debt has come due](/articles/the-debt-has-come-due.html)).
 
 It is also a job that never scaled: the expert who knows what Article 21 of NIS2 means for this particular company spends most of their time gathering context before the meeting and writing it up afterwards, so only large companies can pay for it, and only when they must ([jobs that never scaled](/articles/jobs-that-never-scaled.html)). Cristian put the cost of this precisely in 2025, writing about incident reporting: the risk is a system "where more resources are invested in compliance and legal staff than in engineers triaging incidents" ([Tech Policy Press](https://www.techpolicy.press/bridging-european-cybersecurity-divide-through-political-will/), 7 March 2025).
 
 ## What changed: cells that carry the requirements {#cells}
+
+!shot reg-cell-ai.webp | images/ | A cell that carries one requirement: a policy, borrowed specialists, its parts, and a person who sends. | figure
 
 !shot reg-cell.webp | images/ | A sketch of a cell for the Cyber Resilience Act's vulnerability reporting; the same shape fits any requirement. | figure
 
@@ -75,6 +81,8 @@ Cristian Tracci is Strategy Officer at the European Cyber Security Organisation 
 
 ## Questions for our conversation {#questions}
 
+!shot reg-questions.webp | images/ | Five questions for our conversation, from where the graph should live to keeping the rules without the friction. | figure
+
 - **Where should the graph live?** Should the machine-readable form of a regulation be published by the regulator, by standards bodies, or by the market, and who signs it?
 - **What counts as evidence?** Could an authority accept signed records produced by the work itself, with the agent's behaviour policy beside them, instead of documents written afterwards?
 - **Who owns the one-way doors?** Which steps in reporting and compliance must always be taken by a named person, and which could a cell take under a delegation?
@@ -87,6 +95,7 @@ Cristian Tracci is Strategy Officer at the European Cyber Security Organisation 
 - **We have not built a regulatory cell.** The CRA cell is a sketch, in the shape of the cells we run.
 - **The AI Act graph is a graph of one law,** not yet the overlaps between three.
 - **Agents do not replace legal judgement.** They gather, map, draft and keep the evidence; a person decides and signs.
+- **Five illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **The Draghi figures are as reported** by Legal Dive; I have not re-read the report itself for this piece.
 
 ## Where this comes from {#sources}

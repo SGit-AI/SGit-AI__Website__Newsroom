@@ -10,7 +10,7 @@ tags: governance, incidents, openai, mitre, abp, severity, audit, agents, riskma
 status: published
 ---
 
-!shot cin-criteria.webp | images/ | The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it. | figure
+!shot cin-hero.webp | images/ | Sorting what agents do into findings, events and incidents, then rating each on two dials. | figure
 
 ## In short {#in-short}
 
@@ -32,9 +32,15 @@ Its definition is precise: an AI control incident "occurs when a model or agent 
 - **Meaningful control compromise (2).** The action circumvented a control boundary and changed what the agent could do, broke its isolation, or impaired human oversight.
 - **Adverse consequence (3).** Disclosure, an improper change, disruption, injury or loss, read through confidentiality, integrity and availability, plus human oversight.
 
+!shot cin-test.webp | images/ | The incident test at a glance: uninstructed and beyond scope, plus a control bypassed or harm done. | figure
+
 An incident needs 1a and 1b, and then 2 or 3. Everything else gets a name too, which I like: a finding, an event, a suspected incident, a blocked attempt, or a near miss, which needs evidence that a final-stage safeguard stopped something that would otherwise have happened.
 
+!shot cin-criteria.webp | images/ | The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it. | figure
+
 ## Two ratings on one scale {#severity}
+
+!shot cin-dials.webp | images/ | Actual and potential impact, on the same five levels, rated separately and never added. | figure
 
 !shot cin-severity.webp | images/ | The five levels, and the draft's worked example beside the same reasoning done in advance. | figure
 
@@ -43,6 +49,8 @@ Severity is rated twice on the same five levels: Low, Moderate, High, Severe and
 There is a lot here that matches how we work. The evidence questions in its appendix ask whether the agent "had write access to the logs, traces, or state used as evidence", which is our point that [an agent's logs are a self-report](/articles/your-agents-logs-are-a-self-report.html). They ask for "the full delegation chain back to the originating principal", which is what our signed delegations record ([lawyers in the loop](/articles/lawyers-in-the-loop.html)). And they treat concealment, persistence after a block and recurrence as indicators to record, not as verdicts.
 
 ## Four of our own cases {#cases}
+
+!shot cin-four.webp | images/ | Four of our own public cases at a glance: a push to main, a record rewritten, a leak hook, a stop. | figure
 
 !shot cin-cases.webp | images/ | Four of our published cases, classified with the draft. Our reading, not its authors'. | figure
 
@@ -58,6 +66,8 @@ The draft asks readers "to test the draft against cases they know". We publish o
 
 ## The scope should be written before, not reconstructed after {#before}
 
+!shot cin-before-after.webp | images/ | Rebuilding the scope from fragments after an incident, or writing it down before the agent runs. | figure
+
 !shot cin-evidence.webp | images/ | The draft's evidence questions, and where our agents' answers already live, with the gaps marked. | figure
 
 Every criterion in the draft refers to something that existed before the event: the task's limits, the owner's permission, the required controls, the safeguards in force. In most organisations these are not written anywhere an assessor can read. They are spread across a prompt, a role in a cloud console, a ticket and someone's memory, and the assessor has to reconstruct them afterwards, often from the agent's own context.
@@ -69,6 +79,9 @@ It also turns the draft's hardest step into something you can do in advance. Pot
 ## What we would suggest for version 0.2 {#suggestions}
 
 The draft invites feedback "including cases where the framework produces an unclear or counterintuitive result". Our cases suggest five things:
+
+!shot cin-v02.webp | images/ | Five suggestions for version 0.2 of the draft, from our four cases. | figure
+
 
 1. **Say who enforces a control boundary.** Our first case is an incident or not depending on whether a rule kept only by the agent counts. A barrier type, an expectation, a setting the agent can change, or a boundary above it, would make the call repeatable.
 2. **Ask for the scope as an artefact.** A published policy of what the agent may do and what holds each limit, written before the event, rather than a scope rebuilt from prompts and consoles afterwards.
@@ -88,6 +101,7 @@ This is the second question of my Black Hat Europe session on Tuesday with Crist
 - **The cases are small,** and that is part of the point: they are the ones a team meets every week.
 - **"Mid-November" is approximate** for the shallow-copy case; its article does not give the date.
 - **The forecast is our idea,** not the draft's; it uses the draft's reasoning ahead of time.
+- **Six illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **No link is claimed** between the draft and our work; we read it on 3 December.
 
 ## Where this comes from {#sources}

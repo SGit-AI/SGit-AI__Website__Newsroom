@@ -10,7 +10,7 @@ tags: data-centres, energy, ai, wardley-maps, open-source, sovereignty, local-mo
 status: published
 ---
 
-!shot dcw-two-paths.webp | images/ | Two ways to use AI: keep running the exploration, or turn what works into code that runs locally. | diagram
+!shot dcw-hero.webp | images/ | Run the exploration for ever in a data centre, or turn it into code that runs on a tablet. | figure
 
 ## In short {#in-short}
 
@@ -25,11 +25,15 @@ status: published
 
 ## The wrong conversation {#wrong}
 
+!shot dcw-two-paths.webp | images/ | Two ways to use AI: keep running the exploration, or turn what works into code that runs locally. | diagram
+
 When we talk about data centres and AI, I think it is a very good signal of two things: that we are still having the wrong conversation, and that we are focused on the wrong thing. In my words: "it means that you still think that the solution for AI is power, and the solution for AI is massive data capabilities. But that's wrong."
 
 It is wrong because of how AI is actually most useful. "We use AI in the experimentation phase, which is always a bit rough, always inefficient, but that's okay, because you don't do that at scale ... The problem is when you take that and you run that all the time."
 
 ## Explorers, villagers, town planners {#wardley}
+
+!shot dcw-wardley.webp | images/ | Explorers find what works, villagers make it a product, town planners make it plain, efficient code. | figure
 
 Simon Wardley's map of evolution has three attitudes along it: explorers, who find new things and fail a lot; villagers, who turn what works into a product; and town planners, who industrialise it ([code is a liability, until it is not](/articles/liability-or-asset-on-the-map.html)). That is the path an AI capability should travel too.
 
@@ -43,7 +47,17 @@ Counted from the studio's repository on 30 November 2026, its eight productions 
 
 The AI was not free. The agents' writing used energy we have not measured yet, and I say so whenever I use these numbers. But that cost is paid once, in the making, and the code it leaves behind keeps working.
 
+The studio's two films on this subject, drawn by code, each in landscape and portrait:
+
+!films data-centres-film1 | The answer isn't a bigger data centre, the first film.
+
+!films data-centres-film2 | One campus could use Scotland's household electricity, the second film.
+
+Today's follow-up, on Investigate Europe's map of 2,900 data centres: [a Belgium of new emissions](/articles/a-belgium-of-new-emissions.html).
+
 ## The numbers on data centres {#numbers}
+
+!shot dcw-numbers.webp | images/ | The IEA's numbers on data-centre electricity, who uses it, and the pushback in Scotland and Dublin. | figure
 
 The demand is real. The International Energy Agency's report Energy and AI (April 2025) puts data centres' electricity use at about 415 TWh in 2024, about 1.5% of the world's electricity, and about 945 TWh by 2030 in its base case, just under 3%. It puts the United States at 45% of data-centre electricity use in 2024, China at 25% and Europe at 15%.
 
@@ -69,6 +83,8 @@ Every time a team rebuilds something another team has already built, it pays aga
 
 ## What local models and open source change {#change}
 
+!shot dcw-shifts.webp | images/ | Four shifts: from more power to no model at all, from rented to our own, from many builds to one. | figure
+
 They do not solve everything. They change the question:
 
 - **From "how much power do we need?" to "does this need a model at all?"** Most repeated work does not, once it is code.
@@ -78,6 +94,7 @@ They do not solve everything. They change the question:
 
 ## What this does not claim {#limits}
 
+- **Four illustrations were added on 3 December, made with an AI image model;** every word in them was checked by hand.
 - **The IEA figures are the IEA's.** They are an estimate and a base case, quoted from its report as published; this site's agent could not read the IEA's own page directly and checked the figures against reports of it.
 - **Our studio's figures are ours,** counted from its repository on 30 November 2026; the AI writing behind them is not yet measured.
 - **Local models and open source are not a complete answer.** Large models still need large computers to train.

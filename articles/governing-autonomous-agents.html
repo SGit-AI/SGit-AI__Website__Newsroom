@@ -30,7 +30,7 @@
   <script src="../assets/themes/themes.js"></script>
   <script src="../assets/reader/anim.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.242</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -47,6 +47,7 @@
       <a class="sl" href="../articles/collections/index.html">Collections</a>
       <a class="sl" href="../articles/desk/index.html">From the desk</a>
       <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
       <a class="sl" href="../persona/index.html">Read as a persona</a>
       <a class="sl" href="../for/make.html">Make a reading list</a>
       <a class="sl" href="../subscribe/index.html">Subscribe</a>
@@ -162,13 +163,13 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.242</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open</p>
  <h1>Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-03 &middot; <a href="versions/governing-autonomous-agents.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.240</a> &middot; <span class="chip">governance</span><span class="chip">agents</span><span class="chip">abp</span><span class="chip">black-hat</span><span class="chip">ecso</span><span class="chip">accountability</span><span class="chip">audit</span><span class="chip">controls</span><span class="chip">riskmandate</span><span class="chip">security</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-03 &middot; <a href="versions/governing-autonomous-agents.html" title="Every published version of this article, and what changed">article v1.2.0, 3 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.240</a> &middot; <span class="chip">governance</span><span class="chip">agents</span><span class="chip">abp</span><span class="chip">black-hat</span><span class="chip">ecso</span><span class="chip">accountability</span><span class="chip">audit</span><span class="chip">controls</span><span class="chip">riskmandate</span><span class="chip">security</span><span class="chip">article</span></p>
  <p class="abstract"><em><b>Abstract:</b> On 8 December, at Black Hat Europe in London, I am speaking with Cristian Tracci, Strategy Officer at the European Cyber Security Organisation (ECSO), in the AI Security Summit, on governing autonomous agents. The session asks three questions: who is responsible when an autonomous agent causes harm, how do you audit decisions made at machine speed, and what controls keep agents inside acceptable boundaries while preserving what makes them useful. These are not abstract questions for us. Our small team has run up to about 250 agents, more than 60 at once, across many people's accounts, and everything we build is open source. This is our approach, with the evidence: a person or a company is always the one accountable, with a key per agent and every action signed; evidence is a by-product of the work, not a report written afterwards, because an agent's logs are a self-report; and the controls that matter are boundaries above the agent, tiered by what an action can reach and whether it can be undone, with routine decisions delegated and the one-way doors kept by a person. The thread through all three is an Agent Behaviour Policy, which maps an agent's mandate against its real reach and the barriers that hold the gap. Then what we learned, mostly from things that went wrong, and the questions I want to explore with Cristian.</em></p>
-<figure class="shot" data-shot="gaa-questions.webp" data-dir="images/" data-alt="The session&#x27;s three questions, and how our agent teams answer each one today." data-kind="figure"><figcaption>The session's three questions, and how our agent teams answer each one today.</figcaption></figure>
+<figure class="shot" data-shot="gaa-hero.webp" data-dir="images/" data-alt="A person with the keys at the top, panels and conductors below, agents at work, boundaries beneath." data-kind="figure"><figcaption>A person with the keys at the top, panels and conductors below, agents at work, boundaries beneath.</figcaption></figure>
 <h2 id="in-short">In short</h2>
 <ul>
 <li><b>The session:</b> "Governing Autonomous Agents", Black Hat Europe, AI Security Summit, 8 December, 14:30, with Cristian Tracci of ECSO.</li>
@@ -178,6 +179,7 @@
 <li><b>The thread:</b> an Agent Behaviour Policy, which writes down the mandate, the real reach and what holds every row of the gap.</li>
 <li><b>Most of what we know came from things that went wrong,</b> and we published them.</li>
 </ul>
+<figure class="shot" data-shot="gaa-three.webp" data-dir="images/" data-alt="The three questions of the session, with our short answer to each." data-kind="figure"><figcaption>The three questions of the session, with our short answer to each.</figcaption></figure>
 <h2 id="session">The session</h2>
 <figure class="shot shot--narrow" data-shot="gaa-session.webp" data-dir="images/" data-alt="The session page: Black Hat Europe 2026, AI Security Summit, 8 December, Victoria 4, Level 3." data-kind="screenshot"><figcaption>The session page: Black Hat Europe 2026, AI Security Summit, 8 December, Victoria 4, Level 3.</figcaption></figure>
 <p>Next Tuesday, 8 December, at 14:30, I will be in Victoria 4, on Level 3 of Black Hat Europe in London, for a session in the AI Security Summit called <a href="https://blackhat.com/europe/summit-sessions/schedule/#governing-autonomous-agents-57884">Governing Autonomous Agents</a>. I am sharing it with Cristian Tracci, Strategy Officer at the European Cyber Security Organisation (ECSO), who leads its work on cybersecurity public policy, market development, risk management and supply chain security, and who has worked with European institutions on coordinated vulnerability disclosure, incident management, threat intelligence and NIS2.</p>
@@ -188,6 +190,7 @@
 <li>What controls prevent agents from operating outside acceptable boundaries while preserving their autonomous capabilities?</li>
 </ol>
 <p>I like these questions because they are the ones we have had to answer every day for the last two months. At our busiest our small team has run about 250 agents, more than 60 at once, across many people's accounts, writing code, running sites, publishing a newspaper and this newsroom (<a href="one-person-many-accounts.html">one person, many accounts</a>). Everything is open source and most of it is public, so every claim below links to the evidence. This article is our side of the conversation; Cristian brings the European policy and supply chain side, and I am looking forward to hearing it.</p>
+<figure class="shot" data-shot="gaa-questions.webp" data-dir="images/" data-alt="The session&#x27;s three questions, and how our agent teams answer each one today." data-kind="figure"><figcaption>The session's three questions, and how our agent teams answer each one today.</figcaption></figure>
 <h2 id="mandate">Where we start: mandate and reach</h2>
 <figure class="shot" data-shot="gaa-gap.webp" data-dir="images/" data-alt="What an agent was asked to do, what it can actually do, and the four kinds of barrier in between." data-kind="figure"><figcaption>What an agent was asked to do, what it can actually do, and the four kinds of barrier in between.</figcaption></figure>
 <p>Most conversations about governing agents start with the model: is it aligned, will it follow instructions? We start somewhere else, with two lists. The first is the agent's <b>mandate</b>: what it was asked to do, by whom, until when. The second is its <b>reach</b>: what its keys, tokens and tools can actually do. The mandate is almost always much smaller than the reach, and the difference between the two is where the risk lives.</p>
@@ -260,6 +263,7 @@
 <li><b>This is one small team's evidence,</b> from about two months of work, not a survey of the industry.</li>
 <li><b>Not every control is a boundary yet.</b> Some of our rules are still expectations, and our policies say so.</li>
 <li><b>The decision panel is new.</b> Its delegation on account 6 was not yet in force on 2 December.</li>
+<li><b>Two illustrations were made with an AI image model,</b> from our code-drawn figures; every word in them was checked by hand.</li>
 <li><b>Insurability is our aim,</b> not a product that an insurer offers today.</li>
 </ul>
 <h2 id="sources">Where this comes from</h2>
@@ -301,7 +305,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.242</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="governing-autonomous-agents.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="governing-autonomous-agents.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>
@@ -318,6 +322,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <a href="../articles/collections/index.html">Collections</a>
     <a href="../articles/desk/index.html">From the desk</a>
     <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
     <a href="../subscribe/index.html">Subscribe</a>
     <a href="../articles/feed.xml">The feed</a>
   </div>

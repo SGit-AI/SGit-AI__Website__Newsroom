@@ -101,6 +101,10 @@ in archive/ (archive.py makes it). Anything else in the way stops the run.
      (articles/banners/<slug>.jpg) is drawn under the box's line, linked to the same download, lazy-loaded
      and styled inline so sgit.ai's stylesheet stays byte for byte. Only a box that already links a cover
      gets one; a page with no box is unchanged. When the generator moves here, this goes into linkedin_kit().
+  18. An article's `!films <film key> | <caption>` line becomes both cuts of one of our films, landscape and portrait,
+     side by side as click-to-play players, with a line naming every channel the film is on, from the catalogue
+     admin/content/videos/catalogue.json (admin/build/video_catalogue.py, which also writes videos/index.html); in the
+     markdown twins, a caption and the links.
 """
 import argparse
 import hashlib
@@ -117,6 +121,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import vault_video  # noqa: E402  item 14: !video lines become players
 import youtube_embed  # noqa: E402  item 15: !youtube lines become click-to-play figures
 import film_embed  # noqa: E402  item 16: !film lines become the studio's sandboxed player
+import video_catalogue  # noqa: E402  item 18: !films lines become both cuts of a film, from the catalogue
 
 sys.path.insert(0, str(Path(__file__).parent))
 import ids  # noqa: E402
@@ -627,6 +632,7 @@ def transform(text, src_file, dest_file, kind):
             text = vault_video.html_text(text, dest_file)        # item 14
             text = youtube_embed.html_text(text, dest_file)      # item 15
             text = film_embed.html_text(text, dest_file)         # item 16
+            text = video_catalogue.html_text(text, dest_file)    # item 18
     elif kind == "md":
         text = MD_LINK.sub(lambda m: m.group(1) + rewrite_url(m.group(2), src_file, dest_file) + m.group(3), text)
         m_own = re.fullmatch(r"articles/([^/]+)\.md", dest_file)
@@ -646,6 +652,7 @@ def transform(text, src_file, dest_file, kind):
             text = vault_video.md_text(text)                       # item 14
             text = youtube_embed.md_text(text)                     # item 15
             text = film_embed.md_text(text)                        # item 16
+            text = video_catalogue.md_text(text)                   # item 18
     return text
 
 

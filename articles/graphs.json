@@ -55,6 +55,171 @@
   ],
   "articles": [
     {
+      "slug": "a-belgium-of-new-emissions",
+      "title": "A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place",
+      "date": "2026-12-03",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-belgium-of-new-emissions.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-belgium-of-new-emissions.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-belgium-of-new-emissions.webp",
+      "teaser": "Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.",
+      "topics": [
+        "news-and-evidence"
+      ],
+      "tags": [
+        "data-centres",
+        "energy",
+        "emissions",
+        "ai",
+        "europe",
+        "investigate-europe",
+        "transparency",
+        "regulation",
+        "sustainability",
+        "studio",
+        "videos",
+        "article"
+      ],
+      "links_out": [
+        "regulation-is-europes-superpower",
+        "data-centres-are-the-wrong-conversation",
+        "llms-write-software-not-be-software"
+      ],
+      "links_in": [
+        "data-centres-are-the-wrong-conversation"
+      ],
+      "figures": [
+        {
+          "file": "dce-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dce-hero.webp",
+          "caption": "Europe's data centres, built and planned, and the computers we already have.",
+          "kind": "figure"
+        },
+        {
+          "file": "dce-linkedin-news.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dce-linkedin-news.webp",
+          "caption": "LinkedIn News on the story, 3 December, with Nico Schmidt of Investigate Europe.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "dce-findings.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dce-findings.webp",
+          "caption": "Five of the findings: sites mapped, extra emissions, electricity, water stress and hyperscale share.",
+          "kind": "figure"
+        },
+        {
+          "file": "dce-investigate-europe.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dce-investigate-europe.webp",
+          "caption": "Investigate Europe's own post, with the key findings and the media partners.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "dce-levers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dce-levers.webp",
+          "caption": "Supply and demand: more power for more compute, or less compute for the same work.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-belgium-of-new-emissions",
+        "teaser": "Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.",
+        "topics": [
+          "news-and-evidence"
+        ],
+        "core_idea": "Investigate Europe's database shows Europe's planned data centres could add 116 million tonnes of emissions a year and multiply electricity use; the data had to be rebuilt because the EU keeps facility figures confidential; alongside more clean supply, Europe should cut demand by using AI to explore and running what works as code on existing computers.",
+        "nodes": [
+          {
+            "id": "study",
+            "label": "Investigate Europe's database",
+            "kind": "artefact",
+            "summary": "2,900 data centres, 32 countries."
+          },
+          {
+            "id": "belgium",
+            "label": "116 Mt a year",
+            "kind": "claim",
+            "summary": "As much as Belgium, if the plans are built."
+          },
+          {
+            "id": "scenario",
+            "label": "Scenarios, not forecasts",
+            "kind": "concept",
+            "summary": "Full build-out on 2025 grids."
+          },
+          {
+            "id": "secrecy",
+            "label": "Confidential facility data",
+            "kind": "concept",
+            "summary": "Delegated Regulation 2024/1364, Article 5."
+          },
+          {
+            "id": "demand",
+            "label": "Need less compute",
+            "kind": "method",
+            "summary": "Explore with AI, run what works as code."
+          },
+          {
+            "id": "films",
+            "label": "The studio's data-centre films",
+            "kind": "example",
+            "summary": "Drawn by code, both cuts."
+          }
+        ],
+        "edges": [
+          {
+            "from": "belgium",
+            "to": "study",
+            "rel": "depends-on"
+          },
+          {
+            "from": "scenario",
+            "to": "belgium",
+            "rel": "compared-with"
+          },
+          {
+            "from": "study",
+            "to": "secrecy",
+            "rel": "answers"
+          },
+          {
+            "from": "demand",
+            "to": "belgium",
+            "rel": "answers"
+          },
+          {
+            "from": "films",
+            "to": "demand",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "data-centres-are-the-wrong-conversation",
+            "llms-write-software-not-be-software",
+            "regulation-is-europes-superpower",
+            "we-use-ai-to-write-the-film"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+            "https://www.investigate-europe.eu/posts/big-tech-data-centres-secrecy-eu-law-environment-footprint",
+            "https://www.thejournal.ie/data-centre-investigation-methodology-7245767-Dec2026/",
+            "https://datacenterbombs.org"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "These figures are not forecasts.",
+            "why": "The Journal Investigates, methodology, 2 December 2026."
+          },
+          {
+            "text": "The EU wanted this to be secret, so we mapped it ourselves",
+            "why": "Nico Schmidt, Investigate Europe, LinkedIn, 3 December 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "regulation-is-europes-superpower",
       "title": "Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO",
       "date": "2026-12-03",
@@ -93,12 +258,32 @@
         "knowledge-that-maintains-itself",
         "classifying-our-own-control-incidents"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-belgium-of-new-emissions"
+      ],
       "figures": [
+        {
+          "file": "reg-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-hero.webp",
+          "caption": "One law for a continent, applied in every company's context by people and agents together.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-flat-vs-graph.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-flat-vs-graph.webp",
+          "caption": "The same law applied two ways: flat, the same for everyone, or as a graph in each company's context.",
+          "kind": "figure"
+        },
         {
           "file": "reg-roundtrip.webp",
           "url": "https://newsroom.sgit.ai/articles/images/reg-roundtrip.webp",
           "caption": "The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-cell-ai.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-cell-ai.webp",
+          "caption": "A cell that carries one requirement: a policy, borrowed specialists, its parts, and a person who sends.",
           "kind": "figure"
         },
         {
@@ -117,6 +302,12 @@
           "file": "reg-cristian.webp",
           "url": "https://newsroom.sgit.ai/articles/images/reg-cristian.webp",
           "caption": "Themes from Cristian Tracci's public work, and what cells and graphs could add. My proposal, for us to discuss.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-questions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-questions.webp",
+          "caption": "Five questions for our conversation, from where the graph should live to keeping the rules without the friction.",
           "kind": "figure"
         }
       ],
@@ -267,9 +458,27 @@
       ],
       "figures": [
         {
+          "file": "cin-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-hero.webp",
+          "caption": "Sorting what agents do into findings, events and incidents, then rating each on two dials.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-test.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-test.webp",
+          "caption": "The incident test at a glance: uninstructed and beyond scope, plus a control bypassed or harm done.",
+          "kind": "figure"
+        },
+        {
           "file": "cin-criteria.webp",
           "url": "https://newsroom.sgit.ai/articles/images/cin-criteria.webp",
           "caption": "The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-dials.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-dials.webp",
+          "caption": "Actual and potential impact, on the same five levels, rated separately and never added.",
           "kind": "figure"
         },
         {
@@ -279,15 +488,33 @@
           "kind": "figure"
         },
         {
+          "file": "cin-four.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-four.webp",
+          "caption": "Four of our own public cases at a glance: a push to main, a record rewritten, a leak hook, a stop.",
+          "kind": "figure"
+        },
+        {
           "file": "cin-cases.webp",
           "url": "https://newsroom.sgit.ai/articles/images/cin-cases.webp",
           "caption": "Four of our published cases, classified with the draft. Our reading, not its authors'.",
           "kind": "figure"
         },
         {
+          "file": "cin-before-after.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-before-after.webp",
+          "caption": "Rebuilding the scope from fragments after an incident, or writing it down before the agent runs.",
+          "kind": "figure"
+        },
+        {
           "file": "cin-evidence.webp",
           "url": "https://newsroom.sgit.ai/articles/images/cin-evidence.webp",
           "caption": "The draft's evidence questions, and where our agents' answers already live, with the gaps marked.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-v02.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-v02.webp",
+          "caption": "Five suggestions for version 0.2 of the draft, from our four cases.",
           "kind": "figure"
         }
       ],
@@ -454,9 +681,15 @@
       ],
       "figures": [
         {
-          "file": "gaa-questions.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/gaa-questions.webp",
-          "caption": "The session's three questions, and how our agent teams answer each one today.",
+          "file": "gaa-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-hero.webp",
+          "caption": "A person with the keys at the top, panels and conductors below, agents at work, boundaries beneath.",
+          "kind": "figure"
+        },
+        {
+          "file": "gaa-three.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-three.webp",
+          "caption": "The three questions of the session, with our short answer to each.",
           "kind": "figure"
         },
         {
@@ -464,6 +697,12 @@
           "url": "https://newsroom.sgit.ai/articles/images/gaa-session.webp",
           "caption": "The session page: Black Hat Europe 2026, AI Security Summit, 8 December, Victoria 4, Level 3.",
           "kind": "screenshot"
+        },
+        {
+          "file": "gaa-questions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-questions.webp",
+          "caption": "The session's three questions, and how our agent teams answer each one today.",
+          "kind": "figure"
         },
         {
           "file": "gaa-gap.webp",
@@ -3400,19 +3639,45 @@
       "links_out": [
         "liability-or-asset-on-the-map",
         "llms-write-software-not-be-software",
+        "a-belgium-of-new-emissions",
         "one-campus-scotlands-homes",
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "a-belgium-of-new-emissions",
         "humans-in-control-of-ai",
         "one-campus-scotlands-homes"
       ],
       "figures": [
         {
+          "file": "dcw-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcw-hero.webp",
+          "caption": "Run the exploration for ever in a data centre, or turn it into code that runs on a tablet.",
+          "kind": "figure"
+        },
+        {
           "file": "dcw-two-paths.webp",
           "url": "https://newsroom.sgit.ai/articles/images/dcw-two-paths.webp",
           "caption": "Two ways to use AI: keep running the exploration, or turn what works into code that runs locally.",
           "kind": "diagram"
+        },
+        {
+          "file": "dcw-wardley.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcw-wardley.webp",
+          "caption": "Explorers find what works, villagers make it a product, town planners make it plain, efficient code.",
+          "kind": "figure"
+        },
+        {
+          "file": "dcw-numbers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcw-numbers.webp",
+          "caption": "The IEA's numbers on data-centre electricity, who uses it, and the pushback in Scotland and Dublin.",
+          "kind": "figure"
+        },
+        {
+          "file": "dcw-shifts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dcw-shifts.webp",
+          "caption": "Four shifts: from more power to no model at all, from rented to our own, from many builds to one.",
+          "kind": "figure"
         }
       ],
       "graph": {
@@ -3989,6 +4254,7 @@
         "we-use-ai-to-write-the-film"
       ],
       "links_in": [
+        "a-belgium-of-new-emissions",
         "humans-in-control-of-ai",
         "one-campus-scotlands-homes",
         "data-centres-are-the-wrong-conversation",

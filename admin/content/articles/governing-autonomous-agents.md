@@ -10,7 +10,7 @@ tags: governance, agents, abp, black-hat, ecso, accountability, audit, controls,
 status: published
 ---
 
-!shot gaa-questions.webp | images/ | The session's three questions, and how our agent teams answer each one today. | figure
+!shot gaa-hero.webp | images/ | A person with the keys at the top, panels and conductors below, agents at work, boundaries beneath. | figure
 
 ## In short {#in-short}
 
@@ -20,6 +20,8 @@ status: published
 - **What keeps agents inside their boundaries?** Boundaries above the agent, tiered by capability; deny by default; one brake; panels for the routine, people for the one-way doors.
 - **The thread:** an Agent Behaviour Policy, which writes down the mandate, the real reach and what holds every row of the gap.
 - **Most of what we know came from things that went wrong,** and we published them.
+
+!shot gaa-three.webp | images/ | The three questions of the session, with our short answer to each. | figure
 
 ## The session {#session}
 
@@ -34,6 +36,8 @@ The abstract sets the scene well: agents "now operate with minimal human oversig
 3. What controls prevent agents from operating outside acceptable boundaries while preserving their autonomous capabilities?
 
 I like these questions because they are the ones we have had to answer every day for the last two months. At our busiest our small team has run about 250 agents, more than 60 at once, across many people's accounts, writing code, running sites, publishing a newspaper and this newsroom ([one person, many accounts](/articles/one-person-many-accounts.html)). Everything is open source and most of it is public, so every claim below links to the evidence. This article is our side of the conversation; Cristian brings the European policy and supply chain side, and I am looking forward to hearing it.
+
+!shot gaa-questions.webp | images/ | The session's three questions, and how our agent teams answer each one today. | figure
 
 ## Where we start: mandate and reach {#mandate}
 
@@ -122,6 +126,7 @@ Cristian works where these questions meet European policy and markets, and I am 
 - **This is one small team's evidence,** from about two months of work, not a survey of the industry.
 - **Not every control is a boundary yet.** Some of our rules are still expectations, and our policies say so.
 - **The decision panel is new.** Its delegation on account 6 was not yet in force on 2 December.
+- **Two illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **Insurability is our aim,** not a product that an insurer offers today.
 
 ## Where this comes from {#sources}

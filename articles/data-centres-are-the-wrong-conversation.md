@@ -10,11 +10,11 @@
 
 # Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have, and share it as open source
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-11-30 · [article v1.1.0, 2 versions](versions/data-centres-are-the-wrong-conversation.md) · [newsroom v0.14.223](https://newsroom.sgit.ai/admin/versions.html) · data-centresenergyaiwardley-mapsopen-sourcesovereigntylocal-modelseuropesustainabilitystudioarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-11-30 · [article v1.2.0, 3 versions](versions/data-centres-are-the-wrong-conversation.md) · [newsroom v0.14.223](https://newsroom.sgit.ai/admin/versions.html) · data-centresenergyaiwardley-mapsopen-sourcesovereigntylocal-modelseuropesustainabilitystudioarticle
 
 ***Abstract:** When we talk about data centres and AI, it is a very good signal that we are still having the wrong conversation. It means we still think the solution for AI is power and massive data capability. I think that is wrong, and our own work shows why. We use AI in the experimentation phase, which is always a bit rough and inefficient, and that is fine, because you do not do that at scale. The problem is when you take that exploration and run it all the time. That is the Wardley map lesson: explorers find what works, villagers make it reliable, town planners industrialise it, and what you industrialise should be plain, efficient code. Our studio's films are an example: AI wrote the code, and the films run on a tablet. The numbers on data centres are real. The International Energy Agency puts their electricity use at about 415 TWh in 2024, about 1.5% of the world's, rising to about 945 TWh by 2030 in its base case. And the public is pushing back: Scotland's Parliament voted in September to pause planning decisions on hyperscale data centres, and Ireland has spent years rationing grid connections in Dublin. In Europe I keep hearing that we need to compete with the US on data centres. When you are not at the front of a race, you do not win by playing the same game; you change the rules. For Europe that means local models, sovereignty, sustainability and the compute we already have, and open source, the most effective way to stop everyone reinventing the same wheel. These change the question; they do not solve everything.*
 
-Two ways to use AI: keep running the exploration, or turn what works into code that runs locally.
+Run the exploration for ever in a data centre, or turn it into code that runs on a tablet.
 
 ## In short
 
@@ -29,11 +29,15 @@ Two ways to use AI: keep running the exploration, or turn what works into code t
 
 ## The wrong conversation
 
+Two ways to use AI: keep running the exploration, or turn what works into code that runs locally.
+
 When we talk about data centres and AI, I think it is a very good signal of two things: that we are still having the wrong conversation, and that we are focused on the wrong thing. In my words: "it means that you still think that the solution for AI is power, and the solution for AI is massive data capabilities. But that's wrong."
 
 It is wrong because of how AI is actually most useful. "We use AI in the experimentation phase, which is always a bit rough, always inefficient, but that's okay, because you don't do that at scale ... The problem is when you take that and you run that all the time."
 
 ## Explorers, villagers, town planners
+
+Explorers find what works, villagers make it a product, town planners make it plain, efficient code.
 
 Simon Wardley's map of evolution has three attitudes along it: explorers, who find new things and fail a lot; villagers, who turn what works into a product; and town planners, who industrialise it ([code is a liability, until it is not](liability-or-asset-on-the-map.md)). That is the path an AI capability should travel too.
 
@@ -47,7 +51,17 @@ Counted from the studio's repository on 30 November 2026, its eight productions 
 
 The AI was not free. The agents' writing used energy we have not measured yet, and I say so whenever I use these numbers. But that cost is paid once, in the making, and the code it leaves behind keeps working.
 
+The studio's two films on this subject, drawn by code, each in landscape and portrait:
+
+*Film: The answer isn't a bigger data centre, the first film.* [YouTube (Dinis), landscape](https://www.youtube.com/watch?v=1BgVQ_AOXo8) · [LinkedIn, landscape](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533516222022238208) · [YouTube (Dinis), portrait](https://www.youtube.com/shorts/dMDSrQH8h18) · [Instagram, portrait](https://www.instagram.com/reel/DgYbbLHB0gR/)
+
+*Film: One campus could use Scotland's household electricity, the second film.* [LinkedIn, landscape](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533561528394883072) · [YouTube (Dinis), portrait](https://www.youtube.com/shorts/3sT6KOzMVlQ) · [Instagram, portrait](https://www.instagram.com/reel/DgYbmB0JVAn/)
+
+Today's follow-up, on Investigate Europe's map of 2,900 data centres: [a Belgium of new emissions](a-belgium-of-new-emissions.md).
+
 ## The numbers on data centres
+
+The IEA's numbers on data-centre electricity, who uses it, and the pushback in Scotland and Dublin.
 
 The demand is real. The International Energy Agency's report Energy and AI (April 2025) puts data centres' electricity use at about 415 TWh in 2024, about 1.5% of the world's electricity, and about 945 TWh by 2030 in its base case, just under 3%. It puts the United States at 45% of data-centre electricity use in 2024, China at 25% and Europe at 15%.
 
@@ -73,6 +87,8 @@ Every time a team rebuilds something another team has already built, it pays aga
 
 ## What local models and open source change
 
+Four shifts: from more power to no model at all, from rented to our own, from many builds to one.
+
 They do not solve everything. They change the question:
 
 - **From "how much power do we need?" to "does this need a model at all?"** Most repeated work does not, once it is code.
@@ -82,6 +98,7 @@ They do not solve everything. They change the question:
 
 ## What this does not claim
 
+- **Four illustrations were added on 3 December, made with an AI image model;** every word in them was checked by hand.
 - **The IEA figures are the IEA's.** They are an estimate and a base case, quoted from its report as published; this site's agent could not read the IEA's own page directly and checked the figures against reports of it.
 - **Our studio's figures are ours,** counted from its repository on 30 November 2026; the AI writing behind them is not yet measured.
 - **Local models and open source are not a complete answer.** Large models still need large computers to train.
@@ -104,11 +121,13 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#data-ce
 
 - [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](liability-or-asset-on-the-map.md) Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.
 - [We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate, and why every change widens the gap](llms-write-software-not-be-software.md) We use LLMs to write software, not to be software: our 112-second film takes about 5,000 times less energy to draw than to generate, and every change widens the gap.
+- [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](a-belgium-of-new-emissions.md) Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](one-campus-scotlands-homes.md) A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.
 - [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](sovereignty-you-can-move.md) Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.
 
 ### Continued by
 
+- [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](a-belgium-of-new-emissions.md) Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](humans-in-control-of-ai.md) A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 - [One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us, and what we think about the jobs](one-campus-scotlands-homes.md) A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.
 

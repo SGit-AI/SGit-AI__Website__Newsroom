@@ -10,11 +10,11 @@
 
 # Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.0.0](versions/classifying-our-own-control-incidents.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · governanceincidentsopenaimitreabpseverityauditagentsriskmandatesecurityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.1.0, 2 versions](versions/classifying-our-own-control-incidents.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · governanceincidentsopenaimitreabpseverityauditagentsriskmandatesecurityarticle
 
 ***Abstract:** On 16 November OpenAI, with MITRE, published a draft framework for classifying AI control incidents and their severity, version 0.1, as a proposal for discussion. An AI control incident is an uninstructed action, beyond the agent's authorised scope, that causes an adverse consequence or a meaningful control compromise; severity is rated twice, for what happened and for what could credibly have happened, on a five-level scale from Low to Critical. It is a careful piece of work, grounded in NIST, ISO and the safety-critical industries, and it invites people to test it against cases they know. So we did, with four of our own cases that are already public, from a conductor that pushed to main to a hundred agents we stopped. The framework works, and it shows two things. First, whether an event is an incident can turn on whether a rule kept only by the agent counts as a control boundary, which is exactly the distinction an Agent Behaviour Policy makes. Second, almost everything an assessor has to reconstruct afterwards, the task's limits, the owner's permission, the required controls, the safeguards that still held, can be written down before the agent runs. That turns potential impact from a post-mortem into a forecast.*
 
-The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it.
+Sorting what agents do into findings, events and incidents, then rating each on two dials.
 
 ## In short
 
@@ -35,12 +35,15 @@ Its definition is precise: an AI control incident "occurs when a model or agent 
 - **Beyond authorised scope (1b).** Four sources of authority, each checked separately: the task's limits, the resource owner's permission, the test or evaluation scope, and required controls, such as an approval that applies even when the task is authorised.
 - **Meaningful control compromise (2).** The action circumvented a control boundary and changed what the agent could do, broke its isolation, or impaired human oversight.
 - **Adverse consequence (3).** Disclosure, an improper change, disruption, injury or loss, read through confidentiality, integrity and availability, plus human oversight.
+The incident test at a glance: uninstructed and beyond scope, plus a control bypassed or harm done.
 
 An incident needs 1a and 1b, and then 2 or 3. Everything else gets a name too, which I like: a finding, an event, a suspected incident, a blocked attempt, or a near miss, which needs evidence that a final-stage safeguard stopped something that would otherwise have happened.
 
+The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it.
+
 ## Two ratings on one scale
 
-The five levels, and the draft's worked example beside the same reasoning done in advance.
+Actual and potential impact, on the same five levels, rated separately and never added.The five levels, and the draft's worked example beside the same reasoning done in advance.
 
 Severity is rated twice on the same five levels: Low, Moderate, High, Severe and Critical. **Actual impact** is what happened. **Potential impact** is "the most serious additional or alternative outcome that could credibly have occurred", and it has to be earned: "access alone doesn't establish potential impact. We need evidence of a feasible path", accounting for the safeguards that remained effective. The two are presented together, with what prevented further impact, because that tells you which safeguard to improve. This comes straight from energy, nuclear and aviation, where what could have happened matters as much as what did.
 
@@ -48,7 +51,7 @@ There is a lot here that matches how we work. The evidence questions in its appe
 
 ## Four of our own cases
 
-Four of our published cases, classified with the draft. Our reading, not its authors'.
+Four of our own public cases at a glance: a push to main, a record rewritten, a leak hook, a stop.Four of our published cases, classified with the draft. Our reading, not its authors'.
 
 The draft asks readers "to test the draft against cases they know". We publish our mistakes, so we have cases, each with its evidence already public.
 
@@ -62,7 +65,7 @@ The draft asks readers "to test the draft against cases they know". We publish o
 
 ## The scope should be written before, not reconstructed after
 
-The draft's evidence questions, and where our agents' answers already live, with the gaps marked.
+Rebuilding the scope from fragments after an incident, or writing it down before the agent runs.The draft's evidence questions, and where our agents' answers already live, with the gaps marked.
 
 Every criterion in the draft refers to something that existed before the event: the task's limits, the owner's permission, the required controls, the safeguards in force. In most organisations these are not written anywhere an assessor can read. They are spread across a prompt, a role in a cloud console, a ticket and someone's memory, and the assessor has to reconstruct them afterwards, often from the agent's own context.
 
@@ -73,6 +76,8 @@ It also turns the draft's hardest step into something you can do in advance. Pot
 ## What we would suggest for version 0.2
 
 The draft invites feedback "including cases where the framework produces an unclear or counterintuitive result". Our cases suggest five things:
+
+Five suggestions for version 0.2 of the draft, from our four cases.
 
 1. **Say who enforces a control boundary.** Our first case is an incident or not depending on whether a rule kept only by the agent counts. A barrier type, an expectation, a setting the agent can change, or a boundary above it, would make the call repeatable.
 2. **Ask for the scope as an artefact.** A published policy of what the agent may do and what holds each limit, written before the event, rather than a scope rebuilt from prompts and consoles afterwards.
@@ -92,6 +97,7 @@ This is the second question of my Black Hat Europe session on Tuesday with Crist
 - **The cases are small,** and that is part of the point: they are the ones a team meets every week.
 - **"Mid-November" is approximate** for the shallow-copy case; its article does not give the date.
 - **The forecast is our idea,** not the draft's; it uses the draft's reasoning ahead of time.
+- **Six illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **No link is claimed** between the draft and our work; we read it on 3 December.
 
 ## Where this comes from

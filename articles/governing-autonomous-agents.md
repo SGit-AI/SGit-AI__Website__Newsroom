@@ -10,11 +10,11 @@
 
 # Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.1.0, 2 versions](versions/governing-autonomous-agents.md) · [newsroom v0.14.240](https://newsroom.sgit.ai/admin/versions.html) · governanceagentsabpblack-hatecsoaccountabilityauditcontrolsriskmandatesecurityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.2.0, 3 versions](versions/governing-autonomous-agents.md) · [newsroom v0.14.240](https://newsroom.sgit.ai/admin/versions.html) · governanceagentsabpblack-hatecsoaccountabilityauditcontrolsriskmandatesecurityarticle
 
 ***Abstract:** On 8 December, at Black Hat Europe in London, I am speaking with Cristian Tracci, Strategy Officer at the European Cyber Security Organisation (ECSO), in the AI Security Summit, on governing autonomous agents. The session asks three questions: who is responsible when an autonomous agent causes harm, how do you audit decisions made at machine speed, and what controls keep agents inside acceptable boundaries while preserving what makes them useful. These are not abstract questions for us. Our small team has run up to about 250 agents, more than 60 at once, across many people's accounts, and everything we build is open source. This is our approach, with the evidence: a person or a company is always the one accountable, with a key per agent and every action signed; evidence is a by-product of the work, not a report written afterwards, because an agent's logs are a self-report; and the controls that matter are boundaries above the agent, tiered by what an action can reach and whether it can be undone, with routine decisions delegated and the one-way doors kept by a person. The thread through all three is an Agent Behaviour Policy, which maps an agent's mandate against its real reach and the barriers that hold the gap. Then what we learned, mostly from things that went wrong, and the questions I want to explore with Cristian.*
 
-The session's three questions, and how our agent teams answer each one today.
+A person with the keys at the top, panels and conductors below, agents at work, boundaries beneath.
 
 ## In short
 
@@ -24,6 +24,7 @@ The session's three questions, and how our agent teams answer each one today.
 - **What keeps agents inside their boundaries?** Boundaries above the agent, tiered by capability; deny by default; one brake; panels for the routine, people for the one-way doors.
 - **The thread:** an Agent Behaviour Policy, which writes down the mandate, the real reach and what holds every row of the gap.
 - **Most of what we know came from things that went wrong,** and we published them.
+The three questions of the session, with our short answer to each.
 
 ## The session
 
@@ -38,6 +39,8 @@ The abstract sets the scene well: agents "now operate with minimal human oversig
 3. What controls prevent agents from operating outside acceptable boundaries while preserving their autonomous capabilities?
 
 I like these questions because they are the ones we have had to answer every day for the last two months. At our busiest our small team has run about 250 agents, more than 60 at once, across many people's accounts, writing code, running sites, publishing a newspaper and this newsroom ([one person, many accounts](one-person-many-accounts.md)). Everything is open source and most of it is public, so every claim below links to the evidence. This article is our side of the conversation; Cristian brings the European policy and supply chain side, and I am looking forward to hearing it.
+
+The session's three questions, and how our agent teams answer each one today.
 
 ## Where we start: mandate and reach
 
@@ -126,6 +129,7 @@ Cristian works where these questions meet European policy and markets, and I am 
 - **This is one small team's evidence,** from about two months of work, not a survey of the industry.
 - **Not every control is a boundary yet.** Some of our rules are still expectations, and our policies say so.
 - **The decision panel is new.** Its delegation on account 6 was not yet in force on 2 December.
+- **Two illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **Insurability is our aim,** not a product that an insurer offers today.
 
 ## Where this comes from

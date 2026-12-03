@@ -1,0 +1,3 @@
+# a-belgium-of-new-emissions
+
+Dinis Cruz's ask, 3 December 2026: an article in response to LinkedIn News 'AI boom risks surge in data-centre emissions' and the Investigate Europe investigation (posts by Investigate Europe, Nico Schmidt, Pieter Van Houte and Mei-Ling McNamara), embedding the studio's data-centre films in both cuts. Research by a sub-agent from the primary pages; the Guardian page could not be fetched and is linked only. Three illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter, as no Higgsfield connector was available), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

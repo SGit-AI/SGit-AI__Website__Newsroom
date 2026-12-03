@@ -10,11 +10,11 @@
 
 # Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.0.0](versions/regulation-is-europes-superpower.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · regulationeuropeecsonis2craai-actcompliancefractal-semantic-graphsagile-cellsnfrgovernancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.1.0, 2 versions](versions/regulation-is-europes-superpower.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · regulationeuropeecsonis2craai-actcompliancefractal-semantic-graphsagile-cellsnfrgovernancearticle
 
 ***Abstract:** Europe's rules travel. The Brussels effect means that when the EU writes a rule, much of the world ends up following it, and I think regulation is Europe's superpower. Its weakness has never been the rules themselves but the cost of applying them: NIS2, the Cyber Resilience Act and the AI Act are published once, as flat documents, the same for everyone, and every company has to work out alone what applies to it, in its context, and then prove it. That work is a non-functional requirement, and non-functional requirements never scaled. Now they can. Agile Cells, small teams of agents that each carry one job under a behaviour policy with a person who owns it, can carry a requirement such as the Cyber Resilience Act's reporting clocks, and leave the evidence behind as they work. Fractal semantic graphs can hold the law at every altitude, from an article of a directive down to a line of configuration, with the overlaps as edges. I spoke with Cristian Tracci of the European Cyber Security Organisation today, ahead of our Black Hat Europe session, and much of his public work is about exactly this gap: overlapping obligations, incident reporting that is harder politically than technically, "report once, share many". This is my side of a conversation I hope we continue in public.*
 
-The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once.
+One law for a continent, applied in every company's context by people and agents together.
 
 ## In short
 
@@ -33,7 +33,11 @@ The superpower has a cost, and the critics are right to name it. Mario Draghi's 
 
 I think the argument is usually framed the wrong way round. The problem is not that Europe has rules. It is that each rule is published as a flat document, the same for everyone, and every company, from a bank to a five-person software firm, has to work out on its own what applies to it, in its context, and then prove it. A large company pays a team for that. A small one either does not, or stops doing what the rule was meant to protect. That is not a property of regulation; it is a property of how we apply it, and that is the part that can now change.
 
+The same law applied two ways: flat, the same for everyone, or as a graph in each company's context.
+
 ## Why it never scaled
+
+The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once.
 
 Compliance with a security regulation is a non-functional requirement. It is not what a product does but how well it does it: securely, reliably, accountably. And for decades we have rewarded features over the non-functional requirements, because users see features and only feel the rest ([the debt has come due](the-debt-has-come-due.md)).
 
@@ -41,7 +45,7 @@ It is also a job that never scaled: the expert who knows what Article 21 of NIS2
 
 ## What changed: cells that carry the requirements
 
-A sketch of a cell for the Cyber Resilience Act's vulnerability reporting; the same shape fits any requirement.
+A cell that carries one requirement: a policy, borrowed specialists, its parts, and a person who sends.A sketch of a cell for the Cyber Resilience Act's vulnerability reporting; the same shape fits any requirement.
 
 The first change is that a requirement can now be carried by agents. In our teams the unit of work is the cell: one focused job, with an objective, a deliverable and a behaviour policy, as many parts as the job needs, and a person who owns it ([the cell is the unit](the-cell-is-the-unit.md)). Agile Cells form for one job, borrow the standing agents they need and are archived when the job is done ([a CRM to run Agile Cells](a-crm-to-run-agile-cells.md)). Specialist agents for security, design, code and behaviour policies keep their skill and act as consultants to every team ([specialist agents for every team](specialist-agents-for-every-team.md)).
 
@@ -79,6 +83,8 @@ Cristian Tracci is Strategy Officer at the European Cyber Security Organisation 
 
 ## Questions for our conversation
 
+Five questions for our conversation, from where the graph should live to keeping the rules without the friction.
+
 - **Where should the graph live?** Should the machine-readable form of a regulation be published by the regulator, by standards bodies, or by the market, and who signs it?
 - **What counts as evidence?** Could an authority accept signed records produced by the work itself, with the agent's behaviour policy beside them, instead of documents written afterwards?
 - **Who owns the one-way doors?** Which steps in reporting and compliance must always be taken by a named person, and which could a cell take under a delegation?
@@ -91,6 +97,7 @@ Cristian Tracci is Strategy Officer at the European Cyber Security Organisation 
 - **We have not built a regulatory cell.** The CRA cell is a sketch, in the shape of the cells we run.
 - **The AI Act graph is a graph of one law,** not yet the overlaps between three.
 - **Agents do not replace legal judgement.** They gather, map, draft and keep the evidence; a person decides and signs.
+- **Five illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **The Draghi figures are as reported** by Legal Dive; I have not re-read the report itself for this piece.
 
 ## Where this comes from
@@ -114,6 +121,10 @@ Agents & policy[This article as a graph →](graphs.md#regulation-is-europes-sup
 - [Fractal Semantic Graphs: everything connects to everything, and nobody has to share a schema](introducing-fractal-semantic-graphs.md) A fractal semantic graph has no privileged level and no single schema: each world keeps its own vocabulary and connects to others through named edges.
 - [Knowledge that maintains itself: semantic graphs for an organisation's policies and internal knowledge, briefing people and agents from the graph, and vaults to carry the brief](knowledge-that-maintains-itself.md) Fractal semantic graphs for policies and internal knowledge: brief people and agents from the graph, maintain it in a loop, carry the brief in a vault.
 - [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](classifying-our-own-control-incidents.md) OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.
+
+### Continued by
+
+- [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](a-belgium-of-new-emissions.md) Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
