@@ -73,6 +73,38 @@
   ],
   "articles": [
     {
+      "slug": "governing-autonomous-agents",
+      "title": "Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open",
+      "date": "2026-12-03",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/governing-autonomous-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/governing-autonomous-agents.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/governing-autonomous-agents.json",
+      "teaser": "Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.",
+      "summary": "On 8 December, at Black Hat Europe in London, I am speaking with Cristian Tracci, Strategy Officer at the European Cyber Security Organisation (ECSO), in the AI Security Summit, on governing autonomous agents. The session asks three questions: who is responsible when an autonomous agent causes harm, how do you audit decisions made at machine speed, and what controls keep agents inside acceptable boundaries while preserving what makes them useful. These are not abstract questions for us. Our small team has run up to about 250 agents, more than 60 at once, across many people's accounts, and everything we build is open source. This is our approach, with the evidence: a person or a company is always the one accountable, with a key per agent and every action signed; evidence is a by-product of the work, not a report written afterwards, because an agent's logs are a self-report; and the controls that matter are boundaries above the agent, tiered by what an action can reach and whether it can be undone, with routine decisions delegated and the one-way doors kept by a person. The thread through all three is an Agent Behaviour Policy, which maps an agent's mandate against its real reach and the barriers that hold the gap. Then what we learned, mostly from things that went wrong, and the questions I want to explore with Cristian.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "governance",
+        "agents",
+        "abp",
+        "black-hat",
+        "ecso",
+        "accountability",
+        "audit",
+        "controls",
+        "riskmandate",
+        "security",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "bigid-tech-debrief",
       "title": "BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case",
       "date": "2026-12-02",

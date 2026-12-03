@@ -93,6 +93,10 @@ Agents & policy[This article as a graph →](graphs.md#ai-is-the-new-apt)
 - [Resilience when the workforce includes agents: what Synergy Six Degrees rates with OCRR, recovers with NeuShield and protects with Actifile, and where RiskMandate, sgit and SHarness meet it](resilience-when-the-workforce-includes-agents.md) What Synergy Six Degrees rates with OCRR and sells with NeuShield and Actifile, and the agent rows RiskMandate, SHarness and sgit add.
 - [The false positives are the next incident: Jeremiah Grossman's warning about php2shell scanners, checked against what the evidence holds a day later](the-false-positives-are-the-next-incident.md) Jeremiah Grossman's warning about php2shell scanners, checked against what the evidence holds a day later: loud noise, a quiet signal.
 
+### Continued by
+
+- [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](governing-autonomous-agents.md) Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 554 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=554)

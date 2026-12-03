@@ -1,0 +1,31 @@
+{
+ "slug": "governing-autonomous-agents",
+ "teaser": "Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "Governing autonomous agents means a person or company is always accountable, evidence is produced by the work itself rather than the agent's own logs, and the controls that matter are boundaries above the agent, tiered by reach and undo, all written down in an Agent Behaviour Policy that maps mandate against reach.",
+ "nodes": [
+  {"id": "mandate", "label": "Mandate", "kind": "concept", "summary": "What the agent was asked to do."},
+  {"id": "reach", "label": "Reach", "kind": "concept", "summary": "What its keys and tools can do."},
+  {"id": "abp", "label": "Agent Behaviour Policy", "kind": "method", "summary": "Writes down the gap and what holds each row."},
+  {"id": "responsible", "label": "A person is accountable", "kind": "claim", "summary": "An agent cannot be."},
+  {"id": "evidence", "label": "Evidence as a by-product", "kind": "method", "summary": "Signed commits, files, records."},
+  {"id": "boundary", "label": "Boundaries above the agent", "kind": "method", "summary": "The only real control."},
+  {"id": "session", "label": "Black Hat Europe session", "kind": "example", "summary": "8 December 2026, with ECSO."}
+ ],
+ "edges": [
+  {"from": "abp", "to": "mandate", "rel": "depends-on"},
+  {"from": "abp", "to": "reach", "rel": "depends-on"},
+  {"from": "boundary", "to": "abp", "rel": "depends-on"},
+  {"from": "evidence", "to": "responsible", "rel": "answers"},
+  {"from": "session", "to": "abp", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["where-assist-becomes-execute", "your-agents-logs-are-a-self-report", "lawyers-in-the-loop", "assume-they-get-in", "stopping-a-hundred-agents", "the-conductors-are-conducting", "drift-is-the-mandate-moving", "humans-in-control-of-ai", "ci-behaviour-policies", "identity-for-agents-layer-by-layer"],
+  "pages": [],
+  "sites": ["https://blackhat.com/europe/summit-sessions/schedule/#governing-autonomous-agents-57884", "https://abp.sgit.ai/", "https://leanpub.com/one-human-nine-agents-nineteen-hours", "https://the-ultimate-insider.presentation.sgit.ai/index.html"]
+ },
+ "quotes": [
+  {"text": "Who is responsible when an autonomous agent causes harm?", "why": "The session abstract, Black Hat Europe 2026."},
+  {"text": "even if you make a little mistake, we'll catch it", "why": "Dinis Cruz, 24 November 2026."}
+ ]
+}

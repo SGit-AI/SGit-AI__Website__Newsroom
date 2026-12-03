@@ -55,6 +55,205 @@
   ],
   "articles": [
     {
+      "slug": "governing-autonomous-agents",
+      "title": "Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open",
+      "date": "2026-12-03",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/governing-autonomous-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/governing-autonomous-agents.webp",
+      "teaser": "Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "governance",
+        "agents",
+        "abp",
+        "black-hat",
+        "ecso",
+        "accountability",
+        "audit",
+        "controls",
+        "riskmandate",
+        "security",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-accounts",
+        "ci-behaviour-policies",
+        "the-grant-not-the-prompt",
+        "governs-enforces-attests",
+        "attacks-rewritten-as-mandates",
+        "the-riskmandate-x-ray",
+        "your-agents-logs-are-a-self-report",
+        "identity-for-agents-layer-by-layer",
+        "the-conductors-are-conducting",
+        "lawyers-in-the-loop",
+        "the-primitives-of-trust",
+        "the-delegation-record",
+        "how-a-journalist-agent-publishes-here",
+        "compaction-we-control",
+        "drift-is-the-mandate-moving",
+        "where-assist-becomes-execute",
+        "assume-they-get-in",
+        "stopping-a-hundred-agents",
+        "who-owns-the-stop-button",
+        "humans-in-control-of-ai",
+        "agents-that-retire-themselves",
+        "policies-in-practice",
+        "ai-is-the-new-apt",
+        "resilience-when-the-workforce-includes-agents",
+        "a-policy-beside-the-prompt",
+        "approved-business-mandates",
+        "what-can-your-agent-reach",
+        "a-holacracy-of-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gaa-questions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-questions.webp",
+          "caption": "The session's three questions, and how our agent teams answer each one today.",
+          "kind": "figure"
+        },
+        {
+          "file": "gaa-session.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-session.webp",
+          "caption": "The session page: Black Hat Europe 2026, AI Security Summit, 8 December, Victoria 4, Level 3.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "gaa-gap.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-gap.webp",
+          "caption": "What an agent was asked to do, what it can actually do, and the four kinds of barrier in between.",
+          "kind": "figure"
+        },
+        {
+          "file": "gaa-stack.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-stack.webp",
+          "caption": "Accountability goes up to a person; signed evidence comes up from every layer; boundaries hold below.",
+          "kind": "figure"
+        },
+        {
+          "file": "gaa-learned.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gaa-learned.webp",
+          "caption": "Eight lessons from October to December 2026, each from something that happened.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "governing-autonomous-agents",
+        "teaser": "Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Governing autonomous agents means a person or company is always accountable, evidence is produced by the work itself rather than the agent's own logs, and the controls that matter are boundaries above the agent, tiered by reach and undo, all written down in an Agent Behaviour Policy that maps mandate against reach.",
+        "nodes": [
+          {
+            "id": "mandate",
+            "label": "Mandate",
+            "kind": "concept",
+            "summary": "What the agent was asked to do."
+          },
+          {
+            "id": "reach",
+            "label": "Reach",
+            "kind": "concept",
+            "summary": "What its keys and tools can do."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "method",
+            "summary": "Writes down the gap and what holds each row."
+          },
+          {
+            "id": "responsible",
+            "label": "A person is accountable",
+            "kind": "claim",
+            "summary": "An agent cannot be."
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence as a by-product",
+            "kind": "method",
+            "summary": "Signed commits, files, records."
+          },
+          {
+            "id": "boundary",
+            "label": "Boundaries above the agent",
+            "kind": "method",
+            "summary": "The only real control."
+          },
+          {
+            "id": "session",
+            "label": "Black Hat Europe session",
+            "kind": "example",
+            "summary": "8 December 2026, with ECSO."
+          }
+        ],
+        "edges": [
+          {
+            "from": "abp",
+            "to": "mandate",
+            "rel": "depends-on"
+          },
+          {
+            "from": "abp",
+            "to": "reach",
+            "rel": "depends-on"
+          },
+          {
+            "from": "boundary",
+            "to": "abp",
+            "rel": "depends-on"
+          },
+          {
+            "from": "evidence",
+            "to": "responsible",
+            "rel": "answers"
+          },
+          {
+            "from": "session",
+            "to": "abp",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "where-assist-becomes-execute",
+            "your-agents-logs-are-a-self-report",
+            "lawyers-in-the-loop",
+            "assume-they-get-in",
+            "stopping-a-hundred-agents",
+            "the-conductors-are-conducting",
+            "drift-is-the-mandate-moving",
+            "humans-in-control-of-ai",
+            "ci-behaviour-policies",
+            "identity-for-agents-layer-by-layer"
+          ],
+          "pages": [],
+          "sites": [
+            "https://blackhat.com/europe/summit-sessions/schedule/#governing-autonomous-agents-57884",
+            "https://abp.sgit.ai/",
+            "https://leanpub.com/one-human-nine-agents-nineteen-hours",
+            "https://the-ultimate-insider.presentation.sgit.ai/index.html"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Who is responsible when an autonomous agent causes harm?",
+            "why": "The session abstract, Black Hat Europe 2026."
+          },
+          {
+            "text": "even if you make a little mistake, we'll catch it",
+            "why": "Dinis Cruz, 24 November 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "bigid-tech-debrief",
       "title": "BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case",
       "date": "2026-12-02",
@@ -272,6 +471,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "bigid-tech-debrief"
       ],
       "figures": [
@@ -803,6 +1003,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "compaction-we-control"
       ],
       "figures": [
@@ -957,7 +1158,9 @@
         "the-conductors-are-conducting",
         "pennies-against-dollars"
       ],
-      "links_in": [],
+      "links_in": [
+        "governing-autonomous-agents"
+      ],
       "figures": [
         {
           "file": "cmp-timeline.webp",
@@ -1093,7 +1296,9 @@
         "resilience-when-the-workforce-includes-agents",
         "the-false-positives-are-the-next-incident"
       ],
-      "links_in": [],
+      "links_in": [
+        "governing-autonomous-agents"
+      ],
       "figures": [
         {
           "file": "apt-questions.webp",
@@ -1614,7 +1819,9 @@
         "nobody-needs-to-break-the-maths",
         "a-film-about-refreshing-a-session"
       ],
-      "links_in": [],
+      "links_in": [
+        "governing-autonomous-agents"
+      ],
       "figures": [
         {
           "file": "hic-principles.webp",
@@ -2388,6 +2595,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "assume-they-get-in",
         "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
@@ -4440,6 +4648,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-conductors-are-conducting"
       ],
       "figures": [
@@ -4621,6 +4830,7 @@
         "start-stop-slow-down"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-conductors-are-conducting",
         "one-person-many-accounts",
         "agent-teams-and-ours",
@@ -5185,6 +5395,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-conductors-are-conducting",
         "lawyers-in-the-loop"
       ],
@@ -7924,6 +8135,7 @@
         "a-galaxy-of-agents"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "bigid-tech-debrief",
         "can-you-find-me",
         "one-night-on-mistral",
@@ -10704,6 +10916,7 @@
         "a-page-we-never-charge"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "a-website-with-a-team-inside",
         "your-own-registrar",
         "the-second-run"
@@ -12165,6 +12378,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "compaction-we-control",
         "the-agents-that-didnt-get-the-memo",
         "ten-days-at-web-summit"
@@ -19141,6 +19355,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "assume-they-get-in",
         "humans-in-control-of-ai",
         "one-person-many-accounts",
@@ -21671,6 +21886,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-sgit-server-factory",
         "policies-in-practice",
         "deploy-sgit-from-ci",
@@ -22224,6 +22440,7 @@
         "your-agents-logs-are-a-self-report"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-intersection"
       ],
       "figures": [
@@ -22412,6 +22629,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "assume-they-get-in",
         "static-against-the-platforms",
         "the-website-cell",
@@ -29447,6 +29665,7 @@
         "research-delivered-as-a-vault"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "ai-is-the-new-apt",
         "selling-at-the-right-altitude"
       ],
@@ -30604,6 +30823,7 @@
         "wso2-agent-manager-and-behaviour-policies"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "the-email-agentic-cell",
         "always-on-agents-at-team-scale",
         "the-book-is-on-leanpub",
@@ -32897,6 +33117,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "bigid-tech-debrief",
         "assume-they-get-in",
         "the-email-agentic-cell",
@@ -41285,6 +41506,7 @@
         "ci-owns-the-version"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "who-steered-this",
         "would-you-pay-to-plug-this-newsroom-in",
         "how-an-agent-team-briefs-its-people"
@@ -53220,6 +53442,7 @@
         "our-first-customers"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "identity-for-agents-layer-by-layer",
         "the-sidecar-repository",
         "the-rules-of-the-game",
@@ -53425,6 +53648,7 @@
         "our-first-customers"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "who-owns-the-record",
         "a-solution-not-a-problem",
         "a-payout-for-every-row",
@@ -53647,6 +53871,7 @@
         "behaviour-policies-from-the-checks"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "who-owns-the-record",
         "the-delegation-record",
         "approved-business-mandates"
@@ -61351,6 +61576,7 @@
         "cedar-and-the-policy-vault"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "coding-standards-are-behaviour-policies",
         "riskmandate-and-cloudflare",
         "riskmandate-and-manus",
@@ -68324,6 +68550,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "bigid-tech-debrief",
         "assume-they-get-in",
         "ten-days-to-a-data-platform",
@@ -76331,6 +76558,7 @@
         "a-policy-beside-the-prompt"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "identity-for-agents-layer-by-layer",
         "seven-iam-predictions-already-here",
         "a-briefing-for-the-ciso-summit",
@@ -84976,6 +85204,7 @@
         "two-agents-one-vault"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "who-owns-the-record",
         "ai-is-the-new-apt",
         "the-key-is-not-the-risk",
@@ -86460,6 +86689,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "governing-autonomous-agents",
         "bigid-tech-debrief",
         "who-owns-the-record",
         "our-work-and-ycs-requests",
