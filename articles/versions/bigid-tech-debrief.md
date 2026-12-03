@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-02 | published | 1,686 | first published | [`b3ac68381`](https://github.com/SGit-AI/SGit-AI__Website/commit/b3ac6838159c6668a0da6bb04eeb5fe984d6cc4f) | [current](../bigid-tech-debrief.md) |
+| **v1.0.0** | 2026-12-02 | published | 1,686 | first published | [`86d375f4c`](https://github.com/SGit-AI/SGit-AI__Website/commit/86d375f4c1f44c880cf1c11911fe08cb5a03f196) | [current](../bigid-tech-debrief.md) |
 
 [← Back to the article](../bigid-tech-debrief.md) · [All articles](../index.md)
 

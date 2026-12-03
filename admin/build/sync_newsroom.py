@@ -97,6 +97,10 @@ in archive/ (archive.py makes it). Anything else in the way stops the run.
   16. An article's `!film <film id> <horizontal|vertical> | <caption>` line becomes the studio's own player
      (admin/build/film_embed.py) in an iframe sandboxed with allow-scripts only, from studio.agents.sovereignweb.site
      and no other host; in the markdown twins, a caption and a link.
+  17. The "Posting this article on LinkedIn?" box shows its cover, not only a link to it: the banner image
+     (articles/banners/<slug>.jpg) is drawn under the box's line, linked to the same download, lazy-loaded
+     and styled inline so sgit.ai's stylesheet stays byte for byte. Only a box that already links a cover
+     gets one; a page with no box is unchanged. When the generator moves here, this goes into linkedin_kit().
 """
 import argparse
 import hashlib
@@ -516,6 +520,20 @@ KIT_LIST = {
 KIT_LAST = "then select and copy the body from this page."
 
 
+# Item 17: the LinkedIn box shows the cover it names.
+KIT_BOX = re.compile(r'(<aside class="lkit" aria-label="For LinkedIn">.*?<a href="([^"]*banners/[^"]+\.jpg)" download>.*?)(</aside>)', re.S)
+COVER_STYLE = ("display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;"
+               "border-radius:8px;border:1px solid var(--line2)")
+
+
+def show_cover(text):
+    if 'class="lkit-cover"' in text:
+        return text
+    return KIT_BOX.sub(lambda m: (f'{m.group(1)}<a href="{m.group(2)}" download><img class="lkit-cover" src="{m.group(2)}" '
+                                  f'alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" '
+                                  f'width="1920" height="1080" style="{COVER_STYLE}"></a>{m.group(3)}'), text, count=1)
+
+
 def issue_foot(text, dest_file, kind):
     if kind not in ("html", "md") or not ISSUE_PAGE.fullmatch(dest_file):
         return text
@@ -604,6 +622,7 @@ def transform(text, src_file, dest_file, kind):
         text = numbered(text, dest_file, "html")
         text = apply_text_overrides(text, dest_file, "html")
         text = issue_foot(text, dest_file, "html")
+        text = show_cover(text)                                  # item 17
         if dest_file.startswith("articles/"):
             text = vault_video.html_text(text, dest_file)        # item 14
             text = youtube_embed.html_text(text, dest_file)      # item 15

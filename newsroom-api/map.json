@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.14.239",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -613,7 +613,7 @@
    "from": "sgit.ai, imported",
    "lines": 112955,
    "bytes": 4190436,
-   "sha256": "53b964dd0bae418eb4b0ee042bc04f3bf7fa67469fad2ac2091c0d13f7ceacf3",
+   "sha256": "634db3549c60a2bf5eed8821943ce79dd1906ba1ed952b547ce426d3b0d1cc17",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -1410,7 +1410,7 @@
   {
    "path": "admin/build/sync_newsroom.py",
    "what": "the import: re-points the meter to v1.5.0, applies the text rules, prints the article number",
-   "lines": 775
+   "lines": 794
   },
   {
    "path": "admin/build/newsroom-meter.json",
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 2529,
+  "page": 2530,
   "personas": 1,
   "share": 1,
   "topped-up": 1,
