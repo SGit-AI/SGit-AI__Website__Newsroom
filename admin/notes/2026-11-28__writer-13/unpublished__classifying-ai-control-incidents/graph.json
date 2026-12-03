@@ -1,0 +1,111 @@
+{
+ "slug": "classifying-ai-control-incidents",
+ "teaser": "OpenAI and MITRE's draft framework for AI control incidents explained, and what it means for agent behaviour policies.",
+ "topics": [
+  "agents-and-policy"
+ ],
+ "core_idea": "OpenAI's draft framework with MITRE, version 0.1, defines an AI control incident as an uninstructed action beyond authorized scope causing an adverse consequence or a meaningful control compromise, separates six classes and rates actual and potential impact from L1 to L5; in our view an Agent Behaviour Policy writes down before an event the scope, grant and barriers the assessor asks about after it, and our own Big Stop reads as findings, not incidents.",
+ "nodes": [
+  {
+   "id": "draft",
+   "label": "A draft, version 0.1",
+   "kind": "artefact",
+   "summary": "OpenAI with MITRE, 16 November 2026, a proposal for discussion."
+  },
+  {
+   "id": "definition",
+   "label": "What counts as an incident",
+   "kind": "concept",
+   "summary": "Criterion 1, and 2 or 3."
+  },
+  {
+   "id": "scope",
+   "label": "Scope checked four ways",
+   "kind": "method",
+   "summary": "Task, owner's permission, test scope, required controls."
+  },
+  {
+   "id": "classes",
+   "label": "Six classes",
+   "kind": "concept",
+   "summary": "Finding, event, blocked attempt, near miss, suspected, incident."
+  },
+  {
+   "id": "severity",
+   "label": "Two ratings, L1 to L5",
+   "kind": "method",
+   "summary": "Actual impact and potential impact."
+  },
+  {
+   "id": "abp",
+   "label": "An ABP is the scope written first",
+   "kind": "claim",
+   "summary": "Mandate, grant, delta and barrier answer the questions."
+  },
+  {
+   "id": "barrier",
+   "label": "Two meanings of boundary",
+   "kind": "claim",
+   "summary": "Label the kind of each barrier in advance."
+  },
+  {
+   "id": "bigstop",
+   "label": "Our Big Stop, read through the draft",
+   "kind": "example",
+   "summary": "Findings, not incidents, one fact unresolved."
+  },
+  {
+   "id": "ask",
+   "label": "Three questions for version 0.2",
+   "kind": "claim",
+   "summary": "Standing agents, stops that never arrive, barrier kinds."
+  }
+ ],
+ "edges": [
+  {
+   "from": "draft",
+   "to": "definition",
+   "rel": "produces"
+  },
+  {
+   "from": "definition",
+   "to": "scope",
+   "rel": "depends-on"
+  },
+  {
+   "from": "definition",
+   "to": "classes",
+   "rel": "leads-to"
+  },
+  {
+   "from": "classes",
+   "to": "severity",
+   "rel": "leads-to"
+  },
+  {
+   "from": "scope",
+   "to": "abp",
+   "rel": "compared-with"
+  },
+  {
+   "from": "severity",
+   "to": "abp",
+   "rel": "compared-with"
+  },
+  {
+   "from": "abp",
+   "to": "barrier",
+   "rel": "extends"
+  },
+  {
+   "from": "definition",
+   "to": "bigstop",
+   "rel": "example-of"
+  },
+  {
+   "from": "bigstop",
+   "to": "ask",
+   "rel": "leads-to"
+  }
+ ]
+}
