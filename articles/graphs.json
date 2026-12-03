@@ -55,6 +55,344 @@
   ],
   "articles": [
     {
+      "slug": "regulation-is-europes-superpower",
+      "title": "Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO",
+      "date": "2026-12-03",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/regulation-is-europes-superpower.html",
+      "markdown": "https://newsroom.sgit.ai/articles/regulation-is-europes-superpower.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/regulation-is-europes-superpower.webp",
+      "teaser": "Regulation is Europe's superpower; agent cells that carry the requirements and fractal semantic graphs of the law could make it scale.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "regulation",
+        "europe",
+        "ecso",
+        "nis2",
+        "cra",
+        "ai-act",
+        "compliance",
+        "fractal-semantic-graphs",
+        "agile-cells",
+        "nfr",
+        "governance",
+        "article"
+      ],
+      "links_out": [
+        "the-debt-has-come-due",
+        "jobs-that-never-scaled",
+        "the-cell-is-the-unit",
+        "a-crm-to-run-agile-cells",
+        "specialist-agents-for-every-team",
+        "where-assist-becomes-execute",
+        "governing-autonomous-agents",
+        "portugal-and-europe-2025",
+        "introducing-fractal-semantic-graphs",
+        "knowledge-that-maintains-itself",
+        "classifying-our-own-control-incidents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "reg-roundtrip.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-roundtrip.webp",
+          "caption": "The round trip: the law, a graph of what applies, controls, cells that do the work, and evidence once.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-cell.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-cell.webp",
+          "caption": "A sketch of a cell for the Cyber Resilience Act's vulnerability reporting; the same shape fits any requirement.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-fractal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-fractal.webp",
+          "caption": "One requirement at every altitude, from NIS2 Article 21 to a signed commit, with questions in every direction.",
+          "kind": "figure"
+        },
+        {
+          "file": "reg-cristian.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/reg-cristian.webp",
+          "caption": "Themes from Cristian Tracci's public work, and what cells and graphs could add. My proposal, for us to discuss.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "regulation-is-europes-superpower",
+        "teaser": "Regulation is Europe's superpower; agent cells that carry the requirements and fractal semantic graphs of the law could make it scale.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Europe's regulation travels, but applying flat, one-size rules in each company's context never scaled; Agile Cells that carry a requirement under a behaviour policy and leave evidence as they work, and fractal semantic graphs that hold the law at every altitude with overlaps as edges, could make compliance cheap enough that only the politics is left.",
+        "nodes": [
+          {
+            "id": "brussels",
+            "label": "The Brussels effect",
+            "kind": "concept",
+            "summary": "EU rules travel."
+          },
+          {
+            "id": "flat",
+            "label": "Flat regulation",
+            "kind": "claim",
+            "summary": "Published once, the same for everyone."
+          },
+          {
+            "id": "nfr",
+            "label": "Compliance as an NFR",
+            "kind": "concept",
+            "summary": "A requirement that never scaled."
+          },
+          {
+            "id": "cell",
+            "label": "A regulatory cell",
+            "kind": "method",
+            "summary": "One requirement, one owner, evidence as it runs."
+          },
+          {
+            "id": "graph",
+            "label": "Fractal semantic graph of the law",
+            "kind": "method",
+            "summary": "Every altitude, overlaps as edges."
+          },
+          {
+            "id": "report",
+            "label": "Report once, share many",
+            "kind": "concept",
+            "summary": "The single entry point principle."
+          }
+        ],
+        "edges": [
+          {
+            "from": "flat",
+            "to": "brussels",
+            "rel": "contrasts"
+          },
+          {
+            "from": "nfr",
+            "to": "flat",
+            "rel": "depends-on"
+          },
+          {
+            "from": "cell",
+            "to": "nfr",
+            "rel": "answers"
+          },
+          {
+            "from": "graph",
+            "to": "flat",
+            "rel": "answers"
+          },
+          {
+            "from": "cell",
+            "to": "report",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "portugal-and-europe-2025",
+            "the-cell-is-the-unit",
+            "a-crm-to-run-agile-cells",
+            "the-debt-has-come-due",
+            "jobs-that-never-scaled",
+            "knowledge-that-maintains-itself",
+            "governing-autonomous-agents",
+            "classifying-our-own-control-incidents"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.techpolicy.press/bridging-european-cybersecurity-divide-through-political-will/",
+            "https://ecs-org.eu/?publications=streamlining-regulatory-obligations",
+            "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+            "https://abp.sgit.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "the real challenge is political agreement rather than operational optimization",
+            "why": "Cristian Tracci, Tech Policy Press, 7 March 2025."
+          },
+          {
+            "text": "report once, share many",
+            "why": "ECSO's briefing on the single entry point, 24 February 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "classifying-our-own-control-incidents",
+      "title": "Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens",
+      "date": "2026-12-03",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/classifying-our-own-control-incidents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/classifying-our-own-control-incidents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/classifying-our-own-control-incidents.webp",
+      "teaser": "OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "governance",
+        "incidents",
+        "openai",
+        "mitre",
+        "abp",
+        "severity",
+        "audit",
+        "agents",
+        "riskmandate",
+        "security",
+        "article"
+      ],
+      "links_out": [
+        "your-agents-logs-are-a-self-report",
+        "lawyers-in-the-loop",
+        "where-assist-becomes-execute",
+        "agents-that-retire-themselves",
+        "a-leak-without-breaking-the-policy",
+        "stopping-a-hundred-agents",
+        "the-conductors-are-conducting",
+        "a-policy-beside-the-prompt",
+        "what-can-your-agent-reach",
+        "governing-autonomous-agents",
+        "drift-is-the-mandate-moving"
+      ],
+      "links_in": [
+        "regulation-is-europes-superpower",
+        "governing-autonomous-agents"
+      ],
+      "figures": [
+        {
+          "file": "cin-criteria.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-criteria.webp",
+          "caption": "The draft's incident test, criterion by criterion, beside the part of a behaviour policy that answers it.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-severity.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-severity.webp",
+          "caption": "The five levels, and the draft's worked example beside the same reasoning done in advance.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-cases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-cases.webp",
+          "caption": "Four of our published cases, classified with the draft. Our reading, not its authors'.",
+          "kind": "figure"
+        },
+        {
+          "file": "cin-evidence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cin-evidence.webp",
+          "caption": "The draft's evidence questions, and where our agents' answers already live, with the gaps marked.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "classifying-our-own-control-incidents",
+        "teaser": "OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "The draft defines an AI control incident as an uninstructed action beyond authorised scope that causes harm or a control compromise, and rates actual and potential impact; every criterion refers to a scope that existed before the event, which an Agent Behaviour Policy writes down, turning potential impact into a forecast.",
+        "nodes": [
+          {
+            "id": "incident",
+            "label": "AI control incident",
+            "kind": "concept",
+            "summary": "Uninstructed, beyond scope, with harm or a control compromise."
+          },
+          {
+            "id": "scope",
+            "label": "Authorised scope",
+            "kind": "concept",
+            "summary": "Task, owner's permission, test scope, required controls."
+          },
+          {
+            "id": "potential",
+            "label": "Potential impact",
+            "kind": "concept",
+            "summary": "What could credibly have happened."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "method",
+            "summary": "The scope, written before."
+          },
+          {
+            "id": "cases",
+            "label": "Our four cases",
+            "kind": "example",
+            "summary": "Classified with the draft."
+          },
+          {
+            "id": "boundary",
+            "label": "Control boundary",
+            "kind": "question",
+            "summary": "Does a rule kept by the agent count?"
+          }
+        ],
+        "edges": [
+          {
+            "from": "incident",
+            "to": "scope",
+            "rel": "depends-on"
+          },
+          {
+            "from": "abp",
+            "to": "scope",
+            "rel": "answers"
+          },
+          {
+            "from": "abp",
+            "to": "potential",
+            "rel": "produces"
+          },
+          {
+            "from": "cases",
+            "to": "incident",
+            "rel": "example-of"
+          },
+          {
+            "from": "boundary",
+            "to": "incident",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "where-assist-becomes-execute",
+            "agents-that-retire-themselves",
+            "a-leak-without-breaking-the-policy",
+            "stopping-a-hundred-agents",
+            "governing-autonomous-agents",
+            "your-agents-logs-are-a-self-report",
+            "a-policy-beside-the-prompt"
+          ],
+          "pages": [],
+          "sites": [
+            "https://openai.com/index/classifying-ai-control-incidents/",
+            "https://cdn.openai.com/pdf/classifying-ai-control-incidents-and-their-severity-a-draft-framework.pdf",
+            "https://abp.sgit.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "access alone doesn't establish potential impact. We need evidence of a feasible path",
+            "why": "The draft framework, Section 3."
+          },
+          {
+            "text": "an early proposal for discussion, not an agreed industry standard",
+            "why": "OpenAI's announcement, 16 November 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "governing-autonomous-agents",
       "title": "Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open",
       "date": "2026-12-03",
@@ -95,6 +433,7 @@
         "how-a-journalist-agent-publishes-here",
         "compaction-we-control",
         "drift-is-the-mandate-moving",
+        "classifying-our-own-control-incidents",
         "where-assist-becomes-execute",
         "assume-they-get-in",
         "stopping-a-hundred-agents",
@@ -109,7 +448,10 @@
         "what-can-your-agent-reach",
         "a-holacracy-of-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "regulation-is-europes-superpower",
+        "classifying-our-own-control-incidents"
+      ],
       "figures": [
         {
           "file": "gaa-questions.webp",
@@ -1003,6 +1345,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "compaction-we-control"
       ],
@@ -2220,6 +2563,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "humans-in-control-of-ai",
         "the-next-generation-of-tools",
         "nobody-needs-to-break-the-maths"
@@ -3492,6 +3836,7 @@
         "llms-write-software-not-be-software"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "the-part-we-use",
         "agent-teams-and-ours",
         "workflows-locked-in-code"
@@ -4648,6 +4993,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "the-conductors-are-conducting"
       ],
@@ -12378,6 +12724,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "compaction-we-control",
         "the-agents-that-didnt-get-the-memo",
@@ -19355,6 +19702,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "assume-they-get-in",
         "humans-in-control-of-ai",
@@ -19911,6 +20259,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "our-work-and-ycs-requests",
         "sovereign-websites-the-investment-case",
         "designing-sovereignwebsite-ai",
@@ -20595,6 +20944,7 @@
         "selling-mini-agentic-teams"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "the-cell-is-the-unit",
         "our-workflow-on-odoo-20",
         "a-crm-for-us-and-our-agents"
@@ -22629,6 +22979,8 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "assume-they-get-in",
         "static-against-the-platforms",
@@ -53871,6 +54223,7 @@
         "behaviour-policies-from-the-checks"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "who-owns-the-record",
         "the-delegation-record",
@@ -56773,6 +57126,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "fifteen-minutes-of-an-expert",
         "specialist-agents-for-every-team",
         "answering-a-draft",
@@ -58943,6 +59297,7 @@
         "pki-everywhere"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "proven-controls-for-agents",
         "how-a-memo-becomes-a-release",
         "v0-12-in-numbers",
@@ -68550,6 +68905,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "bigid-tech-debrief",
         "assume-they-get-in",
@@ -74007,6 +74363,7 @@
         "books-from-articles"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "vibathon-algarve-2026",
         "portugal-2024-genai-in-portuguese",
         "portugal-2016-hacking-portugal",
@@ -76558,6 +76915,7 @@
         "a-policy-beside-the-prompt"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "identity-for-agents-layer-by-layer",
         "seven-iam-predictions-already-here",
@@ -83761,6 +84119,7 @@
         "memory-is-not-a-spectator-sport"
       ],
       "links_in": [
+        "regulation-is-europes-superpower",
         "relate-debriefed",
         "memory-is-a-lifecycle",
         "aws-from-the-vault",
@@ -86689,6 +87048,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "bigid-tech-debrief",
         "who-owns-the-record",
@@ -111240,6 +111600,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "regulation-is-europes-superpower",
         "coding-standards-are-behaviour-policies",
         "storm-charles-a-newsroom-built-in-a-night",
         "the-graph-companies",

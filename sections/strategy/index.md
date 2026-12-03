@@ -2,11 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-175 articles, newest first.
+177 articles, newest first.
 
 ## December 2026
 
-- [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](../../articles/governing-autonomous-agents.md), 2026-12-03, 12 min.
+- [Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO](../../articles/regulation-is-europes-superpower.md), 2026-12-03, 10 min.
+- [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](../../articles/classifying-our-own-control-incidents.md), 2026-12-03, 9 min.
+- [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](../../articles/governing-autonomous-agents.md), 2026-12-03, 13 min.
 - [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](../../articles/bigid-tech-debrief.md), 2026-12-02, 6 min.
 - [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](../../articles/who-owns-the-record.md), 2026-12-02, 7 min.
 - [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](../../articles/the-conductors-are-conducting.md), 2026-12-02, 8 min.

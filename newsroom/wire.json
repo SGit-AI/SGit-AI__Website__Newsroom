@@ -73,6 +73,71 @@
   ],
   "articles": [
     {
+      "slug": "regulation-is-europes-superpower",
+      "title": "Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO",
+      "date": "2026-12-03",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/regulation-is-europes-superpower.html",
+      "markdown": "https://newsroom.sgit.ai/articles/regulation-is-europes-superpower.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/regulation-is-europes-superpower.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/regulation-is-europes-superpower.json",
+      "teaser": "Regulation is Europe's superpower; agent cells that carry the requirements and fractal semantic graphs of the law could make it scale.",
+      "summary": "Europe's rules travel. The Brussels effect means that when the EU writes a rule, much of the world ends up following it, and I think regulation is Europe's superpower. Its weakness has never been the rules themselves but the cost of applying them: NIS2, the Cyber Resilience Act and the AI Act are published once, as flat documents, the same for everyone, and every company has to work out alone what applies to it, in its context, and then prove it. That work is a non-functional requirement, and non-functional requirements never scaled. Now they can. Agile Cells, small teams of agents that each carry one job under a behaviour policy with a person who owns it, can carry a requirement such as the Cyber Resilience Act's reporting clocks, and leave the evidence behind as they work. Fractal semantic graphs can hold the law at every altitude, from an article of a directive down to a line of configuration, with the overlaps as edges. I spoke with Cristian Tracci of the European Cyber Security Organisation today, ahead of our Black Hat Europe session, and much of his public work is about exactly this gap: overlapping obligations, incident reporting that is harder politically than technically, \"report once, share many\". This is my side of a conversation I hope we continue in public.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "regulation",
+        "europe",
+        "ecso",
+        "nis2",
+        "cra",
+        "ai-act",
+        "compliance",
+        "fractal-semantic-graphs",
+        "agile-cells",
+        "nfr",
+        "governance",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "classifying-our-own-control-incidents",
+      "title": "Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens",
+      "date": "2026-12-03",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/classifying-our-own-control-incidents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/classifying-our-own-control-incidents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/classifying-our-own-control-incidents.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/classifying-our-own-control-incidents.json",
+      "teaser": "OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.",
+      "summary": "On 16 November OpenAI, with MITRE, published a draft framework for classifying AI control incidents and their severity, version 0.1, as a proposal for discussion. An AI control incident is an uninstructed action, beyond the agent's authorised scope, that causes an adverse consequence or a meaningful control compromise; severity is rated twice, for what happened and for what could credibly have happened, on a five-level scale from Low to Critical. It is a careful piece of work, grounded in NIST, ISO and the safety-critical industries, and it invites people to test it against cases they know. So we did, with four of our own cases that are already public, from a conductor that pushed to main to a hundred agents we stopped. The framework works, and it shows two things. First, whether an event is an incident can turn on whether a rule kept only by the agent counts as a control boundary, which is exactly the distinction an Agent Behaviour Policy makes. Second, almost everything an assessor has to reconstruct afterwards, the task's limits, the owner's permission, the required controls, the safeguards that still held, can be written down before the agent runs. That turns potential impact from a post-mortem into a forecast.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "governance",
+        "incidents",
+        "openai",
+        "mitre",
+        "abp",
+        "severity",
+        "audit",
+        "agents",
+        "riskmandate",
+        "security",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "governing-autonomous-agents",
       "title": "Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open",
       "date": "2026-12-03",

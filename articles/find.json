@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 176,
+   "count": 178,
    "secondary_count": 143,
    "series": [
     "nadella-answer",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 104,
-   "secondary_count": 103,
+   "secondary_count": 104,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,7 +186,7 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 342,
+  "agents-and-policy": 344,
   "vaults-and-method": 129,
   "news-and-evidence": 85,
   "startups-and-strategy": 223,
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     47
+     48
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 49
+   "count": 50
   },
   {
    "id": "ai-governance",
@@ -465,7 +465,7 @@
     ],
     [
      "governance",
-     31
+     33
     ],
     [
      "ai-bcf",
@@ -492,7 +492,7 @@
      1
     ]
    ],
-   "count": 37
+   "count": 39
   },
   {
    "id": "regulation",
@@ -502,7 +502,7 @@
    "absorbs": [
     [
      "regulation",
-     10
+     11
     ],
     [
      "eu-ai-act",
@@ -525,7 +525,7 @@
      3
     ]
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "incidents",
@@ -535,7 +535,7 @@
    "absorbs": [
     [
      "incidents",
-     2
+     3
     ],
     [
      "resilience",
@@ -562,7 +562,7 @@
      1
     ]
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "identity-and-secrets",
@@ -1247,7 +1247,7 @@
    "absorbs": [
     [
      "fractal-semantic-graphs",
-     36
+     37
     ],
     [
      "graphs",
@@ -1262,7 +1262,7 @@
      5
     ]
    ],
-   "count": 60
+   "count": 61
   },
   {
    "id": "vault-design",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   552,
+   554,
    "format"
   ],
   [
    "agents",
-   262,
+   263,
    "too broad to choose from"
   ],
   [
@@ -1787,7 +1787,7 @@
   ],
   [
    "riskmandate",
-   83,
+   84,
    "product"
   ],
   [
@@ -1985,7 +1985,7 @@
   ],
   [
    "abp",
-   38
+   39
   ],
   [
    "accessibility",
@@ -2089,7 +2089,11 @@
   ],
   [
    "agile-cells",
-   6
+   7
+  ],
+  [
+   "ai-act",
+   1
   ],
   [
    "ai-adoption",
@@ -2321,7 +2325,7 @@
   ],
   [
    "audit",
-   2
+   3
   ],
   [
    "authorisation",
@@ -2637,7 +2641,7 @@
   ],
   [
    "compliance",
-   1
+   2
   ],
   [
    "components",
@@ -2730,6 +2734,10 @@
   [
    "costs",
    2
+  ],
+  [
+   "cra",
+   1
   ],
   [
    "crawlers",
@@ -3009,7 +3017,7 @@
   ],
   [
    "ecso",
-   1
+   2
   ],
   [
    "editor",
@@ -3073,7 +3081,7 @@
   ],
   [
    "europe",
-   16
+   17
   ],
   [
    "evals",
@@ -3824,6 +3832,10 @@
    3
   ],
   [
+   "mitre",
+   1
+  ],
+  [
    "mobile",
    1
   ],
@@ -3910,6 +3922,14 @@
   [
    "newsrooms",
    4
+  ],
+  [
+   "nfr",
+   1
+  ],
+  [
+   "nis2",
+   1
   ],
   [
    "no-backend",
@@ -4009,6 +4029,10 @@
   ],
   [
    "open-weights",
+   1
+  ],
+  [
+   "openai",
    1
   ],
   [
@@ -4629,6 +4653,10 @@
   ],
   [
    "setup",
+   1
+  ],
+  [
+   "severity",
    1
   ],
   [
@@ -5587,7 +5615,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 477,
+   "analysis": 479,
    "business-plan": 6,
    "rfc": 1,
    "response": 29,
@@ -5597,11 +5625,74 @@
   }
  },
  "raw_tags": {
-  "distinct": 1152,
-  "uses": 4963,
-  "singletons": 629
+  "distinct": 1159,
+  "uses": 4986,
+  "singletons": 634
  },
  "articles": {
+  "regulation-is-europes-superpower": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 6, next Vaults & provenance 2",
+   "tags": [
+    "regulation",
+    "fractal-semantic-graphs",
+    "ai-governance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2234,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "The superpower",
+    "Why it never scaled",
+    "What changed: cells that carry the requirements",
+    "What changed: the law as a fractal semantic graph",
+    "The agents need rules too",
+    "Where this meets Cristian's work",
+    "Questions for our conversation",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "classifying-our-own-control-incidents": {
+   "desk": "security",
+   "desk2": null,
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 8",
+   "tags": [
+    "ai-governance",
+    "incidents",
+    "threat-modelling"
+   ],
+   "products": [
+    "riskmandate"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1968,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "What the draft says",
+    "Two ratings on one scale",
+    "Four of our own cases",
+    "The scope should be written before, not reconstructed after",
+    "What we would suggest for version 0.2",
+    "Why this matters next week",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "governing-autonomous-agents": {
    "desk": "security",
    "desk2": null,
@@ -5620,8 +5711,8 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 2838,
-   "minutes": 12,
+   "words": 2889,
+   "minutes": 13,
    "headings": [
     "In short",
     "The session",
