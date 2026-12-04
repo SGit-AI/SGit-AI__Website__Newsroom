@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-04 | published | 2,248 | first published | this release | [current](../accountable-all-the-way-up.md) |
+| **v1.0.0** | 2026-12-04 | published | 2,248 | first published | [`60af91074`](https://github.com/SGit-AI/SGit-AI__Website/commit/60af910749b28ff8f4deb782494eb0d62769a549) | [current](../accountable-all-the-way-up.md) |
 
 [← Back to the article](../accountable-all-the-way-up.md) · [All articles](../index.md)
 

@@ -82,7 +82,9 @@ My voice memo of 25 October 2026. The PHP story site at release v0.22.2, read on
 
 Agents & policySite & engineering[This article as a graph →](graphs.md#a-secure-rule-applied-literally)
 
-No other article links here yet.
+### Continued by
+
+- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

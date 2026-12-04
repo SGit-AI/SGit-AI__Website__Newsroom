@@ -1,0 +1,3 @@
+# documented-or-working
+
+Dinis Cruz's ask, 4 December 2026: follow up Aoon Syed's LinkedIn comment on the regulation post, and Dinis's reply, with an article on documented versus working controls. Built from our published work (behaviour-policies-from-the-checks, governs-enforces-attests, a-secure-rule-applied-literally) and PrompTugal.news's public pages, read 4 December 2026. The LinkedIn screenshot is Dinis's, cropped to the thread. Five illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

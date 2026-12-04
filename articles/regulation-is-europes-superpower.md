@@ -124,6 +124,7 @@ Agents & policy[This article as a graph →](graphs.md#regulation-is-europes-sup
 
 ### Continued by
 
+- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
 - [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](a-belgium-of-new-emissions.md) Investigate Europe mapped 2,900 data centres: a Belgium of new emissions if the plans are built. The other lever is needing less compute.
 
 [All articles](index.md) · [All graphs](graphs.md)

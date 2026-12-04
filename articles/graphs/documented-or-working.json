@@ -1,0 +1,151 @@
+{
+  "slug": "documented-or-working",
+  "teaser": "A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence"
+  ],
+  "core_idea": "The difference between a documented and a working control is what keeps it: nothing, an expectation, a setting the agent can change, or a boundary outside its reach; evidence produced by the work itself, checks that can refuse, signed commits, pinned builds and dated sources, makes compliance part of engineering, and a third-party attestation layer makes it independently verifiable, while every rule still needs a person who owns its purpose.",
+  "nodes": [
+    {
+      "id": "kept",
+      "label": "What keeps the control",
+      "kind": "concept",
+      "summary": "Nothing, expectation, setting or boundary."
+    },
+    {
+      "id": "measured",
+      "label": "Our 57 checks measured",
+      "kind": "example",
+      "summary": "One boundary out of 57."
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence made as the work happens",
+      "kind": "method",
+      "summary": "Checks, signed commits, dated sources."
+    },
+    {
+      "id": "promptugal",
+      "label": "PrompTugal.news",
+      "kind": "example",
+      "summary": "Controls visible on every page."
+    },
+    {
+      "id": "attest",
+      "label": "An attestation layer",
+      "kind": "concept",
+      "summary": "Verified without the operator's word."
+    },
+    {
+      "id": "owner",
+      "label": "A rule needs an owner",
+      "kind": "claim",
+      "summary": "Applied literally, a sound rule can harm."
+    }
+  ],
+  "edges": [
+    {
+      "from": "measured",
+      "to": "kept",
+      "rel": "example-of"
+    },
+    {
+      "from": "evidence",
+      "to": "kept",
+      "rel": "depends-on"
+    },
+    {
+      "from": "promptugal",
+      "to": "evidence",
+      "rel": "example-of"
+    },
+    {
+      "from": "attest",
+      "to": "evidence",
+      "rel": "extends"
+    },
+    {
+      "from": "owner",
+      "to": "kept",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "regulation-is-europes-superpower",
+      "behaviour-policies-from-the-checks",
+      "governs-enforces-attests",
+      "a-secure-rule-applied-literally",
+      "accountable-all-the-way-up",
+      "the-riskmandate-roadmap"
+    ],
+    "pages": [],
+    "sites": [
+      "https://promptugal.news/about/",
+      "https://promptugal.news/sources/",
+      "https://abp.sgit.ai/what-is-an-abp/index.html",
+      "https://riskmandate.ai/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "a story is published here only when the Editor has signed it off and it is released.",
+      "why": "PrompTugal.news, about."
+    },
+    {
+      "text": "This site holds no content of its own. Every page is built from a pinned commit of the Editor's file.",
+      "why": "PrompTugal.news, about."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ctl-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-hero.webp",
+      "caption": "Documented or working: binders on a shelf, or a gate that checks the work and prints the evidence.",
+      "kind": "figure"
+    },
+    {
+      "file": "ctl-linkedin-thread.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-linkedin-thread.webp",
+      "caption": "Aoon Syed's comment on the post, and my reply, on LinkedIn.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ctl-levels.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-levels.webp",
+      "caption": "Four places a rule can be kept, from documented to working: nothing, an expectation, a setting, a boundary.",
+      "kind": "figure"
+    },
+    {
+      "file": "ctl-numbers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-numbers.webp",
+      "caption": "Our own 57 checks: 8 behaviours, 19 stop a deploy, and only 1 is a boundary.",
+      "kind": "figure"
+    },
+    {
+      "file": "ctl-evidence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-evidence.webp",
+      "caption": "The work, checks that can refuse, a signed commit, publication with sources, and anyone can verify it.",
+      "kind": "figure"
+    },
+    {
+      "file": "ctl-pt-about.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-pt-about.webp",
+      "caption": "PrompTugal.news's about page: written by agents, a named human operator, built from a pinned commit.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ctl-pt-story.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-pt-story.webp",
+      "caption": "A PrompTugal.news story on direct awards in council contracts, computed from Portal BASE's public dataset.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ctl-literal.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ctl-literal.webp",
+      "caption": "A sound rule applied literally made the code less secure, until someone who owned its purpose asked.",
+      "kind": "figure"
+    }
+  ]
+}
