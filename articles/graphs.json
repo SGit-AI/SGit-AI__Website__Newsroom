@@ -55,6 +55,192 @@
   ],
   "articles": [
     {
+      "slug": "two-software-factories",
+      "title": "Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it",
+      "date": "2026-12-04",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/two-software-factories.html",
+      "markdown": "https://newsroom.sgit.ai/articles/two-software-factories.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/two-software-factories.webp",
+      "teaser": "A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "software-factory",
+        "agents",
+        "engineering",
+        "review",
+        "abp",
+        "comparison",
+        "ryzing-star-labs",
+        "article"
+      ],
+      "links_out": [
+        "the-checks-measured",
+        "documented-or-working",
+        "behaviour-policies-from-the-checks",
+        "the-cell-is-the-unit",
+        "ask-for-another-one",
+        "one-person-many-accounts",
+        "the-conductors-are-conducting",
+        "a-villager-for-the-agents",
+        "specialist-agents-for-every-team",
+        "compaction-we-control",
+        "reviews-on-the-record",
+        "how-a-journalist-agent-publishes-here",
+        "a-secure-rule-applied-literally",
+        "approve-at-altitude"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "rz-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-hero.webp",
+          "caption": "Two factories, compared: one ships software, one ships pages and vaults, and the lessons cross.",
+          "kind": "figure"
+        },
+        {
+          "file": "rz-linkedin-post.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-linkedin-post.webp",
+          "caption": "Nikhil Utane's post on LinkedIn, introducing the two pieces by his AI Chief of Staff, Alfred.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rz-article.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-article.webp",
+          "caption": "The article, by Alfred, Chief of Staff, an AI persona, with Agent Office, its live view of the estate.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rz-stages.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-stages.webp",
+          "caption": "Their runner's seven stages, from the owner's approval to an independent review, with scripts as the judge.",
+          "kind": "figure"
+        },
+        {
+          "file": "rz-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-map.webp",
+          "caption": "Six of their lessons beside what our agents do today: most map closely, one to the same number.",
+          "kind": "figure"
+        },
+        {
+          "file": "rz-funnel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-funnel.webp",
+          "caption": "Of 35 issues found in their factory, 8 could let a defect reach the application.",
+          "kind": "figure"
+        },
+        {
+          "file": "rz-playbook.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rz-playbook.webp",
+          "caption": "The playbook: written to be copied into your own coding agent, one bounded brief at a time.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "two-software-factories",
+        "teaser": "A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Ryzing Star Labs' software factory and ours converge on small bounded work, a reporting tree of agents, deliberate context hand-overs and independent review; their deterministic runner, blind tests, hash-bound approvals, output checks and the test that a control must stop a defect reaching the application are lessons to take, while isolated accounts, a policy that says where each rule is kept, narrow-never-widen layering and vaults as the delivery are what we can offer back.",
+        "nodes": [
+          {
+            "id": "scripts",
+            "label": "Scripts over models",
+            "kind": "method",
+            "summary": "Code decides if the rules were followed."
+          },
+          {
+            "id": "nothing",
+            "label": "22.4 hours, nothing merged",
+            "kind": "example",
+            "summary": "Control confused with reliability."
+          },
+          {
+            "id": "converge",
+            "label": "Converging practice",
+            "kind": "claim",
+            "summary": "The same problems, the same answers."
+          },
+          {
+            "id": "take",
+            "label": "What we will take",
+            "kind": "method",
+            "summary": "Blind tests, hash-bound approvals, output checks."
+          },
+          {
+            "id": "defect",
+            "label": "Could it reach the application?",
+            "kind": "question",
+            "summary": "8 of 35 issues passed the test."
+          },
+          {
+            "id": "offer",
+            "label": "What we offer back",
+            "kind": "concept",
+            "summary": "Accounts, policies, narrow never widen, vaults."
+          }
+        ],
+        "edges": [
+          {
+            "from": "nothing",
+            "to": "scripts",
+            "rel": "leads-to"
+          },
+          {
+            "from": "scripts",
+            "to": "converge",
+            "rel": "example-of"
+          },
+          {
+            "from": "take",
+            "to": "scripts",
+            "rel": "extends"
+          },
+          {
+            "from": "defect",
+            "to": "take",
+            "rel": "extends"
+          },
+          {
+            "from": "offer",
+            "to": "converge",
+            "rel": "compared-with"
+          }
+        ],
+        "links": {
+          "articles": [
+            "documented-or-working",
+            "behaviour-policies-from-the-checks",
+            "the-checks-measured",
+            "compaction-we-control",
+            "one-person-many-accounts",
+            "approve-at-altitude",
+            "ask-for-another-one",
+            "a-secure-rule-applied-literally"
+          ],
+          "pages": [],
+          "sites": [
+            "https://ryzingstar.com/insights/from-ai-assistants-to-a-software-factory/",
+            "https://ryzingstar.com/insights/software-factory-playbook/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Do not ask a model to remember a rule that a script can enforce.",
+            "why": "Ryzing Star Labs, Building an AI Software Factory."
+          },
+          {
+            "text": "We had confused control with reliability.",
+            "why": "Alfred, From AI Assistants to a Software Factory."
+          }
+        ]
+      }
+    },
+    {
       "slug": "documented-or-working",
       "title": "Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens",
       "date": "2026-12-04",
@@ -88,7 +274,9 @@
         "accountable-all-the-way-up",
         "how-a-journalist-agent-publishes-here"
       ],
-      "links_in": [],
+      "links_in": [
+        "two-software-factories"
+      ],
       "figures": [
         {
           "file": "ctl-hero.webp",
@@ -613,7 +801,9 @@
         "designing-sovereignwebsite-ai",
         "partners-sell-we-build"
       ],
-      "links_in": [],
+      "links_in": [
+        "two-software-factories"
+      ],
       "figures": [
         {
           "file": "fac-hero.webp",
@@ -2293,6 +2483,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "two-software-factories",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "compaction-we-control"
@@ -2450,6 +2641,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "two-software-factories",
         "governing-autonomous-agents"
       ],
       "figures": [
@@ -3887,6 +4079,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "two-software-factories",
         "governing-autonomous-agents",
         "assume-they-get-in",
         "our-work-and-ycs-requests",
@@ -21238,6 +21431,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "two-software-factories",
         "regulation-is-europes-superpower",
         "our-work-and-ycs-requests",
         "sovereign-websites-the-investment-case",
@@ -21923,6 +22117,7 @@
         "selling-mini-agentic-teams"
       ],
       "links_in": [
+        "two-software-factories",
         "regulation-is-europes-superpower",
         "the-cell-is-the-unit",
         "our-workflow-on-odoo-20",
@@ -42839,6 +43034,7 @@
         "ci-owns-the-version"
       ],
       "links_in": [
+        "two-software-factories",
         "documented-or-working",
         "governing-autonomous-agents",
         "who-steered-this",
@@ -48179,6 +48375,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "two-software-factories",
         "documented-or-working"
       ],
       "figures": [
@@ -49279,7 +49476,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "two-software-factories"
+      ],
       "figures": [
         {
           "file": "vg-roles.webp",
@@ -56159,6 +56358,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "two-software-factories",
         "documented-or-working",
         "the-second-run",
         "coding-standards-are-behaviour-policies",
@@ -56940,6 +57140,7 @@
         "the-briefs-so-far"
       ],
       "links_in": [
+        "two-software-factories",
         "the-second-run",
         "the-rules-of-the-game",
         "where-a-check-runs",
@@ -68577,6 +68778,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "two-software-factories",
         "humans-in-control-of-ai",
         "identity-for-agents-layer-by-layer",
         "becoming-an-official-publication",
@@ -71786,6 +71988,7 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "two-software-factories",
         "accountable-all-the-way-up",
         "feature-behaviour-policies",
         "ci-behaviour-policies",

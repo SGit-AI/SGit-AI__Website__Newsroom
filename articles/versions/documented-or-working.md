@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-04 | published | 2,531 | first published | this release | [current](../documented-or-working.md) |
+| **v1.0.0** | 2026-12-04 | published | 2,531 | first published | [`5aa068ab0`](https://github.com/SGit-AI/SGit-AI__Website/commit/5aa068ab02c25f19cb96995a8f42e728026667cb) | [current](../documented-or-working.md) |
 
 [← Back to the article](../documented-or-working.md) · [All articles](../index.md)
 

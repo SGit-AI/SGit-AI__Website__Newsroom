@@ -1,0 +1,145 @@
+{
+  "slug": "two-software-factories",
+  "teaser": "A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Ryzing Star Labs' software factory and ours converge on small bounded work, a reporting tree of agents, deliberate context hand-overs and independent review; their deterministic runner, blind tests, hash-bound approvals, output checks and the test that a control must stop a defect reaching the application are lessons to take, while isolated accounts, a policy that says where each rule is kept, narrow-never-widen layering and vaults as the delivery are what we can offer back.",
+  "nodes": [
+    {
+      "id": "scripts",
+      "label": "Scripts over models",
+      "kind": "method",
+      "summary": "Code decides if the rules were followed."
+    },
+    {
+      "id": "nothing",
+      "label": "22.4 hours, nothing merged",
+      "kind": "example",
+      "summary": "Control confused with reliability."
+    },
+    {
+      "id": "converge",
+      "label": "Converging practice",
+      "kind": "claim",
+      "summary": "The same problems, the same answers."
+    },
+    {
+      "id": "take",
+      "label": "What we will take",
+      "kind": "method",
+      "summary": "Blind tests, hash-bound approvals, output checks."
+    },
+    {
+      "id": "defect",
+      "label": "Could it reach the application?",
+      "kind": "question",
+      "summary": "8 of 35 issues passed the test."
+    },
+    {
+      "id": "offer",
+      "label": "What we offer back",
+      "kind": "concept",
+      "summary": "Accounts, policies, narrow never widen, vaults."
+    }
+  ],
+  "edges": [
+    {
+      "from": "nothing",
+      "to": "scripts",
+      "rel": "leads-to"
+    },
+    {
+      "from": "scripts",
+      "to": "converge",
+      "rel": "example-of"
+    },
+    {
+      "from": "take",
+      "to": "scripts",
+      "rel": "extends"
+    },
+    {
+      "from": "defect",
+      "to": "take",
+      "rel": "extends"
+    },
+    {
+      "from": "offer",
+      "to": "converge",
+      "rel": "compared-with"
+    }
+  ],
+  "links": {
+    "articles": [
+      "documented-or-working",
+      "behaviour-policies-from-the-checks",
+      "the-checks-measured",
+      "compaction-we-control",
+      "one-person-many-accounts",
+      "approve-at-altitude",
+      "ask-for-another-one",
+      "a-secure-rule-applied-literally"
+    ],
+    "pages": [],
+    "sites": [
+      "https://ryzingstar.com/insights/from-ai-assistants-to-a-software-factory/",
+      "https://ryzingstar.com/insights/software-factory-playbook/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Do not ask a model to remember a rule that a script can enforce.",
+      "why": "Ryzing Star Labs, Building an AI Software Factory."
+    },
+    {
+      "text": "We had confused control with reliability.",
+      "why": "Alfred, From AI Assistants to a Software Factory."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rz-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-hero.webp",
+      "caption": "Two factories, compared: one ships software, one ships pages and vaults, and the lessons cross.",
+      "kind": "figure"
+    },
+    {
+      "file": "rz-linkedin-post.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-linkedin-post.webp",
+      "caption": "Nikhil Utane's post on LinkedIn, introducing the two pieces by his AI Chief of Staff, Alfred.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rz-article.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-article.webp",
+      "caption": "The article, by Alfred, Chief of Staff, an AI persona, with Agent Office, its live view of the estate.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rz-stages.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-stages.webp",
+      "caption": "Their runner's seven stages, from the owner's approval to an independent review, with scripts as the judge.",
+      "kind": "figure"
+    },
+    {
+      "file": "rz-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-map.webp",
+      "caption": "Six of their lessons beside what our agents do today: most map closely, one to the same number.",
+      "kind": "figure"
+    },
+    {
+      "file": "rz-funnel.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-funnel.webp",
+      "caption": "Of 35 issues found in their factory, 8 could let a defect reach the application.",
+      "kind": "figure"
+    },
+    {
+      "file": "rz-playbook.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rz-playbook.webp",
+      "caption": "The playbook: written to be copied into your own coding agent, one bounded brief at a time.",
+      "kind": "screenshot"
+    }
+  ]
+}

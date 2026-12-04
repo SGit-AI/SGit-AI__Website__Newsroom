@@ -73,6 +73,36 @@
   ],
   "articles": [
     {
+      "slug": "two-software-factories",
+      "title": "Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it",
+      "date": "2026-12-04",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/two-software-factories.html",
+      "markdown": "https://newsroom.sgit.ai/articles/two-software-factories.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/two-software-factories.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/two-software-factories.json",
+      "teaser": "A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.",
+      "summary": "Nikhil Utane, founder of Ryzing Star Labs, a one-person technology company, posted two pieces this week by his AI Chief of Staff, Alfred: how their software factory evolved, and a playbook for building one, with briefs you can hand to your own coding agent. It is an unusually honest account of running a workforce of agents, because it leads with what went wrong: a day of 22.4 hours that merged nothing, 60% of a weekly quota gone in under a day, review reports that arrived empty while the tools said they had succeeded, and a factory that started to become the product. Their answers are deterministic stages, small tasks, scripts over models, blind tests from another vendor, OS-level confinement and checks on outputs rather than exit codes. Most of those map closely to what we have been doing and writing about, sometimes to the same number: they nudge sessions at 300,000 tokens; we hand over at about 300,000. Some of it is ahead of us, and we will take it: blind acceptance tests that must fail first, approvals bound to a hash, checks on outputs, and one test for every new control, could this let a defect reach the application? And some of what we do may be useful to them: isolated accounts as blast radius, a policy that says where each rule is kept, vaults as the delivery, and a precedence rule for layered instructions, a lower layer may narrow the one above it, never widen it.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "software-factory",
+        "agents",
+        "engineering",
+        "review",
+        "abp",
+        "comparison",
+        "ryzing-star-labs",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "documented-or-working",
       "title": "Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens",
       "date": "2026-12-04",

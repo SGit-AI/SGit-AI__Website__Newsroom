@@ -4,53 +4,53 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 1833 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 1257 | 4404 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
-| words | 2414 | 15265 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 1836 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 1260 | 4918 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
+| words | 2417 | 15261 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 120 | 345 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 1130 × `sgit.ai/about/index.html`
-- 561 × `sgit.ai/about/index.md`
-- 154 × `sgit.ai/admin/versions.html`
+- 1139 × `sgit.ai/about/index.html`
+- 562 × `sgit.ai/about/index.md`
+- 182 × `sgit.ai/admin/versions.html`
 - 98 × `sgit.ai/admin/versions.md`
 - 72 × `pki.sgit.ai/`
+- 65 × `sgit.ai/why/index.html`
+- 65 × `sgit.ai/team/index.html`
+- 58 × `sgit.ai/demos/fractal-graphs/performance.html`
 - 54 × `sgit.ai/`
-- 44 × `sgit.ai/why/index.html`
-- 44 × `sgit.ai/demos/fractal-graphs/performance.html`
-- 44 × `sgit.ai/team/index.html`
-- 40 × `sgit.ai/network/index.html`
+- 54 × `sgit.ai/network/index.html`
+- 52 × `sgit.ai/security/index.html`
+- 52 × `sgit.ai/demos/vaults/index.html`
+- 46 × `sgit.ai/skills/index.html`
+- 44 × `sgit.ai/docs/index.html`
+- 44 × `sgit.ai/compare/index.html`
+- 43 × `sgit.ai/docs/guidance/index.html`
+- 42 × `sgit.ai/docs/vault/index.html`
+- 42 × `sgit.ai/docs/briefs/index.html`
+- 42 × `sgit.ai/case-studies/index.html`
+- 42 × `sgit.ai/use-cases/index.html`
+- 42 × `sgit.ai/admin/index.html`
+- 40 × `sgit.ai/docs/credentials.html`
 - 39 × `graphs.sgit.ai/`
-- 38 × `sgit.ai/security/index.html`
-- 38 × `sgit.ai/demos/vaults/index.html`
 - 36 × `sgit.ai/api/append-lanes.html`
-- 33 × `sgit.ai/docs/credentials.html`
-- 32 × `sgit.ai/skills/index.html`
-- 30 × `sgit.ai/docs/index.html`
-- 30 × `sgit.ai/compare/index.html`
-- 29 × `sgit.ai/docs/guidance/index.html`
-- 28 × `sgit.ai/startups/business-plans.html`
-- 28 × `sgit.ai/docs/vault/index.html`
-- 28 × `sgit.ai/docs/briefs/index.html`
-- 28 × `sgit.ai/case-studies/index.html`
-- 28 × `sgit.ai/use-cases/index.html`
-- 28 × `sgit.ai/updates/index.html`
-- 28 × `sgit.ai/admin/index.html`
+- 35 × `sgit.ai/startups/business-plans.html`
+- 35 × `sgit.ai/updates/index.html`
+- 30 × `sgit.ai/demos/fractal-graphs/index.html`
+- 29 × `sgit.ai/docs/surfaces.html`
+- 28 × `sgit.ai/docs/vault/sub-vaults.html`
+- 28 × `sgit.ai/docs/limitations.html`
+- 27 × `sgit.ai/docs/vault/vault-from-javascript.html`
+- 27 × `sgit.ai/docs/vault/vault-apps.html`
+- 27 × `sgit.ai/docs/vault/static-hosting.html`
+- 25 × `sgit.ai/docs/quickstart.html`
+- 25 × `sgit.ai/docs/vault/sg-bridge.html`
 - 24 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
-- 23 × `sgit.ai/demos/fractal-graphs/index.html`
-- 22 × `sgit.ai/docs/surfaces.html`
-- 22 × `sgit.ai/docs/append-lane-messaging.html`
-- 21 × `sgit.ai/docs/vault/sub-vaults.html`
-- 21 × `sgit.ai/docs/limitations.html`
-- 20 × `sgit.ai/docs/vault/vault-from-javascript.html`
-- 20 × `sgit.ai/docs/vault/vault-apps.html`
-- 20 × `sgit.ai/docs/vault/static-hosting.html`
-- 19 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
-- 18 × `sgit.ai/docs/quickstart.html`
-- 18 × `sgit.ai/docs/vault/sg-bridge.html`
-- 18 × `sgit.ai/docs/append-lane-messaging.md`
-- 17 × `sgit.ai/docs/what-is-sgit.html`
+- 24 × `sgit.ai/docs/what-is-sgit.html`
+- 24 × `sgit.ai/docs/agents.html`
+- 23 × `sgit.ai/try/index.html`
+- 23 × `sgit.ai/catalogue/index.html`
 
 ## Network links in pages this site writes itself
 
@@ -104,10 +104,10 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `newsroom-api/index.html` (30)
 - `articles/ids.json` (24)
 - `newsroom-api/map.json` (24)
+- `desks/vaults.html` (22)
 - `admin/notes/2026-10-28__investor-sgit-ai/memo-01.md` (21)
 - `network/index.html` (21)
 - `engineering/index.html` (20)
-- `desks/vaults.html` (19)
 - `engineering/issues/067.html` (19)
 - `README.md` (18)
 - `engineering/issues/019.html` (18)

@@ -83,7 +83,9 @@ My voice memo of 25 October 2026. The PHP story site at release v0.21.6, read on
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-villager-for-the-agents)
 
-No other article links here yet.
+### Continued by
+
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](two-software-factories.md) A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

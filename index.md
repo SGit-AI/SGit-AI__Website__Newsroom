@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.247 · 566 articles since 2026-08-17; the newest is 2026-12-04. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 567 articles since 2026-08-17; the newest is 2026-12-04. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](articles/documented-or-working.md), 2026-12-04, 10 min. A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), 2026-12-04, 11 min. A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
 
 ## Five more
 
+- [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](articles/accountable-all-the-way-up.md), Startups & strategy, 2026-12-04, 9 min.
 - [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](articles/see-the-storm-coming.md), Startups & strategy, 2026-12-04, 8 min.
 - [Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold, a PDF, a review, a site or a film, delivered with the vault that made it](articles/ask-for-another-one.md), Startups & strategy, 2026-12-04, 8 min.
 - [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](articles/a-belgium-of-new-emissions.md), Startups & strategy, 2026-12-03, 9 min.
 - [Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO](articles/regulation-is-europes-superpower.md), Startups & strategy, 2026-12-03, 10 min.
-- [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](articles/classifying-our-own-control-incidents.md), Startups & strategy, 2026-12-03, 9 min.
 
 ## The last five days
 
-### Friday 4 December 2026 (4 articles)
+### Friday 4 December 2026 (5 articles)
 
+- Startups & strategy: [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), 11 min.
 - Startups & strategy: [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](articles/documented-or-working.md), 10 min.
 - Startups & strategy: [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](articles/accountable-all-the-way-up.md), 9 min.
 - Startups & strategy: [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](articles/see-the-storm-coming.md), 8 min.
@@ -96,13 +97,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (182)
+### [Startups & strategy](sections/strategy/index.md) (183)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), 2026-12-04.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](articles/documented-or-working.md), 2026-12-04.
 - [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](articles/accountable-all-the-way-up.md), 2026-12-04.
 - [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](articles/see-the-storm-coming.md), 2026-12-04.
 - [Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold, a PDF, a review, a site or a film, delivered with the vault that made it](articles/ask-for-another-one.md), 2026-12-04.
-- [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](articles/a-belgium-of-new-emissions.md), 2026-12-03.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
