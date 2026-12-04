@@ -1,0 +1,143 @@
+{
+  "slug": "ask-for-another-one",
+  "teaser": "From a hundred sovereign websites to the Factory: one request, one deliverable, delivered with its vault. The test is whether they ask for another.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "After making more than a hundred sovereign websites, we zoomed in to the Factory, where one request produces one deliverable such as a PDF, review, site or film, delivered as a vault with the prompts and a way to replicate it; services stay in beta without a price, and the product test is whether people who receive one ask for another.",
+  "nodes": [
+    {
+      "id": "sites",
+      "label": "110 sovereign websites",
+      "kind": "example",
+      "summary": "People, coaches, tools, our companies."
+    },
+    {
+      "id": "zoom",
+      "label": "Zooming in",
+      "kind": "concept",
+      "summary": "Closer to what a customer can hold."
+    },
+    {
+      "id": "factory",
+      "label": "The Factory",
+      "kind": "method",
+      "summary": "One request, one deliverable."
+    },
+    {
+      "id": "vault",
+      "label": "The vault is the delivery",
+      "kind": "concept",
+      "summary": "Result, prompts, flow, replication."
+    },
+    {
+      "id": "first",
+      "label": "We are the first customer",
+      "kind": "example",
+      "summary": "F-0001 to F-0003."
+    },
+    {
+      "id": "test",
+      "label": "Ask for another one",
+      "kind": "question",
+      "summary": "Repeat requests mean a product."
+    }
+  ],
+  "edges": [
+    {
+      "from": "factory",
+      "to": "sites",
+      "rel": "extends"
+    },
+    {
+      "from": "zoom",
+      "to": "factory",
+      "rel": "leads-to"
+    },
+    {
+      "from": "factory",
+      "to": "vault",
+      "rel": "produces"
+    },
+    {
+      "from": "first",
+      "to": "factory",
+      "rel": "example-of"
+    },
+    {
+      "from": "test",
+      "to": "factory",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-solution-not-a-problem",
+      "the-shop-that-sells-time",
+      "a-website-that-is-her",
+      "a-portfolio-with-a-film-first",
+      "designing-sovereignwebsite-ai",
+      "partners-sell-we-build"
+    ],
+    "pages": [],
+    "sites": [
+      "https://hub.sovereignweb.site/",
+      "https://hub.sovereignweb.site/directory/",
+      "https://padel.sport.sovereignweb.site/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "let's now sell the output of what we can create. So fundamentally, let's create a factory for services",
+      "why": "Dinis Cruz, 4 December 2026, 11:27 UTC."
+    },
+    {
+      "text": "we don't just deliver the result, we deliver the prompt. We deliver everything we created from it.",
+      "why": "Dinis Cruz, 4 December 2026, 11:36 UTC."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fac-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-hero.webp",
+      "caption": "One request in, one thing you can hold out, each on top of the vault that made it.",
+      "kind": "figure"
+    },
+    {
+      "file": "fac-zoom.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-zoom.webp",
+      "caption": "A month of zooming in: from one coach's link to one request, one deliverable.",
+      "kind": "figure"
+    },
+    {
+      "file": "fac-hub-directory.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-hub-directory.webp",
+      "caption": "The hub's directory: 110 public sites by group, from its last check on 25 November.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "fac-hub.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-hub.webp",
+      "caption": "The hub's front page: a site made by an agent team, in five designs, yours to keep.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "fac-padel.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-padel.webp",
+      "caption": "The Padel UK hub: how to start, this week's UK news, and coaches with sites of their own.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "fac-vault.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-vault.webp",
+      "caption": "What a delivery holds: the result, the prompts, the work, the flow and a way to make it again.",
+      "kind": "figure"
+    },
+    {
+      "file": "fac-test.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fac-test.webp",
+      "caption": "The test: someone asks for another one, shares it, or brings their own case.",
+      "kind": "figure"
+    }
+  ]
+}

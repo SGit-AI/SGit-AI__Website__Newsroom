@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-03 | minor | 2,481 | +123 / −4 words; 1 changed, 5 added, 0 removed paragraphs | this release | [what changed](regulation-is-europes-superpower/v1.1.0.md) · [current](../regulation-is-europes-superpower.md) |
+| **v1.1.0** | 2026-12-03 | minor | 2,481 | +123 / −4 words; 1 changed, 5 added, 0 removed paragraphs | [`e6f45cbc7`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6f45cbc787be2d37f7bc2c59eb2d0f6d64748db) | [what changed](regulation-is-europes-superpower/v1.1.0.md) · [current](../regulation-is-europes-superpower.md) |
 | **v1.0.0** | 2026-12-03 | published | 2,362 | first published | [`3bea9f34c`](https://github.com/SGit-AI/SGit-AI__Website/commit/3bea9f34c6f84904a9215dfccde35fb740bd10f9) |  |
 
 [← Back to the article](../regulation-is-europes-superpower.md) · [All articles](../index.md)

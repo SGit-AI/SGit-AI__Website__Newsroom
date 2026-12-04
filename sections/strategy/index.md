@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-178 articles, newest first.
+179 articles, newest first.
 
 ## December 2026
 
+- [Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold, a PDF, a review, a site or a film, delivered with the vault that made it](../../articles/ask-for-another-one.md), 2026-12-04, 8 min.
 - [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](../../articles/a-belgium-of-new-emissions.md), 2026-12-03, 9 min.
 - [Regulation is Europe's superpower, and now it can scale: how agent cells that carry the non-functional requirements, and fractal semantic graphs of the law, could make NIS2, the Cyber Resilience Act and the AI Act workable for every company, written as the start of a conversation with Cristian Tracci of ECSO](../../articles/regulation-is-europes-superpower.md), 2026-12-03, 10 min.
 - [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](../../articles/classifying-our-own-control-incidents.md), 2026-12-03, 9 min.

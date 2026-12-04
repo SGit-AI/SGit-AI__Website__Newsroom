@@ -1,0 +1,30 @@
+{
+ "slug": "ask-for-another-one",
+ "teaser": "From a hundred sovereign websites to the Factory: one request, one deliverable, delivered with its vault. The test is whether they ask for another.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "After making more than a hundred sovereign websites, we zoomed in to the Factory, where one request produces one deliverable such as a PDF, review, site or film, delivered as a vault with the prompts and a way to replicate it; services stay in beta without a price, and the product test is whether people who receive one ask for another.",
+ "nodes": [
+  {"id": "sites", "label": "110 sovereign websites", "kind": "example", "summary": "People, coaches, tools, our companies."},
+  {"id": "zoom", "label": "Zooming in", "kind": "concept", "summary": "Closer to what a customer can hold."},
+  {"id": "factory", "label": "The Factory", "kind": "method", "summary": "One request, one deliverable."},
+  {"id": "vault", "label": "The vault is the delivery", "kind": "concept", "summary": "Result, prompts, flow, replication."},
+  {"id": "first", "label": "We are the first customer", "kind": "example", "summary": "F-0001 to F-0003."},
+  {"id": "test", "label": "Ask for another one", "kind": "question", "summary": "Repeat requests mean a product."}
+ ],
+ "edges": [
+  {"from": "factory", "to": "sites", "rel": "extends"},
+  {"from": "zoom", "to": "factory", "rel": "leads-to"},
+  {"from": "factory", "to": "vault", "rel": "produces"},
+  {"from": "first", "to": "factory", "rel": "example-of"},
+  {"from": "test", "to": "factory", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["a-solution-not-a-problem", "the-shop-that-sells-time", "a-website-that-is-her", "a-portfolio-with-a-film-first", "designing-sovereignwebsite-ai", "partners-sell-we-build"],
+  "pages": [],
+  "sites": ["https://hub.sovereignweb.site/", "https://hub.sovereignweb.site/directory/", "https://padel.sport.sovereignweb.site/"]
+ },
+ "quotes": [
+  {"text": "let's now sell the output of what we can create. So fundamentally, let's create a factory for services", "why": "Dinis Cruz, 4 December 2026, 11:27 UTC."},
+  {"text": "we don't just deliver the result, we deliver the prompt. We deliver everything we created from it.", "why": "Dinis Cruz, 4 December 2026, 11:36 UTC."}
+ ]
+}
