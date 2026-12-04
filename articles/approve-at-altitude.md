@@ -168,6 +168,8 @@ Article No. 170 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [approve-at-altitude.jpg](banners/approve-at-altitude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (142 of 150 characters): Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

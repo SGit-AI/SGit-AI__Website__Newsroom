@@ -105,6 +105,8 @@ Article No. 231 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [agent-behaviour-policies-move-to-the-open-security-summit.jpg](banners/agent-behaviour-policies-move-to-the-open-security-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (115 of 150 characters): Agent Behaviour Policies move to the Open Security Summit: the first hosted project of a community interest company
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

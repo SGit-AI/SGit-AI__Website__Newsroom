@@ -132,6 +132,8 @@ Article No. 461 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [paid-by-the-read.jpg](banners/paid-by-the-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (134 of 150 characters): Paid by the read: a proposal to news editors who want more revenue from the journalism they already make, without another subscription
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

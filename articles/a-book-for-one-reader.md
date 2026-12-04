@@ -95,6 +95,8 @@ Article No. 200 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [a-book-for-one-reader.jpg](banners/a-book-for-one-reader.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (138 of 150 characters): A book for one reader: a personalised edition of Generation Z Developers, assembled by an agent for one person, and paid for as it is read
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

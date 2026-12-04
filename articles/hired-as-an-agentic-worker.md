@@ -91,6 +91,8 @@ Article No. 520 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [hired-as-an-agentic-worker.jpg](banners/hired-as-an-agentic-worker.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (137 of 150 characters): Hired as an agentic worker: what a sovereign website offers someone looking for a job, from a better CV that shows the depth of your work
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

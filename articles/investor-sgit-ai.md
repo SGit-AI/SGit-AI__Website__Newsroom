@@ -110,6 +110,8 @@ Article No. 322 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [investor-sgit-ai.jpg](banners/investor-sgit-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (139 of 150 characters): investor.sgit.ai: a brief for a website where investors and founders use our tools, not read about them, with the news, contracts as graphs
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

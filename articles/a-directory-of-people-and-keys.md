@@ -141,6 +141,8 @@ Article No. 195 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [a-directory-of-people-and-keys.jpg](banners/a-directory-of-people-and-keys.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (118 of 150 characters): A directory of people and their keys: pki.sgit.ai for the people I work with, verified by me first, then by each other
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

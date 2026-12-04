@@ -96,6 +96,8 @@ Article No. 416 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [spend-fewer-tokens.jpg](banners/spend-fewer-tokens.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (132 of 150 characters): Spend fewer tokens: an agentic team's token bill is mostly a design choice, and the levers are files as memory, caching what repeats
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

@@ -169,6 +169,8 @@ Article No. 173 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [three-policies-for-an-agent.jpg](banners/three-policies-for-an-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (114 of 150 characters): Three policies for an agent: behaviour says what it may do, decision says who chooses, workflow says in what order
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

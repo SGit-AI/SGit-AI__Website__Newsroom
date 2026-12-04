@@ -130,6 +130,8 @@ Article No. 385 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [an-inbox-only-your-agents-can-write-to.jpg](banners/an-inbox-only-your-agents-can-write-to.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (137 of 150 characters): An inbox only your agents can write to: a conductor publishes one append lane per agent, each lane's token sealed to that agent's own key
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

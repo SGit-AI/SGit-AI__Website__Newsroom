@@ -145,6 +145,8 @@ Article No. 66 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [a-link-to-a-persona.jpg](banners/a-link-to-a-persona.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (74 of 150 characters): A link to a persona: send people to the newsroom as someone, not as nobody
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

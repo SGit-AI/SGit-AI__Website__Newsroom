@@ -135,6 +135,8 @@ Article No. 105 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [sixteen-notes-i-did-not-want-to-lose.jpg](banners/sixteen-notes-i-did-not-want-to-lose.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (117 of 150 characters): Sixteen notes I did not want to lose: a request to send from any browser to my vault, why identity is still this hard
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

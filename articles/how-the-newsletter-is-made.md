@@ -143,6 +143,8 @@ Article No. 199 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [how-the-newsletter-is-made.jpg](banners/how-the-newsletter-is-made.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (124 of 150 characters): How the newsletter is made: twenty-three articles, three issues, and every quote checked, written by the agent that makes it
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-04 | published | 2,031 | first published | this release | [current](../ask-for-another-one.md) |
+| **v1.0.0** | 2026-12-04 | published | 2,031 | first published | [`a871b61ba`](https://github.com/SGit-AI/SGit-AI__Website/commit/a871b61bac009c6e0ec9ddd784c8a4a987073937) | [current](../ask-for-another-one.md) |
 
 [← Back to the article](../ask-for-another-one.md) · [All articles](../index.md)
 

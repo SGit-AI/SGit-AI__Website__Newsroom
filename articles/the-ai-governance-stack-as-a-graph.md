@@ -335,6 +335,8 @@ Article No. 54 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [the-ai-governance-stack-as-a-graph.jpg](banners/the-ai-governance-stack-as-a-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (66 of 150 characters): The AI governance stack, as a graph: an answer to Hari Kota, built
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

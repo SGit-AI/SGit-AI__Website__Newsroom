@@ -91,6 +91,8 @@ Article No. 282 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [a-villager-for-the-agents.jpg](banners/a-villager-for-the-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (146 of 150 characters): A villager for the agents: a daily agent that does nothing but look for what to refactor and improve, because task-focused agents rarely step back
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

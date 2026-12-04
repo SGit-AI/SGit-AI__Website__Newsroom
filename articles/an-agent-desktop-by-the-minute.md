@@ -160,6 +160,8 @@ Article No. 37 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [an-agent-desktop-by-the-minute.jpg](banners/an-agent-desktop-by-the-minute.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (72 of 150 characters): A locked-down desktop for an agent, by the minute, is still hard to rent
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

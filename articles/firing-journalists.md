@@ -120,6 +120,8 @@ Article No. 83 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [firing-journalists.jpg](banners/firing-journalists.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (145 of 150 characters): Firing journalists is the worst thing a publication can do: what a hiring decision says about where a publisher is going, and who to hire instead
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

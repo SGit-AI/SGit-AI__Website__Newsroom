@@ -157,6 +157,8 @@ Article No. 440 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [a-website-that-is-her.jpg](banners/a-website-that-is-her.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (149 of 150 characters): A website that is her: how Yiheng Wang's site was made in three passes in one evening, by the site factory, five design agents and then her own agent
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

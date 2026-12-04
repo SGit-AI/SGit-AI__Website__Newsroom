@@ -114,6 +114,8 @@ Article No. 357 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-lab-that-redesigned-the-book.jpg](banners/the-lab-that-redesigned-the-book.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (124 of 150 characters): The lab that redesigned the book: how The Ultimate Insider stopped looking like a book from the 1980s, in thirty experiments
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

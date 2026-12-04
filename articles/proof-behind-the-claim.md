@@ -115,6 +115,8 @@ Article No. 6 · [start a reading list with it](https://newsroom.sgit.ai/for/mak
 
 **Posting this article on LinkedIn?** The cover is [proof-behind-the-claim.jpg](banners/proof-behind-the-claim.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (83 of 150 characters): The proof is two clicks behind the claim, what the homepage gets wrong, and the fix
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

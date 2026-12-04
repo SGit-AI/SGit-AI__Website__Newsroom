@@ -121,6 +121,8 @@ Article No. 447 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [relate-debriefed.jpg](banners/relate-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (132 of 150 characters): Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

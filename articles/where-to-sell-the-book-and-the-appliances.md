@@ -98,6 +98,8 @@ Article No. 506 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [where-to-sell-the-book-and-the-appliances.jpg](banners/where-to-sell-the-book-and-the-appliances.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (140 of 150 characters): Where to sell the book and the appliances: a map of the places a UK author and maker can sell physical products, printed copies of One Human
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

@@ -104,6 +104,8 @@ Article No. 396 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [town-planners-for-mission-critical-code.jpg](banners/town-planners-for-mission-critical-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (133 of 150 characters): Town planners for mission-critical code: the US ground stop of 13 November is a case for teams that read, certify and test every line
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

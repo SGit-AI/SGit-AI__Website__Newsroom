@@ -119,6 +119,8 @@ Article No. 215 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-graph-companies.jpg](banners/the-graph-companies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (133 of 150 characters): The graph companies: many of the most valuable companies in the world are graphs, of links, people, products, payments and ontologies
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

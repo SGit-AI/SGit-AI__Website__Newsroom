@@ -128,6 +128,8 @@ Article No. 459 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [any-data-with-any-data.jpg](banners/any-data-with-any-data.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (141 of 150 characters): Any data, with any data: why I am now comfortable saying we can connect any data source with any other, the nine steps from access to a vault
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

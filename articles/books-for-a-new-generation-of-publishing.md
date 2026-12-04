@@ -153,6 +153,8 @@ Article No. 327 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [books-for-a-new-generation-of-publishing.jpg](banners/books-for-a-new-generation-of-publishing.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (118 of 150 characters): A book that looks like the team that made it: what the best visual books, Leanpub's Markua and learning research teach
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

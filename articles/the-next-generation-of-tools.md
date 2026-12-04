@@ -135,6 +135,8 @@ Article No. 550 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-next-generation-of-tools.jpg](banners/the-next-generation-of-tools.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (105 of 150 characters): The next generation of tools: from Code Red to ARTEX, each wave cut the skill needed and raised the scale
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

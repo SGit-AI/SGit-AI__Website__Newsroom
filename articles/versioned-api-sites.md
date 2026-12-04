@@ -120,6 +120,8 @@ Article No. 533 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [versioned-api-sites.jpg](banners/versioned-api-sites.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (128 of 150 characters): Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

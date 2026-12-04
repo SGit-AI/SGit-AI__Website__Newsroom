@@ -123,6 +123,8 @@ Article No. 432 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [specialist-agents-for-every-team.jpg](banners/specialist-agents-for-every-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (130 of 150 characters): Specialist agents for every team: long-lived agents that keep one skill, design, UX, code, security, behaviour policies or writing
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

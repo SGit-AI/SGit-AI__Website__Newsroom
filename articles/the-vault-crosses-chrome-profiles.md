@@ -120,6 +120,8 @@ Article No. 99 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [the-vault-crosses-chrome-profiles.jpg](banners/the-vault-crosses-chrome-profiles.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (122 of 150 characters): The vault crosses Chrome profiles: state and memory between browser sessions, found by using it rather than by building it
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

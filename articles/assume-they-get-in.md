@@ -110,6 +110,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#assume-the
 
 ### Continued by
 
+- [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](see-the-storm-coming.md) Potential impact should be a forecast, like a weather warning, and the real major incident is the one that hits you without warning.
 - [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](governing-autonomous-agents.md) Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.
 - [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](bigid-tech-debrief.md) BigID finds and ranks the data and secrets an AI agent could reach; our policies and keys shrink it. And we can help make the business case.
 
@@ -118,6 +119,8 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#assume-the
 Article No. 559 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=559)
 
 **Posting this article on LinkedIn?** The cover is [assume-they-get-in.jpg](banners/assume-they-get-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (130 of 150 characters): Assume they get in: what an AI agent's exposed credentials could unlock, and how we design our agents so the answer is very little
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

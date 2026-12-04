@@ -113,6 +113,8 @@ Article No. 312 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-legal-ai-services-map.jpg](banners/the-legal-ai-services-map.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (125 of 150 characters): The legal AI services map: 44 companies scored on who does the work, who stands behind it, and whether an agent can hire them
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

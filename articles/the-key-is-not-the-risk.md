@@ -118,6 +118,8 @@ Article No. 247 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-key-is-not-the-risk.jpg](banners/the-key-is-not-the-risk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (149 of 150 characters): The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

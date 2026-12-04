@@ -105,9 +105,14 @@ in archive/ (archive.py makes it). Anything else in the way stops the run.
      side by side as click-to-play players, with a line naming every channel the film is on, from the catalogue
      admin/content/videos/catalogue.json (admin/build/video_catalogue.py, which also writes videos/index.html); in the
      markdown twins, a caption and the links.
+  19. The "Posting this article on LinkedIn?" box, in the page and its markdown twin, adds a line "LinkedIn title (N of
+     150 characters)" with a title LinkedIn will take: the one written for the slug in admin/content/linkedin/titles.json,
+     else the page title if it fits, else the title cut back at a clause. When the generator moves here, this goes into
+     linkedin_kit().
 """
 import argparse
 import hashlib
+import html as html_lib
 import json
 import posixpath
 import re
@@ -539,6 +544,61 @@ def show_cover(text):
                                   f'width="1920" height="1080" style="{COVER_STYLE}"></a>{m.group(3)}'), text, count=1)
 
 
+# Item 19: the LinkedIn box offers a title LinkedIn will take (it allows about 150 characters).
+LI_MAX = 150
+LI_TITLES = ROOT / "admin" / "content" / "linkedin" / "titles.json"
+_li_titles = None
+
+
+def li_title(slug, title):
+    """The hand-written title for this slug, else the title if it fits, else the title cut back at a clause."""
+    global _li_titles
+    if _li_titles is None:
+        _li_titles = json.loads(LI_TITLES.read_text(encoding="utf-8")) if LI_TITLES.exists() else {}
+    own = _li_titles.get(slug)
+    if own:
+        if len(own) > LI_MAX:
+            sys.exit(f"sync: {LI_TITLES.name}: the LinkedIn title for {slug} is {len(own)} characters, over {LI_MAX}")
+        return own
+    if len(title) <= LI_MAX:
+        return title
+    head = title[:LI_MAX + 1]
+    cut = max(head.rfind(", "), head.rfind(": "), head.rfind("; "))
+    if cut < 60:
+        cut = head.rfind(" ")
+    return title[:cut].rstrip(" ,:;")
+
+
+KIT_TITLE_STYLE = "display:block;margin:.6rem 0 0"
+
+
+def kit_title(text, dest_file, kind):
+    m_slug = re.fullmatch(r"articles/([^/]+)\.(?:html|md)", dest_file)
+    if not m_slug or "lkit-title" in text or "LinkedIn title" in text or KIT_LAST not in text:
+        return text
+    if kind == "html":
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        if not h1:
+            return text
+        title = html_lib.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
+        t = li_title(m_slug.group(1), " ".join(title.split()))
+        add = (f'<span class="lkit-title" style="{KIT_TITLE_STYLE}"><b>LinkedIn title</b> ({len(t)} of {LI_MAX} '
+               f'characters): <span style="user-select:all">{html_lib.escape(t, quote=False)}</span></span>')
+        box = re.search(r'<aside class="lkit" aria-label="For LinkedIn">.*?</aside>', text, re.S)
+        if not box or KIT_LAST not in box.group(0):
+            return text
+        new = box.group(0).replace(KIT_LAST, KIT_LAST + add, 1)
+        return text[:box.start()] + new + text[box.end():]
+    heads = re.findall(r"^# (.+)$", text, re.M)   # the first is the twin's title line, the second the article's
+    if not heads:
+        return text
+    t = li_title(m_slug.group(1), heads[-1 if len(heads) > 1 else 0].strip())
+    line = next((ln for ln in text.split("\n") if ln.startswith("**Posting this article on LinkedIn?**")), None)
+    if not line or KIT_LAST not in line:
+        return text
+    return text.replace(line, line + f"\n\n**LinkedIn title** ({len(t)} of {LI_MAX} characters): {t}", 1)
+
+
 def issue_foot(text, dest_file, kind):
     if kind not in ("html", "md") or not ISSUE_PAGE.fullmatch(dest_file):
         return text
@@ -628,6 +688,7 @@ def transform(text, src_file, dest_file, kind):
         text = apply_text_overrides(text, dest_file, "html")
         text = issue_foot(text, dest_file, "html")
         text = show_cover(text)                                  # item 17
+        text = kit_title(text, dest_file, "html")                # item 19
         if dest_file.startswith("articles/"):
             text = vault_video.html_text(text, dest_file)        # item 14
             text = youtube_embed.html_text(text, dest_file)      # item 15
@@ -648,6 +709,7 @@ def transform(text, src_file, dest_file, kind):
         text = numbered(text, dest_file, "md")
         text = apply_text_overrides(text, dest_file, "md")
         text = issue_foot(text, dest_file, "md")
+        text = kit_title(text, dest_file, "md")                  # item 19
         if dest_file.startswith("articles/"):
             text = vault_video.md_text(text)                       # item 14
             text = youtube_embed.md_text(text)                     # item 15

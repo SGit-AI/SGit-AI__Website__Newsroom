@@ -1,0 +1,122 @@
+{
+  "slug": "see-the-storm-coming",
+  "teaser": "Potential impact should be a forecast, like a weather warning, and the real major incident is the one that hits you without warning.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Potential impact should be forecast before anything happens, as weather services forecast what a storm could do and how likely it is; run P3s as P1s because near misses share the causes of disasters; and treat surprise as severity, because the major incident is the one nobody saw coming or decided about.",
+  "nodes": [
+    {
+      "id": "forecast",
+      "label": "Potential impact as a forecast",
+      "kind": "concept",
+      "summary": "Made before, not reconstructed after."
+    },
+    {
+      "id": "weather",
+      "label": "Impact-based weather warnings",
+      "kind": "example",
+      "summary": "Impact and likelihood, a colour, an action."
+    },
+    {
+      "id": "surprise",
+      "label": "The unseen storm",
+      "kind": "claim",
+      "summary": "Surprise is the severity that matters."
+    },
+    {
+      "id": "p3p1",
+      "label": "P3s as P1s",
+      "kind": "method",
+      "summary": "Same causes, different luck."
+    },
+    {
+      "id": "abp",
+      "label": "The agent's forecast",
+      "kind": "method",
+      "summary": "Mandate, reach, gap and what holds it."
+    },
+    {
+      "id": "question",
+      "label": "Was it in the forecast?",
+      "kind": "question",
+      "summary": "The first question after any incident."
+    }
+  ],
+  "edges": [
+    {
+      "from": "weather",
+      "to": "forecast",
+      "rel": "example-of"
+    },
+    {
+      "from": "forecast",
+      "to": "surprise",
+      "rel": "leads-to"
+    },
+    {
+      "from": "p3p1",
+      "to": "forecast",
+      "rel": "compared-with"
+    },
+    {
+      "from": "abp",
+      "to": "forecast",
+      "rel": "produces"
+    },
+    {
+      "from": "question",
+      "to": "surprise",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "classifying-our-own-control-incidents",
+      "assume-they-get-in",
+      "what-can-your-agent-reach"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.metoffice.gov.uk/blog/2025/how-are-weather-warnings-categorised",
+      "https://weather.metoffice.gov.uk/guides/warnings",
+      "https://www.metoffice.gov.uk/blog/2025/when-and-why-do-we-issue-weather-warnings"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "not just what the weather will be, but what it could do",
+      "why": "Met Office, How are weather warnings categorised?"
+    },
+    {
+      "text": "The only difference is luck.",
+      "why": "Dinis Cruz, incident handling series, part 1, February 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "inc-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-hero.webp",
+      "caption": "See the storm coming: the forecast on the screen, and the town already preparing.",
+      "kind": "figure"
+    },
+    {
+      "file": "inc-matrix.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-matrix.webp",
+      "caption": "Impact against likelihood, and three colours that each ask for an action. An illustration, not the Met Office's matrix.",
+      "kind": "figure"
+    },
+    {
+      "file": "inc-two.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-two.webp",
+      "caption": "The same storm, seen and unseen: one with a forecast, a plan and a decision, one with none.",
+      "kind": "figure"
+    },
+    {
+      "file": "inc-quad.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-quad.webp",
+      "caption": "Impact against foresight: seen and small is practice; unseen and big is the real major incident.",
+      "kind": "figure"
+    }
+  ]
+}
