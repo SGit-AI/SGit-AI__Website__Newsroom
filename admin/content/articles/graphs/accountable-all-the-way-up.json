@@ -1,0 +1,30 @@
+{
+ "slug": "accountable-all-the-way-up",
+ "teaser": "A reply to Yair Millenbach: every agent needs a named human owner, and every risk a chain of acceptances from the operator to the board.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "Writing an agent's scope down first is necessary but a rule cannot be accountable; every feasible path is a risk that must be accepted, funded or fixed by a named person for a stated interval, with silence escalating, in fractal registers linked from the operator to the board, while approvals flow down as envelopes a lower level may narrow but never widen.",
+ "nodes": [
+  {"id": "owner", "label": "A named human owner", "kind": "claim", "summary": "A rule cannot be accountable."},
+  {"id": "doors", "label": "Accept, fund or fix", "kind": "method", "summary": "No deny button; silence escalates."},
+  {"id": "interval", "label": "The interval is the decision", "kind": "concept", "summary": "Four hours is an incident."},
+  {"id": "fractal", "label": "Fractal risk registers", "kind": "concept", "summary": "One per accepting role, linked."},
+  {"id": "envelope", "label": "Approve at altitude", "kind": "method", "summary": "Narrow, never widen."},
+  {"id": "vaults", "label": "Two public vaults", "kind": "example", "summary": "The replay and the explorer."}
+ ],
+ "edges": [
+  {"from": "doors", "to": "owner", "rel": "depends-on"},
+  {"from": "interval", "to": "doors", "rel": "extends"},
+  {"from": "fractal", "to": "owner", "rel": "answers"},
+  {"from": "envelope", "to": "fractal", "rel": "compared-with"},
+  {"from": "vaults", "to": "fractal", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["classifying-our-own-control-incidents", "see-the-storm-coming", "approve-at-altitude", "approved-business-mandates"],
+  "pages": [],
+  "sites": ["https://risks.sgit.ai/", "https://graphs.sgit.ai/v1/docs/fractal-risk-registers.html", "https://sgit.ai/demos/vaults/risk-acceptance/index.html", "https://sgit.ai/demos/vaults/risk-graph-explorer/index.html", "https://leanpub.com/secdevops"]
+ },
+ "quotes": [
+  {"text": "Wherever there is a stakeholder accepting a risk, that entity needs a register.", "why": "graphs.sgit.ai, Fractal Risk Registers."},
+  {"text": "You cannot deny a risk. You can only say how long you accept it.", "why": "risks.sgit.ai."}
+ ]
+}

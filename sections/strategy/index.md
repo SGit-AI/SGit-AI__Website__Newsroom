@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-180 articles, newest first.
+181 articles, newest first.
 
 ## December 2026
 
+- [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](../../articles/accountable-all-the-way-up.md), 2026-12-04, 9 min.
 - [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](../../articles/see-the-storm-coming.md), 2026-12-04, 8 min.
 - [Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold, a PDF, a review, a site or a film, delivered with the vault that made it](../../articles/ask-for-another-one.md), 2026-12-04, 8 min.
 - [A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place](../../articles/a-belgium-of-new-emissions.md), 2026-12-03, 9 min.

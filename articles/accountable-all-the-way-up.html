@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom</title>
+<meta name="description" content="When I posted our classification of our own agent incidents on LinkedIn, Yair Millenbach, a CIO in regulated industries, wrote that writing the scope down before the agent runs is the sensible bit, and that it also has to name a human owner who is accountable, not just whatever rule the agent happens to keep. I agree, and my reply was that the risks have to be linked, approved and accepted from the operator to the business owners, all the way to the C-level. This article is that workflow, which we have been building and publishing for months. There is no deny button: every risk is accepted, funded or fixed, by a named person, for a stated interval, and silence escalates. Each altitude keeps its own register in its own words, joined to the ones above and below it, so a risk in an agent's permissions arrives at the board without anybody having to report it. Approvals are fractal too: a lower level may narrow what the level above it allows, never widen it. Two published vaults show it working: one replays a single risk over six weeks, and one computes who holds what, from the SRE on call to the board.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/accountable-all-the-way-up.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/accountable-all-the-way-up.html">
+<meta property="og:title" content="Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom">
+<meta property="og:description" content="When I posted our classification of our own agent incidents on LinkedIn, Yair Millenbach, a CIO in regulated industries, wrote that writing the scope down before the agent runs is the sensible bit, and that it also has to name a human owner who is accountable, not just whatever rule the agent happens to keep. I agree, and my reply was that the risks have to be linked, approved and accepted from the operator to the business owners, all the way to the C-level. This article is that workflow, which we have been building and publishing for months. There is no deny button: every risk is accepted, funded or fixed, by a named person, for a stated interval, and silence escalates. Each altitude keeps its own register in its own words, joined to the ones above and below it, so a risk in an agent's permissions arrives at the board without anybody having to report it. Approvals are fractal too: a lower level may narrow what the level above it allows, never widen it. Two published vaults show it working: one replays a single risk over six weeks, and one computes who holds what, from the SRE on call to the board.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/accountable-all-the-way-up.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/accountable-all-the-way-up.jpg">
+<link rel="alternate" type="text/markdown" href="accountable-all-the-way-up.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom", "headline": "Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom", "description": "When I posted our classification of our own agent incidents on LinkedIn, Yair Millenbach, a CIO in regulated industries, wrote that writing the scope down before the agent runs is the sensible bit, and that it also has to name a human owner who is accountable, not just whatever rule the agent happens to keep. I agree, and my reply was that the risks have to be linked, approved and accepted from the operator to the business owners, all the way to the C-level. This article is that workflow, which we have been building and publishing for months. There is no deny button: every risk is accepted, funded or fixed, by a named person, for a stated interval, and silence escalates. Each altitude keeps its own register in its own words, joined to the ones above and below it, so a risk in an agent's permissions arrives at the board without anybody having to report it. Approvals are fractal too: a lower level may narrow what the level above it allows, never widen it. Two published vaults show it working: one replays a single risk over six weeks, and one computes who holds what, from the SRE on call to the board.", "url": "https://newsroom.sgit.ai/articles/accountable-all-the-way-up.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/index.html#all">Every article</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../newsroom/index.html">How it runs<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../newsroom/index.html#roles">The roles</a>
+      <a class="sl" href="../newsroom/policies.html">Behaviour policies</a>
+      <a class="sl" href="../newsroom/publish.html">How to publish</a>
+      <a class="sl" href="../newsroom/board.html">The board</a>
+      <a class="sl" href="../newsroom/log.html">The run log</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review: ChatGPT, Perplexity and the gate</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../design/index.html">Design<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../thesis/index.html">The thesis: sell the graph</a>
+      <a class="sl" href="../corrections/index.html">Corrections must propagate</a>
+      <a class="sl" href="../provenance/index.html">Provenance is the product</a>
+      <a class="sl" href="../economics/index.html">Paying the fact creator</a>
+      <a class="sl" href="../rights/index.html">Content rights: CC-Signed</a>
+      <a class="sl" href="../databases/index.html">Databases with no server</a>
+      <a class="sl" href="../shipped/index.html">What runs, what is designed</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../replicate/index.html">Replicate<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../meter/index.html">SG Meter: the reading meter</a>
+      <a class="sl" href="../meter/security.html">The meter's security model</a>
+      <a class="sl" href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+      <a class="sl" href="../demos/vaults/newsroom-synthetic-users/index.html">The study: five readers tested this site</a>
+      <a class="sl" href="../mvps/seed-companies.html">Seed companies</a>
+      <a class="sl" href="../newsroom-api/index.html">The reader API: a map, and a review</a>
+      <a class="sl" href="../passkey/index.html">The passkey lab</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../archive/index.html">The archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../world-news-day/stories/free-to-republish-is-not-a-licence.html">World News Day: free to republish is not a licence</a>
+      <a class="sl" href="../world-news-day/method.html">World News Day: the method</a>
+      <a class="sl" href="../archive/2026-08-22-home.html">The first home page (Aug 2026)</a>
+      <a class="sl" href="../governance/index.html">The Governance Wire (Aug 2026)</a>
+      <a class="sl" href="../portugal/index.html">Portugal Startups (Sep 2026)</a>
+      <a class="sl" href="../documents/index.html">The brief pack (Aug 2026)</a>
+      <a class="sl" href="../library/index.html">The library: prior art (2025)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/participant.html">About<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      <a class="sl" href="../engineering/index.html">Engineering: issues &amp; releases</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board</p>
+ <h1>Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-04 &middot; <a href="versions/accountable-all-the-way-up.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.246</a> &middot; <span class="chip">risk</span><span class="chip">risk-acceptance</span><span class="chip">fractal-risk-registers</span><span class="chip">accountability</span><span class="chip">agents</span><span class="chip">abp</span><span class="chip">riskmandate</span><span class="chip">governance</span><span class="chip">vaults</span><span class="chip">reply</span><span class="chip">article</span></p>
+ <p class="abstract"><em><b>Abstract:</b> When I posted our classification of our own agent incidents on LinkedIn, Yair Millenbach, a CIO in regulated industries, wrote that writing the scope down before the agent runs is the sensible bit, and that it also has to name a human owner who is accountable, not just whatever rule the agent happens to keep. I agree, and my reply was that the risks have to be linked, approved and accepted from the operator to the business owners, all the way to the C-level. This article is that workflow, which we have been building and publishing for months. There is no deny button: every risk is accepted, funded or fixed, by a named person, for a stated interval, and silence escalates. Each altitude keeps its own register in its own words, joined to the ones above and below it, so a risk in an agent's permissions arrives at the board without anybody having to report it. Approvals are fractal too: a lower level may narrow what the level above it allows, never widen it. Two published vaults show it working: one replays a single risk over six weeks, and one computes who holds what, from the SRE on call to the board.</em></p>
+<figure class="shot" data-shot="rsk-hero.webp" data-dir="images/" data-alt="One risk, signed for on every floor, from the agent&#x27;s run to the board." data-kind="figure"><figcaption>One risk, signed for on every floor, from the agent's run to the board.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Yair Millenbach's point:</b> writing the scope down first is right, and it also has to name a human owner who is accountable.</li>
+<li><b>My answer:</b> the risks have to be linked, approved and accepted from the operator to the business owners, all the way to the C-level.</li>
+<li><b>There is no deny button.</b> Accept for an interval, fund the work, or fix it, with a name against it. Silence escalates.</li>
+<li><b>The interval is the decision:</b> four hours is an incident, a month is a funded project, six months is a named decision to wait.</li>
+<li><b>Registers are fractal:</b> each accepting role has its own, in its own words, joined to the ones above and below.</li>
+<li><b>Approve at altitude:</b> a lower level may narrow what the level above allows, never widen it.</li>
+<li><b>It runs today in two public vaults,</b> one replaying a risk over six weeks, one computing who holds what up to the board.</li>
+</ul>
+<h2 id="thread">The thread</h2>
+<figure class="shot shot--narrow" data-shot="rsk-linkedin-thread.webp" data-dir="images/" data-alt="Yair Millenbach&#x27;s comment on the post, and my reply, on LinkedIn." data-kind="screenshot"><figcaption>Yair Millenbach's comment on the post, and my reply, on LinkedIn.</figcaption></figure>
+<p>I posted <a href="classifying-our-own-control-incidents.html">classifying our own control incidents</a> on LinkedIn this week. Its argument is that most of what an assessor reconstructs after an AI control incident, what the agent was asked to do and what it could reach, should be written down before it runs, in an <a href="https://abp.sgit.ai/what-is-an-abp/index.html">Agent Behaviour Policy</a>.</p>
+<p>Yair Millenbach, a CIO in regulated industries, healthcare, medtech and defence among them, commented: "writing the scope down before the agent runs is the sensible bit. I think it also has to name a human owner who is accountable, not just whatever rule the agent happens to keep…"</p>
+<p>He is right, and it is the part people skip. My reply: "absolutely, and the risks have to be linked, approved and accepted from the operator to the business owners .... all the way to the C-Level execs."</p>
+<p>That reply is a workflow we have been building and writing about for a long time. This is it, in one place.</p>
+<h2 id="owner">A rule is not an owner</h2>
+<p>A behaviour policy says what an agent may do and what holds it back. It can be precise, signed and enforced. But a rule cannot be accountable. When the rule is wrong, or too wide, or meets a case nobody imagined, somebody has to have said: I know this is possible, I accept it, until this date.</p>
+<p>So every policy produces risks. In <a href="see-the-storm-coming.html">see the storm coming</a> I described the gap between an agent's mandate and its reach, and what holds each row of that gap: nothing, an expectation, a setting the agent's own account can change, or a boundary enforced above the agent. Every row that is not held by a boundary is a feasible path, and every feasible path is a risk somebody is carrying, whether they know it or not.</p>
+<p>The question Yair is asking is: who? And the answer cannot be "the agent's owner" in general. It has to be a named person, and then the person above them, and so on.</p>
+<h2 id="doors">There is no deny button</h2>
+<figure class="shot" data-shot="rsk-doors.webp" data-dir="images/" data-alt="Accept for an interval, fund the work or fix it. Denying is not an option, and silence moves up." data-kind="figure"><figcaption>Accept for an interval, fund the work or fix it. Denying is not an option, and silence moves up.</figcaption></figure>
+<p>The founding idea, as <a href="https://risks.sgit.ai/">risks.sgit.ai</a> puts it: "You cannot deny a risk. You can only say how long you accept it." If the agent's role can write to the ledger, no meeting can decide otherwise. So there are three doors, each with a name against it:</p>
+<ol>
+<li><b>Accept it,</b> personally, for a stated interval.</li>
+<li><b>Fund</b> the work that will reduce it.</li>
+<li><b>Fix</b> it, so the facts that make it true stop holding.</li>
+</ol>
+<p>Deferral is not a fourth door. A risk nobody has accepted is critical: it rests on whoever is nearest, and it rolls up to their boss, and then to theirs, until somebody signs. And nobody can accept on anybody else's behalf.</p>
+<h2 id="interval">The interval is the decision</h2>
+<figure class="shot" data-shot="rsk-ladder.webp" data-dir="images/" data-alt="Six intervals, each naming a different response: an hour for data, four hours for an incident, a month by default." data-kind="figure"><figcaption>Six intervals, each naming a different response: an hour for data, four hours for an incident, a month by default.</figcaption></figure>
+<p>Accepting is never open-ended, and the length is not a detail: it is the decision. On the published ladder, one hour means "I need more data"; four hours is a priority-one incident; one to two weeks is a funded project for a team that exists; one month is the default, "assemble and fund"; six months is a legitimate decision to wait, with a name on it.</p>
+<p>When the interval ends, nothing silently continues. The same decision comes back to the same desk. Accept again, fund or fix; if nobody does anything, it goes up a level. That is how this joins up with how I run incidents: a short acceptance <em>is</em> an incident, and running P3s as P1s is the same reflex.</p>
+<h2 id="altitudes">One risk, every altitude</h2>
+<figure class="shot" data-shot="rsk-altitudes.webp" data-dir="images/" data-alt="The same risk in six registers, each in its own words, with a holder and an interval, joined by &quot;leads to&quot;." data-kind="figure"><figcaption>The same risk in six registers, each in its own words, with a holder and an interval, joined by "leads to".</figcaption></figure>
+<p>This is the fractal part. A risk at the board is written in the board's language: loss of customer funds, a regulatory penalty. Nobody can fix that line directly. Underneath it are the business risk that payments can be corrupted, the operational risk that an agent can change production irreversibly, and the technical risk that the agent's role can write to the ledger with no approval step.</p>
+<p>The rule, from our <a href="https://graphs.sgit.ai/v1/docs/fractal-risk-registers.html">fractal risk registers</a> work: "Wherever there is a stakeholder accepting a risk, that entity needs a register." Registers use "the same grammar and tooling at every altitude". A person's register is "all the risks that bubble up to them, derived rather than curated". And "the register belongs to the role, and the role connects to a person, which is what makes succession work".</p>
+<p>So the operator's risk, the business owner's, the CISO's, the C-level's and the board's are not five copies retyped into five spreadsheets. They are one chain of linked risks, each in its holder's words, joined by "leads to" edges, each with its own holder and interval.</p>
+<h2 id="explorer">Who holds what, computed</h2>
+<figure class="shot shot--medium" data-shot="rsk-role-map.webp" data-dir="images/" data-alt="The Risk Graph Explorer&#x27;s role risk map: every risk assigned to somebody, and every risk reaching the board." data-kind="screenshot"><figcaption>The Risk Graph Explorer's role risk map: every risk assigned to somebody, and every risk reaching the board.</figcaption></figure>
+<p>The <a href="https://sgit.ai/demos/vaults/risk-graph-explorer/index.md">Risk Graph Explorer</a> vault computes this today. You answer questions about an agent, where it runs, what data it can reach, whether it decides about a person, whether it can change production on its own, and the register assembles from your answers. Its role risk map shows each role's risks: what it is <b>assigned</b>, its own to deal with, and what arrives <b>through</b> it. In the tool's words, a risk "arrives because the risk graph says so, not because anybody reports here."</p>
+<p>That is the answer to "not just whatever rule the agent happens to keep". The rule is one input. The graph says who carries each consequence of it, up to the board, and nobody at the top is surprised by something nobody carried up.</p>
+<h2 id="replay">One risk, six weeks</h2>
+<figure class="shot shot--medium" data-shot="rsk-escalated.webp" data-dir="images/" data-alt="Day 15 of the replay: an acceptance expired with its action undone, so the risk moved up to the platform owner." data-kind="screenshot"><figcaption>Day 15 of the replay: an acceptance expired with its action undone, so the risk moved up to the platform owner.</figcaption></figure>
+<p>The <a href="https://sgit.ai/demos/vaults/risk-acceptance/index.md">Risk Acceptance Office</a> vault replays one invented risk over six weeks, with a decision record verified in the browser. A payments company lets a deployment agent change its production ledger. On day 1 the SRE lead accepts the risk for two weeks, with an action: add an approval step. The action is not done. On day 15 the acceptance expires, nobody renews it, and the risk moves up to the platform owner, who must accept, fund or fix.</p>
+<p>The platform owner funds a four-week project and accepts for a month. On day 24 the risk materialises: an irreversible migration stalls settlement, a four-hour acceptance follows, which is an incident by definition, and the incident becomes a fact in the risk's own record. On day 41 the approval step is merged, the fact that ends the risk now holds, and on day 42 it ceases, on evidence. Throughout, the CTO, the CEO and the board see it "through the chain", without anybody reporting it.</p>
+<p>The typical register row, on the same day, still says it is open until the committee in December.</p>
+<h2 id="altitude">Approve at altitude</h2>
+<figure class="shot" data-shot="rsk-envelopes.webp" data-dir="images/" data-alt="Each level approves an envelope inside the one above it: the board&#x27;s appetite down to a single run." data-kind="figure"><figcaption>Each level approves an envelope inside the one above it: the board's appetite down to a single run.</figcaption></figure>
+<p>Yair's comment has a second half that matters for agents: approval does not scale if every policy needs the board. Models make it cheap to write two hundred decision policies, and no business owner can sign two hundred. In <a href="approve-at-altitude.html">approve at altitude</a> the answer is the same fractal: the board signs off its risk appetite once, a function head signs a budget and a licence within it, a team signs its workflow within that, an agent's behaviour policy sits within the workflow, and each run within the policy.</p>
+<p>The scaling rule is one sentence: <b>a lower level may narrow the level above it, never widen it.</b> Each policy declares its envelope, money, blast radius, data and people in scope, reversibility and duration, so the check that a child fits inside its parent can run in CI. It is how English law already treats delegated powers: secondary legislation that goes beyond the Act that allows it is ultra vires.</p>
+<p>So accountability flows both ways. Approval flows down, as envelopes inside envelopes. Risk flows up, as acceptances with names and dates. The human owner Yair asks for is present at every level, for exactly what that level approved.</p>
+<h2 id="history">Not new for me</h2>
+<p>I have been working on this for a long time. In 2016 my book <a href="https://leanpub.com/secdevops">SecDevOps Risk Workflow</a> was "about making developers more productive, embedding security practices into the SDL and ensuring that security risks are accepted and understood", and a whole part of it, "JIRA RISK Workflow", is about tracking risks as issues, with chapters such as "Risk accepting threat model" and "Storing risk issues on JIRA". What has changed is the cost. Agents can now build the facts, the graph and the record that we used to keep by hand, and vaults can hold each risk's evidence as one shareable, verifiable record.</p>
+<h2 id="asks">What I would ask for</h2>
+<ul>
+<li><b>Name a holder for every feasible path</b> in an agent's policy, and the interval they accept it for.</li>
+<li><b>Let silence escalate,</b> automatically, to the holder's boss.</li>
+<li><b>Keep one register per accepting role,</b> in that role's words, linked, not copied.</li>
+<li><b>Declare envelopes</b> at every level, and check in CI that each one fits inside its parent.</li>
+<li><b>Keep a vault per material risk,</b> with its facts, acceptances, incidents and the evidence that ended it.</li>
+</ul>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Yair's comment is quoted as shown</b> in the screenshot; it is cut off on LinkedIn, and I do not add to it.</li>
+<li><b>The replay is an invented company,</b> with invented people, built to show the loop.</li>
+<li><b>The Risk Graph Explorer is a demonstration;</b> risks.sgit.ai says plainly that the full engine is not built yet.</li>
+<li><b>The 2016 workflow is described from the book's published description</b> and table of contents.</li>
+<li><b>Five illustrations were made with an AI image model;</b> every word in them was checked by hand. The three screenshots are real.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<p>The LinkedIn thread on my post of <a href="classifying-our-own-control-incidents.html">classifying our own control incidents</a>, 4 December 2026. <a href="https://risks.sgit.ai/">risks.sgit.ai</a>, the interval ladder and the founding inversion; graphs.sgit.ai, <a href="https://graphs.sgit.ai/v1/docs/fractal-risk-registers.html">Fractal Risk Registers: one per accepting role, in their language</a>; <a href="https://newsroom.sgit.ai/articles/every-risk-is-already-accepted.html">every risk is already accepted</a>, which walks the six-week risk in full; <a href="approve-at-altitude.html">approve at altitude</a>; the vaults <a href="https://sgit.ai/demos/vaults/risk-acceptance/index.md">Risk Acceptance Office</a> and <a href="https://sgit.ai/demos/vaults/risk-graph-explorer/index.md">Risk Graph Explorer</a>, with their read keys on those pages; Dinis Cruz, <a href="https://leanpub.com/secdevops">SecDevOps Risk Workflow</a> (Leanpub, last updated December 2016). Related: <a href="see-the-storm-coming.html">see the storm coming</a>, <a href="approved-business-mandates.html">approved business mandates</a>.</p>
+<sg-meter view="page" kind="article" date="2026-12-04" topics="agents-and-policy" title="Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#accountable-all-the-way-up">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="classifying-our-own-control-incidents.html">Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens</a> <span class="dim">OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.</span></li><li><a href="see-the-storm-coming.html">See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning</a> <span class="dim">Potential impact should be a forecast, like a weather warning, and the real major incident is the one that hits you without warning.</span></li><li><a href="approve-at-altitude.html">Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it</a> <span class="dim">Models can draft two hundred decision policies; nobody can sign two hundred. Approve at altitude: each level may narrow the one above, never widen it.</span></li><li><a href="approved-business-mandates.html">Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes</a> <span class="dim">Companies already have behaviour policies: RiskMandate's job is to turn approved business mandates into tested controls and keep them true.</span></li></ul></div></div>
+ <p class="small dim"><a href="index.html">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 567 &middot; <a href="../for/make.html#r=567">start a reading list with it</a></p>
+</section>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/accountable-all-the-way-up.jpg" download>accountable-all-the-way-up.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (148 of 150 characters): <span style="user-select:all">Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board</span></span><a href="banners/accountable-all-the-way-up.jpg" download><img class="lkit-cover" src="banners/accountable-all-the-way-up.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="index.html">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="accountable-all-the-way-up.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/index.html#all">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

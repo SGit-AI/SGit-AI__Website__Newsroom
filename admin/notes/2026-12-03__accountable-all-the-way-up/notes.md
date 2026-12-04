@@ -1,0 +1,3 @@
+# accountable-all-the-way-up
+
+Dinis Cruz's ask, 4 December 2026: follow up Yair Millenbach's LinkedIn comment on the control-incidents post, and Dinis's reply, with an article on the fractal risk acceptance workflow. Built from our published method (risks.sgit.ai, graphs.sgit.ai, every-risk-is-already-accepted, approve-at-altitude) and two public sgit.ai vaults, whose screenshots are reused from sgit.ai. The LinkedIn screenshot is Dinis's. Five illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.
