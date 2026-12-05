@@ -171,6 +171,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#produc
 
 ### Continued by
 
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 - [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.
 
 [All articles](index.md) · [All graphs](graphs.md)

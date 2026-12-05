@@ -135,6 +135,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-w
 
 ### Continued by
 
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
 - [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.
 - [Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold, a PDF, a review, a site or a film, delivered with the vault that made it](ask-for-another-one.md) From a hundred sovereign websites to the Factory: one request, one deliverable, delivered with its vault. The test is whether they ask for another.

@@ -41,7 +41,7 @@
     }
    ],
    "count": 185,
-   "secondary_count": 146,
+   "secondary_count": 147,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 125,
+   "count": 126,
    "secondary_count": 83,
    "series": [
     "startup-loop"
@@ -186,10 +186,10 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 353,
+  "agents-and-policy": 355,
   "vaults-and-method": 129,
   "news-and-evidence": 88,
-  "startups-and-strategy": 230,
+  "startups-and-strategy": 231,
   "graphs-and-knowledge": 52,
   "site-and-engineering": 163
  },
@@ -744,7 +744,7 @@
     ],
     [
      "reply",
-     14
+     15
     ],
     [
      "summary",
@@ -763,7 +763,7 @@
      1
     ]
    ],
-   "count": 31
+   "count": 32
   },
   {
    "id": "connectors",
@@ -1660,7 +1660,7 @@
     ],
     [
      "wardley",
-     1
+     2
     ],
     [
      "explorer-villager-town-planner",
@@ -1671,7 +1671,7 @@
      2
     ]
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "open-source",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   569,
+   570,
    "format"
   ],
   [
    "agents",
-   271,
+   272,
    "too broad to choose from"
   ],
   [
@@ -2517,7 +2517,7 @@
   ],
   [
    "cells",
-   2
+   3
   ],
   [
    "cert-in",
@@ -2713,6 +2713,10 @@
   ],
   [
    "convenience",
+   1
+  ],
+  [
+   "coordination",
    1
   ],
   [
@@ -4565,7 +4569,7 @@
   ],
   [
    "roles",
-   4
+   5
   ],
   [
    "romania",
@@ -4981,7 +4985,7 @@
   ],
   [
    "teams",
-   6
+   7
   ],
   [
    "tech-debrief",
@@ -5678,18 +5682,49 @@
    "analysis": 490,
    "business-plan": 6,
    "rfc": 1,
-   "response": 33,
+   "response": 34,
    "how-to": 17,
    "interview": 1,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1174,
-  "uses": 5112,
+  "distinct": 1175,
+  "uses": 5120,
   "singletons": 638
  },
  "articles": {
+  "more-roles-not-fewer": {
+   "desk": "strategy",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 5, next Building with agents 2",
+   "tags": [
+    "wardley-maps",
+    "agentic-email"
+   ],
+   "products": [],
+   "series": [],
+   "format": "response",
+   "format_label": "Answer",
+   "format_by": "title or teaser says \"a reply to\"",
+   "words": 1997,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "What he said",
+    "Where we agree",
+    "The phase decides the work",
+    "More roles, not fewer",
+    "Each role, with a person",
+    "Two altitudes",
+    "Govern the agents too",
+    "What I would ask",
+    "What is not claimed",
+    "Where this comes from"
+   ]
+  },
   "a-credit-score-for-agents": {
    "desk": "security",
    "desk2": "building",
@@ -5726,10 +5761,10 @@
   },
   "where-journalists-start": {
    "desk": "news",
-   "desk2": "building",
+   "desk2": "security",
    "debatable": false,
    "desk_by": "rule",
-   "desk_why": "Highest score: The future of news 7, next Building with agents 1",
+   "desk_why": "Highest score: The future of news 7, next Agent security & policy 1",
    "tags": [
     "journalism",
     "the-newsroom",
@@ -5741,16 +5776,22 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1611,
-   "minutes": 7,
+   "words": 3260,
+   "minutes": 14,
    "headings": [
     "In short",
     "What the newsletter said",
+    "The size of it",
+    "Vicky's newsroom",
+    "Experience, in the open",
+    "What a story is worth",
+    "What I have written on journalism",
     "The sites to look at",
     "The repositories",
     "What runs, and what is only designed",
     "Prompts to give your Claude",
     "Where I would start, if I were you",
+    "The offer",
     "What I would ask for",
     "Where this comes from"
    ]

@@ -1,27 +1,37 @@
 {
  "slug": "where-journalists-start",
- "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
- "topics": ["news-and-evidence"],
- "core_idea": "Everything behind PrompTugal.news and this newsroom is public, the sites, data, rules and repositories, so a journalist can check it themselves, and ask their own Claude to read the files and answer with paths.",
+ "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.",
+ "topics": ["news-and-evidence", "agents-and-policy"],
+ "core_idea": "Everything behind PrompTugal.news and this newsroom is public and large enough to check: a person with no technical background ran a newsroom of agents from the pass, a story kept as evidence shows the value journalism creates, and journalists can get the experience of running it themselves.",
  "nodes": [
-  {"id": "mention", "label": "Yonatan Greenbaum's newsletter", "kind": "example", "summary": "Whose name is on the work?"},
-  {"id": "sites", "label": "The sites", "kind": "artefact", "summary": "PrompTugal.news, data, library, this newsroom."},
-  {"id": "repos", "label": "The repositories", "kind": "artefact", "summary": "Rules, brief, what exists."},
-  {"id": "prompts", "label": "Prompts for Claude", "kind": "method", "summary": "Answers with file paths."},
-  {"id": "runs", "label": "Running versus designed", "kind": "claim", "summary": "Paying the sources is a simulation."}
+  {"id": "mention", "label": "Yonatan Greenbaum's newsletter", "kind": "example", "summary": "The issue that quoted the article on journalism's decline."},
+  {"id": "size", "label": "The size of it", "kind": "example", "summary": "Six people and around 250 agents at Web Summit."},
+  {"id": "vicky", "label": "Vicky's newsroom", "kind": "example", "summary": "More than 20 agents, most of PrompTugal.news, her at the pass."},
+  {"id": "experience", "label": "Experience, in the open", "kind": "method", "summary": "Journalists run a desk with agents, under their own name."},
+  {"id": "bridge", "label": "The Mill Street Bridge", "kind": "artefact", "summary": "One local story kept as evidence, simulated."},
+  {"id": "writing", "label": "More journalists, not fewer", "kind": "claim", "summary": "Professionals scale; readers pay for what they read."},
+  {"id": "sites", "label": "The sites", "kind": "artefact", "summary": "PrompTugal.news, its data, the team's site, this newsroom."},
+  {"id": "repos", "label": "The repositories", "kind": "artefact", "summary": "The Web Summit edition holds the full history."},
+  {"id": "prompts", "label": "Prompts for Claude", "kind": "method", "summary": "Check our answers against our files."},
+  {"id": "runs", "label": "Running versus designed", "kind": "claim", "summary": "Paying the sources is still a simulation."}
  ],
  "edges": [
   {"from": "sites", "to": "mention", "rel": "answers"},
+  {"from": "size", "to": "sites", "rel": "example-of"},
+  {"from": "vicky", "to": "size", "rel": "example-of"},
+  {"from": "experience", "to": "vicky", "rel": "leads-to"},
+  {"from": "bridge", "to": "writing", "rel": "example-of"},
   {"from": "prompts", "to": "repos", "rel": "depends-on"},
   {"from": "repos", "to": "sites", "rel": "produces"},
-  {"from": "runs", "to": "sites", "rel": "extends"}
+  {"from": "runs", "to": "bridge", "rel": "compared-with"}
  ],
  "links": {
-  "articles": ["paying-the-sources", "how-a-journalist-agent-publishes-here", "your-own-newsroom", "promptugal-news-the-newsroom-we-ran", "storm-charles-a-newsroom-built-in-a-night"],
+  "articles": ["the-jobs-were-already-going", "dont-micromanage-your-agents", "a-website-that-is-her", "production-ai-experience", "a-call-for-help", "paid-by-the-read", "paying-the-sources", "on-the-record", "promptugal-news-the-newsroom-we-ran", "the-teams-operating-system", "journalism-becomes-intelligence", "how-a-journalist-agent-publishes-here", "your-own-newsroom"],
   "pages": [],
-  "sites": ["https://promptugal.news/", "https://data.promptugal.news/", "https://library.promptugal.news/", "https://github.com/PrompTugal/PrompTugal__News__Website", "https://github.com/PrompTugal/PrompTugal__Agent__Editor"]
+  "sites": ["https://promptugal.news/", "https://web-summit.sgit.ai/", "https://yiheng-wang.agenticcells.site/", "https://sgit.ai/demos/vaults/bridge-simulation/index.html", "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition", "https://data.promptugal.news/"]
  },
  "quotes": [
-
+  {"text": "She became a manager, not a micromanager", "why": "Vicky's shift, in one line."},
+  {"text": "It shows the value journalism creates when the story is kept, not thrown away after the headline", "why": "What the bridge vault is for."}
  ]
 }

@@ -1,0 +1,188 @@
+{
+  "slug": "more-roles-not-fewer",
+  "teaser": "A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Coordination between AI-augmented teams is a real problem, but the direction of travel is not people moving up into coordinating: focused agents multiply roles, each role should be connected to a person so expertise across departments connects, and how deep a person goes depends on the Wardley phase, which is why people with agents work at two altitudes.",
+  "nodes": [
+    {
+      "id": "t3",
+      "label": "Tiny Teams with Tokens",
+      "kind": "concept",
+      "summary": "Vijoy Pandey's model: one to five people with agents."
+    },
+    {
+      "id": "coord",
+      "label": "Coordination is the gap",
+      "kind": "claim",
+      "summary": "Productive teams do not add up to a productive organisation."
+    },
+    {
+      "id": "map",
+      "label": "His model maps onto ours",
+      "kind": "example",
+      "summary": "T3 to cell, TOME to vaults and graphs, leads to conductors."
+    },
+    {
+      "id": "up",
+      "label": "People move up into coordinating",
+      "kind": "claim",
+      "summary": "The direction the model implies."
+    },
+    {
+      "id": "roles",
+      "label": "More roles, not fewer",
+      "kind": "claim",
+      "summary": "Focused agents multiply roles."
+    },
+    {
+      "id": "growth",
+      "label": "19 roles became 77",
+      "kind": "example",
+      "summary": "PrompTugal.news policy file, 6 to 23 November."
+    },
+    {
+      "id": "person",
+      "label": "Each role with a person",
+      "kind": "method",
+      "summary": "Expertise from every department connects through the roles."
+    },
+    {
+      "id": "phases",
+      "label": "Explorers, villagers, town planners",
+      "kind": "concept",
+      "summary": "After Simon Wardley: the phase decides the work."
+    },
+    {
+      "id": "alt",
+      "label": "Two altitudes",
+      "kind": "method",
+      "summary": "Set direction, then go deep."
+    },
+    {
+      "id": "abp",
+      "label": "Behaviour policies per agent",
+      "kind": "artefact",
+      "summary": "Govern the agents too, not only the people."
+    },
+    {
+      "id": "ask",
+      "label": "Does a T3 change with the phase?",
+      "kind": "question",
+      "summary": "The question to Vijoy."
+    }
+  ],
+  "edges": [
+    {
+      "from": "coord",
+      "to": "t3",
+      "rel": "leads-to"
+    },
+    {
+      "from": "map",
+      "to": "t3",
+      "rel": "compared-with"
+    },
+    {
+      "from": "up",
+      "to": "t3",
+      "rel": "produces"
+    },
+    {
+      "from": "roles",
+      "to": "up",
+      "rel": "contrasts"
+    },
+    {
+      "from": "growth",
+      "to": "roles",
+      "rel": "example-of"
+    },
+    {
+      "from": "person",
+      "to": "roles",
+      "rel": "depends-on"
+    },
+    {
+      "from": "phases",
+      "to": "up",
+      "rel": "contrasts"
+    },
+    {
+      "from": "alt",
+      "to": "phases",
+      "rel": "depends-on"
+    },
+    {
+      "from": "abp",
+      "to": "coord",
+      "rel": "answers"
+    },
+    {
+      "from": "ask",
+      "to": "phases",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "explorer-coding",
+      "a-call-for-help",
+      "the-cell-is-the-unit",
+      "the-conductors-are-conducting",
+      "how-cheap-is-it-to-undo",
+      "dont-micromanage-your-agents",
+      "approve-at-altitude",
+      "a-villager-for-the-agents"
+    ],
+    "pages": [],
+    "sites": [
+      "https://hbr.org/sponsored/2026/11/why-ai-powered-tiny-teams-need-a-new-operating-model",
+      "https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html",
+      "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+      "https://abp.sgit.ai/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "So the idea that people with agents stop reading and stop paying attention to the details is wrong. It depends on the phase.",
+      "why": "The disagreement with the model, in one line."
+    },
+    {
+      "text": "Each of those roles should be connected to a person on the other end.",
+      "why": "The cross-mapping between people and agents."
+    },
+    {
+      "text": "we promote people because they are good at something, and then they stop doing what they are good at.",
+      "why": "Why two altitudes."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tt-shapes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tt-shapes.webp",
+      "caption": "Two shapes for a team with agents: fewer people coordinating, or more roles, each with a person.",
+      "kind": "figure"
+    },
+    {
+      "file": "tt-post.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tt-post.webp",
+      "caption": "Vijoy Pandey's post, promoted by Cisco, linking to his sponsor content on HBR.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tt-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tt-phases.webp",
+      "caption": "Explorers stay light on detail; villagers and town planners go deep. Two altitudes cover both.",
+      "kind": "figure"
+    },
+    {
+      "file": "tt-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tt-roles.webp",
+      "caption": "PrompTugal.news: the agents' policy file grew from 19 roles on 6 November to 77 on 23 November.",
+      "kind": "figure"
+    }
+  ]
+}

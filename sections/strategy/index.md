@@ -2,12 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-192 articles, newest first.
+193 articles, newest first.
 
 ## December 2026
 
+- [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](../../articles/more-roles-not-fewer.md), 2026-12-05, 9 min.
 - [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](../../articles/a-credit-score-for-agents.md), 2026-12-05, 11 min.
-- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../../articles/where-journalists-start.md), 2026-12-05, 7 min.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../../articles/where-journalists-start.md), 2026-12-05, 14 min.
 - [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](../../articles/twenty-domains-one-link.md), 2026-12-05, 7 min.
 - [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](../../articles/sane-small-and-controlled.md), 2026-12-05, 6 min.
 - [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](../../articles/aws-from-a-browser.md), 2026-12-05, 7 min.

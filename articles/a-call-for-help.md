@@ -74,7 +74,10 @@ My voice memo of 25 October 2026. The PHP story site at release v0.22.0, read on
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-call-for-help)
 
-No other article links here yet.
+### Continued by
+
+- [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](more-roles-not-fewer.md) A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

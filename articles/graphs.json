@@ -55,6 +55,229 @@
   ],
   "articles": [
     {
+      "slug": "more-roles-not-fewer",
+      "title": "More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/more-roles-not-fewer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/more-roles-not-fewer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/more-roles-not-fewer.webp",
+      "teaser": "A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "teams",
+        "cells",
+        "wardley",
+        "roles",
+        "coordination",
+        "agents",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "the-cell-is-the-unit",
+        "the-conductors-are-conducting",
+        "how-cheap-is-it-to-undo",
+        "explorer-coding",
+        "a-call-for-help",
+        "dont-micromanage-your-agents",
+        "approve-at-altitude",
+        "a-villager-for-the-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "tt-shapes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-shapes.webp",
+          "caption": "Two shapes for a team with agents: fewer people coordinating, or more roles, each with a person.",
+          "kind": "figure"
+        },
+        {
+          "file": "tt-post.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-post.webp",
+          "caption": "Vijoy Pandey's post, promoted by Cisco, linking to his sponsor content on HBR.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tt-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-phases.webp",
+          "caption": "Explorers stay light on detail; villagers and town planners go deep. Two altitudes cover both.",
+          "kind": "figure"
+        },
+        {
+          "file": "tt-roles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-roles.webp",
+          "caption": "PrompTugal.news: the agents' policy file grew from 19 roles on 6 November to 77 on 23 November.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "more-roles-not-fewer",
+        "teaser": "A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Coordination between AI-augmented teams is a real problem, but the direction of travel is not people moving up into coordinating: focused agents multiply roles, each role should be connected to a person so expertise across departments connects, and how deep a person goes depends on the Wardley phase, which is why people with agents work at two altitudes.",
+        "nodes": [
+          {
+            "id": "t3",
+            "label": "Tiny Teams with Tokens",
+            "kind": "concept",
+            "summary": "Vijoy Pandey's model: one to five people with agents."
+          },
+          {
+            "id": "coord",
+            "label": "Coordination is the gap",
+            "kind": "claim",
+            "summary": "Productive teams do not add up to a productive organisation."
+          },
+          {
+            "id": "map",
+            "label": "His model maps onto ours",
+            "kind": "example",
+            "summary": "T3 to cell, TOME to vaults and graphs, leads to conductors."
+          },
+          {
+            "id": "up",
+            "label": "People move up into coordinating",
+            "kind": "claim",
+            "summary": "The direction the model implies."
+          },
+          {
+            "id": "roles",
+            "label": "More roles, not fewer",
+            "kind": "claim",
+            "summary": "Focused agents multiply roles."
+          },
+          {
+            "id": "growth",
+            "label": "19 roles became 77",
+            "kind": "example",
+            "summary": "PrompTugal.news policy file, 6 to 23 November."
+          },
+          {
+            "id": "person",
+            "label": "Each role with a person",
+            "kind": "method",
+            "summary": "Expertise from every department connects through the roles."
+          },
+          {
+            "id": "phases",
+            "label": "Explorers, villagers, town planners",
+            "kind": "concept",
+            "summary": "After Simon Wardley: the phase decides the work."
+          },
+          {
+            "id": "alt",
+            "label": "Two altitudes",
+            "kind": "method",
+            "summary": "Set direction, then go deep."
+          },
+          {
+            "id": "abp",
+            "label": "Behaviour policies per agent",
+            "kind": "artefact",
+            "summary": "Govern the agents too, not only the people."
+          },
+          {
+            "id": "ask",
+            "label": "Does a T3 change with the phase?",
+            "kind": "question",
+            "summary": "The question to Vijoy."
+          }
+        ],
+        "edges": [
+          {
+            "from": "coord",
+            "to": "t3",
+            "rel": "leads-to"
+          },
+          {
+            "from": "map",
+            "to": "t3",
+            "rel": "compared-with"
+          },
+          {
+            "from": "up",
+            "to": "t3",
+            "rel": "produces"
+          },
+          {
+            "from": "roles",
+            "to": "up",
+            "rel": "contrasts"
+          },
+          {
+            "from": "growth",
+            "to": "roles",
+            "rel": "example-of"
+          },
+          {
+            "from": "person",
+            "to": "roles",
+            "rel": "depends-on"
+          },
+          {
+            "from": "phases",
+            "to": "up",
+            "rel": "contrasts"
+          },
+          {
+            "from": "alt",
+            "to": "phases",
+            "rel": "depends-on"
+          },
+          {
+            "from": "abp",
+            "to": "coord",
+            "rel": "answers"
+          },
+          {
+            "from": "ask",
+            "to": "phases",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "explorer-coding",
+            "a-call-for-help",
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "how-cheap-is-it-to-undo",
+            "dont-micromanage-your-agents",
+            "approve-at-altitude",
+            "a-villager-for-the-agents"
+          ],
+          "pages": [],
+          "sites": [
+            "https://hbr.org/sponsored/2026/11/why-ai-powered-tiny-teams-need-a-new-operating-model",
+            "https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html",
+            "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+            "https://abp.sgit.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "So the idea that people with agents stop reading and stop paying attention to the details is wrong. It depends on the phase.",
+            "why": "The disagreement with the model, in one line."
+          },
+          {
+            "text": "Each of those roles should be connected to a person on the other end.",
+            "why": "The cross-mapping between people and agents."
+          },
+          {
+            "text": "we promote people because they are good at something, and then they stop doing what they are good at.",
+            "why": "Why two altitudes."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-credit-score-for-agents",
       "title": "A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs",
       "date": "2026-12-05",
@@ -246,9 +469,10 @@
       "url": "https://newsroom.sgit.ai/articles/where-journalists-start.html",
       "markdown": "https://newsroom.sgit.ai/articles/where-journalists-start.md",
       "card": "https://newsroom.sgit.ai/articles/cards/where-journalists-start.webp",
-      "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+      "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.",
       "topics": [
-        "news-and-evidence"
+        "news-and-evidence",
+        "agents-and-policy"
       ],
       "tags": [
         "journalism",
@@ -260,13 +484,26 @@
         "article"
       ],
       "links_out": [
+        "promptugal-news-the-newsroom-we-ran",
+        "the-teams-operating-system",
+        "dont-micromanage-your-agents",
+        "a-website-that-is-her",
+        "production-ai-experience",
+        "a-call-for-help",
+        "the-bridge-followed-to-the-end",
+        "journalism-becomes-intelligence",
+        "the-jobs-were-already-going",
+        "paid-by-the-read",
+        "paying-the-sources",
+        "on-the-record",
+        "own-the-stack-and-the-trust",
+        "local-trust-certified-upwards",
+        "i-just-want-to-buy-the-article",
+        "who-hands-out-the-work",
+        "your-own-newsroom",
         "storm-charles-a-newsroom-built-in-a-night",
         "how-a-journalist-agent-publishes-here",
-        "paying-the-sources",
-        "firing-journalists",
-        "how-news-got-here",
-        "your-own-newsroom",
-        "promptugal-news-the-newsroom-we-ran"
+        "ten-days-at-web-summit"
       ],
       "links_in": [],
       "figures": [
@@ -275,45 +512,130 @@
           "url": "https://newsroom.sgit.ai/articles/images/jrn-start.webp",
           "caption": "Read, look at the data, clone the repositories, then ask your own Claude.",
           "kind": "figure"
+        },
+        {
+          "file": "ptn-collage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ptn-collage.webp",
+          "caption": "Six pages of PrompTugal.news on 15 November 2026: front page, desks, newsroom, articles, companies and observability.",
+          "kind": "collage"
+        },
+        {
+          "file": "tos-collage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tos-collage.webp",
+          "caption": "Fifteen pages of web-summit.sgit.ai, the site the team ran Web Summit from.",
+          "kind": "collage"
+        },
+        {
+          "file": "jrn-universe.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-universe.webp",
+          "caption": "web-summit.sgit.ai's command centre on 5 December: six people, their agents, and who talks to whom.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tdw-collage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tdw-collage.webp",
+          "caption": "Twenty-four of the sites and apps we built or ran between 3 and 13 November 2026.",
+          "kind": "collage"
+        },
+        {
+          "file": "jrn-brigade.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-brigade.webp",
+          "caption": "Vicky's newsroom drawn as a kitchen brigade: her, a conductor, the pass, the desks and the safeguards.",
+          "kind": "figure"
+        },
+        {
+          "file": "jrn-office.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-office.webp",
+          "caption": "Her Live AI Office on 16 November: 23 agents, 20 with a policy, 3 without, 13 pairs talking.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "jrn-stepped.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-stepped.webp",
+          "caption": "Ticket 027: the reviewer found 15 problems; she opened some herself, found two it missed, and 12 more followed.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "jrn-evidence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-evidence.webp",
+          "caption": "Vicky's site and dashboard, the team as a picture, the Mill Street Bridge, and the page for publishers.",
+          "kind": "collage"
+        },
+        {
+          "file": "jrn-articles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-articles.webp",
+          "caption": "Nine of my articles on the future of journalism: more journalists, professionals who scale, pay for what you read.",
+          "kind": "collage"
         }
       ],
       "graph": {
         "slug": "where-journalists-start",
-        "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+        "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.",
         "topics": [
-          "news-and-evidence"
+          "news-and-evidence",
+          "agents-and-policy"
         ],
-        "core_idea": "Everything behind PrompTugal.news and this newsroom is public, the sites, data, rules and repositories, so a journalist can check it themselves, and ask their own Claude to read the files and answer with paths.",
+        "core_idea": "Everything behind PrompTugal.news and this newsroom is public and large enough to check: a person with no technical background ran a newsroom of agents from the pass, a story kept as evidence shows the value journalism creates, and journalists can get the experience of running it themselves.",
         "nodes": [
           {
             "id": "mention",
             "label": "Yonatan Greenbaum's newsletter",
             "kind": "example",
-            "summary": "Whose name is on the work?"
+            "summary": "The issue that quoted the article on journalism's decline."
+          },
+          {
+            "id": "size",
+            "label": "The size of it",
+            "kind": "example",
+            "summary": "Six people and around 250 agents at Web Summit."
+          },
+          {
+            "id": "vicky",
+            "label": "Vicky's newsroom",
+            "kind": "example",
+            "summary": "More than 20 agents, most of PrompTugal.news, her at the pass."
+          },
+          {
+            "id": "experience",
+            "label": "Experience, in the open",
+            "kind": "method",
+            "summary": "Journalists run a desk with agents, under their own name."
+          },
+          {
+            "id": "bridge",
+            "label": "The Mill Street Bridge",
+            "kind": "artefact",
+            "summary": "One local story kept as evidence, simulated."
+          },
+          {
+            "id": "writing",
+            "label": "More journalists, not fewer",
+            "kind": "claim",
+            "summary": "Professionals scale; readers pay for what they read."
           },
           {
             "id": "sites",
             "label": "The sites",
             "kind": "artefact",
-            "summary": "PrompTugal.news, data, library, this newsroom."
+            "summary": "PrompTugal.news, its data, the team's site, this newsroom."
           },
           {
             "id": "repos",
             "label": "The repositories",
             "kind": "artefact",
-            "summary": "Rules, brief, what exists."
+            "summary": "The Web Summit edition holds the full history."
           },
           {
             "id": "prompts",
             "label": "Prompts for Claude",
             "kind": "method",
-            "summary": "Answers with file paths."
+            "summary": "Check our answers against our files."
           },
           {
             "id": "runs",
             "label": "Running versus designed",
             "kind": "claim",
-            "summary": "Paying the sources is a simulation."
+            "summary": "Paying the sources is still a simulation."
           }
         ],
         "edges": [
@@ -321,6 +643,26 @@
             "from": "sites",
             "to": "mention",
             "rel": "answers"
+          },
+          {
+            "from": "size",
+            "to": "sites",
+            "rel": "example-of"
+          },
+          {
+            "from": "vicky",
+            "to": "size",
+            "rel": "example-of"
+          },
+          {
+            "from": "experience",
+            "to": "vicky",
+            "rel": "leads-to"
+          },
+          {
+            "from": "bridge",
+            "to": "writing",
+            "rel": "example-of"
           },
           {
             "from": "prompts",
@@ -334,28 +676,46 @@
           },
           {
             "from": "runs",
-            "to": "sites",
-            "rel": "extends"
+            "to": "bridge",
+            "rel": "compared-with"
           }
         ],
         "links": {
           "articles": [
+            "the-jobs-were-already-going",
+            "dont-micromanage-your-agents",
+            "a-website-that-is-her",
+            "production-ai-experience",
+            "a-call-for-help",
+            "paid-by-the-read",
             "paying-the-sources",
-            "how-a-journalist-agent-publishes-here",
-            "your-own-newsroom",
+            "on-the-record",
             "promptugal-news-the-newsroom-we-ran",
-            "storm-charles-a-newsroom-built-in-a-night"
+            "the-teams-operating-system",
+            "journalism-becomes-intelligence",
+            "how-a-journalist-agent-publishes-here",
+            "your-own-newsroom"
           ],
           "pages": [],
           "sites": [
             "https://promptugal.news/",
-            "https://data.promptugal.news/",
-            "https://library.promptugal.news/",
-            "https://github.com/PrompTugal/PrompTugal__News__Website",
-            "https://github.com/PrompTugal/PrompTugal__Agent__Editor"
+            "https://web-summit.sgit.ai/",
+            "https://yiheng-wang.agenticcells.site/",
+            "https://sgit.ai/demos/vaults/bridge-simulation/index.html",
+            "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+            "https://data.promptugal.news/"
           ]
         },
-        "quotes": []
+        "quotes": [
+          {
+            "text": "She became a manager, not a micromanager",
+            "why": "Vicky's shift, in one line."
+          },
+          {
+            "text": "It shows the value journalism creates when the story is kept, not thrown away after the headline",
+            "why": "What the bridge vault is for."
+          }
+        ]
       }
     },
     {
@@ -858,6 +1218,7 @@
         "a-career-website-not-a-cv"
       ],
       "links_in": [
+        "where-journalists-start",
         "looking-for-a-job"
       ],
       "figures": [
@@ -3633,7 +3994,9 @@
         "paying-the-sources",
         "promptugal-news-the-next-phase"
       ],
-      "links_in": [],
+      "links_in": [
+        "where-journalists-start"
+      ],
       "figures": [
         {
           "file": "tjwag-hero.webp",
@@ -3971,6 +4334,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "more-roles-not-fewer",
         "sane-small-and-controlled",
         "meet-the-a-team",
         "two-software-factories",
@@ -18660,6 +19024,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "where-journalists-start",
         "the-jobs-were-already-going",
         "a-page-we-never-charge",
         "paying-the-sources",
@@ -20880,6 +21245,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "where-journalists-start",
         "sane-small-and-controlled",
         "meet-the-a-team",
         "one-person-many-accounts",
@@ -22172,6 +22538,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "where-journalists-start",
         "production-ai-experience",
         "looking-for-a-job",
         "ask-for-another-one",
@@ -22952,6 +23319,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "more-roles-not-fewer",
         "twenty-domains-one-link",
         "sane-small-and-controlled",
         "two-software-factories",
@@ -26926,6 +27294,8 @@
         "approve-at-altitude"
       ],
       "links_in": [
+        "more-roles-not-fewer",
+        "where-journalists-start",
         "programmatic-stories",
         "who-hands-out-the-work",
         "a-website-that-is-her",
@@ -29423,6 +29793,7 @@
         "web-summit-part-five"
       ],
       "links_in": [
+        "where-journalists-start",
         "one-person-many-accounts",
         "the-riskmandate-x-ray",
         "a-galaxy-of-agents",
@@ -29968,6 +30339,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "where-journalists-start",
         "twenty-domains-one-link",
         "meet-the-a-team",
         "one-person-many-accounts",
@@ -50369,7 +50741,10 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "more-roles-not-fewer",
+        "where-journalists-start"
+      ],
       "figures": [
         {
           "file": "wn-roles.webp",
@@ -50684,7 +51059,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "where-journalists-start"
+      ],
       "figures": [
         {
           "file": "kb-collage.webp",
@@ -50853,6 +51230,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "where-journalists-start",
         "paid-by-the-read",
         "heritage-tech-together",
         "working-with-wizpress"
@@ -51017,6 +51395,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "more-roles-not-fewer",
         "two-software-factories"
       ],
       "figures": [
@@ -70552,6 +70931,7 @@
         "pay-after-you-read"
       ],
       "links_in": [
+        "where-journalists-start",
         "breaking-the-story-down-before-the-agents-do",
         "two-years-in-the-opposite",
         "a-directory-of-people-and-keys",
@@ -73538,6 +73918,7 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "more-roles-not-fewer",
         "two-software-factories",
         "accountable-all-the-way-up",
         "feature-behaviour-policies",
@@ -74245,6 +74626,7 @@
         "the-agent-is-the-reader"
       ],
       "links_in": [
+        "where-journalists-start",
         "paid-by-the-read",
         "agentic-readers",
         "every-link-a-gift-link",
@@ -78733,6 +79115,7 @@
         "a-custom-firefox-of-my-own"
       ],
       "links_in": [
+        "more-roles-not-fewer",
         "liability-or-asset-on-the-map",
         "every-tool-its-own-website",
         "the-website-cell",
@@ -80618,6 +81001,7 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "where-journalists-start",
         "inside-the-mesa-ranch-desk"
       ],
       "figures": [
@@ -89355,6 +89739,7 @@
         "a-second-reader-the-agent-cannot-skip"
       ],
       "links_in": [
+        "more-roles-not-fewer",
         "connect-your-dots-backwards",
         "how-the-newsletter-is-made",
         "who-is-speaking",
@@ -94484,7 +94869,6 @@
         "liquid-content-needs-water"
       ],
       "links_in": [
-        "where-journalists-start",
         "judo-for-small-countries"
       ],
       "figures": [
@@ -104456,6 +104840,7 @@
         "story-vault-meets-reader-skills"
       ],
       "links_in": [
+        "where-journalists-start",
         "paid-by-the-read",
         "the-agent-is-the-reader",
         "a-meter-in-the-browser",
@@ -111750,7 +112135,6 @@
         "introducing-fractal-semantic-graphs"
       ],
       "links_in": [
-        "where-journalists-start",
         "i-just-want-to-buy-the-article",
         "firing-journalists",
         "the-article-remains-a-product",

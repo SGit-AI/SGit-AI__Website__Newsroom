@@ -101,7 +101,9 @@ Bert Kok, [Publishers may fund the most expensive layer and capture the least va
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#own-the-stack-and-the-trust)
 
-No other article links here yet.
+### Continued by
+
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

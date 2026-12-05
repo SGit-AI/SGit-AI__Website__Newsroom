@@ -1,40 +1,71 @@
 {
   "slug": "where-journalists-start",
-  "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+  "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.",
   "topics": [
-    "news-and-evidence"
+    "news-and-evidence",
+    "agents-and-policy"
   ],
-  "core_idea": "Everything behind PrompTugal.news and this newsroom is public, the sites, data, rules and repositories, so a journalist can check it themselves, and ask their own Claude to read the files and answer with paths.",
+  "core_idea": "Everything behind PrompTugal.news and this newsroom is public and large enough to check: a person with no technical background ran a newsroom of agents from the pass, a story kept as evidence shows the value journalism creates, and journalists can get the experience of running it themselves.",
   "nodes": [
     {
       "id": "mention",
       "label": "Yonatan Greenbaum's newsletter",
       "kind": "example",
-      "summary": "Whose name is on the work?"
+      "summary": "The issue that quoted the article on journalism's decline."
+    },
+    {
+      "id": "size",
+      "label": "The size of it",
+      "kind": "example",
+      "summary": "Six people and around 250 agents at Web Summit."
+    },
+    {
+      "id": "vicky",
+      "label": "Vicky's newsroom",
+      "kind": "example",
+      "summary": "More than 20 agents, most of PrompTugal.news, her at the pass."
+    },
+    {
+      "id": "experience",
+      "label": "Experience, in the open",
+      "kind": "method",
+      "summary": "Journalists run a desk with agents, under their own name."
+    },
+    {
+      "id": "bridge",
+      "label": "The Mill Street Bridge",
+      "kind": "artefact",
+      "summary": "One local story kept as evidence, simulated."
+    },
+    {
+      "id": "writing",
+      "label": "More journalists, not fewer",
+      "kind": "claim",
+      "summary": "Professionals scale; readers pay for what they read."
     },
     {
       "id": "sites",
       "label": "The sites",
       "kind": "artefact",
-      "summary": "PrompTugal.news, data, library, this newsroom."
+      "summary": "PrompTugal.news, its data, the team's site, this newsroom."
     },
     {
       "id": "repos",
       "label": "The repositories",
       "kind": "artefact",
-      "summary": "Rules, brief, what exists."
+      "summary": "The Web Summit edition holds the full history."
     },
     {
       "id": "prompts",
       "label": "Prompts for Claude",
       "kind": "method",
-      "summary": "Answers with file paths."
+      "summary": "Check our answers against our files."
     },
     {
       "id": "runs",
       "label": "Running versus designed",
       "kind": "claim",
-      "summary": "Paying the sources is a simulation."
+      "summary": "Paying the sources is still a simulation."
     }
   ],
   "edges": [
@@ -42,6 +73,26 @@
       "from": "sites",
       "to": "mention",
       "rel": "answers"
+    },
+    {
+      "from": "size",
+      "to": "sites",
+      "rel": "example-of"
+    },
+    {
+      "from": "vicky",
+      "to": "size",
+      "rel": "example-of"
+    },
+    {
+      "from": "experience",
+      "to": "vicky",
+      "rel": "leads-to"
+    },
+    {
+      "from": "bridge",
+      "to": "writing",
+      "rel": "example-of"
     },
     {
       "from": "prompts",
@@ -55,34 +106,106 @@
     },
     {
       "from": "runs",
-      "to": "sites",
-      "rel": "extends"
+      "to": "bridge",
+      "rel": "compared-with"
     }
   ],
   "links": {
     "articles": [
+      "the-jobs-were-already-going",
+      "dont-micromanage-your-agents",
+      "a-website-that-is-her",
+      "production-ai-experience",
+      "a-call-for-help",
+      "paid-by-the-read",
       "paying-the-sources",
-      "how-a-journalist-agent-publishes-here",
-      "your-own-newsroom",
+      "on-the-record",
       "promptugal-news-the-newsroom-we-ran",
-      "storm-charles-a-newsroom-built-in-a-night"
+      "the-teams-operating-system",
+      "journalism-becomes-intelligence",
+      "how-a-journalist-agent-publishes-here",
+      "your-own-newsroom"
     ],
     "pages": [],
     "sites": [
       "https://promptugal.news/",
-      "https://data.promptugal.news/",
-      "https://library.promptugal.news/",
-      "https://github.com/PrompTugal/PrompTugal__News__Website",
-      "https://github.com/PrompTugal/PrompTugal__Agent__Editor"
+      "https://web-summit.sgit.ai/",
+      "https://yiheng-wang.agenticcells.site/",
+      "https://sgit.ai/demos/vaults/bridge-simulation/index.html",
+      "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+      "https://data.promptugal.news/"
     ]
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "text": "She became a manager, not a micromanager",
+      "why": "Vicky's shift, in one line."
+    },
+    {
+      "text": "It shows the value journalism creates when the story is kept, not thrown away after the headline",
+      "why": "What the bridge vault is for."
+    }
+  ],
   "figures": [
     {
       "file": "jrn-start.webp",
       "url": "https://newsroom.sgit.ai/articles/images/jrn-start.webp",
       "caption": "Read, look at the data, clone the repositories, then ask your own Claude.",
       "kind": "figure"
+    },
+    {
+      "file": "ptn-collage.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ptn-collage.webp",
+      "caption": "Six pages of PrompTugal.news on 15 November 2026: front page, desks, newsroom, articles, companies and observability.",
+      "kind": "collage"
+    },
+    {
+      "file": "tos-collage.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tos-collage.webp",
+      "caption": "Fifteen pages of web-summit.sgit.ai, the site the team ran Web Summit from.",
+      "kind": "collage"
+    },
+    {
+      "file": "jrn-universe.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-universe.webp",
+      "caption": "web-summit.sgit.ai's command centre on 5 December: six people, their agents, and who talks to whom.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tdw-collage.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tdw-collage.webp",
+      "caption": "Twenty-four of the sites and apps we built or ran between 3 and 13 November 2026.",
+      "kind": "collage"
+    },
+    {
+      "file": "jrn-brigade.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-brigade.webp",
+      "caption": "Vicky's newsroom drawn as a kitchen brigade: her, a conductor, the pass, the desks and the safeguards.",
+      "kind": "figure"
+    },
+    {
+      "file": "jrn-office.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-office.webp",
+      "caption": "Her Live AI Office on 16 November: 23 agents, 20 with a policy, 3 without, 13 pairs talking.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "jrn-stepped.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-stepped.webp",
+      "caption": "Ticket 027: the reviewer found 15 problems; she opened some herself, found two it missed, and 12 more followed.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "jrn-evidence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-evidence.webp",
+      "caption": "Vicky's site and dashboard, the team as a picture, the Mill Street Bridge, and the page for publishers.",
+      "kind": "collage"
+    },
+    {
+      "file": "jrn-articles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jrn-articles.webp",
+      "caption": "Nine of my articles on the future of journalism: more journalists, professionals who scale, pay for what you read.",
+      "kind": "collage"
     }
   ]
 }
