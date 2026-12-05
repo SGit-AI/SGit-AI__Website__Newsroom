@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-183 articles, newest first.
+184 articles, newest first.
 
 ## December 2026
 
+- [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](../../articles/partners-sell-the-agents-build.md), 2026-12-05, 9 min.
 - [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](../../articles/two-software-factories.md), 2026-12-04, 11 min.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](../../articles/documented-or-working.md), 2026-12-04, 10 min.
 - [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](../../articles/accountable-all-the-way-up.md), 2026-12-04, 9 min.

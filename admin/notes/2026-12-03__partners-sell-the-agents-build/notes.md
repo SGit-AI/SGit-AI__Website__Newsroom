@@ -1,0 +1,3 @@
+# partners-sell-the-agents-build
+
+Dinis Cruz's ask, 5 December 2026: an article on the Sovereign Web team's new film for agencies, positioning us to service companies, freelancers and people who want to earn on the side. Built from the film's public recipe, debrief and partner pitch playbook on studio.agents.sovereignweb.site, its public media vault, and sovereignwebsite.ai's partners and prices pages, all read 5 December 2026. Film stills are frames of the published film (CC BY 4.0). Four illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

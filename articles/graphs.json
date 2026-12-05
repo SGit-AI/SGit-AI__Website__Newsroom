@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,169 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "partners-sell-the-agents-build",
+      "title": "Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/partners-sell-the-agents-build.html",
+      "markdown": "https://newsroom.sgit.ai/articles/partners-sell-the-agents-build.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/partners-sell-the-agents-build.webp",
+      "teaser": "A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "sovereign-website",
+        "partners",
+        "agencies",
+        "freelancers",
+        "services",
+        "video",
+        "studio",
+        "riskmandate",
+        "article"
+      ],
+      "links_out": [
+        "partners-sell-we-build",
+        "ask-for-another-one",
+        "the-sovereign-website",
+        "a-career-website-not-a-cv"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "svc-stills.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/svc-stills.webp",
+          "caption": "Four of the film's twenty scenes: sites clients own, the studio loop, a small team, and what it cost.",
+          "kind": "figure"
+        },
+        {
+          "file": "svc-who.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/svc-who.webp",
+          "caption": "Agencies, freelancers, small consultancies, and someone with an evening a week.",
+          "kind": "figure"
+        },
+        {
+          "file": "svc-split.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/svc-split.webp",
+          "caption": "The partner keeps the clients and the creative work; we bring the factory, policies, set-up and coaching.",
+          "kind": "figure"
+        },
+        {
+          "file": "svc-deal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/svc-deal.webp",
+          "caption": "Six steps, from finding the customer to the partner hosting and charging for it.",
+          "kind": "figure"
+        },
+        {
+          "file": "svc-money.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/svc-money.webp",
+          "caption": "As drafted: the build split 50/50 when I run the factory; everything after the build is the partner's.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "partners-sell-the-agents-build",
+        "teaser": "A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Sovereign Website is sold through partners: agencies, freelancers, consultancies and people earning on the side keep the clients and the creative work while we bring the open-source factory, behaviour policies, set-up and coaching; under the draft terms the build is split and everything after it is the partner's, and the Sovereign Web team's film shows the method on itself, made interactively by one person and one agent in about twenty rounds.",
+        "nodes": [
+          {
+            "id": "film",
+            "label": "The agencies film",
+            "kind": "artefact",
+            "summary": "129 seconds, drawn in code."
+          },
+          {
+            "id": "studio",
+            "label": "A creative studio, only faster",
+            "kind": "concept",
+            "summary": "Say, make, look, change."
+          },
+          {
+            "id": "partners",
+            "label": "Four kinds of partner",
+            "kind": "concept",
+            "summary": "Agencies to an evening a week."
+          },
+          {
+            "id": "split",
+            "label": "You keep, we bring",
+            "kind": "claim",
+            "summary": "Clients and design stay with the partner."
+          },
+          {
+            "id": "money",
+            "label": "The draft terms",
+            "kind": "method",
+            "summary": "Build split, after-build all the partner's."
+          },
+          {
+            "id": "made",
+            "label": "How it was made",
+            "kind": "example",
+            "summary": "One person, one agent, about twenty rounds."
+          }
+        ],
+        "edges": [
+          {
+            "from": "film",
+            "to": "studio",
+            "rel": "example-of"
+          },
+          {
+            "from": "partners",
+            "to": "split",
+            "rel": "depends-on"
+          },
+          {
+            "from": "money",
+            "to": "partners",
+            "rel": "extends"
+          },
+          {
+            "from": "made",
+            "to": "film",
+            "rel": "produces"
+          },
+          {
+            "from": "made",
+            "to": "studio",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "partners-sell-we-build",
+            "ask-for-another-one",
+            "the-sovereign-website",
+            "a-career-website-not-a-cv"
+          ],
+          "pages": [],
+          "sites": [
+            "https://sovereignwebsite.ai/partners.html",
+            "https://sovereignwebsite.ai/pricing.html",
+            "https://studio.agents.sovereignweb.site/productions/how-this-was-made/",
+            "https://www.youtube.com/watch?v=qUkqhkOyIU0"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "You design brands and websites for small businesses. This is about doing more of that, faster, without losing what makes you good.",
+            "why": "How this was made, the film."
+          },
+          {
+            "text": "The partner hosts, supports, changes and charges for it as they choose.",
+            "why": "sovereignwebsite.ai, Partners."
+          }
+        ]
+      }
+    },
     {
       "slug": "two-software-factories",
       "title": "Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it",
@@ -802,6 +965,7 @@
         "partners-sell-we-build"
       ],
       "links_in": [
+        "partners-sell-the-agents-build",
         "two-software-factories"
       ],
       "figures": [
@@ -12731,6 +12895,7 @@
         "start-with-an-interview"
       ],
       "links_in": [
+        "partners-sell-the-agents-build",
         "designing-sovereignwebsite-ai",
         "sovereign-agentic-website",
         "your-own-registrar"
@@ -13614,6 +13779,7 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "partners-sell-the-agents-build",
         "our-work-and-ycs-requests",
         "hired-as-an-agentic-worker",
         "fifteen-minutes-of-an-expert"
@@ -16630,6 +16796,7 @@
         "integrate-with-whatever-is-on-the-other-side"
       ],
       "links_in": [
+        "partners-sell-the-agents-build",
         "ask-for-another-one",
         "the-way-in",
         "the-sovereign-website",

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-04 | published | 2,732 | first published | this release | [current](../two-software-factories.md) |
+| **v1.0.0** | 2026-12-04 | published | 2,732 | first published | [`c39374330`](https://github.com/SGit-AI/SGit-AI__Website/commit/c393743302b1b041602a152b300a6ddc515dde97) | [current](../two-software-factories.md) |
 
 [← Back to the article](../two-software-factories.md) · [All articles](../index.md)
 
