@@ -73,6 +73,72 @@
   ],
   "articles": [
     {
+      "slug": "types-seats-and-sessions",
+      "title": "Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/types-seats-and-sessions.html",
+      "markdown": "https://newsroom.sgit.ai/articles/types-seats-and-sessions.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/types-seats-and-sessions.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/types-seats-and-sessions.json",
+      "teaser": "PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.",
+      "summary": "In \"More roles, not fewer\" I said that PrompTugal.news's policy file grew from 19 agent roles to 77 in two weeks. That mixed two things. Of the 77 entries, 23 are one place agent, split by town and region because each place now has its own repository; counted once each, the file holds 49 kinds of agent, up from 19. The growth is real, but the richer picture is elsewhere, in the SovereignWebsite organisation on GitHub, where every agent has a repository and a published key. So I had an agent read all of it. Across 124 public repositories it found 798 agent entries, about 390 distinct seats once account letters and session numbers are stripped, and about 250 role types; 14 sub-agents started by other agents for one job each; 58 cells, 36 of them with their own repository; and 17 agents that sit in more than one cell. To count agents honestly you have to count three things separately: the type of role, the seat that holds it, and the session that fills the seat today, because we now recycle sessions before they reach 300,000 tokens, and one seat on our core account is on its eleventh session. Here is the org chart, a word map of every role type, the CRM and AWS teams with more than 20 specialities each, the cells that assemble a team for a film or a brief and end when it lands, and why an agent that serves several cells does better work without losing its focus. It holds because the repositories are at the centre: the role, the policy, the hand-over and the key all live in git, so a fresh session, or a different account, can pick up the seat.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "agents",
+        "roles",
+        "agile-cells",
+        "org-chart",
+        "sub-agents",
+        "session-refresh",
+        "sovereign-website",
+        "maestro",
+        "crm",
+        "aws",
+        "correction",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "redberry-debriefed",
+      "title": "Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/redberry-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/redberry-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/redberry-debriefed.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/redberry-debriefed.json",
+      "teaser": "Redberry insures AI agents one at a time, credits only controls the system enforces and watches for drift; where that meets our behaviour policies.",
+      "summary": "In a comment on LinkedIn, Chris Murphy, a VC and angel investor, said I should meet \"our guys\" at Redberry and Boop. So this is one of our tech debriefs, on Redberry Labs, a London company that sells insurance for AI agents and, by its own account, is now a managing general agent writing on a reinsurer's capacity. Redberry prices each agent separately and schedules it onto the organisation's base policy, so a claim names the agent responsible. It scores every agent on five risk dimensions and checks six engineering controls, and its documentation says a human approval gate has to be \"enforced at the system level\", not left to the agent's own instructions. An SDK reads each agent's model, tools, permissions and system prompt, and watches for drift after the policy starts. That is very close to what we have been writing in the open for two months: price the agent from what it can reach, give credit only to a control that something enforces, and treat the evidence as something the work produces. Where we differ is in the unit and the evidence. Redberry prices an agent from its configuration; we price each capability in an agent's behaviour policy as a row, and leave out what the policy does not name. Redberry's logs are encrypted and private; our behaviour policies, run reports and vaults are public. I think that makes us two halves of one answer: we write, enforce and evidence the policy, and an insurer like Redberry reads it, prices it and carries the risk. Here is what I found, where it meets our work, five ways we could work together, and the questions I would ask. Boop, which records what robots do so they can be insured, gets a short section too. Everything here about both companies is from their public pages and a few published accounts, and neither has reviewed it.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "redberry",
+        "boop",
+        "insurance",
+        "ai-agents",
+        "underwriting",
+        "behaviour-policies",
+        "riskmandate",
+        "tech-debrief",
+        "partnerships",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "route-the-reads",
       "title": "Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down",
       "date": "2026-12-05",
@@ -113,7 +179,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/more-roles-not-fewer.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/more-roles-not-fewer.json",
       "teaser": "A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.",
-      "summary": "Vijoy Pandey, SVP and general manager of Outshift by Cisco, argues in sponsor content on HBR that teams made six times more productive by agents do not make the organisation six times more productive, because coordination is the missing piece. I agree with the problem, and most of his model maps onto what we run: tiny teams are our cells, his organisational memory is our vaults and graphs, his coordination leads are our conductors, and reversible decisions get less governance in both. Where I disagree is the direction it sets for people. Read as a whole, it moves the person up, into coordinating. My experience is the opposite: what agents allow is more roles, not fewer, and much bigger teams where expertise from every department finally connects. On PrompTugal.news the agents' policy file grew from 19 roles to 77 in 17 days, and each of those roles should have a person on the other end. And what a person does depends on the phase, in Simon Wardley's terms: explorers can stay light on detail; villagers and town planners read the code. That is why I work at two altitudes, as I did as an executive: set direction, then go deep.",
+      "summary": "Vijoy Pandey, SVP and general manager of Outshift by Cisco, argues in sponsor content on HBR that teams made six times more productive by agents do not make the organisation six times more productive, because coordination is the missing piece. I agree with the problem, and most of his model maps onto what we run: tiny teams are our cells, his organisational memory is our vaults and graphs, his coordination leads are our conductors, and reversible decisions get less governance in both. Where I disagree is the direction it sets for people. Read as a whole, it moves the person up, into coordinating. My experience is the opposite: what agents allow is more roles, not fewer, and much bigger teams where expertise from every department finally connects. On PrompTugal.news the agents' policy file grew from 19 kinds of agent to 49 in 17 days, and across our Sovereign Website repositories there are now about 250 role types; each of those roles should have a person on the other end. And what a person does depends on the phase, in Simon Wardley's terms: explorers can stay light on detail; villagers and town planners read the code. That is why I work at two altitudes, as I did as an executive: set direction, then go deep.",
       "topics": [
         "startups-and-strategy",
         "agents-and-policy"

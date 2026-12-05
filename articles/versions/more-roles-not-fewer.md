@@ -10,13 +10,14 @@
 
 # Versions of: More roles, not fewer
 
-1 published version of [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](../more-roles-not-fewer.md). The current one is **v1.0.0**.
+2 published versions of [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](../more-roles-not-fewer.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 2,197 | first published | [`a3bc142a6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a3bc142a66444b0e4ea8441fd35be991f9751961) | [current](../more-roles-not-fewer.md) |
+| **v1.1.0** | 2026-12-05 | minor | 2,355 | +182 / −24 words; 4 changed, 2 added, 1 removed paragraphs | this release | [what changed](more-roles-not-fewer/v1.1.0.md) · [current](../more-roles-not-fewer.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,197 | first published | [`a3bc142a6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a3bc142a66444b0e4ea8441fd35be991f9751961) |  |
 
 [← Back to the article](../more-roles-not-fewer.md) · [All articles](../index.md)
 

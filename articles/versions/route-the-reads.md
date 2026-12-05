@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 2,405 | first published | this release | [current](../route-the-reads.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,405 | first published | [`379190d58`](https://github.com/SGit-AI/SGit-AI__Website/commit/379190d5843cbdc2c33e8a67895814a9ca5e2646) | [current](../route-the-reads.md) |
 
 [← Back to the article](../route-the-reads.md) · [All articles](../index.md)
 

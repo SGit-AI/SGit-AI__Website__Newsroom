@@ -55,6 +55,420 @@
   ],
   "articles": [
     {
+      "slug": "types-seats-and-sessions",
+      "title": "Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/types-seats-and-sessions.html",
+      "markdown": "https://newsroom.sgit.ai/articles/types-seats-and-sessions.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/types-seats-and-sessions.webp",
+      "teaser": "PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "agents",
+        "roles",
+        "agile-cells",
+        "org-chart",
+        "sub-agents",
+        "session-refresh",
+        "sovereign-website",
+        "maestro",
+        "crm",
+        "aws",
+        "correction",
+        "article"
+      ],
+      "links_out": [
+        "more-roles-not-fewer",
+        "compaction-we-control",
+        "the-cell-is-the-unit",
+        "the-conductors-are-conducting",
+        "a-crm-to-run-agile-cells",
+        "one-person-many-accounts"
+      ],
+      "links_in": [
+        "more-roles-not-fewer"
+      ],
+      "figures": [
+        {
+          "file": "rl-types.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-types.webp",
+          "caption": "PrompTugal.news: entries count every copy, types count each kind of agent once; 19 became 49.",
+          "kind": "figure"
+        },
+        {
+          "file": "rl-words.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-words.webp",
+          "caption": "Every agent role type across the Sovereign Website repositories, sized by how many agents hold it.",
+          "kind": "figure"
+        },
+        {
+          "file": "rl-org.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-org.webp",
+          "caption": "People own accounts, maestros start conductors, conductors run teams and cells, some agents start sub-agents.",
+          "kind": "figure"
+        },
+        {
+          "file": "rl-cells.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-cells.webp",
+          "caption": "Seventeen agents sit in more than one cell; the productions lead and one maestro are in eight each.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "types-seats-and-sessions",
+        "teaser": "PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Counting agents means counting three things separately, the role type, the seat and the session; counted that way our repositories hold about 250 role types organised into teams and assembled into agile cells, and recycling sessions while keeping every seat's role, policy and hand-over in git keeps them stable across sessions and accounts.",
+        "nodes": [
+          {
+            "id": "correction",
+            "label": "19 to 49, not 77",
+            "kind": "claim",
+            "summary": "23 policy entries were one place agent split by town."
+          },
+          {
+            "id": "three",
+            "label": "Type, seat, session",
+            "kind": "concept",
+            "summary": "Three different things to count."
+          },
+          {
+            "id": "census",
+            "label": "The census",
+            "kind": "artefact",
+            "summary": "124 repositories, about 250 role types, 58 cells."
+          },
+          {
+            "id": "org",
+            "label": "The org chart",
+            "kind": "artefact",
+            "summary": "People, maestros, conductors, teams, sub-agents."
+          },
+          {
+            "id": "cells",
+            "label": "Agile cells",
+            "kind": "concept",
+            "summary": "A team formed for a piece of work and ended after it."
+          },
+          {
+            "id": "multi",
+            "label": "Agents in several cells",
+            "kind": "example",
+            "summary": "Seventeen agents; two sit in eight cells each."
+          },
+          {
+            "id": "recycle",
+            "label": "Recycle before 300k",
+            "kind": "method",
+            "summary": "A hand-over at 250k, a new session by 300k."
+          },
+          {
+            "id": "git",
+            "label": "The seat is a repository",
+            "kind": "claim",
+            "summary": "Role, policy, hand-over and key live in git."
+          }
+        ],
+        "edges": [
+          {
+            "from": "three",
+            "to": "correction",
+            "rel": "answers"
+          },
+          {
+            "from": "census",
+            "to": "three",
+            "rel": "depends-on"
+          },
+          {
+            "from": "org",
+            "to": "census",
+            "rel": "produces"
+          },
+          {
+            "from": "cells",
+            "to": "org",
+            "rel": "extends"
+          },
+          {
+            "from": "multi",
+            "to": "cells",
+            "rel": "example-of"
+          },
+          {
+            "from": "recycle",
+            "to": "git",
+            "rel": "depends-on"
+          },
+          {
+            "from": "git",
+            "to": "multi",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "more-roles-not-fewer",
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "compaction-we-control",
+            "a-crm-to-run-agile-cells",
+            "one-person-many-accounts"
+          ],
+          "pages": [],
+          "sites": [
+            "https://agents.sovereignweb.site/",
+            "https://github.com/SovereignWebsite/Site__Agents__Maestro",
+            "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The cell asks; the agent answers from its own seat.",
+            "why": "How an agent serves several cells without losing its focus."
+          },
+          {
+            "text": "the seat is a repository and not a conversation",
+            "why": "Why sessions and accounts can change under a seat."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "redberry-debriefed",
+      "title": "Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/redberry-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/redberry-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/redberry-debriefed.webp",
+      "teaser": "Redberry insures AI agents one at a time, credits only controls the system enforces and watches for drift; where that meets our behaviour policies.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "redberry",
+        "boop",
+        "insurance",
+        "ai-agents",
+        "underwriting",
+        "behaviour-policies",
+        "riskmandate",
+        "tech-debrief",
+        "partnerships",
+        "article"
+      ],
+      "links_out": [
+        "a-payout-for-every-row",
+        "a-credit-score-for-agents",
+        "route-the-reads",
+        "assume-they-get-in",
+        "introducing-sharness",
+        "are-hooks-the-sweet-spot",
+        "who-steered-this",
+        "more-roles-not-fewer",
+        "the-vendors-layer",
+        "where-to-build-the-agent-insurer",
+        "the-cell-is-the-unit",
+        "bigid-tech-debrief",
+        "insuring-agents-the-whole-story",
+        "who-carries-the-risk"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "rb-comment.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-comment.webp",
+          "caption": "Chris Murphy's comment: Redberry for AI agents, Boop for robots, both on the data that makes them insurable.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rb-site.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-site.webp",
+          "caption": "Redberry's homepage: insurance for AI agents, sold with and through the platforms that build them.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rb-dims.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-dims.webp",
+          "caption": "Redberry's five risk dimensions, each a question about how an agent can fail and what it would cost.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rb-controls.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-controls.webp",
+          "caption": "Redberry's controls evaluation: build practices checked before an agent is priced.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rb-living.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-living.webp",
+          "caption": "The living risk score: a model change and a new refund tool flagged, and the risk profile redrawn.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rb-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-map.webp",
+          "caption": "Two halves of one answer: we write, enforce and evidence the policy; an insurer reads, prices and carries it.",
+          "kind": "figure"
+        },
+        {
+          "file": "rb-together.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rb-together.webp",
+          "caption": "Five ways to work together, from reading the behaviour policy to cover built into an agent cell.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "redberry-debriefed",
+        "teaser": "Redberry insures AI agents one at a time, credits only controls the system enforces and watches for drift; where that meets our behaviour policies.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Redberry prices each AI agent from its configuration, credits only controls enforced at the system level and watches for drift; our behaviour policies, hooks and public run reports produce the evidence such an insurer needs, so the builder writes, enforces and evidences the policy, and the insurer reads, prices and carries it.",
+        "nodes": [
+          {
+            "id": "redberry",
+            "label": "Redberry",
+            "kind": "artefact",
+            "summary": "Insurance for AI agents, an MGA on a reinsurer's capacity."
+          },
+          {
+            "id": "peragent",
+            "label": "Priced per agent",
+            "kind": "method",
+            "summary": "Each agent scored, priced and scheduled onto a base policy."
+          },
+          {
+            "id": "system",
+            "label": "Enforced at the system level",
+            "kind": "claim",
+            "summary": "An approval gate in the prompt does not count."
+          },
+          {
+            "id": "living",
+            "label": "A living risk score",
+            "kind": "method",
+            "summary": "An SDK flags drift in model, tools, prompt and permissions."
+          },
+          {
+            "id": "rows",
+            "label": "Priced per row",
+            "kind": "method",
+            "summary": "Each capability in the behaviour policy has its own limit."
+          },
+          {
+            "id": "evidence",
+            "label": "Public run reports",
+            "kind": "artefact",
+            "summary": "191 policies, 2,262 runs, 2,980 actions outside a grant."
+          },
+          {
+            "id": "halves",
+            "label": "Two halves of one answer",
+            "kind": "concept",
+            "summary": "Builders evidence the policy; insurers price and carry it."
+          },
+          {
+            "id": "together",
+            "label": "Five ways to work together",
+            "kind": "question",
+            "summary": "Policy as disclosure, reports as evidence, a test book, vaults, cells."
+          },
+          {
+            "id": "boop",
+            "label": "Boop",
+            "kind": "example",
+            "summary": "Recording what robots do so they can be insured."
+          }
+        ],
+        "edges": [
+          {
+            "from": "peragent",
+            "to": "redberry",
+            "rel": "example-of"
+          },
+          {
+            "from": "system",
+            "to": "peragent",
+            "rel": "depends-on"
+          },
+          {
+            "from": "living",
+            "to": "peragent",
+            "rel": "extends"
+          },
+          {
+            "from": "rows",
+            "to": "peragent",
+            "rel": "compared-with"
+          },
+          {
+            "from": "evidence",
+            "to": "system",
+            "rel": "answers"
+          },
+          {
+            "from": "halves",
+            "to": "evidence",
+            "rel": "depends-on"
+          },
+          {
+            "from": "together",
+            "to": "halves",
+            "rel": "leads-to"
+          },
+          {
+            "from": "boop",
+            "to": "redberry",
+            "rel": "compared-with"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-credit-score-for-agents",
+            "insuring-agents-the-whole-story",
+            "a-payout-for-every-row",
+            "who-carries-the-risk",
+            "the-vendors-layer",
+            "where-to-build-the-agent-insurer",
+            "are-hooks-the-sweet-spot",
+            "introducing-sharness",
+            "assume-they-get-in",
+            "more-roles-not-fewer",
+            "bigid-tech-debrief",
+            "the-cell-is-the-unit"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.redberrylabs.com/",
+            "https://redberrylabs.com/docs/risk/controls.md",
+            "https://www.trustboop.com/",
+            "https://riskmandate.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Two teams working separately reached the same rule, which makes me trust it more.",
+            "why": "Redberry and we both refuse credit for a control written only in the prompt."
+          },
+          {
+            "text": "A policy priced on the day an agent was assessed goes stale the day someone edits the prompt.",
+            "why": "Why the score has to keep living."
+          }
+        ]
+      }
+    },
+    {
       "slug": "route-the-reads",
       "title": "Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down",
       "date": "2026-12-05",
@@ -90,7 +504,9 @@
         "spend-fewer-tokens",
         "the-tokens-hook"
       ],
-      "links_in": [],
+      "links_in": [
+        "redberry-debriefed"
+      ],
       "figures": [
         {
           "file": "sp-layers.webp",
@@ -292,6 +708,7 @@
         "article"
       ],
       "links_out": [
+        "types-seats-and-sessions",
         "the-cell-is-the-unit",
         "the-conductors-are-conducting",
         "how-cheap-is-it-to-undo",
@@ -301,7 +718,10 @@
         "approve-at-altitude",
         "a-villager-for-the-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "types-seats-and-sessions",
+        "redberry-debriefed"
+      ],
       "figures": [
         {
           "file": "tt-shapes.webp",
@@ -322,9 +742,9 @@
           "kind": "figure"
         },
         {
-          "file": "tt-roles.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/tt-roles.webp",
-          "caption": "PrompTugal.news: the agents' policy file grew from 19 roles on 6 November to 77 on 23 November.",
+          "file": "rl-types.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-types.webp",
+          "caption": "PrompTugal.news: entries count every copy, types count each kind of agent once; 19 became 49.",
           "kind": "figure"
         }
       ],
@@ -369,9 +789,9 @@
           },
           {
             "id": "growth",
-            "label": "19 roles became 77",
+            "label": "19 kinds of agent became 49",
             "kind": "example",
-            "summary": "PrompTugal.news policy file, 6 to 23 November."
+            "summary": "PrompTugal.news policy file, 6 to 23 November, 77 entries."
           },
           {
             "id": "person",
@@ -524,7 +944,9 @@
         "who-carries-the-risk",
         "insuring-agents-the-whole-story"
       ],
-      "links_in": [],
+      "links_in": [
+        "redberry-debriefed"
+      ],
       "figures": [
         {
           "file": "ins-post.webp",
@@ -3830,7 +4252,9 @@
         "a-briefing-for-the-ciso-summit",
         "who-carries-the-risk"
       ],
-      "links_in": [],
+      "links_in": [
+        "redberry-debriefed"
+      ],
       "figures": [
         {
           "file": "bid-hero.webp",
@@ -4013,6 +4437,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "redberry-debriefed",
         "see-the-storm-coming",
         "governing-autonomous-agents",
         "bigid-tech-debrief"
@@ -4548,6 +4973,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "types-seats-and-sessions",
         "more-roles-not-fewer",
         "sane-small-and-controlled",
         "meet-the-a-team",
@@ -4709,6 +5135,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "types-seats-and-sessions",
         "route-the-reads",
         "sane-small-and-controlled",
         "meet-the-a-team",
@@ -6150,6 +6577,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "types-seats-and-sessions",
         "sane-small-and-controlled",
         "aws-from-a-browser",
         "production-ai-experience",
@@ -7079,6 +7507,7 @@
         "llms-write-software-not-be-software"
       ],
       "links_in": [
+        "types-seats-and-sessions",
         "regulation-is-europes-superpower",
         "the-part-we-use",
         "agent-teams-and-ours",
@@ -19905,6 +20334,7 @@
         "signed-by-the-source"
       ],
       "links_in": [
+        "redberry-debriefed",
         "from-a-feed-to-meaning",
         "paid-by-the-read",
         "newsrooms-on-open-data"
@@ -23535,6 +23965,8 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "types-seats-and-sessions",
+        "redberry-debriefed",
         "more-roles-not-fewer",
         "twenty-domains-one-link",
         "sane-small-and-controlled",
@@ -43373,6 +43805,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "redberry-debriefed",
         "route-the-reads",
         "sane-small-and-controlled",
         "production-ai-experience",
@@ -44510,6 +44943,7 @@
         "where-to-build-the-agent-insurer"
       ],
       "links_in": [
+        "redberry-debriefed",
         "a-credit-score-for-agents",
         "resilience-when-the-workforce-includes-agents",
         "investor-sgit-ai",
@@ -44711,6 +45145,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "redberry-debriefed",
         "a-credit-score-for-agents",
         "insuring-agents-the-whole-story",
         "the-vendors-layer"
@@ -44942,6 +45377,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "redberry-debriefed",
         "a-credit-score-for-agents",
         "agents-have-an-identity-now",
         "insuring-agents-the-whole-story",
@@ -45361,6 +45797,7 @@
         "who-maintains-the-php-you-run"
       ],
       "links_in": [
+        "redberry-debriefed",
         "a-credit-score-for-agents",
         "bigid-tech-debrief",
         "insuring-agents-the-whole-story",
@@ -45624,6 +46061,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "redberry-debriefed",
         "a-credit-score-for-agents",
         "the-cost-of-your-agents",
         "selling-less-code",
@@ -86936,6 +87374,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "redberry-debriefed",
         "route-the-reads",
         "riskmandate-and-cloudflare",
         "riskmandate-and-manus",

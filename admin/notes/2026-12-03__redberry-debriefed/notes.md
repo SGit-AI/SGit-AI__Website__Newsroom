@@ -1,0 +1,3 @@
+# redberry-debriefed
+
+Dinis Cruz's ask, 5 December 2026: a debrief and intersection post on Redberry, after Chris Murphy's LinkedIn comment (screenshot Dinis's) pointing to Redberry and Boop. Redberry's site and documentation, MS&AD Ventures' portfolio pages, the AI for Founders podcast page and the AiGovOps write-up found by a research sub-agent, then fetched and every quote checked against the page text, 5 December 2026. Four screenshots of redberrylabs.com captured that day. Two illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

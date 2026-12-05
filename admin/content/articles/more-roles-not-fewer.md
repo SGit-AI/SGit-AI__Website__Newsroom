@@ -3,7 +3,7 @@ title: More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens,
 date: 2026-12-05
 author: Dinis Cruz
 author_url: about/index.html
-summary: Vijoy Pandey, SVP and general manager of Outshift by Cisco, argues in sponsor content on HBR that teams made six times more productive by agents do not make the organisation six times more productive, because coordination is the missing piece. I agree with the problem, and most of his model maps onto what we run: tiny teams are our cells, his organisational memory is our vaults and graphs, his coordination leads are our conductors, and reversible decisions get less governance in both. Where I disagree is the direction it sets for people. Read as a whole, it moves the person up, into coordinating. My experience is the opposite: what agents allow is more roles, not fewer, and much bigger teams where expertise from every department finally connects. On PrompTugal.news the agents' policy file grew from 19 roles to 77 in 17 days, and each of those roles should have a person on the other end. And what a person does depends on the phase, in Simon Wardley's terms: explorers can stay light on detail; villagers and town planners read the code. That is why I work at two altitudes, as I did as an executive: set direction, then go deep.
+summary: Vijoy Pandey, SVP and general manager of Outshift by Cisco, argues in sponsor content on HBR that teams made six times more productive by agents do not make the organisation six times more productive, because coordination is the missing piece. I agree with the problem, and most of his model maps onto what we run: tiny teams are our cells, his organisational memory is our vaults and graphs, his coordination leads are our conductors, and reversible decisions get less governance in both. Where I disagree is the direction it sets for people. Read as a whole, it moves the person up, into coordinating. My experience is the opposite: what agents allow is more roles, not fewer, and much bigger teams where expertise from every department finally connects. On PrompTugal.news the agents' policy file grew from 19 kinds of agent to 49 in 17 days, and across our Sovereign Website repositories there are now about 250 role types; each of those roles should have a person on the other end. And what a person does depends on the phase, in Simon Wardley's terms: explorers can stay light on detail; villagers and town planners read the code. That is why I work at two altitudes, as I did as an executive: set direction, then go deep.
 version: v0.14.254
 license: https://creativecommons.org/licenses/by/4.0/
 tags: teams, cells, wardley, roles, coordination, agents, reply, article
@@ -17,7 +17,7 @@ status: published
 - **The problem is right.** Productive teams do not add up to a productive organisation; coordination is the gap.
 - **Most of the model maps onto ours:** tiny teams are cells, the memory engine is our vaults and graphs, coordination leads are conductors.
 - **Where I disagree:** the model moves people up, into coordinating. What I see is more roles, each with a person.
-- **The data:** on PrompTugal.news, the agents' policy file grew from 19 roles to 77 in 17 days.
+- **The data:** on PrompTugal.news, the agents' policy file grew from 19 kinds of agent to 49 in 17 days (77 entries, because one place agent is split by town); across our Sovereign Website repositories, about 250 role types ([types, seats and sessions](/articles/types-seats-and-sessions.html)).
 - **The phase decides the work:** explorers can stay light on detail; villagers and town planners read the code.
 - **So I work at two altitudes:** set direction, then go deep, as I did as an executive.
 - **And govern the agents too,** each with a written behaviour policy, not only the people.
@@ -66,13 +66,15 @@ So the idea that people with agents stop reading and stop paying attention to th
 
 ## More roles, not fewer {#roles}
 
-!shot tt-roles.webp | images/ | PrompTugal.news: the agents' policy file grew from 19 roles on 6 November to 77 on 23 November. | figure
+*Corrected on 5 December 2026: the first version counted 77 roles; 23 of those entries are one place agent, so the file holds 49 kinds of agent. The full map is in [types, seats and sessions](/articles/types-seats-and-sessions.html).*
+
+!shot rl-types.webp | images/ | PrompTugal.news: entries count every copy, types count each kind of agent once; 19 became 49. | figure
 
 Read as a whole, his model points the person upward: fewer people per team, and the people's growing job is coordinating, as leads of Areas and Objectives. Coordination is a real problem, and agents help a lot with it. But it is not the direction of travel I see.
 
-What I see is the variety of agents growing, not shrinking. We get more value from agents that are focused and tight, each with one job, and so the number of roles grows. On PrompTugal.news, the newsroom we ran at Web Summit and since, every agent role has a behaviour policy in one file. On 6 November that file held 19 roles. On 23 November it held 77: 27 core functions, from journalist, designer and security to accountant, librarian, translator and historian; 23 places, one for each town, district and region we cover; 20 leads on other accounts; and a team of 7 for the by-place feature. In the repository's history, 102 different agent names signed commits.
+What I see is the variety of agents growing, not shrinking. We get more value from agents that are focused and tight, each with one job, and so the number of roles grows. On PrompTugal.news, the newsroom we ran at Web Summit and since, every agent role has a behaviour policy in one file. On 6 November that file held 19 roles, all different. On 23 November it held 77 entries, but not 77 kinds of agent: 23 of them are one place agent, split by town, district and region because each place now has its own repository, and a few more are the same role on another account, such as a second conductor or maestro. Counted once each, the file grew from 19 kinds of agent to 49, from journalist, designer and security to accountant, librarian, translator, historian, weather, civic and rights. In the repository's history, 102 different agent names signed commits.
 
-The same thing shows in the repositories we create for the Sovereign Website work: an agent studio, a strategy agent and the maestros each have a repository of their own, and the list grows each week.
+The richer picture is in the repositories we create for the Sovereign Website work, where every agent has a repository and a published key. Across 124 public repositories there are about 250 role types and about 390 seats, a CRM team and an AWS team with more than 20 specialities each, sub-agents started for one job, and 58 agile cells, teams assembled for a piece of work and ended after it. I mapped all of it, with an org chart, in [types, seats and sessions](/articles/types-seats-and-sessions.html).
 
 ## Each role, with a person {#people}
 
