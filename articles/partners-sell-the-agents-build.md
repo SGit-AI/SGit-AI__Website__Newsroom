@@ -146,6 +146,12 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#par
 - [The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it](the-sovereign-website.md) A pivot brief for agenticcells.ai: lead with sovereignty, show the deliverables, draw the infographics, and make five homepage designs.
 - [A career website, not a CV: why people looking for a job, starting with new graduates, may be the first market for sovereign websites, what they get beyond a better chance, their first experience of an agentic workflow, and the workflow to build one with them, from what they give us and a cheap first pass to an interview, five designs, an expert's review and a site of their own](a-career-website-not-a-cv.md) Why people looking for jobs may be the first market for sovereign websites, and the workflow to build a career site with them.
 
+### Continued by
+
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
+- [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](meet-the-a-team.md) Jonathan Gan's 21-agent team at Audr as a 3D office: twelve visual ideas from his film, how his team compares with ours, and how we would draw ours.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 570 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=570)

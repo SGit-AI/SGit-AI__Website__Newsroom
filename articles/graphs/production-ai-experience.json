@@ -1,0 +1,147 @@
+{
+  "slug": "production-ai-experience",
+  "teaser": "Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Hiring for production AI experience creates a loop that excludes experienced engineers whose judgement agents need most; public projects in production, where every contribution is a signed and dated commit, break the loop, starting with a sovereign website for the person and going as deep as they choose, up to an official role, with the partner offer as a way to earn.",
+  "nodes": [
+    {
+      "id": "egg",
+      "label": "The production AI loop",
+      "kind": "question",
+      "summary": "No role, no experience; no experience, no role."
+    },
+    {
+      "id": "need",
+      "label": "What agents need",
+      "kind": "claim",
+      "summary": "Judgement, instincts, accountability."
+    },
+    {
+      "id": "public",
+      "label": "Production, in public",
+      "kind": "concept",
+      "summary": "Signed, dated, checkable commits."
+    },
+    {
+      "id": "website",
+      "label": "Start with a website",
+      "kind": "method",
+      "summary": "A better picture than a CV."
+    },
+    {
+      "id": "depth",
+      "label": "Choose your depth",
+      "kind": "method",
+      "summary": "One task up to an official role."
+    },
+    {
+      "id": "vicky",
+      "label": "Vicky at Web Summit",
+      "kind": "example",
+      "summary": "A role, a site, a public record."
+    }
+  ],
+  "edges": [
+    {
+      "from": "public",
+      "to": "egg",
+      "rel": "answers"
+    },
+    {
+      "from": "need",
+      "to": "egg",
+      "rel": "contrasts"
+    },
+    {
+      "from": "website",
+      "to": "depth",
+      "rel": "leads-to"
+    },
+    {
+      "from": "vicky",
+      "to": "depth",
+      "rel": "example-of"
+    },
+    {
+      "from": "depth",
+      "to": "public",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-website-that-is-her",
+      "show-me-the-evidence",
+      "act-as-the-job-you-want",
+      "promptugal-news-the-next-phase",
+      "partners-sell-the-agents-build",
+      "introducing-sharness",
+      "a-web-of-trust-for-careers",
+      "two-software-factories"
+    ],
+    "pages": [],
+    "sites": [
+      "https://yiheng-wang.agenticcells.site/",
+      "https://hub.sovereignweb.site/directory/",
+      "https://promptugal.news/",
+      "https://sharness.ai/",
+      "https://sgit.ai/",
+      "https://riskmandate.ai/",
+      "https://sovereignwebsite.ai/"
+    ]
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "tal-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-hero.webp",
+      "caption": "Experience you can link to: from a room of rejections to live projects, one linked step at a time.",
+      "kind": "figure"
+    },
+    {
+      "file": "tal-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-loop.webp",
+      "caption": "Roles ask for production AI experience, and without a role there is none; live public projects break the loop.",
+      "kind": "figure"
+    },
+    {
+      "file": "tal-vicky.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-vicky.webp",
+      "caption": "Yiheng (Vicky) Wang's site: project manager and AI operations, with the work she did at Web Summit.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tal-hub.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-hub.webp",
+      "caption": "The Sovereign Website hub: 110 public sites when it last checked, 17 of them people's own.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tal-depth.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-depth.webp",
+      "caption": "Five steps, starting with your own website and going as far as an official role.",
+      "kind": "figure"
+    },
+    {
+      "file": "tal-areas.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-areas.webp",
+      "caption": "Eight areas, from journalism and services to vaults, kernel-enforced policies and reviews.",
+      "kind": "figure"
+    },
+    {
+      "file": "tal-sharness.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-sharness.webp",
+      "caption": "SHarness: a policy for every process an agent starts, enforced by the Linux kernel, open source.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tal-exchange.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tal-exchange.webp",
+      "caption": "You bring judgement, instincts, a reviewer's eye and accountability; you get a site, commits, a role and income.",
+      "kind": "figure"
+    }
+  ]
+}

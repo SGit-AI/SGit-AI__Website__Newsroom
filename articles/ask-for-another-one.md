@@ -156,6 +156,7 @@ Startups & strategy[This article as a graph →](graphs.md#ask-for-another-one)
 
 ### Continued by
 
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
 - [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](partners-sell-the-agents-build.md) A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.
 - [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](two-software-factories.md) A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
 

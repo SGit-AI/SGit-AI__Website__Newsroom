@@ -1,0 +1,136 @@
+{
+  "slug": "looking-for-a-job",
+  "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "A CV is easy to fake and evidence is not; a sovereign website built from an interview, with pages per employer, a presentation and a short film, tells a person's story, and recruiters can offer it to their candidates, with anonymised profiles first.",
+  "nodes": [
+    {
+      "id": "cv",
+      "label": "CVs are trusted less",
+      "kind": "claim",
+      "summary": "Anyone can generate one."
+    },
+    {
+      "id": "site",
+      "label": "A career website",
+      "kind": "artefact",
+      "summary": "Evidence, voice, yours to keep."
+    },
+    {
+      "id": "film",
+      "label": "A short film",
+      "kind": "artefact",
+      "summary": "The part people remember."
+    },
+    {
+      "id": "recruit",
+      "label": "Recruiters' candidates",
+      "kind": "method",
+      "summary": "Sites, profiles, shortlist pages."
+    },
+    {
+      "id": "examples",
+      "label": "Real examples on the hub",
+      "kind": "example",
+      "summary": "Vicky, Mondweep, Silvio, Ben, Oscar."
+    },
+    {
+      "id": "brief",
+      "label": "The careers section brief",
+      "kind": "method",
+      "summary": "Two doors on sovereignwebsite.ai."
+    },
+    {
+      "id": "experience",
+      "label": "The experience of running agents",
+      "kind": "concept",
+      "summary": "Your own Claude setup and team."
+    }
+  ],
+  "edges": [
+    {
+      "from": "site",
+      "to": "cv",
+      "rel": "answers"
+    },
+    {
+      "from": "film",
+      "to": "site",
+      "rel": "extends"
+    },
+    {
+      "from": "examples",
+      "to": "site",
+      "rel": "example-of"
+    },
+    {
+      "from": "recruit",
+      "to": "site",
+      "rel": "depends-on"
+    },
+    {
+      "from": "brief",
+      "to": "recruit",
+      "rel": "produces"
+    },
+    {
+      "from": "experience",
+      "to": "site",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "show-me-the-evidence",
+      "a-career-website-not-a-cv",
+      "a-website-that-is-her",
+      "a-portfolio-with-a-film-first",
+      "start-with-an-interview",
+      "partners-sell-the-agents-build"
+    ],
+    "pages": [],
+    "sites": [
+      "https://hub.sovereignweb.site/directory/",
+      "https://yiheng-wang.agenticcells.site/",
+      "https://mondweep-chakravorty.agenticcells.site/",
+      "https://south-beacon.talent.sovereignweb.site/",
+      "https://sovereignwebsite.ai/pricing.html"
+    ]
+  },
+  "quotes": [],
+  "figures": [
+    {
+      "file": "cvs-sites.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cvs-sites.webp",
+      "caption": "Six real sites: Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung, an anonymised profile, and Oscar.",
+      "kind": "collage"
+    },
+    {
+      "file": "cvs-offer.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cvs-offer.webp",
+      "caption": "A website, a page per employer, a presentation, a short film and a recruiter pack; you approve and send.",
+      "kind": "figure"
+    },
+    {
+      "file": "cvs-padfilms.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cvs-padfilms.webp",
+      "caption": "The Padel Studio's films, drawn as code: a trailer for the hub and a guided tour of padel.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "cvs-recruiters.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cvs-recruiters.webp",
+      "caption": "Six steps: candidates, interview, site or anonymised profile, presentation and film, shortlist, the meeting.",
+      "kind": "figure"
+    },
+    {
+      "file": "cvs-beacon.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cvs-beacon.webp",
+      "caption": "An anonymised candidate: the evidence first, the name later, and one button to request an introduction.",
+      "kind": "screenshot"
+    }
+  ]
+}

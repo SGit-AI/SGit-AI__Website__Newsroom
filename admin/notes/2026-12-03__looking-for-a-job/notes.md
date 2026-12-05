@@ -1,0 +1,3 @@
+# looking-for-a-job
+
+Dinis Cruz's ask, 5 December 2026: a briefing post on the offer for people looking for a job, sites like Vicky's and Mondweep's, pages per employer, presentations and short films, and working with recruitment companies and their candidates, with the brief for the careers section of sovereignwebsite.ai. Built from the Sovereign Website hub's directory and the sites it lists, and sovereignwebsite.ai's prices and partner pages, read 5 December 2026. Two illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

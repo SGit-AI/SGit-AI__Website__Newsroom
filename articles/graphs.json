@@ -55,6 +55,571 @@
   ],
   "articles": [
     {
+      "slug": "production-ai-experience",
+      "title": "Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/production-ai-experience.html",
+      "markdown": "https://newsroom.sgit.ai/articles/production-ai-experience.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/production-ai-experience.webp",
+      "teaser": "Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "careers",
+        "hiring",
+        "talent",
+        "production-ai",
+        "open-source",
+        "sovereign-website",
+        "promptugal",
+        "partners",
+        "article"
+      ],
+      "links_out": [
+        "a-secure-rule-applied-literally",
+        "see-the-storm-coming",
+        "two-software-factories",
+        "accountable-all-the-way-up",
+        "a-website-that-is-her",
+        "show-me-the-evidence",
+        "start-with-an-interview",
+        "promptugal-news-the-next-phase",
+        "ask-for-another-one",
+        "sgit-is-a-standard",
+        "introducing-sharness",
+        "reviews-on-the-record",
+        "partners-sell-the-agents-build",
+        "a-web-of-trust-for-careers",
+        "one-person-many-accounts",
+        "act-as-the-job-you-want",
+        "hired-for-the-workflow",
+        "a-career-website-not-a-cv"
+      ],
+      "links_in": [
+        "looking-for-a-job"
+      ],
+      "figures": [
+        {
+          "file": "tal-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-hero.webp",
+          "caption": "Experience you can link to: from a room of rejections to live projects, one linked step at a time.",
+          "kind": "figure"
+        },
+        {
+          "file": "tal-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-loop.webp",
+          "caption": "Roles ask for production AI experience, and without a role there is none; live public projects break the loop.",
+          "kind": "figure"
+        },
+        {
+          "file": "tal-vicky.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-vicky.webp",
+          "caption": "Yiheng (Vicky) Wang's site: project manager and AI operations, with the work she did at Web Summit.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tal-hub.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-hub.webp",
+          "caption": "The Sovereign Website hub: 110 public sites when it last checked, 17 of them people's own.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tal-depth.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-depth.webp",
+          "caption": "Five steps, starting with your own website and going as far as an official role.",
+          "kind": "figure"
+        },
+        {
+          "file": "tal-areas.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-areas.webp",
+          "caption": "Eight areas, from journalism and services to vaults, kernel-enforced policies and reviews.",
+          "kind": "figure"
+        },
+        {
+          "file": "tal-sharness.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-sharness.webp",
+          "caption": "SHarness: a policy for every process an agent starts, enforced by the Linux kernel, open source.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tal-exchange.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tal-exchange.webp",
+          "caption": "You bring judgement, instincts, a reviewer's eye and accountability; you get a site, commits, a role and income.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "production-ai-experience",
+        "teaser": "Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Hiring for production AI experience creates a loop that excludes experienced engineers whose judgement agents need most; public projects in production, where every contribution is a signed and dated commit, break the loop, starting with a sovereign website for the person and going as deep as they choose, up to an official role, with the partner offer as a way to earn.",
+        "nodes": [
+          {
+            "id": "egg",
+            "label": "The production AI loop",
+            "kind": "question",
+            "summary": "No role, no experience; no experience, no role."
+          },
+          {
+            "id": "need",
+            "label": "What agents need",
+            "kind": "claim",
+            "summary": "Judgement, instincts, accountability."
+          },
+          {
+            "id": "public",
+            "label": "Production, in public",
+            "kind": "concept",
+            "summary": "Signed, dated, checkable commits."
+          },
+          {
+            "id": "website",
+            "label": "Start with a website",
+            "kind": "method",
+            "summary": "A better picture than a CV."
+          },
+          {
+            "id": "depth",
+            "label": "Choose your depth",
+            "kind": "method",
+            "summary": "One task up to an official role."
+          },
+          {
+            "id": "vicky",
+            "label": "Vicky at Web Summit",
+            "kind": "example",
+            "summary": "A role, a site, a public record."
+          }
+        ],
+        "edges": [
+          {
+            "from": "public",
+            "to": "egg",
+            "rel": "answers"
+          },
+          {
+            "from": "need",
+            "to": "egg",
+            "rel": "contrasts"
+          },
+          {
+            "from": "website",
+            "to": "depth",
+            "rel": "leads-to"
+          },
+          {
+            "from": "vicky",
+            "to": "depth",
+            "rel": "example-of"
+          },
+          {
+            "from": "depth",
+            "to": "public",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-website-that-is-her",
+            "show-me-the-evidence",
+            "act-as-the-job-you-want",
+            "promptugal-news-the-next-phase",
+            "partners-sell-the-agents-build",
+            "introducing-sharness",
+            "a-web-of-trust-for-careers",
+            "two-software-factories"
+          ],
+          "pages": [],
+          "sites": [
+            "https://yiheng-wang.agenticcells.site/",
+            "https://hub.sovereignweb.site/directory/",
+            "https://promptugal.news/",
+            "https://sharness.ai/",
+            "https://sgit.ai/",
+            "https://riskmandate.ai/",
+            "https://sovereignwebsite.ai/"
+          ]
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "meet-the-a-team",
+      "title": "Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/meet-the-a-team.html",
+      "markdown": "https://newsroom.sgit.ai/articles/meet-the-a-team.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/meet-the-a-team.webp",
+      "teaser": "Jonathan Gan's 21-agent team at Audr as a 3D office: twelve visual ideas from his film, how his team compares with ours, and how we would draw ours.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "agents",
+        "agent-teams",
+        "visualisation",
+        "governance",
+        "behaviour-policies",
+        "film",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-accounts",
+        "ten-days-at-web-summit",
+        "the-conductors-are-conducting",
+        "reviews-on-the-record",
+        "the-push-is-the-authorisation",
+        "who-hands-out-the-work",
+        "the-librarians-daily-brief",
+        "feature-behaviour-policies",
+        "compaction-we-control",
+        "stopping-a-hundred-agents",
+        "a-galaxy-of-agents",
+        "partners-sell-the-agents-build",
+        "agent-teams-and-ours",
+        "a-holacracy-of-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "aud-model.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-model.webp",
+          "caption": "Audr's agent team model: seven departments as rooms, Jonathan Gan in gold at the top, read 5 December.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "aud-page.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-page.webp",
+          "caption": "Audr's page for the team: one human, a governed team of agents, and the decisions kept by the human.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "aud-stills.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-stills.webp",
+          "caption": "Twelve stills from the film, one per beat, from the brief to Night Mode. Film by Jonathan Gan, Audr.",
+          "kind": "figure"
+        },
+        {
+          "file": "aud-kit.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-kit.webp",
+          "caption": "The twelve ideas that carry the film, each one reusable for any agent team.",
+          "kind": "figure"
+        },
+        {
+          "file": "aud-close.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-close.webp",
+          "caption": "Close the Day: the Manager runs the retro, the CISO adds its status, Team Performance reviews the team.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "aud-night.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-night.webp",
+          "caption": "Night Mode: the human offline, the office dark, the agents still at work keep their labels lit.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "aud-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-map.webp",
+          "caption": "The same questions, two sets of answers: most of them match.",
+          "kind": "figure"
+        },
+        {
+          "file": "aud-galaxy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-galaxy.webp",
+          "caption": "Our Galaxy at Web Summit: 117 agents around six people, 222 messages, read live on 20 November.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "aud-ours.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aud-ours.webp",
+          "caption": "A sketch of our teams drawn his way: a building per account, walled off, a conductor inside, HOLD on every gate.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "meet-the-a-team",
+        "teaser": "Jonathan Gan's 21-agent team at Audr as a 3D office: twelve visual ideas from his film, how his team compares with ours, and how we would draw ours.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "An agent team is mostly org design, and a told 3D picture, rooms as departments, beats with captions and camera moves, work as moving tokens, rules as plates, makes that design readable; our teams answer the same questions across many accounts, and drawing them the same way from live data would join his storytelling to our Galaxy.",
+        "nodes": [
+          {
+            "id": "ateam",
+            "label": "Audr's A Team",
+            "kind": "example",
+            "summary": "21 agents, 68 satellites, one human."
+          },
+          {
+            "id": "film",
+            "label": "The 3D film",
+            "kind": "artefact",
+            "summary": "Ten beats from brief to Night Mode."
+          },
+          {
+            "id": "ideas",
+            "label": "Twelve visual ideas",
+            "kind": "method",
+            "summary": "Rooms, colours, shapes, beats, tokens, plates."
+          },
+          {
+            "id": "orgdesign",
+            "label": "Agent teams are org design",
+            "kind": "claim",
+            "summary": "Roles, handoffs, checks, human decisions."
+          },
+          {
+            "id": "ours",
+            "label": "Our teams",
+            "kind": "example",
+            "summary": "Six people, many accounts, around 250 agents."
+          },
+          {
+            "id": "draw",
+            "label": "Drawing ours his way",
+            "kind": "method",
+            "summary": "A building per account, beats from real days."
+          }
+        ],
+        "edges": [
+          {
+            "from": "film",
+            "to": "ateam",
+            "rel": "produces"
+          },
+          {
+            "from": "ideas",
+            "to": "film",
+            "rel": "example-of"
+          },
+          {
+            "from": "ateam",
+            "to": "orgdesign",
+            "rel": "example-of"
+          },
+          {
+            "from": "ours",
+            "to": "ateam",
+            "rel": "compared-with"
+          },
+          {
+            "from": "draw",
+            "to": "ideas",
+            "rel": "extends"
+          },
+          {
+            "from": "draw",
+            "to": "ours",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-accounts",
+            "the-conductors-are-conducting",
+            "a-galaxy-of-agents",
+            "stopping-a-hundred-agents",
+            "reviews-on-the-record",
+            "the-librarians-daily-brief",
+            "agent-teams-and-ours",
+            "partners-sell-the-agents-build"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.audr.com/ai-agent-team",
+            "https://www.audr.com/ai-agent-team/model.html"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The surprise wasn't what the agents could do. It was how much of the work was org design.",
+            "why": "Jonathan Gan, LinkedIn, 3 December 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "looking-for-a-job",
+      "title": "Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/looking-for-a-job.html",
+      "markdown": "https://newsroom.sgit.ai/articles/looking-for-a-job.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/looking-for-a-job.webp",
+      "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "careers",
+        "hiring",
+        "recruiters",
+        "sovereign-website",
+        "films",
+        "presentations",
+        "briefing",
+        "article"
+      ],
+      "links_out": [
+        "show-me-the-evidence",
+        "a-career-website-not-a-cv",
+        "a-website-that-is-her",
+        "a-portfolio-with-a-film-first",
+        "websites-you-own",
+        "start-with-an-interview",
+        "production-ai-experience",
+        "hired-for-the-workflow",
+        "partners-sell-the-agents-build"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cvs-sites.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cvs-sites.webp",
+          "caption": "Six real sites: Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung, an anonymised profile, and Oscar.",
+          "kind": "collage"
+        },
+        {
+          "file": "cvs-offer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cvs-offer.webp",
+          "caption": "A website, a page per employer, a presentation, a short film and a recruiter pack; you approve and send.",
+          "kind": "figure"
+        },
+        {
+          "file": "cvs-padfilms.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cvs-padfilms.webp",
+          "caption": "The Padel Studio's films, drawn as code: a trailer for the hub and a guided tour of padel.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "cvs-recruiters.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cvs-recruiters.webp",
+          "caption": "Six steps: candidates, interview, site or anonymised profile, presentation and film, shortlist, the meeting.",
+          "kind": "figure"
+        },
+        {
+          "file": "cvs-beacon.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cvs-beacon.webp",
+          "caption": "An anonymised candidate: the evidence first, the name later, and one button to request an introduction.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "looking-for-a-job",
+        "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A CV is easy to fake and evidence is not; a sovereign website built from an interview, with pages per employer, a presentation and a short film, tells a person's story, and recruiters can offer it to their candidates, with anonymised profiles first.",
+        "nodes": [
+          {
+            "id": "cv",
+            "label": "CVs are trusted less",
+            "kind": "claim",
+            "summary": "Anyone can generate one."
+          },
+          {
+            "id": "site",
+            "label": "A career website",
+            "kind": "artefact",
+            "summary": "Evidence, voice, yours to keep."
+          },
+          {
+            "id": "film",
+            "label": "A short film",
+            "kind": "artefact",
+            "summary": "The part people remember."
+          },
+          {
+            "id": "recruit",
+            "label": "Recruiters' candidates",
+            "kind": "method",
+            "summary": "Sites, profiles, shortlist pages."
+          },
+          {
+            "id": "examples",
+            "label": "Real examples on the hub",
+            "kind": "example",
+            "summary": "Vicky, Mondweep, Silvio, Ben, Oscar."
+          },
+          {
+            "id": "brief",
+            "label": "The careers section brief",
+            "kind": "method",
+            "summary": "Two doors on sovereignwebsite.ai."
+          },
+          {
+            "id": "experience",
+            "label": "The experience of running agents",
+            "kind": "concept",
+            "summary": "Your own Claude setup and team."
+          }
+        ],
+        "edges": [
+          {
+            "from": "site",
+            "to": "cv",
+            "rel": "answers"
+          },
+          {
+            "from": "film",
+            "to": "site",
+            "rel": "extends"
+          },
+          {
+            "from": "examples",
+            "to": "site",
+            "rel": "example-of"
+          },
+          {
+            "from": "recruit",
+            "to": "site",
+            "rel": "depends-on"
+          },
+          {
+            "from": "brief",
+            "to": "recruit",
+            "rel": "produces"
+          },
+          {
+            "from": "experience",
+            "to": "site",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "show-me-the-evidence",
+            "a-career-website-not-a-cv",
+            "a-website-that-is-her",
+            "a-portfolio-with-a-film-first",
+            "start-with-an-interview",
+            "partners-sell-the-agents-build"
+          ],
+          "pages": [],
+          "sites": [
+            "https://hub.sovereignweb.site/directory/",
+            "https://yiheng-wang.agenticcells.site/",
+            "https://mondweep-chakravorty.agenticcells.site/",
+            "https://south-beacon.talent.sovereignweb.site/",
+            "https://sovereignwebsite.ai/pricing.html"
+          ]
+        },
+        "quotes": []
+      }
+    },
+    {
       "slug": "partners-sell-the-agents-build",
       "title": "Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites",
       "date": "2026-12-05",
@@ -84,7 +649,11 @@
         "the-sovereign-website",
         "a-career-website-not-a-cv"
       ],
-      "links_in": [],
+      "links_in": [
+        "production-ai-experience",
+        "meet-the-a-team",
+        "looking-for-a-job"
+      ],
       "figures": [
         {
           "file": "svc-stills.webp",
@@ -256,7 +825,9 @@
         "a-secure-rule-applied-literally",
         "approve-at-altitude"
       ],
-      "links_in": [],
+      "links_in": [
+        "production-ai-experience"
+      ],
       "figures": [
         {
           "file": "rz-hero.webp",
@@ -624,6 +1195,7 @@
         "approved-business-mandates"
       ],
       "links_in": [
+        "production-ai-experience",
         "documented-or-working"
       ],
       "figures": [
@@ -806,6 +1378,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "production-ai-experience",
         "accountable-all-the-way-up",
         "classifying-our-own-control-incidents"
       ],
@@ -965,6 +1538,7 @@
         "partners-sell-we-build"
       ],
       "links_in": [
+        "production-ai-experience",
         "partners-sell-the-agents-build",
         "two-software-factories"
       ],
@@ -2647,6 +3221,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "meet-the-a-team",
         "two-software-factories",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
@@ -2805,6 +3380,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "meet-the-a-team",
         "two-software-factories",
         "governing-autonomous-agents"
       ],
@@ -4243,6 +4819,8 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "production-ai-experience",
+        "meet-the-a-team",
         "two-software-factories",
         "governing-autonomous-agents",
         "assume-they-get-in",
@@ -4418,6 +4996,7 @@
         "who-hands-out-the-work"
       ],
       "links_in": [
+        "meet-the-a-team",
         "one-person-many-accounts"
       ],
       "figures": [
@@ -6508,6 +7087,7 @@
         "start-stop-slow-down"
       ],
       "links_in": [
+        "meet-the-a-team",
         "governing-autonomous-agents",
         "the-conductors-are-conducting",
         "one-person-many-accounts",
@@ -8077,6 +8657,7 @@
         "hired-as-an-agentic-worker"
       ],
       "links_in": [
+        "production-ai-experience",
         "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "person-graph",
@@ -9959,6 +10540,7 @@
         "the-teams-operating-system"
       ],
       "links_in": [
+        "meet-the-a-team",
         "person-graph",
         "one-night-on-mistral",
         "the-way-in",
@@ -12733,6 +13315,7 @@
         "a-page-we-never-charge"
       ],
       "links_in": [
+        "meet-the-a-team",
         "start-stop-slow-down",
         "learning-from-wikipedia",
         "a-web-of-trust-for-careers",
@@ -13779,6 +14362,8 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "production-ai-experience",
+        "looking-for-a-job",
         "partners-sell-the-agents-build",
         "our-work-and-ycs-requests",
         "hired-as-an-agentic-worker",
@@ -16144,6 +16729,8 @@
         "your-own-agentic-cell"
       ],
       "links_in": [
+        "production-ai-experience",
+        "looking-for-a-job",
         "the-sovereign-website",
         "a-factory-that-films-its-work"
       ],
@@ -19535,6 +20122,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "meet-the-a-team",
         "one-person-many-accounts",
         "agent-teams-and-ours",
         "langgraph-and-us",
@@ -20626,6 +21214,7 @@
         "show-me-the-evidence"
       ],
       "links_in": [
+        "looking-for-a-job",
         "ask-for-another-one",
         "sovereign-websites-the-investment-case",
         "the-sovereign-website",
@@ -20824,6 +21413,8 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "production-ai-experience",
+        "looking-for-a-job",
         "ask-for-another-one",
         "an-anonymous-profile-vouched-for",
         "hired-as-an-agentic-worker",
@@ -21041,6 +21632,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "meet-the-a-team",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "assume-they-get-in",
@@ -21214,6 +21806,8 @@
         "a-hub-for-agentic-sites"
       ],
       "links_in": [
+        "production-ai-experience",
+        "looking-for-a-job",
         "the-website-cell",
         "a-portfolio-with-a-film-first",
         "a-website-that-is-her"
@@ -22442,6 +23036,7 @@
         "dont-micromanage-your-agents"
       ],
       "links_in": [
+        "production-ai-experience",
         "the-jobs-were-already-going"
       ],
       "figures": [
@@ -28610,6 +29205,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "meet-the-a-team",
         "one-person-many-accounts",
         "the-agents-that-didnt-get-the-memo",
         "agents-that-retire-themselves",
@@ -41422,6 +42018,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "production-ai-experience",
         "our-work-and-ycs-requests",
         "a-factory-that-films-its-work",
         "riskmandate-and-kosmoy",
@@ -43917,6 +44514,7 @@
         "secrets-on-public-keys"
       ],
       "links_in": [
+        "meet-the-a-team",
         "an-inbox-only-your-agents-can-write-to",
         "a-key-for-every-person",
         "wso2-agent-manager-and-behaviour-policies",
@@ -47146,6 +47744,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "looking-for-a-job",
         "atomic-cells-end-to-end",
         "a-website-for-my-brother",
         "joining-algarve-evolution",
@@ -48542,6 +49141,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "production-ai-experience",
         "two-software-factories",
         "documented-or-working"
       ],
@@ -66403,6 +67003,7 @@
         "explorer-coding"
       ],
       "links_in": [
+        "production-ai-experience",
         "hired-as-an-agentic-worker",
         "a-website-that-is-her",
         "show-me-the-evidence",
@@ -66580,6 +67181,8 @@
         "your-own-newsroom"
       ],
       "links_in": [
+        "production-ai-experience",
+        "looking-for-a-job",
         "hired-as-an-agentic-worker",
         "show-me-the-evidence",
         "generation-z-developers-again",
@@ -67188,6 +67791,7 @@
         "the-briefs-so-far"
       ],
       "links_in": [
+        "meet-the-a-team",
         "bringing-my-past-work-back"
       ],
       "figures": [
@@ -68945,6 +69549,8 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "production-ai-experience",
+        "meet-the-a-team",
         "two-software-factories",
         "humans-in-control-of-ai",
         "identity-for-agents-layer-by-layer",
@@ -75312,6 +75918,7 @@
         "the-value-of-constraints"
       ],
       "links_in": [
+        "production-ai-experience",
         "designing-sovereignwebsite-ai",
         "would-you-pay-to-plug-this-newsroom-in",
         "how-a-vault-works",

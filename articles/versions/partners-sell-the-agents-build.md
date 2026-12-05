@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 2,153 | first published | this release | [current](../partners-sell-the-agents-build.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,153 | first published | [`ace89376e`](https://github.com/SGit-AI/SGit-AI__Website/commit/ace89376ec7233c7d1d61d7af75b45046487e07d) | [current](../partners-sell-the-agents-build.md) |
 
 [← Back to the article](../partners-sell-the-agents-build.md) · [All articles](../index.md)
 

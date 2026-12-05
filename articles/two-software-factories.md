@@ -153,6 +153,10 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#two-sof
 - [A secure rule, applied literally: how the PHP story's security agent's sound rule about scripts led the developer agent to copy the same code into every new repository, why nobody challenged it, and why the person accountable is the one who has to ask](a-secure-rule-applied-literally.md) A secure rule, applied literally: the CSP that made an agent copy shared code into every repository, and the person accountable who asked why.
 - [Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it](approve-at-altitude.md) Models can draft two hundred decision policies; nobody can sign two hundred. Approve at altitude: each level may narrow the one above, never widen it.
 
+### Continued by
+
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 569 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=569)

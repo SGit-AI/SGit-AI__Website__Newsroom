@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-184 articles, newest first.
+187 articles, newest first.
 
 ## December 2026
 
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](../../articles/production-ai-experience.md), 2026-12-05, 9 min.
+- [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](../../articles/meet-the-a-team.md), 2026-12-05, 13 min.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](../../articles/looking-for-a-job.md), 2026-12-05, 10 min.
 - [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](../../articles/partners-sell-the-agents-build.md), 2026-12-05, 9 min.
 - [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](../../articles/two-software-factories.md), 2026-12-04, 11 min.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](../../articles/documented-or-working.md), 2026-12-04, 10 min.
