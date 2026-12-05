@@ -1,0 +1,3 @@
+# route-the-reads
+
+Dinis Cruz's ask, 5 December 2026: a debrief and reply to Khadija Akhtar's LinkedIn post on Spotify's shunt plugin, compared with how we use hooks, CI gates and session refresh. The post and comment screenshots are Dinis's. Spotify's portal-ai-plugins repository read at commit aa252eb, and its engineering post (found and read by a research sub-agent, every quote checked), on 5 December 2026; our hook, policy file and the Maestro checks read that day. Two illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

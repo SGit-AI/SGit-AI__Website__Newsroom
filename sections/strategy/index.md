@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-193 articles, newest first.
+194 articles, newest first.
 
 ## December 2026
 
+- [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](../../articles/route-the-reads.md), 2026-12-05, 10 min.
 - [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](../../articles/more-roles-not-fewer.md), 2026-12-05, 9 min.
 - [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](../../articles/a-credit-score-for-agents.md), 2026-12-05, 11 min.
 - [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../../articles/where-journalists-start.md), 2026-12-05, 14 min.

@@ -1,0 +1,76 @@
+{
+ "slug": "route-the-reads",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "A reply on Spotify's shunt: hooks made the routing stick; ours enforce behaviour policies; refresh cuts the re-reads.",
+   "para": "Route the reads, keep the reasoning.",
+   "hash": "fb2de295bb35"
+  },
+  "in-short": {
+   "line": "Two hooks route large reads; advisory rules failed; the 90% is reads, not a bill; our hooks, gates and refresh.",
+   "para": "In short.",
+   "hash": "dbff3e2b6300"
+  },
+  "post": {
+   "line": "Khadija Akhtar shared Spotify's plugin; I replied that hooks enforce my behaviour policies, and she agreed.",
+   "para": "What she shared.",
+   "hash": "3a6e88dc8774"
+  },
+  "shunt": {
+   "line": "Hooks block reads over 350 lines, scripts call a worker with named arguments, skills say when; 51 tests.",
+   "para": "What shunt does.",
+   "hash": "6be5b436c0a7"
+  },
+  "numbers": {
+   "line": "Three bulk-read tests: 82%, 94% and 94% of Claude's tokens saved; the worker's tokens are not counted.",
+   "para": "What the 90% measures.",
+   "hash": "1f653ef94c8c"
+  },
+  "advisory": {
+   "line": "Rules in CLAUDE.md were advisory; we found the same: one of eleven rules kept by anything but the agent.",
+   "para": "Advisory, not enforced.",
+   "hash": "c64771d7fa6c"
+  },
+  "ours": {
+   "line": "One 457-line hook checks every tool call against 77 roles' policies, and denies with a rule and a reason.",
+   "para": "How we use hooks.",
+   "hash": "0e35e8cfeb46"
+  },
+  "after": {
+   "line": "A leak scan and a gate at the commit, the same checks in CI, the estate's check script, and the kernel.",
+   "para": "After the action.",
+   "hash": "39b8a61d3cd4"
+  },
+  "cost": {
+   "line": "Refresh sessions: one hand-over cut the context re-read on every turn by 86%; routing and refresh stack.",
+   "para": "On cost.",
+   "hash": "88685ee9dffd"
+  },
+  "compare": {
+   "line": "Steer versus guard, two hooks versus one, 51 tests versus none for the hook, reads versus re-reads.",
+   "para": "Side by side.",
+   "hash": "fed4f1ee14a2"
+  },
+  "learn": {
+   "line": "Evals for every hook, scripts with named arguments, a size gate on reads, and a list of what stays.",
+   "para": "What we will take.",
+   "hash": "66931889d824"
+  },
+  "asks": {
+   "line": "Thanks to Khadija; Spotify, count the worker's tokens; everyone, check whether your hooks fail open.",
+   "para": "What I would ask.",
+   "hash": "4a9cbd0cff34"
+  },
+  "limits": {
+   "line": "Spotify's figures are theirs; our 86% is one hand-over; our hook fails open and has no tests yet.",
+   "para": "What is not claimed.",
+   "hash": "6cbc7e1c5e50"
+  },
+  "sources": {
+   "line": "Khadija's post, Spotify's repository and engineering post, our hook and policy file, and earlier articles.",
+   "para": "Sources.",
+   "hash": "744a7111348f"
+  }
+ }
+}

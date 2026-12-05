@@ -73,6 +73,36 @@
   ],
   "articles": [
     {
+      "slug": "route-the-reads",
+      "title": "Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/route-the-reads.html",
+      "markdown": "https://newsroom.sgit.ai/articles/route-the-reads.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/route-the-reads.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/route-the-reads.json",
+      "teaser": "A reply on Spotify's shunt plugin: hooks made its routing stick, ours enforce behaviour policies, CI gates check after, and refreshing sessions cuts re-reads.",
+      "summary": "Khadija Akhtar shared Spotify's open-source shunt plugin for Claude Code: two hooks that stop Claude reading large files and send the read to a cheaper model instead, with scripts and skills behind them. I read the code and the engineering post behind it. It is good work, and the lesson that matters is in one line of the post: the routing rules in CLAUDE.md \"were advisory, not enforced\". That is what we found too, and why our Agent Behaviour Policies are kept by hooks: on PrompTugal.news one 457-line hook checks every tool call against 77 roles' policies, denies writes outside an agent's grant, refuses pushes to main and protects the hooks themselves. The 90% is real, but it is the mean saving in Claude's tokens on large file reads across Spotify's tests, not a bill. Hooks are one layer of several: after the action, a leak scan and a gate at every commit, the same checks again in CI before anything deploys, and a kernel-level harness below the agent. And on cost, the lever we measured is refreshing sessions: one hand-over cut the context re-read on every turn by 86%. Routing reads and refreshing sessions stack. Here is what shunt does, what we do, and what we will take from it.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "hooks",
+        "claude-code",
+        "tokens",
+        "cost",
+        "behaviour-policies",
+        "ci",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "more-roles-not-fewer",
       "title": "More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes",
       "date": "2026-12-05",

@@ -55,6 +55,220 @@
   ],
   "articles": [
     {
+      "slug": "route-the-reads",
+      "title": "Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/route-the-reads.html",
+      "markdown": "https://newsroom.sgit.ai/articles/route-the-reads.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/route-the-reads.webp",
+      "teaser": "A reply on Spotify's shunt plugin: hooks made its routing stick, ours enforce behaviour policies, CI gates check after, and refreshing sessions cuts re-reads.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "hooks",
+        "claude-code",
+        "tokens",
+        "cost",
+        "behaviour-policies",
+        "ci",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "are-hooks-the-sweet-spot",
+        "agent-hooks-october-2026",
+        "hooks-are-kernel-code",
+        "behaviour-policies-from-the-checks",
+        "where-a-check-runs",
+        "ci-behaviour-policies",
+        "introducing-sharness",
+        "compaction-we-control",
+        "a-film-about-refreshing-a-session",
+        "spend-fewer-tokens",
+        "the-tokens-hook"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "sp-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sp-layers.webp",
+          "caption": "Where the rules are kept: from the prompt, a hope, to hooks, the commit, CI and the kernel.",
+          "kind": "figure"
+        },
+        {
+          "file": "sp-post.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sp-post.webp",
+          "caption": "Khadija Akhtar's post on Spotify's plugin: route repetitive work to a cheaper model, keep Claude for the hard parts.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "sp-comments.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sp-comments.webp",
+          "caption": "My comment on hooks enforcing behaviour policies, and her reply.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "sp-repo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sp-repo.webp",
+          "caption": "spotify/portal-ai-plugins: the shunt plugin's hooks, scripts, skills and evals, Apache 2.0.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "sp-tokens.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sp-tokens.webp",
+          "caption": "Route the reads: 90% on large reads in Spotify's tests. Refresh the session: 86% less to re-read.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "route-the-reads",
+        "teaser": "A reply on Spotify's shunt plugin: hooks made its routing stick, ours enforce behaviour policies, CI gates check after, and refreshing sessions cuts re-reads.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Rules in a prompt are advisory; a hook before the tool call is what makes them stick, whether it steers a read to a cheaper model, as Spotify's shunt does, or guards an action against a behaviour policy, as ours does; hooks are one layer under commit gates, CI and the kernel, and on cost, refreshing sessions to cut re-reads stacks with routing reads.",
+        "nodes": [
+          {
+            "id": "shunt",
+            "label": "Spotify's shunt",
+            "kind": "artefact",
+            "summary": "Two hooks, two scripts, two skills, 51 tests."
+          },
+          {
+            "id": "advisory",
+            "label": "Advisory, not enforced",
+            "kind": "claim",
+            "summary": "Rules in CLAUDE.md could be ignored."
+          },
+          {
+            "id": "ninety",
+            "label": "The 90%",
+            "kind": "example",
+            "summary": "Mean saving on Claude's tokens for large reads, not a bill."
+          },
+          {
+            "id": "abp",
+            "label": "Our policy hook",
+            "kind": "artefact",
+            "summary": "457 lines, every tool call, 77 roles."
+          },
+          {
+            "id": "after",
+            "label": "Checks after the action",
+            "kind": "method",
+            "summary": "Leak scan, commit gate, CI, the estate check script."
+          },
+          {
+            "id": "kernel",
+            "label": "Below the agent",
+            "kind": "concept",
+            "summary": "SHarness: the kernel enforces."
+          },
+          {
+            "id": "refresh",
+            "label": "Refresh the session",
+            "kind": "method",
+            "summary": "86% less context to re-read in one hand-over."
+          },
+          {
+            "id": "failopen",
+            "label": "Our hooks fail open",
+            "kind": "claim",
+            "summary": "A crashing hook lets the action through."
+          },
+          {
+            "id": "learn",
+            "label": "What we will take",
+            "kind": "method",
+            "summary": "Evals for hooks, named arguments, a size gate."
+          }
+        ],
+        "edges": [
+          {
+            "from": "advisory",
+            "to": "shunt",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ninety",
+            "to": "shunt",
+            "rel": "produces"
+          },
+          {
+            "from": "abp",
+            "to": "advisory",
+            "rel": "answers"
+          },
+          {
+            "from": "abp",
+            "to": "shunt",
+            "rel": "compared-with"
+          },
+          {
+            "from": "after",
+            "to": "abp",
+            "rel": "extends"
+          },
+          {
+            "from": "kernel",
+            "to": "after",
+            "rel": "extends"
+          },
+          {
+            "from": "refresh",
+            "to": "ninety",
+            "rel": "compared-with"
+          },
+          {
+            "from": "failopen",
+            "to": "abp",
+            "rel": "contrasts"
+          },
+          {
+            "from": "learn",
+            "to": "shunt",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "are-hooks-the-sweet-spot",
+            "agent-hooks-october-2026",
+            "hooks-are-kernel-code",
+            "the-tokens-hook",
+            "behaviour-policies-from-the-checks",
+            "where-a-check-runs",
+            "ci-behaviour-policies",
+            "introducing-sharness",
+            "a-film-about-refreshing-a-session",
+            "compaction-we-control",
+            "spend-fewer-tokens"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/spotify/portal-ai-plugins",
+            "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90/",
+            "https://abp.sgit.ai/",
+            "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Shunt's hooks steer: they send a read somewhere cheaper. Ours guard: they stop an action that is outside the mandate.",
+            "why": "The difference between the two uses of hooks."
+          },
+          {
+            "text": "Routing the reads and refreshing the session stack: read less, and re-read less.",
+            "why": "The cost argument in one line."
+          }
+        ]
+      }
+    },
+    {
       "slug": "more-roles-not-fewer",
       "title": "More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes",
       "date": "2026-12-05",
@@ -4495,6 +4709,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "route-the-reads",
         "sane-small-and-controlled",
         "meet-the-a-team",
         "two-software-factories",
@@ -7384,6 +7599,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "route-the-reads",
         "the-conductors-are-conducting",
         "compaction-we-control",
         "humans-in-control-of-ai",
@@ -25302,6 +25518,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "route-the-reads",
         "governing-autonomous-agents",
         "the-sgit-server-factory",
         "policies-in-practice",
@@ -26850,6 +27067,7 @@
         "atomic-cells-end-to-end"
       ],
       "links_in": [
+        "route-the-reads",
         "pennies-against-dollars",
         "from-a-feed-to-meaning",
         "newsrooms-on-open-data"
@@ -43155,6 +43373,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "route-the-reads",
         "sane-small-and-controlled",
         "production-ai-experience",
         "our-work-and-ycs-requests",
@@ -56703,6 +56922,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "route-the-reads",
         "the-second-run",
         "the-sidecar-repository",
         "the-rules-of-the-game"
@@ -58279,6 +58499,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "route-the-reads",
         "two-software-factories",
         "documented-or-working",
         "the-second-run",
@@ -83176,6 +83397,7 @@
         "hooks-are-kernel-code"
       ],
       "links_in": [
+        "route-the-reads",
         "the-cost-of-your-agents",
         "your-reading-your-controls",
         "scrolled-is-not-read",
@@ -85401,6 +85623,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "route-the-reads",
         "introducing-sharness",
         "how-a-memo-becomes-a-release",
         "free-to-copy-paid-at-the-source",
@@ -86713,6 +86936,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "route-the-reads",
         "riskmandate-and-cloudflare",
         "riskmandate-and-manus",
         "introducing-sharness",
@@ -86997,6 +87221,7 @@
         "re-anchoring-agent-behaviour-policies"
       ],
       "links_in": [
+        "route-the-reads",
         "a-briefing-for-the-ciso-summit",
         "hooks-are-kernel-code",
         "are-hooks-the-sweet-spot"

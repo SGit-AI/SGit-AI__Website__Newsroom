@@ -1,0 +1,118 @@
+{
+ "slug": "route-the-reads",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 213,
+   "line": "A reply on Spotify's shunt: hooks made the routing stick; ours enforce behaviour policies; refresh cuts the re-reads.",
+   "para": "Route the reads, keep the reasoning.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 125,
+   "line": "Two hooks route large reads; advisory rules failed; the 90% is reads, not a bill; our hooks, gates and refresh.",
+   "para": "In short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "post",
+   "label": "What she shared",
+   "words": 127,
+   "line": "Khadija Akhtar shared Spotify's plugin; I replied that hooks enforce my behaviour policies, and she agreed.",
+   "para": "What she shared.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "shunt",
+   "label": "What shunt does",
+   "words": 246,
+   "line": "Hooks block reads over 350 lines, scripts call a worker with named arguments, skills say when; 51 tests.",
+   "para": "What shunt does.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "numbers",
+   "label": "What the 90% measures",
+   "words": 128,
+   "line": "Three bulk-read tests: 82%, 94% and 94% of Claude's tokens saved; the worker's tokens are not counted.",
+   "para": "What the 90% measures.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "advisory",
+   "label": "Advisory, not enforced",
+   "words": 143,
+   "line": "Rules in CLAUDE.md were advisory; we found the same: one of eleven rules kept by anything but the agent.",
+   "para": "Advisory, not enforced.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ours",
+   "label": "How we use hooks",
+   "words": 277,
+   "line": "One 457-line hook checks every tool call against 77 roles' policies, and denies with a rule and a reason.",
+   "para": "How we use hooks.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "after",
+   "label": "After the action",
+   "words": 238,
+   "line": "A leak scan and a gate at the commit, the same checks in CI, the estate's check script, and the kernel.",
+   "para": "After the action.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "cost",
+   "label": "On cost",
+   "words": 241,
+   "line": "Refresh sessions: one hand-over cut the context re-read on every turn by 86%; routing and refresh stack.",
+   "para": "On cost.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "compare",
+   "label": "Side by side",
+   "words": 119,
+   "line": "Steer versus guard, two hooks versus one, 51 tests versus none for the hook, reads versus re-reads.",
+   "para": "Side by side.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "learn",
+   "label": "What we will take from it",
+   "words": 100,
+   "line": "Evals for every hook, scripts with named arguments, a size gate on reads, and a list of what stays.",
+   "para": "What we will take.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "asks",
+   "label": "What I would ask",
+   "words": 42,
+   "line": "Thanks to Khadija; Spotify, count the worker's tokens; everyone, check whether your hooks fail open.",
+   "para": "What I would ask.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What is not claimed",
+   "words": 43,
+   "line": "Spotify's figures are theirs; our 86% is one hand-over; our hook fails open and has no tests yet.",
+   "para": "What is not claimed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 139,
+   "line": "Khadija's post, Spotify's repository and engineering post, our hook and policy file, and earlier articles.",
+   "para": "Sources.",
+   "by": "newsroom.writer"
+  }
+ ]
+}
