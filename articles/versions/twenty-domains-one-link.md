@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 1,647 | first published | this release | [current](../twenty-domains-one-link.md) |
+| **v1.0.0** | 2026-12-05 | published | 1,647 | first published | [`ec12126ab`](https://github.com/SGit-AI/SGit-AI__Website/commit/ec12126ab1c2a19f0fb8f0d14c9fbe4c07caa893) | [current](../twenty-domains-one-link.md) |
 
 [← Back to the article](../twenty-domains-one-link.md) · [All articles](../index.md)
 

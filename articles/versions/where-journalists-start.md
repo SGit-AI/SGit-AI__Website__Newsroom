@@ -10,13 +10,14 @@
 
 # Versions of: Where to start
 
-1 published version of [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../where-journalists-start.md). The current one is **v1.0.0**.
+2 published versions of [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../where-journalists-start.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 1,593 | first published | this release | [current](../where-journalists-start.md) |
+| **v1.1.0** | 2026-12-05 | minor | 1,593 | +0 / −0 words; 8 changed, 0 added, 0 removed paragraphs | this release | [what changed](where-journalists-start/v1.1.0.md) · [current](../where-journalists-start.md) |
+| **v1.0.0** | 2026-12-05 | published | 1,593 | first published | [`ec12126ab`](https://github.com/SGit-AI/SGit-AI__Website/commit/ec12126ab1c2a19f0fb8f0d14c9fbe4c07caa893) |  |
 
 [← Back to the article](../where-journalists-start.md) · [All articles](../index.md)
 

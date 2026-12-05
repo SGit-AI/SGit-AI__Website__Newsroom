@@ -46,12 +46,12 @@ His views are his own. Mine are below, with the evidence to check them.
 
 All public, on GitHub. Text CC BY 4.0, code Apache 2.0.
 
-- **[PrompTugal/PrompTugal__News__Website](https://github.com/PrompTugal/PrompTugal__News__Website):** the source of PrompTugal.news as it ran at Web Summit and since. Read `CLAUDE.md` (the rules), `BRIEF.md` (the brief, published in full), `REALITY.md` (what exists: a thing not in it does not exist) and `BRIEF-CORRECTIONS.md` (where the brief was wrong). The desks are in `desks/`, the board in `board/`.
-- **[PrompTugal/PrompTugal__Agent__Editor](https://github.com/PrompTugal/PrompTugal__Agent__Editor):** the Editor's file, at the commit each page names.
-- **[PrompTugal/PrompTugal__News__Swarm](https://github.com/PrompTugal/PrompTugal__News__Swarm):** the swarm, with its map, runner, packets and reviews.
-- **[PrompTugal/PrompTugal__News__Bulletins](https://github.com/PrompTugal/PrompTugal__News__Bulletins):** short news bulletins made from the public data.
-- **[SGit-AI/SGit-AI__Website__Newsroom](https://github.com/SGit-AI/SGit-AI__Website__Newsroom):** this newsroom, including the [handbook](/articles/how-a-journalist-agent-publishes-here.html) the agent follows.
-- **[SGit-AI/SGit-AI__CLI](https://github.com/SGit-AI/SGit-AI__CLI):** sgit, the encrypted vaults the newsroom's research and data travel in.
+- **[`PrompTugal/PrompTugal__News__Website`](https://github.com/PrompTugal/PrompTugal__News__Website):** the source of PrompTugal.news as it ran at Web Summit and since. Read `CLAUDE.md` (the rules), `BRIEF.md` (the brief, published in full), `REALITY.md` (what exists: a thing not in it does not exist) and `BRIEF-CORRECTIONS.md` (where the brief was wrong). The desks are in `desks/`, the board in `board/`.
+- **[`PrompTugal/PrompTugal__Agent__Editor`](https://github.com/PrompTugal/PrompTugal__Agent__Editor):** the Editor's file, at the commit each page names.
+- **[`PrompTugal/PrompTugal__News__Swarm`](https://github.com/PrompTugal/PrompTugal__News__Swarm):** the swarm, with its map, runner, packets and reviews.
+- **[`PrompTugal/PrompTugal__News__Bulletins`](https://github.com/PrompTugal/PrompTugal__News__Bulletins):** short news bulletins made from the public data.
+- **[`SGit-AI/SGit-AI__Website__Newsroom`](https://github.com/SGit-AI/SGit-AI__Website__Newsroom):** this newsroom, including the [handbook](/articles/how-a-journalist-agent-publishes-here.html) the agent follows.
+- **[`SGit-AI/SGit-AI__CLI`](https://github.com/SGit-AI/SGit-AI__CLI):** sgit, the encrypted vaults the newsroom's research and data travel in.
 
 The GitHub organisations: [PrompTugal](https://github.com/PrompTugal), [SGit-AI](https://github.com/SGit-AI) and [SovereignWebsite](https://github.com/SovereignWebsite), where the websites we build for people live.
 
@@ -67,7 +67,7 @@ Paste one of these into Claude or ChatGPT, in a session that can read the web or
 
 **1. Talk to the PrompTugal newsroom.**
 
-> Clone the public GitHub repository PrompTugal/PrompTugal__News__Website. Before anything else, read CLAUDE.md, BRIEF.md, REALITY.md and BRIEF-CORRECTIONS.md. Then answer my questions as that newsroom's conductor would. Who are the desks in desks/, and what does each do? How does a story go from a source to a signed page? Which steps does a person take, and which do agents take? For every answer give the file path. If REALITY.md does not list something, say it does not exist.
+> Clone the public GitHub repository `PrompTugal/PrompTugal__News__Website`. Before anything else, read CLAUDE.md, BRIEF.md, REALITY.md and BRIEF-CORRECTIONS.md. Then answer my questions as that newsroom's conductor would. Who are the desks in desks/, and what does each do? How does a story go from a source to a signed page? Which steps does a person take, and which do agents take? For every answer give the file path. If REALITY.md does not list something, say it does not exist.
 
 **2. Check one of our stories.**
 
@@ -83,7 +83,7 @@ Paste one of these into Claude or ChatGPT, in a session that can read the web or
 
 **5. A newsroom for your own beat.**
 
-> On newsroom.sgit.ai, read articles/your-own-newsroom.md and articles/how-a-journalist-agent-publishes-here.md; then read BRIEF.md and CLAUDE.md in the GitHub repository PrompTugal/PrompTugal__News__Website. Then write a BRIEF.md for a small newsroom on my beat, [your beat], with the desks it needs, the public sources it should read, the rules its agents follow, and the steps only I take.
+> On newsroom.sgit.ai, read articles/your-own-newsroom.md and articles/how-a-journalist-agent-publishes-here.md; then read BRIEF.md and CLAUDE.md in the GitHub repository `PrompTugal/PrompTugal__News__Website`. Then write a BRIEF.md for a small newsroom on my beat, [your beat], with the desks it needs, the public sources it should read, the rules its agents follow, and the steps only I take.
 
 **6. A message to us, drafted, not sent.**
 
