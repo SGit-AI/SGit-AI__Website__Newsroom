@@ -112,6 +112,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#firing
 
 ### Continued by
 
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.
 - [Judo for small countries: where Portugal, Romania and Estonia can add the most value in AI, and why the race for GPUs is not it](judo-for-small-countries.md) A small country should not race for GPUs: the opportunity is the plumbing its talent stands on, built once as open infrastructure, with small models.
 
 [All articles](index.md) · [All graphs](graphs.md)

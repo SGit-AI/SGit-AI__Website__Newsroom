@@ -4,27 +4,31 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.251 · 571 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 575 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), 2026-12-05, 9 min. Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](articles/where-journalists-start.md), 2026-12-05, 7 min. For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.
 
 ## Five more
 
-- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](articles/looking-for-a-job.md), Startups & strategy, 2026-12-05, 10 min.
-- [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), Startups & strategy, 2026-12-05, 8 min.
-- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), Startups & strategy, 2026-12-04, 11 min.
-- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](articles/documented-or-working.md), Startups & strategy, 2026-12-04, 10 min.
-- [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](articles/accountable-all-the-way-up.md), Startups & strategy, 2026-12-04, 9 min.
+- [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](articles/sane-small-and-controlled.md), Startups & strategy, 2026-12-05, 6 min.
+- [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](articles/aws-from-a-browser.md), Startups & strategy, 2026-12-05, 7 min.
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), Startups & strategy, 2026-12-05, 9 min.
+- [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](articles/meet-the-a-team.md), Startups & strategy, 2026-12-05, 13 min.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](articles/looking-for-a-job.md), Startups & strategy, 2026-12-05, 9 min.
 
 ## The last five days
 
-### Saturday 5 December 2026 (4 articles)
+### Saturday 5 December 2026 (8 articles)
 
+- Startups & strategy: [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](articles/where-journalists-start.md), 7 min.
+- Startups & strategy: [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](articles/twenty-domains-one-link.md), 7 min.
+- Startups & strategy: [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](articles/sane-small-and-controlled.md), 6 min.
+- Startups & strategy: [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](articles/aws-from-a-browser.md), 7 min.
 - Startups & strategy: [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), 9 min.
 - Startups & strategy: [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](articles/meet-the-a-team.md), 13 min.
-- Startups & strategy: [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](articles/looking-for-a-job.md), 10 min.
+- Startups & strategy: [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](articles/looking-for-a-job.md), 9 min.
 - Startups & strategy: [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), 8 min.
 
 ### Friday 4 December 2026 (5 articles)
@@ -99,13 +103,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (187)
+### [Startups & strategy](sections/strategy/index.md) (191)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](articles/where-journalists-start.md), 2026-12-05.
+- [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](articles/twenty-domains-one-link.md), 2026-12-05.
+- [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](articles/sane-small-and-controlled.md), 2026-12-05.
+- [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](articles/aws-from-a-browser.md), 2026-12-05.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), 2026-12-05.
-- [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](articles/meet-the-a-team.md), 2026-12-05.
-- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](articles/looking-for-a-job.md), 2026-12-05.
-- [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), 2026-12-05.
-- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), 2026-12-04.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

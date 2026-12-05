@@ -73,6 +73,119 @@
   ],
   "articles": [
     {
+      "slug": "where-journalists-start",
+      "title": "Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/where-journalists-start.html",
+      "markdown": "https://newsroom.sgit.ai/articles/where-journalists-start.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/where-journalists-start.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/where-journalists-start.json",
+      "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+      "summary": "Yonatan Greenbaum, VP of product strategy at the American Press Institute, quoted my article on journalism's decline in his newsletter this week, under the heading \"An AI newsroom asks journalists in\", and noted that I declared my interest. Thank you, Yonatan. This page is for the journalists who read it and want to look for themselves. Everything we built is public: the sites, the data behind them, the rules the agents follow and the repositories that hold them, so you do not have to take my word for any of it. Here are the sites to look at first, the repositories and GitHub organisations, what is running and what is only designed, and a set of prompts you can paste into Claude or ChatGPT to have it read the repositories and answer your questions as our newsroom would, with file paths for every answer. Agents draft; a person sends: if you want to talk to a person, that is me.",
+      "topics": [
+        "news-and-evidence"
+      ],
+      "tags": [
+        "journalism",
+        "promptugal",
+        "newsroom",
+        "open-source",
+        "prompts",
+        "claude",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "twenty-domains-one-link",
+      "title": "Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/twenty-domains-one-link.html",
+      "markdown": "https://newsroom.sgit.ai/articles/twenty-domains-one-link.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/twenty-domains-one-link.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/twenty-domains-one-link.json",
+      "teaser": "An audit of our twenty domains: which carry the story and need to be sharp, which are working homes, which to park, and the one page to answer with.",
+      "summary": "When someone posts that personal agents are a mess, I should be able to reply with one link: our open source, Claude- and ChatGPT-powered agentic workflows are saner, smaller, more focused and controlled, and here they are. Today I cannot, not because the work is missing, but because it is spread across twenty domains of very different quality. So I had them audited. Of the zones in our AWS account, six carry the story and need to be sharp; five are working homes that are fine as they are, with small fixes; and seven should be redirected or parked, because today they answer with nothing, or with a broken certificate. This article is the audit, site by site, with what to fix, and a brief for the one page that should become the link: a page on agenticcells.ai that answers the three rules every frustrated agent user ends up writing, with our record behind each answer.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "domains",
+        "websites",
+        "agenticcells",
+        "brand",
+        "audit",
+        "briefing",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "sane-small-and-controlled",
+      "title": "Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/sane-small-and-controlled.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sane-small-and-controlled.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sane-small-and-controlled.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/sane-small-and-controlled.json",
+      "teaser": "A reply to Aditya K: his three rules for personal agents describe how our cells already work, and a written behaviour policy per agent makes them stick.",
+      "summary": "Aditya K spent $1,756 in API-equivalent usage, 4.37 billion tokens and 477 sessions in a month testing \"personal agents\", and came back with a meme and three rules. Run on the AI subscription you already have. Cap agent chatter with strict routing, and never spin up nine agents for a one-line task. Lock hard approval doors before any agent can post, email or spend. I agree with all three, and they describe how our agents already work. We run teams of Claude and ChatGPT agents on the plans we already pay for; each job gets a small cell sized to it, with one conductor routing the work; agents draft and a person sends. And we add a fourth rule that makes the other three stick: every agent has a written Agent Behaviour Policy, saying what it may reach and what it was asked to do, and the gap between the two is something we can measure. This is the reply, rule by rule, with the record behind each one, all of it open source.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "personal-agents",
+        "behaviour-policies",
+        "agenticcells",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "aws-from-a-browser",
+      "title": "AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/aws-from-a-browser.html",
+      "markdown": "https://newsroom.sgit.ai/articles/aws-from-a-browser.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/aws-from-a-browser.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/aws-from-a-browser.json",
+      "teaser": "A progress report on our AWS site: Google sign-in, short-lived small roles, two accounts with different reach, and every change a plan you approve.",
+      "summary": "The list of DNS zones in the article next to this one was not read in the AWS console. I opened our AWS site in a browser, signed in with one of my Google accounts, and the page asked AWS for a short-lived role that can do one thing: see DNS zones and records. That account can see little else; my other Google account has wider roles. No AWS key exists anywhere in this. The site is aws.platform.sovereignweb.site, at version 0.1.153, and it now covers DNS, S3, CloudFormation stacks, Lambda, CloudFront, IAM, costs, CloudTrail activity and Bedrock models, with every change shown before and after as a plan I approve. Behind it is a catalogue of 29 small roles, each with a risk level and a boundary no platform role can change, designed with Claude, one permission at a time. This is a progress report: what it does, how the access works, what the roles look like, and what is still to do.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "aws",
+        "iam",
+        "security",
+        "sovereign-website",
+        "google-oauth",
+        "agents",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "production-ai-experience",
       "title": "Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back",
       "date": "2026-12-05",
@@ -134,7 +247,7 @@
     },
     {
       "slug": "looking-for-a-job",
-      "title": "Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief",
+      "title": "Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters",
       "date": "2026-12-05",
       "updated": "",
       "author": "Dinis Cruz",
@@ -142,8 +255,8 @@
       "markdown": "https://newsroom.sgit.ai/articles/looking-for-a-job.md",
       "card": "https://newsroom.sgit.ai/articles/cards/looking-for-a-job.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/looking-for-a-job.json",
-      "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
-      "summary": "If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it, what it costs today, and, as with our other briefing posts, the brief for the team that will build this section of sovereignwebsite.ai.",
+      "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.",
+      "summary": "If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it and what it costs today.",
       "topics": [
         "startups-and-strategy",
         "site-and-engineering"
@@ -155,7 +268,6 @@
         "sovereign-website",
         "films",
         "presentations",
-        "briefing",
         "article"
       ],
       "placement": [],

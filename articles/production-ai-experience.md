@@ -171,7 +171,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#produc
 
 ### Continued by
 
-- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

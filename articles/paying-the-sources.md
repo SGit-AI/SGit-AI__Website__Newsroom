@@ -81,6 +81,7 @@ Startups & strategy[This article as a graph →](graphs.md#paying-the-sources)
 
 ### Continued by
 
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.
 - [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](the-jobs-were-already-going.md) Journalism jobs were falling long before AI news tools. Why paying for journalism by use, not by rent, could create work for journalists.
 - [Gaining speed: a series on what happens when you productise the way you build, PrompTugal.news going from a newsroom at Web Summit to a data intelligence platform for Portugal's places in two weeks, a factory that turns one commit into a site with its owner, money that flows back to the sources, sites built on the data in minutes, the librarian, and a team like this for sale](gaining-speed.md) A series on what happens when you productise how you build: PrompTugal.news from a summit newsroom to a data platform in two weeks.
 

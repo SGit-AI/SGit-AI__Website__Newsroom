@@ -55,6 +55,581 @@
   ],
   "articles": [
     {
+      "slug": "where-journalists-start",
+      "title": "Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/where-journalists-start.html",
+      "markdown": "https://newsroom.sgit.ai/articles/where-journalists-start.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/where-journalists-start.webp",
+      "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+      "topics": [
+        "news-and-evidence"
+      ],
+      "tags": [
+        "journalism",
+        "promptugal",
+        "newsroom",
+        "open-source",
+        "prompts",
+        "claude",
+        "article"
+      ],
+      "links_out": [
+        "storm-charles-a-newsroom-built-in-a-night",
+        "how-a-journalist-agent-publishes-here",
+        "paying-the-sources",
+        "firing-journalists",
+        "how-news-got-here",
+        "your-own-newsroom",
+        "promptugal-news-the-newsroom-we-ran"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "jrn-start.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jrn-start.webp",
+          "caption": "Read, look at the data, clone the repositories, then ask your own Claude.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "where-journalists-start",
+        "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+        "topics": [
+          "news-and-evidence"
+        ],
+        "core_idea": "Everything behind PrompTugal.news and this newsroom is public, the sites, data, rules and repositories, so a journalist can check it themselves, and ask their own Claude to read the files and answer with paths.",
+        "nodes": [
+          {
+            "id": "mention",
+            "label": "Yonatan Greenbaum's newsletter",
+            "kind": "example",
+            "summary": "Whose name is on the work?"
+          },
+          {
+            "id": "sites",
+            "label": "The sites",
+            "kind": "artefact",
+            "summary": "PrompTugal.news, data, library, this newsroom."
+          },
+          {
+            "id": "repos",
+            "label": "The repositories",
+            "kind": "artefact",
+            "summary": "Rules, brief, what exists."
+          },
+          {
+            "id": "prompts",
+            "label": "Prompts for Claude",
+            "kind": "method",
+            "summary": "Answers with file paths."
+          },
+          {
+            "id": "runs",
+            "label": "Running versus designed",
+            "kind": "claim",
+            "summary": "Paying the sources is a simulation."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sites",
+            "to": "mention",
+            "rel": "answers"
+          },
+          {
+            "from": "prompts",
+            "to": "repos",
+            "rel": "depends-on"
+          },
+          {
+            "from": "repos",
+            "to": "sites",
+            "rel": "produces"
+          },
+          {
+            "from": "runs",
+            "to": "sites",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "paying-the-sources",
+            "how-a-journalist-agent-publishes-here",
+            "your-own-newsroom",
+            "promptugal-news-the-newsroom-we-ran",
+            "storm-charles-a-newsroom-built-in-a-night"
+          ],
+          "pages": [],
+          "sites": [
+            "https://promptugal.news/",
+            "https://data.promptugal.news/",
+            "https://library.promptugal.news/",
+            "https://github.com/PrompTugal/PrompTugal__News__Website",
+            "https://github.com/PrompTugal/PrompTugal__Agent__Editor"
+          ]
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "twenty-domains-one-link",
+      "title": "Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/twenty-domains-one-link.html",
+      "markdown": "https://newsroom.sgit.ai/articles/twenty-domains-one-link.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/twenty-domains-one-link.webp",
+      "teaser": "An audit of our twenty domains: which carry the story and need to be sharp, which are working homes, which to park, and the one page to answer with.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "domains",
+        "websites",
+        "agenticcells",
+        "brand",
+        "audit",
+        "briefing",
+        "article"
+      ],
+      "links_out": [
+        "sane-small-and-controlled",
+        "aws-from-a-browser",
+        "ten-days-at-web-summit",
+        "the-cell-is-the-unit",
+        "partners-sell-the-agents-build"
+      ],
+      "links_in": [
+        "aws-from-a-browser"
+      ],
+      "figures": [
+        {
+          "file": "dom-tiers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dom-tiers.webp",
+          "caption": "Six domains to sharpen, five working homes, seven to redirect or park, and one link to answer with.",
+          "kind": "figure"
+        },
+        {
+          "file": "dom-zones.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dom-zones.webp",
+          "caption": "The zones, read from our own AWS site with a narrowly scoped Google sign-in.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "dom-sites.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dom-sites.webp",
+          "caption": "The first screen of twelve of our sites, as a visitor saw them on 5 December.",
+          "kind": "collage"
+        }
+      ],
+      "graph": {
+        "slug": "twenty-domains-one-link",
+        "teaser": "An audit of our twenty domains: which carry the story and need to be sharp, which are working homes, which to park, and the one page to answer with.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "The work is strong but spread across twenty domains of uneven quality; the six that tell the story must be sharp, the rest redirected or parked, and one page on agenticcells.ai should answer the case for small, focused, controlled agents with the record.",
+        "nodes": [
+          {
+            "id": "audit",
+            "label": "The domain audit",
+            "kind": "method",
+            "summary": "Twenty zones, checked on 5 December."
+          },
+          {
+            "id": "six",
+            "label": "Six story sites",
+            "kind": "claim",
+            "summary": "Need to be sharp."
+          },
+          {
+            "id": "park",
+            "label": "Seven to redirect or park",
+            "kind": "claim",
+            "summary": "Nothing, an error or a stale page."
+          },
+          {
+            "id": "link",
+            "label": "The one-link page",
+            "kind": "artefact",
+            "summary": "Small, focused, controlled."
+          },
+          {
+            "id": "brief",
+            "label": "The brief for the team",
+            "kind": "method",
+            "summary": "Six steps, re-run the audit."
+          }
+        ],
+        "edges": [
+          {
+            "from": "audit",
+            "to": "six",
+            "rel": "produces"
+          },
+          {
+            "from": "audit",
+            "to": "park",
+            "rel": "produces"
+          },
+          {
+            "from": "link",
+            "to": "six",
+            "rel": "depends-on"
+          },
+          {
+            "from": "brief",
+            "to": "link",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sane-small-and-controlled",
+            "aws-from-a-browser",
+            "the-cell-is-the-unit",
+            "ten-days-at-web-summit",
+            "partners-sell-the-agents-build"
+          ],
+          "pages": [],
+          "sites": [
+            "https://agenticcells.ai/",
+            "https://sovereignwebsite.ai/",
+            "https://riskmandate.ai/",
+            "https://sharness.ai/",
+            "https://sgit.ai/",
+            "https://promptugal.news/",
+            "https://hub.sovereignweb.site/"
+          ]
+        },
+        "quotes": []
+      }
+    },
+    {
+      "slug": "sane-small-and-controlled",
+      "title": "Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sane-small-and-controlled.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sane-small-and-controlled.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sane-small-and-controlled.webp",
+      "teaser": "A reply to Aditya K: his three rules for personal agents describe how our cells already work, and a written behaviour policy per agent makes them stick.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "personal-agents",
+        "behaviour-policies",
+        "agenticcells",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-accounts",
+        "partners-sell-the-agents-build",
+        "compaction-we-control",
+        "the-cell-is-the-unit",
+        "reviews-on-the-record",
+        "the-conductors-are-conducting",
+        "who-hands-out-the-work",
+        "stopping-a-hundred-agents",
+        "feature-behaviour-policies",
+        "introducing-sharness",
+        "websites-you-own"
+      ],
+      "links_in": [
+        "twenty-domains-one-link",
+        "aws-from-a-browser"
+      ],
+      "figures": [
+        {
+          "file": "per-post.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/per-post.webp",
+          "caption": "Aditya K's post: $1,756, 4.37 billion tokens, 477 sessions, and three rules that saved the setup.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "per-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/per-rules.webp",
+          "caption": "His three rules on the left, how our agents work on the right, and the policy underneath all three.",
+          "kind": "figure"
+        },
+        {
+          "file": "per-cell.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/per-cell.webp",
+          "caption": "One agent for a caption, a writer and reviewers for an article, a small cell for a website.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "sane-small-and-controlled",
+        "teaser": "A reply to Aditya K: his three rules for personal agents describe how our cells already work, and a written behaviour policy per agent makes them stick.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Personal agents fail when they run on metered APIs, swarm for small tasks and act without approval; our cells run on the plans we pay for, are sized to the job with one router, keep a person at every door, and each agent has a written behaviour policy checked every run.",
+        "nodes": [
+          {
+            "id": "rules",
+            "label": "Aditya K's three rules",
+            "kind": "claim",
+            "summary": "Own plan, strict routing, approval doors."
+          },
+          {
+            "id": "plan",
+            "label": "Your own AI plan",
+            "kind": "method",
+            "summary": "Claude and ChatGPT subscriptions."
+          },
+          {
+            "id": "cell",
+            "label": "Small cells, one router",
+            "kind": "method",
+            "summary": "Sized to the job."
+          },
+          {
+            "id": "doors",
+            "label": "A person at every door",
+            "kind": "method",
+            "summary": "Agents draft; a person sends."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "concept",
+            "summary": "Mandate, reach and the gap."
+          },
+          {
+            "id": "record",
+            "label": "The record on riskmandate.ai",
+            "kind": "example",
+            "summary": "191 policies, 2,262 runs."
+          }
+        ],
+        "edges": [
+          {
+            "from": "plan",
+            "to": "rules",
+            "rel": "answers"
+          },
+          {
+            "from": "cell",
+            "to": "rules",
+            "rel": "answers"
+          },
+          {
+            "from": "doors",
+            "to": "rules",
+            "rel": "answers"
+          },
+          {
+            "from": "abp",
+            "to": "rules",
+            "rel": "extends"
+          },
+          {
+            "from": "record",
+            "to": "abp",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-accounts",
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "stopping-a-hundred-agents",
+            "feature-behaviour-policies",
+            "introducing-sharness",
+            "twenty-domains-one-link"
+          ],
+          "pages": [],
+          "sites": [
+            "https://riskmandate.ai/",
+            "https://sharness.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Lock hard approval doors before any agent can post, email, or spend.",
+            "why": "His third rule, which our agents already follow."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "aws-from-a-browser",
+      "title": "AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve",
+      "date": "2026-12-05",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/aws-from-a-browser.html",
+      "markdown": "https://newsroom.sgit.ai/articles/aws-from-a-browser.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/aws-from-a-browser.webp",
+      "teaser": "A progress report on our AWS site: Google sign-in, short-lived small roles, two accounts with different reach, and every change a plan you approve.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "aws",
+        "iam",
+        "security",
+        "sovereign-website",
+        "google-oauth",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "twenty-domains-one-link",
+        "aws-from-the-vault",
+        "sane-small-and-controlled",
+        "feature-behaviour-policies",
+        "one-person-many-accounts"
+      ],
+      "links_in": [
+        "twenty-domains-one-link"
+      ],
+      "figures": [
+        {
+          "file": "awp-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-home.webp",
+          "caption": "The AWS site's home in twin mode: every part of the site, one card each, on synthetic data.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "awp-dns.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-dns.webp",
+          "caption": "The DNS page: read zones with one look-only role; creating a zone is a plan you approve.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "awp-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-flow.webp",
+          "caption": "Sign in with Google, get short-lived credentials, read with small roles, change by plan, approve.",
+          "kind": "figure"
+        },
+        {
+          "file": "awp-roles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-roles.webp",
+          "caption": "The role catalogue: every role, what it can do, its level, and the pages that use it.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "awp-limits.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-limits.webp",
+          "caption": "A role can do only what its boundary, its role policy and the session policy all allow.",
+          "kind": "figure"
+        },
+        {
+          "file": "awp-iam.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awp-iam.webp",
+          "caption": "The site's IAM page: many small roles, each one visible, and the five rules every role keeps.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "aws-from-a-browser",
+        "teaser": "A progress report on our AWS site: Google sign-in, short-lived small roles, two accounts with different reach, and every change a plan you approve.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "Running AWS from a browser with Google sign-in and short-lived credentials for many small, visible roles, each capped by a boundary no platform role can change, replaces powerful console logins; Claude made writing least-privilege roles practical.",
+        "nodes": [
+          {
+            "id": "site",
+            "label": "The AWS site",
+            "kind": "artefact",
+            "summary": "aws.platform.sovereignweb.site."
+          },
+          {
+            "id": "signin",
+            "label": "Google sign-in, short-lived roles",
+            "kind": "method",
+            "summary": "No AWS key ever made."
+          },
+          {
+            "id": "plan",
+            "label": "Every change a plan",
+            "kind": "method",
+            "summary": "Before and after, then Approve."
+          },
+          {
+            "id": "roles",
+            "label": "29 small roles",
+            "kind": "artefact",
+            "summary": "Five risk levels."
+          },
+          {
+            "id": "limits",
+            "label": "Three limits",
+            "kind": "concept",
+            "summary": "Boundary, role policy, session policy."
+          },
+          {
+            "id": "two",
+            "label": "Two accounts, two reaches",
+            "kind": "example",
+            "summary": "The second reads DNS."
+          }
+        ],
+        "edges": [
+          {
+            "from": "signin",
+            "to": "site",
+            "rel": "depends-on"
+          },
+          {
+            "from": "plan",
+            "to": "site",
+            "rel": "depends-on"
+          },
+          {
+            "from": "roles",
+            "to": "signin",
+            "rel": "extends"
+          },
+          {
+            "from": "limits",
+            "to": "roles",
+            "rel": "depends-on"
+          },
+          {
+            "from": "two",
+            "to": "roles",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "twenty-domains-one-link",
+            "aws-from-the-vault",
+            "sane-small-and-controlled",
+            "feature-behaviour-policies",
+            "one-person-many-accounts"
+          ],
+          "pages": [],
+          "sites": [
+            "https://aws.platform.sovereignweb.site/",
+            "https://aws.platform.sovereignweb.site/iam/",
+            "https://github.com/SovereignWebsite/Site__Platform__AWS"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Many small roles, each one visible.",
+            "why": "The headline of the site's IAM page."
+          }
+        ]
+      }
+    },
+    {
       "slug": "production-ai-experience",
       "title": "Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back",
       "date": "2026-12-05",
@@ -449,13 +1024,13 @@
     },
     {
       "slug": "looking-for-a-job",
-      "title": "Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief",
+      "title": "Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters",
       "date": "2026-12-05",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/looking-for-a-job.html",
       "markdown": "https://newsroom.sgit.ai/articles/looking-for-a-job.md",
       "card": "https://newsroom.sgit.ai/articles/cards/looking-for-a-job.webp",
-      "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+      "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.",
       "topics": [
         "startups-and-strategy",
         "site-and-engineering"
@@ -467,7 +1042,6 @@
         "sovereign-website",
         "films",
         "presentations",
-        "briefing",
         "article"
       ],
       "links_out": [
@@ -516,7 +1090,7 @@
       ],
       "graph": {
         "slug": "looking-for-a-job",
-        "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+        "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.",
         "topics": [
           "startups-and-strategy",
           "site-and-engineering"
@@ -554,12 +1128,6 @@
             "summary": "Vicky, Mondweep, Silvio, Ben, Oscar."
           },
           {
-            "id": "brief",
-            "label": "The careers section brief",
-            "kind": "method",
-            "summary": "Two doors on sovereignwebsite.ai."
-          },
-          {
             "id": "experience",
             "label": "The experience of running agents",
             "kind": "concept",
@@ -586,11 +1154,6 @@
             "from": "recruit",
             "to": "site",
             "rel": "depends-on"
-          },
-          {
-            "from": "brief",
-            "to": "recruit",
-            "rel": "produces"
           },
           {
             "from": "experience",
@@ -650,6 +1213,8 @@
         "a-career-website-not-a-cv"
       ],
       "links_in": [
+        "twenty-domains-one-link",
+        "sane-small-and-controlled",
         "production-ai-experience",
         "meet-the-a-team",
         "looking-for-a-job"
@@ -3221,6 +3786,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "meet-the-a-team",
         "two-software-factories",
         "classifying-our-own-control-incidents",
@@ -3380,6 +3946,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "meet-the-a-team",
         "two-software-factories",
         "governing-autonomous-agents"
@@ -4819,6 +5386,8 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "sane-small-and-controlled",
+        "aws-from-a-browser",
         "production-ai-experience",
         "meet-the-a-team",
         "two-software-factories",
@@ -13315,6 +13884,8 @@
         "a-page-we-never-charge"
       ],
       "links_in": [
+        "sane-small-and-controlled",
+        "aws-from-a-browser",
         "meet-the-a-team",
         "start-stop-slow-down",
         "learning-from-wikipedia",
@@ -15366,6 +15937,7 @@
         "governance-from-zero"
       ],
       "links_in": [
+        "where-journalists-start",
         "the-jobs-were-already-going",
         "gaining-speed"
       ],
@@ -20122,6 +20694,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "meet-the-a-team",
         "one-person-many-accounts",
         "agent-teams-and-ours",
@@ -21632,6 +22205,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "meet-the-a-team",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
@@ -22192,6 +22766,8 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "twenty-domains-one-link",
+        "sane-small-and-controlled",
         "two-software-factories",
         "regulation-is-europes-superpower",
         "our-work-and-ycs-requests",
@@ -27958,6 +28534,7 @@
         "always-on-agents-at-team-scale"
       ],
       "links_in": [
+        "where-journalists-start",
         "the-jobs-were-already-going",
         "programmatic-stories",
         "start-stop-slow-down",
@@ -29205,6 +29782,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "twenty-domains-one-link",
         "meet-the-a-team",
         "one-person-many-accounts",
         "the-agents-that-didnt-get-the-memo",
@@ -29789,6 +30367,7 @@
         "who-else-controls-ai-agents-at-web-summit"
       ],
       "links_in": [
+        "where-journalists-start",
         "agents-that-retire-themselves",
         "ten-days-to-a-data-platform",
         "a-guide-born-in-a-storm",
@@ -42018,6 +42597,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "production-ai-experience",
         "our-work-and-ycs-requests",
         "a-factory-that-films-its-work",
@@ -43798,6 +44378,7 @@
         "ci-owns-the-version"
       ],
       "links_in": [
+        "where-journalists-start",
         "two-software-factories",
         "documented-or-working",
         "governing-autonomous-agents",
@@ -47744,6 +48325,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "sane-small-and-controlled",
         "looking-for-a-job",
         "atomic-cells-end-to-end",
         "a-website-for-my-brother",
@@ -59912,6 +60494,7 @@
         "agent-workflows-on-ephemeral-vaults"
       ],
       "links_in": [
+        "aws-from-a-browser",
         "the-attack-surface-you-do-not-have",
         "plural-for-the-family-singular-for-the-site"
       ],
@@ -69549,6 +70132,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "sane-small-and-controlled",
         "production-ai-experience",
         "meet-the-a-team",
         "two-software-factories",
@@ -80106,6 +80690,7 @@
         "omnichannel-programming"
       ],
       "links_in": [
+        "where-journalists-start",
         "versioned-api-sites",
         "from-lovable-to-your-own-newsroom",
         "the-no-server-startup",
@@ -93706,6 +94291,7 @@
         "liquid-content-needs-water"
       ],
       "links_in": [
+        "where-journalists-start",
         "judo-for-small-countries"
       ],
       "figures": [
@@ -110971,6 +111557,7 @@
         "introducing-fractal-semantic-graphs"
       ],
       "links_in": [
+        "where-journalists-start",
         "i-just-want-to-buy-the-article",
         "firing-journalists",
         "the-article-remains-a-product",

@@ -1,12 +1,12 @@
 ---
-title: Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief
+title: Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters
 date: 2026-12-05
 author: Dinis Cruz
 author_url: about/index.html
-summary: If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it, what it costs today, and, as with our other briefing posts, the brief for the team that will build this section of sovereignwebsite.ai.
-version: v0.14.250
+summary: If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it and what it costs today.
+version: v0.14.252
 license: https://creativecommons.org/licenses/by/4.0/
-tags: careers, hiring, recruiters, sovereign-website, films, presentations, briefing, article
+tags: careers, hiring, recruiters, sovereign-website, films, presentations, article
 status: published
 ---
 
@@ -20,7 +20,6 @@ status: published
 - **And the experience of making them:** a Claude setup where you run a team of three to seven agents, something real to talk about.
 - **For recruitment companies,** we work with their candidates, including anonymised profiles a client can ask to meet.
 - **Sites from £50 at today's promotional prices;** films and presentations have no price yet.
-- **This is also the brief** for the careers section of sovereignwebsite.ai.
 
 ## Why a CV is not enough {#why}
 
@@ -92,6 +91,7 @@ A recruiter can also sell this as their own service, under our partner offer, as
 
 ## What it costs today {#prices}
 
+- **Free:** if you point your Claude or ChatGPT to those websites and ask for one like that.
 - **A website, as it is: £50.** You send your words, photos and links; a team of agents builds it; you change it yourself afterwards.
 - **A website, built with you: £500,** with a couple of rounds of changes before hand-over.
 - **Pages per employer, presentations and films:** no price yet; ask, and we agree it per person.
@@ -108,21 +108,6 @@ The two website prices are the promotional prices I set on 25 November 2026, pub
 - **Every claim linked to evidence;** nothing invented, and a check blocks any page that does.
 - **Former employers anonymised** unless they agreed.
 - **A person sends.** No agent applies for a job or contacts anyone.
-
-## The brief for the team {#brief}
-
-This is a briefing post: the brief below is for the Sovereign Website team, to build the careers section of [sovereignwebsite.ai](https://sovereignwebsite.ai/). As the section is built, compare it with this article and fix whichever is wrong.
-
-1. **A careers page,** `careers.html`, in the site's navigation, in English and Portuguese, with two doors: "I am looking for a job" and "I am a recruiter".
-2. **The examples,** as cards from the hub's directory: Vicky, Mondweep, Silvio, Ben, South Beacon and Oscar, each with a screenshot, one line and a link, and only sites whose owners agree to be shown.
-3. **The offer,** as five blocks: website, page per employer, presentation, film, recruiter pack.
-4. **A film block** with a real film playing in the page, starting with the padel coach's promo once it is published, and the Padel Studio's films.
-5. **An "experience" block:** what the person does with their own Claude setup and agents, and what they can talk about afterwards.
-6. **A recruiter page** with the six-step flow, the anonymised profile as the example, and the partner terms with their caveats.
-7. **Prices from pricing.html,** never repeated by hand, with "no price yet" where there is none. Never invent a price.
-8. **Ask through the hub's start page,** as the site does today; no payment on the site.
-9. **The templates behind it:** the job-seeker template and the eight personas from [show me the evidence](/articles/show-me-the-evidence.html), and an anonymised-profile template from South Beacon.
-10. **Everything says beta,** and anything public waits for my review.
 
 ## What I would ask for {#asks}
 

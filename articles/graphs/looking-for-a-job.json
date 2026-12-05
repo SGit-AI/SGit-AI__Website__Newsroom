@@ -1,6 +1,6 @@
 {
   "slug": "looking-for-a-job",
-  "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples and the brief.",
+  "teaser": "For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.",
   "topics": [
     "startups-and-strategy",
     "site-and-engineering"
@@ -38,12 +38,6 @@
       "summary": "Vicky, Mondweep, Silvio, Ben, Oscar."
     },
     {
-      "id": "brief",
-      "label": "The careers section brief",
-      "kind": "method",
-      "summary": "Two doors on sovereignwebsite.ai."
-    },
-    {
       "id": "experience",
       "label": "The experience of running agents",
       "kind": "concept",
@@ -70,11 +64,6 @@
       "from": "recruit",
       "to": "site",
       "rel": "depends-on"
-    },
-    {
-      "from": "brief",
-      "to": "recruit",
-      "rel": "produces"
     },
     {
       "from": "experience",

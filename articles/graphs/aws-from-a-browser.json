@@ -1,0 +1,133 @@
+{
+  "slug": "aws-from-a-browser",
+  "teaser": "A progress report on our AWS site: Google sign-in, short-lived small roles, two accounts with different reach, and every change a plan you approve.",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "Running AWS from a browser with Google sign-in and short-lived credentials for many small, visible roles, each capped by a boundary no platform role can change, replaces powerful console logins; Claude made writing least-privilege roles practical.",
+  "nodes": [
+    {
+      "id": "site",
+      "label": "The AWS site",
+      "kind": "artefact",
+      "summary": "aws.platform.sovereignweb.site."
+    },
+    {
+      "id": "signin",
+      "label": "Google sign-in, short-lived roles",
+      "kind": "method",
+      "summary": "No AWS key ever made."
+    },
+    {
+      "id": "plan",
+      "label": "Every change a plan",
+      "kind": "method",
+      "summary": "Before and after, then Approve."
+    },
+    {
+      "id": "roles",
+      "label": "29 small roles",
+      "kind": "artefact",
+      "summary": "Five risk levels."
+    },
+    {
+      "id": "limits",
+      "label": "Three limits",
+      "kind": "concept",
+      "summary": "Boundary, role policy, session policy."
+    },
+    {
+      "id": "two",
+      "label": "Two accounts, two reaches",
+      "kind": "example",
+      "summary": "The second reads DNS."
+    }
+  ],
+  "edges": [
+    {
+      "from": "signin",
+      "to": "site",
+      "rel": "depends-on"
+    },
+    {
+      "from": "plan",
+      "to": "site",
+      "rel": "depends-on"
+    },
+    {
+      "from": "roles",
+      "to": "signin",
+      "rel": "extends"
+    },
+    {
+      "from": "limits",
+      "to": "roles",
+      "rel": "depends-on"
+    },
+    {
+      "from": "two",
+      "to": "roles",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "twenty-domains-one-link",
+      "aws-from-the-vault",
+      "sane-small-and-controlled",
+      "feature-behaviour-policies",
+      "one-person-many-accounts"
+    ],
+    "pages": [],
+    "sites": [
+      "https://aws.platform.sovereignweb.site/",
+      "https://aws.platform.sovereignweb.site/iam/",
+      "https://github.com/SovereignWebsite/Site__Platform__AWS"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Many small roles, each one visible.",
+      "why": "The headline of the site's IAM page."
+    }
+  ],
+  "figures": [
+    {
+      "file": "awp-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-home.webp",
+      "caption": "The AWS site's home in twin mode: every part of the site, one card each, on synthetic data.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "awp-dns.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-dns.webp",
+      "caption": "The DNS page: read zones with one look-only role; creating a zone is a plan you approve.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "awp-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-flow.webp",
+      "caption": "Sign in with Google, get short-lived credentials, read with small roles, change by plan, approve.",
+      "kind": "figure"
+    },
+    {
+      "file": "awp-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-roles.webp",
+      "caption": "The role catalogue: every role, what it can do, its level, and the pages that use it.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "awp-limits.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-limits.webp",
+      "caption": "A role can do only what its boundary, its role policy and the session policy all allow.",
+      "kind": "figure"
+    },
+    {
+      "file": "awp-iam.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awp-iam.webp",
+      "caption": "The site's IAM page: many small roles, each one visible, and the five rules every role keeps.",
+      "kind": "screenshot"
+    }
+  ]
+}

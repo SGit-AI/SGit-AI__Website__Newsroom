@@ -1,0 +1,27 @@
+{
+ "slug": "twenty-domains-one-link",
+ "teaser": "An audit of our twenty domains: which carry the story and need to be sharp, which are working homes, which to park, and the one page to answer with.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "The work is strong but spread across twenty domains of uneven quality; the six that tell the story must be sharp, the rest redirected or parked, and one page on agenticcells.ai should answer the case for small, focused, controlled agents with the record.",
+ "nodes": [
+  {"id": "audit", "label": "The domain audit", "kind": "method", "summary": "Twenty zones, checked on 5 December."},
+  {"id": "six", "label": "Six story sites", "kind": "claim", "summary": "Need to be sharp."},
+  {"id": "park", "label": "Seven to redirect or park", "kind": "claim", "summary": "Nothing, an error or a stale page."},
+  {"id": "link", "label": "The one-link page", "kind": "artefact", "summary": "Small, focused, controlled."},
+  {"id": "brief", "label": "The brief for the team", "kind": "method", "summary": "Six steps, re-run the audit."}
+ ],
+ "edges": [
+  {"from": "audit", "to": "six", "rel": "produces"},
+  {"from": "audit", "to": "park", "rel": "produces"},
+  {"from": "link", "to": "six", "rel": "depends-on"},
+  {"from": "brief", "to": "link", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["sane-small-and-controlled", "aws-from-a-browser", "the-cell-is-the-unit", "ten-days-at-web-summit", "partners-sell-the-agents-build"],
+  "pages": [],
+  "sites": ["https://agenticcells.ai/", "https://sovereignwebsite.ai/", "https://riskmandate.ai/", "https://sharness.ai/", "https://sgit.ai/", "https://promptugal.news/", "https://hub.sovereignweb.site/"]
+ },
+ "quotes": [
+
+ ]
+}

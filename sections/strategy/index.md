@@ -2,13 +2,17 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-187 articles, newest first.
+191 articles, newest first.
 
 ## December 2026
 
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../../articles/where-journalists-start.md), 2026-12-05, 7 min.
+- [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](../../articles/twenty-domains-one-link.md), 2026-12-05, 7 min.
+- [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](../../articles/sane-small-and-controlled.md), 2026-12-05, 6 min.
+- [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](../../articles/aws-from-a-browser.md), 2026-12-05, 7 min.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](../../articles/production-ai-experience.md), 2026-12-05, 9 min.
 - [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](../../articles/meet-the-a-team.md), 2026-12-05, 13 min.
-- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](../../articles/looking-for-a-job.md), 2026-12-05, 10 min.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](../../articles/looking-for-a-job.md), 2026-12-05, 9 min.
 - [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](../../articles/partners-sell-the-agents-build.md), 2026-12-05, 8 min.
 - [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](../../articles/two-software-factories.md), 2026-12-04, 11 min.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](../../articles/documented-or-working.md), 2026-12-04, 10 min.

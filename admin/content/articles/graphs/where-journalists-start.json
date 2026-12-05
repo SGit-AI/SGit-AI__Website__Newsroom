@@ -1,0 +1,27 @@
+{
+ "slug": "where-journalists-start",
+ "teaser": "For journalists who read Yonatan Greenbaum's newsletter: the sites to look at, the repositories to clone and prompts to give Claude to talk to our newsroom.",
+ "topics": ["news-and-evidence"],
+ "core_idea": "Everything behind PrompTugal.news and this newsroom is public, the sites, data, rules and repositories, so a journalist can check it themselves, and ask their own Claude to read the files and answer with paths.",
+ "nodes": [
+  {"id": "mention", "label": "Yonatan Greenbaum's newsletter", "kind": "example", "summary": "Whose name is on the work?"},
+  {"id": "sites", "label": "The sites", "kind": "artefact", "summary": "PrompTugal.news, data, library, this newsroom."},
+  {"id": "repos", "label": "The repositories", "kind": "artefact", "summary": "Rules, brief, what exists."},
+  {"id": "prompts", "label": "Prompts for Claude", "kind": "method", "summary": "Answers with file paths."},
+  {"id": "runs", "label": "Running versus designed", "kind": "claim", "summary": "Paying the sources is a simulation."}
+ ],
+ "edges": [
+  {"from": "sites", "to": "mention", "rel": "answers"},
+  {"from": "prompts", "to": "repos", "rel": "depends-on"},
+  {"from": "repos", "to": "sites", "rel": "produces"},
+  {"from": "runs", "to": "sites", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["paying-the-sources", "how-a-journalist-agent-publishes-here", "your-own-newsroom", "promptugal-news-the-newsroom-we-ran", "storm-charles-a-newsroom-built-in-a-night"],
+  "pages": [],
+  "sites": ["https://promptugal.news/", "https://data.promptugal.news/", "https://library.promptugal.news/", "https://github.com/PrompTugal/PrompTugal__News__Website", "https://github.com/PrompTugal/PrompTugal__Agent__Editor"]
+ },
+ "quotes": [
+
+ ]
+}
