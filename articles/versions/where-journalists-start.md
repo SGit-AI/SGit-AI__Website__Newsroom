@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-05 | minor | 1,593 | +0 / −0 words; 8 changed, 0 added, 0 removed paragraphs | this release | [what changed](where-journalists-start/v1.1.0.md) · [current](../where-journalists-start.md) |
+| **v1.1.0** | 2026-12-05 | minor | 1,593 | +0 / −0 words; 8 changed, 0 added, 0 removed paragraphs | [`e7ea05ce6`](https://github.com/SGit-AI/SGit-AI__Website/commit/e7ea05ce6db004d876c77cd3c3314f38a8da1d6b) | [what changed](where-journalists-start/v1.1.0.md) · [current](../where-journalists-start.md) |
 | **v1.0.0** | 2026-12-05 | published | 1,593 | first published | [`ec12126ab`](https://github.com/SGit-AI/SGit-AI__Website/commit/ec12126ab1c2a19f0fb8f0d14c9fbe4c07caa893) |  |
 
 [← Back to the article](../where-journalists-start.md) · [All articles](../index.md)

@@ -1,0 +1,3 @@
+# a-credit-score-for-agents
+
+Dinis Cruz's ask, 5 December 2026: a detailed reply to Max Niederhofer's LinkedIn post on a credit score for AI, from our series on insuring agents. The post screenshot is Dinis's; the CSIS report and Verisk's exclusions checked through public sources that day; riskmandate.ai read 5 December 2026. Screenshots of three sgit.ai vaults (Agent underwriting, Licence to Operate, AIUC-1 conformance) captured 5 December 2026. One illustration made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

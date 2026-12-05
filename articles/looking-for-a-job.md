@@ -10,7 +10,7 @@
 
 # Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.2.0, 3 versions](versions/looking-for-a-job.md) · [newsroom v0.14.252](https://newsroom.sgit.ai/admin/versions.html) · careershiringrecruiterssovereign-websitefilmspresentationsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.3.0, 4 versions](versions/looking-for-a-job.md) · [newsroom v0.14.253](https://newsroom.sgit.ai/admin/versions.html) · careershiringrecruiterssovereign-websitefilmspresentationsarticle
 
 ***Abstract:** If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it and what it costs today.*
 
@@ -70,7 +70,9 @@ And it does not have to stop at your site. The same setup can go on to a task on
 
 Of everything we make, the films are what people talk about. A site is read; a film is watched to the end, and shared.
 
-We now make them as a routine part of the studio. The Sovereign Web team's film for agencies took one person and three agents about eleven hours, and about $38 of Claude at list price ([partners sell, the agents build](partners-sell-the-agents-build.md)). The Padel Studio draws its films as code, a trailer and a guided tour of padel in six short lessons, with a voice made by AI. And I have just made a promo film for a padel coach that came out really well; I will share it shortly.
+We now make them as a routine part of the studio. The Sovereign Web team's film for agencies took one person and three agents about eleven hours, and about $38 of Claude at list price ([partners sell, the agents build](partners-sell-the-agents-build.md)). The Padel Studio draws its films as code, a trailer and a guided tour of padel in six short lessons, with a voice made by AI. And here is a promo I made for Richard, a padel player: his reel, made with AI, on [YouTube](https://youtube.com/shorts/CFfGRjr0iCg) and [Instagram](https://www.instagram.com/reel/DgkWjcUOxdh/).
+
+*Video: Richard's reel: a padel player's promo, made with AI by the Padel Studio, as a YouTube Short.* [Watch it on YouTube](https://www.youtube.com/watch?v=CFfGRjr0iCg)
 
 The Padel Studio's films, drawn as code: a trailer for the hub and a guided tour of padel.
 

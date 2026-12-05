@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-191 articles, newest first.
+192 articles, newest first.
 
 ## December 2026
 
+- [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](../../articles/a-credit-score-for-agents.md), 2026-12-05, 11 min.
 - [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](../../articles/where-journalists-start.md), 2026-12-05, 7 min.
 - [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](../../articles/twenty-domains-one-link.md), 2026-12-05, 7 min.
 - [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](../../articles/sane-small-and-controlled.md), 2026-12-05, 6 min.

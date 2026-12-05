@@ -73,6 +73,35 @@
   ],
   "articles": [
     {
+      "slug": "a-credit-score-for-agents",
+      "title": "A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs",
+      "date": "2026-12-05",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-credit-score-for-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-credit-score-for-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-credit-score-for-agents.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-credit-score-for-agents.json",
+      "teaser": "A reply to Max Niederhofer's credit score for AI: price an agent's mistake row by row from its behaviour policy, rate it in two halves, and record near misses.",
+      "summary": "Max Niederhofer of Heartcore Capital posted a startup idea: a credit score for AI. Insurers are writing AI out of ordinary business cover, Europe's new product liability rules make software makers strictly liable, and nobody has the data to price the risk; he wants to fund the rating layer and the loss corpus behind it, and asks how you would price an agent's mistake today. We have spent the last two months writing exactly that down, in the open, so here is a detailed answer. Price it row by row from the agent's behaviour policy: every capability the agent can reach is a row with its own limit; a row the policy does not name is excluded; only a control that something enforces lowers the price, and a line in the prompt earns nothing. In our worked example an uncontrolled support agent pays £69,850 a year for £80,000 of cover, and with five enforced controls on a certified runtime, £6,720, of which the vendor carries £1,816. The score is two things: what the agent can reach, measurable from outside, and evidence that its controls held, produced by the work itself. The loss corpus has to record near misses as well as losses, in a shared language for incidents. And the money has to be real: in our model, what capital buys is cover. Three vaults on sgit.ai let you run it: the calculator, an agent's insurance policy simulated, and insurability as a query. The factors in our formula are illustrative; fitting them is exactly what the loss corpus is for.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "insurance",
+        "ai-agents",
+        "rating",
+        "riskmandate",
+        "behaviour-policies",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "where-journalists-start",
       "title": "Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom",
       "date": "2026-12-05",
