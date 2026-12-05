@@ -134,7 +134,6 @@ Both sides get the same thing in the end: work that is real, and a record that p
 
 - **The engineering leader is not named,** and the post is described, not quoted; this article is about everyone in that position.
 - **No role, pay or employment is offered** here; roles and terms are agreed per person.
-- **The partner terms are a first draft;** no partner has signed yet.
 - **Vicky's role and site are described with her agreement,** as in earlier articles.
 - **Five illustrations were made with an AI image model;** every word in them was checked by hand. The screenshots are real.
 

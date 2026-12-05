@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.250 · 571 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 571 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -13,7 +13,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ## Five more
 
 - [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](articles/looking-for-a-job.md), Startups & strategy, 2026-12-05, 10 min.
-- [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), Startups & strategy, 2026-12-05, 9 min.
+- [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), Startups & strategy, 2026-12-05, 8 min.
 - [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](articles/two-software-factories.md), Startups & strategy, 2026-12-04, 11 min.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](articles/documented-or-working.md), Startups & strategy, 2026-12-04, 10 min.
 - [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](articles/accountable-all-the-way-up.md), Startups & strategy, 2026-12-04, 9 min.
@@ -25,7 +25,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), 9 min.
 - Startups & strategy: [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](articles/meet-the-a-team.md), 13 min.
 - Startups & strategy: [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief](articles/looking-for-a-job.md), 10 min.
-- Startups & strategy: [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), 9 min.
+- Startups & strategy: [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), 8 min.
 
 ### Friday 4 December 2026 (5 articles)
 

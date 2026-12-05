@@ -10,7 +10,7 @@
 
 # Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.0.0](versions/partners-sell-the-agents-build.md) · [newsroom v0.14.249](https://newsroom.sgit.ai/admin/versions.html) · sovereign-websitepartnersagenciesfreelancersservicesvideostudioriskmandatearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.1.0, 2 versions](versions/partners-sell-the-agents-build.md) · [newsroom v0.14.249](https://newsroom.sgit.ai/admin/versions.html) · sovereign-websitepartnersagenciesfreelancersservicesvideostudioriskmandatearticle
 
 ***Abstract:** The Sovereign Web team has made a film for creative and marketing agencies, the people who design brands and websites for small businesses. Its message is that this is about doing more of that, faster, without losing what makes them good. We bring the open-source factory, the behaviour policies, the set-up of the first sites and coaching; they keep the clients, the design and the creative direction. The film is also its own example. One person guided one agent, Claude, through an afternoon and an evening, about twenty rounds of look, change, render, while doing other things, and the film is drawn in code, so its words are exact and it costs nothing to render again. The same offer works for more than agencies. A freelancer can say "for this amount, I will give you a website". A small consultancy can make one for every client. And someone with an evening a week, between jobs or with a day job, can start earning from it. This article is the offer in one place: who it is for, what each side brings, how a deal works, where the money goes under the draft terms, how the film was made, and why the first step is always to try it.*
 
@@ -81,7 +81,7 @@ The programme lays out six steps:
 
 As drafted: the build split 50/50 when I run the factory; everything after the build is the partner's.
 
-The terms on the partners page are a first draft: no partner has signed yet, and they are agreed per partnership. As drafted:
+The terms on the partners page are agreed per partnership. As drafted:
 
 - **The build is split 50/50** when I am involved, orchestrating and running the factory. Larger projects are agreed case by case.
 - **Whoever has the customer invoices,** and pays the other their half within 14 days of being paid.
@@ -122,14 +122,6 @@ And as the partners page says, a partner who takes the open code and does it alo
 - **If you freelance,** pick one kind of customer you know well and make them a site in five designs.
 - **If you have an evening a week,** start with one business you already know. The factory does the building.
 - **Try it before you decide.** It only makes sense once you have seen it work.
-
-## What this does not claim
-
-- **No partner has signed yet.** The terms are a first draft, agreed per partnership.
-- **The prices are promotional,** set on 25 November 2026, and can change at any time; nothing can be bought on the site today.
-- **The film's costs and times are its debrief's,** read on 5 December 2026.
-- **The pitch pack it describes is private** and is not shown or named here.
-- **Four illustrations were made with an AI image model;** every word in them was checked by hand. The film stills are frames of the published film.
 
 ## Where this comes from
 

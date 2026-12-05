@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 3,129 | first published | this release | [current](../meet-the-a-team.md) |
+| **v1.0.0** | 2026-12-05 | published | 3,129 | first published | [`419d72823`](https://github.com/SGit-AI/SGit-AI__Website/commit/419d72823586f7332f81febb3fcd0104c77a48b4) | [current](../meet-the-a-team.md) |
 
 [← Back to the article](../meet-the-a-team.md) · [All articles](../index.md)
 

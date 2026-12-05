@@ -77,7 +77,7 @@ The programme lays out six steps:
 
 !shot svc-money.webp | images/ | As drafted: the build split 50/50 when I run the factory; everything after the build is the partner's. | figure
 
-The terms on the partners page are a first draft: no partner has signed yet, and they are agreed per partnership. As drafted:
+The terms on the partners page are agreed per partnership. As drafted:
 
 - **The build is split 50/50** when I am involved, orchestrating and running the factory. Larger projects are agreed case by case.
 - **Whoever has the customer invoices,** and pays the other their half within 14 days of being paid.
@@ -118,14 +118,6 @@ And as the partners page says, a partner who takes the open code and does it alo
 - **If you freelance,** pick one kind of customer you know well and make them a site in five designs.
 - **If you have an evening a week,** start with one business you already know. The factory does the building.
 - **Try it before you decide.** It only makes sense once you have seen it work.
-
-## What this does not claim {#limits}
-
-- **No partner has signed yet.** The terms are a first draft, agreed per partnership.
-- **The prices are promotional,** set on 25 November 2026, and can change at any time; nothing can be bought on the site today.
-- **The film's costs and times are its debrief's,** read on 5 December 2026.
-- **The pitch pack it describes is private** and is not shown or named here.
-- **Four illustrations were made with an AI image model;** every word in them was checked by hand. The film stills are frames of the published film.
 
 ## Where this comes from {#sources}
 

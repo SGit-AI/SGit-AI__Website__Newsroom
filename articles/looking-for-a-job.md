@@ -10,7 +10,7 @@
 
 # Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters, and the team's brief
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.0.0](versions/looking-for-a-job.md) · [newsroom v0.14.250](https://newsroom.sgit.ai/admin/versions.html) · careershiringrecruiterssovereign-websitefilmspresentationsbriefingarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.1.0, 2 versions](versions/looking-for-a-job.md) · [newsroom v0.14.250](https://newsroom.sgit.ai/admin/versions.html) · careershiringrecruiterssovereign-websitefilmspresentationsbriefingarticle
 
 ***Abstract:** If you are looking for a job, a CV is the weakest thing you can send, because anyone can now generate a good one. What works is evidence, and a way to tell your story that someone remembers. That is now something we offer. We can make you a website like the ones we made for Vicky Wang, Mondweep Chakravorty, Silvio Switha, Ben Fung and others: your work, your proof, your voice, at your own address, and yours to keep. We can add a page made for each employer you are serious about, a presentation for the interview, and a short film that tells your story in a minute, which is the part people remember. And we want to work with recruitment companies, because they have the candidates, and every candidate deserves better than a PDF in a pile. And none of this is only a deliverable: we set you up with Claude and your own agents, so you run a small team of them on your own site, presentation and film, and come out with real experience of working with agents that you can show and talk about. This article is the offer, the examples behind it, what it costs today, and, as with our other briefing posts, the brief for the team that will build this section of sovereignwebsite.ai.*
 
@@ -140,7 +140,6 @@ This is a briefing post: the brief below is for the Sovereign Website team, to b
 - **The website prices are promotional,** and the site cannot take payment today.
 - **Running agents on your own site is real experience, not a job;** nothing here is an offer of employment.
 - **No recruitment company works with us yet;** the recruiter flow and the shortlist pages are a plan.
-- **The partner terms are a first draft;** no partner has signed yet.
 - **Two illustrations were made with an AI image model;** every word in them was checked by hand. The screenshots are real.
 
 ## Where this comes from

@@ -10,7 +10,7 @@
 
 # Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.0.0](versions/production-ai-experience.md) · [newsroom v0.14.250](https://newsroom.sgit.ai/admin/versions.html) · careershiringtalentproduction-aiopen-sourcesovereign-websitepromptugalpartnersarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.1.0, 2 versions](versions/production-ai-experience.md) · [newsroom v0.14.250](https://newsroom.sgit.ai/admin/versions.html) · careershiringtalentproduction-aiopen-sourcesovereign-websitepromptugalpartnersarticle
 
 ***Abstract:** This week an experienced engineering leader posted on LinkedIn that every senior role they had applied for ended the same way: a good fit, but the company needed someone with more production AI experience. The chicken and the egg. Almost nobody has production AI experience yet, because almost nobody has been allowed to get it. I think that is a mistake by the industry, because the decades of judgement it is passing over are exactly what agents lack. And it is a problem I can do something about, because the projects I run are public, live and in production: PrompTugal.news, the Factory, Sovereign Websites, SGit, SHarness, RiskMandate and this newsroom. Every contribution to them is a signed, dated commit that anyone can check. So this is an open invitation, and I am trying to recruit. The first thing we offer is a website for you, a much better picture of what you do than a CV, like the sites we made for Vicky Wang and others. Then you choose how deep you go: one task, your own named agents, an area you own, an official role on a project or a company, as Vicky had at Web Summit and now has on her LinkedIn profile. And if you want to, you can start earning, by selling sites to the people you know.*
 
@@ -137,7 +137,6 @@ Both sides get the same thing in the end: work that is real, and a record that p
 
 - **The engineering leader is not named,** and the post is described, not quoted; this article is about everyone in that position.
 - **No role, pay or employment is offered** here; roles and terms are agreed per person.
-- **The partner terms are a first draft;** no partner has signed yet.
 - **Vicky's role and site are described with her agreement,** as in earlier articles.
 - **Five illustrations were made with an AI image model;** every word in them was checked by hand. The screenshots are real.
 

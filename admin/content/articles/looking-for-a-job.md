@@ -137,7 +137,6 @@ This is a briefing post: the brief below is for the Sovereign Website team, to b
 - **The website prices are promotional,** and the site cannot take payment today.
 - **Running agents on your own site is real experience, not a job;** nothing here is an offer of employment.
 - **No recruitment company works with us yet;** the recruiter flow and the shortlist pages are a plan.
-- **The partner terms are a first draft;** no partner has signed yet.
 - **Two illustrations were made with an AI image model;** every word in them was checked by hand. The screenshots are real.
 
 ## Where this comes from {#sources}
