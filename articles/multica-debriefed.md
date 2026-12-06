@@ -10,13 +10,16 @@
 
 # Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.0.0](versions/multica-debriefed.md) · [newsroom v0.14.258](https://newsroom.sgit.ai/admin/versions.html) · multicacoding-agentssquadsskillsagile-cellsbehaviour-policiessession-refreshdebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.1.0, 2 versions](versions/multica-debriefed.md) · [newsroom v0.14.258](https://newsroom.sgit.ai/admin/versions.html) · multicacoding-agentssquadsskillsagile-cellsbehaviour-policiessession-refreshdebriefarticle
 
 ***Abstract:** Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.*
 
 ## In short
 
+*Added on 6 December 2026: ten screens from Multica's repository, how it is built, and links to two follow-ups: [the same board without a server](the-board-without-a-server.md) and [repositories built to be used](repos-built-to-be-used.md).*
+
 - **What it is.** "Agents that show up on the board." A workspace where an agent "gets assigned an issue, picks it up on its own, works on a runtime you control, comments as it goes, and hands the result back for review."
+- **What it looks like.** Ten screens from its own repository, from the board to the review, below.
 - **The numbers.** About 59,200 stars and 7,800 forks on 6 December 2026; 7,068 commits since 28 January 2026; issue numbers past MUL-10600; 31 agent tools supported.
 - **Built with agents.** 4,730 of its 7,068 commits (67%) name an agent as co-author or author. In November it was 81%.
 - **Same ideas, different centre.** Agents, squads, skills and autopilots match our seats, cells, roles and scheduled tasks. Multica's record is a board in Postgres; ours is git.
@@ -39,6 +42,18 @@ It is written in Go (the server), Next.js (the web app), Electron and Expo, on P
 
 Its vision explains the name, a nod to Multics and time-sharing, and the bet: "two engineers and a fleet of agents can move like twenty." The end state it names is to "become the system of record and action for human-agent work."
 
+## A tour in screens
+
+The repository carries its own screenshots, in the README and the documentation. They explain the product faster than any description, so here are ten of them, in the order work flows: an issue on the board, an agent that takes it, the pull request it opens, the run behind it, a squad that splits the work, and a review before anything merges.
+
+Multica in six screens: board, agent, issue, run, squad, review. From its repository.
+
+The parts around the board: how a squad is set up, a skill attached to an agent, what each run cost, and an autopilot that files a weekly health check as an issue.
+
+Squads, skills, usage and autopilots, as Multica's own screenshots show them.
+
+Two details stand out. The run view lists every tool call with its time, so a person can see why an agent did what it did. And the review is itself an agent's comment on the issue, with numbered findings and the file and line for each.
+
 ## The numbers
 
 From the repository, read on 6 December 2026:
@@ -47,6 +62,20 @@ From the repository, read on 6 December 2026:
 - **Issue keys up to MUL-10664** in commit subjects: the team runs its own work on Multica.
 - **31 supported agent tools**, from Claude Code, Codex, Cursor and Copilot to Kimi, Qwen Code and Devin.
 - **About 59,200 stars and 7,800 forks** on its GitHub page that day, with about 1,200 issues and 1,100 pull requests listed.
+
+## How it is built
+
+Behind the screens is a full stack, all of it in the one repository:
+
+- **A Go server** for the API and WebSockets: about 490,000 lines of Go, generated code included, and about 608,000 more lines of Go tests.
+- **PostgreSQL 17** with pgvector, shaped by 757 numbered migrations.
+- **Redis** to relay messages between server replicas, **S3** for uploads, **KMS** and Secrets Manager for secrets, and Resend to email log-in codes.
+- **A collaboration server** on Hocuspocus and Yjs, for live editing of issue text.
+- **Web, desktop and mobile apps** in Next.js, Electron and Expo: about 749,000 lines of TypeScript across apps and packages.
+- **A daemon** on each runtime machine, which drives the agent tools installed there.
+- **Docker Compose** files and a Helm chart to run it yourself.
+
+That is a lot of machinery to keep running, and it is the opposite of how we build. I compare the two, part by part, in [the same board without a server](the-board-without-a-server.md).
 
 ## Built with its own agents
 
@@ -101,16 +130,20 @@ Five things to borrow: hand-off limits, a context receipt, dispatch and stop, co
 - Star, fork, issue and pull request counts are what its GitHub page showed that day.
 - The agent share counts commits whose trailers or author name an agent. It does not say how much of each commit an agent wrote, and an agent commit without a trailer is missed.
 - 456 author names is not 456 people: one person can commit under two names, as the history shows.
+- Line counts are of the files in the repository on 6 December 2026, counted with `wc`; they include generated code and say nothing about quality.
+- The screenshots are Multica's own, from its repository, and show its demonstration data.
 - The security and licence descriptions are summaries of Multica's own pages; read them before relying on them.
 
 ## Where this comes from
 
-- [Multica](https://github.com/multica-ai/multica): `README.md`, `VISION.md`, `AGENTS.md`, `LICENSE`, the git history, and the documentation in `apps/docs/content/docs` (squads, skills, security model, autopilots, runs), read 6 December 2026
+- [Multica](https://github.com/multica-ai/multica): `README.md`, `VISION.md`, `AGENTS.md`, `LICENSE`, the git history, the documentation in `apps/docs/content/docs` (squads, skills, security model, autopilots, runs), the screenshots in `docs/assets` and `apps/docs/public`, `docker-compose.selfhost.yml` and `server/go.mod`, read 6 December 2026
 - [multica.ai](https://multica.ai), the product site
 - [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), by the same lead
 
 Ours:
 
+- [the same board without a server](the-board-without-a-server.md)
+- [repositories built to be used](repos-built-to-be-used.md)
 - [four principles in one file](four-principles-in-one-file.md)
 - [types, seats and sessions](types-seats-and-sessions.md)
 - [the cell is the unit](the-cell-is-the-unit.md)
@@ -126,6 +159,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#multica
 
 ### Builds on
 
+- [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](the-board-without-a-server.md) Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](types-seats-and-sessions.md) PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.
 - [The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first](the-cell-is-the-unit.md) The cell is the unit of AgentiCCells: one focused job with an objective, a deliverable and a behaviour policy, each with a page that sells it.
 - [A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less](a-policy-for-every-skill.md) Sean Turner's natural-language control for agent skills, read as a behaviour policy, and why the description, not the code, stays canonical.
@@ -137,6 +172,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#multica
 
 ### Continued by
 
+- [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](the-board-without-a-server.md) Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](four-principles-in-one-file.md) A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.
 
 [All articles](index.md) · [All graphs](graphs.md)

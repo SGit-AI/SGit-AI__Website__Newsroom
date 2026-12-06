@@ -1,0 +1,32 @@
+{
+ "slug": "agents-pop-in-and-out",
+ "teaser": "A licence to join, deliveries that end, nothing lost on leaving: agents now pop in and out of cells across accounts and providers.",
+ "topics": ["agents-and-policy", "startups-and-strategy", "vaults-and-method"],
+ "core_idea": "Our processes are mapped but applied unevenly because agents start across many accounts; a licence to operate gates joining, the Factory turns work into deliveries with a beginning, middle and end, and the rule that nothing is lost on archive lets agents pop in and out of cells across accounts and providers through one repository, with signed diffs as the next step so visitors need no access to the repository.",
+ "nodes": [
+  {"id": "uneven", "label": "Good processes, applied unevenly", "kind": "claim", "summary": "The same gaps found again and again."},
+  {"id": "licence", "label": "A licence to operate", "kind": "method", "summary": "Four reviewers sign; the maestro signs last."},
+  {"id": "deliveries", "label": "Deliveries with an end", "kind": "method", "summary": "20 deliveries through six phases."},
+  {"id": "archive", "label": "Nothing lost on archive", "kind": "concept", "summary": "Everything committed and pushed in the same piece of work."},
+  {"id": "popin", "label": "Agents pop in and out", "kind": "claim", "summary": "Across accounts as each comes online."},
+  {"id": "providers", "label": "Other providers", "kind": "example", "summary": "ChatGPT reviews and owns a delivery through a shared repository."},
+  {"id": "diffs", "label": "Working through diffs", "kind": "question", "summary": "A signed diff to a keeper, without repository access."}
+ ],
+ "edges": [
+  {"from": "licence", "to": "uneven", "rel": "answers"},
+  {"from": "deliveries", "to": "archive", "rel": "leads-to"},
+  {"from": "archive", "to": "popin", "rel": "depends-on"},
+  {"from": "providers", "to": "popin", "rel": "example-of"},
+  {"from": "diffs", "to": "popin", "rel": "extends"},
+  {"from": "licence", "to": "popin", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-cell-is-the-unit", "the-conductors-are-conducting", "types-seats-and-sessions", "compaction-we-control", "more-roles-not-fewer", "two-software-factories", "the-board-without-a-server"],
+  "pages": [],
+  "sites": ["https://github.com/SovereignWebsite/Site__Agent__Maestro", "https://github.com/SovereignWebsite/Site__Agent__Conductor", "https://github.com/SovereignWeb-Site/Site__Factory"]
+ },
+ "quotes": [
+  {"text": "Every agent needs to be in a place that if it is archived after a piece of work there is nothing lost.", "why": "Dinis's rule for winding down."},
+  {"text": "We have to go where the agents are. We cannot tell everyone to use Claude.", "why": "Why other providers matter."}
+ ]
+}

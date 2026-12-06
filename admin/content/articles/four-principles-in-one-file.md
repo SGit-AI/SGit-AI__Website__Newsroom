@@ -96,7 +96,7 @@ The two are layers, not rivals. The principles say how to work, the policy says 
 - **Short wins.** Our rules are better enforced, but no one outside our team could read 119,000 characters of policy and say what our agents are like. The four principles fit on a card. We should write the same card for our agents, on top of the policy, not instead of it.
 - **Name the trade-off.** "Bias toward caution over speed" is a choice, and saying it out loud tells the agent how to break a tie. Our policies decide many such ties without saying which way they lean.
 - **Write the success test.** "These guidelines are working if" gives three signs you can see in a diff. We count actions outside a grant; we do not count rewrites, or questions asked before the work instead of after.
-- **Package for every tool.** The same text ships as a `CLAUDE.md`, a skill, a plugin and a Cursor rule. Our policies are tied to Claude Code hooks. A policy written once and exported to each tool's format would travel further.
+- **Package for every tool.** The same text ships as a `CLAUDE.md`, a skill, a plugin and a Cursor rule. Our policies are tied to Claude Code hooks. A policy written once and exported to each tool's format would travel further. What else these repositories do that ours do not is in [repositories built to be used](/articles/repos-built-to-be-used.html).
 - **Asked is not held.** A file the model reads is what I called [hope-based security](/articles/are-hooks-the-sweet-spot.html): kept only if the model keeps it. The file is honest about that. It offers signs to watch, not a check.
 
 ## How we can use it {#leverage}
@@ -124,6 +124,7 @@ The two are layers, not rivals. The principles say how to work, the policy says 
 
 Ours:
 
+- [repositories built to be used](/articles/repos-built-to-be-used.html)
 - [Multica debriefed](/articles/multica-debriefed.html)
 - [are hooks the sweet spot?](/articles/are-hooks-the-sweet-spot.html)
 - [coding standards are behaviour policies](/articles/coding-standards-are-behaviour-policies.html)

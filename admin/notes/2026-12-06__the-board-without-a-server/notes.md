@@ -1,0 +1,3 @@
+# the-board-without-a-server
+
+Dinis Cruz's ask, 6 December 2026: how our serverless, no-backend approach compares with Multica's stack, and how close our CRM and other pieces are to the same thing. Multica's stack read from its compose files, go.mod, migrations and README; line counts with wc; our side from the CRM repository (read-only clone), 36 cells' board.json files and our articles. Charts drawn with matplotlib; the hero made with an AI image model (Nano Banana 2.1 via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

@@ -1,0 +1,61 @@
+{
+ "slug": "the-board-without-a-server",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "The same board without a server: Multica's heavy stack against our static pages, vaults, git and cloud sessions.",
+   "para": "The same board without a server.",
+   "hash": "25ccc5479a9d"
+  },
+  "in-short": {
+   "line": "Multica runs seven layers; we own one; 9 of its 16 parts are in use our way, 5 partial, 1 designed, 1 a gap.",
+   "para": "In short.",
+   "hash": "ac2e17b3a559"
+  },
+  "theirs": {
+   "line": "A Go server, PostgreSQL with 757 migrations, Redis, a collaboration server, S3, KMS, email, three apps and a daemon.",
+   "para": "What Multica runs.",
+   "hash": "6ebda1c6de9b"
+  },
+  "ours": {
+   "line": "We own HTML, CSS and JavaScript; we rent a static host, a vault store and agents; the browser holds data and keys.",
+   "para": "How we build.",
+   "hash": "b8d6cc7c7d2f"
+  },
+  "map": {
+   "line": "In use: boards, records, uploads, log-in, logs, skills, schedules, gates, runtimes; partial: updates, cost, search, secrets.",
+   "para": "Part by part.",
+   "hash": "ca167a078447"
+  },
+  "crm": {
+   "line": "The CRM opens records from the user's own vault in the browser, in about 22,000 lines and no server code.",
+   "para": "The CRM is the proof.",
+   "hash": "d712f4ff9431"
+  },
+  "sketch": {
+   "line": "Issues as vault files, the board as a vault app, agents as cloud sessions, lanes for comments, receipts per run.",
+   "para": "A board of agents without a server.",
+   "hash": "2114806d6618"
+  },
+  "server": {
+   "line": "Push to many viewers, search across everything, inbound webhooks and co-editing; and we rent servers too.",
+   "para": "Where a server still earns its keep.",
+   "hash": "c4c29b3bef7c"
+  },
+  "next": {
+   "line": "One cell's board as a vault app, run receipts in the vault, and a measure of how stale polling gets.",
+   "para": "What we will do.",
+   "hash": "44898bc87fbb"
+  },
+  "limits": {
+   "line": "Line counts include generated code; states are my reading; Multica not run; the sketch is a design.",
+   "para": "What is not claimed.",
+   "hash": "494c76832370"
+  },
+  "sources": {
+   "line": "Multica's compose files, go.mod, migrations and README; our CRM repository; 36 board files; our articles.",
+   "para": "Sources.",
+   "hash": "8641997205ad"
+  }
+ }
+}

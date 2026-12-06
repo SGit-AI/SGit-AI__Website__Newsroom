@@ -2,11 +2,14 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-198 articles, newest first.
+201 articles, newest first.
 
 ## December 2026
 
-- [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](../../articles/multica-debriefed.md), 2026-12-06, 8 min.
+- [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](../../articles/the-board-without-a-server.md), 2026-12-06, 7 min.
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](../../articles/repos-built-to-be-used.md), 2026-12-06, 7 min.
+- [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](../../articles/agents-pop-in-and-out.md), 2026-12-06, 9 min.
+- [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](../../articles/multica-debriefed.md), 2026-12-06, 10 min.
 - [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](../../articles/four-principles-in-one-file.md), 2026-12-06, 8 min.
 - [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](../../articles/types-seats-and-sessions.md), 2026-12-05, 12 min.
 - [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](../../articles/redberry-debriefed.md), 2026-12-05, 16 min.

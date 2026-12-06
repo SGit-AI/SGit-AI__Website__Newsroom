@@ -55,6 +55,556 @@
   ],
   "articles": [
     {
+      "slug": "the-board-without-a-server",
+      "title": "The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-board-without-a-server.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-board-without-a-server.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-board-without-a-server.webp",
+      "teaser": "Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.",
+      "topics": [
+        "site-and-engineering",
+        "vaults-and-method",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "serverless",
+        "no-backend",
+        "multica",
+        "vaults",
+        "crm",
+        "sgit",
+        "agile-cells",
+        "architecture",
+        "static-sites",
+        "article"
+      ],
+      "links_out": [
+        "multica-debriefed",
+        "no-tech-stack-to-maintain",
+        "how-a-vault-works",
+        "the-conductors-are-conducting",
+        "messaging-fs",
+        "a-crm-to-run-agile-cells",
+        "the-part-we-use",
+        "repos-built-to-be-used"
+      ],
+      "links_in": [
+        "repos-built-to-be-used",
+        "agents-pop-in-and-out",
+        "multica-debriefed"
+      ],
+      "figures": [
+        {
+          "file": "sv-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sv-hero.webp",
+          "caption": "The same board two ways: on an API server and a database, or in the browser over vaults and git.",
+          "kind": "figure"
+        },
+        {
+          "file": "sv-stack.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sv-stack.webp",
+          "caption": "Multica writes and runs seven layers; we write one and rent the rest, none of it able to read our data.",
+          "kind": "figure"
+        },
+        {
+          "file": "sv-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sv-map.webp",
+          "caption": "Of Multica's 16 parts: 9 in use without a server of ours, 5 partial, 1 designed, 1 a gap.",
+          "kind": "figure"
+        },
+        {
+          "file": "sv-size.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sv-size.webp",
+          "caption": "Multica keeps over a million lines of server and app code; our CRM is about 22,000, with no server code.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-board-without-a-server",
+        "teaser": "Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.",
+        "topics": [
+          "site-and-engineering",
+          "vaults-and-method",
+          "agents-and-policy"
+        ],
+        "core_idea": "Multica runs a full server stack to put agents on a board, while we own only browser code and rent commodity services that cannot read our data; nine of Multica's sixteen parts are in use our way, the CRM proves the pattern, and a board of agents without a server needs a vault app and run receipts, with push updates, search across everything and webhooks the places a server still earns its keep.",
+        "nodes": [
+          {
+            "id": "stack",
+            "label": "Multica's stack",
+            "kind": "artefact",
+            "summary": "Go server, PostgreSQL, Redis, collaboration server, apps."
+          },
+          {
+            "id": "blueprint",
+            "label": "No tech stack to maintain",
+            "kind": "concept",
+            "summary": "Own the HTML, CSS and JavaScript; rent the rest."
+          },
+          {
+            "id": "map",
+            "label": "Nine of sixteen in use",
+            "kind": "claim",
+            "summary": "Five partial, one designed, one gap."
+          },
+          {
+            "id": "crm",
+            "label": "The CRM",
+            "kind": "example",
+            "summary": "A lead board from the user's own vault, no server code."
+          },
+          {
+            "id": "sketch",
+            "label": "A board of agents without a server",
+            "kind": "method",
+            "summary": "Vault files, a vault app, cloud sessions, lanes, receipts."
+          },
+          {
+            "id": "server",
+            "label": "Where a server earns its keep",
+            "kind": "claim",
+            "summary": "Push, search across everything, webhooks, co-editing."
+          },
+          {
+            "id": "next",
+            "label": "One cell's board as a vault app",
+            "kind": "question",
+            "summary": "With run receipts, and a measure of staleness."
+          }
+        ],
+        "edges": [
+          {
+            "from": "blueprint",
+            "to": "stack",
+            "rel": "contrasts"
+          },
+          {
+            "from": "map",
+            "to": "blueprint",
+            "rel": "depends-on"
+          },
+          {
+            "from": "crm",
+            "to": "blueprint",
+            "rel": "example-of"
+          },
+          {
+            "from": "sketch",
+            "to": "map",
+            "rel": "extends"
+          },
+          {
+            "from": "server",
+            "to": "sketch",
+            "rel": "compared-with"
+          },
+          {
+            "from": "next",
+            "to": "sketch",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "multica-debriefed",
+            "no-tech-stack-to-maintain",
+            "how-a-vault-works",
+            "messaging-fs",
+            "a-crm-to-run-agile-cells",
+            "the-part-we-use",
+            "the-conductors-are-conducting",
+            "repos-built-to-be-used"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/multica-ai/multica",
+            "https://github.com/SovereignWebsite/Site__Tool__CRM",
+            "https://crm.tool.sovereignweb.site/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Each feature we add to the CRM adds browser code, and nothing to run, patch or back up.",
+            "why": "Why the shape matters more than the size."
+          },
+          {
+            "text": "What we gain is that none of them can read the records, and there is no stack of our own to patch at night.",
+            "why": "What renting servers that hold only ciphertext buys."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "repos-built-to-be-used",
+      "title": "Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/repos-built-to-be-used.html",
+      "markdown": "https://newsroom.sgit.ai/articles/repos-built-to-be-used.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/repos-built-to-be-used.webp",
+      "teaser": "The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "github",
+        "readme",
+        "open-source",
+        "feedback",
+        "brand",
+        "repositories",
+        "agents",
+        "guidance",
+        "multica",
+        "karpathy",
+        "article"
+      ],
+      "links_out": [
+        "multica-debriefed",
+        "four-principles-in-one-file",
+        "the-board-without-a-server",
+        "fork-it",
+        "where-journalists-start"
+      ],
+      "links_in": [
+        "the-board-without-a-server",
+        "multica-debriefed",
+        "four-principles-in-one-file"
+      ],
+      "figures": [
+        {
+          "file": "rp-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rp-hero.webp",
+          "caption": "A repository is a front door: see it working, try it, know you may use it, say what broke.",
+          "kind": "figure"
+        },
+        {
+          "file": "rp-theirs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rp-theirs.webp",
+          "caption": "Multica and the Karpathy-inspired repository, as a visitor first sees them on GitHub.",
+          "kind": "figure"
+        },
+        {
+          "file": "rp-ours.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rp-ours.webp",
+          "caption": "Our CRM and PrompTugal website repositories: 0 stars each, and a README of one or two lines.",
+          "kind": "figure"
+        },
+        {
+          "file": "rp-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rp-matrix.webp",
+          "caption": "What the two starred repositories have, and how many of our 131 do: strong on agents, weak for people.",
+          "kind": "figure"
+        },
+        {
+          "file": "rp-lengths.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rp-lengths.webp",
+          "caption": "111 of our 131 READMEs have fewer than 5 lines; the starred ones have 171 and 341.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "repos-built-to-be-used",
+        "teaser": "The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "More people using our work means more feedback and a stronger brand; the starred repositories open with the problem, show the thing working and give one step to try it, while 109 of our 131 READMEs are two lines with no picture, try-it step or feedback route, so our agents follow ten rules that give each usable repository a front door for people, kept true by a CI check.",
+        "nodes": [
+          {
+            "id": "feedback",
+            "label": "More use, more feedback",
+            "kind": "claim",
+            "summary": "Strangers find what our agents miss."
+          },
+          {
+            "id": "starred",
+            "label": "What starred repositories do",
+            "kind": "method",
+            "summary": "Problem first, a picture, one step to try, a licence, feedback."
+          },
+          {
+            "id": "audit",
+            "label": "Our 131 repositories",
+            "kind": "example",
+            "summary": "109 two-line READMEs; 130 CLAUDE.md files."
+          },
+          {
+            "id": "hidden",
+            "label": "The work is one folder down",
+            "kind": "claim",
+            "summary": "The CRM's 101-line guide is not what visitors see."
+          },
+          {
+            "id": "rules",
+            "label": "Ten rules for our agents",
+            "kind": "method",
+            "summary": "A README for people, kept true by CI."
+          },
+          {
+            "id": "template",
+            "label": "A README template",
+            "kind": "artefact",
+            "summary": "Name, problem, picture, try it, licence, feedback."
+          },
+          {
+            "id": "measure",
+            "label": "How we will know",
+            "kind": "question",
+            "summary": "Stars, forks and outside issues, monthly."
+          }
+        ],
+        "edges": [
+          {
+            "from": "starred",
+            "to": "feedback",
+            "rel": "answers"
+          },
+          {
+            "from": "audit",
+            "to": "starred",
+            "rel": "contrasts"
+          },
+          {
+            "from": "hidden",
+            "to": "audit",
+            "rel": "example-of"
+          },
+          {
+            "from": "rules",
+            "to": "starred",
+            "rel": "depends-on"
+          },
+          {
+            "from": "template",
+            "to": "rules",
+            "rel": "produces"
+          },
+          {
+            "from": "measure",
+            "to": "rules",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "multica-debriefed",
+            "four-principles-in-one-file",
+            "the-board-without-a-server",
+            "fork-it",
+            "where-journalists-start"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/multica-ai/multica",
+            "https://github.com/multica-ai/andrej-karpathy-skills",
+            "https://github.com/SovereignWebsite/Site__Tool__CRM",
+            "https://github.com/PrompTugal/PrompTugal__News__Website"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "So we write for agents and forget people.",
+            "why": "What the audit of our 131 repositories shows."
+          },
+          {
+            "text": "The front door is what is missing, not the house.",
+            "why": "What we already do well, and what we lack."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "agents-pop-in-and-out",
+      "title": "Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/agents-pop-in-and-out.html",
+      "markdown": "https://newsroom.sgit.ai/articles/agents-pop-in-and-out.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/agents-pop-in-and-out.webp",
+      "teaser": "A licence to join, deliveries that end, nothing lost on leaving: agents now pop in and out of cells across accounts and providers.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agile-cells",
+        "licence-to-operate",
+        "onboarding",
+        "jml",
+        "factory",
+        "deliveries",
+        "handover",
+        "chatgpt",
+        "mistral",
+        "diffs",
+        "change-management",
+        "article"
+      ],
+      "links_out": [
+        "the-cell-is-the-unit",
+        "the-conductors-are-conducting",
+        "types-seats-and-sessions",
+        "compaction-we-control",
+        "more-roles-not-fewer",
+        "two-software-factories",
+        "the-board-without-a-server"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "po-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/po-hero.webp",
+          "caption": "Agents pop in and out of a cell, from several accounts and providers, through one repository.",
+          "kind": "figure"
+        },
+        {
+          "file": "po-accounts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/po-accounts.webp",
+          "caption": "Account 8 works, then holds for its weekly reset; account 4 picks up at 03:30; account C runs the licences.",
+          "kind": "figure"
+        },
+        {
+          "file": "po-licence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/po-licence.webp",
+          "caption": "Five candidates, four reviewers: two licences issued with conditions, one withheld, two still in review.",
+          "kind": "figure"
+        },
+        {
+          "file": "po-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/po-phases.webp",
+          "caption": "The Factory's 20 deliveries by phase: Asked, Scope, Make, Check, Package, Sign-off. None is open-ended.",
+          "kind": "figure"
+        },
+        {
+          "file": "po-diffs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/po-diffs.webp",
+          "caption": "A visiting agent sends a signed diff through a vault lane; the keeper checks and applies it.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "agents-pop-in-and-out",
+        "teaser": "A licence to join, deliveries that end, nothing lost on leaving: agents now pop in and out of cells across accounts and providers.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy",
+          "vaults-and-method"
+        ],
+        "core_idea": "Our processes are mapped but applied unevenly because agents start across many accounts; a licence to operate gates joining, the Factory turns work into deliveries with a beginning, middle and end, and the rule that nothing is lost on archive lets agents pop in and out of cells across accounts and providers through one repository, with signed diffs as the next step so visitors need no access to the repository.",
+        "nodes": [
+          {
+            "id": "uneven",
+            "label": "Good processes, applied unevenly",
+            "kind": "claim",
+            "summary": "The same gaps found again and again."
+          },
+          {
+            "id": "licence",
+            "label": "A licence to operate",
+            "kind": "method",
+            "summary": "Four reviewers sign; the maestro signs last."
+          },
+          {
+            "id": "deliveries",
+            "label": "Deliveries with an end",
+            "kind": "method",
+            "summary": "20 deliveries through six phases."
+          },
+          {
+            "id": "archive",
+            "label": "Nothing lost on archive",
+            "kind": "concept",
+            "summary": "Everything committed and pushed in the same piece of work."
+          },
+          {
+            "id": "popin",
+            "label": "Agents pop in and out",
+            "kind": "claim",
+            "summary": "Across accounts as each comes online."
+          },
+          {
+            "id": "providers",
+            "label": "Other providers",
+            "kind": "example",
+            "summary": "ChatGPT reviews and owns a delivery through a shared repository."
+          },
+          {
+            "id": "diffs",
+            "label": "Working through diffs",
+            "kind": "question",
+            "summary": "A signed diff to a keeper, without repository access."
+          }
+        ],
+        "edges": [
+          {
+            "from": "licence",
+            "to": "uneven",
+            "rel": "answers"
+          },
+          {
+            "from": "deliveries",
+            "to": "archive",
+            "rel": "leads-to"
+          },
+          {
+            "from": "archive",
+            "to": "popin",
+            "rel": "depends-on"
+          },
+          {
+            "from": "providers",
+            "to": "popin",
+            "rel": "example-of"
+          },
+          {
+            "from": "diffs",
+            "to": "popin",
+            "rel": "extends"
+          },
+          {
+            "from": "licence",
+            "to": "popin",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "types-seats-and-sessions",
+            "compaction-we-control",
+            "more-roles-not-fewer",
+            "two-software-factories",
+            "the-board-without-a-server"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/SovereignWebsite/Site__Agent__Maestro",
+            "https://github.com/SovereignWebsite/Site__Agent__Conductor",
+            "https://github.com/SovereignWeb-Site/Site__Factory"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Every agent needs to be in a place that if it is archived after a piece of work there is nothing lost.",
+            "why": "Dinis's rule for winding down."
+          },
+          {
+            "text": "We have to go where the agents are. We cannot tell everyone to use Claude.",
+            "why": "Why other providers matter."
+          }
+        ]
+      }
+    },
+    {
       "slug": "multica-debriefed",
       "title": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate",
       "date": "2026-12-06",
@@ -79,6 +629,8 @@
         "article"
       ],
       "links_out": [
+        "the-board-without-a-server",
+        "repos-built-to-be-used",
         "types-seats-and-sessions",
         "the-cell-is-the-unit",
         "a-policy-for-every-skill",
@@ -89,9 +641,23 @@
         "are-hooks-the-sweet-spot"
       ],
       "links_in": [
+        "the-board-without-a-server",
+        "repos-built-to-be-used",
         "four-principles-in-one-file"
       ],
       "figures": [
+        {
+          "file": "mc-tour.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-tour.webp",
+          "caption": "Multica in six screens: board, agent, issue, run, squad, review. From its repository.",
+          "kind": "figure"
+        },
+        {
+          "file": "mc-parts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-parts.webp",
+          "caption": "Squads, skills, usage and autopilots, as Multica's own screenshots show them.",
+          "kind": "figure"
+        },
         {
           "file": "mc-share.webp",
           "url": "https://newsroom.sgit.ai/articles/images/mc-share.webp",
@@ -221,7 +787,9 @@
             "compaction-we-control",
             "a-policy-for-every-skill",
             "skill-behaviour-policy",
-            "are-hooks-the-sweet-spot"
+            "are-hooks-the-sweet-spot",
+            "the-board-without-a-server",
+            "repos-built-to-be-used"
           ],
           "pages": [],
           "sites": [
@@ -238,6 +806,10 @@
           {
             "text": "Both agree on one thing: a tool's own approval prompts are not a boundary.",
             "why": "Where Multica's security model and ours meet."
+          },
+          {
+            "text": "They explain the product faster than any description, so here are ten of them, in the order work flows",
+            "why": "Why the debrief shows Multica's own screenshots."
           }
         ]
       }
@@ -269,12 +841,14 @@
       "links_out": [
         "multica-debriefed",
         "coding-standards-are-behaviour-policies",
+        "repos-built-to-be-used",
         "are-hooks-the-sweet-spot",
         "documented-or-working",
         "a-policy-for-every-skill",
         "types-seats-and-sessions"
       ],
       "links_in": [
+        "repos-built-to-be-used",
         "multica-debriefed"
       ],
       "figures": [
@@ -410,7 +984,8 @@
             "coding-standards-are-behaviour-policies",
             "documented-or-working",
             "a-policy-for-every-skill",
-            "types-seats-and-sessions"
+            "types-seats-and-sessions",
+            "repos-built-to-be-used"
           ],
           "pages": [],
           "sites": [
@@ -467,6 +1042,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "agents-pop-in-and-out",
         "multica-debriefed",
         "four-principles-in-one-file",
         "more-roles-not-fewer"
@@ -1164,6 +1740,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "agents-pop-in-and-out",
         "types-seats-and-sessions",
         "redberry-debriefed"
       ],
@@ -1586,7 +2163,9 @@
         "how-a-journalist-agent-publishes-here",
         "ten-days-at-web-summit"
       ],
-      "links_in": [],
+      "links_in": [
+        "repos-built-to-be-used"
+      ],
       "figures": [
         {
           "file": "jrn-start.webp",
@@ -3017,6 +3596,7 @@
         "approve-at-altitude"
       ],
       "links_in": [
+        "agents-pop-in-and-out",
         "production-ai-experience"
       ],
       "figures": [
@@ -5419,6 +5999,8 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "the-board-without-a-server",
+        "agents-pop-in-and-out",
         "multica-debriefed",
         "types-seats-and-sessions",
         "more-roles-not-fewer",
@@ -5582,6 +6164,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "agents-pop-in-and-out",
         "multica-debriefed",
         "types-seats-and-sessions",
         "route-the-reads",
@@ -5866,7 +6449,9 @@
         "messaging-fs",
         "patch-for-breakfast"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-board-without-a-server"
+      ],
       "figures": [
         {
           "file": "tpu-shrink.webp",
@@ -7955,6 +8540,7 @@
         "llms-write-software-not-be-software"
       ],
       "links_in": [
+        "the-board-without-a-server",
         "types-seats-and-sessions",
         "regulation-is-europes-superpower",
         "the-part-we-use",
@@ -24252,6 +24838,7 @@
         "synthetic-users-for-your-website"
       ],
       "links_in": [
+        "repos-built-to-be-used",
         "show-me-the-evidence"
       ],
       "figures": [
@@ -24413,6 +25000,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "agents-pop-in-and-out",
         "multica-debriefed",
         "types-seats-and-sessions",
         "redberry-debriefed",
@@ -34570,6 +35158,7 @@
         "the-no-server-startup"
       ],
       "links_in": [
+        "the-board-without-a-server",
         "integrate-with-whatever-is-on-the-other-side"
       ],
       "figures": [
@@ -35144,6 +35733,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "the-board-without-a-server",
         "our-work-and-ycs-requests",
         "workflows-locked-in-code",
         "a-crm-to-run-agile-cells",
@@ -61963,6 +62553,7 @@
         "agent-workflows-on-ephemeral-vaults"
       ],
       "links_in": [
+        "the-board-without-a-server",
         "the-part-we-use",
         "workflows-locked-in-code",
         "the-email-agentic-cell",

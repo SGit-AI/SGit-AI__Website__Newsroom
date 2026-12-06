@@ -73,6 +73,108 @@
   ],
   "articles": [
     {
+      "slug": "the-board-without-a-server",
+      "title": "The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-board-without-a-server.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-board-without-a-server.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-board-without-a-server.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-board-without-a-server.json",
+      "teaser": "Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.",
+      "summary": "Multica puts coding agents on a team board, and to do it runs a full stack: a Go API and WebSocket server of about 490,000 lines, PostgreSQL with 757 migrations, Redis, a Hocuspocus collaboration server, S3, KMS, an email service for log-in codes, and web, desktop and mobile apps of about 749,000 lines of TypeScript. We build the other way: the only code we own is HTML, CSS and JavaScript, the records live in encrypted vaults and git, and the agents run in cloud sessions. I mapped Multica's sixteen parts onto ours. Nine are in use today without a server of our own: 36 cells already keep a board of cards in git, our CRM opens its records from the user's own vault in the browser, log-in is a browser key and a passkey, and agents are woken by messages and gated by CI. Five are partial, among them live updates, cost per task and handing secrets to the client. Messaging is designed, and live co-editing is the one real gap. The server still earns its keep for push updates to many viewers, search across everything and inbound webhooks, and our approach rents servers too: the vault service, GitHub and the agent platform. But the code we would have to keep is a small fraction, and none of it holds anything worth stealing.",
+      "topics": [
+        "site-and-engineering",
+        "vaults-and-method",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "serverless",
+        "no-backend",
+        "multica",
+        "vaults",
+        "crm",
+        "sgit",
+        "agile-cells",
+        "architecture",
+        "static-sites",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "repos-built-to-be-used",
+      "title": "Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/repos-built-to-be-used.html",
+      "markdown": "https://newsroom.sgit.ai/articles/repos-built-to-be-used.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/repos-built-to-be-used.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/repos-built-to-be-used.json",
+      "teaser": "The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.",
+      "summary": "We need more people using what we build, because more use means more feedback, and feedback is what makes it better. It is also good for our brand. So I compared the two repositories I debriefed today, Multica with about 59,000 stars and the Karpathy-inspired CLAUDE.md with about 239,000, against 131 of our own public repositories. The gap is not in the work; it is in the front door. 109 of our 131 READMEs are two lines: a title and one sentence. None has a screenshot, none has a command to try it, 11 have a licence file, one has a contributing guide and none has an issue template. Our CRM repository shows 722 commits and 0 stars. The material often exists, one folder down or on the repository's website, but a visitor on GitHub never sees it. The starred repositories open with the problem, show the thing working, give one step to try it, say how you may use it and where to send feedback, and keep the rules for agents in a separate file. Ten rules for our agents follow, with a README template and a check that CI can run.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "github",
+        "readme",
+        "open-source",
+        "feedback",
+        "brand",
+        "repositories",
+        "agents",
+        "guidance",
+        "multica",
+        "karpathy",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "agents-pop-in-and-out",
+      "title": "Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/agents-pop-in-and-out.html",
+      "markdown": "https://newsroom.sgit.ai/articles/agents-pop-in-and-out.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/agents-pop-in-and-out.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/agents-pop-in-and-out.json",
+      "teaser": "A licence to join, deliveries that end, nothing lost on leaving: agents now pop in and out of cells across accounts and providers.",
+      "summary": "The last three days of commits on our conductor and maestro agents show the next stage of agile cells. We have mapped good processes, but they are not applied consistently, because our agents now start across several accounts and nobody yet makes sure each one is set up the same way. That is management and change management, and it needs a workflow. The first piece is a licence to operate: on 6 December, on account C, four reviewing agents, for joiners and leavers, behaviour policies, security and cost, checked five new agents, each writing a signed JSON, and the maestro signed two licences with conditions and withheld one. The second is delivery: the Factory, refactored into its own organisation on 4 December, now tracks 20 deliveries through six phases, from Asked to Sign-off, and gives each finished one its own repository. Everything is a project, with a beginning, a middle and an end. The third is the end itself: every agent must be in a state where, if it is archived after a piece of work, nothing is lost. That is what lets agents pop in and out of a cell, across accounts as each one comes online, and across providers, because ChatGPT and Mistral can read the same repository and the same vaults. The step after that is agents that work through diffs, without access to the repository at all.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agile-cells",
+        "licence-to-operate",
+        "onboarding",
+        "jml",
+        "factory",
+        "deliveries",
+        "handover",
+        "chatgpt",
+        "mistral",
+        "diffs",
+        "change-management",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "multica-debriefed",
       "title": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate",
       "date": "2026-12-06",

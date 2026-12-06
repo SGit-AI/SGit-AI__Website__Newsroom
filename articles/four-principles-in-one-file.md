@@ -10,7 +10,7 @@
 
 # Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.0.0](versions/four-principles-in-one-file.md) · [newsroom v0.14.258](https://newsroom.sgit.ai/admin/versions.html) · claude-mdkarpathyskillscoding-agentsbehaviour-policieshooksmulticadebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.1.0, 2 versions](versions/four-principles-in-one-file.md) · [newsroom v0.14.258](https://newsroom.sgit.ai/admin/versions.html) · claude-mdkarpathyskillscoding-agentsbehaviour-policieshooksmulticadebriefarticle
 
 ***Abstract:** A 65-line CLAUDE.md on GitHub has about 239,000 stars. It is andrej-karpathy-skills, written by Jiayuan Zhang, who also leads Multica, and derived from a post in which Andrej Karpathy listed what goes wrong when language models write code: wrong assumptions they never check, bloated abstractions, and edits to code they were not asked to touch. The file answers with four principles: think before coding, simplicity first, surgical changes, and goal-driven execution. I read the repository and compared it with how we steer our own agents. The four principles are about how to work; our behaviour policies are mostly about what an agent may do, and half of their core rules are held by hooks, not by the model's goodwill. The two are layers, not rivals. What I take from it: we have no equally short statement of how our agents should work, our policy file is 119,000 characters where theirs is 65 lines, and "these guidelines are working if" is a test we should write for our own rules. What we can add: two of the four principles can be checked by machines, and we already do that kind of checking.*
 
@@ -98,7 +98,7 @@ The two are layers, not rivals. The principles say how to work, the policy says 
 - **Short wins.** Our rules are better enforced, but no one outside our team could read 119,000 characters of policy and say what our agents are like. The four principles fit on a card. We should write the same card for our agents, on top of the policy, not instead of it.
 - **Name the trade-off.** "Bias toward caution over speed" is a choice, and saying it out loud tells the agent how to break a tie. Our policies decide many such ties without saying which way they lean.
 - **Write the success test.** "These guidelines are working if" gives three signs you can see in a diff. We count actions outside a grant; we do not count rewrites, or questions asked before the work instead of after.
-- **Package for every tool.** The same text ships as a `CLAUDE.md`, a skill, a plugin and a Cursor rule. Our policies are tied to Claude Code hooks. A policy written once and exported to each tool's format would travel further.
+- **Package for every tool.** The same text ships as a `CLAUDE.md`, a skill, a plugin and a Cursor rule. Our policies are tied to Claude Code hooks. A policy written once and exported to each tool's format would travel further. What else these repositories do that ours do not is in [repositories built to be used](repos-built-to-be-used.md).
 - **Asked is not held.** A file the model reads is what I called [hope-based security](are-hooks-the-sweet-spot.md): kept only if the model keeps it. The file is honest about that. It offers signs to watch, not a check.
 
 ## How we can use it
@@ -126,6 +126,7 @@ The two are layers, not rivals. The principles say how to work, the policy says 
 
 Ours:
 
+- [repositories built to be used](repos-built-to-be-used.md)
 - [Multica debriefed](multica-debriefed.md)
 - [are hooks the sweet spot?](are-hooks-the-sweet-spot.md)
 - [coding standards are behaviour policies](coding-standards-are-behaviour-policies.md)
@@ -141,6 +142,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-pr
 
 - [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](multica-debriefed.md) Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.
 - [Coding standards are behaviour policies: describe how your agents should write code as intent, map it across every language and team with a fractal graph, and see which rules are kept by a barrier and which only by habit](coding-standards-are-behaviour-policies.md) A coding standard is a behaviour policy: write it as intent, see what holds each rule, and map it across teams with a graph.
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [Are hooks the sweet spot? Moving an agent's rules from hope into hooks, rule by rule, until enforcement moves off the machine](are-hooks-the-sweet-spot.md) One agent's eleven rules, moved from the prompt into hooks and tested: four fully, two mostly, three partly, two not at all, and a gap in the leak scan.
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
 - [A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less](a-policy-for-every-skill.md) Sean Turner's natural-language control for agent skills, read as a behaviour policy, and why the description, not the code, stays canonical.
@@ -148,6 +150,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-pr
 
 ### Continued by
 
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](multica-debriefed.md) Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.
 
 [All articles](index.md) · [All graphs](graphs.md)
