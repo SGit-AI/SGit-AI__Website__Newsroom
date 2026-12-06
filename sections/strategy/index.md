@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-204 articles, newest first.
+205 articles, newest first.
 
 ## December 2026
 
+- [Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it](../../articles/memory-that-knows-what-changed.md), 2026-12-06, 9 min.
 - [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](../../articles/what-sealed-opens-up.md), 2026-12-06, 8 min.
 - [Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it](../../articles/team-topologies-for-agents.md), 2026-12-06, 11 min.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](../../articles/sealed-on-send.md), 2026-12-06, 14 min.

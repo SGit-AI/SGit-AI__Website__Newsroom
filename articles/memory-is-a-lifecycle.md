@@ -81,6 +81,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#memory-
 
 ### Continued by
 
+- [Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it](memory-that-knows-what-changed.md) past.dev keeps what is true now, what it replaced and the source; we keep every version in vaults but recall the latest. A fit, and a delivery.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](open-ontologies-reviewed.md) Open Ontologies brings plan, apply and rollback to ontologies, with proofs a separate checker verifies: where it meets our ideas, and how to integrate.
 - [Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not, how it compares with the way we keep graphs, as plain JSON files in encrypted, versioned sgit vaults, and why the two could work together, with Relate as the throwaway engine inside our Load, Extract, Transform, Save cycle](relate-debriefed.md) A debrief of Neo4j's Relate, and how it compares with keeping graphs as JSON in encrypted, versioned sgit vaults, and why they fit together.
 

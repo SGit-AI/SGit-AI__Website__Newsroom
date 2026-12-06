@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-06 | published | 2,786 | first published | this release | [current](../team-topologies-for-agents.md) |
+| **v1.0.0** | 2026-12-06 | published | 2,786 | first published | [`3559d939f`](https://github.com/SGit-AI/SGit-AI__Website/commit/3559d939f6738570040d87cfb4053ae3db5559db) | [current](../team-topologies-for-agents.md) |
 
 [← Back to the article](../team-topologies-for-agents.md) · [All articles](../index.md)
 

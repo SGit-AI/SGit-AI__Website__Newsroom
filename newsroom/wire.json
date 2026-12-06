@@ -73,6 +73,39 @@
   ],
   "articles": [
     {
+      "slug": "memory-that-knows-what-changed",
+      "title": "Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/memory-that-knows-what-changed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/memory-that-knows-what-changed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/memory-that-knows-what-changed.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/memory-that-knows-what-changed.json",
+      "teaser": "past.dev keeps what is true now, what it replaced and the source; we keep every version in vaults but recall the latest. A fit, and a delivery.",
+      "summary": "past.dev got in touch after a comment I made on agent memory, asking whether I had ever benchmarked the accuracy of my agents' long-term memory. The honest answer is no. Their example is a good one: a budget moves from 60 to 40, and an agent that relies on search alone still quotes 60. past.dev is a hosted memory API for agents: you send it what happened, with the time it happened, and when a newer record changes a fact it closes the old fact's validity window, keeps it readable, and returns the current value with its dated sources; a query with a past date returns memory as it stood then. It has an MCP server and a Claude Code plugin, scores it reports itself on the BEAM long-term memory benchmark of 92% at 100,000 tokens and 85% at 10 million (runs it says were set up differently from its competitors'), SOC 2 Type II, and a free tier. Our own memory is files: role and now files, learnings files, JSON graphs, all in versioned, encrypted vaults. That gives us the history past.dev keeps, but our agents mostly read the latest file and search, so they have the 60 and 40 problem too. The fit I see is the vault as the record and past.dev as an index built from it, which can be thrown away and rebuilt. Our whole article history would cost about 51,000 credits to ingest, inside the free credits with a work email. So the plan is a benchmark on our own data, built from facts that really changed, and then a delivery for clients: try it on public data, benchmark it on theirs, connect their agents, run it in their cloud. All of it in beta, and nothing agreed with past.dev.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "memory",
+        "agents",
+        "past-dev",
+        "debrief",
+        "benchmarks",
+        "vaults",
+        "mcp",
+        "services",
+        "factory",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "what-sealed-opens-up",
       "title": "What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host",
       "date": "2026-12-06",

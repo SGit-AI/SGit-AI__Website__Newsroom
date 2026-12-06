@@ -4,156 +4,198 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 1899 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 1301 | 3559 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
-| words | 2482 | 15866 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
-| vault | 122 | 349 | links to a vault: the one dependency that stays |
+| generator | 1902 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 2608 | 7997 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
+| words | 4966 | 31691 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| vault | 244 | 698 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 1161 × `sgit.ai/about/index.html`
-- 583 × `sgit.ai/about/index.md`
-- 102 × `sgit.ai/admin/versions.html`
-- 98 × `sgit.ai/admin/versions.md`
-- 76 × `pki.sgit.ai/`
-- 62 × `sgit.ai/`
-- 39 × `graphs.sgit.ai/`
-- 36 × `sgit.ai/api/append-lanes.html`
-- 25 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
-- 24 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
-- 22 × `sgit.ai/docs/append-lane-messaging.html`
-- 20 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
-- 20 × `sgit.ai/docs/credentials.html`
-- 18 × `sgit.ai/docs/append-lane-messaging.md`
-- 18 × `sgit.ai/demos/fractal-graphs/performance.html`
-- 17 × `nhi.sgit.ai/`
-- 16 × `sgit.ai/demos/vaults/index.html`
-- 16 × `sgit.ai/demos/vaults/aiuc-1-conformance/index.html`
-- 16 × `graphs.sgit.ai/v2/books/index.html`
-- 16 × `graphs.sgit.ai/v1/docs/fractal-risk-registers.html`
-- 16 × `sgit.ai/demos/vaults/regulation-graph/index.html`
-- 15 × `sgit.ai/startups/business-plans.html`
-- 15 × `sgit.ai/demos/vaults/code-review-graphs/index.html`
-- 15 × `sgit.ai/updates/index.html`
-- 14 × `sgit.ai/docs/pki.md`
-- 14 × `sgit.ai/demos/vaults/hope-or-enforcement/index.html`
-- 14 × `sgit.ai/network/index.html`
-- 14 × `sgit.ai/demos/vaults/how-much-evidence/index.html`
-- 14 × `sgit.ai/case-studies/live-vault-docs.html`
-- 13 × `pki.sgit.ai/directory/index.json`
-- 13 × `sgit.ai/docs/credentials.md`
-- 13 × `sgit.ai/api/append-lanes.md`
-- 12 × `sgit.ai/security/index.html`
-- 12 × `graphs.sgit.ai/v1/altitudes/index.html`
-- 12 × `graphs.sgit.ai/v2/team/index.html`
-- 12 × `sgit.ai/demos/vaults/risk-acceptance/index.md`
-- 12 × `sgit.ai/network/index.md`
-- 12 × `sgit.ai/docs/agent-contact.html`
-- 12 × `sgit.ai/docs/agent-contact.md`
-- 10 × `sgit.ai/demos/vaults/index.md`
+- 2336 × `sgit.ai/about/index.html`
+- 1167 × `sgit.ai/about/index.md`
+- 252 × `sgit.ai/admin/versions.html`
+- 196 × `sgit.ai/admin/versions.md`
+- 152 × `pki.sgit.ai/`
+- 124 × `sgit.ai/`
+- 78 × `graphs.sgit.ai/`
+- 72 × `sgit.ai/api/append-lanes.html`
+- 60 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 56 × `sgit.ai/demos/vaults/index.html`
+- 52 × `sgit.ai/docs/credentials.html`
+- 52 × `sgit.ai/network/index.html`
+- 50 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
+- 48 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
+- 48 × `sgit.ai/security/index.html`
+- 46 × `sgit.ai/team/index.html`
+- 46 × `sgit.ai/why/index.html`
+- 44 × `sgit.ai/docs/append-lane-messaging.html`
+- 42 × `sgit.ai/startups/business-plans.html`
+- 42 × `sgit.ai/updates/index.html`
+- 40 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
+- 36 × `sgit.ai/docs/append-lane-messaging.md`
+- 36 × `sgit.ai/skills/index.html`
+- 34 × `nhi.sgit.ai/`
+- 32 × `sgit.ai/demos/vaults/aiuc-1-conformance/index.html`
+- 32 × `graphs.sgit.ai/v2/books/index.html`
+- 32 × `graphs.sgit.ai/v1/docs/fractal-risk-registers.html`
+- 32 × `sgit.ai/demos/vaults/regulation-graph/index.html`
+- 32 × `sgit.ai/demos/fractal-graphs/index.html`
+- 32 × `sgit.ai/compare/index.html`
+- 32 × `sgit.ai/docs/index.html`
+- 30 × `sgit.ai/docs/guidance/index.html`
+- 30 × `sgit.ai/demos/vaults/code-review-graphs/index.html`
+- 30 × `sgit.ai/docs/surfaces.html`
+- 28 × `sgit.ai/docs/vault/sub-vaults.html`
+- 28 × `sgit.ai/docs/pki.md`
+- 28 × `sgit.ai/demos/vaults/hope-or-enforcement/index.html`
+- 28 × `sgit.ai/docs/limitations.html`
+- 28 × `sgit.ai/demos/vaults/how-much-evidence/index.html`
+- 28 × `sgit.ai/case-studies/live-vault-docs.html`
 
 ## Network links in pages this site writes itself
 
 The pages this site can fix now (an imported page is fixed in the generator, when it moves here).
 
-- `admin/versions.html` (6)
-- `network/index.html` (5)
-- `admin/build/pki-message/message.js` (4)
-- `admin/notes/2026-10-10__newsroom-move-and-content-audit.md` (4)
-- `reviews/vaults.html` (4)
-- `admin/build/pki-message/VENDOR.md` (3)
-- `engineering/issues/010.html` (3)
-- `admin/build/review_lane.mjs` (2)
-- `admin/notes/2026-10-12__upstream-create-with-vault-id.md` (2)
-- `admin/notes/2026-10-18__a-directory-of-people-and-keys.md` (2)
-- `admin/notes/2026-10-28__investor-sgit-ai/memo-01.md` (2)
-- `assets/newsroom-vault.js` (2)
-- `assets/pen/identity.js` (2)
-- `assets/vendor/pki/v0.2.25/VENDOR.md` (2)
-- `databases/index.html` (2)
-- `economics/micro-and-nano-payments.html` (2)
-- `llms.txt` (2)
-- `rights/index.html` (2)
-- `LICENSES.md` (1)
-- `README.md` (1)
-- `admin/build/review_keys.mjs` (1)
-- `admin/build/test_pen.mjs` (1)
-- `admin/build/vault-mock.mjs` (1)
-- `admin/notes/2026-10-16__the-vault-opened.md` (1)
-- `admin/notes/2026-10-28__agent-identity/evidence-01.md` (1)
-- `admin/notes/2026-10-28__investor-sgit-ai/research-01.md` (1)
-- `admin/notes/2026-10-28__underwriting-abp/memo-01.md` (1)
-- `admin/notes/2026-10-29__brief__investor-sgit-ai.md` (1)
-- `assets/themes/themes.css` (1)
-- `assets/vault-pane/inbox.js` (1)
-- `assets/vendor/sg-vault/v0.2.3/VENDOR.md` (1)
-- `assets/vendor/sgit-ai/2026-11-05/README.md` (1)
-- `engineering/issues/012.html` (1)
-- `provenance/articles-as-vaults.html` (1)
-- `publishers/index.html` (1)
-- `publishers/index.md` (1)
-- `publishers/versions/v1.0.0.md` (1)
-- `publishers/versions/v2.0.0.md` (1)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/graphs.json` (99)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-mandate-stack.html` (42)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-mandate-stack.md` (41)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/custom-uis-are-not-the-exception.html` (33)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/custom-uis-are-not-the-exception.md` (32)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/future-of-news-story-vault-not-paywall.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/where-the-vault-keys-live.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/future-of-news-story-vault-not-paywall.md` (23)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/where-the-vault-keys-live.md` (23)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/every-risk-is-already-accepted.html` (20)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-graphs-books.html` (20)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-homepage-is-a-vault.html` (20)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-graphs-books.md` (19)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-homepage-is-a-vault.md` (19)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-ai-governance-stack-as-a-graph.html` (17)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-bridge-followed-to-the-end.html` (17)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/code-review-as-a-fractal-semantic-graph.html` (15)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-agent-team-as-it-runs.html` (15)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-deck-i-could-not-download.html` (15)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/every-risk-is-already-accepted.md` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/seven-vaults-one-method.html` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/seven-vaults-one-method.md` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-agent-team-as-it-runs.md` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/ultimate-insider-three-collisions.html` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/why-my-agents-do-not-run-on-my-laptop.html` (14)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/ultimate-insider-three-collisions.md` (13)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/why-my-agents-do-not-run-on-my-laptop.md` (13)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/connector-twin-before-you-deploy-an-agent.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/hope-or-enforcement.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/how-much-of-this-did-i-write.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/signed-by-the-source.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-deck-i-could-not-download.md` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/three-linkedin-pages.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/what-sgit-is.html` (12)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/connector-twin-before-you-deploy-an-agent.md` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/footprint-and-blast-radius.html` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/signed-by-the-source.md` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/supply-chain-of-vaults.html` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/three-linkedin-pages.md` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/what-sgit-is.md` (11)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-mac-of-the-agents-own.html` (10)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/code-review-as-a-fractal-semantic-graph.md` (10)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/footprint-and-blast-radius.md` (10)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/supply-chain-of-vaults.md` (10)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-identity-we-wanted-to-give-the-agents.html` (10)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-directory-of-people-and-keys.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/agency-is-not-a-yes.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/encrypted-memory-for-isolated-agents.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/graphs/the-homepage-is-a-vault.json` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/if-somebody-built-a-company-on-code-review.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/introducing-fractal-semantic-graphs.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/judo-for-small-countries.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/six-agents-one-inbox.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-identity-we-wanted-to-give-the-agents.md` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/token-bill-nobody-is-sending.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/who-are-you-protecting-against.html` (9)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-directory-of-people-and-keys.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-personal-agent-that-keeps-your-secrets.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/accountable-all-the-way-up.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/encrypted-memory-for-isolated-agents.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/if-somebody-built-a-company-on-code-review.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/introducing-fractal-semantic-graphs.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/judo-for-small-countries.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/not-a-straight-line.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/replicating-the-agentic-inbox.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/riskmandate-ten-questions.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/six-agents-one-inbox.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-ai-governance-stack-as-a-graph.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-investigation-github-owes-its-customers.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/token-bill-nobody-is-sending.md` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-credit-score-for-agents.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-personal-agent-that-keeps-your-secrets.md` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-website-to-finish-the-book.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/accountable-all-the-way-up.md` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/ai-baseline-control-framework.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/how-much-of-this-did-i-write.md` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/how-to-run-synthetic-users.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/messaging-fs.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/nineteen-sites.html` (7)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/nineteen-sites.md` (7)
 
 ## Words, in pages this site writes itself
 
+- `.claude/worktrees/agent-a23364e67d111353b/articles/banners/manifest.json` (643)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/graphs.html` (499)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/graphs.json` (315)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/graphs.md` (249)
+- `.claude/worktrees/agent-a23364e67d111353b/admin/versions.html` (124)
 - `admin/versions.html` (124)
+- `.claude/worktrees/agent-a23364e67d111353b/newsroom/wire.json` (106)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/index.html` (102)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/plural-for-the-family-singular-for-the-site.html` (102)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/plural-for-the-family-singular-for-the-site.md` (78)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/index.md` (74)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-pen-and-a-key.html` (68)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/versioned-api-sites.html` (59)
+- `.claude/worktrees/agent-a23364e67d111353b/admin/notes/2026-10-10__newsroom-move-and-content-audit.md` (50)
 - `admin/notes/2026-10-10__newsroom-move-and-content-audit.md` (50)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-pen-and-a-key.md` (48)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/reading-your-way-into-an-agentic-team.html` (46)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/versioned-api-sites.md` (46)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/investor-sgit-ai.html` (41)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/sealed-on-send.html` (40)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/what-sgit-does-that-git-does-not.html` (40)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/riskmandate-ten-questions.html` (36)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-user-keeps-the-meter.html` (35)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/what-sgit-does-that-git-does-not.md` (35)
+- `.claude/worktrees/agent-a23364e67d111353b/admin/notes/2026-10-24__signing-in-with-a-public-key.md` (33)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/aws-from-the-vault.html` (33)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/secrets-on-public-keys.html` (33)
 - `admin/notes/2026-10-24__signing-in-with-a-public-key.md` (33)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/every-mistake-added-a-rule.html` (32)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/riskmandate-ten-questions.md` (32)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-sgit-ai-sites-in-numbers.html` (32)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-teams-operating-system.html` (32)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/discovering-the-book.html` (31)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/how-a-memo-becomes-a-release.html` (31)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/reading-your-way-into-an-agentic-team.md` (31)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/summaries/plural-for-the-family-singular-for-the-site.json` (31)
 - `articles/summaries/plural-for-the-family-singular-for-the-site.json` (31)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-directory-of-people-and-keys.html` (30)
+- `.claude/worktrees/agent-a23364e67d111353b/newsroom-api/index.html` (30)
 - `newsroom-api/index.html` (30)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/every-mistake-added-a-rule.md` (28)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/investor-sgit-ai.md` (28)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/our-companies-and-uth.html` (28)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/sealed-on-send.md` (28)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-user-keeps-the-meter.md` (28)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/agentics-ready-to-sell.html` (27)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/every-risk-is-already-accepted.html` (26)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/three-linkedin-pages.html` (26)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/ids.json` (25)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/pki-everywhere.html` (25)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-scripted-talk.html` (25)
 - `articles/ids.json` (25)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/how-a-memo-becomes-a-release.md` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/nineteen-sites.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/signed-email-from-the-agent.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/the-passkey-opens-the-vault.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/what-sgit-is.html` (24)
+- `.claude/worktrees/agent-a23364e67d111353b/newsroom-api/map.json` (24)
 - `newsroom-api/map.json` (24)
-- `desks/vaults.html` (23)
-- `admin/notes/2026-10-28__investor-sgit-ai/memo-01.md` (21)
-- `network/index.html` (21)
-- `engineering/index.html` (20)
-- `engineering/issues/067.html` (19)
-- `README.md` (18)
-- `engineering/issues/019.html` (18)
-- `engineering/issues/022.html` (18)
-- `engineering/issues/020.html` (17)
-- `engineering/issues/090.html` (17)
-- `llms.txt` (17)
-- `articles/summaries/the-user-keeps-the-meter.json` (15)
-- `engineering/issues/021.html` (15)
-- `engineering/releases/v0.13.16.html` (15)
-- `admin/build/validate.js` (14)
-- `admin/notes/2026-10-12__what-the-new-articles-ask.md` (14)
-- `engineering/releases/v0.12.145.html` (14)
-- `engineering/releases/v0.12.2.html` (13)
-- `reviews/status.json` (13)
-- `admin/build/pki-message/message.js` (12)
-- `admin/notes/2026-10-18__a-directory-of-people-and-keys.md` (12)
-- `admin/notes/2026-11-22__newsroom.d-twin/DEBRIEF.md` (12)
-- `desks/security.html` (12)
-- `engineering/releases/v0.12.15.html` (12)
-- `engineering/releases/v0.12.3.html` (12)
-- `engineering/releases/v0.12.4.html` (12)
-- `engineering/releases/v0.12.5.html` (12)
-- `engineering/releases/v0.12.65.html` (12)
-- `admin/notes/2026-10-11__newsroom-api-map-and-review.md` (11)
-- `admin/notes/2026-10-30__handover__newsroom-writer.md` (11)
-- `admin/notes/articles-to-write.md` (11)
-- `desks/building.html` (11)
-- `admin/build/newsroom-text.json` (10)
-- `articles/find.json` (10)
-- `articles/summaries/aws-from-the-vault.json` (10)
-- `assets/pen/pen.js` (10)
-- `engineering/releases/v0.14.99.html` (10)
-- `admin/notes/2026-10-28__investor-sgit-ai/research-01.md` (9)
-- `admin/notes/2026-10-29__brief__investor-sgit-ai.md` (9)
-- `admin/notes/2026-11-14__ten-days-series/catalogue.md` (9)
-- `assets/pen/identity.js` (9)
-- `engineering/releases/v0.13.64.html` (9)
-- `index.html` (9)
-- `publishers/versions/index.html` (9)
-- `team/newsroom-reviews.html` (9)
-- `articles/summaries/a-pen-and-a-key.json` (8)
-- `articles/summaries/versioned-api-sites.json` (8)
-- `assets/site.css` (8)
-- `databases/index.html` (8)
-- `engineering/issues.json` (8)
-- `engineering/issues/091.html` (8)
-- `engineering/releases/v0.12.10.html` (8)
-- `engineering/releases/v0.12.25.html` (8)
+- `.claude/worktrees/agent-a23364e67d111353b/articles/a-tangent-that-shipped.html` (23)

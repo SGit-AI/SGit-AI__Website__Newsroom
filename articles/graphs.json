@@ -55,6 +55,174 @@
   ],
   "articles": [
     {
+      "slug": "memory-that-knows-what-changed",
+      "title": "Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/memory-that-knows-what-changed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/memory-that-knows-what-changed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/memory-that-knows-what-changed.webp",
+      "teaser": "past.dev keeps what is true now, what it replaced and the source; we keep every version in vaults but recall the latest. A fit, and a delivery.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "memory",
+        "agents",
+        "past-dev",
+        "debrief",
+        "benchmarks",
+        "vaults",
+        "mcp",
+        "services",
+        "factory",
+        "article"
+      ],
+      "links_out": [
+        "the-tokens-hook",
+        "team-topologies-for-agents",
+        "compaction-we-control",
+        "a-team-frozen-in-time",
+        "memory-is-a-lifecycle",
+        "the-librarian",
+        "ask-for-another-one"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pm-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-hero.webp",
+          "caption": "The vault holds the record and every version; the memory index answers what is true now and what it replaced.",
+          "kind": "figure"
+        },
+        {
+          "file": "pm-credits.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-credits.webp",
+          "caption": "Every article in this newsroom costs about 18,700 credits to ingest; every revision since October, about 51,000.",
+          "kind": "figure"
+        },
+        {
+          "file": "pm-services.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-services.webp",
+          "caption": "A memory delivery in four steps: try it, benchmark it, connect it, run it in your cloud.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "memory-that-knows-what-changed",
+        "teaser": "past.dev keeps what is true now, what it replaced and the source; we keep every version in vaults but recall the latest. A fit, and a delivery.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method",
+          "startups-and-strategy"
+        ],
+        "core_idea": "An agent that searches finds both the old and the new value; past.dev supersedes facts with validity windows and answers as of any date; our vaults already keep every version, so the fit is the vault as the record and past.dev as a rebuildable index, tested first with a benchmark built from facts that really changed, then offered as a four-step services delivery.",
+        "nodes": [
+          {
+            "id": "stale",
+            "label": "Search still quotes 60",
+            "kind": "claim",
+            "summary": "A budget moves from 60 to 40; search finds both."
+          },
+          {
+            "id": "supersede",
+            "label": "Supersession with validity windows",
+            "kind": "concept",
+            "summary": "Old fact closed, kept, readable as of a date."
+          },
+          {
+            "id": "vaults",
+            "label": "Every version in the vault",
+            "kind": "artefact",
+            "summary": "Role, now and learnings files, graphs, signed history."
+          },
+          {
+            "id": "index",
+            "label": "The vault as record, past.dev as index",
+            "kind": "method",
+            "summary": "Commits ingested; the index can be rebuilt."
+          },
+          {
+            "id": "bench",
+            "label": "A benchmark from real changes",
+            "kind": "method",
+            "summary": "Now, as-of, sources and tokens, four ways to answer."
+          },
+          {
+            "id": "delivery",
+            "label": "A memory delivery",
+            "kind": "method",
+            "summary": "Try, benchmark, connect, run in their cloud."
+          },
+          {
+            "id": "privacy",
+            "label": "Plain text leaves the vault",
+            "kind": "question",
+            "summary": "Public data first; their cloud for sensitive data."
+          }
+        ],
+        "edges": [
+          {
+            "from": "supersede",
+            "to": "stale",
+            "rel": "answers"
+          },
+          {
+            "from": "index",
+            "to": "vaults",
+            "rel": "depends-on"
+          },
+          {
+            "from": "index",
+            "to": "supersede",
+            "rel": "depends-on"
+          },
+          {
+            "from": "bench",
+            "to": "index",
+            "rel": "compared-with"
+          },
+          {
+            "from": "delivery",
+            "to": "bench",
+            "rel": "extends"
+          },
+          {
+            "from": "privacy",
+            "to": "index",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "memory-is-a-lifecycle",
+            "compaction-we-control",
+            "a-team-frozen-in-time",
+            "the-tokens-hook",
+            "the-librarian",
+            "team-topologies-for-agents",
+            "ask-for-another-one"
+          ],
+          "pages": [],
+          "sites": [
+            "https://past.dev/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Forgetting is a new version",
+            "why": "From memory is a lifecycle."
+          },
+          {
+            "text": "The previous fact's validity window closes, the new fact receives its own window and a link records the replacement.",
+            "why": "past.dev's glossary on supersession."
+          }
+        ]
+      }
+    },
+    {
       "slug": "what-sealed-opens-up",
       "title": "What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host",
       "date": "2026-12-06",
@@ -250,6 +418,7 @@
         "the-conductors-are-conducting"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "sealed-on-send"
       ],
       "figures": [
@@ -4837,6 +5006,7 @@
         "partners-sell-we-build"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "production-ai-experience",
         "partners-sell-the-agents-build",
         "two-software-factories"
@@ -6692,6 +6862,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "agents-pop-in-and-out",
         "multica-debriefed",
         "types-seats-and-sessions",
@@ -18261,6 +18432,7 @@
         "from-a-feed-to-meaning"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "gaining-speed",
         "a-team-like-this"
       ],
@@ -23759,6 +23931,7 @@
         "knowledge-that-maintains-itself"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "open-ontologies-reviewed",
         "relate-debriefed"
       ],
@@ -55167,6 +55340,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "memory-that-knows-what-changed",
         "the-push-is-the-authorisation"
       ],
       "figures": [
@@ -85421,6 +85595,7 @@
         "hooks-are-kernel-code"
       ],
       "links_in": [
+        "memory-that-knows-what-changed",
         "route-the-reads",
         "the-cost-of-your-agents",
         "your-reading-your-controls",

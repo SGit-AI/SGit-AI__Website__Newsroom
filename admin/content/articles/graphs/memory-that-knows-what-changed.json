@@ -1,0 +1,32 @@
+{
+ "slug": "memory-that-knows-what-changed",
+ "teaser": "past.dev keeps what is true now, what it replaced and the source; we keep every version in vaults but recall the latest. A fit, and a delivery.",
+ "topics": ["agents-and-policy", "vaults-and-method", "startups-and-strategy"],
+ "core_idea": "An agent that searches finds both the old and the new value; past.dev supersedes facts with validity windows and answers as of any date; our vaults already keep every version, so the fit is the vault as the record and past.dev as a rebuildable index, tested first with a benchmark built from facts that really changed, then offered as a four-step services delivery.",
+ "nodes": [
+  {"id": "stale", "label": "Search still quotes 60", "kind": "claim", "summary": "A budget moves from 60 to 40; search finds both."},
+  {"id": "supersede", "label": "Supersession with validity windows", "kind": "concept", "summary": "Old fact closed, kept, readable as of a date."},
+  {"id": "vaults", "label": "Every version in the vault", "kind": "artefact", "summary": "Role, now and learnings files, graphs, signed history."},
+  {"id": "index", "label": "The vault as record, past.dev as index", "kind": "method", "summary": "Commits ingested; the index can be rebuilt."},
+  {"id": "bench", "label": "A benchmark from real changes", "kind": "method", "summary": "Now, as-of, sources and tokens, four ways to answer."},
+  {"id": "delivery", "label": "A memory delivery", "kind": "method", "summary": "Try, benchmark, connect, run in their cloud."},
+  {"id": "privacy", "label": "Plain text leaves the vault", "kind": "question", "summary": "Public data first; their cloud for sensitive data."}
+ ],
+ "edges": [
+  {"from": "supersede", "to": "stale", "rel": "answers"},
+  {"from": "index", "to": "vaults", "rel": "depends-on"},
+  {"from": "index", "to": "supersede", "rel": "depends-on"},
+  {"from": "bench", "to": "index", "rel": "compared-with"},
+  {"from": "delivery", "to": "bench", "rel": "extends"},
+  {"from": "privacy", "to": "index", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["memory-is-a-lifecycle", "compaction-we-control", "a-team-frozen-in-time", "the-tokens-hook", "the-librarian", "team-topologies-for-agents", "ask-for-another-one"],
+  "pages": [],
+  "sites": ["https://past.dev/"]
+ },
+ "quotes": [
+  {"text": "Forgetting is a new version", "why": "From memory is a lifecycle."},
+  {"text": "The previous fact's validity window closes, the new fact receives its own window and a link records the replacement.", "why": "past.dev's glossary on supersession."}
+ ]
+}
