@@ -4,21 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.257 · 580 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 582 articles since 2026-08-17; the newest is 2026-12-06. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 2026-12-05, 12 min. PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.
+- [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), 2026-12-06, 8 min. Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.
 
 ## Five more
 
+- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), Startups & strategy, 2026-12-05, 12 min.
+- [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](articles/redberry-debriefed.md), Startups & strategy, 2026-12-05, 16 min.
 - [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](articles/route-the-reads.md), Startups & strategy, 2026-12-05, 10 min.
 - [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](articles/more-roles-not-fewer.md), Startups & strategy, 2026-12-05, 9 min.
 - [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](articles/a-credit-score-for-agents.md), Startups & strategy, 2026-12-05, 11 min.
-- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](articles/where-journalists-start.md), Startups & strategy, 2026-12-05, 14 min.
-- [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](articles/twenty-domains-one-link.md), Startups & strategy, 2026-12-05, 7 min.
 
 ## The last five days
+
+### Sunday 6 December 2026 (2 articles)
+
+- Startups & strategy: [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), 8 min.
+- Startups & strategy: [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](articles/four-principles-in-one-file.md), 8 min.
 
 ### Saturday 5 December 2026 (13 articles)
 
@@ -61,17 +66,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary](articles/compaction-we-control.md), 6 min.
 - Startups & strategy: [AI is the new APT: why "the attack on the DWP was enabled by AI" risks ending the conversation instead of starting it, the Fort Knox that shut the whole building because someone got into the car park, and why the department should publish its post-mortem so that the rest of us can learn](articles/ai-is-the-new-apt.md), 7 min.
 
-### Tuesday 1 December 2026 (8 articles)
-
-- Engineering this newsroom: [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), 7 min.
-- Startups & strategy: [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](articles/our-work-and-ycs-requests.md), 9 min.
-- Agent security & behaviour policies: [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](articles/humans-in-control-of-ai.md), 11 min.
-- The future of news: [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 8 min.
-- Startups & strategy: [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](articles/the-debt-has-come-due.md), 11 min.
-- The future of news: [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), 7 min.
-- Working with agents: [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), 6 min.
-- Working with agents: [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 6 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -108,13 +102,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (196)
+### [Startups & strategy](sections/strategy/index.md) (198)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), 2026-12-06.
+- [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](articles/four-principles-in-one-file.md), 2026-12-06.
 - [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 2026-12-05.
 - [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](articles/redberry-debriefed.md), 2026-12-05.
 - [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](articles/route-the-reads.md), 2026-12-05.
-- [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](articles/more-roles-not-fewer.md), 2026-12-05.
-- [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](articles/a-credit-score-for-agents.md), 2026-12-05.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

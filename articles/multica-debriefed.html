@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom</title>
+<meta name="description" content="Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/multica-debriefed.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/multica-debriefed.html">
+<meta property="og:title" content="Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom">
+<meta property="og:description" content="Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/multica-debriefed.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/multica-debriefed.jpg">
+<link rel="alternate" type="text/markdown" href="multica-debriefed.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom", "headline": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom", "description": "Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.", "url": "https://newsroom.sgit.ai/articles/multica-debriefed.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/index.html#all">Every article</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../newsroom/index.html">How it runs<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../newsroom/index.html#roles">The roles</a>
+      <a class="sl" href="../newsroom/policies.html">Behaviour policies</a>
+      <a class="sl" href="../newsroom/publish.html">How to publish</a>
+      <a class="sl" href="../newsroom/board.html">The board</a>
+      <a class="sl" href="../newsroom/log.html">The run log</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review: ChatGPT, Perplexity and the gate</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../design/index.html">Design<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../thesis/index.html">The thesis: sell the graph</a>
+      <a class="sl" href="../corrections/index.html">Corrections must propagate</a>
+      <a class="sl" href="../provenance/index.html">Provenance is the product</a>
+      <a class="sl" href="../economics/index.html">Paying the fact creator</a>
+      <a class="sl" href="../rights/index.html">Content rights: CC-Signed</a>
+      <a class="sl" href="../databases/index.html">Databases with no server</a>
+      <a class="sl" href="../shipped/index.html">What runs, what is designed</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../replicate/index.html">Replicate<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../meter/index.html">SG Meter: the reading meter</a>
+      <a class="sl" href="../meter/security.html">The meter's security model</a>
+      <a class="sl" href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+      <a class="sl" href="../demos/vaults/newsroom-synthetic-users/index.html">The study: five readers tested this site</a>
+      <a class="sl" href="../mvps/seed-companies.html">Seed companies</a>
+      <a class="sl" href="../newsroom-api/index.html">The reader API: a map, and a review</a>
+      <a class="sl" href="../passkey/index.html">The passkey lab</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../archive/index.html">The archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../world-news-day/stories/free-to-republish-is-not-a-licence.html">World News Day: free to republish is not a licence</a>
+      <a class="sl" href="../world-news-day/method.html">World News Day: the method</a>
+      <a class="sl" href="../archive/2026-08-22-home.html">The first home page (Aug 2026)</a>
+      <a class="sl" href="../governance/index.html">The Governance Wire (Aug 2026)</a>
+      <a class="sl" href="../portugal/index.html">Portugal Startups (Sep 2026)</a>
+      <a class="sl" href="../documents/index.html">The brief pack (Aug 2026)</a>
+      <a class="sl" href="../library/index.html">The library: prior art (2025)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/participant.html">About<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      <a class="sl" href="../engineering/index.html">Engineering: issues &amp; releases</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate</p>
+ <h1>Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-06 &middot; <a href="versions/multica-debriefed.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.258</a> &middot; <span class="chip">multica</span><span class="chip">coding-agents</span><span class="chip">squads</span><span class="chip">skills</span><span class="chip">agile-cells</span><span class="chip">behaviour-policies</span><span class="chip">session-refresh</span><span class="chip">debrief</span><span class="chip">article</span></p>
+ <p class="abstract"><em><b>Abstract:</b> Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>What it is.</b> "Agents that show up on the board." A workspace where an agent "gets assigned an issue, picks it up on its own, works on a runtime you control, comments as it goes, and hands the result back for review."</li>
+<li><b>The numbers.</b> About 59,200 stars and 7,800 forks on 6 December 2026; 7,068 commits since 28 January 2026; issue numbers past MUL-10600; 31 agent tools supported.</li>
+<li><b>Built with agents.</b> 4,730 of its 7,068 commits (67%) name an agent as co-author or author. In November it was 81%.</li>
+<li><b>Same ideas, different centre.</b> Agents, squads, skills and autopilots match our seats, cells, roles and scheduled tasks. Multica's record is a board in Postgres; ours is git.</li>
+<li><b>Security, the other way round.</b> Runs execute "with the full permissions of the operating-system user running the daemon"; isolation comes from the machine around it. Ours comes from sandboxed sessions, hooks and signed commits.</li>
+<li><b>What we learn.</b> Hand-off limits, a context receipt per run, leaders that dispatch and stop, cost per run, and instructions that change in the same commit as the code.</li>
+<li><b>How we use it.</b> A trial on one cell, our behaviour policy as a Multica skill with its hooks, and an offer: the signing and review of skills that Multica says it does not do.</li>
+</ul>
+<h2 id="what">What Multica is</h2>
+<p>From its README, Multica is "a source-available workspace where you assign work to AI coding agents the way you'd assign it to a teammate": the agents pick up the issue, report progress, raise blockers and hand it back for review. It starts from a pain we know: agents that each live "in its own terminal tab, forgets everything when the session ends, and leaves you re-explaining the same context for the fourth time today."</p>
+<p>The pieces:</p>
+<ul>
+<li><b>A board</b> of issues, projects and comments, on the web, a desktop app and an iPhone and iPad app.</li>
+<li><b>Agents</b> with a name, a provider and a runtime, who "show up on the board like anyone else".</li>
+<li><b>A daemon</b> on your laptop or server that runs the agent tools already installed there. "Multica drives them; it doesn't ship them."</li>
+<li><b>Squads</b>, <b>skills</b>, <b>autopilots</b>, an <b>execution log</b> of every tool call, and <b>review gates</b>: "Work lands in review, not in main."</li>
+</ul>
+<p>It is written in Go (the server), Next.js (the web app), Electron and Expo, on PostgreSQL 17. You can use the hosted cloud at multica.ai, the desktop app, or self-host it. Its licence is the "Multica License": Apache 2.0 with added conditions. Internal use, including self-hosting, is free; offering it as a hosted service to anyone outside your own organisation needs a commercial licence from Index Labs (Hong Kong) Limited, and the logo and name must stay.</p>
+<p>Its vision explains the name, a nod to Multics and time-sharing, and the bet: "two engineers and a fleet of agents can move like twenty." The end state it names is to "become the system of record and action for human-agent work."</p>
+<h2 id="numbers">The numbers</h2>
+<p>From the repository, read on 6 December 2026:</p>
+<ul>
+<li><b>7,068 commits</b> between 28 January and 6 December 2026, from 456 author names.</li>
+<li><b>Issue keys up to MUL-10664</b> in commit subjects: the team runs its own work on Multica.</li>
+<li><b>31 supported agent tools</b>, from Claude Code, Codex, Cursor and Copilot to Kimi, Qwen Code and Devin.</li>
+<li><b>About 59,200 stars and 7,800 forks</b> on its GitHub page that day, with about 1,200 issues and 1,100 pull requests listed.</li>
+</ul>
+<h2 id="dogfood">Built with its own agents</h2>
+<p>The git history shows how Multica is made. Commit after commit carries <code>Co-authored-by</code> trailers naming an agent: <code>multica-agent</code>, their own account; Claude; Cursor; Copilot; and Multica Eve, an agent that also commits under its own name. Counting a commit once if it names any of them:</p>
+<figure class="shot" data-shot="mc-share.webp" data-dir="images/" data-alt="4,730 of 7,068 Multica commits (67%) name an agent as co-author or author; 81% in November." data-kind="figure"><figcaption>4,730 of 7,068 Multica commits (67%) name an agent as co-author or author; 81% in November.</figcaption></figure>
+<figure class="shot" data-shot="mc-coauthors.webp" data-dir="images/" data-alt="Agents named on Multica&#x27;s commits: their own multica-agent account on 3,076, Claude on 1,897." data-kind="figure"><figcaption>Agents named on Multica's commits: their own multica-agent account on 3,076, Claude on 1,897.</figcaption></figure>
+<p>A typical one, from 26 November: "fix(daemon): drop IM chat prompt's issue/comment prohibition (MUL-10272)", with an issue key, a reason, and three agent co-authors. That is close to our own practice, where every commit carries <code>Agent:</code> and <code>Claude-Session:</code> trailers. One difference: ours are also signed with the seat's own key, so the trailer can be checked against a published key.</p>
+<h2 id="map">Side by side</h2>
+<figure class="shot" data-shot="mc-map.webp" data-dir="images/" data-alt="Seven Multica ideas and their match in our estate; the difference is where the record lives." data-kind="figure"><figcaption>Seven Multica ideas and their match in our estate; the difference is where the record lives.</figcaption></figure>
+<ul>
+<li><b>Agent and seat.</b> A Multica agent is a row with a name, provider and runtime. Our seat is a repository with a role, a behaviour policy, a hand-over and a published key (<a href="types-seats-and-sessions.html">types, seats and sessions</a>).</li>
+<li><b>Squad and cell.</b> "A squad consists of one leader agent and any number of members." The leader routes; "The same member can join multiple squads." That is our <a href="the-cell-is-the-unit.html">agile cell</a>, where a conductor routes and 17 agents sit in more than one cell.</li>
+<li><b>Skill and role.</b> A skill is a <code>SKILL.md</code> with scripts and references, added to several agents. Ours are role files and policy grants, in the seat's repository.</li>
+<li><b>Autopilot and scheduled task.</b> Runs "on a schedule or from a webhook", with idempotency keys so a retried webhook does not run twice.</li>
+<li><b>Runtime and cloud session.</b> Multica's daemon runs on a machine you own. Our agents run in cloud sessions on several accounts, moved between them when one hits its weekly limit.</li>
+<li><b>Review gate and dev branch.</b> Both keep agent work out of the main line until a person or a check says yes.</li>
+<li><b>Issue and repository.</b> Multica keeps "the intent, the run, the decisions, and the diff" on the issue. We keep them in git.</li>
+</ul>
+<h2 id="differ">Where we differ</h2>
+<p><b>The centre.</b> Multica's record is a database behind a board: fast, live, searchable, with a mobile app. Ours is a set of git repositories: slower to read, but public, signed and diffable, and any session on any account can pick up a seat from it. Each choice buys something the other lacks.</p>
+<p><b>Security.</b> Multica's security model page is unusually direct: "By default a run executes with the full permissions of the operating-system user running the daemon." "Multica makes no filesystem-sandbox guarantee." On the default path, Claude Code runs "with <code>--permission-mode bypassPermissions</code>". It argues the boundary has to sit outside: a dedicated user, a container or a virtual machine. It does isolate a working directory per run, and "The <code>MULTICA_TOKEN</code> handed to a run is bound to that agent and that run". We start from the other end: cloud sessions that are sandboxed, behaviour policies with hooks that block what a grant denies, and a key per seat. Both agree on one thing: a tool's own approval prompts are not a boundary.</p>
+<p><b>Skills.</b> Multica imports skills from GitHub, ClawHub and Skills.sh, and warns: "Multica does not review, sign, or sandbox them for you." That is the gap I wrote about in <a href="a-policy-for-every-skill.html">a policy for every skill</a> and <a href="skill-behaviour-policy.html">a skill behaviour policy</a>.</p>
+<p><b>Sessions.</b> Multica continues a session on retry "If the original session is still safe", and starts a new one after errors "such as context overflow". We recycle on purpose before a session reaches 300,000 tokens and hand over through files (<a href="compaction-we-control.html">compaction we control</a>).</p>
+<h2 id="learn">What we can learn</h2>
+<figure class="shot" data-shot="mc-borrow.webp" data-dir="images/" data-alt="Five things to borrow: hand-off limits, a context receipt, dispatch and stop, cost per run, rules with the code." data-kind="figure"><figcaption>Five things to borrow: hand-off limits, a context receipt, dispatch and stop, cost per run, rules with the code.</figcaption></figure>
+<ol>
+<li><b>Hand-off limits.</b> When squad members hand work to each other directly, the issue goes back to the leader when "the same two members have already passed it back and forth 3 rounds" or "the issue has taken 20 member handoffs in the past 24 hours". Our cells have no such limit; two agents can bounce a task until a person notices.</li>
+<li><b>A context receipt.</b> Each run shows what it was given: "The receipt lists workspace skills for that run", marked delivered, not delivered or not verified. Our run reports record what an agent did, not what it was handed at the start.</li>
+<li><b>Dispatch, record, stop.</b> A squad leader posts one delegation comment, "records its evaluation" on the timeline, and stops: "The leader does not do the implementation itself." Our conductors route too, but their reasons are not written to one shared timeline.</li>
+<li><b>Cost per run.</b> "See what each run cost, per agent and per issue." We know our cost per account and from session censuses, not per task.</li>
+<li><b>Rules change with the code.</b> Its <code>AGENTS.md</code> says: "Update instructions in the same change that alters the referenced workflow or boundary; do not add incident timelines". Some of our instruction files carry the story of how a rule came about; theirs keep only the rule.</li>
+</ol>
+<h2 id="leverage">How we could use it</h2>
+<ol>
+<li><b>A trial on one cell.</b> Self-hosting for internal use is free. One cell, its conductor as a squad leader, its agents as members, a daemon on a virtual machine of ours: a week would show whether a board helps the people who steer our agents.</li>
+<li><b>Our policy as a skill, with its hooks.</b> A Multica skill can carry scripts, and Claude Code reads hooks from the repository it runs in. Whether our behaviour-policy hooks still fire under Multica's default permission mode is the first thing such a trial would test.</li>
+<li><b>Signed, reviewed skills.</b> The gap Multica names, review, signing and sandboxing of imported skills, is the work our behaviour policies and signed commits already do. That is a conversation worth having; it is an idea, not one we have had.</li>
+<li><b>Mind the licence for the Factory.</b> If we ever offer cells to clients on a board like this, hosting Multica for them needs a commercial licence. Internal use does not.</li>
+</ol>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li>I read the repository, its README, vision, <code>AGENTS.md</code>, licence and documentation on 6 December 2026. I did not run Multica.</li>
+<li>Star, fork, issue and pull request counts are what its GitHub page showed that day.</li>
+<li>The agent share counts commits whose trailers or author name an agent. It does not say how much of each commit an agent wrote, and an agent commit without a trailer is missed.</li>
+<li>456 author names is not 456 people: one person can commit under two names, as the history shows.</li>
+<li>The security and licence descriptions are summaries of Multica's own pages; read them before relying on them.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li><a href="https://github.com/multica-ai/multica">Multica</a>: <code>README.md</code>, <code>VISION.md</code>, <code>AGENTS.md</code>, <code>LICENSE</code>, the git history, and the documentation in <code>apps/docs/content/docs</code> (squads, skills, security model, autopilots, runs), read 6 December 2026</li>
+<li><a href="https://multica.ai">multica.ai</a>, the product site</li>
+<li><a href="https://github.com/multica-ai/andrej-karpathy-skills">andrej-karpathy-skills</a>, by the same lead</li>
+</ul>
+<p>Ours:</p>
+<ul>
+<li><a href="four-principles-in-one-file.html">four principles in one file</a></li>
+<li><a href="types-seats-and-sessions.html">types, seats and sessions</a></li>
+<li><a href="the-cell-is-the-unit.html">the cell is the unit</a></li>
+<li><a href="the-conductors-are-conducting.html">the conductors are conducting</a></li>
+<li><a href="compaction-we-control.html">compaction we control</a></li>
+<li><a href="a-policy-for-every-skill.html">a policy for every skill</a></li>
+<li><a href="skill-behaviour-policy.html">a skill behaviour policy</a></li>
+<li><a href="are-hooks-the-sweet-spot.html">are hooks the sweet spot?</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-06" topics="agents-and-policy site-and-engineering" title="Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Site &amp; engineering</span> <a href="graphs.html#multica-debriefed">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="types-seats-and-sessions.html">Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one</a> <span class="dim">PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.</span></li><li><a href="the-cell-is-the-unit.html">The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first</a> <span class="dim">The cell is the unit of AgentiCCells: one focused job with an objective, a deliverable and a behaviour policy, each with a page that sells it.</span></li><li><a href="a-policy-for-every-skill.html">A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less</a> <span class="dim">Sean Turner's natural-language control for agent skills, read as a behaviour policy, and why the description, not the code, stays canonical.</span></li><li><a href="skill-behaviour-policy.html">A skill behaviour policy: what a skill says it does, what it can do, what it is given, and the control that closes the gap, measured on 899 skills</a> <span class="dim">A skill behaviour policy compares what a skill says, what it can do and what it is given, then generates the control; measured on 899 skills.</span></li><li><a href="compaction-we-control.html">Compaction we control: Claude Code now compacts near 400,000 tokens by default, three weeks after we wrote our own rule to hand over at about 300,000, and why a hand-over written on purpose, into files, with a new session and a new key, still does more than a summary</a> <span class="dim">Claude Code now auto-compacts near 400K tokens; we wrote our 300K hand-over rule three weeks earlier. The two, side by side.</span></li><li><a href="four-principles-in-one-file.html">Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies</a> <span class="dim">A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.</span></li><li><a href="the-conductors-are-conducting.html">The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less</a> <span class="dim">How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.</span></li><li><a href="are-hooks-the-sweet-spot.html">Are hooks the sweet spot? Moving an agent's rules from hope into hooks, rule by rule, until enforcement moves off the machine</a> <span class="dim">One agent's eleven rules, moved from the prompt into hooks and tested: four fully, two mostly, three partly, two not at all, and a gap in the leak scan.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="four-principles-in-one-file.html">Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies</a> <span class="dim">A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.</span></li></ul></div></div>
+ <p class="small dim"><a href="index.html">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 584 &middot; <a href="../for/make.html#r=584">start a reading list with it</a></p>
+</section>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/multica-debriefed.jpg" download>multica-debriefed.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (132 of 150 characters): <span style="user-select:all">Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our estate</span></span><a href="banners/multica-debriefed.jpg" download><img class="lkit-cover" src="banners/multica-debriefed.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="index.html">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="multica-debriefed.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/index.html#all">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

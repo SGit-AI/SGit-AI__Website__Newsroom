@@ -1,0 +1,34 @@
+{
+ "slug": "multica-debriefed",
+ "teaser": "Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Multica is a source-available board where coding agents take issues, run on a daemon you control and hand work back for review, built two commits in three with its own agents; its agents, squads, skills and autopilots match our seats, cells, roles and scheduled tasks, but its record is a database and its runs are unsandboxed by design, while ours is git with sandboxed sessions, hooks and signed commits, so we borrow its hand-off limits, receipts and cost per run and offer the signing and review its skills lack.",
+ "nodes": [
+  {"id": "multica", "label": "Multica", "kind": "artefact", "summary": "A board where agents take issues and hand work back for review."},
+  {"id": "dogfood", "label": "Two commits in three", "kind": "example", "summary": "4,730 of 7,068 commits name an agent."},
+  {"id": "squad", "label": "Squads", "kind": "method", "summary": "A leader routes; members can join several squads."},
+  {"id": "cell", "label": "Our agile cells", "kind": "concept", "summary": "A conductor routes; 17 agents in more than one cell."},
+  {"id": "record", "label": "Where the record lives", "kind": "claim", "summary": "A database behind a board, or git."},
+  {"id": "boundary", "label": "The boundary is the machine", "kind": "claim", "summary": "Runs are unsandboxed; isolation comes from outside."},
+  {"id": "borrow", "label": "Five things to borrow", "kind": "method", "summary": "Hand-off limits, receipts, dispatch and stop, cost, rules with code."},
+  {"id": "trial", "label": "A trial on one cell", "kind": "question", "summary": "Our conductor as squad leader, our policy as a skill."}
+ ],
+ "edges": [
+  {"from": "dogfood", "to": "multica", "rel": "example-of"},
+  {"from": "squad", "to": "multica", "rel": "example-of"},
+  {"from": "squad", "to": "cell", "rel": "compared-with"},
+  {"from": "record", "to": "multica", "rel": "contrasts"},
+  {"from": "boundary", "to": "record", "rel": "compared-with"},
+  {"from": "borrow", "to": "squad", "rel": "depends-on"},
+  {"from": "trial", "to": "borrow", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["four-principles-in-one-file", "types-seats-and-sessions", "the-cell-is-the-unit", "the-conductors-are-conducting", "compaction-we-control", "a-policy-for-every-skill", "skill-behaviour-policy", "are-hooks-the-sweet-spot"],
+  "pages": [],
+  "sites": ["https://github.com/multica-ai/multica", "https://multica.ai", "https://github.com/multica-ai/andrej-karpathy-skills"]
+ },
+ "quotes": [
+  {"text": "Each choice buys something the other lacks.", "why": "A database behind a board against a set of git repositories."},
+  {"text": "Both agree on one thing: a tool's own approval prompts are not a boundary.", "why": "Where Multica's security model and ours meet."}
+ ]
+}

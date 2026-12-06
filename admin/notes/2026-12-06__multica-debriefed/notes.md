@@ -1,0 +1,3 @@
+# multica-debriefed
+
+Dinis Cruz's ask, 6 December 2026: debriefs of github.com/multica-ai/andrej-karpathy-skills and github.com/multica-ai/multica, compared with what we do, what we can learn and how we could use them. Multica cloned read-only; README, VISION, AGENTS.md, LICENSE and the documentation read; all 7,068 commits analysed for Co-authored-by trailers; GitHub page counts and multica.ai fetched by a sub-agent that day. Charts drawn with matplotlib from the git history; two diagrams made with an AI image model (Nano Banana 2.1 via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

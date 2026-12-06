@@ -4,15 +4,15 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 1875 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 1284 | 3531 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
-| words | 2460 | 15554 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 1881 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 1288 | 3537 | links to sgit.ai's pages and the network sites (38 files this site writes itself) |
+| words | 2465 | 15589 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 122 | 349 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 1145 × `sgit.ai/about/index.html`
-- 575 × `sgit.ai/about/index.md`
+- 1149 × `sgit.ai/about/index.html`
+- 577 × `sgit.ai/about/index.md`
 - 102 × `sgit.ai/admin/versions.html`
 - 98 × `sgit.ai/admin/versions.md`
 - 72 × `pki.sgit.ai/`
@@ -134,6 +134,7 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `admin/notes/2026-10-11__newsroom-api-map-and-review.md` (11)
 - `admin/notes/2026-10-30__handover__newsroom-writer.md` (11)
 - `admin/notes/articles-to-write.md` (11)
+- `desks/building.html` (11)
 - `desks/security.html` (11)
 - `admin/build/newsroom-text.json` (10)
 - `articles/find.json` (10)
@@ -145,15 +146,14 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `admin/notes/2026-11-14__ten-days-series/catalogue.md` (9)
 - `assets/pen/identity.js` (9)
 - `engineering/releases/v0.13.64.html` (9)
+- `publishers/versions/index.html` (9)
 - `team/newsroom-reviews.html` (9)
 - `articles/summaries/a-pen-and-a-key.json` (8)
 - `articles/summaries/versioned-api-sites.json` (8)
 - `assets/site.css` (8)
 - `databases/index.html` (8)
-- `desks/building.html` (8)
 - `engineering/issues.json` (8)
 - `engineering/issues/091.html` (8)
 - `engineering/releases/v0.12.10.html` (8)
 - `engineering/releases/v0.12.25.html` (8)
 - `engineering/releases/v0.12.49.html` (8)
-- `engineering/releases/v0.12.60.html` (8)

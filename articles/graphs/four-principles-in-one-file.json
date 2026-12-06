@@ -1,0 +1,153 @@
+{
+  "slug": "four-principles-in-one-file",
+  "teaser": "A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "The Karpathy-inspired CLAUDE.md states how a coding agent should work in four short principles that the model is asked to keep; our behaviour policies state what an agent may do and hold half their core rules with hooks; the two are layers, so we adopt the four as guidance and move the principles a machine can check into hooks and CI.",
+  "nodes": [
+    {
+      "id": "file",
+      "label": "The 65-line CLAUDE.md",
+      "kind": "artefact",
+      "summary": "Four principles, packaged as a skill, plugin and Cursor rule."
+    },
+    {
+      "id": "post",
+      "label": "Karpathy's observations",
+      "kind": "example",
+      "summary": "Wrong assumptions, bloat and orthogonal edits by coding models."
+    },
+    {
+      "id": "four",
+      "label": "Four principles",
+      "kind": "method",
+      "summary": "Think, simplify, change surgically, verify."
+    },
+    {
+      "id": "asked",
+      "label": "Asked, not held",
+      "kind": "claim",
+      "summary": "The model keeps the file only if it follows it."
+    },
+    {
+      "id": "abp",
+      "label": "Our behaviour policies",
+      "kind": "artefact",
+      "summary": "A grant per agent; 8 of 17 core rules blocked by hooks."
+    },
+    {
+      "id": "layers",
+      "label": "Three layers",
+      "kind": "concept",
+      "summary": "How to work, what it may do, what it did."
+    },
+    {
+      "id": "test",
+      "label": "A success test",
+      "kind": "method",
+      "summary": "Signs in the diff that the rules work."
+    },
+    {
+      "id": "checks",
+      "label": "Two principles as checks",
+      "kind": "question",
+      "summary": "Surgical changes and goal-driven execution in hooks and CI."
+    }
+  ],
+  "edges": [
+    {
+      "from": "file",
+      "to": "post",
+      "rel": "depends-on"
+    },
+    {
+      "from": "four",
+      "to": "file",
+      "rel": "example-of"
+    },
+    {
+      "from": "asked",
+      "to": "four",
+      "rel": "contrasts"
+    },
+    {
+      "from": "abp",
+      "to": "asked",
+      "rel": "contrasts"
+    },
+    {
+      "from": "layers",
+      "to": "abp",
+      "rel": "extends"
+    },
+    {
+      "from": "layers",
+      "to": "four",
+      "rel": "extends"
+    },
+    {
+      "from": "test",
+      "to": "four",
+      "rel": "extends"
+    },
+    {
+      "from": "checks",
+      "to": "layers",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "multica-debriefed",
+      "are-hooks-the-sweet-spot",
+      "coding-standards-are-behaviour-policies",
+      "documented-or-working",
+      "a-policy-for-every-skill",
+      "types-seats-and-sessions"
+    ],
+    "pages": [],
+    "sites": [
+      "https://github.com/multica-ai/andrej-karpathy-skills",
+      "https://x.com/karpathy/status/2015883857489522876",
+      "https://github.com/multica-ai/multica"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "The four principles fit on a card.",
+      "why": "Why a short statement of how to work spreads."
+    },
+    {
+      "text": "The two are layers, not rivals.",
+      "why": "How the principles and our behaviour policies fit together."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ks-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-hero.webp",
+      "caption": "One file, four principles: 65 lines, 28 commits, about 239,000 stars and 23,700 forks on 6 December 2026.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-sizes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-sizes.webp",
+      "caption": "Our 130 CLAUDE.md files, median 9 lines: they point to shared rules and a policy file.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-barriers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-barriers.webp",
+      "caption": "The four principles are asked; of PrompTugal's 17 core rules, 8 are blocked by a hook and 1 checked by a report.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-layers.webp",
+      "caption": "Three layers: how to work (asked), what an agent may do (enforced), what it did (evidenced).",
+      "kind": "figure"
+    }
+  ]
+}

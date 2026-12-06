@@ -73,6 +73,68 @@
   ],
   "articles": [
     {
+      "slug": "multica-debriefed",
+      "title": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/multica-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/multica-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/multica-debriefed.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/multica-debriefed.json",
+      "teaser": "Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.",
+      "summary": "Multica is a source-available workspace where you assign issues to coding agents the way you would to a colleague. A daemon on your own machine runs the agent tools you already pay for, 31 of them, and the board keeps the intent, the run, the decisions and the diff on one issue. It has about 59,200 stars, 7,068 commits since 28 January 2026, and it is built with its own agents: 4,730 of those commits, two in three, name an agent as co-author or author, and 81% did in November. I read the repository and its documentation and compared it with how we run our agents. The ideas line up closely: agents as teammates, squads where a leader routes work, skills, scheduled runs, review before anything lands. The centre is different. Multica keeps the record in a database behind a board; we keep it in git, one repository and one signing key per seat. Its security model is honest and the reverse of ours: runs are unsandboxed by design, and the boundary is the machine you put the daemon on. Five things to borrow, from hand-off limits to a receipt of what each run was given, and four ways to use it, starting with a trial on one of our cells.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "multica",
+        "coding-agents",
+        "squads",
+        "skills",
+        "agile-cells",
+        "behaviour-policies",
+        "session-refresh",
+        "debrief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "four-principles-in-one-file",
+      "title": "Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies",
+      "date": "2026-12-06",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/four-principles-in-one-file.html",
+      "markdown": "https://newsroom.sgit.ai/articles/four-principles-in-one-file.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/four-principles-in-one-file.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/four-principles-in-one-file.json",
+      "teaser": "A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.",
+      "summary": "A 65-line CLAUDE.md on GitHub has about 239,000 stars. It is andrej-karpathy-skills, written by Jiayuan Zhang, who also leads Multica, and derived from a post in which Andrej Karpathy listed what goes wrong when language models write code: wrong assumptions they never check, bloated abstractions, and edits to code they were not asked to touch. The file answers with four principles: think before coding, simplicity first, surgical changes, and goal-driven execution. I read the repository and compared it with how we steer our own agents. The four principles are about how to work; our behaviour policies are mostly about what an agent may do, and half of their core rules are held by hooks, not by the model's goodwill. The two are layers, not rivals. What I take from it: we have no equally short statement of how our agents should work, our policy file is 119,000 characters where theirs is 65 lines, and \"these guidelines are working if\" is a test we should write for our own rules. What we can add: two of the four principles can be checked by machines, and we already do that kind of checking.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "claude-md",
+        "karpathy",
+        "skills",
+        "coding-agents",
+        "behaviour-policies",
+        "hooks",
+        "multica",
+        "debrief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "types-seats-and-sessions",
       "title": "Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one",
       "date": "2026-12-05",

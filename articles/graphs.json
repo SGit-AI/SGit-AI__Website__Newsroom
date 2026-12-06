@@ -55,6 +55,383 @@
   ],
   "articles": [
     {
+      "slug": "multica-debriefed",
+      "title": "Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/multica-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/multica-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/multica-debriefed.webp",
+      "teaser": "Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "multica",
+        "coding-agents",
+        "squads",
+        "skills",
+        "agile-cells",
+        "behaviour-policies",
+        "session-refresh",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "types-seats-and-sessions",
+        "the-cell-is-the-unit",
+        "a-policy-for-every-skill",
+        "skill-behaviour-policy",
+        "compaction-we-control",
+        "four-principles-in-one-file",
+        "the-conductors-are-conducting",
+        "are-hooks-the-sweet-spot"
+      ],
+      "links_in": [
+        "four-principles-in-one-file"
+      ],
+      "figures": [
+        {
+          "file": "mc-share.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-share.webp",
+          "caption": "4,730 of 7,068 Multica commits (67%) name an agent as co-author or author; 81% in November.",
+          "kind": "figure"
+        },
+        {
+          "file": "mc-coauthors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-coauthors.webp",
+          "caption": "Agents named on Multica's commits: their own multica-agent account on 3,076, Claude on 1,897.",
+          "kind": "figure"
+        },
+        {
+          "file": "mc-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-map.webp",
+          "caption": "Seven Multica ideas and their match in our estate; the difference is where the record lives.",
+          "kind": "figure"
+        },
+        {
+          "file": "mc-borrow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mc-borrow.webp",
+          "caption": "Five things to borrow: hand-off limits, a context receipt, dispatch and stop, cost per run, rules with the code.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "multica-debriefed",
+        "teaser": "Multica puts coding agents on a team board and builds itself with them; the same ideas as our estate, with a database where we keep git.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Multica is a source-available board where coding agents take issues, run on a daemon you control and hand work back for review, built two commits in three with its own agents; its agents, squads, skills and autopilots match our seats, cells, roles and scheduled tasks, but its record is a database and its runs are unsandboxed by design, while ours is git with sandboxed sessions, hooks and signed commits, so we borrow its hand-off limits, receipts and cost per run and offer the signing and review its skills lack.",
+        "nodes": [
+          {
+            "id": "multica",
+            "label": "Multica",
+            "kind": "artefact",
+            "summary": "A board where agents take issues and hand work back for review."
+          },
+          {
+            "id": "dogfood",
+            "label": "Two commits in three",
+            "kind": "example",
+            "summary": "4,730 of 7,068 commits name an agent."
+          },
+          {
+            "id": "squad",
+            "label": "Squads",
+            "kind": "method",
+            "summary": "A leader routes; members can join several squads."
+          },
+          {
+            "id": "cell",
+            "label": "Our agile cells",
+            "kind": "concept",
+            "summary": "A conductor routes; 17 agents in more than one cell."
+          },
+          {
+            "id": "record",
+            "label": "Where the record lives",
+            "kind": "claim",
+            "summary": "A database behind a board, or git."
+          },
+          {
+            "id": "boundary",
+            "label": "The boundary is the machine",
+            "kind": "claim",
+            "summary": "Runs are unsandboxed; isolation comes from outside."
+          },
+          {
+            "id": "borrow",
+            "label": "Five things to borrow",
+            "kind": "method",
+            "summary": "Hand-off limits, receipts, dispatch and stop, cost, rules with code."
+          },
+          {
+            "id": "trial",
+            "label": "A trial on one cell",
+            "kind": "question",
+            "summary": "Our conductor as squad leader, our policy as a skill."
+          }
+        ],
+        "edges": [
+          {
+            "from": "dogfood",
+            "to": "multica",
+            "rel": "example-of"
+          },
+          {
+            "from": "squad",
+            "to": "multica",
+            "rel": "example-of"
+          },
+          {
+            "from": "squad",
+            "to": "cell",
+            "rel": "compared-with"
+          },
+          {
+            "from": "record",
+            "to": "multica",
+            "rel": "contrasts"
+          },
+          {
+            "from": "boundary",
+            "to": "record",
+            "rel": "compared-with"
+          },
+          {
+            "from": "borrow",
+            "to": "squad",
+            "rel": "depends-on"
+          },
+          {
+            "from": "trial",
+            "to": "borrow",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "four-principles-in-one-file",
+            "types-seats-and-sessions",
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "compaction-we-control",
+            "a-policy-for-every-skill",
+            "skill-behaviour-policy",
+            "are-hooks-the-sweet-spot"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/multica-ai/multica",
+            "https://multica.ai",
+            "https://github.com/multica-ai/andrej-karpathy-skills"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Each choice buys something the other lacks.",
+            "why": "A database behind a board against a set of git repositories."
+          },
+          {
+            "text": "Both agree on one thing: a tool's own approval prompts are not a boundary.",
+            "why": "Where Multica's security model and ours meet."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "four-principles-in-one-file",
+      "title": "Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/four-principles-in-one-file.html",
+      "markdown": "https://newsroom.sgit.ai/articles/four-principles-in-one-file.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/four-principles-in-one-file.webp",
+      "teaser": "A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "claude-md",
+        "karpathy",
+        "skills",
+        "coding-agents",
+        "behaviour-policies",
+        "hooks",
+        "multica",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "multica-debriefed",
+        "coding-standards-are-behaviour-policies",
+        "are-hooks-the-sweet-spot",
+        "documented-or-working",
+        "a-policy-for-every-skill",
+        "types-seats-and-sessions"
+      ],
+      "links_in": [
+        "multica-debriefed"
+      ],
+      "figures": [
+        {
+          "file": "ks-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-hero.webp",
+          "caption": "One file, four principles: 65 lines, 28 commits, about 239,000 stars and 23,700 forks on 6 December 2026.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-sizes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-sizes.webp",
+          "caption": "Our 130 CLAUDE.md files, median 9 lines: they point to shared rules and a policy file.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-barriers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-barriers.webp",
+          "caption": "The four principles are asked; of PrompTugal's 17 core rules, 8 are blocked by a hook and 1 checked by a report.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-layers.webp",
+          "caption": "Three layers: how to work (asked), what an agent may do (enforced), what it did (evidenced).",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "four-principles-in-one-file",
+        "teaser": "A 65-line CLAUDE.md with about 239,000 stars asks agents to think, simplify, change surgically and verify; our policies enforce what they may do.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "The Karpathy-inspired CLAUDE.md states how a coding agent should work in four short principles that the model is asked to keep; our behaviour policies state what an agent may do and hold half their core rules with hooks; the two are layers, so we adopt the four as guidance and move the principles a machine can check into hooks and CI.",
+        "nodes": [
+          {
+            "id": "file",
+            "label": "The 65-line CLAUDE.md",
+            "kind": "artefact",
+            "summary": "Four principles, packaged as a skill, plugin and Cursor rule."
+          },
+          {
+            "id": "post",
+            "label": "Karpathy's observations",
+            "kind": "example",
+            "summary": "Wrong assumptions, bloat and orthogonal edits by coding models."
+          },
+          {
+            "id": "four",
+            "label": "Four principles",
+            "kind": "method",
+            "summary": "Think, simplify, change surgically, verify."
+          },
+          {
+            "id": "asked",
+            "label": "Asked, not held",
+            "kind": "claim",
+            "summary": "The model keeps the file only if it follows it."
+          },
+          {
+            "id": "abp",
+            "label": "Our behaviour policies",
+            "kind": "artefact",
+            "summary": "A grant per agent; 8 of 17 core rules blocked by hooks."
+          },
+          {
+            "id": "layers",
+            "label": "Three layers",
+            "kind": "concept",
+            "summary": "How to work, what it may do, what it did."
+          },
+          {
+            "id": "test",
+            "label": "A success test",
+            "kind": "method",
+            "summary": "Signs in the diff that the rules work."
+          },
+          {
+            "id": "checks",
+            "label": "Two principles as checks",
+            "kind": "question",
+            "summary": "Surgical changes and goal-driven execution in hooks and CI."
+          }
+        ],
+        "edges": [
+          {
+            "from": "file",
+            "to": "post",
+            "rel": "depends-on"
+          },
+          {
+            "from": "four",
+            "to": "file",
+            "rel": "example-of"
+          },
+          {
+            "from": "asked",
+            "to": "four",
+            "rel": "contrasts"
+          },
+          {
+            "from": "abp",
+            "to": "asked",
+            "rel": "contrasts"
+          },
+          {
+            "from": "layers",
+            "to": "abp",
+            "rel": "extends"
+          },
+          {
+            "from": "layers",
+            "to": "four",
+            "rel": "extends"
+          },
+          {
+            "from": "test",
+            "to": "four",
+            "rel": "extends"
+          },
+          {
+            "from": "checks",
+            "to": "layers",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "multica-debriefed",
+            "are-hooks-the-sweet-spot",
+            "coding-standards-are-behaviour-policies",
+            "documented-or-working",
+            "a-policy-for-every-skill",
+            "types-seats-and-sessions"
+          ],
+          "pages": [],
+          "sites": [
+            "https://github.com/multica-ai/andrej-karpathy-skills",
+            "https://x.com/karpathy/status/2015883857489522876",
+            "https://github.com/multica-ai/multica"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The four principles fit on a card.",
+            "why": "Why a short statement of how to work spreads."
+          },
+          {
+            "text": "The two are layers, not rivals.",
+            "why": "How the principles and our behaviour policies fit together."
+          }
+        ]
+      }
+    },
+    {
       "slug": "types-seats-and-sessions",
       "title": "Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one",
       "date": "2026-12-05",
@@ -90,6 +467,8 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "multica-debriefed",
+        "four-principles-in-one-file",
         "more-roles-not-fewer"
       ],
       "figures": [
@@ -2821,6 +3200,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "four-principles-in-one-file",
         "two-software-factories"
       ],
       "figures": [
@@ -5039,6 +5419,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "multica-debriefed",
         "types-seats-and-sessions",
         "more-roles-not-fewer",
         "sane-small-and-controlled",
@@ -5201,6 +5582,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "multica-debriefed",
         "types-seats-and-sessions",
         "route-the-reads",
         "sane-small-and-controlled",
@@ -24031,6 +24413,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "multica-debriefed",
         "types-seats-and-sessions",
         "redberry-debriefed",
         "more-roles-not-fewer",
@@ -31457,6 +31840,7 @@
         "riskmandate-and-lovable"
       ],
       "links_in": [
+        "four-principles-in-one-file",
         "always-on-agents-at-team-scale",
         "town-planners-for-mission-critical-code",
         "a-film-studio-on-a-laptop"
@@ -85395,6 +85779,7 @@
         "chainguard-mapped"
       ],
       "links_in": [
+        "multica-debriefed",
         "free-to-copy-paid-at-the-source",
         "a-briefing-for-the-ciso-summit",
         "cedar-and-the-policy-vault",
@@ -87440,6 +87825,8 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "multica-debriefed",
+        "four-principles-in-one-file",
         "redberry-debriefed",
         "route-the-reads",
         "riskmandate-and-cloudflare",
@@ -88442,6 +88829,8 @@
         "riskmandate-ten-questions"
       ],
       "links_in": [
+        "multica-debriefed",
+        "four-principles-in-one-file",
         "coding-standards-are-behaviour-policies",
         "our-first-customers",
         "skill-behaviour-policy",
