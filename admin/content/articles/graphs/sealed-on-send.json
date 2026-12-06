@@ -1,0 +1,31 @@
+{
+ "slug": "sealed-on-send",
+ "teaser": "Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.",
+ "topics": ["vaults-and-method", "startups-and-strategy", "site-and-engineering"],
+ "core_idea": "With browser key pairs, published public keys and QR codes, two people or agents can share secrets with no server at all; Sealed on send.sgit.ai puts that in one static page, adds signed controls, uses a compact envelope so codes stay scannable, and bills per sealed secret after the value, as this newsroom's meter does.",
+ "nodes": [
+  {"id": "problem", "label": "Secrets in chat", "kind": "claim", "summary": "28% of incidents started outside code."},
+  {"id": "staticpki", "label": "Static PKI", "kind": "concept", "summary": "Static files plus public keys, and nothing else."},
+  {"id": "flow", "label": "Seal to a public key", "kind": "method", "summary": "A QR code each way; any channel carries it."},
+  {"id": "controls", "label": "Signed controls", "kind": "method", "summary": "Sender, recipient, time limit, timestamp, receipt."},
+  {"id": "size", "label": "A compact envelope", "kind": "artefact", "summary": "1,196 characters today, about 240 compact."},
+  {"id": "billing", "label": "Pay after the value", "kind": "method", "summary": "Each seal uses a little credit; nothing blocked."},
+  {"id": "once", "label": "Reading only once", "kind": "question", "summary": "Needs a server; an option, not the default."}
+ ],
+ "edges": [
+  {"from": "staticpki", "to": "problem", "rel": "answers"},
+  {"from": "flow", "to": "staticpki", "rel": "example-of"},
+  {"from": "controls", "to": "flow", "rel": "extends"},
+  {"from": "size", "to": "flow", "rel": "depends-on"},
+  {"from": "billing", "to": "flow", "rel": "depends-on"},
+  {"from": "once", "to": "controls", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["a-secret-is-a-qr-code", "the-human-is-the-network", "handing-secrets-to-agents", "secrets-on-public-keys", "a-directory-of-people-and-keys", "a-key-for-every-person", "an-inbox-only-your-agents-can-write-to", "keys-after-payment", "paying-after-the-value", "the-user-keeps-the-meter", "team-topologies-for-agents"],
+  "pages": [],
+  "sites": ["https://pki.sgit.ai/"]
+ },
+ "quotes": [
+  {"text": "I do not want to send secrets and passwords over email, and I do not want anyone sending them to me that way.", "why": "Why Sealed."}
+ ]
+}

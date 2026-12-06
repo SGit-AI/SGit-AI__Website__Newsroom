@@ -1,0 +1,3 @@
+# what-sealed-opens-up
+
+Dinis Cruz's ask, 6 December 2026: as Sealed gets used, what other services could follow under the SGIT brand: sending secrets and messages to companies, vulnerability reports, public bodies, white label, and a repository anyone can clone. Legal, adoption, usability and competitor facts gathered by research sub-agents from the sources listed; competitor prices as read on 6 December 2026. The timeline drawn with matplotlib; the hero and services images made with an AI image model (Nano Banana 2.1 via OpenRouter) from prompts with every label given. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

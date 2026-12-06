@@ -1,0 +1,126 @@
+{
+ "slug": "sealed-on-send",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 324,
+   "line": "Sealed, on send.sgit.ai: secrets sealed to public keys in the browser, from static files, with no server at all.",
+   "para": "Sealed, on send.sgit.ai.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 200,
+   "line": "Secrets still travel by chat; seal them to a public key instead, as a QR code, with no server; pay after the value.",
+   "para": "In short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "problem",
+   "label": "The problem",
+   "words": 258,
+   "line": "GitGuardian: 28% of incidents started outside code; existing tools keep a server, and their link is the key.",
+   "para": "The problem.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "have",
+   "label": "What we already have",
+   "words": 243,
+   "line": "pki.sgit.ai seals and opens; a register of keys; non-extractable browser keys; agents' published keys.",
+   "para": "What we already have.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "name",
+   "label": "A name: static PKI",
+   "words": 115,
+   "line": "Static PKI for the approach, static files plus public keys, and Sealed for the service on send.sgit.ai.",
+   "para": "A name: static PKI.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "flow",
+   "label": "How it works",
+   "words": 212,
+   "line": "Make a key, share the public half, check once, seal, carry on any channel, open, reply: two-way.",
+   "para": "How it works.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "keys",
+   "label": "Where public keys come from",
+   "words": 182,
+   "line": "Keys from QR codes, pki.sgit.ai, our own published keys, GitHub's SSH keys, and Web Key Directory.",
+   "para": "Where public keys come from.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "controls",
+   "label": "The controls we can add",
+   "words": 222,
+   "line": "Signed sender, recipient and time limit, a public timestamp, a receipt; reading once needs a server.",
+   "para": "The controls we can add.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "size",
+   "label": "What the size of a QR code means",
+   "words": 203,
+   "line": "Today's envelope makes a 16-byte password 1,196 characters; a compact one about 240, so QR codes stay easy.",
+   "para": "What the size of a QR code means.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "billing",
+   "label": "Billing: pay per use, after the value",
+   "words": 322,
+   "line": "Start with £5; each secret uses 20p, 30p or 50p; the proof is the price people pay after five to twenty.",
+   "para": "Billing: pay per use, after the value.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "release",
+   "label": "A release, with a team",
+   "words": 346,
+   "line": "Run it as a release with its own team: landscape, offering, promotion, brand, languages; aim at usage.",
+   "para": "A release, with a team.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "risks",
+   "label": "The risks to design around",
+   "words": 137,
+   "line": "The page is the trust, a lost device loses the key, no forward secrecy by default, QR codes can be abused.",
+   "para": "The risks to design around.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "workflow",
+   "label": "How we will build it",
+   "words": 206,
+   "line": "Six phases: one static page, a compact envelope, key sources, controls, backup with a passkey, the meter.",
+   "para": "How we will build it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 99,
+   "line": "A brief, not a product; compact sizes estimated; browser support from release notes; time limits advisory.",
+   "para": "What this does not claim.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 161,
+   "line": "GitGuardian, Verizon, existing secret tools, age, GitHub, Web Crypto, QR tables, timestamp logs, our code.",
+   "para": "Sources.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "sealed-on-send",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "Sealed, on send.sgit.ai: secrets sealed to public keys in the browser, from static files, with no server at all.",
+   "para": "Sealed, on send.sgit.ai.",
+   "hash": "e2226c8ffb1e"
+  },
+  "in-short": {
+   "line": "Secrets still travel by chat; seal them to a public key instead, as a QR code, with no server; pay after the value.",
+   "para": "In short.",
+   "hash": "e40c9b8c0622"
+  },
+  "problem": {
+   "line": "GitGuardian: 28% of incidents started outside code; existing tools keep a server, and their link is the key.",
+   "para": "The problem.",
+   "hash": "b69a6fcd209b"
+  },
+  "have": {
+   "line": "pki.sgit.ai seals and opens; a register of keys; non-extractable browser keys; agents' published keys.",
+   "para": "What we already have.",
+   "hash": "3dcde75372f2"
+  },
+  "name": {
+   "line": "Static PKI for the approach, static files plus public keys, and Sealed for the service on send.sgit.ai.",
+   "para": "A name: static PKI.",
+   "hash": "7ad25d4c2d2e"
+  },
+  "flow": {
+   "line": "Make a key, share the public half, check once, seal, carry on any channel, open, reply: two-way.",
+   "para": "How it works.",
+   "hash": "065da0275abe"
+  },
+  "keys": {
+   "line": "Keys from QR codes, pki.sgit.ai, our own published keys, GitHub's SSH keys, and Web Key Directory.",
+   "para": "Where public keys come from.",
+   "hash": "49d29b0c2cf7"
+  },
+  "controls": {
+   "line": "Signed sender, recipient and time limit, a public timestamp, a receipt; reading once needs a server.",
+   "para": "The controls we can add.",
+   "hash": "c08e4c04acfc"
+  },
+  "size": {
+   "line": "Today's envelope makes a 16-byte password 1,196 characters; a compact one about 240, so QR codes stay easy.",
+   "para": "What the size of a QR code means.",
+   "hash": "fdb9ce16298f"
+  },
+  "billing": {
+   "line": "Start with £5; each secret uses 20p, 30p or 50p; the proof is the price people pay after five to twenty.",
+   "para": "Billing: pay per use, after the value.",
+   "hash": "2f187d0bdfe6"
+  },
+  "release": {
+   "line": "Run it as a release with its own team: landscape, offering, promotion, brand, languages; aim at usage.",
+   "para": "A release, with a team.",
+   "hash": "e0eb667ac3aa"
+  },
+  "risks": {
+   "line": "The page is the trust, a lost device loses the key, no forward secrecy by default, QR codes can be abused.",
+   "para": "The risks to design around.",
+   "hash": "ab3ecaa27035"
+  },
+  "workflow": {
+   "line": "Six phases: one static page, a compact envelope, key sources, controls, backup with a passkey, the meter.",
+   "para": "How we will build it.",
+   "hash": "48a82b0af8b1"
+  },
+  "limits": {
+   "line": "A brief, not a product; compact sizes estimated; browser support from release notes; time limits advisory.",
+   "para": "What this does not claim.",
+   "hash": "0204193a4ca6"
+  },
+  "sources": {
+   "line": "GitGuardian, Verizon, existing secret tools, age, GitHub, Web Crypto, QR tables, timestamp logs, our code.",
+   "para": "Sources.",
+   "hash": "62448c6e3646"
+  }
+ }
+}

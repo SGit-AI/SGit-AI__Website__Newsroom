@@ -4,24 +4,27 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v999.0.0 · 585 articles since 2026-08-17; the newest is 2026-12-06. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 588 articles since 2026-08-17; the newest is 2026-12-06. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](articles/the-board-without-a-server.md), 2026-12-06, 7 min. Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.
+- [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](articles/what-sealed-opens-up.md), 2026-12-06, 8 min. Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.
 
 ## Five more
 
+- [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](articles/sealed-on-send.md), Startups & strategy, 2026-12-06, 14 min.
+- [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](articles/the-board-without-a-server.md), Startups & strategy, 2026-12-06, 7 min.
+- [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](articles/repos-built-to-be-used.md), Startups & strategy, 2026-12-06, 7 min.
 - [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](articles/agents-pop-in-and-out.md), Startups & strategy, 2026-12-06, 9 min.
 - [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), Startups & strategy, 2026-12-06, 10 min.
-- [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](articles/four-principles-in-one-file.md), Startups & strategy, 2026-12-06, 8 min.
-- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), Startups & strategy, 2026-12-05, 12 min.
-- [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](articles/redberry-debriefed.md), Startups & strategy, 2026-12-05, 16 min.
 
 ## The last five days
 
-### Sunday 6 December 2026 (5 articles)
+### Sunday 6 December 2026 (8 articles)
 
+- Startups & strategy: [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](articles/what-sealed-opens-up.md), 8 min.
+- Startups & strategy: [Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it](articles/team-topologies-for-agents.md), 11 min.
+- Startups & strategy: [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](articles/sealed-on-send.md), 14 min.
 - Startups & strategy: [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](articles/the-board-without-a-server.md), 7 min.
 - Startups & strategy: [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](articles/repos-built-to-be-used.md), 7 min.
 - Startups & strategy: [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](articles/agents-pop-in-and-out.md), 9 min.
@@ -105,13 +108,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (201)
+### [Startups & strategy](sections/strategy/index.md) (204)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](articles/what-sealed-opens-up.md), 2026-12-06.
+- [Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it](articles/team-topologies-for-agents.md), 2026-12-06.
+- [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](articles/sealed-on-send.md), 2026-12-06.
 - [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](articles/the-board-without-a-server.md), 2026-12-06.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](articles/repos-built-to-be-used.md), 2026-12-06.
-- [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](articles/agents-pop-in-and-out.md), 2026-12-06.
-- [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), 2026-12-06.
-- [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](articles/four-principles-in-one-file.md), 2026-12-06.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

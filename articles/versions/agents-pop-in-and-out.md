@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-06 | published | 2,282 | first published | this release | [current](../agents-pop-in-and-out.md) |
+| **v1.0.0** | 2026-12-06 | published | 2,282 | first published | [`6e1842e43`](https://github.com/SGit-AI/SGit-AI__Website/commit/6e1842e434559bd9c7a0f93c13d63b0c4e5cf4d4) | [current](../agents-pop-in-and-out.md) |
 
 [← Back to the article](../agents-pop-in-and-out.md) · [All articles](../index.md)
 

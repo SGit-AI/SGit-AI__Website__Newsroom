@@ -55,6 +55,527 @@
   ],
   "articles": [
     {
+      "slug": "what-sealed-opens-up",
+      "title": "What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-sealed-opens-up.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-sealed-opens-up.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-sealed-opens-up.webp",
+      "teaser": "Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.",
+      "topics": [
+        "vaults-and-method",
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "pki",
+        "secrets",
+        "send-sgit-ai",
+        "white-label",
+        "vulnerability-disclosure",
+        "security-txt",
+        "cyber-resilience-act",
+        "whistleblowing",
+        "open-source",
+        "brand",
+        "services",
+        "article"
+      ],
+      "links_out": [
+        "sealed-on-send",
+        "repos-built-to-be-used",
+        "a-secret-is-a-qr-code",
+        "a-directory-of-people-and-keys",
+        "an-inbox-only-your-agents-can-write-to",
+        "keys-after-payment",
+        "fork-it"
+      ],
+      "links_in": [
+        "sealed-on-send"
+      ],
+      "figures": [
+        {
+          "file": "wo-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wo-hero.webp",
+          "caption": "Sealed to anyone with a public key: a person, a company, a security team, a public body or an agent.",
+          "kind": "figure"
+        },
+        {
+          "file": "wo-deadlines.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wo-deadlines.webp",
+          "caption": "Deadlines that ask organisations for a secure way in, from the EU, the US and the Netherlands.",
+          "kind": "figure"
+        },
+        {
+          "file": "wo-services.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wo-services.webp",
+          "caption": "One page, five steps: for people, for companies, for vulnerability reports, on your brand, and clone it.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "what-sealed-opens-up",
+        "teaser": "Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.",
+        "topics": [
+          "vaults-and-method",
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Turned around, Sealed lets anyone seal a secret or message to a company's published key from a static page and send it over ordinary email; that meets growing legal needs for secure reporting channels, where keys on contact pages failed for usability, and leads to six services, from a send-us-a-secret page to white label and a clonable repository carrying the SGIT brand.",
+        "nodes": [
+          {
+            "id": "company",
+            "label": "Send a secret to a company",
+            "kind": "concept",
+            "summary": "A published key; sealed output over ordinary email."
+          },
+          {
+            "id": "law",
+            "label": "The law asks for a way in",
+            "kind": "claim",
+            "summary": "CRA, whistleblowing directive, security.txt rules."
+          },
+          {
+            "id": "old",
+            "label": "Why keys on contact pages failed",
+            "kind": "claim",
+            "summary": "4 of 12 managed PGP in 90 minutes in 1999."
+          },
+          {
+            "id": "services",
+            "label": "Six services",
+            "kind": "method",
+            "summary": "People, companies, reports, channels, brand, clone."
+          },
+          {
+            "id": "repo",
+            "label": "A repository to clone",
+            "kind": "artefact",
+            "summary": "Static files, a key in five minutes, the SGIT name."
+          },
+          {
+            "id": "anon",
+            "label": "Sealed is not anonymous",
+            "kind": "question",
+            "summary": "Content is hidden; who sent it is not."
+          }
+        ],
+        "edges": [
+          {
+            "from": "company",
+            "to": "law",
+            "rel": "answers"
+          },
+          {
+            "from": "company",
+            "to": "old",
+            "rel": "contrasts"
+          },
+          {
+            "from": "services",
+            "to": "company",
+            "rel": "extends"
+          },
+          {
+            "from": "repo",
+            "to": "services",
+            "rel": "example-of"
+          },
+          {
+            "from": "anon",
+            "to": "services",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sealed-on-send",
+            "repos-built-to-be-used",
+            "a-secret-is-a-qr-code",
+            "a-directory-of-people-and-keys",
+            "an-inbox-only-your-agents-can-write-to",
+            "keys-after-payment",
+            "fork-it"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.rfc-editor.org/rfc/rfc9116.html"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "the company does not need a new system to receive secure messages",
+            "why": "Why a company page matters."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "team-topologies-for-agents",
+      "title": "Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/team-topologies-for-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/team-topologies-for-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/team-topologies-for-agents.webp",
+      "teaser": "Team Topologies' four team types and three interaction modes, mapped onto our agents, cells and accounts, with tokens as cognitive load.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "team-topologies",
+        "team-structure",
+        "agile-cells",
+        "conductors",
+        "maestros",
+        "cognitive-load",
+        "conways-law",
+        "platform",
+        "enabling-teams",
+        "accounts",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "agents-pop-in-and-out",
+        "specialist-agents-for-every-team",
+        "the-board-without-a-server",
+        "one-person-many-accounts",
+        "more-roles-not-fewer",
+        "types-seats-and-sessions",
+        "the-cell-is-the-unit",
+        "the-conductors-are-conducting"
+      ],
+      "links_in": [
+        "sealed-on-send"
+      ],
+      "figures": [
+        {
+          "file": "tg-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-hero.webp",
+          "caption": "Four team types, two ways of working together, and agents who join and leave.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-map.webp",
+          "caption": "Our teams as Team Topologies: stream-aligned, enabling, platform, complicated subsystem, and a coordination layer.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-repos.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-repos.webp",
+          "caption": "Of 125 repositories: 20 stream-aligned seats, 30 cells, 21 enabling, 25 platform, 5 subsystems, 24 coordination.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-modes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-modes.webp",
+          "caption": "Collaboration for a defined time, one team as a service to another, one team helping another.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-accounts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-accounts.webp",
+          "caption": "Accounts as islands: only files in git, messages read as material and sealed keys cross between them.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-load.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-load.webp",
+          "caption": "For agents, cognitive load is tokens: a learnings file cut a review to a fifth; hand-over at 250k, recycle by 300k.",
+          "kind": "figure"
+        },
+        {
+          "file": "tg-seat.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tg-seat.webp",
+          "caption": "The seat keeps its repository, role and key; sessions take turns and hand over in files.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "team-topologies-for-agents",
+        "teaser": "Team Topologies' four team types and three interaction modes, mapped onto our agents, cells and accounts, with tokens as cognitive load.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy",
+          "vaults-and-method"
+        ],
+        "core_idea": "Team Topologies frames teams by type and by how they interact; our conductors' teams and Agile Cells are stream-aligned, central specialists and licence reviewers enabling, vaults, keys, lanes and the Factory the platform, with a coordination layer the book lacks; cognitive load becomes tokens, and the gaps, unstable teams and isolated accounts, show where our own design lives.",
+        "nodes": [
+          {
+            "id": "model",
+            "label": "Four types, three modes",
+            "kind": "concept",
+            "summary": "Stream-aligned, enabling, complicated subsystem, platform."
+          },
+          {
+            "id": "map",
+            "label": "Our teams mapped",
+            "kind": "claim",
+            "summary": "Conductors and cells, specialists, vaults and keys."
+          },
+          {
+            "id": "coordination",
+            "label": "A coordination layer",
+            "kind": "claim",
+            "summary": "A maestro and a router per account."
+          },
+          {
+            "id": "load",
+            "label": "Cognitive load in tokens",
+            "kind": "method",
+            "summary": "75,000 to 15,000 with a learnings file."
+          },
+          {
+            "id": "api",
+            "label": "Team API in files",
+            "kind": "artefact",
+            "summary": "role.md, now.md, board.json, setup.json, a key."
+          },
+          {
+            "id": "gaps",
+            "label": "Where it does not fit",
+            "kind": "question",
+            "summary": "Unstable teams, isolated accounts, one person steering many."
+          }
+        ],
+        "edges": [
+          {
+            "from": "map",
+            "to": "model",
+            "rel": "example-of"
+          },
+          {
+            "from": "coordination",
+            "to": "model",
+            "rel": "extends"
+          },
+          {
+            "from": "load",
+            "to": "model",
+            "rel": "depends-on"
+          },
+          {
+            "from": "api",
+            "to": "map",
+            "rel": "produces"
+          },
+          {
+            "from": "gaps",
+            "to": "model",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "agents-pop-in-and-out",
+            "specialist-agents-for-every-team",
+            "one-person-many-accounts",
+            "types-seats-and-sessions",
+            "more-roles-not-fewer",
+            "the-cell-is-the-unit",
+            "the-conductors-are-conducting",
+            "the-board-without-a-server"
+          ],
+          "pages": [],
+          "sites": [
+            "https://teamtopologies.com/key-concepts"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Trust in teams and AI is founded on bounded agency that provides clarity.",
+            "why": "From the authors' keynote on AI."
+          },
+          {
+            "text": "Just as overloaded CPUs slow down computers, overloaded teams make poor decisions and move slowly.",
+            "why": "The book's case for cognitive load."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sealed-on-send",
+      "title": "Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value",
+      "date": "2026-12-06",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sealed-on-send.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sealed-on-send.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sealed-on-send.webp",
+      "teaser": "Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.",
+      "topics": [
+        "vaults-and-method",
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "pki",
+        "secrets",
+        "send-sgit-ai",
+        "qr-codes",
+        "web-crypto",
+        "static-sites",
+        "no-backend",
+        "billing",
+        "pay-per-use",
+        "agents",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "a-directory-of-people-and-keys",
+        "a-key-for-every-person",
+        "an-inbox-only-your-agents-can-write-to",
+        "a-secret-is-a-qr-code",
+        "the-human-is-the-network",
+        "the-user-keeps-the-meter",
+        "handing-secrets-to-agents",
+        "paying-after-the-value",
+        "secrets-on-public-keys",
+        "keys-after-payment",
+        "team-topologies-for-agents",
+        "what-sealed-opens-up"
+      ],
+      "links_in": [
+        "what-sealed-opens-up"
+      ],
+      "figures": [
+        {
+          "file": "sl-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sl-hero.webp",
+          "caption": "A public key one way, a sealed secret the other, on any channel, and no server.",
+          "kind": "figure"
+        },
+        {
+          "file": "sl-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sl-flow.webp",
+          "caption": "Two browsers, one key pair each, a QR code each way, and the meter records one use.",
+          "kind": "figure"
+        },
+        {
+          "file": "sl-size.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sl-size.webp",
+          "caption": "Today's envelope makes a 16-byte password 1,196 characters; a compact one would be about 200 to 240.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "sealed-on-send",
+        "teaser": "Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.",
+        "topics": [
+          "vaults-and-method",
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "With browser key pairs, published public keys and QR codes, two people or agents can share secrets with no server at all; Sealed on send.sgit.ai puts that in one static page, adds signed controls, uses a compact envelope so codes stay scannable, and bills per sealed secret after the value, as this newsroom's meter does.",
+        "nodes": [
+          {
+            "id": "problem",
+            "label": "Secrets in chat",
+            "kind": "claim",
+            "summary": "28% of incidents started outside code."
+          },
+          {
+            "id": "staticpki",
+            "label": "Static PKI",
+            "kind": "concept",
+            "summary": "Static files plus public keys, and nothing else."
+          },
+          {
+            "id": "flow",
+            "label": "Seal to a public key",
+            "kind": "method",
+            "summary": "A QR code each way; any channel carries it."
+          },
+          {
+            "id": "controls",
+            "label": "Signed controls",
+            "kind": "method",
+            "summary": "Sender, recipient, time limit, timestamp, receipt."
+          },
+          {
+            "id": "size",
+            "label": "A compact envelope",
+            "kind": "artefact",
+            "summary": "1,196 characters today, about 240 compact."
+          },
+          {
+            "id": "billing",
+            "label": "Pay after the value",
+            "kind": "method",
+            "summary": "Each seal uses a little credit; nothing blocked."
+          },
+          {
+            "id": "once",
+            "label": "Reading only once",
+            "kind": "question",
+            "summary": "Needs a server; an option, not the default."
+          }
+        ],
+        "edges": [
+          {
+            "from": "staticpki",
+            "to": "problem",
+            "rel": "answers"
+          },
+          {
+            "from": "flow",
+            "to": "staticpki",
+            "rel": "example-of"
+          },
+          {
+            "from": "controls",
+            "to": "flow",
+            "rel": "extends"
+          },
+          {
+            "from": "size",
+            "to": "flow",
+            "rel": "depends-on"
+          },
+          {
+            "from": "billing",
+            "to": "flow",
+            "rel": "depends-on"
+          },
+          {
+            "from": "once",
+            "to": "controls",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-secret-is-a-qr-code",
+            "the-human-is-the-network",
+            "handing-secrets-to-agents",
+            "secrets-on-public-keys",
+            "a-directory-of-people-and-keys",
+            "a-key-for-every-person",
+            "an-inbox-only-your-agents-can-write-to",
+            "keys-after-payment",
+            "paying-after-the-value",
+            "the-user-keeps-the-meter",
+            "team-topologies-for-agents"
+          ],
+          "pages": [],
+          "sites": [
+            "https://pki.sgit.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "I do not want to send secrets and passwords over email, and I do not want anyone sending them to me that way.",
+            "why": "Why Sealed."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-board-without-a-server",
       "title": "The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions",
       "date": "2026-12-06",
@@ -91,6 +612,7 @@
         "repos-built-to-be-used"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "repos-built-to-be-used",
         "agents-pop-in-and-out",
         "multica-debriefed"
@@ -271,6 +793,7 @@
         "where-journalists-start"
       ],
       "links_in": [
+        "what-sealed-opens-up",
         "the-board-without-a-server",
         "multica-debriefed",
         "four-principles-in-one-file"
@@ -457,7 +980,9 @@
         "two-software-factories",
         "the-board-without-a-server"
       ],
-      "links_in": [],
+      "links_in": [
+        "team-topologies-for-agents"
+      ],
       "figures": [
         {
           "file": "po-hero.webp",
@@ -1042,6 +1567,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "agents-pop-in-and-out",
         "multica-debriefed",
         "four-principles-in-one-file",
@@ -1740,6 +2266,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "agents-pop-in-and-out",
         "types-seats-and-sessions",
         "redberry-debriefed"
@@ -5999,6 +6526,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "the-board-without-a-server",
         "agents-pop-in-and-out",
         "multica-debriefed",
@@ -7610,6 +8138,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "types-seats-and-sessions",
         "sane-small-and-controlled",
         "aws-from-a-browser",
@@ -22040,6 +22569,8 @@
         "patient-vaults-answered"
       ],
       "links_in": [
+        "what-sealed-opens-up",
+        "sealed-on-send",
         "the-website-cell"
       ],
       "figures": [
@@ -24838,6 +25369,7 @@
         "synthetic-users-for-your-website"
       ],
       "links_in": [
+        "what-sealed-opens-up",
         "repos-built-to-be-used",
         "show-me-the-evidence"
       ],
@@ -25000,6 +25532,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "agents-pop-in-and-out",
         "multica-debriefed",
         "types-seats-and-sessions",
@@ -25693,6 +26226,7 @@
         "selling-mini-agentic-teams"
       ],
       "links_in": [
+        "team-topologies-for-agents",
         "two-software-factories",
         "regulation-is-europes-superpower",
         "the-cell-is-the-unit",
@@ -33988,6 +34522,8 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "what-sealed-opens-up",
+        "sealed-on-send",
         "assume-they-get-in",
         "the-part-we-use",
         "an-anonymous-profile-vouched-for",
@@ -34574,6 +35110,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "sealed-on-send",
         "an-anonymous-profile-vouched-for",
         "the-first-round-trip",
         "your-website-from-a-vault",
@@ -60363,6 +60900,7 @@
         "handing-secrets-to-agents"
       ],
       "links_in": [
+        "sealed-on-send",
         "stop-copying-and-pasting-between-your-agents",
         "a-secret-is-a-qr-code"
       ],
@@ -60563,6 +61101,8 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "what-sealed-opens-up",
+        "sealed-on-send",
         "the-primitives-of-trust",
         "a-web-of-trust-for-careers",
         "every-tool-its-own-website",
@@ -62981,6 +63521,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "sealed-on-send",
         "our-work-and-ycs-requests",
         "versioned-api-sites",
         "villager-services-for-explorer-coders",
@@ -70226,6 +70767,8 @@
         "the-man-behind-the-curtain"
       ],
       "links_in": [
+        "what-sealed-opens-up",
+        "sealed-on-send",
         "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "person-graph",
@@ -83747,6 +84290,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "sealed-on-send",
         "assume-they-get-in",
         "the-push-is-the-authorisation",
         "the-human-is-the-network",
@@ -83964,6 +84508,7 @@
         "the-tokens-hook"
       ],
       "links_in": [
+        "sealed-on-send",
         "assume-they-get-in",
         "always-on-agents-at-team-scale",
         "no-tech-stack-to-maintain",
@@ -85617,6 +86162,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "sealed-on-send",
         "would-you-pay-to-plug-this-newsroom-in",
         "sellable-units",
         "agentic-readers",

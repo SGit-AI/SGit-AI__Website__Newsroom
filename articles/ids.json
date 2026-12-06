@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 585,
- "next": 588,
+ "count": 588,
+ "next": 591,
  "personas": [
   {
    "id": "founder",
@@ -8234,6 +8234,51 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/agents-pop-in-and-out.html"
+  },
+  {
+   "n": 588,
+   "slug": "sealed-on-send",
+   "title": "Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value",
+   "date": "2026-12-06",
+   "minutes": 16,
+   "teaser": "Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.",
+   "topics": [
+    "vaults-and-method",
+    "startups-and-strategy",
+    "site-and-engineering"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/sealed-on-send.html"
+  },
+  {
+   "n": 589,
+   "slug": "team-topologies-for-agents",
+   "title": "Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it",
+   "date": "2026-12-06",
+   "minutes": 13,
+   "teaser": "Team Topologies' four team types and three interaction modes, mapped onto our agents, cells and accounts, with tokens as cognitive load.",
+   "topics": [
+    "agents-and-policy",
+    "startups-and-strategy",
+    "vaults-and-method"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/team-topologies-for-agents.html"
+  },
+  {
+   "n": 590,
+   "slug": "what-sealed-opens-up",
+   "title": "What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host",
+   "date": "2026-12-06",
+   "minutes": 10,
+   "teaser": "Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.",
+   "topics": [
+    "vaults-and-method",
+    "startups-and-strategy",
+    "news-and-evidence"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/what-sealed-opens-up.html"
   }
  ]
 }

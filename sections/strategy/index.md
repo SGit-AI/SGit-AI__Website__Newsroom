@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-201 articles, newest first.
+204 articles, newest first.
 
 ## December 2026
 
+- [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](../../articles/what-sealed-opens-up.md), 2026-12-06, 8 min.
+- [Team Topologies for a team of agents: a debrief of Matthew Skelton and Manuel Pais's model of four team types and three ways of working together, and a map of our agents, cells and accounts onto it](../../articles/team-topologies-for-agents.md), 2026-12-06, 11 min.
+- [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](../../articles/sealed-on-send.md), 2026-12-06, 14 min.
 - [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](../../articles/the-board-without-a-server.md), 2026-12-06, 7 min.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](../../articles/repos-built-to-be-used.md), 2026-12-06, 7 min.
 - [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](../../articles/agents-pop-in-and-out.md), 2026-12-06, 9 min.

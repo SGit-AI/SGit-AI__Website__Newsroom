@@ -1,0 +1,116 @@
+{
+  "slug": "what-sealed-opens-up",
+  "teaser": "Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.",
+  "topics": [
+    "vaults-and-method",
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Turned around, Sealed lets anyone seal a secret or message to a company's published key from a static page and send it over ordinary email; that meets growing legal needs for secure reporting channels, where keys on contact pages failed for usability, and leads to six services, from a send-us-a-secret page to white label and a clonable repository carrying the SGIT brand.",
+  "nodes": [
+    {
+      "id": "company",
+      "label": "Send a secret to a company",
+      "kind": "concept",
+      "summary": "A published key; sealed output over ordinary email."
+    },
+    {
+      "id": "law",
+      "label": "The law asks for a way in",
+      "kind": "claim",
+      "summary": "CRA, whistleblowing directive, security.txt rules."
+    },
+    {
+      "id": "old",
+      "label": "Why keys on contact pages failed",
+      "kind": "claim",
+      "summary": "4 of 12 managed PGP in 90 minutes in 1999."
+    },
+    {
+      "id": "services",
+      "label": "Six services",
+      "kind": "method",
+      "summary": "People, companies, reports, channels, brand, clone."
+    },
+    {
+      "id": "repo",
+      "label": "A repository to clone",
+      "kind": "artefact",
+      "summary": "Static files, a key in five minutes, the SGIT name."
+    },
+    {
+      "id": "anon",
+      "label": "Sealed is not anonymous",
+      "kind": "question",
+      "summary": "Content is hidden; who sent it is not."
+    }
+  ],
+  "edges": [
+    {
+      "from": "company",
+      "to": "law",
+      "rel": "answers"
+    },
+    {
+      "from": "company",
+      "to": "old",
+      "rel": "contrasts"
+    },
+    {
+      "from": "services",
+      "to": "company",
+      "rel": "extends"
+    },
+    {
+      "from": "repo",
+      "to": "services",
+      "rel": "example-of"
+    },
+    {
+      "from": "anon",
+      "to": "services",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "sealed-on-send",
+      "repos-built-to-be-used",
+      "a-secret-is-a-qr-code",
+      "a-directory-of-people-and-keys",
+      "an-inbox-only-your-agents-can-write-to",
+      "keys-after-payment",
+      "fork-it"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.rfc-editor.org/rfc/rfc9116.html"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "the company does not need a new system to receive secure messages",
+      "why": "Why a company page matters."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wo-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wo-hero.webp",
+      "caption": "Sealed to anyone with a public key: a person, a company, a security team, a public body or an agent.",
+      "kind": "figure"
+    },
+    {
+      "file": "wo-deadlines.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wo-deadlines.webp",
+      "caption": "Deadlines that ask organisations for a secure way in, from the EU, the US and the Netherlands.",
+      "kind": "figure"
+    },
+    {
+      "file": "wo-services.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wo-services.webp",
+      "caption": "One page, five steps: for people, for companies, for vulnerability reports, on your brand, and clone it.",
+      "kind": "figure"
+    }
+  ]
+}
