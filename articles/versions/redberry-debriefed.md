@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 3,853 | first published | this release | [current](../redberry-debriefed.md) |
+| **v1.0.0** | 2026-12-05 | published | 3,853 | first published | [`9e194021b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9e194021ba115fe7da54421b5aa0fb82491ba6f1) | [current](../redberry-debriefed.md) |
 
 [← Back to the article](../redberry-debriefed.md) · [All articles](../index.md)
 

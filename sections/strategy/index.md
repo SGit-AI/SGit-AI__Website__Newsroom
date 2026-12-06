@@ -6,7 +6,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 
 ## December 2026
 
-- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](../../articles/types-seats-and-sessions.md), 2026-12-05, 10 min.
+- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](../../articles/types-seats-and-sessions.md), 2026-12-05, 12 min.
 - [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](../../articles/redberry-debriefed.md), 2026-12-05, 16 min.
 - [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](../../articles/route-the-reads.md), 2026-12-05, 10 min.
 - [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](../../articles/more-roles-not-fewer.md), 2026-12-05, 9 min.

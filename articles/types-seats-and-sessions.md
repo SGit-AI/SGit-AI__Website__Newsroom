@@ -10,7 +10,7 @@
 
 # Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.0.0](versions/types-seats-and-sessions.md) · [newsroom v0.14.256](https://newsroom.sgit.ai/admin/versions.html) · agentsrolesagile-cellsorg-chartsub-agentssession-refreshsovereign-websitemaestrocrmawscorrectionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.1.0, 2 versions](versions/types-seats-and-sessions.md) · [newsroom v0.14.256](https://newsroom.sgit.ai/admin/versions.html) · agentsrolesagile-cellsorg-chartsub-agentssession-refreshsovereign-websitemaestrocrmawscorrectionarticle
 
 ***Abstract:** In "More roles, not fewer" I said that PrompTugal.news's policy file grew from 19 agent roles to 77 in two weeks. That mixed two things. Of the 77 entries, 23 are one place agent, split by town and region because each place now has its own repository; counted once each, the file holds 49 kinds of agent, up from 19. The growth is real, but the richer picture is elsewhere, in the SovereignWebsite organisation on GitHub, where every agent has a repository and a published key. So I had an agent read all of it. Across 124 public repositories it found 798 agent entries, about 390 distinct seats once account letters and session numbers are stripped, and about 250 role types; 14 sub-agents started by other agents for one job each; 58 cells, 36 of them with their own repository; and 17 agents that sit in more than one cell. To count agents honestly you have to count three things separately: the type of role, the seat that holds it, and the session that fills the seat today, because we now recycle sessions before they reach 300,000 tokens, and one seat on our core account is on its eleventh session. Here is the org chart, a word map of every role type, the CRM and AWS teams with more than 20 specialities each, the cells that assemble a team for a film or a brief and end when it lands, and why an agent that serves several cells does better work without losing its focus. It holds because the repositories are at the centre: the role, the policy, the hand-over and the key all live in git, so a fresh session, or a different account, can pick up the seat.*
 
@@ -24,6 +24,9 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.0.0
 - **Agile cells.** "A small team of people and agents, formed for a piece of work and ended after it." Our finished film cells lasted one or two days.
 - **Agents in several cells.** The studio's productions lead sits in eight cells, and so does one maestro. They carry context between cells and keep their own focus.
 - **Why it holds.** Sessions are recycled before 300,000 tokens, and everything a seat needs lives in its repository, so a new session, or another account, can take the seat over.
+The estate in numbers: eight counts from the public SovereignWebsite repositories, 5 December 2026.
+
+*Added on 6 December 2026: twelve more charts and diagrams, from the same census and two more public files.*
 
 ## A correction
 
@@ -37,6 +40,8 @@ PrompTugal.news: entries count every copy, types count each kind of agent once; 
 
 The mistake points at something useful. When you run agents the way we now do, there are three different things to count, and each answers a different question:
 
+One role type, keeper, held in three seats on three accounts; the seat on cl-8 is on its fourth session.
+
 | What you count | Example | What it answers |
 |---|---|---|
 | A role type | keeper, designer, conductor | What kinds of work do we have agents for? |
@@ -49,13 +54,23 @@ Our names carry all three. The naming model in Maestro's repository spells it ou
 
 PrompTugal shows one newsroom. The SovereignWebsite organisation on GitHub shows the whole estate, because every agent there has its own repository, a site and a published key, and the directory at [agents.sovereignweb.site](https://agents.sovereignweb.site/) points to them. So I asked an agent to read every public repository it could reach and count, citing a file for every number.
 
-- **Repositories read: 124.** That includes 36 agile cell repositories (`AgileCell__*`) and 20 agent home repositories, one per account and role, such as `Site__Agent__Maestro__Claude__8`. Another 51 names returned nothing to an anonymous reader and are not counted.
-- **Agent entries: 798.** They come from `agents.json` files, published keys (251 agents are known only from their key file), session lists, cells and team files.
-- **Seats: about 390.** That is what is left after account letters, old and new names for the same agent, and session numbers are stripped. It is an estimate: an agent that changed its name twice may still count twice.
-- **Role types: about 250.** These come from the role part of each name, so they are rough too: a word like `padel` or `place` reads as a role.
-- **Sub-agents: 14.** These are agents that another agent starts for one job, inside its own session.
-- **Cells: 58.** 36 have their own repository. The rest are studio plans, four work cells, and teams such as the audio cell and the decisions panel.
-- **Agents in more than one cell: 17.**
+- **Repositories: 124** read, including 36 agile cell repositories and 20 agent homes such as `Site__Agent__Maestro__Claude__8`; 51 more could not be read anonymously.
+- **Entries: 798**, from `agents.json` files, published keys (251 agents are known only from their key), session lists, cells and team files.
+- **Seats: about 390**, once account letters, old names and session numbers are stripped. An estimate: a renamed agent may count twice.
+- **Role types: about 250**, from the role part of each name, so rough too: `padel` or `place` reads as a role.
+- **Sub-agents: 14; cells: 58; agents in more than one cell: 17.**
+
+Every name, one square each:
+
+819 names: 690 agents, 83 conductors, 20 maestros, 5 panel members, 14 sub-agents and 7 outside models.
+
+The shape of the role types is a long tail. A few roles repeat in every team, and most are held by one agent:
+
+252 role types: the top 10 hold 32% of agents, and 155 role types (62%) are held by exactly one agent.
+
+That tail is the point of the correction. Counting entries rewards copies of the same agent; counting role types shows specialisation, and 155 of our role types exist exactly once. Grouped by family, content and studio work has 90 kinds of agent, more than any other family, while orchestration has 134 agents in only 33 kinds:
+
+Role types by family: content and studio has 90 kinds of agent; orchestration has 134 agents in 33 kinds.
 
 Each word in the map below is a role type, sized by how many named agents hold it:
 
@@ -86,12 +101,22 @@ Work also moves between accounts: the accounts file notes the "padel cell moved 
 
 This is the part I left out of the first article, and it is the one I find the richest. In their own words, from the storyboard of the film about them: "An agile cell is a small team of people and agents, formed for a piece of work and ended after it. Its roles, its rules and its work are written down as files anyone can read."
 
+An agile cell is formed, works, delivers and ends; its agents go back to their own seats.
+
 Cells come in several sizes:
 
 - **Work cells.** "A work cell is a cell that exists for one brief and ends when its diff lands", in the words of the proposal that started them. Four were opened on 27 and 28 November, for a briefing page, poet research, a PrompTugal status page and data source pages.
 - **Film cells.** "One person, one lead agent, and a small cell of sub-agents and outside models set up for this one film and taken down when it is done." Four finished film cells, Agile history, Build not run, Agile Cells and How we refresh a session, lasted one or two days each by the dates in their own files.
 - **Standing cells.** Not every cell is short. The audio cell is marked "long-lived", and in the Production Office "Each seat has its own repository, so it survives any one session or account."
-- **Cells still forming.** 15 cells have a repository and no start date yet: SGit on iOS, a design agencies CRM cell, Black Hat Europe 2026, four Lambda cells and more.
+- **Cells still forming.** 14 cells have a repository and no start date yet: SGit on iOS, a design agencies CRM cell, Black Hat Europe 2026, three Lambda cells and more.
+
+Every cell with a start date in its own file, on one timeline:
+
+22 cells with a start date: five have an end date too, and four film cells finished in one or two days.
+
+And they are small. Leaving out the 15 cells that name one member, 13 of them still forming, the median cell has 7 members, and two have 13:
+
+Members named in each cell file: 15 cells name one member; 34 of the other 39 hold 3 to 9 people and agents.
 
 Each cell has a template, with a lead, members, a status, a start and an end, and "Each cell is one repository, one website and one team." That is how a team can be assembled for a day, a week or a month, with the skills the job needs and no more.
 
@@ -99,7 +124,7 @@ Each cell has a template, with a lead, members, a status, a start and an end, an
 
 Seventeen agents sit in more than one cell. The studio's productions lead is in eight, and so is one maestro; a conductor is in six, a designer in five, and an Instagram agent and the AWS Lambda agent in four each.
 
-Seventeen agents sit in more than one cell; the productions lead and one maestro are in eight each.
+Seventeen agents and the 22 cells they share: the productions lead and one maestro sit in eight each.
 
 This is what I see working: an agent that serves several cells does better work, because it carries what it learned in one cell into the next. A designer who worked on the Agile Cells film already knows the house style when the ABP film starts. The risk is that it loses its own identity, its focus, as questions arrive from every cell. What keeps it focused is that the agent's role, its behaviour policy and its hand-over live in its own repository. The cell asks; the agent answers from its own seat.
 
@@ -107,7 +132,17 @@ This is what I see working: an agent that serves several cells does better work,
 
 Two things make this scale.
 
-**We recycle sessions aggressively.** The rule recorded on our core account: "At 250k used tokens: the title gets ♻️ and the agent writes its handover (restart.md, now.md) and tells cl-8.maestro. 3. By 300k: the agent is recycled (successor session started from restart.md, key swap committed". The reason is cost as much as quality: the accountant's hand-over notes "about 19 USD an hour at 726k context; about 1.41 USD a short round in a fresh session at 240k to 290k. Hand over before 300k." Who starts each replacement is written down too: the core account's maestro starts conductors, the account conductor starts account-wide agents, and "a cell conductor starts its own cell's agents". I wrote about the cost side in [compaction we control](compaction-we-control.md).
+**We recycle sessions aggressively.** Four days before the rule, one account took a census of its own sessions. Of 193, 116 were past 300,000 tokens of context, and 39 were past 600,000:
+
+193 sessions on one account, 30 November: 116 were past 300k tokens of context and 39 past 600k.
+
+The rule recorded on our core account since then: "At 250k used tokens: the title gets ♻️ and the agent writes its handover (restart.md, now.md) and tells cl-8.maestro. 3. By 300k: the agent is recycled (successor session started from restart.md, key swap committed". The reason is cost as much as quality: the accountant's hand-over notes "about 19 USD an hour at 726k context; about 1.41 USD a short round in a fresh session at 240k to 290k. Hand over before 300k." Who starts each replacement is written down too: the core account's maestro starts conductors, the account conductor starts account-wide agents, and "a cell conductor starts its own cell's agents". I wrote about the cost side in [compaction we control](compaction-we-control.md).
+
+The loop: hand over at 250k, recycle by 300k, start from restart.md, swap the key and keep the old one.
+
+On the core account the sessions file shows what that does to a seat. The decisions seat is on its eleventh session and the maestro on its tenth, in 41 seats and 93 sessions:
+
+Sessions per seat on the core account: decisions has had 11 and the maestro 10; grey retired, orange live.
 
 **The repositories are at the centre.** Because the role, the policy, the hand-over and the key all live in git, recycling loses very little. A new session starts from `restart.md`, takes a new key, and the old key is kept, "status retired, never deleted". The same is true across accounts: when one account hits its weekly limit, as one did on 5 December ("only the maestro works until the reset"), its work can move to another, because the seat is a repository and not a conversation.
 
@@ -118,7 +153,10 @@ That is the evolution I wanted to show in the first article. It is not only that
 - The census reads public repositories only: 124 of them. 51 names could not be read anonymously, so the real numbers are higher.
 - The seat count (about 390) and the role type count (about 250) are estimates from agent names. One agent under two names counts twice, and an area word can read as a role.
 - Sub-agents are counted only where a file names them. Agents that start helpers without writing them down are not counted.
-- Cell lifetimes come from the start and end dates in each cell's own file. 15 cells have no start date yet.
+- Cell lifetimes come from the start and end dates in each cell's own file. 14 cells have no start date yet.
+- The role families are grouped by keyword from the role part of each name, so they are rough; 15 agents, mostly named seats, fit no family.
+- The 30 November session census is one account's snapshot, taken by its maestro from each session's own record; it shows context in use, not why each session ran long.
+- The four diagrams (the estate in numbers, one role and its seats, a cell's life, the recycle loop) were drawn by an image model from those facts and checked against them; the charts were drawn by code from the files.
 - The PrompTugal figures are from `board/abp/policies.json`, the last commit each day, from version 1.7.0 on 6 November to 1.20.0 on 23 November.
 
 ## Where this comes from
@@ -132,6 +170,7 @@ The census, made by an agent on 5 December 2026 from anonymous, read-only, shall
 - the records `2026-12-04__no-auto-compaction.json` and `2026-12-04__recycle-starters-final.json`, and `site/records/2026-11-24__panel-of-five.json`, in Site__Agent__Decisions
 - `decisions/2026-11-27-work-cells.md` in Site__Agent__Maestro__Claude__6
 - `board/accountant.b/handover-2026-11-24/START.md` in SovereignWebsite__IaC
+- the session census `site/factory/dinis-cruz/account-b/census/2026-11-30T0043Z.json` in Site__Agents__Maestro
 - the CRM teams in Site__Tool__CRM and Site__Agent__CRM, and the AWS teams in Site__Platform__AWS and Site__Agent__AWS
 
 PrompTugal: `board/abp/policies.json` in [PrompTugal__News__Website__WebSumit-Edition](https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition), versions 1.7.0 to 1.20.1.

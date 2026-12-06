@@ -4,11 +4,11 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.256 · 580 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 580 articles since 2026-08-17; the newest is 2026-12-05. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 2026-12-05, 10 min. PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.
+- [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 2026-12-05, 12 min. PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.
 
 ## Five more
 
@@ -22,7 +22,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ### Saturday 5 December 2026 (13 articles)
 
-- Startups & strategy: [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 10 min.
+- Startups & strategy: [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 12 min.
 - Startups & strategy: [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](articles/redberry-debriefed.md), 16 min.
 - Startups & strategy: [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](articles/route-the-reads.md), 10 min.
 - Startups & strategy: [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](articles/more-roles-not-fewer.md), 9 min.

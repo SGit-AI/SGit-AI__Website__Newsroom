@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-05 | minor | 2,355 | +182 / −24 words; 4 changed, 2 added, 1 removed paragraphs | this release | [what changed](more-roles-not-fewer/v1.1.0.md) · [current](../more-roles-not-fewer.md) |
+| **v1.1.0** | 2026-12-05 | minor | 2,355 | +182 / −24 words; 4 changed, 2 added, 1 removed paragraphs | [`9e194021b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9e194021ba115fe7da54421b5aa0fb82491ba6f1) | [what changed](more-roles-not-fewer/v1.1.0.md) · [current](../more-roles-not-fewer.md) |
 | **v1.0.0** | 2026-12-05 | published | 2,197 | first published | [`a3bc142a6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a3bc142a66444b0e4ea8441fd35be991f9751961) |  |
 
 [← Back to the article](../more-roles-not-fewer.md) · [All articles](../index.md)

@@ -10,13 +10,14 @@
 
 # Versions of: Types, seats and sessions
 
-1 published version of [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](../types-seats-and-sessions.md). The current one is **v1.0.0**.
+2 published versions of [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](../types-seats-and-sessions.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 2,544 | first published | this release | [current](../types-seats-and-sessions.md) |
+| **v1.1.0** | 2026-12-06 | minor | 3,062 | +877 / −359 words; 1 changed, 31 added, 10 removed paragraphs | this release | [what changed](types-seats-and-sessions/v1.1.0.md) · [current](../types-seats-and-sessions.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,544 | first published | [`9e194021b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9e194021ba115fe7da54421b5aa0fb82491ba6f1) |  |
 
 [← Back to the article](../types-seats-and-sessions.md) · [All articles](../index.md)
 
