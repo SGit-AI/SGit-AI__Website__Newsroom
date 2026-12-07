@@ -55,6 +55,158 @@
   ],
   "articles": [
     {
+      "slug": "five-questions-the-evening-before",
+      "title": "Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem",
+      "date": "2026-12-07",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/five-questions-the-evening-before.html",
+      "markdown": "https://newsroom.sgit.ai/articles/five-questions-the-evening-before.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/five-questions-the-evening-before.webp",
+      "teaser": "Cristian Tracci's five questions for our Black Hat session: delegation, OSCAL and OpenSCAP, policy, liability, the right problem.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "governance",
+        "compliance",
+        "oscal",
+        "openscap",
+        "abp",
+        "agents",
+        "regulation",
+        "liability",
+        "black-hat",
+        "ecso",
+        "article"
+      ],
+      "links_out": [
+        "regulation-is-europes-superpower",
+        "documented-or-working",
+        "the-conductors-are-conducting",
+        "assume-they-get-in",
+        "governs-enforces-attests",
+        "governing-autonomous-agents",
+        "a-talk-made-overnight",
+        "the-debt-has-come-due",
+        "classifying-our-own-control-incidents",
+        "the-delegation-record",
+        "lawyers-in-the-loop",
+        "accountable-all-the-way-up",
+        "underwriting-the-agent-economy-reviewed",
+        "the-next-generation-of-tools",
+        "ai-is-the-new-apt"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cq-spectrum.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cq-spectrum.webp",
+          "caption": "Delegation moves from a person approving everything to agents approving agents; the boundaries underneath must not move.",
+          "kind": "figure"
+        },
+        {
+          "file": "cq-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cq-layers.webp",
+          "caption": "Four layers of compliance as code: the rule, OSCAL, OpenSCAP, and what an agent was allowed to do.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "five-questions-the-evening-before",
+        "teaser": "Cristian Tracci's five questions for our Black Hat session: delegation, OSCAL and OpenSCAP, policy, liability, the right problem.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Governing AI and using AI for governance meet at the evidence: write an agent's mandate before it runs, hold the boundaries outside the model, and let the work produce signed evidence; OSCAL describes controls, OpenSCAP checks machines, and an Agent Behaviour Policy covers what an agent was allowed to do.",
+        "nodes": [
+          {
+            "id": "spectrum",
+            "label": "The delegation spectrum",
+            "kind": "concept",
+            "summary": "From a person approving every action to agents approving agents."
+          },
+          {
+            "id": "boundaries",
+            "label": "Boundaries outside the model",
+            "kind": "method",
+            "summary": "Credentials, write access, sending, money, deletion and the rules."
+          },
+          {
+            "id": "oscal",
+            "label": "OSCAL",
+            "kind": "artefact",
+            "summary": "Controls, implementation and assessment as data."
+          },
+          {
+            "id": "openscap",
+            "label": "OpenSCAP",
+            "kind": "artefact",
+            "summary": "Checks a machine against a profile."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "method",
+            "summary": "Mandate against reach, and what holds the gap."
+          },
+          {
+            "id": "grant",
+            "label": "The grant is the record",
+            "kind": "claim",
+            "summary": "Liability follows reach written down before the agent runs."
+          }
+        ],
+        "edges": [
+          {
+            "from": "boundaries",
+            "to": "spectrum",
+            "rel": "depends-on"
+          },
+          {
+            "from": "abp",
+            "to": "oscal",
+            "rel": "extends"
+          },
+          {
+            "from": "openscap",
+            "to": "oscal",
+            "rel": "extends"
+          },
+          {
+            "from": "grant",
+            "to": "abp",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "regulation-is-europes-superpower",
+            "documented-or-working",
+            "governing-autonomous-agents",
+            "classifying-our-own-control-incidents",
+            "the-conductors-are-conducting",
+            "a-talk-made-overnight",
+            "the-debt-has-come-due",
+            "assume-they-get-in"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "I should be approving less, right?",
+            "why": "Dinis Cruz, 24 November 2026, on delegating routine decisions."
+          },
+          {
+            "text": "processed 100+ Rev5 authorizations without a single submission that used OSCAL",
+            "why": "FedRAMP RFC-0024, on OSCAL adoption in 2025."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-talk-made-overnight",
       "title": "A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it",
       "date": "2026-12-07",
@@ -89,7 +241,9 @@
         "classifying-our-own-control-incidents",
         "ask-for-another-one"
       ],
-      "links_in": [],
+      "links_in": [
+        "five-questions-the-evening-before"
+      ],
       "figures": [
         {
           "file": "fq-hero.webp",
@@ -4804,6 +4958,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "four-principles-in-one-file",
         "two-software-factories"
       ],
@@ -4991,6 +5146,7 @@
         "approved-business-mandates"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "production-ai-experience",
         "documented-or-working"
       ],
@@ -5689,6 +5845,7 @@
         "classifying-our-own-control-incidents"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "a-talk-made-overnight",
         "documented-or-working",
         "a-belgium-of-new-emissions"
@@ -5886,6 +6043,7 @@
         "drift-is-the-mandate-moving"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "a-talk-made-overnight",
         "a-credit-score-for-agents",
         "accountable-all-the-way-up",
@@ -6113,6 +6271,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "a-talk-made-overnight",
         "regulation-is-europes-superpower",
         "classifying-our-own-control-incidents"
@@ -6492,6 +6651,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "redberry-debriefed",
         "see-the-storm-coming",
         "governing-autonomous-agents",
@@ -7028,6 +7188,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "team-topologies-for-agents",
         "the-board-without-a-server",
         "agents-pop-in-and-out",
@@ -7341,6 +7502,7 @@
         "the-false-positives-are-the-next-incident"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "governing-autonomous-agents"
       ],
       "figures": [
@@ -8073,6 +8235,7 @@
         "maintaining-the-core-platforms"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "assume-they-get-in",
         "humans-in-control-of-ai",
         "nobody-needs-to-break-the-maths"
@@ -8266,6 +8429,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "regulation-is-europes-superpower",
         "humans-in-control-of-ai",
         "the-next-generation-of-tools",
@@ -10735,6 +10899,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "the-conductors-are-conducting"
@@ -56549,6 +56714,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "five-questions-the-evening-before",
         "a-credit-score-for-agents",
         "riskmandate-and-lovable",
         "who-carries-the-risk",
@@ -59645,6 +59811,7 @@
         "our-first-customers"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "governing-autonomous-agents",
         "identity-for-agents-layer-by-layer",
         "the-sidecar-repository",
@@ -67794,6 +67961,7 @@
         "cedar-and-the-policy-vault"
       ],
       "links_in": [
+        "five-questions-the-evening-before",
         "documented-or-working",
         "governing-autonomous-agents",
         "coding-standards-are-behaviour-policies",

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-07 | minor | 2,484 | +34 / −6 words; 5 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-talk-made-overnight/v1.1.0.md) · [current](../a-talk-made-overnight.md) |
+| **v1.1.0** | 2026-12-07 | minor | 2,484 | +34 / −6 words; 5 changed, 0 added, 0 removed paragraphs | [`c3a798176`](https://github.com/SGit-AI/SGit-AI__Website/commit/c3a79817680fad3ac42abb11c6d0449866ace97b) | [what changed](a-talk-made-overnight/v1.1.0.md) · [current](../a-talk-made-overnight.md) |
 | **v1.0.0** | 2026-12-07 | published | 2,456 | first published | [`4d13cee16`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d13cee16b275c66297bfa140a11e1c313fdcf39) |  |
 
 [← Back to the article](../a-talk-made-overnight.md) · [All articles](../index.md)

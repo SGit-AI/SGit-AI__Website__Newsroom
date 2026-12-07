@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-207 articles, newest first.
+208 articles, newest first.
 
 ## December 2026
 
+- [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](../../articles/five-questions-the-evening-before.md), 2026-12-07, 14 min.
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](../../articles/a-talk-made-overnight.md), 2026-12-07, 10 min.
 - [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](../../articles/the-first-licences-to-operate.md), 2026-12-07, 8 min.
 - [Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it](../../articles/memory-that-knows-what-changed.md), 2026-12-06, 9 min.
