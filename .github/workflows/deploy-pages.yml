@@ -62,7 +62,17 @@ jobs:
   # (admin/build/test_*.mjs). Before this job existed the one workflow validated the site and never ran
   # them (newsroom-api/, finding R11). Playwright's Chromium is the only install; the tests skip, and
   # pass, without it, so the install is checked for too.
+  #
+  # Two runners side by side (December 2026): "parallel" runs every test but the two that measure timing, four at a
+  # time; "timing" runs those two, alone on a machine of their own, as they always have been. One runner did
+  # the parallel part (~95s) and then the timing part (~61s); side by side the gate waits for the longer only.
+  # A failure in one part does not cancel the other, so one run reports both. release and deploy need both.
   reader-tests:
+    name: reader-tests (${{ matrix.part }})
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [parallel, timing]
     runs-on: ubuntu-latest
     # 25, not 12 (v0.13.46): on 22 October the runners' apt mirror served the 26 MB of system packages
     # at about 43 kB/s, the install took 8 to 12 minutes, and the job hit its limit mid-test three times.
@@ -81,7 +91,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/apt-debs
-          key: apt-debs-playwright-1.56.1-${{ runner.os }}-${{ github.run_id }}
+          key: apt-debs-playwright-1.56.1-${{ runner.os }}-${{ github.run_id }}-${{ matrix.part }}
           restore-keys: apt-debs-playwright-1.56.1-${{ runner.os }}-
       - name: Hand the cached packages to apt, and keep what it downloads
         run: |
@@ -99,8 +109,10 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-1.56.1-chromium-${{ runner.os }}
       - name: Install Playwright's Chromium
+        timeout-minutes: 15
         run: |
-          npm install --no-save --no-audit --no-fund playwright@1.56.1 jsqr@1.4.0
+          # the registry is infrastructure, not the code under test: three tries, then fail
+          for i in 1 2 3; do npm install --no-save --no-audit --no-fund playwright@1.56.1 jsqr@1.4.0 && break; [ "$i" = 3 ] && exit 1; echo "npm install failed (try $i of 3); again in 15s"; sleep 15; done
           if [ "${{ steps.pw-cache.outputs.cache-hit }}" = "true" ]; then
             npx playwright install-deps chromium
           else
@@ -108,16 +120,30 @@ jobs:
           fi
           cp /var/cache/apt/archives/*.deb ~/apt-debs/ 2>/dev/null || true
       - name: Install sgit-ai 0.21.0, for the vault test's CLI round trip
-        run: python3 -m pip install --quiet 'sgit-ai==0.21.0' && sgit --version
+        if: matrix.part == 'parallel'
+        timeout-minutes: 5
+        run: python3 -m pip install --quiet --retries 5 --timeout 30 'sgit-ai==0.21.0' && sgit --version
       # Every admin/build/test_*.mjs, four at a time (v0.13.7; one at a time they took six minutes). Each test
       # serves on a port the system picks and drives its own browser. The two that measure timing run alone,
-      # after the rest; a test that prints SKIP fails the job. admin/build/run_tests.sh has the details.
+      # in the timing part; a test that prints SKIP fails the job. admin/build/run_tests.sh has the details.
       # test_wire reads the real vault server, so a bad minute there is not a bug here: it runs in wire-live
       # below, which reports and does not stop a release (v0.13.48). Everything else here must pass to deploy.
       - name: The meter, the reading lists, the review's findings, the passkey lab and the themes in Chromium, and the vault library in Node
         env:
           LEAVE_OUT: test_wire.mjs
+          PART: ${{ matrix.part }}
         run: bash admin/build/run_tests.sh 4 /tmp/test-logs
+      # Every test's full log, kept two weeks whatever the result: a green run's numbers are the baseline a red
+      # run is read against (v0.14.260: the pace check failed at 133 against 120, and the last green run's number
+      # could not be read, because only a failure's log reached the job's output).
+      - name: Keep the test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reader-test-logs-${{ matrix.part }}-attempt-${{ github.run_attempt }}
+          path: /tmp/test-logs
+          retention-days: 14
+          if-no-files-found: ignore
 
   # The wire pages in Chromium against their real vaults (admin/build/test_wire.mjs, whose brief says a test that
   # needs a vault uses a vault). It reports: a failure shows on the run, and does not stop the deploy (v0.13.48).
@@ -150,8 +176,10 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-1.56.1-chromium-${{ runner.os }}
       - name: Install Playwright's Chromium
+        timeout-minutes: 15
         run: |
-          npm install --no-save --no-audit --no-fund playwright@1.56.1
+          # the registry is infrastructure, not the code under test: three tries, then fail
+          for i in 1 2 3; do npm install --no-save --no-audit --no-fund playwright@1.56.1 && break; [ "$i" = 3 ] && exit 1; echo "npm install failed (try $i of 3); again in 15s"; sleep 15; done
           if [ "${{ steps.pw-cache.outputs.cache-hit }}" = "true" ]; then
             npx playwright install-deps chromium
           else
@@ -181,9 +209,13 @@ jobs:
       sha: ${{ steps.r.outputs.sha }}
       version: ${{ steps.r.outputs.version }}
     steps:
+      # Every commit and tree, and only the blobs the job reads (as the signatures job does): the full clone's
+      # checkout took 80 to 100 of this job's 120 seconds. git fetches a missing blob when one is read; the few
+      # this job reads (the register's history, version.txt in the guard) come in a few seconds.
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          filter: blob:none
           ref: ${{ github.ref_name }}
       - name: Guard, number, stamp, gate, commit, tag, push
         id: r
@@ -195,6 +227,9 @@ jobs:
           PENDING=v999.0.0
           git config user.name  'GitHub Actions'
           git config user.email 'actions@github.com'
+          # each blob fetched on demand lands as a pack of its own; no auto-gc repacking mid-release
+          git config gc.auto 0
+          git config maintenance.auto false
           git fetch -q --tags --force origin
 
           # The guard: version.txt is CI's. A commit by anyone else may set it only to the pending version. On dev,

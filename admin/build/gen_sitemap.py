@@ -19,7 +19,10 @@ HOST = (ROOT / "CNAME").read_text().strip()
 
 
 def last_dates():
-    out = subprocess.run(["git", "-C", str(ROOT), "log", "--format=>%cs", "--name-only"],
+    # --no-renames: a renamed page is listed under its new name either way, so the dates are the same (checked for
+    # every page, v0.14.260), and git does not read old file contents to pair renames: in CI's blobless clone
+    # that pairing fetched blobs one round trip at a time and took most of two minutes.
+    out = subprocess.run(["git", "-C", str(ROOT), "log", "--format=>%cs", "--name-only", "--no-renames"],
                          capture_output=True, text=True).stdout
     dates, current = {}, None
     for line in out.splitlines():

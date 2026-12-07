@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-06 | published | 2,274 | first published | this release | [current](../memory-that-knows-what-changed.md) |
+| **v1.0.0** | 2026-12-06 | published | 2,274 | first published | [`1e3414a36`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e3414a36c494e28fbf98526226ad943765ae2c0) | [current](../memory-that-knows-what-changed.md) |
 
 [← Back to the article](../memory-that-knows-what-changed.md) · [All articles](../index.md)
 

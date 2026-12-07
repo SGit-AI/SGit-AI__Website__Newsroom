@@ -38,9 +38,13 @@ let browser
 try { browser = await chromium.launch() } catch (e) { browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' }) }
 const errors = []
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } })
+// The page's clock starts at a fixed time and is paused: time in the page moves only by runFor, never by the wall
+// clock between two steps of a test, so a slow machine measures what a fast one does (an unpaused clock let the
+// seconds a runner spent between steps count as reading, and the pace checks passed or failed by the machine).
+const T0 = Date.parse('2026-12-01T12:00:00Z')
 const open = async (url = PATH) => {
   const pg = await ctx.newPage(); pg.on('pageerror', e => errors.push(e.message))
-  await pg.clock.install()
+  await pg.clock.install({ time: T0 }); await pg.clock.pauseAt(T0 + 1000)
   await pg.goto(B + url.replace(/^\//, ''), { waitUntil: 'networkidle' })
   await pg.clock.runFor(1500)
   return pg
@@ -251,14 +255,18 @@ let sec, needMs
   const [H, vh, words] = await pg.evaluate(() => [document.documentElement.scrollHeight, innerHeight, window.SgitReading.sections().reduce((a, s) => a + s.words, 0)])
   // a reader scrolls by words, not pixels: a little faster than the 300 words a minute the time asks for, slower
   // over dense text than past a figure; each second the page moves by the height of about 5.3 words at the line
-  const byWords = (wpm) => pg.evaluate(wpm => {
+  const byWords = (wpm) => Promise.race([new Promise((_, no) => setTimeout(() => no(new Error('no scroll event within 10s of a scroll')), 10000).unref()), pg.evaluate(wpm => {
     const vh = innerHeight, H = document.documentElement.scrollHeight, y = scrollY, at = y + vh * Math.min(1, y / Math.max(1, H - vh))
     const s = window.SgitReading.sections().find(s => { const a = s.nodes[0].getBoundingClientRect(), b = s.nodes[s.nodes.length - 1].getBoundingClientRect(); return a.top + y <= at && b.bottom + y >= at })
     let pxPerWord = 4
     if (s) { const a = s.nodes[0].getBoundingClientRect(), b = s.nodes[s.nodes.length - 1].getBoundingClientRect(); pxPerWord = (b.bottom - a.top) / s.words }
     window.scrollTo({ top: y + Math.max(2, pxPerWord * wpm / 60 / (1 + vh / Math.max(1, H - vh))), behavior: 'instant' })
-    return scrollY + vh >= H - 2
-  }, wpm)
+    // the browser sends the scroll event with its next frame, on the wall clock; wait for it, so the reader's handler
+    // runs in the runFor that follows (as in a real browser, within a frame of the scroll) and not, by a race with
+    // the frame, sometimes before the second's tick and sometimes after it
+    const end = scrollY + vh >= H - 2
+    return scrollY === y ? end : new Promise(res => addEventListener('scroll', () => res(end), { once: true }))
+  }, wpm)])
   let steps = 0
   while (!(await byWords(320)) && steps < 2000) { steps++; if (steps % 5 === 0) await pg.mouse.move(300 + steps % 40, 400); await pg.clock.runFor(1000) }
   await pg.clock.runFor(1500)
