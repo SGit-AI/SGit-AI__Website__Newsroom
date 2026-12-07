@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-07 | minor | 2,172 | +0 / −0 words; 4 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-first-licences-to-operate/v1.1.0.md) · [current](../the-first-licences-to-operate.md) |
+| **v1.1.0** | 2026-12-07 | minor | 2,172 | +0 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`9acbbe32d`](https://github.com/SGit-AI/SGit-AI__Website/commit/9acbbe32d8ba7f762a265c2cdbc28b0a3d9a9197) | [what changed](the-first-licences-to-operate/v1.1.0.md) · [current](../the-first-licences-to-operate.md) |
 | **v1.0.0** | 2026-12-07 | published | 2,172 | first published | [`99957fcc3`](https://github.com/SGit-AI/SGit-AI__Website/commit/99957fcc335b4e42e0c914baa493c4a822956481) |  |
 
 [← Back to the article](../the-first-licences-to-operate.md) · [All articles](../index.md)

@@ -84,7 +84,7 @@ The fear behind this question is that controls make agents useless. Our experien
 - **Tier by capability, not by agent.** The same agent can summarise and execute, so we tier each action by what it can reach and whether it can be undone: assist (read, logged); change its own work (signed, reviewable); change a system of record (plan, then apply, enforced above the agent); and irreversible actions to the world, such as sending, publishing under a name or paying, which are drafts for a person ([where assist becomes execute](/articles/where-assist-becomes-execute.html)).
 - **Deny by default.** Each agent's policy lists what it may do; anything not listed is refused.
 - **Boundaries above the agent.** Our agents do not hold their tokens: a proxy the session cannot read adds them on the way out, so an agent cannot leak what it never saw. Keys expire with the session; some tokens can only write; each account is a wall, with nothing shared between accounts ([assume they get in](/articles/assume-they-get-in.html)).
-- **One brake.** A single file, `HOLD.md`, stops every agent on every account at its next step. We tested it by stopping a hundred agents across six people's accounts ([stopping a hundred agents](/articles/stopping-a-hundred-agents.html), [who owns the stop button](/articles/who-owns-the-stop-button.html)).
+- **One brake.** A single file, `HOLD.md`, that every agent reads first and stops at. Our first stop, on 9 November, across six people's accounts, was a message, with a hundred sessions on my main account alone; the stops on 12 November were files, and the few agents that never read the hold kept going, which is why a stop has to be the first thing every wake reads ([stopping a hundred agents](/articles/stopping-a-hundred-agents.html), [who owns the stop button](/articles/who-owns-the-stop-button.html)).
 - **Delegate the routine, keep the one-way doors.** A panel of five agents decides routine asks, such as reading a named source, starting an agent in a role that exists, or narrowing access. New roles, trust in keys, cloud and GitHub privileges, money, legal commitments, deleting things and the rules themselves stay with a person. That keeps the humans in control, as the Prime Minister asked this week, without every decision waiting for one ([humans in control of AI](/articles/humans-in-control-of-ai.html)).
 
 ## What we have learned {#learned}
@@ -128,6 +128,7 @@ Cristian works where these questions meet European policy and markets, and I am 
 - **The decision panel is new.** Its delegation on account 6 was not yet in force on 2 December.
 - **Two illustrations were made with an AI image model,** from our code-drawn figures; every word in them was checked by hand.
 - **Insurability is our aim,** not a product that an insurer offers today.
+- **Corrected on 7 December 2026.** The first version said a single `HOLD.md` stops every agent on every account, tested by stopping a hundred agents across six people's accounts. Its own source says that 9 November stop was a message, and the hundred were sessions on one account; the file stops came on 12 November, and not every agent read them. The fact-check agent of the team making this talk's clips found it.
 
 ## Where this comes from {#sources}
 
