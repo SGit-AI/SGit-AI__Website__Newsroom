@@ -1,0 +1,137 @@
+{
+  "slug": "the-first-licences-to-operate",
+  "teaser": "Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method",
+    "news-and-evidence"
+  ],
+  "core_idea": "The first generation of Licences to Operate makes each new agent session pass a round of reviewing agents, JML, behaviour policies, security and budget, each a signed JSON record, before the maestro signs its licence; on account C it issued nine licences with conditions in twelve and a half hours, withheld one, caught real gaps, and separated an agent's grant from its mandate.",
+  "nodes": [
+    {
+      "id": "round",
+      "label": "A round of reviewing agents",
+      "kind": "method",
+      "summary": "JML, ABP, security and budget, each signed."
+    },
+    {
+      "id": "licence",
+      "label": "The licence, signed last",
+      "kind": "artefact",
+      "summary": "license.json by the maestro, valid for the session."
+    },
+    {
+      "id": "mandate",
+      "label": "Grant versus mandate",
+      "kind": "concept",
+      "summary": "What it can do, and what it is for."
+    },
+    {
+      "id": "numbers",
+      "label": "Nine licences in a night",
+      "kind": "claim",
+      "summary": "Six agents, all with conditions, one withheld."
+    },
+    {
+      "id": "caught",
+      "label": "What the round caught",
+      "kind": "example",
+      "summary": "Under-reported cost, recycle point, shared access."
+    },
+    {
+      "id": "next",
+      "label": "Revocation and a ledger",
+      "kind": "question",
+      "summary": "A licence agent of its own comes next."
+    }
+  ],
+  "edges": [
+    {
+      "from": "licence",
+      "to": "round",
+      "rel": "depends-on"
+    },
+    {
+      "from": "mandate",
+      "to": "licence",
+      "rel": "extends"
+    },
+    {
+      "from": "numbers",
+      "to": "round",
+      "rel": "produces"
+    },
+    {
+      "from": "caught",
+      "to": "round",
+      "rel": "produces"
+    },
+    {
+      "from": "next",
+      "to": "licence",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "agents-pop-in-and-out",
+      "application-behaviour-policies",
+      "compaction-we-control",
+      "one-person-many-accounts",
+      "team-topologies-for-agents",
+      "who-signs-for-this"
+    ],
+    "pages": [],
+    "sites": [
+      "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/licence/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "enforce standards, quality and control, since agents are not yet efficient and coordinated.",
+      "why": "Why the licence exists."
+    },
+    {
+      "text": "own lyrics only; no imitation of a real, named artist; no voice cloning without recorded consent",
+      "why": "The music agent's rights conditions."
+    }
+  ],
+  "figures": [
+    {
+      "file": "lq-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-hero.webp",
+      "caption": "Before an agent works, agents review it: four reviews, then the maestro signs the licence.",
+      "kind": "figure"
+    },
+    {
+      "file": "lq-rules.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-rules.webp",
+      "caption": "The six behaviour policies the social agent was checked against, from its own licence carousel.",
+      "kind": "figure"
+    },
+    {
+      "file": "lq-licence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-licence.webp",
+      "caption": "The social agent's licence, as issued: four reviews by commit, and four conditions. A copy of license.json.",
+      "kind": "figure"
+    },
+    {
+      "file": "lq-steps.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-steps.webp",
+      "caption": "From a new session to a licence in five minutes, as the social agent drew it in its carousel.",
+      "kind": "figure"
+    },
+    {
+      "file": "lq-mandate.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-mandate.webp",
+      "caption": "Grant, mandate and today: what the session can do, what it is for, and what it may do now.",
+      "kind": "figure"
+    },
+    {
+      "file": "lq-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-timeline.webp",
+      "caption": "Nine licences to six agents between 12:22 on 6 December and 00:39 on 7 December, and one withheld.",
+      "kind": "figure"
+    }
+  ]
+}
