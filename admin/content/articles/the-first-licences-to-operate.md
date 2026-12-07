@@ -41,7 +41,7 @@ On account C there were three reviewer agents: one for JML, one for behaviour po
 
 The social agent made its own carousel of its licence, seven pages under CC BY, and posted it on Instagram and LinkedIn once I said yes. Its page on the behaviour policies shows what that review checks, one rule at a time:
 
-!shot lq-rules.webp | images/ | The six behaviour policies the social agent was checked against, from its own licence carousel. | figure
+!shot lq-rules.webp | images/ | The six behaviour policies the social agent was checked against, from its own licence carousel. | narrow
 
 ## The record {#record}
 
@@ -52,11 +52,11 @@ Everything is a file, and every file is a signed commit:
 - **Shown in the open.** The agent posts one line in its chat, "Licence:" and a link to the file at its commit, and only then turns green.
 - **Pages, made from the JSON.** The JSON is the licence; the pages and the image below are copies of it.
 
-!shot lq-licence.webp | images/ | The social agent's licence, as issued: four reviews by commit, and four conditions. A copy of license.json. | figure
+!shot lq-licence.webp | images/ | The social agent's licence, as issued: four reviews by commit, and four conditions. A copy of license.json. | narrow
 
 The social agent's licence is a good example. Its session started at 18:34 UTC on 6 December; it published its key and its set-up; the behaviour policies review landed at 18:37:55, security and budget at 18:38:05, JML at 18:38:41; and the maestro issued the licence at 18:39:24, as commit 7160bdb. Five minutes from start to licence, and one more step after it: push access to its working repository, which JML had set as a condition.
 
-!shot lq-steps.webp | images/ | From a new session to a licence in five minutes, as the social agent drew it in its carousel. | figure
+!shot lq-steps.webp | images/ | From a new session to a licence in five minutes, as the social agent drew it in its carousel. | narrow
  Its result: "licensed with conditions: drafting and queueing only". Its first condition: "No post to Buffer or any channel until a Counsel review (privacy, consent, naming people) has joined its round and Dinis has said yes on the exact post."
 
 Anyone can check them. The carousel says how: run `git verify-commit 7160bdb` in the Maestro repository, against the keys it publishes. We checked the signatures. Every one of the twelve licence and review commits we looked at carries a valid SSH signature, and for the social agent's licence and its three review commits, each key matches the public key published under the signer's own name.
@@ -69,7 +69,7 @@ The social agent's certificate draws a line that I think will matter well beyond
 - **The mandate,** what it is for: post cards and Buffer drafts for Instagram, LinkedIn and two YouTube channels, read the stats, keep its ledger and pages.
 - **Today,** a narrower slice of the mandate: at issue, drafting and queueing only.
 
-!shot lq-mandate.webp | images/ | Grant, mandate and today: what the session can do, what it is for, and what it may do now. | figure
+!shot lq-mandate.webp | images/ | Grant, mandate and today: what the session can do, what it is for, and what it may do now. | medium
 
 The licence is the promise to stay inside the mandate, whatever the grant would allow. And the mandate moves, with a record. At 00:15 UTC on 7 December I said yes in the agent's session: "Okay, schedule all the ones in for the buffer ones with all the Instagram ones, the repost ones, and also do this one and publish this one as it is on Instagram and the PDF on LinkedIn." Its history file records the effect: the condition was "cleared for these posts", the licence carousel was published, and nine reposts were scheduled. The Counsel review has still not happened; it is listed as open.
 
