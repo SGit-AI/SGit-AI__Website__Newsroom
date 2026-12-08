@@ -30,7 +30,7 @@
   <script src="../assets/themes/themes.js"></script>
   <script src="../assets/reader/anim.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.270</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -163,11 +163,11 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.270</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key</p>
  <h1>Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-08 &middot; <a href="versions/nano-banana-3-in-the-factory.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.270</a> &middot; <span class="chip">factory</span><span class="chip">images</span><span class="chip">gemini</span><span class="chip">nano-banana</span><span class="chip">openrouter</span><span class="chip">own-key</span><span class="chip">oauth</span><span class="chip">brief</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-08 &middot; <a href="versions/nano-banana-3-in-the-factory.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.271</a> &middot; <span class="chip">factory</span><span class="chip">images</span><span class="chip">gemini</span><span class="chip">nano-banana</span><span class="chip">openrouter</span><span class="chip">own-key</span><span class="chip">oauth</span><span class="chip">brief</span><span class="chip">article</span></p>
  <p class="abstract"><em><b>Abstract:</b> Google released Nano Banana 3 today, 8 December 2026, as gemini-nano-banana-3 on the Gemini API's paid tier. It is an editing model as much as a generating one: it cuts out objects, splits a flat image into layers, makes transparent backgrounds, recolours by hex code, writes editable SVG and goes up to 8K. Our Factory makes images in almost every delivery, so I want it in use, measured and recorded. This is a debrief on what Google announced and what the documentation adds, a table of the routes we can use today (Google directly and OpenRouter, yes; Higgsfield and ElevenLabs, not yet listed), what a Google sign-in would really require, and a brief to the Factory cell: a first costed test in a delivery, then a try-it page where visitors bring their own key and nothing is stored on our side.</em></p>
 <figure class="shot" data-shot="nb-paths.webp" data-dir="images/" data-alt="Routes to Nano Banana 3 on 8 December: a key to Google, a key to OpenRouter, sign-in pending review." data-kind="figure"><figcaption>Routes to Nano Banana 3 on 8 December: a key to Google, a key to OpenRouter, sign-in pending review.</figcaption></figure>
 <h2 id="in-short">In short</h2>
@@ -181,7 +181,7 @@
 <h2 id="announced">What Google announced</h2>
 <p>Google's post, by Bea Alessio and Nicole Segaran of Google DeepMind, is dated 8 December 2026. Its framing is that generating should behave like editing: "Nano Banana 3 turns image generation into a true editing workflow."</p>
 <p>The post itself gives no model id or price. The Gemini API documentation does: the release notes for 8 December list <code>gemini-nano-banana-3</code> as generally available "on the paid tier (no Free tier)", for both <code>generateContent</code> and the Interactions API, and say the previous model, <code>gemini-nano-banana-2.1</code>, stays available with no announced shutdown date.</p>
-<p>The post lists it in the Gemini app, Google Search and Gemini Notebook for everyone; in Google Pics and inside Docs, Slides and Drive for Google AI Pro, Ultra and AI Pro for Education subscribers; in Google Flow; in Google Antigravity, the Gemini API paid tier and Google AI Studio for builders; and in Gemini for business, Workspace and Google Ads for enterprises. I did not find a Vertex AI model page for it today.</p>
+<p>The post lists it in the Gemini app, Google Search and Gemini Notebook for everyone; in Google Pics and inside Docs, Slides and Drive for Google AI Pro, Ultra and AI Pro for Education subscribers; in Google Flow; in Google Antigravity, the Gemini API paid tier and Google AI Studio for builders; and in Gemini for business, Workspace and Google Ads for enterprises. Google Cloud's own prompting guide, published the same evening, says it is "available in Gemini for business via the API", and links a Google Cloud documentation page for it; I did not find a Vertex AI model id.</p>
 <p>Every image it makes or edits "carries our imperceptible SynthID watermark and C2PA Content Credentials". Our deliveries record which model made each picture; now the pictures carry it too.</p>
 <h2 id="new">What is new, and why it matters for our Factory</h2>
 <p>The new capabilities, from the post and the model page on ai.google.dev:</p>
@@ -197,6 +197,20 @@
 </ul>
 <p>Almost every Factory delivery makes images: the infographics of F-0002, the pitch pack of F-0004, slide decks, reels and the sites themselves. Three of these features answer problems our agents have worked around by hand. Hex colours mean a delivery's palette can be stated, not hoped for. Editable SVG means a label can be corrected without a new paid run. Layers and transparent backgrounds mean a picture can become an asset in a site or a reel, not only a finished image.</p>
 <p>On cost, Google's pricing page lists output images at US$30 per million tokens, which it states as US$0.0336 for a 1K image, US$0.0504 for 2K, US$0.113 for 4K and US$0.3402 for 8K, with input at US$1.50 per million tokens and half these prices in batch mode. Those are Google's list prices; what a run actually costs is what the API reports, and that is what we record.</p>
+<h2 id="prompting">How to prompt it</h2>
+<p>Google Cloud published "The ultimate Nano Banana 3 prompting guide" the same evening. It is the page our agents need, because it turns each new feature into a formula. The points I want the Factory to adopt:</p>
+<ul>
+<li><b>Describe the scene, not keywords:</b> subject, action, location, composition and style, in sentences. Say what should appear; keep negatives for removals.</li>
+<li><b>End every edit with a keep clause.</b> In the guide's words: "End every edit with a keep clause", naming what must stay identical.</li>
+<li><b>One unambiguous target.</b> Point by position, by reference number ("image 2"), by a coloured mark, or with a mask.</li>
+<li><b>Use the right mode.</b> Switch on transparency, SVG or upscaling in the request, and say it in the prompt as well.</li>
+<li><b>Branch, then upscale.</b> Draft at 1K or 2K, branch from a sharp master, and upscale last; for mask edits, stay at 2K or under.</li>
+<li><b>A formula per feature.</b> An edit is change, target, material or colour, and a keep clause. A layered SVG is the format, each quoted text with its role, the font and hex colours, and clean imagery.</li>
+<li><b>Name every layer.</b> "Name every object or depth plane you want separated. Unnamed items stay baked into the background."</li>
+<li><b>Thinking levels:</b> minimal for drafts, medium by default, high for dense text, fine detail and aligned layers.</li>
+<li><b>Quote every word</b> that should appear, including translations, or the model may fill the space with its own copy.</li>
+</ul>
+<p>These are exactly the kind of rules our agents can keep in a file and apply every time, which is what makes them useful to a Factory rather than only to a person at a prompt box.</p>
 <h2 id="routes">How we can reach it today</h2>
 <p>Checked on 8 December 2026:</p>
 <div class="tablewrap"><table>
@@ -228,6 +242,7 @@
 <li><b>Quote first.</b> Ask the conductor with an expected cost from Google's list price, and wait for my yes, as the cell rule says.</li>
 <li><b>A first test, like F-0013's.</b> Re-run one F-0004 prompt with <code>google/gemini-nano-banana-3</code> through <code>ai-image.py</code>, beside the existing Nano Banana Pro images, and record the model id, prompt, parameters and the cost OpenRouter reports.</li>
 <li><b>Test the new features</b> that matter to deliveries: transparent background, hex colours, layers, editable SVG. Record which ones work through OpenRouter and which need Google's own API.</li>
+<li><b>Write the prompting guide into the cell's rules:</b> the keep clause, one target, a formula per feature, named layers, and the thinking level, so every agent prompts the same way. The try-it page offers the same formulas as templates.</li>
 <li><b>Use it in a live delivery</b> only once the test is recorded and the critic has checked it.</li>
 <li><b>Re-check Higgsfield and ElevenLabs</b> through their own model listings, dated; until then, record them as not available.</li>
 <li><b>Build the try-it page</b> in bring-your-own-key mode: Gemini API key and OpenRouter first, keys in memory only, no server, the seven functions above, marked beta, no domain until I choose one.</li>
@@ -245,6 +260,7 @@
 <li>My request to the newsroom, 8 December 2026.</li>
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google's post</a>, 8 December 2026.</li>
 <li>ai.google.dev: the <a href="https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3">model page</a>, <a href="https://ai.google.dev/gemini-api/docs/changelog">release notes</a>, <a href="https://ai.google.dev/gemini-api/docs/pricing">pricing</a>, <a href="https://ai.google.dev/gemini-api/docs/image-generation">image generation</a> and <a href="https://ai.google.dev/gemini-api/docs/oauth">OAuth</a> guides, read 8 December 2026.</li>
+<li>Google Cloud, <a href="https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana">The ultimate Nano Banana 3 prompting guide</a>, read 8 December 2026.</li>
 <li><a href="https://openrouter.ai/api/v1/models">OpenRouter's model API</a> and <a href="https://openrouter.ai/docs/guides/overview/auth/oauth">OAuth PKCE guide</a>, read 8 December 2026.</li>
 <li><a href="https://github.com/SovereignWeb-Site/Site__Factory">Site__Factory</a>: F-0002, F-0004, F-0013 and the infographic cell's rules.</li>
 <li><a href="https://github.com/SovereignWebsite/Site__Agent__GCP">Site__Agent__GCP</a> and <a href="https://github.com/SovereignWebsite/Site__Platform__Higgsfield">Site__Platform__Higgsfield</a>.</li>
@@ -287,7 +303,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.270</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="nano-banana-3-in-the-factory.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="nano-banana-3-in-the-factory.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

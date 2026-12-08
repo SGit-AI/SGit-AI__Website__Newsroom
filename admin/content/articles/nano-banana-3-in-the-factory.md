@@ -4,7 +4,7 @@ date: 2026-12-08
 author: Dinis Cruz
 author_url: about/index.html
 summary: Google released Nano Banana 3 today, 8 December 2026, as gemini-nano-banana-3 on the Gemini API's paid tier. It is an editing model as much as a generating one: it cuts out objects, splits a flat image into layers, makes transparent backgrounds, recolours by hex code, writes editable SVG and goes up to 8K. Our Factory makes images in almost every delivery, so I want it in use, measured and recorded. This is a debrief on what Google announced and what the documentation adds, a table of the routes we can use today (Google directly and OpenRouter, yes; Higgsfield and ElevenLabs, not yet listed), what a Google sign-in would really require, and a brief to the Factory cell: a first costed test in a delivery, then a try-it page where visitors bring their own key and nothing is stored on our side.
-version: v0.14.270
+version: v0.14.271
 license: https://creativecommons.org/licenses/by/4.0/
 tags: factory, images, gemini, nano-banana, openrouter, own-key, oauth, brief, article
 status: published
@@ -26,7 +26,7 @@ Google's post, by Bea Alessio and Nicole Segaran of Google DeepMind, is dated 8 
 
 The post itself gives no model id or price. The Gemini API documentation does: the release notes for 8 December list `gemini-nano-banana-3` as generally available "on the paid tier (no Free tier)", for both `generateContent` and the Interactions API, and say the previous model, `gemini-nano-banana-2.1`, stays available with no announced shutdown date.
 
-The post lists it in the Gemini app, Google Search and Gemini Notebook for everyone; in Google Pics and inside Docs, Slides and Drive for Google AI Pro, Ultra and AI Pro for Education subscribers; in Google Flow; in Google Antigravity, the Gemini API paid tier and Google AI Studio for builders; and in Gemini for business, Workspace and Google Ads for enterprises. I did not find a Vertex AI model page for it today.
+The post lists it in the Gemini app, Google Search and Gemini Notebook for everyone; in Google Pics and inside Docs, Slides and Drive for Google AI Pro, Ultra and AI Pro for Education subscribers; in Google Flow; in Google Antigravity, the Gemini API paid tier and Google AI Studio for builders; and in Gemini for business, Workspace and Google Ads for enterprises. Google Cloud's own prompting guide, published the same evening, says it is "available in Gemini for business via the API", and links a Google Cloud documentation page for it; I did not find a Vertex AI model id.
 
 Every image it makes or edits "carries our imperceptible SynthID watermark and C2PA Content Credentials". Our deliveries record which model made each picture; now the pictures carry it too.
 
@@ -46,6 +46,22 @@ The new capabilities, from the post and the model page on ai.google.dev:
 Almost every Factory delivery makes images: the infographics of F-0002, the pitch pack of F-0004, slide decks, reels and the sites themselves. Three of these features answer problems our agents have worked around by hand. Hex colours mean a delivery's palette can be stated, not hoped for. Editable SVG means a label can be corrected without a new paid run. Layers and transparent backgrounds mean a picture can become an asset in a site or a reel, not only a finished image.
 
 On cost, Google's pricing page lists output images at US$30 per million tokens, which it states as US$0.0336 for a 1K image, US$0.0504 for 2K, US$0.113 for 4K and US$0.3402 for 8K, with input at US$1.50 per million tokens and half these prices in batch mode. Those are Google's list prices; what a run actually costs is what the API reports, and that is what we record.
+
+## How to prompt it {#prompting}
+
+Google Cloud published "The ultimate Nano Banana 3 prompting guide" the same evening. It is the page our agents need, because it turns each new feature into a formula. The points I want the Factory to adopt:
+
+- **Describe the scene, not keywords:** subject, action, location, composition and style, in sentences. Say what should appear; keep negatives for removals.
+- **End every edit with a keep clause.** In the guide's words: "End every edit with a keep clause", naming what must stay identical.
+- **One unambiguous target.** Point by position, by reference number ("image 2"), by a coloured mark, or with a mask.
+- **Use the right mode.** Switch on transparency, SVG or upscaling in the request, and say it in the prompt as well.
+- **Branch, then upscale.** Draft at 1K or 2K, branch from a sharp master, and upscale last; for mask edits, stay at 2K or under.
+- **A formula per feature.** An edit is change, target, material or colour, and a keep clause. A layered SVG is the format, each quoted text with its role, the font and hex colours, and clean imagery.
+- **Name every layer.** "Name every object or depth plane you want separated. Unnamed items stay baked into the background."
+- **Thinking levels:** minimal for drafts, medium by default, high for dense text, fine detail and aligned layers.
+- **Quote every word** that should appear, including translations, or the model may fill the space with its own copy.
+
+These are exactly the kind of rules our agents can keep in a file and apply every time, which is what makes them useful to a Factory rather than only to a person at a prompt box.
 
 ## How we can reach it today {#routes}
 
@@ -87,10 +103,11 @@ For the Factory cell:
 1. **Quote first.** Ask the conductor with an expected cost from Google's list price, and wait for my yes, as the cell rule says.
 2. **A first test, like F-0013's.** Re-run one F-0004 prompt with `google/gemini-nano-banana-3` through `ai-image.py`, beside the existing Nano Banana Pro images, and record the model id, prompt, parameters and the cost OpenRouter reports.
 3. **Test the new features** that matter to deliveries: transparent background, hex colours, layers, editable SVG. Record which ones work through OpenRouter and which need Google's own API.
-4. **Use it in a live delivery** only once the test is recorded and the critic has checked it.
-5. **Re-check Higgsfield and ElevenLabs** through their own model listings, dated; until then, record them as not available.
-6. **Build the try-it page** in bring-your-own-key mode: Gemini API key and OpenRouter first, keys in memory only, no server, the seven functions above, marked beta, no domain until I choose one.
-7. **Google sign-in second.** The GCP agent reviews which scope `generateContent` needs, how Google classifies it, and what a visitor must have in their own Cloud project. No change to our consent screen without my yes.
+4. **Write the prompting guide into the cell's rules:** the keep clause, one target, a formula per feature, named layers, and the thinking level, so every agent prompts the same way. The try-it page offers the same formulas as templates.
+5. **Use it in a live delivery** only once the test is recorded and the critic has checked it.
+6. **Re-check Higgsfield and ElevenLabs** through their own model listings, dated; until then, record them as not available.
+7. **Build the try-it page** in bring-your-own-key mode: Gemini API key and OpenRouter first, keys in memory only, no server, the seven functions above, marked beta, no domain until I choose one.
+8. **Google sign-in second.** The GCP agent reviews which scope `generateContent` needs, how Google classifies it, and what a visitor must have in their own Cloud project. No change to our consent screen without my yes.
 
 ## What this does not claim {#limits}
 
@@ -104,6 +121,7 @@ For the Factory cell:
 - My request to the newsroom, 8 December 2026.
 - [Google's post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/), 8 December 2026.
 - ai.google.dev: the [model page](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3), [release notes](https://ai.google.dev/gemini-api/docs/changelog), [pricing](https://ai.google.dev/gemini-api/docs/pricing), [image generation](https://ai.google.dev/gemini-api/docs/image-generation) and [OAuth](https://ai.google.dev/gemini-api/docs/oauth) guides, read 8 December 2026.
+- Google Cloud, [The ultimate Nano Banana 3 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana), read 8 December 2026.
 - [OpenRouter's model API](https://openrouter.ai/api/v1/models) and [OAuth PKCE guide](https://openrouter.ai/docs/guides/overview/auth/oauth), read 8 December 2026.
 - [Site__Factory](https://github.com/SovereignWeb-Site/Site__Factory): F-0002, F-0004, F-0013 and the infographic cell's rules.
 - [Site__Agent__GCP](https://github.com/SovereignWebsite/Site__Agent__GCP) and [Site__Platform__Higgsfield](https://github.com/SovereignWebsite/Site__Platform__Higgsfield).

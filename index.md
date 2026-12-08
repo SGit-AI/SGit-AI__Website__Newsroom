@@ -4,11 +4,11 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.270 · 597 articles since 2026-08-17; the newest is 2026-12-08. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 597 articles since 2026-08-17; the newest is 2026-12-08. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 2026-12-08, 8 min. Google's Nano Banana 3 cuts out objects, splits images into layers and writes editable SVG. How we can reach it today, and a brief to our Factory cell.
+- [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 2026-12-08, 9 min. Google's Nano Banana 3 cuts out objects, splits images into layers and writes editable SVG. How we can reach it today, and a brief to our Factory cell.
 
 ## Five more
 
@@ -22,7 +22,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ### Tuesday 8 December 2026 (5 articles)
 
-- Startups & strategy: [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 8 min.
+- Startups & strategy: [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 9 min.
 - Startups & strategy: [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](articles/every-rule-needs-a-control.md), 9 min.
 - Startups & strategy: [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), 8 min.
 - Startups & strategy: [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 7 min.

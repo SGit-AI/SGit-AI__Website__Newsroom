@@ -39,9 +39,9 @@ Nano Banana 3 makes image generation an editing workflow; our Factory can reach 
 - **Google sign-in needs a billed project** (claim) The OAuth path needs the visitor's own Cloud project with the API and billing, and new scopes reviewed.
 - **A costed first test** (example) Re-run one F-0004 prompt with the new model through OpenRouter and record the reported cost.
 
-> Nano Banana 3 turns image generation into a true editing workflow. Google's post, 8 December 2026.
+> End every edit with a keep clause Google Cloud, The ultimate Nano Banana 3 prompting guide.
 
-> Recolor an object with a specific hex code, or restyle text by naming a font. Google's post, 8 December 2026.
+> Nano Banana 3 turns image generation into a true editing workflow. Google's post, 8 December 2026.
 
 builds on [Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot](#free-models-your-own-key), [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](#aws-from-a-browser).
 
