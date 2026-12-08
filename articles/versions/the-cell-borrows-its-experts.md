@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-08 | published | 2,008 | first published | this release | [current](../the-cell-borrows-its-experts.md) |
+| **v1.0.0** | 2026-12-08 | published | 2,008 | first published | [`1c1199475`](https://github.com/SGit-AI/SGit-AI__Website/commit/1c11994759b4070c496be06689d059af5cb13572) | [current](../the-cell-borrows-its-experts.md) |
 
 [← Back to the article](../the-cell-borrows-its-experts.md) · [All articles](../index.md)
 
