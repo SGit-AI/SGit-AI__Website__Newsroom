@@ -4,15 +4,15 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 1917 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 2618 | 7866 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
-| words | 4985 | 31784 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 1920 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 2620 | 7869 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
+| words | 4989 | 31794 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 246 | 701 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2344 × `sgit.ai/about/index.html`
-- 1172 × `sgit.ai/about/index.md`
+- 2346 × `sgit.ai/about/index.html`
+- 1173 × `sgit.ai/about/index.md`
 - 244 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 152 × `pki.sgit.ai/`

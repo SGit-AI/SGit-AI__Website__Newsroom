@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.267 · 594 articles since 2026-08-17; the newest is 2026-12-08. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 595 articles since 2026-08-17; the newest is 2026-12-08. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 2026-12-08, 7 min. When nobody has written an agent's mandate, its reach is its mandate: map it, react, limit it with primitives held outside the model.
+- [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), 2026-12-08, 8 min. Our cells no longer have to stay small: a Factory delivery borrows the experts it needs, and each kind of specialist agent has one home that works like a guild.
 
 ## Five more
 
+- [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](articles/the-licence-agent.md), Startups & strategy, 2026-12-08, 9 min.
 - [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](articles/five-questions-the-evening-before.md), Startups & strategy, 2026-12-07, 14 min.
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](articles/a-talk-made-overnight.md), Startups & strategy, 2026-12-07, 10 min.
 - [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](articles/the-first-licences-to-operate.md), Startups & strategy, 2026-12-07, 8 min.
 - [Memory that knows what changed: past.dev debriefed, an agent memory that returns what is true now, what it replaced and where it came from, how it maps onto our vaults, learnings files and graphs, the benchmark we have not run yet, and a services delivery built around it](articles/memory-that-knows-what-changed.md), Startups & strategy, 2026-12-06, 9 min.
-- [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](articles/what-sealed-opens-up.md), Startups & strategy, 2026-12-06, 8 min.
 
 ## The last five days
 
-### Tuesday 8 December 2026 (2 articles)
+### Tuesday 8 December 2026 (3 articles)
 
+- Startups & strategy: [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), 8 min.
 - Startups & strategy: [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 7 min.
 - Startups & strategy: [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](articles/the-licence-agent.md), 9 min.
 
@@ -103,13 +104,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (210)
+### [Startups & strategy](sections/strategy/index.md) (211)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), 2026-12-08.
 - [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 2026-12-08.
 - [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](articles/the-licence-agent.md), 2026-12-08.
 - [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](articles/five-questions-the-evening-before.md), 2026-12-07.
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](articles/a-talk-made-overnight.md), 2026-12-07.
-- [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](articles/the-first-licences-to-operate.md), 2026-12-07.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

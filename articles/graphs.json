@@ -55,6 +55,131 @@
   ],
   "articles": [
     {
+      "slug": "the-cell-borrows-its-experts",
+      "title": "The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild",
+      "date": "2026-12-08",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-cell-borrows-its-experts.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-cell-borrows-its-experts.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-cell-borrows-its-experts.webp",
+      "teaser": "Our cells no longer have to stay small: a Factory delivery borrows the experts it needs, and each kind of specialist agent has one home that works like a guild.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "agile-cells",
+        "agents",
+        "factory",
+        "guilds",
+        "specialists",
+        "team-topologies",
+        "spotify-model",
+        "sovereign-website",
+        "article"
+      ],
+      "links_out": [
+        "the-cell-is-the-unit",
+        "specialist-agents-for-every-team",
+        "a-talk-made-overnight",
+        "team-topologies-for-agents",
+        "more-roles-not-fewer"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "ac-guilds.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ac-guilds.webp",
+          "caption": "Cells as columns, specialist homes as rows: a cell borrows an expert, and each home has a person on the other side.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-cell-borrows-its-experts",
+        "teaser": "Our cells no longer have to stay small: a Factory delivery borrows the experts it needs, and each kind of specialist agent has one home that works like a guild.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "With agents, the cost of adding context and skills to a team has collapsed, so a cell owns its objective and borrows specialist agents around one lead, while each kind of specialist keeps its standards and learnings in a single home that works as a guild, with a person accountable on the other side.",
+        "nodes": [
+          {
+            "id": "cells-borrow-experts",
+            "label": "Cells borrow experts",
+            "kind": "claim",
+            "summary": "A cell owns its objective and brings specialist agents to the work, rather than carrying every skill as a member."
+          },
+          {
+            "id": "delivery-lead",
+            "label": "One lead per delivery",
+            "kind": "method",
+            "summary": "A Factory delivery assembles its team around one lead agent; disagreements go to the lead in one line."
+          },
+          {
+            "id": "f-0021-team",
+            "label": "F-0021's seventeen agents",
+            "kind": "example",
+            "summary": "The Black Hat deck team: 14 Workshop, 2 Production Office and 1 Factory services agent, including a journalist that fact-checked every clip."
+          },
+          {
+            "id": "specialist-home",
+            "label": "One home per kind of agent",
+            "kind": "artefact",
+            "summary": "A single repository and site per kind of agent, with each account's area under /factory/."
+          },
+          {
+            "id": "agent-guild",
+            "label": "The agent guild",
+            "kind": "concept",
+            "summary": "A cross-cutting home that keeps a practice's standards and learnings in files, after Spotify's guilds and enabling teams."
+          }
+        ],
+        "edges": [
+          {
+            "from": "delivery-lead",
+            "to": "cells-borrow-experts",
+            "rel": "extends"
+          },
+          {
+            "from": "f-0021-team",
+            "to": "delivery-lead",
+            "rel": "depends-on"
+          },
+          {
+            "from": "specialist-home",
+            "to": "cells-borrow-experts",
+            "rel": "depends-on"
+          },
+          {
+            "from": "agent-guild",
+            "to": "specialist-home",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-cell-is-the-unit",
+            "specialist-agents-for-every-team",
+            "a-talk-made-overnight",
+            "team-topologies-for-agents",
+            "more-roles-not-fewer"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "usually cuts across the whole organization",
+            "why": "Henrik Kniberg and Anders Ivarsson, Scaling Agile @ Spotify, 2012, on guilds."
+          },
+          {
+            "text": "a senior cross-cutting agent, brought into cells (first: the AWS cell) rather than copied into them",
+            "why": "Site__Agent__GCP README, 7 December 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-implied-mandate",
       "title": "The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model",
       "date": "2026-12-08",
@@ -505,6 +630,7 @@
         "ask-for-another-one"
       ],
       "links_in": [
+        "the-cell-borrows-its-experts",
         "five-questions-the-evening-before"
       ],
       "figures": [
@@ -1162,6 +1288,7 @@
         "the-conductors-are-conducting"
       ],
       "links_in": [
+        "the-cell-borrows-its-experts",
         "the-first-licences-to-operate",
         "memory-that-knows-what-changed",
         "sealed-on-send"
@@ -3181,6 +3308,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "the-cell-borrows-its-experts",
         "team-topologies-for-agents",
         "agents-pop-in-and-out",
         "types-seats-and-sessions",
@@ -26473,6 +26601,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "the-cell-borrows-its-experts",
         "a-talk-made-overnight",
         "team-topologies-for-agents",
         "agents-pop-in-and-out",
@@ -27168,6 +27297,7 @@
         "selling-mini-agentic-teams"
       ],
       "links_in": [
+        "the-cell-borrows-its-experts",
         "team-topologies-for-agents",
         "two-software-factories",
         "regulation-is-europes-superpower",
