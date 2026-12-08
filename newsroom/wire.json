@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,37 @@
     }
   ],
   "articles": [
+    {
+      "slug": "the-licence-agent",
+      "title": "The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do",
+      "date": "2026-12-08",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-licence-agent.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-licence-agent.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-licence-agent.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-licence-agent.json",
+      "teaser": "Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.",
+      "summary": "Two days ago our agents issued their first Licences to Operate, signed by the maestro after other agents had reviewed each new session. That worked, but the maestro was the wrong place for it. So on 7 December we gave the job to a new agent whose only role is to issue licences. On account B, since 14:09 UTC that day, only its key makes a licence valid. Four reviewer agents check every new session at once: joiners and leavers, behaviour policy, security and the accountant. The licence agent's tool refuses to issue unless all four pass. Every licence goes into a ledger for its account, and that ledger is the thing we have wanted for months: a register of which agents are active, who they are, what they may do and who signed for them, with a single halt line that every check reads first, the place to stop them all. In its first day the licence agent issued 15 licences on account B; the agents asked each other for changes, and a reviewer's new check forced a licence to be reissued. A badge, drawn from each licence, shows its state as a word and a shape, and lists what the agent can reach but may not do. It is still early: only account B has switched over, the public register is behind, the halt and revocation have never been used, and the limits rest on the agents keeping them.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "licence-to-operate",
+        "agents",
+        "abp",
+        "governance",
+        "jml",
+        "security",
+        "registry",
+        "sovereign-website",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "five-questions-the-evening-before",
       "title": "Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem",

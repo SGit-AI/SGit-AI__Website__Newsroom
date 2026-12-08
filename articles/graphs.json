@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,145 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "the-licence-agent",
+      "title": "The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do",
+      "date": "2026-12-08",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-licence-agent.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-licence-agent.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-licence-agent.webp",
+      "teaser": "Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "licence-to-operate",
+        "agents",
+        "abp",
+        "governance",
+        "jml",
+        "security",
+        "registry",
+        "sovereign-website",
+        "article"
+      ],
+      "links_out": [
+        "the-first-licences-to-operate",
+        "documented-or-working",
+        "governs-enforces-attests"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "l2-round.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/l2-round.webp",
+          "caption": "Four reviewers check a new session at once; only the licence agent signs; each licence lands in its account's ledger.",
+          "kind": "figure"
+        },
+        {
+          "file": "l2-badge.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/l2-badge.webp",
+          "caption": "A licence drawn as a badge: state, four reviews, conditions, and ten things the agent can reach but may not do."
+        }
+      ],
+      "graph": {
+        "slug": "the-licence-agent",
+        "teaser": "Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "A dedicated licence agent issues each agent session's Licence to Operate only when four reviewer agents, JML, behaviour policy, security and the accountant, have signed passing reviews; every licence is a row in its account's ledger, a register of active agents with a halt line that stops them all, and a badge shows what each agent may not do.",
+        "nodes": [
+          {
+            "id": "agent",
+            "label": "The licence agent",
+            "kind": "method",
+            "summary": "An agent whose only job is to issue licences."
+          },
+          {
+            "id": "reviewers",
+            "label": "Four reviewers",
+            "kind": "method",
+            "summary": "JML, behaviour policy, security and the accountant, in parallel."
+          },
+          {
+            "id": "ledger",
+            "label": "The ledger",
+            "kind": "artefact",
+            "summary": "One per account: every licence, its state and who signed."
+          },
+          {
+            "id": "halt",
+            "label": "The halt line",
+            "kind": "concept",
+            "summary": "One signed line that stops every licence on an account."
+          },
+          {
+            "id": "badge",
+            "label": "The licence badge",
+            "kind": "artefact",
+            "summary": "State as a word and a shape, and what the agent may not do."
+          },
+          {
+            "id": "honour",
+            "label": "Limits on honour",
+            "kind": "claim",
+            "summary": "Ten of ten denials rest on rule alone, for now."
+          }
+        ],
+        "edges": [
+          {
+            "from": "agent",
+            "to": "reviewers",
+            "rel": "depends-on"
+          },
+          {
+            "from": "ledger",
+            "to": "agent",
+            "rel": "produces"
+          },
+          {
+            "from": "halt",
+            "to": "ledger",
+            "rel": "extends"
+          },
+          {
+            "from": "badge",
+            "to": "ledger",
+            "rel": "depends-on"
+          },
+          {
+            "from": "honour",
+            "to": "badge",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-first-licences-to-operate",
+            "documented-or-working",
+            "governs-enforces-attests",
+            "the-conductors-are-conducting",
+            "governing-autonomous-agents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Yes, create the license to operate repo, that's very important.",
+            "why": "Dinis Cruz, quoted in the licence agent's README."
+          },
+          {
+            "text": "rather than loosen the tool",
+            "why": "The licence agent, asking JML to fix its review record."
+          }
+        ]
+      }
+    },
     {
       "slug": "five-questions-the-evening-before",
       "title": "Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem",
@@ -398,6 +537,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "the-licence-agent",
         "a-talk-made-overnight"
       ],
       "figures": [
@@ -4958,6 +5098,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "the-licence-agent",
         "five-questions-the-evening-before",
         "four-principles-in-one-file",
         "two-software-factories"
@@ -67961,6 +68102,7 @@
         "cedar-and-the-policy-vault"
       ],
       "links_in": [
+        "the-licence-agent",
         "five-questions-the-evening-before",
         "documented-or-working",
         "governing-autonomous-agents",

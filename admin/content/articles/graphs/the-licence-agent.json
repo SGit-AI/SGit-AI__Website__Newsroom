@@ -1,0 +1,30 @@
+{
+ "slug": "the-licence-agent",
+ "teaser": "Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "A dedicated licence agent issues each agent session's Licence to Operate only when four reviewer agents, JML, behaviour policy, security and the accountant, have signed passing reviews; every licence is a row in its account's ledger, a register of active agents with a halt line that stops them all, and a badge shows what each agent may not do.",
+ "nodes": [
+  {"id": "agent", "label": "The licence agent", "kind": "method", "summary": "An agent whose only job is to issue licences."},
+  {"id": "reviewers", "label": "Four reviewers", "kind": "method", "summary": "JML, behaviour policy, security and the accountant, in parallel."},
+  {"id": "ledger", "label": "The ledger", "kind": "artefact", "summary": "One per account: every licence, its state and who signed."},
+  {"id": "halt", "label": "The halt line", "kind": "concept", "summary": "One signed line that stops every licence on an account."},
+  {"id": "badge", "label": "The licence badge", "kind": "artefact", "summary": "State as a word and a shape, and what the agent may not do."},
+  {"id": "honour", "label": "Limits on honour", "kind": "claim", "summary": "Ten of ten denials rest on rule alone, for now."}
+ ],
+ "edges": [
+  {"from": "agent", "to": "reviewers", "rel": "depends-on"},
+  {"from": "ledger", "to": "agent", "rel": "produces"},
+  {"from": "halt", "to": "ledger", "rel": "extends"},
+  {"from": "badge", "to": "ledger", "rel": "depends-on"},
+  {"from": "honour", "to": "badge", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-first-licences-to-operate", "documented-or-working", "governs-enforces-attests", "the-conductors-are-conducting", "governing-autonomous-agents"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "Yes, create the license to operate repo, that's very important.", "why": "Dinis Cruz, quoted in the licence agent's README."},
+  {"text": "rather than loosen the tool", "why": "The licence agent, asking JML to fix its review record."}
+ ]
+}
