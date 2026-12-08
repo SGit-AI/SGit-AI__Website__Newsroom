@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-08 | published | 2,345 | first published | this release | [current](../the-licence-agent.md) |
+| **v1.0.0** | 2026-12-08 | published | 2,345 | first published | [`2c20c5d7a`](https://github.com/SGit-AI/SGit-AI__Website/commit/2c20c5d7aa2af73fc88c621ff2a81bf06246ef53) | [current](../the-licence-agent.md) |
 
 [← Back to the article](../the-licence-agent.md) · [All articles](../index.md)
 

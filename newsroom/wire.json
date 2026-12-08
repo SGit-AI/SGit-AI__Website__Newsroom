@@ -73,6 +73,35 @@
   ],
   "articles": [
     {
+      "slug": "the-implied-mandate",
+      "title": "The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model",
+      "date": "2026-12-08",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-implied-mandate.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-implied-mandate.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-implied-mandate.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-implied-mandate.json",
+      "teaser": "When nobody has written an agent's mandate, its reach is its mandate: map it, react, limit it with primitives held outside the model.",
+      "summary": "How do you know your agents are behaving? Mostly by their side effects. The everyday incidents, not the security ones, are the best canaries: by the time something becomes a security incident, ten or twenty other things have already failed. The incident I see most now is an agent doing something that makes total sense, but that should not be done by that agent. That is the problem RiskMandate exists for, and it starts with a premise: if nobody has defined an agent's mandate, its reach is its mandate. I call that the implied mandate, and it is where people will start. Our users already ask what their agents can do right now; the next reaction is \"I do not want you to do all this\", and the one after that is \"limit it\", which becomes the behaviour policy. To work at scale, each limit has to be a primitive, an ID with parameters, so that hooks, proxies, permissions and CI can enforce it outside the model, not a sentence the model is asked to keep. This is a brief to our agent teams, with my own writer session as the first worked example, and an honest account of what exists: a reach census from 25 November, reach counts in every behaviour review, two vocabularies of primitives that are not yet joined, and a request, F-0027, waiting on me.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "abp",
+        "riskmandate",
+        "licence-to-operate",
+        "agents",
+        "governance",
+        "primitives",
+        "brief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "the-licence-agent",
       "title": "The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do",
       "date": "2026-12-08",
