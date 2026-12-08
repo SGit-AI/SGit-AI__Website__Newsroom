@@ -391,6 +391,7 @@
    "admin/content/articles/graphs/more-roles-not-fewer.json": "01856a5ce8cdd9cfe456d13bc08960e3f4ed187e09aa85e17f65642cb732e261",
    "admin/content/articles/graphs/multica-debriefed.json": "938399b894caa3c3d097aea2d0f6acf72d2a532698d62cdb3812383222633a8c",
    "admin/content/articles/graphs/my-memory-checked.json": "bb051aff528bbb98649c9ff9784ab4b200705d77fc9e1b0c66b91f2a778e9411",
+   "admin/content/articles/graphs/nano-banana-3-in-the-factory.json": "21df90f55bcfa4de419b588d7d19fc6001fe87eea31eb8415bfdf1ec62a639da",
    "admin/content/articles/graphs/native-apps-by-agents.json": "a396ba465ae74d19d34cc19ea7509ee97d0db284d5efa3769ee728de3055210f",
    "admin/content/articles/graphs/newsrooms-on-open-data.json": "66fc8f8098ab903a456a8dfe8d809971548422a7e36661053b7197ce38bc8f18",
    "admin/content/articles/graphs/no-lock-in.json": "3fa8904b3db862628d11b58f7fe21c74e649f734102578bbee11ccf218e3de35",
@@ -1476,6 +1477,7 @@
    "admin/content/articles/images/nb-ink.webp": "8608dd18767338c5f16319d1321310ed2e50e332e7c79a7c0365127957f20377",
    "admin/content/articles/images/nb-markua.webp": "30750f117a07ac203fbda085532e7ef9c8507d352989950c299f921d2612b8dc",
    "admin/content/articles/images/nb-mayer.webp": "c118c1e751f87463be9b4952e8e559a0ad7e275ec6ffacebc53154689d698918",
+   "admin/content/articles/images/nb-paths.webp": "e7e0b096e131cf7946171544eb9ddaaff7f4ec3b5ece7a548ac8a6a5110a5a3b",
    "admin/content/articles/images/nc-market.webp": "d7c920f57196308d73b0cb64bc053e78fab864277574879b8fd3991325f070b3",
    "admin/content/articles/images/nc-path.webp": "c2373c818ce04b67937340abfd84efa8f5d2e6f8f13be5b6fa6a723c741ab47a",
    "admin/content/articles/images/ndl-flow.webp": "977a55541f78e2cccd330101f621637eb2e621ab6dceadd8f533685f86ce2c33",
@@ -2351,6 +2353,7 @@
    "admin/content/articles/more-roles-not-fewer.md": "d73f6476f3b2e8c474a5d41e88f7d5bd3f5df8e791925425254d1fce2139cc71",
    "admin/content/articles/multica-debriefed.md": "262888edf432f6648363e9bcd8de2d87ef75e090ca3cefabc6dd76f865f2a281",
    "admin/content/articles/my-memory-checked.md": "72dcd1dd153c3a791c1911d5c1a32487bb45a36b0e6b16ca3258d35293a6f1d2",
+   "admin/content/articles/nano-banana-3-in-the-factory.md": "8d2781dffa42065466ab08857ef4f71c0f6519d93c4bdf3154abcd11caaaaa70",
    "admin/content/articles/native-apps-by-agents.md": "58241fe647afbe3e1be1ca748499be7c3b4057da5b9b99f6685a031675af3eb7",
    "admin/content/articles/newsrooms-on-open-data.md": "0124682483dc00973dd31b78b1183048396933e7b8f86dc123d7719784b139af",
    "admin/content/articles/no-lock-in.md": "35fa9a3f136744c39588cc3383718c14ed1999bff734383995342d83747745cd",
@@ -2743,6 +2746,7 @@
    "admin/content/articles/summaries/move-the-cloud-not-the-code.json": "2b81c0f9da9ee56cf8b2d2eacc497f0716e9b9bfe46d3370f43bc4468a689bd4",
    "admin/content/articles/summaries/multica-debriefed.json": "2a3a4b3dbfd033f051d5626bfbc72c3efd75261f9d3ed8e6d4d0250d8d8fe185",
    "admin/content/articles/summaries/my-memory-checked.json": "15850d14cfa511fa3aa597d1f22d09981e7f61de6f0a0febe223020f2e79afc3",
+   "admin/content/articles/summaries/nano-banana-3-in-the-factory.json": "447bb1b828cddd69d21f96fa7dc097fc4b199e7ef398d490d9a1dbf1f9cdacf1",
    "admin/content/articles/summaries/native-apps-by-agents.json": "efc1afa6bf461c5ead1ae9b1cbaf4eb5904e33e9ec925ba76ee26f3e1c9392b2",
    "admin/content/articles/summaries/newsrooms-on-open-data.json": "d69f7f2559f5b79c08d01095dfcd880c7128564a8a1ffea40754a74aaf8c8141",
    "admin/content/articles/summaries/nineteen-sites.json": "704171d020532149304e4bc0fbdf54a3e6fc4f9fb684eea772a6d8d5e1da151c",
@@ -3350,10 +3354,10 @@
   }
  ],
  "counts": {
-  "files": 8384,
-  "pages": 1898,
-  "articles": 596,
-  "verbatim": 3991,
+  "files": 8393,
+  "pages": 1900,
+  "articles": 597,
+  "verbatim": 3995,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -4456,13 +4460,13 @@
   },
   "articles/aws-from-a-browser.html": {
    "from": "articles/aws-from-a-browser.html",
-   "sha256_source": "f481c11891eee108e19fe568021aa69e1936e3200fc5b89aa72eb1aceeec40a0",
-   "sha256": "9457a8d0f701dce94940179fc3f726bb2b13517253be4e2d443ee91e66d7efc1"
+   "sha256_source": "1be0cc449e609e92f8abce9142ad4edc449a87ff77a4dd891d982c458991c40c",
+   "sha256": "4d6888aaa8ab9b1332bd2b116af52b78ec10eefb04d3df37d7586f0f615109aa"
   },
   "articles/aws-from-a-browser.md": {
    "from": "articles/aws-from-a-browser.md",
-   "sha256_source": "c66491474a7fb4c3ad8276a48859fb18e94fe13c3fb2b6d6fdb81830d1ce8705",
-   "sha256": "86e71112ab7c024cfa9e434b2fd56d848d7985788183149fd6c12a53840862db"
+   "sha256_source": "46e9c7c8be7766fe976decf84666f62f78107f2c39441d44e8e675b2dd89b514",
+   "sha256": "1ec3de3643c77ad8fc1626f4ecc08bcecfd37a38510725b002551c867a44cd37"
   },
   "articles/aws-from-the-vault.html": {
    "from": "articles/aws-from-the-vault.html",
@@ -4476,8 +4480,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "e51c39aa7f3ddf49d7c1108d611e4bb652fe212f3daf3224199f119152c726d1",
-   "sha256": "e51c39aa7f3ddf49d7c1108d611e4bb652fe212f3daf3224199f119152c726d1"
+   "sha256_source": "811e8b70a87f73830d59b3cccc11168ab2a113a49d16fd8bbb621f71255a84a3",
+   "sha256": "811e8b70a87f73830d59b3cccc11168ab2a113a49d16fd8bbb621f71255a84a3"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -5806,8 +5810,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "2fe86e8cacfd21143718669c415a60f6c3d8135ec5d7971e9b47c3c53c0c621d",
-   "sha256": "2fe86e8cacfd21143718669c415a60f6c3d8135ec5d7971e9b47c3c53c0c621d"
+   "sha256_source": "60b118eb2a7ebed4bd29b47ddfcb9552281bf4ebcf42ef78c60a63d49b6e1ea6",
+   "sha256": "60b118eb2a7ebed4bd29b47ddfcb9552281bf4ebcf42ef78c60a63d49b6e1ea6"
   },
   "articles/banners/meet-the-a-team.jpg": {
    "from": "articles/banners/meet-the-a-team.jpg",
@@ -5868,6 +5872,11 @@
    "from": "articles/banners/my-memory-checked.jpg",
    "sha256_source": "8b2f4c8fdeee164e7dcf81b4ba7018bf535932bbf2b9a6504e71e22fdbee8fcc",
    "sha256": "8b2f4c8fdeee164e7dcf81b4ba7018bf535932bbf2b9a6504e71e22fdbee8fcc"
+  },
+  "articles/banners/nano-banana-3-in-the-factory.jpg": {
+   "from": "articles/banners/nano-banana-3-in-the-factory.jpg",
+   "sha256_source": "e07d333798dfc2a3c4a33875095b1e8b8d0c5d8a31c7e74078b8985a6e2ac7e7",
+   "sha256": "e07d333798dfc2a3c4a33875095b1e8b8d0c5d8a31c7e74078b8985a6e2ac7e7"
   },
   "articles/banners/native-apps-by-agents.jpg": {
    "from": "articles/banners/native-apps-by-agents.jpg",
@@ -6571,8 +6580,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "1a2853d341f875cf18620dad1997aa85bce5661a757e50c69f09905c3b0e6994",
-   "sha256": "1a2853d341f875cf18620dad1997aa85bce5661a757e50c69f09905c3b0e6994"
+   "sha256_source": "3a19e09c411b508385228b6aac9fa36a6c80e12403494ea6c4a7e1084cd62d24",
+   "sha256": "3a19e09c411b508385228b6aac9fa36a6c80e12403494ea6c4a7e1084cd62d24"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -8984,6 +8993,11 @@
    "sha256_source": "f7450b3f2cf0a7b9dfb390de241ba8c071d0319044a6ac0348d68b6339a3766d",
    "sha256": "f7450b3f2cf0a7b9dfb390de241ba8c071d0319044a6ac0348d68b6339a3766d"
   },
+  "articles/cards/nano-banana-3-in-the-factory.webp": {
+   "from": "articles/cards/nano-banana-3-in-the-factory.webp",
+   "sha256_source": "1225e339d1ab635c0c2d5279edc0456753c756ae8941919301a4871f36a09a0e",
+   "sha256": "1225e339d1ab635c0c2d5279edc0456753c756ae8941919301a4871f36a09a0e"
+  },
   "articles/cards/native-apps-by-agents.webp": {
    "from": "articles/cards/native-apps-by-agents.webp",
    "sha256_source": "85824749b02ea5eac188bf30d15110d16f1af17917d2edb120cee687e1286583",
@@ -10816,13 +10830,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "abec4786fdb162935d061278e6264f47c3674b1dd7cbd541d54949f358f5515e",
-   "sha256": "57825e0f9016aed9d70221f5287c632252a4abd6e33ac49229bd263e27e76603"
+   "sha256_source": "a64710f378f86f72afb2f3f99391cf351a3cee991583f9613643bfdcbaa5bc66",
+   "sha256": "df811c4345f18479d74f5d369c7765c36a4789a5d795296798cca501154b63d4"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "9861f52d3ddebe274db89c38cd8b82bc55dea579faf17c93c2b1990de6323710",
-   "sha256": "ddb6770b0a4eaf51a80f8ef666064a7612ea8ff8f5997a2fd171d6fc69d7f878"
+   "sha256_source": "54c4a7175f31ee1a23c50c64e69d31d1e7f1a003af19f4944065603741d12c70",
+   "sha256": "848329e27a34df08399079ba349372869151564979c44fe3470e085d37b655e2"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -11076,13 +11090,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "229bc3239c105d8619e91822d904cff60d3cfe4b68f3de64aac8b58843470983",
-   "sha256": "fc64c73abb78c34e0d2e88fb4476dac164b4b6058b2c47349f40413a16deb258"
+   "sha256_source": "13c9dda876e9fbda40b2aaa8f7beca6e3dc56a491751b19aef0ae744f40bb8b0",
+   "sha256": "7c7c0e5e28eaa5103bb183e9e1719f542922e6fb976a3d9978b62d496a959799"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "11caf8d7cb7bf98cc6eb7b31a0b158d9b9987da0c3479fe5c2c5a00dc0b78c28",
-   "sha256": "ecb44a5adb32577e0e31ef7b1defe51e539d6da5010a27f870eb109d4ca40991"
+   "sha256_source": "7838a53eb0eaa92672938c08178d73f19f217625072c3d40a52faecceb1e818b",
+   "sha256": "2967089a8e518d5b9b145c1792539779c565d8326f123237f0e29517ebc5cf93"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -11296,8 +11310,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "e92c2343e86ee23da5c79f21ef1a73843d08d34441d714497368eafd965ed9d0",
-   "sha256": "9ec86b91210ecb0ae7c4a432314b2a71e2dacf59a564bf47ce9a580597029224"
+   "sha256_source": "257019131e19301bee31029021f641ece702a0a9fecc50c0e86f2b80beeeb1bb",
+   "sha256": "703d39b5cb4ece2bc28f13b539814541119e5fecfe7711ce6daae1d7fb2bb5e1"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -11421,13 +11435,13 @@
   },
   "articles/free-models-your-own-key.html": {
    "from": "articles/free-models-your-own-key.html",
-   "sha256_source": "ff72afda7de7920a0011042315f171581a6ddcd94cadd8ebf95095de4f707fb8",
-   "sha256": "cdea7604a1a3a8a6324b8d004adf6c733f7a536d5e631782782d56bcffec40cc"
+   "sha256_source": "5025f44e521f273000ec6360d0577dcad2f3d6496192245db24c49795d0a5233",
+   "sha256": "97621dbdabcc7915a7a0fe3431f58b7e450b6d4319b3650c25c7c874fe214889"
   },
   "articles/free-models-your-own-key.md": {
    "from": "articles/free-models-your-own-key.md",
-   "sha256_source": "2aeae6b47c187950e77e2c72ac585ff8ead235fa95220c7f39952fadbc41038b",
-   "sha256": "d44edafeebfbeedfda837762bf9e702184d7f417d25cad594a8c1d8870b21391"
+   "sha256_source": "83a78a38f43426a1222aca3be774edc6602de60dfae40208343c16a0ae242687",
+   "sha256": "aa50c61ec9eb32deac66eb123039c43f22734715a9747d63f1a75a3dcb333865"
   },
   "articles/free-to-copy-paid-at-the-source.html": {
    "from": "articles/free-to-copy-paid-at-the-source.html",
@@ -11591,18 +11605,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "26f19325c45e9da636e6464b0dfdc9e413554bd1ae436aeb5dbc14fcbc4db104",
-   "sha256": "7bf3af6347da07c4f95609d1512d75f85738843abe2c348e9056a237ea7fba40"
+   "sha256_source": "624a6fb2be91b1c335d3a3923dfb0858690bd905db60e71743426c89f00446d3",
+   "sha256": "47004aebf3a9fe569fb787efec2984a8e114499780e3768ac5778f9623a541e4"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "b1f1d54e85cdb669aa2fbde0f710e5c867b3a091b79aa4a7eb67868f5cddb1f2",
-   "sha256": "16f92fd9a4b50b330f4398235efcb13e6244aa2c891012c03f5cf62c11da6d17"
+   "sha256_source": "513bcf0b84a6acd822abfe5d31b11e5bcd3f2bf1f909c48d39bb782a1249866f",
+   "sha256": "386b973c2599f25e831dd1ccc04bb43c7e7f006884779b368e3a5a2c114afac7"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "15673b8645eec23e639eea20c8e18ec6f52533cceabc462fda3f08b8b57b34d2",
-   "sha256": "ba44622b7115be0155ced7b8a9ccb3ae94830c22381ef7e8da909cc6f3f9d29e"
+   "sha256_source": "00171eca6cdae61fa8277cdf6bc2fe5970ffd06c2e1178c6e16f249dd2812daf",
+   "sha256": "cd7caf8291f90acb1a230a05dacffbb138c6189deeb9c5ba256de71b4f45497e"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -12878,6 +12892,11 @@
    "from": "articles/graphs/my-memory-checked.json",
    "sha256_source": "6a114e954e5bbffd39459dfbbacbee6ea205bcf12b1facaa3573fd66979544ce",
    "sha256": "472debd6eb2fb732e2069ccd70204056d25ff498ea741346ad296fea78fc6ad6"
+  },
+  "articles/graphs/nano-banana-3-in-the-factory.json": {
+   "from": "articles/graphs/nano-banana-3-in-the-factory.json",
+   "sha256_source": "18a6d49d51e4a49a6fe41edb31f9c15a8521795aca83f197202ac5f39de0ea5b",
+   "sha256": "33a53877272de0e8182bf00abaab2a36f2d5523bc8c42747ec9284346c1a3a83"
   },
   "articles/graphs/native-apps-by-agents.json": {
    "from": "articles/graphs/native-apps-by-agents.json",
@@ -20024,6 +20043,11 @@
    "sha256_source": "c118c1e751f87463be9b4952e8e559a0ad7e275ec6ffacebc53154689d698918",
    "sha256": "c118c1e751f87463be9b4952e8e559a0ad7e275ec6ffacebc53154689d698918"
   },
+  "articles/images/nb-paths.webp": {
+   "from": "articles/images/nb-paths.webp",
+   "sha256_source": "e7e0b096e131cf7946171544eb9ddaaff7f4ec3b5ece7a548ac8a6a5110a5a3b",
+   "sha256": "e7e0b096e131cf7946171544eb9ddaaff7f4ec3b5ece7a548ac8a6a5110a5a3b"
+  },
   "articles/images/nc-market.webp": {
    "from": "articles/images/nc-market.webp",
    "sha256_source": "d7c920f57196308d73b0cb64bc053e78fab864277574879b8fd3991325f070b3",
@@ -24901,13 +24925,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "24b3178aac465f8d943788464a3312a1a7c972fdafe317b0b25892f140695901",
-   "sha256": "a809b792a20a9d4db7ab173b3acc2ec161accb9c8c25867923f8a5f75909456d"
+   "sha256_source": "89812aa2088e66949aebf99daf7d13d29c904edcddc4ee9dbc2783a438aad077",
+   "sha256": "da18c77ebcc55524bd6e9676146b5d776af092c3d0c351ec360306f614295827"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "a9f17de2a652f543f85ab7e139d1641998e45edd0bd5a3606469d44710f1a36c",
-   "sha256": "ac92423b27b31f1a73c6860bc0692caa0f859e2be8588ebcf096062a0af60781"
+   "sha256_source": "dd76bc6f278821cb3fea408f06427b1f53b916dfee99f950c9c9310100976fa9",
+   "sha256": "3f5604348a38528b2db8fc60cf2c86a2627e68fe6d2541359bb207cfafacfa5d"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -25369,6 +25393,16 @@
    "sha256_source": "6270b80d95fbdd98915cfd8a6815ccabff23f255948b02f0d277a6656f748aaf",
    "sha256": "f82fb36c05dd4dfb6d0bceae7eca26203ca6474362baccb77ef11f479e3b742c"
   },
+  "articles/nano-banana-3-in-the-factory.html": {
+   "from": "articles/nano-banana-3-in-the-factory.html",
+   "sha256_source": "4f94e29774d45eb68044bbbdf0aa4339eb4e08296777cedd91b3cfdd5c823ab1",
+   "sha256": "0bb0e9966e0ffe542480efb329fc52674d7a5444bf871f3109a4d3bd66ecc4b1"
+  },
+  "articles/nano-banana-3-in-the-factory.md": {
+   "from": "articles/nano-banana-3-in-the-factory.md",
+   "sha256_source": "24629c2e9579cef3275d9795f2a9eeb111ffcd883be2642b6ef8270c863d8b9f",
+   "sha256": "895210ed4db04098df2cd88d69676506dfc6fb132224901b23157a36baf951d3"
+  },
   "articles/native-apps-by-agents.html": {
    "from": "articles/native-apps-by-agents.html",
    "sha256_source": "952b7feef267fc022030bac951a6a8920aed165afa5959f3d43e8a291ce76e1d",
@@ -25471,13 +25505,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "9fd061c67466d87fa0bda5cbfef245e65009b5f1e97406f83905078cdaa8451d",
-   "sha256": "a15a60a88015c32825231500dcdc59c3672171a4e94163421d015864e96ec4cf"
+   "sha256_source": "86583b73b1465d0dda684c2d1e862acd2afac2f812c35b2c7cf6d0296e5c1a5c",
+   "sha256": "736569158de4eff84a4ba8e1e0bdbcfc8bfcec8c2195fa269a93d5424049f7ae"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "1b59bf6455f812b517b3cd18799b23dc357c8f5edeb41653a8aa9645b48ec50f",
-   "sha256": "8b2a7e71dfc1bdb7033415050e2db1ad486aa728100d9949609cdf9efcd821c5"
+   "sha256_source": "7d39def211b105211f321f50923d671766a8f04c7c300cdad1332139af72ebd4",
+   "sha256": "5e969c01fcba1627caf7038bb02d59baee74806ae6d61083b8c937d840db62e5"
   },
   "articles/newsrooms-on-open-data.html": {
    "from": "articles/newsrooms-on-open-data.html",
@@ -31351,13 +31385,13 @@
   },
   "articles/versions/every-rule-needs-a-control.html": {
    "from": "articles/versions/every-rule-needs-a-control.html",
-   "sha256_source": "4234ea8611670d6a1304b83764f89de4f5a11b9b16f053c02feaf67ce7370ec9",
-   "sha256": "c4f7e0c774c8704493e51310ae18df5c84aad24410431a61dbbfb862ccf06ee4"
+   "sha256_source": "cf13c53e4bb36ee8906a3615ce305e0052b57e1de901a2dd0c6a22e714720432",
+   "sha256": "ae24f4515f0b9ecf345c4c7b4186f2701b261310d1d0affd0fdcef49180de4ba"
   },
   "articles/versions/every-rule-needs-a-control.md": {
    "from": "articles/versions/every-rule-needs-a-control.md",
-   "sha256_source": "eeb02923dd37e501cc9e70ceace927efc0ef5cdf4ed0663ff13f18a2fa998f90",
-   "sha256": "2dfcc2791c2d53f080f90f2bf3f5ef43fe408162d224a0d24cc647007a901f71"
+   "sha256_source": "d2901574a799b61c95a59681c48fe39c35f0578aa65e4f7df7031564d2342c39",
+   "sha256": "8eb5be6414ffb518c86ae8c01510e2e55cac7ff8356c6a0ba008f6d5f81d12b1"
   },
   "articles/versions/every-story-has-an-address.html": {
    "from": "articles/versions/every-story-has-an-address.html",
@@ -33568,6 +33602,16 @@
    "from": "articles/versions/my-memory-checked/v1.1.0.md",
    "sha256_source": "6fe426ae602d7cadc70908dd1e74fb87d4265e332ad2d40cd916c1754451a73a",
    "sha256": "0c9421447f6bf4c78a488b7e4d692d5162c337c2e1bc9e5b312c41d74ff76f73"
+  },
+  "articles/versions/nano-banana-3-in-the-factory.html": {
+   "from": "articles/versions/nano-banana-3-in-the-factory.html",
+   "sha256_source": "35cc007f280390c5b73dd6f04bd980a80d0db86232bf32badb60a598e7842e61",
+   "sha256": "ca92d70bb4d792b30aa95cd3e34decafdf089fbaa05a30c24471a11f723e921a"
+  },
+  "articles/versions/nano-banana-3-in-the-factory.md": {
+   "from": "articles/versions/nano-banana-3-in-the-factory.md",
+   "sha256_source": "4ac7f347f3524efeebfc4571674032e3ebf7ce437b162750f9f8b4d94ae298ef",
+   "sha256": "986bbec5797d55c5c5f6eaba5fc4740e5bcd4ecc82f8d657c769bef415c85d74"
   },
   "articles/versions/native-apps-by-agents.html": {
    "from": "articles/versions/native-apps-by-agents.html",
@@ -42334,13 +42378,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "377f03598585091e196f7d89b09a80a9c10de7490d2d9044d9086566287c7f0a",
-   "sha256": "a6c0f66e27ae92ea20c38f39214bf1859fc3726334c2341c760f1fbbae132e61"
+   "sha256_source": "41f7c27e1bfe32a4adc2dce7e4d799fbad42845023f3a8728d33662e08d80eec",
+   "sha256": "3c3b76f0a648738a4031b1035666b581f65f62902cae9c4537d704b30b218101"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "83dae6f1d95cc8673c1577946a58f2dd8562a99ac15349cdbd6829565d35c5f7",
-   "sha256": "d12b8f7b3b7b2fefa3613820dfe7b5ed17e7a5e13ebae3c68ab487f3c106f910"
+   "sha256_source": "b3022a7d11447c8e8aeabe77a4df5ee61f7ace4bfbccda6c733c2e6c4c58ee43",
+   "sha256": "4e3e338dc6a6d00125a15af50fde6d7447a2e21ec7910d825964aba29343b200"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -42434,8 +42478,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "fce1ebe0b76567b88bdf5ab2149ed8dc0fb822ca6ef5d5870e96b19b71f52884",
-   "sha256": "3cd8c8c39c574697f4e3401a9f919eb99bb3954097dfbb199cc0c0ef22d877e3"
+   "sha256_source": "f8f3c8472deeeff641cfed9acdb39a7b556189c607ded863ce75e90b3616ad98",
+   "sha256": "57bf3f64100f134f29da54764bac4658a92a69cb6f615ec3e2c7b90b3a8c5a9d"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -43716,6 +43760,11 @@
    "from": "og/my-memory-checked.jpg",
    "sha256_source": "dd96bc7f22635f58562a067c071f3a20a988e856c2ededd644a25b70c642a602",
    "sha256": "dd96bc7f22635f58562a067c071f3a20a988e856c2ededd644a25b70c642a602"
+  },
+  "og/nano-banana-3-in-the-factory.jpg": {
+   "from": "og/nano-banana-3-in-the-factory.jpg",
+   "sha256_source": "a71fc1743b91e9ad2d669e3ec418e0783784ccc5d22fa9cd4f766b4e7f245c61",
+   "sha256": "a71fc1743b91e9ad2d669e3ec418e0783784ccc5d22fa9cd4f766b4e7f245c61"
   },
   "og/native-apps-by-agents.jpg": {
    "from": "og/native-apps-by-agents.jpg",

@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-212 articles, newest first.
+213 articles, newest first.
 
 ## December 2026
 
+- [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](../../articles/nano-banana-3-in-the-factory.md), 2026-12-08, 8 min.
 - [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](../../articles/every-rule-needs-a-control.md), 2026-12-08, 9 min.
 - [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](../../articles/the-cell-borrows-its-experts.md), 2026-12-08, 8 min.
 - [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](../../articles/the-implied-mandate.md), 2026-12-08, 7 min.

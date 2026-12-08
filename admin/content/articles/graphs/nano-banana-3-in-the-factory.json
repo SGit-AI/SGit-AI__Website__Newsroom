@@ -1,0 +1,28 @@
+{
+ "slug": "nano-banana-3-in-the-factory",
+ "teaser": "Google's Nano Banana 3 cuts out objects, splits images into layers and writes editable SVG. How we can reach it today, and a brief to our Factory cell.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Nano Banana 3 makes image generation an editing workflow; our Factory can reach it today with a Gemini key or through OpenRouter, should test it with a quote and a recorded cost first, and should build a bring-your-own-key try-it page, with Google sign-in a second step because it needs the visitor's own billed Cloud project and new scopes.",
+ "nodes": [
+  {"id": "nb3-model", "label": "Nano Banana 3", "kind": "concept", "summary": "Google image model released 8 December 2026 on the Gemini API paid tier: layers, cut-outs, SVG, 1K to 8K."},
+  {"id": "nb3-routes", "label": "Routes to the model", "kind": "artefact", "summary": "Gemini key direct and OpenRouter available; Google sign-in pending review; Higgsfield and ElevenLabs not found."},
+  {"id": "byok-try-it", "label": "A bring-your-own-key try-it page", "kind": "method", "summary": "A static page, the visitor's key in the tab's memory, calls straight to Google or OpenRouter, nothing stored."},
+  {"id": "google-signin", "label": "Google sign-in needs a billed project", "kind": "claim", "summary": "The OAuth path needs the visitor's own Cloud project with the API and billing, and new scopes reviewed."},
+  {"id": "factory-test", "label": "A costed first test", "kind": "example", "summary": "Re-run one F-0004 prompt with the new model through OpenRouter and record the reported cost."}
+ ],
+ "edges": [
+  {"from": "nb3-routes", "to": "nb3-model", "rel": "depends-on"},
+  {"from": "byok-try-it", "to": "nb3-routes", "rel": "depends-on"},
+  {"from": "google-signin", "to": "byok-try-it", "rel": "extends"},
+  {"from": "factory-test", "to": "nb3-routes", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["free-models-your-own-key", "aws-from-a-browser"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "Nano Banana 3 turns image generation into a true editing workflow.", "why": "Google's post, 8 December 2026."},
+  {"text": "Recolor an object with a specific hex code, or restyle text by naming a font.", "why": "Google's post, 8 December 2026."}
+ ]
+}

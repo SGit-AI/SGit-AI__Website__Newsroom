@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-08 | published | 2,210 | first published | this release | [current](../every-rule-needs-a-control.md) |
+| **v1.0.0** | 2026-12-08 | published | 2,210 | first published | [`d77508714`](https://github.com/SGit-AI/SGit-AI__Website/commit/d77508714b372f9c7060b1d4842cb17d59c5401f) | [current](../every-rule-needs-a-control.md) |
 
 [← Back to the article](../every-rule-needs-a-control.md) · [All articles](../index.md)
 
