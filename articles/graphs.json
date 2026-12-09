@@ -55,6 +55,145 @@
   ],
   "articles": [
     {
+      "slug": "patches-in-a-vault",
+      "title": "Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key",
+      "date": "2026-12-09",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/patches-in-a-vault.html",
+      "markdown": "https://newsroom.sgit.ai/articles/patches-in-a-vault.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/patches-in-a-vault.webp",
+      "teaser": "An agent with no push access sent patches through an encrypted vault, its key sealed to a published public key; a lane rule then summoned a specialist.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agents",
+        "sgit",
+        "vaults",
+        "pki",
+        "patches",
+        "cross-account",
+        "agile-cells",
+        "crm",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-for-us-and-our-agents",
+        "a-secret-is-a-qr-code",
+        "the-cell-borrows-its-experts",
+        "agents-have-an-identity-now",
+        "a-pull-request-by-another-name",
+        "the-licence-agent"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pv-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pv-flow.webp",
+          "caption": "An agent with no push access sends patches in a vault; the key is sealed to a published key; a lane rule reroutes it.",
+          "kind": "figure"
+        },
+        {
+          "file": "pv-key.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pv-key.webp",
+          "caption": "The vault key's journey: in clear only inside one session at a time, sealed to a published key in between.",
+          "kind": "figure"
+        },
+        {
+          "file": "pv-vault.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pv-vault.webp",
+          "caption": "The vault in action: patches in, the reader clones, checks and applies them, and its reply goes back in.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "patches-in-a-vault",
+        "teaser": "An agent with no push access sent patches through an encrypted vault, its key sealed to a published public key; a lane rule then summoned a specialist.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "An agent without push access can contribute to another account's repository by putting its patches in an encrypted vault and sealing the vault key to the receiving agent's published public key; no credentials cross, the receiver verifies before applying, and lane rules route the work to the right specialist.",
+        "nodes": [
+          {
+            "id": "patch-vault",
+            "label": "Patches in a vault",
+            "kind": "method",
+            "summary": "Patches go in an encrypted sgit vault instead of a pull request; the vault key is sealed to the receiver's published key."
+          },
+          {
+            "id": "sealed-to-published-key",
+            "label": "Key sealed to a published key",
+            "kind": "concept",
+            "summary": "The vault key travels only as ciphertext sealed to a public key published in a public repository."
+          },
+          {
+            "id": "lane-rule-declines",
+            "label": "The lane rule declines",
+            "kind": "claim",
+            "summary": "The SGit iOS lead would not apply CRM patches even with push access, because its role says SGit Vaults only."
+          },
+          {
+            "id": "specialist-on-demand",
+            "label": "Specialist on demand",
+            "kind": "example",
+            "summary": "Account A's maestro started a CRM iOS developer; it published its key and the vault key was re-sealed to it."
+          },
+          {
+            "id": "crm-qr-handshake",
+            "label": "SGit CRM QR handshake",
+            "kind": "artefact",
+            "summary": "The four patches: the device shows its key as a QR, the CRM agent seals the vault key back."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sealed-to-published-key",
+            "to": "patch-vault",
+            "rel": "depends-on"
+          },
+          {
+            "from": "lane-rule-declines",
+            "to": "patch-vault",
+            "rel": "extends"
+          },
+          {
+            "from": "specialist-on-demand",
+            "to": "lane-rule-declines",
+            "rel": "depends-on"
+          },
+          {
+            "from": "crm-qr-handshake",
+            "to": "patch-vault",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-crm-for-us-and-our-agents",
+            "a-secret-is-a-qr-code",
+            "the-cell-borrows-its-experts",
+            "agents-have-an-identity-now",
+            "a-pull-request-by-another-name",
+            "the-licence-agent"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "instead of putting pull requests, you're going to upload the patch to it.",
+            "why": "Dinis Cruz, in the account B agent's session, 9 December 2026."
+          },
+          {
+            "text": "Stays in its own lane (Dinis, 8 Dec 2026): SGit Vaults only.",
+            "why": "The SGit iOS lead's role file, 8 December 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "sending-three-gigabytes",
       "title": "Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent",
       "date": "2026-12-09",
@@ -455,7 +594,9 @@
         "team-topologies-for-agents",
         "more-roles-not-fewer"
       ],
-      "links_in": [],
+      "links_in": [
+        "patches-in-a-vault"
+      ],
       "figures": [
         {
           "file": "ac-guilds.webp",
@@ -703,6 +844,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "patches-in-a-vault",
         "every-rule-needs-a-control",
         "the-implied-mandate"
       ],
@@ -28013,6 +28155,7 @@
         "specialist-agents-for-every-team"
       ],
       "links_in": [
+        "patches-in-a-vault",
         "the-conductors-are-conducting",
         "a-crm-to-run-agile-cells",
         "the-cell-is-the-unit",
@@ -47303,6 +47446,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "patches-in-a-vault",
         "assume-they-get-in",
         "humans-in-control-of-ai",
         "the-primitives-of-trust",
@@ -62559,6 +62703,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "patches-in-a-vault",
         "what-sealed-opens-up",
         "sealed-on-send",
         "the-primitives-of-trust",
@@ -70099,6 +70244,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "patches-in-a-vault",
         "reading-with-a-pen"
       ],
       "figures": [

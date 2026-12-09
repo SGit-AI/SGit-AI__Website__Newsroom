@@ -41,7 +41,7 @@
     }
    ],
    "count": 195,
-   "secondary_count": 157,
+   "secondary_count": 158,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 108,
+   "count": 109,
    "secondary_count": 108,
    "series": [
     "homepage-rebuild",
@@ -186,8 +186,8 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 373,
-  "vaults-and-method": 138,
+  "agents-and-policy": 374,
+  "vaults-and-method": 139,
   "news-and-evidence": 93,
   "startups-and-strategy": 240,
   "graphs-and-knowledge": 52,
@@ -801,10 +801,10 @@
     ],
     [
      "crm",
-     14
+     15
     ]
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "agent-isolation",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     51
+     52
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 65
+   "count": 66
   },
   {
    "id": "provenance",
@@ -1772,17 +1772,17 @@
  "rejected": [
   [
    "article",
-   591,
+   592,
    "format"
   ],
   [
    "agents",
-   283,
+   284,
    "too broad to choose from"
   ],
   [
    "vaults",
-   129,
+   130,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   85,
+   86,
    "product"
   ],
   [
@@ -2093,7 +2093,7 @@
   ],
   [
    "agile-cells",
-   14
+   15
   ],
   [
    "ai-act",
@@ -2801,6 +2801,10 @@
   ],
   [
    "critic",
+   1
+  ],
+  [
+   "cross-account",
    1
   ],
   [
@@ -4241,6 +4245,10 @@
   ],
   [
    "past-dev",
+   1
+  ],
+  [
+   "patches",
    1
   ],
   [
@@ -5847,7 +5855,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 510,
+   "analysis": 511,
    "business-plan": 6,
    "rfc": 1,
    "response": 35,
@@ -5857,11 +5865,40 @@
   }
  },
  "raw_tags": {
-  "distinct": 1217,
-  "uses": 5330,
-  "singletons": 656
+  "distinct": 1219,
+  "uses": 5339,
+  "singletons": 658
  },
  "articles": {
+  "patches-in-a-vault": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next Agent security & policy 2",
+   "tags": [
+    "encryption-and-keys",
+    "connectors"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1774,
+   "minutes": 8,
+   "headings": [
+    "In short",
+    "A vault instead of a pull request",
+    "The agent that said no",
+    "Checking, applying, pushing",
+    "Why this matters",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "sending-three-gigabytes": {
    "desk": "vaults",
    "desk2": "building",

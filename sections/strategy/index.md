@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-214 articles, newest first.
+215 articles, newest first.
 
 ## December 2026
 
+- [Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key](../../articles/patches-in-a-vault.md), 2026-12-09, 8 min.
 - [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](../../articles/sending-three-gigabytes.md), 2026-12-09, 7 min.
 - [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](../../articles/nano-banana-3-in-the-factory.md), 2026-12-08, 9 min.
 - [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](../../articles/every-rule-needs-a-control.md), 2026-12-08, 9 min.

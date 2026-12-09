@@ -73,6 +73,37 @@
   ],
   "articles": [
     {
+      "slug": "patches-in-a-vault",
+      "title": "Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key",
+      "date": "2026-12-09",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/patches-in-a-vault.html",
+      "markdown": "https://newsroom.sgit.ai/articles/patches-in-a-vault.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/patches-in-a-vault.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/patches-in-a-vault.json",
+      "teaser": "An agent with no push access sent patches through an encrypted vault, its key sealed to a published public key; a lane rule then summoned a specialist.",
+      "summary": "This morning an agent on account B wrote code for the SGit CRM iOS app, in a repository it could read but not push to. Instead of granting it access, I asked it to put its patches in an encrypted sgit vault and to seal the vault key to the public key that the account A agent publishes on its website. I carried the sealed message across as a QR picture. The agent that received it leads the SGit Vaults app, and its role says it never writes CRM code, even in the same repository, so it did not apply the patches. Account A's maestro started a new CRM developer instead; the vault key was re-sealed to that agent's freshly published key, and it checked the writer's key, applied four patches, fixed one test and had a green build at 10:01 UTC, about 40 minutes after the first patch was written. No credentials crossed between the accounts. What crossed was ciphertext, one sealed message and my decision. It is still manual in places: I carry the QR, replies wait for the next pull, and the code is not yet on the release branch.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agents",
+        "sgit",
+        "vaults",
+        "pki",
+        "patches",
+        "cross-account",
+        "agile-cells",
+        "crm",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "sending-three-gigabytes",
       "title": "Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent",
       "date": "2026-12-09",

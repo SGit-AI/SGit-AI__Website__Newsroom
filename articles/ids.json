@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 598,
- "next": 601,
+ "count": 599,
+ "next": 602,
  "personas": [
   {
    "id": "founder",
@@ -8420,6 +8420,20 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/sending-three-gigabytes.html"
+  },
+  {
+   "n": 601,
+   "slug": "patches-in-a-vault",
+   "title": "Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key",
+   "date": "2026-12-09",
+   "minutes": 9,
+   "teaser": "An agent with no push access sent patches through an encrypted vault, its key sealed to a published public key; a lane rule then summoned a specialist.",
+   "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/patches-in-a-vault.html"
   }
  ]
 }

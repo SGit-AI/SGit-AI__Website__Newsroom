@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-09 | published | 1,786 | first published | this release | [current](../sending-three-gigabytes.md) |
+| **v1.0.0** | 2026-12-09 | published | 1,786 | first published | [`cc8c65f56`](https://github.com/SGit-AI/SGit-AI__Website/commit/cc8c65f562de75af9b9e0fb72217ad71d2a82e5c) | [current](../sending-three-gigabytes.md) |
 
 [← Back to the article](../sending-three-gigabytes.md) · [All articles](../index.md)
 
