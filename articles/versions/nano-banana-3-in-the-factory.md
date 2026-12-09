@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-08 | minor | 2,216 | +368 / −0 words; 2 changed, 13 added, 0 removed paragraphs | this release | [what changed](nano-banana-3-in-the-factory/v1.1.0.md) · [current](../nano-banana-3-in-the-factory.md) |
+| **v1.1.0** | 2026-12-08 | minor | 2,216 | +368 / −0 words; 2 changed, 13 added, 0 removed paragraphs | [`daa17e049`](https://github.com/SGit-AI/SGit-AI__Website/commit/daa17e049765e89379b776703555e616a46b524e) | [what changed](nano-banana-3-in-the-factory/v1.1.0.md) · [current](../nano-banana-3-in-the-factory.md) |
 | **v1.0.0** | 2026-12-08 | published | 1,848 | first published | [`ed07c870f`](https://github.com/SGit-AI/SGit-AI__Website/commit/ed07c870f0add8e40b1996e811bed8a15fcecbb5) |  |
 
 [← Back to the article](../nano-banana-3-in-the-factory.md) · [All articles](../index.md)

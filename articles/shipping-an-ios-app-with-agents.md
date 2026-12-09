@@ -119,6 +119,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#shi
 
 ### Continued by
 
+- [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](sending-three-gigabytes.md) I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.
 - [Build on VoiceDebrief: the techniques from our iPhone and iPad voice app that any team can take into its own, from recording without loss and transcribing offline on the device to debriefs by Apple Intelligence, controlling an app by voice, three layers of intelligence and a CI pipeline that lets agents build a native app without a Mac, with a prompt to point your own Claude at the code](build-on-voicedebrief.md) VoiceDebrief's techniques for any voice app: record without loss, transcribe offline, debrief with Apple Intelligence, voice control, CI.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,36 @@
     }
   ],
   "articles": [
+    {
+      "slug": "sending-three-gigabytes",
+      "title": "Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent",
+      "date": "2026-12-09",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/sending-three-gigabytes.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sending-three-gigabytes.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sending-three-gigabytes.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/sending-three-gigabytes.json",
+      "teaser": "I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.",
+      "summary": "At Black Hat Europe I recorded a 30-minute video with another speaker, about 3 GB, and could not send it from my phone to the agent waiting for it. Chrome lost the page when the phone locked, Safari's conversion hung, and the upload crashed. On 8 December I asked the agent that leads our SGit iOS cell to research how a native app could do it, and to build it. By 09:16 UTC the next day the app had a large file lab with twelve proofs of concept: bring a file in, encrypt and send it in parts, keep going when the phone locks, resume, make it smaller, transcribe, receive. The 3.78 GB original did not get through in one go: iOS ended the upload after 251 of its 387 parts. So I made a 480p copy on the phone, 634 MB in 1 min 15 s, and sent it in 64 encrypted parts over 5G in 8 min 8 s. An agent downloaded it, decrypted it and found the same SHA-256. It is a beta lab on a dev server, and the one-hour limit on part URLs still stops the longest uploads.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "sgit",
+        "sg-send",
+        "ios",
+        "large-files",
+        "encryption",
+        "agents",
+        "sovereign-website",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "nano-banana-3-in-the-factory",
       "title": "Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key",

@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,128 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "sending-three-gigabytes",
+      "title": "Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent",
+      "date": "2026-12-09",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sending-three-gigabytes.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sending-three-gigabytes.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sending-three-gigabytes.webp",
+      "teaser": "I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "sgit",
+        "sg-send",
+        "ios",
+        "large-files",
+        "encryption",
+        "agents",
+        "sovereign-website",
+        "article"
+      ],
+      "links_out": [
+        "from-send-to-sgit",
+        "shipping-an-ios-app-with-agents",
+        "how-a-vault-works",
+        "sealed-on-send"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "lf-pocs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lf-pocs.webp",
+          "caption": "Twelve POCs over two days, passed, partial or built; below, the 3 GB video made smaller, encrypted, sent and opened.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "sending-three-gigabytes",
+        "teaser": "I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.",
+        "topics": [
+          "vaults-and-method",
+          "site-and-engineering"
+        ],
+        "core_idea": "A native iOS app can send very large files reliably by copying and hashing on the phone, making the file as small as its reader needs, encrypting it with AES-GCM in a stream into parts, and never restarting; twelve agent-built POCs got a 634 MB copy of a 3 GB video to an agent intact.",
+        "nodes": [
+          {
+            "id": "lf-lab",
+            "label": "Large file lab in SGit Vaults",
+            "kind": "artefact",
+            "summary": "Twelve POC screens in the iOS app on 8 and 9 December 2026, on dev from v0.1.157."
+          },
+          {
+            "id": "lf-3gb-walkthrough",
+            "label": "The Black Hat video",
+            "kind": "example",
+            "summary": "A 3.78 GB original; a 480p copy of 634 MB sent in 64 parts in 8 min 8 s and opened by an agent with the same SHA-256."
+          },
+          {
+            "id": "lf-encrypt-in-parts",
+            "label": "Encrypt while uploading",
+            "kind": "method",
+            "summary": "A new AES-GCM key on the phone, sealed in a stream into 10 MiB parts, sent in parallel; the server holds ciphertext only."
+          },
+          {
+            "id": "lf-smaller-first",
+            "label": "Make it smaller before sending",
+            "kind": "concept",
+            "summary": "A file sent to an agent should be as small as the agent needs; done on the phone with Apple's export presets."
+          },
+          {
+            "id": "lf-never-restart",
+            "label": "Never start again",
+            "kind": "claim",
+            "summary": "Pauses, retries and resume keep the parts already sent; limited today by one-hour part URLs."
+          }
+        ],
+        "edges": [
+          {
+            "from": "lf-lab",
+            "to": "lf-encrypt-in-parts",
+            "rel": "produces"
+          },
+          {
+            "from": "lf-3gb-walkthrough",
+            "to": "lf-lab",
+            "rel": "depends-on"
+          },
+          {
+            "from": "lf-smaller-first",
+            "to": "lf-3gb-walkthrough",
+            "rel": "extends"
+          },
+          {
+            "from": "lf-never-restart",
+            "to": "lf-encrypt-in-parts",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-send-to-sgit",
+            "shipping-an-ios-app-with-agents",
+            "how-a-vault-works",
+            "sealed-on-send"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It's okay if the user is limited by their own bandwidth. What's not okay is for the thing to fail and have to start again.",
+            "why": "Dinis Cruz, as recorded in the cell's brief, 8 December 2026."
+          },
+          {
+            "text": "3 gigabytes, for me, this has too much quality.",
+            "why": "Dinis Cruz, as recorded in the cell's brief, 8 December 2026."
+          }
+        ]
+      }
+    },
     {
       "slug": "nano-banana-3-in-the-factory",
       "title": "Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key",
@@ -1733,6 +1855,7 @@
         "what-sealed-opens-up"
       ],
       "links_in": [
+        "sending-three-gigabytes",
         "what-sealed-opens-up"
       ],
       "figures": [
@@ -25381,6 +25504,7 @@
         "voicedebrief-relaunch"
       ],
       "links_in": [
+        "sending-three-gigabytes",
         "build-on-voicedebrief"
       ],
       "figures": [
@@ -37597,6 +37721,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "sending-three-gigabytes",
         "the-board-without-a-server",
         "our-work-and-ycs-requests",
         "workflows-locked-in-code",
@@ -86294,6 +86419,7 @@
         "the-agent-team-as-it-runs"
       ],
       "links_in": [
+        "sending-three-gigabytes",
         "the-sgit-server-factory",
         "simple-on-top-of-years",
         "where-to-invest-in-sgit",

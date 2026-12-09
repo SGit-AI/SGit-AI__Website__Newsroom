@@ -75,7 +75,7 @@
     }
    ],
    "count": 93,
-   "secondary_count": 123,
+   "secondary_count": 124,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 107,
+   "count": 108,
    "secondary_count": 108,
    "series": [
     "homepage-rebuild",
@@ -187,11 +187,11 @@
  ],
  "topics_today": {
   "agents-and-policy": 373,
-  "vaults-and-method": 137,
+  "vaults-and-method": 138,
   "news-and-evidence": 93,
   "startups-and-strategy": 240,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 170
+  "site-and-engineering": 171
  },
  "vocabulary": [
   {
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     15
+     16
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 64
+   "count": 65
   },
   {
    "id": "provenance",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   590,
+   591,
    "format"
   ],
   [
    "agents",
-   282,
+   283,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   84,
+   85,
    "product"
   ],
   [
@@ -3593,7 +3593,7 @@
   ],
   [
    "ios",
-   7
+   8
   ],
   [
    "ipad",
@@ -3698,6 +3698,10 @@
   [
    "language",
    2
+  ],
+  [
+   "large-files",
+   1
   ],
   [
    "law",
@@ -4841,7 +4845,7 @@
   ],
   [
    "sg-send",
-   4
+   5
   ],
   [
    "sgithub",
@@ -4949,7 +4953,7 @@
   ],
   [
    "sovereign-website",
-   37
+   38
   ],
   [
    "specialist-agents",
@@ -5843,7 +5847,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 509,
+   "analysis": 510,
    "business-plan": 6,
    "rfc": 1,
    "response": 35,
@@ -5853,11 +5857,39 @@
   }
  },
  "raw_tags": {
-  "distinct": 1216,
-  "uses": 5322,
-  "singletons": 655
+  "distinct": 1217,
+  "uses": 5330,
+  "singletons": 656
  },
  "articles": {
+  "sending-three-gigabytes": {
+   "desk": "vaults",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Building with agents 1",
+   "tags": [
+    "encryption-and-keys"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1633,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "The problem, the lab, and the 3 GB video",
+    "How it works",
+    "Why it could be a product of its own",
+    "What does not work yet",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "nano-banana-3-in-the-factory": {
    "desk": "news",
    "desk2": "security",

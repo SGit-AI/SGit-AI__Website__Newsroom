@@ -1,0 +1,91 @@
+{
+  "slug": "sending-three-gigabytes",
+  "teaser": "I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.",
+  "topics": [
+    "vaults-and-method",
+    "site-and-engineering"
+  ],
+  "core_idea": "A native iOS app can send very large files reliably by copying and hashing on the phone, making the file as small as its reader needs, encrypting it with AES-GCM in a stream into parts, and never restarting; twelve agent-built POCs got a 634 MB copy of a 3 GB video to an agent intact.",
+  "nodes": [
+    {
+      "id": "lf-lab",
+      "label": "Large file lab in SGit Vaults",
+      "kind": "artefact",
+      "summary": "Twelve POC screens in the iOS app on 8 and 9 December 2026, on dev from v0.1.157."
+    },
+    {
+      "id": "lf-3gb-walkthrough",
+      "label": "The Black Hat video",
+      "kind": "example",
+      "summary": "A 3.78 GB original; a 480p copy of 634 MB sent in 64 parts in 8 min 8 s and opened by an agent with the same SHA-256."
+    },
+    {
+      "id": "lf-encrypt-in-parts",
+      "label": "Encrypt while uploading",
+      "kind": "method",
+      "summary": "A new AES-GCM key on the phone, sealed in a stream into 10 MiB parts, sent in parallel; the server holds ciphertext only."
+    },
+    {
+      "id": "lf-smaller-first",
+      "label": "Make it smaller before sending",
+      "kind": "concept",
+      "summary": "A file sent to an agent should be as small as the agent needs; done on the phone with Apple's export presets."
+    },
+    {
+      "id": "lf-never-restart",
+      "label": "Never start again",
+      "kind": "claim",
+      "summary": "Pauses, retries and resume keep the parts already sent; limited today by one-hour part URLs."
+    }
+  ],
+  "edges": [
+    {
+      "from": "lf-lab",
+      "to": "lf-encrypt-in-parts",
+      "rel": "produces"
+    },
+    {
+      "from": "lf-3gb-walkthrough",
+      "to": "lf-lab",
+      "rel": "depends-on"
+    },
+    {
+      "from": "lf-smaller-first",
+      "to": "lf-3gb-walkthrough",
+      "rel": "extends"
+    },
+    {
+      "from": "lf-never-restart",
+      "to": "lf-encrypt-in-parts",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-send-to-sgit",
+      "shipping-an-ios-app-with-agents",
+      "how-a-vault-works",
+      "sealed-on-send"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "It's okay if the user is limited by their own bandwidth. What's not okay is for the thing to fail and have to start again.",
+      "why": "Dinis Cruz, as recorded in the cell's brief, 8 December 2026."
+    },
+    {
+      "text": "3 gigabytes, for me, this has too much quality.",
+      "why": "Dinis Cruz, as recorded in the cell's brief, 8 December 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "lf-pocs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lf-pocs.webp",
+      "caption": "Twelve POCs over two days, passed, partial or built; below, the 3 GB video made smaller, encrypted, sent and opened.",
+      "kind": "figure"
+    }
+  ]
+}
