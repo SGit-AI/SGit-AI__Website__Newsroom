@@ -1,0 +1,28 @@
+{
+ "slug": "the-crm-we-use-ourselves",
+ "teaser": "Our CRM is now built against one real case, my Black Hat Europe follow-ups: a key per device, the vault key back as a QR, and private notes kept in vaults.",
+ "topics": ["agents-and-policy", "vaults-and-method", "startups-and-strategy"],
+ "core_idea": "Developing the CRM against a real use case, the owner's own Black Hat follow-ups, makes it right where products built in a vacuum are not; each device gets the vault key sealed to its own key as a QR, the website and the agents share the same vault data, and the public repositories hold only logic while every name and note stays in vaults.",
+ "nodes": [
+  {"id": "real-use-case-test", "label": "Real use case as end-to-end test", "kind": "claim", "summary": "Products built in a vacuum are never right; the Black Hat follow-ups drive the CRM's features."},
+  {"id": "device-key-qr-handshake", "label": "Key per device, vault key by QR", "kind": "method", "summary": "The device makes a key; its public half goes to the agent; the sealed, signed vault key comes back as a QR."},
+  {"id": "black-hat-follow-ups", "label": "Black Hat Europe follow-ups", "kind": "example", "summary": "The event aide and the CRM agent capture and draft follow-ups in private vaults; agents never send."},
+  {"id": "seal-for-tool", "label": "seal-for.mjs", "kind": "artefact", "summary": "The CRM tool that seals a vault key to a person's browser key as a QR the website opens."},
+  {"id": "logic-public-notes-private", "label": "Logic in public, notes in vaults", "kind": "concept", "summary": "Repositories hold roles, workflows, tools and counts; names, notes and drafts live only in vaults."}
+ ],
+ "edges": [
+  {"from": "device-key-qr-handshake", "to": "seal-for-tool", "rel": "depends-on"},
+  {"from": "black-hat-follow-ups", "to": "real-use-case-test", "rel": "extends"},
+  {"from": "logic-public-notes-private", "to": "black-hat-follow-ups", "rel": "depends-on"},
+  {"from": "real-use-case-test", "to": "device-key-qr-handshake", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-crm-for-us-and-our-agents", "the-cell-borrows-its-experts", "a-crm-to-run-agile-cells", "the-licence-agent", "how-a-vault-works"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "nobody uniquely and exclusively owns that repo and that UI", "why": "Dinis Cruz, to the CRM agent, 8 December 2026."},
+  {"text": "reality allows us to figure out these things", "why": "Dinis Cruz, to the CRM agent, 8 December 2026."}
+ ]
+}
