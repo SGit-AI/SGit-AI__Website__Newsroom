@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,800 | first published | this release | [current](../a-container-per-user.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,800 | first published | [`e5a27ac73`](https://github.com/SGit-AI/SGit-AI__Website/commit/e5a27ac73abe1c944e82239bb766c7f424442f70) | [current](../a-container-per-user.md) |
 
 [← Back to the article](../a-container-per-user.md) · [All articles](../index.md)
 

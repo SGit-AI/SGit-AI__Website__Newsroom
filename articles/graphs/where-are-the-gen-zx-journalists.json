@@ -1,0 +1,93 @@
+{
+  "slug": "where-are-the-gen-zx-journalists",
+  "teaser": "Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?",
+  "topics": [
+    "news-and-evidence",
+    "startups-and-strategy"
+  ],
+  "core_idea": "An open, self-funded newsroom of agents designed to hire and lead with journalists has not yet attracted one; understanding why, through hypotheses on time, gutted newsrooms, fear, subscription strategy and outreach, decides who to ask next, starting with universities and Gen ZX journalists.",
+  "nodes": [
+    {
+      "id": "empty-journalist-chair",
+      "label": "The empty journalist chair",
+      "kind": "claim",
+      "summary": "Every role in the PrompTugal newsroom has agents; none yet has a journalist."
+    },
+    {
+      "id": "curiosity-first",
+      "label": "Curiosity first",
+      "kind": "method",
+      "summary": "Explore a technology that changes your industry before deciding you dislike it."
+    },
+    {
+      "id": "why-not-dancing",
+      "label": "Why they are not dancing",
+      "kind": "concept",
+      "summary": "Hypotheses: no time, gutted newsrooms, fear, subscription strategy, asking in the wrong places."
+    },
+    {
+      "id": "respecting-blocks",
+      "label": "Respecting AI crawler blocks",
+      "kind": "example",
+      "summary": "A regional news site disallows Claude; the desk removed the item and now only links to it."
+    },
+    {
+      "id": "universities-first",
+      "label": "Universities first",
+      "kind": "method",
+      "summary": "Reach journalism schools, then Gen Z starting out and Gen X not ready to stop."
+    }
+  ],
+  "edges": [
+    {
+      "from": "why-not-dancing",
+      "to": "empty-journalist-chair",
+      "rel": "depends-on"
+    },
+    {
+      "from": "universities-first",
+      "to": "why-not-dancing",
+      "rel": "depends-on"
+    },
+    {
+      "from": "curiosity-first",
+      "to": "empty-journalist-chair",
+      "rel": "extends"
+    },
+    {
+      "from": "respecting-blocks",
+      "to": "why-not-dancing",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "generation-zx",
+      "a-call-for-help",
+      "where-journalists-start",
+      "the-jobs-were-already-going",
+      "paid-by-the-read",
+      "newsrooms-on-open-data"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "is unchanged at 17%",
+      "why": "Reuters Institute Digital News Report 2026."
+    },
+    {
+      "text": "a cancer that attaches itself in an intellectual property sense to everything it touches",
+      "why": "Steve Ballmer, Chicago Sun-Times, 1 June 2001, via The Register."
+    }
+  ],
+  "figures": [
+    {
+      "file": "zj-chair.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zj-chair.webp",
+      "caption": "A newsroom of agents, every role open to a person, and the journalist's chair still empty.",
+      "kind": "figure"
+    }
+  ]
+}

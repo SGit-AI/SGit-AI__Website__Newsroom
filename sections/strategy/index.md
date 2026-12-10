@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-219 articles, newest first.
+222 articles, newest first.
 
 ## December 2026
 
+- [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](../../articles/where-are-the-gen-zx-journalists.md), 2026-12-10, 7 min.
+- [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](../../articles/the-economics-of-a-zero-day.md), 2026-12-10, 8 min.
+- [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](../../articles/generation-zx.md), 2026-12-10, 6 min.
 - [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](../../articles/a-container-per-user.md), 2026-12-10, 7 min.
 - [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](../../articles/the-identity-lost-at-the-gate.md), 2026-12-10, 11 min.
 - [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](../../articles/keep-exploring-while-we-rebuild.md), 2026-12-10, 6 min.

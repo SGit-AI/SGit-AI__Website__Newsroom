@@ -1,0 +1,91 @@
+{
+  "slug": "generation-zx",
+  "teaser": "Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "Generation Z and Generation X are both at the start of something, while the generation in between is in a different phase; with agents, these two will found many of the next companies, and the centre of gravity moves from capital to the talent that cares about the problem.",
+  "nodes": [
+    {
+      "id": "generation-zx",
+      "label": "Generation ZX",
+      "kind": "concept",
+      "summary": "Gen Z entering work and Gen X still in the game: the two generations at the start of something."
+    },
+    {
+      "id": "talent-not-capital",
+      "label": "Talent, not capital",
+      "kind": "claim",
+      "summary": "The next companies will be driven by the people who care about the domain problem, not by capital."
+    },
+    {
+      "id": "founder-age",
+      "label": "Founders are older than people think",
+      "kind": "example",
+      "summary": "Average founder age at founding 41.9; 45.0 for the top 0.1% by growth (Azoulay et al., 2020)."
+    },
+    {
+      "id": "entry-level-squeeze",
+      "label": "Fewer entry-level doors",
+      "kind": "example",
+      "summary": "Employment for 22 to 25 year olds in AI-exposed occupations about 19% below trend (Stanford, 2026)."
+    },
+    {
+      "id": "zx-professional",
+      "label": "The ZX professional",
+      "kind": "concept",
+      "summary": "Professionals in the same two generations who scale what they do with agents."
+    }
+  ],
+  "edges": [
+    {
+      "from": "talent-not-capital",
+      "to": "generation-zx",
+      "rel": "depends-on"
+    },
+    {
+      "from": "generation-zx",
+      "to": "founder-age",
+      "rel": "extends"
+    },
+    {
+      "from": "generation-zx",
+      "to": "entry-level-squeeze",
+      "rel": "extends"
+    },
+    {
+      "from": "zx-professional",
+      "to": "generation-zx",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "discovering-the-book",
+      "generation-z-developers-again",
+      "ten-days-at-web-summit",
+      "production-ai-experience",
+      "where-are-the-gen-zx-journalists"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The average founder was 41.9 years old",
+      "why": "ITIF summary of Azoulay et al., 3 December 2018."
+    },
+    {
+      "text": "now stands about 19% below where it would be",
+      "why": "Stanford Digital Economy Lab, August 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "zx-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zx-phases.webp",
+      "caption": "Two generations at the start of something, the one in between in a different phase, and what agents change.",
+      "kind": "figure"
+    }
+  ]
+}

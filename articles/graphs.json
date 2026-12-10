@@ -55,6 +55,374 @@
   ],
   "articles": [
     {
+      "slug": "where-are-the-gen-zx-journalists",
+      "title": "Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/where-are-the-gen-zx-journalists.html",
+      "markdown": "https://newsroom.sgit.ai/articles/where-are-the-gen-zx-journalists.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/where-are-the-gen-zx-journalists.webp",
+      "teaser": "Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "journalism",
+        "promptugal",
+        "generation-zx",
+        "open-source",
+        "creative-commons",
+        "invitation",
+        "newsroom",
+        "universities",
+        "article"
+      ],
+      "links_out": [
+        "where-journalists-start",
+        "newsrooms-on-open-data",
+        "a-call-for-help",
+        "the-jobs-were-already-going",
+        "paid-by-the-read",
+        "generation-zx"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "zj-chair.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zj-chair.webp",
+          "caption": "A newsroom of agents, every role open to a person, and the journalist's chair still empty.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "where-are-the-gen-zx-journalists",
+        "teaser": "Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "An open, self-funded newsroom of agents designed to hire and lead with journalists has not yet attracted one; understanding why, through hypotheses on time, gutted newsrooms, fear, subscription strategy and outreach, decides who to ask next, starting with universities and Gen ZX journalists.",
+        "nodes": [
+          {
+            "id": "empty-journalist-chair",
+            "label": "The empty journalist chair",
+            "kind": "claim",
+            "summary": "Every role in the PrompTugal newsroom has agents; none yet has a journalist."
+          },
+          {
+            "id": "curiosity-first",
+            "label": "Curiosity first",
+            "kind": "method",
+            "summary": "Explore a technology that changes your industry before deciding you dislike it."
+          },
+          {
+            "id": "why-not-dancing",
+            "label": "Why they are not dancing",
+            "kind": "concept",
+            "summary": "Hypotheses: no time, gutted newsrooms, fear, subscription strategy, asking in the wrong places."
+          },
+          {
+            "id": "respecting-blocks",
+            "label": "Respecting AI crawler blocks",
+            "kind": "example",
+            "summary": "A regional news site disallows Claude; the desk removed the item and now only links to it."
+          },
+          {
+            "id": "universities-first",
+            "label": "Universities first",
+            "kind": "method",
+            "summary": "Reach journalism schools, then Gen Z starting out and Gen X not ready to stop."
+          }
+        ],
+        "edges": [
+          {
+            "from": "why-not-dancing",
+            "to": "empty-journalist-chair",
+            "rel": "depends-on"
+          },
+          {
+            "from": "universities-first",
+            "to": "why-not-dancing",
+            "rel": "depends-on"
+          },
+          {
+            "from": "curiosity-first",
+            "to": "empty-journalist-chair",
+            "rel": "extends"
+          },
+          {
+            "from": "respecting-blocks",
+            "to": "why-not-dancing",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "generation-zx",
+            "a-call-for-help",
+            "where-journalists-start",
+            "the-jobs-were-already-going",
+            "paid-by-the-read",
+            "newsrooms-on-open-data"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "is unchanged at 17%",
+            "why": "Reuters Institute Digital News Report 2026."
+          },
+          {
+            "text": "a cancer that attaches itself in an intellectual property sense to everything it touches",
+            "why": "Steve Ballmer, Chicago Sun-Times, 1 June 2001, via The Register."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-economics-of-a-zero-day",
+      "title": "The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-economics-of-a-zero-day.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-economics-of-a-zero-day.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-economics-of-a-zero-day.webp",
+      "teaser": "Why we see so few zero-days: six tests before one pays an attacker, every exploit sent is a blueprint, and researchers are paid for just two.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "security",
+        "zero-day",
+        "vulnerabilities",
+        "economics",
+        "bug-bounty",
+        "researchers",
+        "open-source",
+        "obscurity",
+        "article"
+      ],
+      "links_out": [
+        "the-identity-lost-at-the-gate"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "zd-tests.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zd-tests.webp",
+          "caption": "Six tests before a zero-day pays an attacker, and the short path that pays a researcher.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-economics-of-a-zero-day",
+        "teaser": "Why we see so few zero-days: six tests before one pays an attacker, every exploit sent is a blueprint, and researchers are paid for just two.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "A zero-day pays an attacker only if it is reachable, exists, is found first, works reliably, stays silent and keeps value over time, and even then it is one step in a chain whose every use publishes its blueprint; researchers need only find it first, so bug bounties are where the economics are positive, and mission-critical systems should not rely on obscurity.",
+        "nodes": [
+          {
+            "id": "six-tests",
+            "label": "Six tests before a zero-day pays",
+            "kind": "method",
+            "summary": "Reachable, exists, first, reliable, silent, and valuable over time."
+          },
+          {
+            "id": "exploit-blueprint",
+            "label": "Every exploit is a blueprint",
+            "kind": "concept",
+            "summary": "Sending an exploit sends its instructions; once seen it can be copied and reused."
+          },
+          {
+            "id": "not-a-cloak",
+            "label": "Not an invisibility cloak",
+            "kind": "concept",
+            "summary": "A zero-day is one step in a chain; Stuxnet and Triangulation each used four."
+          },
+          {
+            "id": "researchers-positive",
+            "label": "Researchers: where the maths works",
+            "kind": "claim",
+            "summary": "A researcher needs only to find it first, and is paid in money, credibility and jobs."
+          },
+          {
+            "id": "no-obscurity",
+            "label": "No security by obscurity",
+            "kind": "claim",
+            "summary": "Mission-critical systems should not depend on secret implementations (Kerckhoffs, NIST)."
+          }
+        ],
+        "edges": [
+          {
+            "from": "exploit-blueprint",
+            "to": "six-tests",
+            "rel": "extends"
+          },
+          {
+            "from": "not-a-cloak",
+            "to": "six-tests",
+            "rel": "extends"
+          },
+          {
+            "from": "researchers-positive",
+            "to": "six-tests",
+            "rel": "depends-on"
+          },
+          {
+            "from": "no-obscurity",
+            "to": "exploit-blueprint",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-identity-lost-at-the-gate",
+            "a-container-per-user"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "approximately 5.7 percent have been publicly discovered and disclosed by another entity",
+            "why": "Ablon and Bogart, RAND, 2017."
+          },
+          {
+            "text": "System security should not depend on the secrecy of the implementation or its components.",
+            "why": "NIST SP 800-123, 2008."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "generation-zx",
+      "title": "Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/generation-zx.html",
+      "markdown": "https://newsroom.sgit.ai/articles/generation-zx.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/generation-zx.webp",
+      "teaser": "Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "generation-zx",
+        "generation-z",
+        "generation-x",
+        "founders",
+        "careers",
+        "startups",
+        "talent",
+        "capital",
+        "book",
+        "article"
+      ],
+      "links_out": [
+        "discovering-the-book",
+        "ten-days-at-web-summit"
+      ],
+      "links_in": [
+        "where-are-the-gen-zx-journalists"
+      ],
+      "figures": [
+        {
+          "file": "zx-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zx-phases.webp",
+          "caption": "Two generations at the start of something, the one in between in a different phase, and what agents change.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "generation-zx",
+        "teaser": "Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "Generation Z and Generation X are both at the start of something, while the generation in between is in a different phase; with agents, these two will found many of the next companies, and the centre of gravity moves from capital to the talent that cares about the problem.",
+        "nodes": [
+          {
+            "id": "generation-zx",
+            "label": "Generation ZX",
+            "kind": "concept",
+            "summary": "Gen Z entering work and Gen X still in the game: the two generations at the start of something."
+          },
+          {
+            "id": "talent-not-capital",
+            "label": "Talent, not capital",
+            "kind": "claim",
+            "summary": "The next companies will be driven by the people who care about the domain problem, not by capital."
+          },
+          {
+            "id": "founder-age",
+            "label": "Founders are older than people think",
+            "kind": "example",
+            "summary": "Average founder age at founding 41.9; 45.0 for the top 0.1% by growth (Azoulay et al., 2020)."
+          },
+          {
+            "id": "entry-level-squeeze",
+            "label": "Fewer entry-level doors",
+            "kind": "example",
+            "summary": "Employment for 22 to 25 year olds in AI-exposed occupations about 19% below trend (Stanford, 2026)."
+          },
+          {
+            "id": "zx-professional",
+            "label": "The ZX professional",
+            "kind": "concept",
+            "summary": "Professionals in the same two generations who scale what they do with agents."
+          }
+        ],
+        "edges": [
+          {
+            "from": "talent-not-capital",
+            "to": "generation-zx",
+            "rel": "depends-on"
+          },
+          {
+            "from": "generation-zx",
+            "to": "founder-age",
+            "rel": "extends"
+          },
+          {
+            "from": "generation-zx",
+            "to": "entry-level-squeeze",
+            "rel": "extends"
+          },
+          {
+            "from": "zx-professional",
+            "to": "generation-zx",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "discovering-the-book",
+            "generation-z-developers-again",
+            "ten-days-at-web-summit",
+            "production-ai-experience",
+            "where-are-the-gen-zx-journalists"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The average founder was 41.9 years old",
+            "why": "ITIF summary of Azoulay et al., 3 December 2018."
+          },
+          {
+            "text": "now stands about 19% below where it would be",
+            "why": "Stanford Digital Economy Lab, August 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-container-per-user",
       "title": "A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data",
       "date": "2026-12-10",
@@ -214,6 +582,7 @@
         "the-debt-has-come-due"
       ],
       "links_in": [
+        "the-economics-of-a-zero-day",
         "a-container-per-user"
       ],
       "figures": [
@@ -4760,6 +5129,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "where-are-the-gen-zx-journalists",
         "repos-built-to-be-used"
       ],
       "figures": [
@@ -8277,6 +8647,7 @@
         "promptugal-news-the-next-phase"
       ],
       "links_in": [
+        "where-are-the-gen-zx-journalists",
         "where-journalists-start"
       ],
       "figures": [
@@ -23336,6 +23707,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "where-are-the-gen-zx-journalists",
         "where-journalists-start",
         "the-jobs-were-already-going",
         "a-page-we-never-charge",
@@ -23509,6 +23881,7 @@
         "paid-by-the-read"
       ],
       "links_in": [
+        "where-are-the-gen-zx-journalists",
         "our-work-and-ycs-requests",
         "ten-days-to-a-data-platform",
         "from-a-feed-to-meaning"
@@ -34674,6 +35047,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "generation-zx",
         "where-journalists-start",
         "twenty-domains-one-link",
         "meet-the-a-team",
@@ -55096,6 +55470,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "where-are-the-gen-zx-journalists",
         "more-roles-not-fewer",
         "where-journalists-start"
       ],
@@ -70970,6 +71345,7 @@
         "the-graphs-books"
       ],
       "links_in": [
+        "generation-zx",
         "a-book-told-by-its-cast",
         "a-pull-request-by-another-name",
         "generation-z-developers-again"
