@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-222 articles, newest first.
+223 articles, newest first.
 
 ## December 2026
 
+- [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](../../articles/glucose-in-the-air.md), 2026-12-10, 6 min.
 - [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](../../articles/where-are-the-gen-zx-journalists.md), 2026-12-10, 7 min.
 - [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](../../articles/the-economics-of-a-zero-day.md), 2026-12-10, 8 min.
 - [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](../../articles/generation-zx.md), 2026-12-10, 6 min.

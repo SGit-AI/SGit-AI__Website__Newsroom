@@ -14,13 +14,36 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-606 of 606 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+607 of 607 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-606 articles, 3301 links between them (5334 mentions in all). 543 articles cite an earlier one; 155 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (44 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 16 articles not yet linked either way.
+607 articles, 3303 links between them (5336 mentions in all). 544 articles cite an earlier one; 155 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (44 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 16 articles not yet linked either way.
+
+## [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](glucose-in-the-air.md)
+
+2026-12-10 · Agents & policyNews & evidence
+
+Medical device vendors that ignore good-faith researchers show compliance still lacks consequences, and reverse engineering makes testing slow and inconclusive; a protocol that gives good-faith researchers code, documents and test units would apply the economics of research to devices patients depend on.
+
+*[diagram]*
+**concept**claim**method**example
+
+**5 nodes, 4 edges**
+
+- **An access protocol for researchers** (method) Good-faith researchers get code, documents, test units and keys under a disclosure agreement.
+- **Vendor silence** (claim) Vendors of vulnerable medical devices ignoring reports shows compliance lacks consequences.
+- **Glucose in the Air** (example) Doyensec, Black Hat Europe 2026: four CGMs, two vulnerable to nearby attackers.
+- **Secure or unlucky?** (concept) A time-boxed external test cannot prove that a vulnerability is absent.
+- **Users are not the testers** (claim) Patients should not carry the risk of untested devices; luck is not a defence.
+
+> the same secret lives in both the mobile app and the sensor firmware Górkiewicz and Ouad, Black Hat Europe 2026 takeaways.
+
+> none of us can do our job in a bubble. Chris Tyberg, Abbott, 21 August 2019.
+
+builds on [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](#the-economics-of-a-zero-day), [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](#accountable-all-the-way-up).
 
 ## [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](where-are-the-gen-zx-journalists.md)
 
@@ -66,7 +89,7 @@ A zero-day pays an attacker only if it is reachable, exists, is found first, wor
 
 > System security should not depend on the secrecy of the implementation or its components. NIST SP 800-123, 2008.
 
-builds on [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](#the-identity-lost-at-the-gate).
+builds on [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](#the-identity-lost-at-the-gate); continued by [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](#glucose-in-the-air).
 
 ## [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md)
 
@@ -1017,7 +1040,7 @@ Writing an agent's scope down first is necessary but a rule cannot be accountabl
 
 > You cannot deny a risk. You can only say how long you accept it. risks.sgit.ai.
 
-builds on [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](#classifying-our-own-control-incidents), [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](#see-the-storm-coming), [Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it](#approve-at-altitude), [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](#approved-business-mandates); continued by [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](#five-questions-the-evening-before), [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](#production-ai-experience), [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](#documented-or-working).
+builds on [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](#classifying-our-own-control-incidents), [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](#see-the-storm-coming), [Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it](#approve-at-altitude), [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](#approved-business-mandates); continued by [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](#glucose-in-the-air), [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](#five-questions-the-evening-before), [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](#production-ai-experience), [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](#documented-or-working).
 
 ## [See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning](see-the-storm-coming.md)
 

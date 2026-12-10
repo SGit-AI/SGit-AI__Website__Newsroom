@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,928 | first published | this release | [current](../the-economics-of-a-zero-day.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,928 | first published | [`81f2becb5`](https://github.com/SGit-AI/SGit-AI__Website/commit/81f2becb56ec22610bb5677b74776ee3916101f4) | [current](../the-economics-of-a-zero-day.md) |
 
 [← Back to the article](../the-economics-of-a-zero-day.md) · [All articles](../index.md)
 

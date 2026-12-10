@@ -119,6 +119,10 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#the-econom
 
 - [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](the-identity-lost-at-the-gate.md) One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.
 
+### Continued by
+
+- [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](glucose-in-the-air.md) Two of four glucose monitors at Black Hat could be read from nearby, one altered, and the vendors were slow to answer. Give researchers the code.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 607 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=607)

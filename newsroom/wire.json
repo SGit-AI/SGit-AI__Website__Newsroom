@@ -73,6 +73,37 @@
   ],
   "articles": [
     {
+      "slug": "glucose-in-the-air",
+      "title": "Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it",
+      "date": "2026-12-10",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/glucose-in-the-air.html",
+      "markdown": "https://newsroom.sgit.ai/articles/glucose-in-the-air.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/glucose-in-the-air.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/glucose-in-the-air.json",
+      "teaser": "Two of four glucose monitors at Black Hat could be read from nearby, one altered, and the vendors were slow to answer. Give researchers the code.",
+      "summary": "At Black Hat Europe today, two researchers from Doyensec presented a comparison of four continuous glucose monitors. In two of them, an attacker close to the patient could steal live readings, and in one could tamper with calibration values; the same secret lived in both the mobile app and the sensor firmware. The other two vendors anchored trust properly from the start. Two things about this worry me. First, the vendors of the vulnerable devices ignored the researchers; in Dark Reading's words, they \"aren't rushing to fix them\". That should not be possible for a medical device, and it says something is still broken in how compliance works. Second, the researchers spent two months reverse engineering, which is very inefficient. For the two devices where they found nothing: were they secure, or were the researchers unlucky? Following my article on the economics of a zero-day, I think there is a big opportunity here: a protocol that gives anyone on the good side, motivated to spend the time, access to the code and the documents. These devices are used by our families. Users should not be the testers, and luck, or attackers not looking, cannot be a defence.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "security",
+        "medical-devices",
+        "glucose-monitors",
+        "black-hat",
+        "disclosure",
+        "researchers",
+        "regulation",
+        "obscurity",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "where-are-the-gen-zx-journalists",
       "title": "Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask",
       "date": "2026-12-10",
