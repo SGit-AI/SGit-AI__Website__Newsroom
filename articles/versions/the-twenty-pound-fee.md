@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 2,423 | first published | this release | [current](../the-twenty-pound-fee.md) |
+| **v1.0.0** | 2026-12-10 | published | 2,423 | first published | [`e03d3357b`](https://github.com/SGit-AI/SGit-AI__Website/commit/e03d3357b0c1343109bc0109239d3c8263364f2b) | [current](../the-twenty-pound-fee.md) |
 
 [← Back to the article](../the-twenty-pound-fee.md) · [All articles](../index.md)
 

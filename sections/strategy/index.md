@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-228 articles, newest first.
+229 articles, newest first.
 
 ## December 2026
 
+- [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](../../articles/the-refund-desk-proof.md), 2026-12-10, 7 min.
 - [The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me](../../articles/the-twenty-pound-fee.md), 2026-12-10, 9 min.
 - [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](../../articles/the-venn-of-a-follow-up.md), 2026-12-10, 6 min.
 - [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](../../articles/the-technical-engine.md), 2026-12-10, 6 min.
