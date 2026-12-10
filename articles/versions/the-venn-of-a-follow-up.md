@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,514 | first published | this release | [current](../the-venn-of-a-follow-up.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,514 | first published | [`1b63cc38a`](https://github.com/SGit-AI/SGit-AI__Website/commit/1b63cc38aadbc039bfcae617650da67adfc4012e) | [current](../the-venn-of-a-follow-up.md) |
 
 [← Back to the article](../the-venn-of-a-follow-up.md) · [All articles](../index.md)
 

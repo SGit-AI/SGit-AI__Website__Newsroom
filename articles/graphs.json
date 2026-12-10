@@ -55,6 +55,152 @@
   ],
   "articles": [
     {
+      "slug": "the-twenty-pound-fee",
+      "title": "The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-twenty-pound-fee.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-twenty-pound-fee.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-twenty-pound-fee.webp",
+      "teaser": "£300 a month, about £15 a use, two years, and three £20-sized rules that lost me. A fine should change behaviour, not make money; an agent could have kept me.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "subscriptions",
+        "customers",
+        "retention",
+        "strategy",
+        "agents",
+        "behaviour-policies",
+        "article"
+      ],
+      "links_out": [
+        "when-the-customer-becomes-the-commodity",
+        "every-rule-needs-a-control"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gw-ledger.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-ledger.webp",
+          "caption": "One £20 fee against what this customer is worth: £300 a month, £3,600 a year.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-ai1.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-ai1.webp",
+          "caption": "The customer's view: goodwill rises, then falls a step with each small charge.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-ai3.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-ai3.webp",
+          "caption": "An illustrative pay-up-to-a-cap plan, and the monthly message an agent could send.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-ai2.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-ai2.webp",
+          "caption": "A few £20 fees on one side; a year of a loyal member, referrals and retention on the other.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-twenty-pound-fee",
+        "teaser": "£300 a month, about £15 a use, two years, and three £20-sized rules that lost me. A fine should change behaviour, not make money; an agent could have kept me.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Small fees on loyal subscribers spend goodwill worth far more than they earn; fines should deter costly behaviour, not raise revenue, and an agent that watches each membership can keep customers happy only if its behaviour policy puts the customer first.",
+        "nodes": [
+          {
+            "id": "loyal-customer",
+            "label": "A profitable loyal customer",
+            "kind": "example",
+            "summary": "£300 a month, about 20 uses a month, many in sessions that were not full."
+          },
+          {
+            "id": "three-fees",
+            "label": "Three small rules",
+            "kind": "example",
+            "summary": "£20 to cancel even with notice, £20 to pause, 30 days to move down a plan."
+          },
+          {
+            "id": "fine-for-behaviour",
+            "label": "Fines are for behaviour",
+            "kind": "claim",
+            "summary": "A fine should deter a costly behaviour; when it makes money, it makes money from customers."
+          },
+          {
+            "id": "goodwill-arithmetic",
+            "label": "The arithmetic of goodwill",
+            "kind": "concept",
+            "summary": "One year of the customer equals 180 fees; retention is cheaper than acquisition."
+          },
+          {
+            "id": "cap-model",
+            "label": "Pay up to a cap",
+            "kind": "method",
+            "summary": "Charge each month for the plan the use fits, up to a cap, without being asked."
+          },
+          {
+            "id": "membership-agent",
+            "label": "A membership agent with a policy",
+            "kind": "method",
+            "summary": "An agent that adjusts plans and waives fees, guided by a policy that puts the customer first."
+          }
+        ],
+        "edges": [
+          {
+            "from": "three-fees",
+            "to": "loyal-customer",
+            "rel": "depends-on"
+          },
+          {
+            "from": "goodwill-arithmetic",
+            "to": "fine-for-behaviour",
+            "rel": "extends"
+          },
+          {
+            "from": "membership-agent",
+            "to": "fine-for-behaviour",
+            "rel": "depends-on"
+          },
+          {
+            "from": "membership-agent",
+            "to": "goodwill-arithmetic",
+            "rel": "extends"
+          },
+          {
+            "from": "membership-agent",
+            "to": "cap-model",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "when-the-customer-becomes-the-commodity",
+            "every-rule-needs-a-control"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The point of a fine is deterrence: to change behaviour.",
+            "why": "The article, A fine is for behaviour."
+          },
+          {
+            "text": "The technology makes it possible. What you ask it to do decides whether your customers are happy.",
+            "why": "The article, The agent."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-venn-of-a-follow-up",
       "title": "The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs",
       "date": "2026-12-10",
@@ -1988,6 +2134,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "the-twenty-pound-fee",
         "the-technical-engine",
         "give-your-agents-a-licence"
       ],
@@ -70630,6 +70777,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "the-twenty-pound-fee",
         "decide-then-buy",
         "the-graph-companies"
       ],
