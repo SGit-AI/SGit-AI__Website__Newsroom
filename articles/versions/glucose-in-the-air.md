@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,621 | first published | this release | [current](../glucose-in-the-air.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,621 | first published | [`2ec4d259f`](https://github.com/SGit-AI/SGit-AI__Website/commit/2ec4d259f3dbb5bc1079e2a45a72453d0be40579) | [current](../glucose-in-the-air.md) |
 
 [← Back to the article](../glucose-in-the-air.md) · [All articles](../index.md)
 

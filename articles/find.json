@@ -75,7 +75,7 @@
     }
    ],
    "count": 94,
-   "secondary_count": 125,
+   "secondary_count": 126,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -143,7 +143,7 @@
      "why": "Where the argument lands on 11 October: agents will pay to read, because it is cheaper than not paying."
     }
    ],
-   "count": 76,
+   "count": 77,
    "secondary_count": 60,
    "series": [
     "reading-meter",
@@ -187,11 +187,11 @@
  ],
  "topics_today": {
   "agents-and-policy": 377,
-  "vaults-and-method": 141,
+  "vaults-and-method": 142,
   "news-and-evidence": 97,
   "startups-and-strategy": 244,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 174
+  "site-and-engineering": 175
  },
  "vocabulary": [
   {
@@ -641,7 +641,7 @@
     ],
     [
      "sessions",
-     6
+     7
     ],
     [
      "prompts",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 54
+   "count": 55
   },
   {
    "id": "multi-agent",
@@ -1496,7 +1496,7 @@
     ],
     [
      "librarian",
-     4
+     5
     ],
     [
      "cartographer",
@@ -1547,7 +1547,7 @@
      5
     ]
    ],
-   "count": 75
+   "count": 76
   },
   {
    "id": "agent-readable-web",
@@ -1557,11 +1557,11 @@
    "absorbs": [
     [
      "tokens",
-     14
+     15
     ],
     [
      "compression",
-     2
+     3
     ],
     [
      "llms-txt",
@@ -1569,7 +1569,7 @@
     ],
     [
      "markdown",
-     1
+     2
     ],
     [
      "webmcp",
@@ -1580,7 +1580,7 @@
      1
     ]
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "startups",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   600,
+   601,
    "format"
   ],
   [
    "agents",
-   285,
+   286,
    "too broad to choose from"
   ],
   [
@@ -1866,6 +1866,11 @@
    "format"
   ],
   [
+   "lets",
+   2,
+   "unclear or one-off word"
+  ],
+  [
    "metrics",
    2,
    "too broad to choose from"
@@ -1909,11 +1914,6 @@
    "intro",
    1,
    "format"
-  ],
-  [
-   "lets",
-   1,
-   "unclear or one-off word"
   ],
   [
    "mermaid",
@@ -3669,7 +3669,7 @@
   ],
   [
    "json",
-   1
+   2
   ],
   [
    "karpathy",
@@ -3705,7 +3705,7 @@
   ],
   [
    "knowledge-graphs",
-   7
+   8
   ],
   [
    "knowledge-management",
@@ -5915,7 +5915,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 519,
+   "analysis": 520,
    "business-plan": 6,
    "rfc": 1,
    "response": 35,
@@ -5926,10 +5926,42 @@
  },
  "raw_tags": {
   "distinct": 1234,
-  "uses": 5414,
-  "singletons": 666
+  "uses": 5424,
+  "singletons": 663
  },
  "articles": {
+  "markdown-is-compression-you-control": {
+   "desk": "news",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 5, next Building with agents 2",
+   "tags": [
+    "agent-readable-web",
+    "the-newsroom",
+    "agent-tooling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1442,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "The question",
+    "What we measured",
+    "Compression you control",
+    "Ask the librarian",
+    "Graphs keep the meaning",
+    "Smaller agents, fewer tokens",
+    "Never let compaction decide",
+    "Load, extract, transform, save",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "glucose-in-the-air": {
    "desk": "security",
    "desk2": "news",

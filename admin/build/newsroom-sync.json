@@ -388,6 +388,7 @@
    "admin/content/articles/graphs/looking-for-a-job.json": "86d1e90cdd0fefcb40cd594b81798580d536a30cf060ddfd933c61af04887d5a",
    "admin/content/articles/graphs/lovable-with-sharness.json": "fe5b00f69b45ce710d17fe9bdf3d55886d4e935b9e1f410eeab17a7997a0950e",
    "admin/content/articles/graphs/maintaining-the-core-platforms.json": "e4bf4ad96b593cd962ea428c5d6677c742ed3c13e47b9366aa0f38c2adb88402",
+   "admin/content/articles/graphs/markdown-is-compression-you-control.json": "077075a0f2043de75efdc432284fc86ad2c24e518b05cbc5dc8914c2ec3592d5",
    "admin/content/articles/graphs/meet-the-a-team.json": "4ee704b7b793061a9d94ad1cfd2d1c83e6a9aea9040468757187ff5da933c8ef",
    "admin/content/articles/graphs/meetscribe.json": "d38756145a907a21283e70ee4bfd93fbae1975e375508e4e35d1493ac86664b9",
    "admin/content/articles/graphs/memory-is-a-lifecycle.json": "c7166b1a8ca051fd89a84ed7c0509cb421b299a3fa925f8487a354f6632cd331",
@@ -1433,6 +1434,8 @@
    "admin/content/articles/images/mc-buys.webp": "36deb570cd29a087821e850756656aab7d297f43c6eedf80c42166630984ef08",
    "admin/content/articles/images/mc-coauthors.webp": "2b62726709147956fe6dd152032c73bc802ad459b605aba7d0b8f583d67639ee",
    "admin/content/articles/images/mc-curtain.webp": "b048cff943638819d0e96c03ab382732f0fd60c9e717f4c6c4aa0e6cd8ebd648",
+   "admin/content/articles/images/mc-formats.webp": "0863e9bcdd4ab4d32e5e4237da2c7e7f2bb3d54e56ab1f602efae8c8a53e75d1",
+   "admin/content/articles/images/mc-layers.webp": "535e4c2078e92323ed875aded77833f6e4881107aba02157c3bdc04cfb43e5a1",
    "admin/content/articles/images/mc-ledger.webp": "e2f60e63881fadf189df2bc0dabde56eeaefa552ca2cff1957fea575abb6ecba",
    "admin/content/articles/images/mc-loop.webp": "cfe02a0ef7e38a994b94755eb3dfaac9c151abcf0e9f222d68c95c15bba2f637",
    "admin/content/articles/images/mc-map.webp": "265714614a4fb83aa92ac8094d3aa30f621e1b4e0d3e915716ccbc0744295334",
@@ -2369,6 +2372,7 @@
    "admin/content/articles/looking-for-a-job.md": "be42d70a2f6d40de14edfc0e564bc3f46fbdfcae4a14e2d08f55d31102d91e43",
    "admin/content/articles/lovable-with-sharness.md": "cbfb160c608844a60ba13b98b6185b1f320f4dc0cb707af4d1a78746805c9ac5",
    "admin/content/articles/maintaining-the-core-platforms.md": "936207cfe795fd82a0e89e4d337247106373155f32f7f95e31d21ec19d22e6af",
+   "admin/content/articles/markdown-is-compression-you-control.md": "af925f2fa56ba62673c45501fdef5441fe4820ac082b52e90b40e1927c15ef6c",
    "admin/content/articles/meet-the-a-team.md": "5636849b014802431e968d2373296915842654ad8dc62cdcf4837b8cf921a577",
    "admin/content/articles/meetscribe.md": "993cf633d79580d17c614ac309a2b5ff16400b9ad221146c78712e3fb58fbe5d",
    "admin/content/articles/memory-is-a-lifecycle.md": "53d9a43d506428664557d30f1dde5049b132aac4277cb1faaa59be3af3525d52",
@@ -2701,7 +2705,7 @@
    "admin/content/articles/summaries/gaining-speed.json": "e6e69af6a8087a94e40f31ccb80be31f9837554f02077a91b94f289ce2e43a1c",
    "admin/content/articles/summaries/generation-z-developers-again.json": "9e42fb6f9e7534680bd369ce29e5f7c0253e6829a4651df12d7ad353d4322ba9",
    "admin/content/articles/summaries/generation-zx.json": "9c55501373a980ba4e9777fb75253a19f9b032321ab937da1271ed93dc66f361",
-   "admin/content/articles/summaries/glucose-in-the-air.json": "0da2d5d8370e2dc8bfdf07b8c2d391ab77d7c3d3f784a5f27aa9178a1716ef2c",
+   "admin/content/articles/summaries/glucose-in-the-air.json": "6ed755cf15811de0c7965b8e966ffd9b9e3aae66c6c636095880651bc58ac693",
    "admin/content/articles/summaries/going-live-with-the-reading-meter.json": "b94d88519a67a6a0d62825b820d7a3724bbe004e8eff2d6e1419f3e7a5d2d05b",
    "admin/content/articles/summaries/governance-from-zero.json": "0a6e09a87c0aa9a178a2d6dc3dc4630c9235bdc6e7aca3fe4a978150280419d4",
    "admin/content/articles/summaries/governed-semi-autonomous-development-read-here.json": "01b3a6a54b6681d2373475fdc4c983e6f6c5967077676a98a6f3ca8bf0e55984",
@@ -2766,6 +2770,7 @@
    "admin/content/articles/summaries/looking-for-a-job.json": "ab35f997111ac84fad11761e15c34d0998eb1c0bc39a29320e13d82b9752b3ef",
    "admin/content/articles/summaries/lovable-with-sharness.json": "10828c3d9a8b29b18317f5d627ee6b8301399814a2497f21687601bddaef7e3f",
    "admin/content/articles/summaries/maintaining-the-core-platforms.json": "d67b36b873f507a50b6c0b8bc520683f30bb2b7180a24f51417c8e0982794b1c",
+   "admin/content/articles/summaries/markdown-is-compression-you-control.json": "7c22436d42816ecf90e76736ddb11aa452967099d87984bd220c6f4d27384458",
    "admin/content/articles/summaries/meet-the-a-team.json": "c3396839afe9efb741811c2c9594f466590edc883aaf45e31fd2946c7d15001a",
    "admin/content/articles/summaries/meetscribe.json": "2cc6889f4d062a3af049c6272b60603293e1c8fc857c15ab2e5c7865fc2d33ed",
    "admin/content/articles/summaries/memory-is-a-lifecycle.json": "56289f68c593c318f52b43298a7249307371b26fb20fba19d0303bc1ed052108",
@@ -3396,10 +3401,10 @@
   }
  ],
  "counts": {
-  "files": 8487,
-  "pages": 1921,
-  "articles": 607,
-  "verbatim": 4037,
+  "files": 8497,
+  "pages": 1923,
+  "articles": 608,
+  "verbatim": 4042,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -3652,13 +3657,13 @@
   },
   "articles/a-film-about-refreshing-a-session.html": {
    "from": "articles/a-film-about-refreshing-a-session.html",
-   "sha256_source": "8a43c0c59a027aa38345882173145d49ee3ef64cacb20969bbd09c8062d1b718",
-   "sha256": "46cfbd51d0c5f464c8969230c20a7c2a7c508011c78343c9395eac4807034afa"
+   "sha256_source": "78680d98defd84f2a2b129999d6b881d5624fa640a585e7d4e3e6396d9d8b00a",
+   "sha256": "fef877e344e2cb570f74c556f1d5bcee3bd9002dbdd134dc2a6689b2684cc766"
   },
   "articles/a-film-about-refreshing-a-session.md": {
    "from": "articles/a-film-about-refreshing-a-session.md",
-   "sha256_source": "196531992a621adc4e988130cd44f31aa7f374d4d02365861163da6228cd895b",
-   "sha256": "3d6fdc0c472c199f1cc1e6cadeb096e1fda75a009f4ab2cc1ea33d523eb2ad6e"
+   "sha256_source": "87d82b08962a936b1632036c56f16a57353212873a4c2c03e6b24bea07bb770f",
+   "sha256": "992733688dd497d99f1a9a36f6840d053332ab3101e57908a12c777a7eadf347"
   },
   "articles/a-film-studio-on-a-laptop.html": {
    "from": "articles/a-film-studio-on-a-laptop.html",
@@ -4412,13 +4417,13 @@
   },
   "articles/any-data-with-any-data.html": {
    "from": "articles/any-data-with-any-data.html",
-   "sha256_source": "84c7820607d334eeba9cf3dd22116855508929ec5bf46c3e38f89ab619272280",
-   "sha256": "bae83e75f6d78d3f5797dbdaaf8aeb8ab868ae5d59d26dfdfe2c431076db808a"
+   "sha256_source": "5c49cf1e2e78ec0092a76a04bc4416bb7bb68c18b1b165130a85126213c31752",
+   "sha256": "96ee222900a23d4fc61f9ce36f608e3d5836d352a0b13572c7fcac56439948c3"
   },
   "articles/any-data-with-any-data.md": {
    "from": "articles/any-data-with-any-data.md",
-   "sha256_source": "d154c636c417c6c973560f9ceacc32d339a429098fe2b6a45d8cdb571d702489",
-   "sha256": "495ae105da3d0b5e67dec5547d42b3e0d0d0761fdb3b91ec946a68fff0b8d3b0"
+   "sha256_source": "0ef1d64eb48d79e59433d665da53176d4c6e9355ba43fbb4ca2c838592ead7b5",
+   "sha256": "01e440a3755ffd8bef6984fb1713bec0ccba67b5efe3d25edf832dbc07353ee7"
   },
   "articles/application-behaviour-policies.html": {
    "from": "articles/application-behaviour-policies.html",
@@ -4532,8 +4537,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "d0cf1bfb7cc6d6daa71ea2f95356f81b9863b040d3a97b5aad9933a9f07f0a1a",
-   "sha256": "d0cf1bfb7cc6d6daa71ea2f95356f81b9863b040d3a97b5aad9933a9f07f0a1a"
+   "sha256_source": "a45291801919b4254ec21bbe0f37bdf190ae1993731730de0a204a005889dd8e",
+   "sha256": "a45291801919b4254ec21bbe0f37bdf190ae1993731730de0a204a005889dd8e"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -4577,8 +4582,8 @@
   },
   "articles/banners/009-the-newsroom-as-a-business.jpg": {
    "from": "articles/banners/009-the-newsroom-as-a-business.jpg",
-   "sha256_source": "69bf76e851d39aaddf07a2ea1003748d864c43022e8449d643b37841d4641560",
-   "sha256": "69bf76e851d39aaddf07a2ea1003748d864c43022e8449d643b37841d4641560"
+   "sha256_source": "3e5e4510ed5b90d24a60d988fa9e69d289b1cf63d7965b73673bf60f0624fe51",
+   "sha256": "3e5e4510ed5b90d24a60d988fa9e69d289b1cf63d7965b73673bf60f0624fe51"
   },
   "articles/banners/a-belgium-of-new-emissions.jpg": {
    "from": "articles/banners/a-belgium-of-new-emissions.jpg",
@@ -5882,8 +5887,13 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "40a65b4a5510feeadf3b2c7bda7a405f420b2059e0e2ad46564cc962d2ee547b",
-   "sha256": "40a65b4a5510feeadf3b2c7bda7a405f420b2059e0e2ad46564cc962d2ee547b"
+   "sha256_source": "370c86b376ea7b181cfbd4a39ddfc2ce28e6462134112022cefaa7c9dcfcd514",
+   "sha256": "370c86b376ea7b181cfbd4a39ddfc2ce28e6462134112022cefaa7c9dcfcd514"
+  },
+  "articles/banners/markdown-is-compression-you-control.jpg": {
+   "from": "articles/banners/markdown-is-compression-you-control.jpg",
+   "sha256_source": "90cd7058dcf4a6d2be8c535e550d4999eba0d832b7d792995c02d66771eacb20",
+   "sha256": "90cd7058dcf4a6d2be8c535e550d4999eba0d832b7d792995c02d66771eacb20"
   },
   "articles/banners/meet-the-a-team.jpg": {
    "from": "articles/banners/meet-the-a-team.jpg",
@@ -6662,8 +6672,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "bd1f5a13c1a85bf5fcde865194895555974c7f6cb87e765e29125b0cd3bb4490",
-   "sha256": "bd1f5a13c1a85bf5fcde865194895555974c7f6cb87e765e29125b0cd3bb4490"
+   "sha256_source": "3c1301e9f616d71866738c5ea47bc1f8f8f4385d123164576fe71160818166f7",
+   "sha256": "3c1301e9f616d71866738c5ea47bc1f8f8f4385d123164576fe71160818166f7"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -9055,6 +9065,11 @@
    "sha256_source": "963399652de9f8ae4edc3d9581348b6f9d493f9580e8a315a03b93e331072e18",
    "sha256": "963399652de9f8ae4edc3d9581348b6f9d493f9580e8a315a03b93e331072e18"
   },
+  "articles/cards/markdown-is-compression-you-control.webp": {
+   "from": "articles/cards/markdown-is-compression-you-control.webp",
+   "sha256_source": "c81a217f80f651d652a458caf2abf7a8e0740ba9c07e39fc5dd173bdfc4e17f7",
+   "sha256": "c81a217f80f651d652a458caf2abf7a8e0740ba9c07e39fc5dd173bdfc4e17f7"
+  },
   "articles/cards/meet-the-a-team.webp": {
    "from": "articles/cards/meet-the-a-team.webp",
    "sha256_source": "8bb6b48d1b7efe3e631ab994bf728359347777786bd8837a18735ddea25acb25",
@@ -10982,13 +10997,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "a5fe9b4d46f4202d12bcb67dfec444b1a51d9b004131a15b5ad3dd9707acea58",
-   "sha256": "1659157391fda8062e013de3ca7f2fca3d4b81d8a0cc74d6739563fccc68eb9f"
+   "sha256_source": "344e8d9322fac3ccc3c8eafcd3387d5ab6ea8865bf383e3413a9d14ba77cdc94",
+   "sha256": "6a5849323648cc7ddcebca9b787f758ce2d96844a4e9c4289695783d6681e0ba"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "eb551abaae98ff51912912b44749e50ce10467630a1de44b43d88928ffbbb3a1",
-   "sha256": "ac1cb419d9d6623d26027cedb9b8d3c484c83988f6e7ac0981832b783a708fc4"
+   "sha256_source": "f7a6b9aece0e39d916bc0a96ca9cd41a561f29760a6987296e851ce144ff3c23",
+   "sha256": "6890fb3a1a98ac19c62b47ecb2f427eb99fec6ee2aa32608e23da32bb9776503"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -11032,13 +11047,13 @@
   },
   "articles/compaction-we-control.html": {
    "from": "articles/compaction-we-control.html",
-   "sha256_source": "f1f5cf2aa81c82d015c5df0cecd25c87db73b3e4ddd4a609a9e8702212fe5195",
-   "sha256": "78ac29e65a36e605f2be8885009f7fedb3d664d503c838cea1fbadbb4b690a91"
+   "sha256_source": "aaff14ca791b4b8d96990bdc68253db486c643a62edf81d50d4e1d6d1a6eb382",
+   "sha256": "da1600027a91c9865f84e3189599a5b15a775a9b00ddd3da16d761c865c1075e"
   },
   "articles/compaction-we-control.md": {
    "from": "articles/compaction-we-control.md",
-   "sha256_source": "e8dac8ecc21b573b592a2a5a9e2c80e72a1a243a4d9d48d42b23e9a55d7532ee",
-   "sha256": "fd2503db25dc5a40668bde360f59e19d6ae06863140edbcafbba87cc34c6566b"
+   "sha256_source": "912537135e96b2f7a43badfbe14e62e6f63dbdfc3a272e387aa1a62f52b6d1ec",
+   "sha256": "ee415a81a816b3401161eea55e6ffecdfb23d5676d40248096d4c8c1e64758b7"
   },
   "articles/connect-your-dots-backwards.html": {
    "from": "articles/connect-your-dots-backwards.html",
@@ -11242,13 +11257,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "8ce82d6ced3d9641703e007d9c2c678a705e01da5fb5811583ef074f7bb8e290",
-   "sha256": "33bf6c480320ea561d86d82d2752a66138f92756749c539c086fce3e58acbef8"
+   "sha256_source": "afa2a36ef792ed3b252ac7042f2b11258a248d30f81a22e19904745bf20e1853",
+   "sha256": "a7dc33dac6ecdc82f76166d4cf251eba10ad16da46ac7483de663619163c7319"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "19f938d51babda36208969092ee3b4cfbf11b2a71d369244ee209e44e12ccc2c",
-   "sha256": "31a18320618545662b8ab895c818129783136b5d6e4daf49b0b637084d1395ff"
+   "sha256_source": "cbf35c2393db2afca293abd70548ee676a6ff04c8e4b105a19c3bb714ceebfe8",
+   "sha256": "47c2517691292d60b3594dfa9c7ca2cbc999a9de14dfe25177a0e3e572de43da"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -11462,8 +11477,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "e5e6b79e098719301f70d985b8bd7c50f1cd41d27b0df814a6869186bcab941a",
-   "sha256": "1c077f56aaa1d194b2ef72393cd061afc06e6cb3892ed79246375b5a2a6d57bc"
+   "sha256_source": "c2cd247bbf95c6348886500812ec36c16c370fa20767dbd4c9ced73d70c58e53",
+   "sha256": "731aa124be4b2da040f94b268a504719d214289b70cb0db64f4b3d6032cfc262"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -11777,18 +11792,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "5b47acd3be20876e38461cdb17a6df6f1070c8d0b2f229016a14e533b1322c7d",
-   "sha256": "5b131b26c4b40d7a6fa621b0383d252e213a43393557740e3fc97ab1fc1c79a6"
+   "sha256_source": "f86346b3b49ced34f7995e8507f609b256ad8e9756c6be425a9323fccd9a47cf",
+   "sha256": "203de153bd038181b6ccee14ccd568d520744fb0e8e4a1c38cb801415779538d"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "b6cf8f3ef7615d4c302d54ea1c84212730ced53833a9cf23defaf927837f7b20",
-   "sha256": "4f708aa13b9a57f53f39765052c456c551d15210513ac40067bc8194943af754"
+   "sha256_source": "b0c1b5cd44d8a5d2a996c5666aa488fabb60708e2a743b9c764f4348db062315",
+   "sha256": "761c84a57e91d331830a10c65f7036e14521da568b5a538f8a431f02662a6097"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "32a68ef1f9ab89665bd4d46919bb84eff45865d26bfb3bdd63c716a860324a6e",
-   "sha256": "f44af2202959edad092b1eb75f4d24be6d649d61cfedbf6ac0527f3f0e719798"
+   "sha256_source": "f027ec93b476eb04702758f9186d6c5dd974901fdfcd0a1f020e5bae1b328a54",
+   "sha256": "abdf11fdc9ed953fdf4e3f4813816ad9e79604643fc5b7fa1e01c256b10174ec"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -13024,6 +13039,11 @@
    "from": "articles/graphs/maintaining-the-core-platforms.json",
    "sha256_source": "b2818d4ebc3908b9c7b74122ccb8a5a46a338fce97fb77c37f2ead5d3fc3b29e",
    "sha256": "3870d8b0905ecf77d3a6c83a10554055a8eed5cb52853eb306a01346ff57a39b"
+  },
+  "articles/graphs/markdown-is-compression-you-control.json": {
+   "from": "articles/graphs/markdown-is-compression-you-control.json",
+   "sha256_source": "7e42c81ba3e72b67c63c771a019c11fa7189c6181f41a32ca0c93b2237a21a5a",
+   "sha256": "521d79ab6ebbf7acaf9b8d3246018daf67b375d1f11889f5fed734947c225109"
   },
   "articles/graphs/meet-the-a-team.json": {
    "from": "articles/graphs/meet-the-a-team.json",
@@ -19835,6 +19855,16 @@
    "sha256_source": "b048cff943638819d0e96c03ab382732f0fd60c9e717f4c6c4aa0e6cd8ebd648",
    "sha256": "b048cff943638819d0e96c03ab382732f0fd60c9e717f4c6c4aa0e6cd8ebd648"
   },
+  "articles/images/mc-formats.webp": {
+   "from": "articles/images/mc-formats.webp",
+   "sha256_source": "0863e9bcdd4ab4d32e5e4237da2c7e7f2bb3d54e56ab1f602efae8c8a53e75d1",
+   "sha256": "0863e9bcdd4ab4d32e5e4237da2c7e7f2bb3d54e56ab1f602efae8c8a53e75d1"
+  },
+  "articles/images/mc-layers.webp": {
+   "from": "articles/images/mc-layers.webp",
+   "sha256_source": "535e4c2078e92323ed875aded77833f6e4881107aba02157c3bdc04cfb43e5a1",
+   "sha256": "535e4c2078e92323ed875aded77833f6e4881107aba02157c3bdc04cfb43e5a1"
+  },
   "articles/images/mc-ledger.webp": {
    "from": "articles/images/mc-ledger.webp",
    "sha256_source": "e2f60e63881fadf189df2bc0dabde56eeaefa552ca2cff1957fea575abb6ecba",
@@ -25207,13 +25237,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "1bc031e86be4d5094c8bf4de1237b62f05dca87ab15d36fc40ecf0fc9baeeb3f",
-   "sha256": "ebb15aac2ef7e523437b5bb4313dd0dacbe7b8201e043fcc19e55eb8965303a1"
+   "sha256_source": "772a0cc50259db655a4a38ea34f08c0913c9c6520e70667151984da63f94aa8f",
+   "sha256": "381fda26d0c8d78cc31c2e3aa94e0aa046511ab0ebfe1e6848b2e21fb98ad658"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "91b07b3c813a86d141b62328bc0a18c55b68e8c1055b892ff11387f854f73bff",
-   "sha256": "fc871001b7d99a69cdb7ccf9b2898c7f368cf0dd8d2747adc42e29faa4a58425"
+   "sha256_source": "4d0b94aea9d9b31feb5f323dd19276fa85bfacec2295fa137bc59ec95853a62d",
+   "sha256": "83ed21456e6777cf10409fbd613567c9d4fe73c00dbd3a1833f4a749951abf3d"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -25565,6 +25595,16 @@
    "sha256_source": "9f261ee35a90b76983381434bb34269826e6d02e6b59f5d6ea7002c5523d6439",
    "sha256": "338dcc676fbb8e3273978937a941490cd7fb82778cc5592cdcdd58a6094e1662"
   },
+  "articles/markdown-is-compression-you-control.html": {
+   "from": "articles/markdown-is-compression-you-control.html",
+   "sha256_source": "527f020aae5d4b45b61e9648ed90804f6807645e547f42eec373d439e6c0309b",
+   "sha256": "941b0bed5af65627c45f5fb4bb94480b37b3a46fdf58efc175837d9ea4942fbf"
+  },
+  "articles/markdown-is-compression-you-control.md": {
+   "from": "articles/markdown-is-compression-you-control.md",
+   "sha256_source": "57d7f520e81498231d4b437880704369902e9045dd5653a3efc4c267f0374b46",
+   "sha256": "7c683318246521a68040877629311cad2b7f5711c9d6fba84ade9053bb439570"
+  },
   "articles/meet-the-a-team.html": {
    "from": "articles/meet-the-a-team.html",
    "sha256_source": "d77844db49136d716c331480f63d9786e6849e288f73463960dbcec93ab03e74",
@@ -25797,13 +25837,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "d1b4a890374a601d0a00ccb158f06aec10719a86338c78e9a59b5a48e9b21bd6",
-   "sha256": "c4304eacaea6d3097ab80cb39b71abd5bfb2bd0ed354b6822947bb4c44782189"
+   "sha256_source": "5db76aecb4943a11aa4b7c216ed9ebd07bef2d264f33fb0c981d9aae4d7ba8e8",
+   "sha256": "f5521645960b0e8372b3270c82a99c08df63a537ad3ef4543d0b9de3db9492ad"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "aaacc564716cbd1980ba967aea91096042299da4f0b5b931b0cf41ebc71a118b",
-   "sha256": "00a0b709c3ae8b75330169b0dcb6f7a75e00a7766fba1071378e248f705e6178"
+   "sha256_source": "6f9214ba14f79fa7546bf10ee7ff9eb6dd29a4ae95723ec26ac78451c8ee5498",
+   "sha256": "6f63d7a3648284a9bc2b9fff9d270ed8eba12fb25365efc8181bd45ad07341b9"
   },
   "articles/newsrooms-on-open-data.html": {
    "from": "articles/newsrooms-on-open-data.html",
@@ -27707,13 +27747,13 @@
   },
   "articles/the-graphs-books.html": {
    "from": "articles/the-graphs-books.html",
-   "sha256_source": "10051de41538cb63670b36ed2494e4ea7be08be93ab008859c8a0799d221f879",
-   "sha256": "aea531b93e6fa852debe3f80bf2e63f1748e1d0f3cae2683b8c6dbad465962a1"
+   "sha256_source": "01be1c548668f46c967954bce8ddaa3e404b0cf0d3e55a664abc9474664840f3",
+   "sha256": "766065f721dd4397c117204e9607dc989e08b7529426aaa9c1c13af416e214a1"
   },
   "articles/the-graphs-books.md": {
    "from": "articles/the-graphs-books.md",
-   "sha256_source": "e3c5a61d62101d078d6ff027646c84c4dc8319bd9bfc2aed5c5b619ce51a70f2",
-   "sha256": "62ae32c0ca753cddcab3c0a75f40ec58d56a55897f7e58deaed4454e87b4c5e7"
+   "sha256_source": "a518a9fad46fbf93d97c9da6497b3ad705f67f488020ea69c9fb739a3528a9c0",
+   "sha256": "dbf4e8a1354069e23496542f0f0f08e2f9fa10c763e633a5edc057d6569bf11a"
   },
   "articles/the-homepage-is-a-vault.html": {
    "from": "articles/the-homepage-is-a-vault.html",
@@ -27747,13 +27787,13 @@
   },
   "articles/the-identity-lost-at-the-gate.html": {
    "from": "articles/the-identity-lost-at-the-gate.html",
-   "sha256_source": "9f6d1f1a0e2fe223c5d63ddce5fe6142dc284851d834f3c8f31fc24c135b59c9",
-   "sha256": "889b7da8c1beabe2b10587ff2d26d0d0dfab3944b37b5e80e69215bde2d3f20b"
+   "sha256_source": "b26c1b99cd307e35cee5efb4e3db2c9b711d8a96a82fbd18a94d88de2414a71f",
+   "sha256": "f4d903e296d19fefa84e5d5e5d3a1df6925aecbb0c02ce622c16ab45e382d697"
   },
   "articles/the-identity-lost-at-the-gate.md": {
    "from": "articles/the-identity-lost-at-the-gate.md",
-   "sha256_source": "425b886c059b04843d12560e18c535bdcce8f20e6d6a91857b96dfe492dce22f",
-   "sha256": "e81b4aeee143777fc77e60d0ae413c989ec1be091eec12cd649641de81afd269"
+   "sha256_source": "945646b6819028b2be3b74a5af385a1db079874309a6d40422addf9c63c025b3",
+   "sha256": "296f799b1ad7b25211a764ea89269f897e28fbe23ff46f29c14ec4feab21607c"
   },
   "articles/the-identity-we-wanted-to-give-the-agents.html": {
    "from": "articles/the-identity-we-wanted-to-give-the-agents.html",
@@ -27887,13 +27927,13 @@
   },
   "articles/the-librarian.html": {
    "from": "articles/the-librarian.html",
-   "sha256_source": "a9aed17b39c768f60d2a286845b29441108c05ce632f82419aab17bfabc54dad",
-   "sha256": "5c16312a287f84ad7d2e5f854c22f8bb1fdd6c256249745f917908385629c73e"
+   "sha256_source": "9bb64396d41b23b62e2e255547984f9b4477eb08d81c1be88af8f363b05f389a",
+   "sha256": "43f80c29659c35ce837fc0814e194973fff6ffa68140bb0653f082643df51573"
   },
   "articles/the-librarian.md": {
    "from": "articles/the-librarian.md",
-   "sha256_source": "cb01f2bf71a506955162281a8d67673d5f9ff5707f198d32ceeded122868f262",
-   "sha256": "4edcc68353807a8da57ba6c1afb5c4c0792ea6c2161957923c1379ee25060117"
+   "sha256_source": "4e8cddde2d978bd11b76dd29303bb1e75d77c83b22a8cc31d2d3562999d9a369",
+   "sha256": "72a2d796931b3eacf809cf2bf4956847ec397e7fe4bea6acaa02e3c9cf1190bc"
   },
   "articles/the-librarians-daily-brief.html": {
    "from": "articles/the-librarians-daily-brief.html",
@@ -32397,13 +32437,13 @@
   },
   "articles/versions/glucose-in-the-air.html": {
    "from": "articles/versions/glucose-in-the-air.html",
-   "sha256_source": "7ac39e5fcc1946b3c298b02e946284990e1530dbb1ef899e1bc9e7bacdc01b78",
-   "sha256": "8da809265a5223e3e26e0b21f96f6b5dcea66df52dc8f83835ee4847186c6ac9"
+   "sha256_source": "f82ccce6bf52941f82c01f7534c832e2cf62daa83008869a049782b8cb64cae7",
+   "sha256": "07c5cb945c5709fdaf7b2a168ad148706f501b6119a30de463eb4c5057ad7cbe"
   },
   "articles/versions/glucose-in-the-air.md": {
    "from": "articles/versions/glucose-in-the-air.md",
-   "sha256_source": "802d9dd9f3307e166dacfdee75d3435573fbe20c2b13707c5eb692e084fea826",
-   "sha256": "593a657c261259b8eec76a362a87260c43c4204684f01db7b9b2a3f35e195375"
+   "sha256_source": "71d3bcb7d37076c89b6986c2a82f8d610acdefaf3a2ad6f25479701627ec1664",
+   "sha256": "946e3105f9cb8af294203dcccdf04619f3c39e3a14982d608cb853f0bf57bca3"
   },
   "articles/versions/going-live-with-the-reading-meter.html": {
    "from": "articles/versions/going-live-with-the-reading-meter.html",
@@ -33764,6 +33804,16 @@
    "from": "articles/versions/maintaining-the-core-platforms.md",
    "sha256_source": "3d95255003b2b1998d48d894a47a5f547859b8b67a30048eb6d3651392e689dd",
    "sha256": "92aa4f55b012942dd76c2ebcea6709d5511a38e50051ad95b5bb0aabd60f572f"
+  },
+  "articles/versions/markdown-is-compression-you-control.html": {
+   "from": "articles/versions/markdown-is-compression-you-control.html",
+   "sha256_source": "4cf07314b62d4ba8644468971692eabb69da652cf02c7289381fbf6eeb49e831",
+   "sha256": "303bc71fc3aca80760848cf5f78ddc5af3ee9b1ee767b02377d39c2cc008e645"
+  },
+  "articles/versions/markdown-is-compression-you-control.md": {
+   "from": "articles/versions/markdown-is-compression-you-control.md",
+   "sha256_source": "841eb19c2f3673d3a640fea5b21d014c21ead61095d1e2cca24b505a12024177",
+   "sha256": "6bdb0a76bf1c5dc41962d51ba44d936538f38c371f4b04560ba8dfbac65527cd"
   },
   "articles/versions/meet-the-a-team.html": {
    "from": "articles/versions/meet-the-a-team.html",
@@ -42840,13 +42890,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "2e314c8513a6af7483ada03a4331ecac4810eeafb80716ea252a3af0ad1b277d",
-   "sha256": "8ec8b8b90f94b20b0d8f8d07c4da370985b7ed7084c84d9d7fbc94bc91df2adf"
+   "sha256_source": "d79cbd96351f7765c7aa9085736426c48d705f8efe8b3651b91dcbe01e77aecc",
+   "sha256": "543bdd22f6a2c9d7d45054a48943665eb44a588bb8eaf222297fb42a24507b3e"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "322a48f92e9594380124955afb48cf07bb5f3cbbdccd03e5736152e41b628155",
-   "sha256": "c2ad591a279d45ff0210be8a127ab8a3ac6d1a523eb1cc4822dd724dcba30c23"
+   "sha256_source": "e7d5a5ddb7333247656ecb38e0f2458ffcd032d29eb1d849c7460935ae17d3d0",
+   "sha256": "b08b860b6c7e6d130a380bfa6aceb25390fc9a78d3cc5d625d57758a7c1e9bd0"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -42940,8 +42990,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "2bbe46ef6ea22d6443307531a00ebc2f198d1c02d5e5199fb204fe38ee77144d",
-   "sha256": "cc4fca3cf112ac15ca4895d3ded48f2750eddfaadeeab80f5128e44901005654"
+   "sha256_source": "3a8f484f4540fda55a8125637df00a81093ae3c05c3e640c0ca23f65c45a24bb",
+   "sha256": "ff2a431880fd4f6b13f9ad0d40016c36bc2c8ae5c2a07de74ddd6f117af95513"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -44182,6 +44232,11 @@
    "from": "og/maintaining-the-core-platforms.jpg",
    "sha256_source": "8c503d462ceb7ca9aeec57ba9ec65dda6714ec5de56c638361a1e536bd4cd4a7",
    "sha256": "8c503d462ceb7ca9aeec57ba9ec65dda6714ec5de56c638361a1e536bd4cd4a7"
+  },
+  "og/markdown-is-compression-you-control.jpg": {
+   "from": "og/markdown-is-compression-you-control.jpg",
+   "sha256_source": "b45694452098bda073da5fe9ee52c20f116c91ad328d5b6365ea135da6eb09b8",
+   "sha256": "b45694452098bda073da5fe9ee52c20f116c91ad328d5b6365ea135da6eb09b8"
   },
   "og/meet-the-a-team.jpg": {
    "from": "og/meet-the-a-team.jpg",

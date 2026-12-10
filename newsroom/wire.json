@@ -73,6 +73,38 @@
   ],
   "articles": [
     {
+      "slug": "markdown-is-compression-you-control",
+      "title": "Markdown or raw text to save tokens? A friend's question, and my answer that the format matters far less than what you choose to keep, because Markdown, JSON and graphs are compression you control, measured on this newsroom's own files",
+      "date": "2026-12-10",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/markdown-is-compression-you-control.html",
+      "markdown": "https://newsroom.sgit.ai/articles/markdown-is-compression-you-control.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/markdown-is-compression-you-control.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/markdown-is-compression-you-control.json",
+      "teaser": "Markdown or raw text to save tokens? On our files the format moves the count by about 15%; what you choose to keep moves it 20 times.",
+      "summary": "A good friend asked me today: to save tokens when you upload files to an AI agent, is it better to use Markdown or raw text? We measured it on this newsroom's own files. The format makes a small difference: the same article is 3,737 tokens as Markdown, 3,750 as compact JSON, and 3,190 as plain text only if you throw away its links. The page as HTML is 14,045. What makes the big difference is what you choose to keep. I think of Markdown and JSON files as a compression of the data in a way I control. Everything we do ends up in Markdown, even this conversation, and when I start a new agent I choose the reality it thinks on, loading only the files it needs. Our librarian keeps an index, so agents ask for the book on the shelf instead of reading the library. JSON separates content from layout, and semantic graphs keep only the concepts and their connections. Across the site: 7.0 million tokens of HTML, 1.6 million of Markdown, 431,000 of graphs, a 16,000-token index. And I never let an automatic compaction decide what my agents remember.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "tokens",
+        "markdown",
+        "json",
+        "knowledge-graphs",
+        "compression",
+        "librarian",
+        "agents",
+        "sessions",
+        "lets",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "glucose-in-the-air",
       "title": "Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it",
       "date": "2026-12-10",

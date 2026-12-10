@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-223 articles, newest first.
+224 articles, newest first.
 
 ## December 2026
 
+- [Markdown or raw text to save tokens? A friend's question, and my answer that the format matters far less than what you choose to keep, because Markdown, JSON and graphs are compression you control, measured on this newsroom's own files](../../articles/markdown-is-compression-you-control.md), 2026-12-10, 6 min.
 - [Glucose in the air: four glucose monitors tested at Black Hat, two that could be read from nearby and one whose readings could be changed, vendors slow to answer, and why good-faith researchers should get the code instead of having to reverse engineer it](../../articles/glucose-in-the-air.md), 2026-12-10, 6 min.
 - [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](../../articles/where-are-the-gen-zx-journalists.md), 2026-12-10, 7 min.
 - [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](../../articles/the-economics-of-a-zero-day.md), 2026-12-10, 8 min.
