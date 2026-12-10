@@ -55,6 +55,134 @@
   ],
   "articles": [
     {
+      "slug": "a-container-per-user",
+      "title": "A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-container-per-user.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-container-per-user.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-container-per-user.webp",
+      "teaser": "A container per user, holding only that user's keys: shared storage, but nothing a tricked process can decrypt. The design I would use for a server-side sgit.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "architecture",
+        "sgit",
+        "vaults",
+        "multi-tenancy",
+        "encryption",
+        "containers",
+        "firecracker",
+        "security",
+        "detection",
+        "article"
+      ],
+      "links_out": [
+        "the-identity-lost-at-the-gate",
+        "what-sgit-does-that-git-does-not",
+        "aws-from-a-browser",
+        "introducing-sharness",
+        "the-sgit-server-factory",
+        "the-code-you-do-not-ship"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cu-design.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cu-design.webp",
+          "caption": "A container per user with only that user's keys: shared storage, but nothing another user's process can decrypt.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-container-per-user",
+        "teaser": "A container per user, holding only that user's keys: shared storage, but nothing a tricked process can decrypt. The design I would use for a server-side sgit.",
+        "topics": [
+          "vaults-and-method",
+          "site-and-engineering"
+        ],
+        "core_idea": "Allocate a container per user at sign-in holding only the keys that user needs now, over shared encrypted storage, so authorisation is done by encryption rather than code; a tricked process gets ciphertext, detection becomes clear, and per-user code can be smaller and versioned.",
+        "nodes": [
+          {
+            "id": "container-per-user",
+            "label": "A container per user",
+            "kind": "method",
+            "summary": "Each sign-in gets its own container with only the keys needed for that session."
+          },
+          {
+            "id": "authorisation-by-encryption",
+            "label": "Authorisation by encryption",
+            "kind": "concept",
+            "summary": "Access is limited by which keys a process holds, not by business logic that must be correct."
+          },
+          {
+            "id": "server-side-sgit",
+            "label": "Server-side sgit",
+            "kind": "concept",
+            "summary": "A Git-like server where vaults stay encrypted and keys are derived from the sign-in."
+          },
+          {
+            "id": "google-two-billion",
+            "label": "Two billion containers a week",
+            "kind": "example",
+            "summary": "Google, 2014: everything runs in a container; over two billion started per week, for all workloads."
+          },
+          {
+            "id": "signed-requests",
+            "label": "Signed requests",
+            "kind": "method",
+            "summary": "Every request carries a signature and a hash of its content, as SigV4 and RFC 9421 allow."
+          }
+        ],
+        "edges": [
+          {
+            "from": "authorisation-by-encryption",
+            "to": "container-per-user",
+            "rel": "depends-on"
+          },
+          {
+            "from": "server-side-sgit",
+            "to": "container-per-user",
+            "rel": "depends-on"
+          },
+          {
+            "from": "container-per-user",
+            "to": "google-two-billion",
+            "rel": "extends"
+          },
+          {
+            "from": "signed-requests",
+            "to": "server-side-sgit",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-identity-lost-at-the-gate",
+            "what-sgit-does-that-git-does-not",
+            "aws-from-a-browser",
+            "introducing-sharness",
+            "the-sgit-server-factory",
+            "the-code-you-do-not-ship"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "We start over 2 billion containers per week.",
+            "why": "Joe Beda, Containers At Scale, GlueCon, 22 May 2014."
+          },
+          {
+            "text": "a single sandbox for a single customer function",
+            "why": "Firecracker paper, NSDI 2020."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-identity-lost-at-the-gate",
       "title": "The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told",
       "date": "2026-12-10",
@@ -85,7 +213,9 @@
         "see-the-storm-coming",
         "the-debt-has-come-due"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-container-per-user"
+      ],
       "figures": [
         {
           "file": "gh-gate.webp",
@@ -5163,6 +5293,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "a-container-per-user",
         "nano-banana-3-in-the-factory",
         "twenty-domains-one-link"
       ],
@@ -14372,6 +14503,7 @@
         "from-send-to-sgit"
       ],
       "links_in": [
+        "a-container-per-user",
         "out-of-the-box"
       ],
       "figures": [
@@ -47366,6 +47498,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "a-container-per-user",
         "every-rule-needs-a-control",
         "redberry-debriefed",
         "route-the-reads",
@@ -50910,6 +51043,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "a-container-per-user",
         "deploy-sgit-from-ci",
         "where-to-invest-in-sgit"
       ],
@@ -75601,6 +75735,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "a-container-per-user",
         "the-part-we-use",
         "liability-or-asset-on-the-map",
         "selling-less-code",

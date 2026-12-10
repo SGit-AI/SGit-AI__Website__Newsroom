@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 2,725 | first published | this release | [current](../the-identity-lost-at-the-gate.md) |
+| **v1.0.0** | 2026-12-10 | published | 2,725 | first published | [`bf434f2b1`](https://github.com/SGit-AI/SGit-AI__Website/commit/bf434f2b179880bcc29c8635b65e5907dbb64498) | [current](../the-identity-lost-at-the-gate.md) |
 
 [← Back to the article](../the-identity-lost-at-the-gate.md) · [All articles](../index.md)
 

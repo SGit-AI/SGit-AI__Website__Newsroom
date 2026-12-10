@@ -41,7 +41,7 @@
     }
    ],
    "count": 196,
-   "secondary_count": 158,
+   "secondary_count": 159,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 109,
+   "count": 110,
    "secondary_count": 109,
    "series": [
     "homepage-rebuild",
@@ -187,11 +187,11 @@
  ],
  "topics_today": {
   "agents-and-policy": 375,
-  "vaults-and-method": 140,
+  "vaults-and-method": 141,
   "news-and-evidence": 94,
   "startups-and-strategy": 242,
   "graphs-and-knowledge": 52,
-  "site-and-engineering": 173
+  "site-and-engineering": 174
  },
  "vocabulary": [
   {
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     54
+     55
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 56
+   "count": 57
   },
   {
    "id": "ai-governance",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     16
+     17
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 67
+   "count": 68
   },
   {
    "id": "provenance",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   595,
+   596,
    "format"
   ],
   [
@@ -1782,7 +1782,7 @@
   ],
   [
    "vaults",
-   131,
+   132,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   86,
+   87,
    "product"
   ],
   [
@@ -1802,7 +1802,7 @@
   ],
   [
    "architecture",
-   22,
+   23,
    "too broad to choose from"
   ],
   [
@@ -2721,7 +2721,7 @@
   ],
   [
    "containers",
-   2
+   3
   ],
   [
    "contributors",
@@ -3013,7 +3013,7 @@
   ],
   [
    "detection",
-   3
+   4
   ],
   [
    "determinism",
@@ -3277,6 +3277,10 @@
   ],
   [
    "finops",
+   1
+  ],
+  [
+   "firecracker",
    1
   ],
   [
@@ -3989,7 +3993,7 @@
   ],
   [
    "multi-tenancy",
-   1
+   2
   ],
   [
    "multica",
@@ -5871,7 +5875,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 514,
+   "analysis": 515,
    "business-plan": 6,
    "rfc": 1,
    "response": 35,
@@ -5881,11 +5885,42 @@
   }
  },
  "raw_tags": {
-  "distinct": 1223,
-  "uses": 5367,
+  "distinct": 1224,
+  "uses": 5377,
   "singletons": 660
  },
  "articles": {
+  "a-container-per-user": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Agent security & policy 2",
+   "tags": [
+    "encryption-and-keys",
+    "threat-modelling"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1681,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "What the GitHub bug showed",
+    "The pattern",
+    "What Google actually said",
+    "Why it scales better",
+    "Detection gets easy",
+    "Sign every request",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "the-identity-lost-at-the-gate": {
    "desk": "security",
    "desk2": "news",

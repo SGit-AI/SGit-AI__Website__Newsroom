@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-218 articles, newest first.
+219 articles, newest first.
 
 ## December 2026
 
+- [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](../../articles/a-container-per-user.md), 2026-12-10, 7 min.
 - [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](../../articles/the-identity-lost-at-the-gate.md), 2026-12-10, 11 min.
 - [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](../../articles/keep-exploring-while-we-rebuild.md), 2026-12-10, 6 min.
 - [The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults](../../articles/the-crm-we-use-ourselves.md), 2026-12-09, 8 min.

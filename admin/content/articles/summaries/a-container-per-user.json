@@ -1,0 +1,56 @@
+{
+ "slug": "a-container-per-user",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "A container per user with only that user's keys, so a tricked process still cannot read anyone else's data.",
+   "para": "A container per user, keys per user.",
+   "hash": "88310446fdf3"
+  },
+  "in-short": {
+   "line": "The GitHub bug, a container per user, authorisation by encryption, Google checked, scale, detection, signing.",
+   "para": "In short.",
+   "hash": "b199c9a04603"
+  },
+  "why": {
+   "line": "One user's process could read every repository on a shared node; design so a tricked process reads nothing.",
+   "para": "What the GitHub bug showed.",
+   "hash": "5ad16d0bf40e"
+  },
+  "pattern": {
+   "line": "Sign in, allocate a container, derive only the keys needed now; shared storage, all of it encrypted.",
+   "para": "The pattern.",
+   "hash": "44b4e20ba19a"
+  },
+  "google": {
+   "line": "Billions of containers a week for all workloads, not one per user; the parts to build it exist now.",
+   "para": "What Google actually said.",
+   "hash": "2f0e1bf74003"
+  },
+  "scale": {
+   "line": "A central process is already distributed and keeps growing; per-user containers run less code, in versions.",
+   "para": "Why it scales better.",
+   "hash": "60c887fe5cfb"
+  },
+  "detection": {
+   "line": "One user per container makes paths clear; in a graph, access from outside stands out.",
+   "para": "Detection gets easy.",
+   "hash": "708efd918868"
+  },
+  "signing": {
+   "line": "Sign every request with a hash of its content, as SigV4 and RFC 9421 already allow.",
+   "para": "Sign every request.",
+   "hash": "83ef8da7dc28"
+  },
+  "limits": {
+   "line": "Not built yet, not what Google did, not free, not a fix for every bug, key derivation still a sketch.",
+   "para": "What this does not claim.",
+   "hash": "9973650c919f"
+  },
+  "sources": {
+   "line": "The memo, Beda's slides, the Borg and Firecracker papers, Cloudflare and AWS docs, RFC 9421.",
+   "para": "Sources.",
+   "hash": "0257016e0b14"
+  }
+ }
+}

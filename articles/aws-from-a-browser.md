@@ -130,6 +130,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#aws-fro
 
 ### Continued by
 
+- [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](a-container-per-user.md) A container per user, holding only that user's keys: shared storage, but nothing a tricked process can decrypt. The design I would use for a server-side sgit.
 - [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](nano-banana-3-in-the-factory.md) Google's Nano Banana 3 cuts out objects, splits images into layers and writes editable SVG. How we can reach it today, and a brief to our Factory cell.
 - [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](twenty-domains-one-link.md) An audit of our twenty domains: which carry the story and need to be sharp, which are working homes, which to park, and the one page to answer with.
 
