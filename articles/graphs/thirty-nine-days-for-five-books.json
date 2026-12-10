@@ -1,0 +1,97 @@
+{
+  "slug": "thirty-nine-days-for-five-books",
+  "teaser": "Five author copies of my own book: ordered 27 November, arriving 5 January. Why Amazon takes 39 days, who does it in a week, and who should offer it.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "A platform that wins a market can let a useful service decay; there is always time for others to catch up if they keep innovating, and decisions not to invest should be connected to risk and strategy so they become accountable.",
+  "nodes": [
+    {
+      "id": "author-copies",
+      "label": "KDP author copies",
+      "kind": "example",
+      "summary": "Five copies at printing cost, ordered 27 November, arriving 5 January."
+    },
+    {
+      "id": "no-print-time",
+      "label": "No stated printing time",
+      "kind": "claim",
+      "summary": "Author copies depend on order volume, cannot be expedited and get no Prime."
+    },
+    {
+      "id": "bookvault",
+      "label": "A UK printer in a week",
+      "kind": "example",
+      "summary": "Bookvault states 5 to 7 working days to print, with next-day delivery."
+    },
+    {
+      "id": "bookshop-services",
+      "label": "Author services from bookshops",
+      "kind": "method",
+      "summary": "Copies, events, readers and paid services from the shops and publishers that have the scale."
+    },
+    {
+      "id": "accountable-decisions",
+      "label": "Accountable decisions",
+      "kind": "concept",
+      "summary": "Decisions not to invest, connected to risk and strategy, so people can make the case for change."
+    }
+  ],
+  "edges": [
+    {
+      "from": "no-print-time",
+      "to": "author-copies",
+      "rel": "extends"
+    },
+    {
+      "from": "bookvault",
+      "to": "author-copies",
+      "rel": "contrasts"
+    },
+    {
+      "from": "bookshop-services",
+      "to": "bookvault",
+      "rel": "extends"
+    },
+    {
+      "from": "accountable-decisions",
+      "to": "bookshop-services",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "where-to-sell-the-book-and-the-appliances",
+      "the-twenty-pound-fee"
+    ],
+    "pages": [],
+    "sites": [
+      "https://bookvault.app/",
+      "https://kdp.amazon.com/en_US/help/topic/GL9S534PE857E2CN"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "the same book, printed by the same system, has a stated window of a few days when a reader buys it and none at all when its author does.",
+      "why": "The article, Why."
+    },
+    {
+      "text": "But time only helps the people who use it.",
+      "why": "The article, Time."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ac-order.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ac-order.webp",
+      "caption": "My order of five author copies: placed 27 November 2026, arriving 5 January. Order number hidden."
+    },
+    {
+      "file": "ac-days.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ac-days.webp",
+      "caption": "Stated printing times against this order: 39 days, order to door, for five author copies.",
+      "kind": "chart"
+    }
+  ]
+}

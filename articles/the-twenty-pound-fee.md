@@ -165,6 +165,10 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-tw
 - [When the customer becomes the commodity: where your customer sits on your Wardley map, why Google and Amazon lost my trust, and why local delivery should be infrastructure](when-the-customer-becomes-the-commodity.md) Put your customer on your Wardley map. Google and Amazon moved theirs to commodity and lost trust; airports moved back. Local delivery should be infrastructure.
 - [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](every-rule-needs-a-control.md) After a Black Hat session on sandboxes and hooks, I mapped our agents' rules to what holds each one: fewer than half are held outside the model.
 
+### Continued by
+
+- [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](thirty-nine-days-for-five-books.md) Five author copies of my own book: ordered 27 November, arriving 5 January. Why Amazon takes 39 days, who does it in a week, and who should offer it.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 614 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=614)
