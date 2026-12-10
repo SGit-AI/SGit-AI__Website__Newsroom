@@ -4,21 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.274 · 600 articles since 2026-08-17; the newest is 2026-12-09. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 601 articles since 2026-08-17; the newest is 2026-12-10. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults](articles/the-crm-we-use-ourselves.md), 2026-12-09, 8 min. Our CRM is now built against one real case, my Black Hat Europe follow-ups: a key per device, the vault key back as a QR, and private notes kept in vaults.
+- [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](articles/keep-exploring-while-we-rebuild.md), 2026-12-10, 6 min. An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.
 
 ## Five more
 
+- [Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key](articles/patches-in-a-vault.md), Startups & strategy, 2026-12-09, 8 min.
 - [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](articles/sending-three-gigabytes.md), Startups & strategy, 2026-12-09, 7 min.
 - [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), Startups & strategy, 2026-12-08, 9 min.
 - [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](articles/every-rule-needs-a-control.md), Startups & strategy, 2026-12-08, 9 min.
 - [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), Startups & strategy, 2026-12-08, 8 min.
-- [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), Startups & strategy, 2026-12-08, 7 min.
 
 ## The last five days
+
+### Thursday 10 December 2026 (1 article)
+
+- Startups & strategy: [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](articles/keep-exploring-while-we-rebuild.md), 6 min.
 
 ### Wednesday 9 December 2026 (3 articles)
 
@@ -51,22 +55,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [Agents that pop in and out: a licence to operate, deliveries with an end, nothing lost on archive, and agents from other accounts and other providers joining a cell through its repository](articles/agents-pop-in-and-out.md), 9 min.
 - Startups & strategy: [Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our repository-centred estate](articles/multica-debriefed.md), 10 min.
 - Startups & strategy: [Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies](articles/four-principles-in-one-file.md), 8 min.
-
-### Saturday 5 December 2026 (13 articles)
-
-- Startups & strategy: [Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one](articles/types-seats-and-sessions.md), 12 min.
-- Startups & strategy: [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](articles/redberry-debriefed.md), 16 min.
-- Startups & strategy: [Route the reads, keep the reasoning: a reply to Khadija Akhtar on Spotify's shunt plugin, what its 90% measures, and how we use hooks, CI gates and session refresh to keep agents in policy and their bills down](articles/route-the-reads.md), 10 min.
-- Startups & strategy: [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](articles/more-roles-not-fewer.md), 9 min.
-- Startups & strategy: [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](articles/a-credit-score-for-agents.md), 11 min.
-- Startups & strategy: [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](articles/where-journalists-start.md), 14 min.
-- Startups & strategy: [Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with](articles/twenty-domains-one-link.md), 7 min.
-- Startups & strategy: [Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for](articles/sane-small-and-controlled.md), 6 min.
-- Startups & strategy: [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](articles/aws-from-a-browser.md), 7 min.
-- Startups & strategy: [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](articles/production-ai-experience.md), 9 min.
-- Startups & strategy: [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](articles/meet-the-a-team.md), 13 min.
-- Startups & strategy: [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](articles/looking-for-a-job.md), 9 min.
-- Startups & strategy: [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](articles/partners-sell-the-agents-build.md), 8 min.
 
 ## Sections
 
@@ -104,13 +92,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (216)
+### [Startups & strategy](sections/strategy/index.md) (217)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](articles/keep-exploring-while-we-rebuild.md), 2026-12-10.
 - [The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults](articles/the-crm-we-use-ourselves.md), 2026-12-09.
 - [Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key](articles/patches-in-a-vault.md), 2026-12-09.
 - [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](articles/sending-three-gigabytes.md), 2026-12-09.
 - [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 2026-12-08.
-- [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](articles/every-rule-needs-a-control.md), 2026-12-08.
 
 ### [Engineering this newsroom](sections/building/index.md) (55)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

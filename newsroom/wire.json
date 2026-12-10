@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,36 @@
     }
   ],
   "articles": [
+    {
+      "slug": "keep-exploring-while-we-rebuild",
+      "title": "Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall",
+      "date": "2026-12-10",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/keep-exploring-while-we-rebuild.html",
+      "markdown": "https://newsroom.sgit.ai/articles/keep-exploring-while-we-rebuild.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/keep-exploring-while-we-rebuild.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/keep-exploring-while-we-rebuild.json",
+      "teaser": "An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.",
+      "summary": "Yesterday I met someone who had built an app with Claude over about four months, a professional, not a developer, and happy with it. They took it to a development company, which said it was good but quite insecure, and quoted about 20K to clean it up and make it a product. My first reaction was that it sounded expensive. On reflection it is not the price: for a software project that is not a lot. It is the process. What I heard was the old one: hand it over the wall, get a single price, wait, find the bugs, send it back, and pay more for the next phase. What I would expect is the move from explorer to villager done as a sequence of smaller steps, each priced, while the user keeps using the app and keeps changing it. Underneath, the explorer's primitives are replaced by professionally built components: authentication, authorisation, CI pipelines, the non-functional requirements, a database only if it is needed. The explorer work does not stop when the villager work starts; only the building blocks change. Done right, the user does not slow down, and the app stays theirs, which is the premise of the sovereign website.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "explorer-coding",
+        "villagers",
+        "town-planners",
+        "wardley",
+        "vibe-coding",
+        "sovereign-website",
+        "non-functional-requirements",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "the-crm-we-use-ourselves",
       "title": "The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults",

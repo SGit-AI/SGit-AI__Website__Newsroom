@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,132 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "keep-exploring-while-we-rebuild",
+      "title": "Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/keep-exploring-while-we-rebuild.html",
+      "markdown": "https://newsroom.sgit.ai/articles/keep-exploring-while-we-rebuild.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/keep-exploring-while-we-rebuild.webp",
+      "teaser": "An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "explorer-coding",
+        "villagers",
+        "town-planners",
+        "wardley",
+        "vibe-coding",
+        "sovereign-website",
+        "non-functional-requirements",
+        "article"
+      ],
+      "links_out": [
+        "explorer-coding",
+        "the-citizen-developer",
+        "the-debt-has-come-due",
+        "ephemeral-town-planner-services",
+        "the-sovereign-website",
+        "software-vendors-as-villagers"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "kx-wall.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kx-wall.webp",
+          "caption": "Over the wall: the user stops and waits. Under the hood: the user keeps changing the app while its parts are rebuilt.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "keep-exploring-while-we-rebuild",
+        "teaser": "An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "When a user hands over an app they built with an agent, the move from explorer to villager should be a sequence of priced steps that replace the app's primitives underneath while the user keeps using and changing it, so they never lose speed and the app stays theirs.",
+        "nodes": [
+          {
+            "id": "explorer-to-villager-sequence",
+            "label": "Explorer to villager as a sequence",
+            "kind": "method",
+            "summary": "Smaller priced steps instead of one handover, while the user keeps using and changing the app."
+          },
+          {
+            "id": "over-the-wall-handover",
+            "label": "Over the wall",
+            "kind": "concept",
+            "summary": "One price to convert an explorer app, then bugs back and forth and a new price for the next phase."
+          },
+          {
+            "id": "replace-the-primitives",
+            "label": "Replace the primitives",
+            "kind": "method",
+            "summary": "Authentication, CI, non-functional requirements and a database only if needed, swapped in underneath."
+          },
+          {
+            "id": "user-keeps-speed",
+            "label": "The user keeps speed",
+            "kind": "claim",
+            "summary": "Done right, the user's rate of change keeps rising until the app reaches stability."
+          },
+          {
+            "id": "twenty-k-quote",
+            "label": "The 20K quote",
+            "kind": "example",
+            "summary": "An app built with Claude over about four months, quoted about 20K to make it secure and a product."
+          }
+        ],
+        "edges": [
+          {
+            "from": "replace-the-primitives",
+            "to": "explorer-to-villager-sequence",
+            "rel": "depends-on"
+          },
+          {
+            "from": "user-keeps-speed",
+            "to": "explorer-to-villager-sequence",
+            "rel": "depends-on"
+          },
+          {
+            "from": "explorer-to-villager-sequence",
+            "to": "over-the-wall-handover",
+            "rel": "extends"
+          },
+          {
+            "from": "twenty-k-quote",
+            "to": "over-the-wall-handover",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "explorer-coding",
+            "the-citizen-developer",
+            "the-debt-has-come-due",
+            "the-sovereign-website",
+            "software-vendors-as-villagers",
+            "ephemeral-town-planner-services"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "the explorer work does not end when the villager work is delivered.",
+            "why": "Dinis Cruz, 10 December 2026."
+          },
+          {
+            "text": "Keeping that acceleration is the whole point.",
+            "why": "Dinis Cruz, 10 December 2026."
+          }
+        ]
+      }
+    },
     {
       "slug": "the-crm-we-use-ourselves",
       "title": "The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults",
@@ -9474,6 +9600,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "five-questions-the-evening-before",
         "regulation-is-europes-superpower",
         "humans-in-control-of-ai",
@@ -18522,6 +18649,7 @@
         "start-with-an-interview"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "partners-sell-the-agents-build",
         "designing-sovereignwebsite-ai",
         "sovereign-agentic-website",
@@ -73115,6 +73243,7 @@
         "explorer-coding"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "the-sgit-server-factory",
         "decide-then-buy",
         "town-planners-for-mission-critical-code"
@@ -82864,6 +82993,7 @@
         "dark-mode-and-four-more"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "sell-to-the-companies-that-already-have-the-problem",
         "villager-services-for-explorer-coders",
         "generation-z-developers-again",
@@ -83099,6 +83229,7 @@
         "a-custom-firefox-of-my-own"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "more-roles-not-fewer",
         "liability-or-asset-on-the-map",
         "every-tool-its-own-website",
@@ -87691,6 +87822,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "keep-exploring-while-we-rebuild",
         "programming-taught-upside-down",
         "you-are-a-developer",
         "hired-for-the-workflow",

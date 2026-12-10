@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-216 articles, newest first.
+217 articles, newest first.
 
 ## December 2026
 
+- [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](../../articles/keep-exploring-while-we-rebuild.md), 2026-12-10, 6 min.
 - [The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults](../../articles/the-crm-we-use-ourselves.md), 2026-12-09, 8 min.
 - [Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key](../../articles/patches-in-a-vault.md), 2026-12-09, 8 min.
 - [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](../../articles/sending-three-gigabytes.md), 2026-12-09, 7 min.

@@ -1,0 +1,28 @@
+{
+ "slug": "keep-exploring-while-we-rebuild",
+ "teaser": "An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.",
+ "topics": ["startups-and-strategy", "site-and-engineering"],
+ "core_idea": "When a user hands over an app they built with an agent, the move from explorer to villager should be a sequence of priced steps that replace the app's primitives underneath while the user keeps using and changing it, so they never lose speed and the app stays theirs.",
+ "nodes": [
+  {"id": "explorer-to-villager-sequence", "label": "Explorer to villager as a sequence", "kind": "method", "summary": "Smaller priced steps instead of one handover, while the user keeps using and changing the app."},
+  {"id": "over-the-wall-handover", "label": "Over the wall", "kind": "concept", "summary": "One price to convert an explorer app, then bugs back and forth and a new price for the next phase."},
+  {"id": "replace-the-primitives", "label": "Replace the primitives", "kind": "method", "summary": "Authentication, CI, non-functional requirements and a database only if needed, swapped in underneath."},
+  {"id": "user-keeps-speed", "label": "The user keeps speed", "kind": "claim", "summary": "Done right, the user's rate of change keeps rising until the app reaches stability."},
+  {"id": "twenty-k-quote", "label": "The 20K quote", "kind": "example", "summary": "An app built with Claude over about four months, quoted about 20K to make it secure and a product."}
+ ],
+ "edges": [
+  {"from": "replace-the-primitives", "to": "explorer-to-villager-sequence", "rel": "depends-on"},
+  {"from": "user-keeps-speed", "to": "explorer-to-villager-sequence", "rel": "depends-on"},
+  {"from": "explorer-to-villager-sequence", "to": "over-the-wall-handover", "rel": "extends"},
+  {"from": "twenty-k-quote", "to": "over-the-wall-handover", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["explorer-coding", "the-citizen-developer", "the-debt-has-come-due", "the-sovereign-website", "software-vendors-as-villagers", "ephemeral-town-planner-services"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "the explorer work does not end when the villager work is delivered.", "why": "Dinis Cruz, 10 December 2026."},
+  {"text": "Keeping that acceleration is the whole point.", "why": "Dinis Cruz, 10 December 2026."}
+ ]
+}
