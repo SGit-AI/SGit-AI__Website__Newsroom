@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom</title>
+<meta name="description" content="Conversations about governing agents tend to start in the abstract. I want ours to start with one concrete artefact that answers three questions: is this agent allowed to run, who said so, and what may it not do. That is a Licence to Operate, and it is now the entry point to RiskMandate and to Agent Behaviour Policies. Who issues the licence can grow in four phases: the agent drafts its own and a person accepts it; a person issues it after reading the map; other agents review it and a licence agent issues it, which is what we run on account B; and an independent party issues or countersigns it. Each phase is worth more and costs more. I looked at who else licenses, registers, certifies or attests agents today. Identity is well covered by the platforms, access by OAuth and its extensions, and certification by standards such as AIUC-1 and a draft agentic scheme from the Cloud Security Alliance. What I could not find is a per-agent document that records reach, mandate and denials, the reviews behind it, its state and a halt, readable by anyone. So the brief to our agents is to package what we have into a public starter: a schema, a skill an agent runs to draft its own phase-0 licence, the badge script, a ledger, a CI check and a register page. All of it is beta, and the gaps are listed.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/give-your-agents-a-licence.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/give-your-agents-a-licence.html">
+<meta property="og:title" content="Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom">
+<meta property="og:description" content="Conversations about governing agents tend to start in the abstract. I want ours to start with one concrete artefact that answers three questions: is this agent allowed to run, who said so, and what may it not do. That is a Licence to Operate, and it is now the entry point to RiskMandate and to Agent Behaviour Policies. Who issues the licence can grow in four phases: the agent drafts its own and a person accepts it; a person issues it after reading the map; other agents review it and a licence agent issues it, which is what we run on account B; and an independent party issues or countersigns it. Each phase is worth more and costs more. I looked at who else licenses, registers, certifies or attests agents today. Identity is well covered by the platforms, access by OAuth and its extensions, and certification by standards such as AIUC-1 and a draft agentic scheme from the Cloud Security Alliance. What I could not find is a per-agent document that records reach, mandate and denials, the reviews behind it, its state and a halt, readable by anyone. So the brief to our agents is to package what we have into a public starter: a schema, a skill an agent runs to draft its own phase-0 licence, the badge script, a ledger, a CI check and a register page. All of it is beta, and the gaps are listed.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/give-your-agents-a-licence.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/give-your-agents-a-licence.jpg">
+<link rel="alternate" type="text/markdown" href="give-your-agents-a-licence.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom", "headline": "Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom", "description": "Conversations about governing agents tend to start in the abstract. I want ours to start with one concrete artefact that answers three questions: is this agent allowed to run, who said so, and what may it not do. That is a Licence to Operate, and it is now the entry point to RiskMandate and to Agent Behaviour Policies. Who issues the licence can grow in four phases: the agent drafts its own and a person accepts it; a person issues it after reading the map; other agents review it and a licence agent issues it, which is what we run on account B; and an independent party issues or countersigns it. Each phase is worth more and costs more. I looked at who else licenses, registers, certifies or attests agents today. Identity is well covered by the platforms, access by OAuth and its extensions, and certification by standards such as AIUC-1 and a draft agentic scheme from the Cloud Security Alliance. What I could not find is a per-agent document that records reach, mandate and denials, the reviews behind it, its state and a halt, readable by anyone. So the brief to our agents is to package what we have into a public starter: a schema, a skill an agent runs to draft its own phase-0 licence, the badge script, a ledger, a CI check and a register page. All of it is beta, and the gaps are listed.", "url": "https://newsroom.sgit.ai/articles/give-your-agents-a-licence.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/index.html#all">Every article</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../newsroom/index.html">How it runs<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../newsroom/index.html#roles">The roles</a>
+      <a class="sl" href="../newsroom/policies.html">Behaviour policies</a>
+      <a class="sl" href="../newsroom/publish.html">How to publish</a>
+      <a class="sl" href="../newsroom/board.html">The board</a>
+      <a class="sl" href="../newsroom/log.html">The run log</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review: ChatGPT, Perplexity and the gate</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../design/index.html">Design<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../thesis/index.html">The thesis: sell the graph</a>
+      <a class="sl" href="../corrections/index.html">Corrections must propagate</a>
+      <a class="sl" href="../provenance/index.html">Provenance is the product</a>
+      <a class="sl" href="../economics/index.html">Paying the fact creator</a>
+      <a class="sl" href="../rights/index.html">Content rights: CC-Signed</a>
+      <a class="sl" href="../databases/index.html">Databases with no server</a>
+      <a class="sl" href="../shipped/index.html">What runs, what is designed</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../replicate/index.html">Replicate<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../meter/index.html">SG Meter: the reading meter</a>
+      <a class="sl" href="../meter/security.html">The meter's security model</a>
+      <a class="sl" href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+      <a class="sl" href="../demos/vaults/newsroom-synthetic-users/index.html">The study: five readers tested this site</a>
+      <a class="sl" href="../mvps/seed-companies.html">Seed companies</a>
+      <a class="sl" href="../newsroom-api/index.html">The reader API: a map, and a review</a>
+      <a class="sl" href="../passkey/index.html">The passkey lab</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../archive/index.html">The archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../world-news-day/stories/free-to-republish-is-not-a-licence.html">World News Day: free to republish is not a licence</a>
+      <a class="sl" href="../world-news-day/method.html">World News Day: the method</a>
+      <a class="sl" href="../archive/2026-08-22-home.html">The first home page (Aug 2026)</a>
+      <a class="sl" href="../governance/index.html">The Governance Wire (Aug 2026)</a>
+      <a class="sl" href="../portugal/index.html">Portugal Startups (Sep 2026)</a>
+      <a class="sl" href="../documents/index.html">The brief pack (Aug 2026)</a>
+      <a class="sl" href="../library/index.html">The library: prior art (2025)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/participant.html">About<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      <a class="sl" href="../engineering/index.html">Engineering: issues &amp; releases</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit</p>
+ <h1>Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-10 &middot; <a href="versions/give-your-agents-a-licence.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.282</a> &middot; <span class="chip">licence-to-operate</span><span class="chip">riskmandate</span><span class="chip">abp</span><span class="chip">agents</span><span class="chip">governance</span><span class="chip">identity</span><span class="chip">registry</span><span class="chip">landscape</span><span class="chip">article</span></p>
+ <p class="abstract"><em><b>Abstract:</b> Conversations about governing agents tend to start in the abstract. I want ours to start with one concrete artefact that answers three questions: is this agent allowed to run, who said so, and what may it not do. That is a Licence to Operate, and it is now the entry point to RiskMandate and to Agent Behaviour Policies. Who issues the licence can grow in four phases: the agent drafts its own and a person accepts it; a person issues it after reading the map; other agents review it and a licence agent issues it, which is what we run on account B; and an independent party issues or countersigns it. Each phase is worth more and costs more. I looked at who else licenses, registers, certifies or attests agents today. Identity is well covered by the platforms, access by OAuth and its extensions, and certification by standards such as AIUC-1 and a draft agentic scheme from the Cloud Security Alliance. What I could not find is a per-agent document that records reach, mandate and denials, the reviews behind it, its state and a halt, readable by anyone. So the brief to our agents is to package what we have into a public starter: a schema, a skill an agent runs to draft its own phase-0 licence, the badge script, a ledger, a CI check and a register page. All of it is beta, and the gaps are listed.</em></p>
+<figure class="shot" data-shot="lz-phases.webp" data-dir="images/" data-alt="Four phases of who issues a licence, from the agent itself to an outside party; account B runs phase 2." data-kind="figure"><figcaption>Four phases of who issues a licence, from the agent itself to an outside party; account B runs phase 2.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Start with a licence.</b> One artefact per agent that says whether it may run, who said so and what it may not do. It is the front door to RiskMandate and to Agent Behaviour Policies.</li>
+<li><b>Four phases of who issues it.</b> The agent itself, accepted by a person; a person after review; agents reviewing agents with a licence agent issuing; and an outside party.</li>
+<li><b>What we run today.</b> Phase 2, on account B since 7 December: 27 licences in its ledger by this morning, four reviewers each time, one issuer, a halt line never pulled.</li>
+<li><b>The landscape.</b> Identity, access, product certification and agent cards each cover a slice; a per-agent licence anyone can read is missing.</li>
+<li><b>The brief.</b> We propose, and want to build, a public, beta starter that begins at phase 0, so anyone can give an agent its first licence in an afternoon. This article doubles as the brief for the agents that will build it.</li>
+</ul>
+<h2 id="why">Why start with a licence</h2>
+<p>When someone asks me how to govern their agents, my first answer is a question: which agents are running, and what are they for? Usually nobody has written it down. As I argued in <a href="the-implied-mandate.html">the implied mandate</a>, if nobody has defined what an agent is for, its reach is its mandate.</p>
+<p>A behaviour policy is the full answer, and a lot to ask for on day one. A licence is the small version. It fits on a badge and answers three questions a person can act on: is this agent allowed to run, who said so, and what may it not do? Everything else hangs off it: the gap between reach and mandate becomes the behaviour policy, the controls that hold each row follow from <a href="every-rule-needs-a-control.html">every rule needs a control</a>, and "what if this went wrong?" becomes the risk view RiskMandate shows a user.</p>
+<p>Not a pivot, a focus: "give your agents a licence to operate" is the place to start.</p>
+<p>One note on words: the older "social licence to operate", from mining, is the informal approval a project earns from the people around it. Ours is a document, one per agent, signed and listed.</p>
+<h2 id="phases">Four phases of who issues the licence</h2>
+<p>This is about who issues a licence, not about how it is enforced afterwards. Enforcement is its own story (<a href="governs-enforces-attests.html">governs, enforces, attests</a>).</p>
+<p><b>Phase 0: the agent issues its own, and a person accepts it.</b> The agent maps what it can reach (tools, connectors and their settings, credentials, where it can push), proposes what it is for and what it should not do, and drafts its own licence; a person accepts it with a signed commit or a yes. The evidence is a self-report, so it proves nothing about honesty or completeness. Its worth is that the implied mandate is written down, cheaply, and the next version can be compared with it. We have not run phase 0 as such. The nearest records are the reach census of 25 November and the worked example of my own writer session in the implied-mandate article.</p>
+<p><b>Phase 1: a person issues it after review.</b> A named person reads the map, adds conditions and signs. Accountability sits with them; the review is only as deep as their time, and it does not scale to dozens of agents. Parts of our practice live here: the standing condition against private repositories, the yes-gates in every role, and mandates that widen when I say yes (<a href="the-first-licences-to-operate.html">the first licences to operate</a>).</p>
+<p><b>Phase 2: agents review it, and a licence agent issues it.</b> Independent reviewer agents check the new session, each signing its own review, and an agent whose only job is issuing signs the licence. It is repeatable at agent speed, separates duties, and gives you a ledger and one place to stop everything. What it does not prove is independence: the reviewers share our environment, our models and our owner. This is what account B runs (<a href="the-licence-agent.html">the licence agent</a>).</p>
+<p><b>Phase 3: someone outside issues or countersigns it.</b> An auditor, an insurer, a platform, or a public register that others trust adds its own tests and its own signature. A buyer, an insurer or a regulator can rely on it. It is also slow and costly, and today outside parties certify organisations and products, not one agent in one deployment. We have nothing at phase 3. Our public register mirrors our ledgers, but we run it.</p>
+<h2 id="today">What we run today, on account B</h2>
+<p>The workflow is written in the licence agent's repository; we checked it against the tools, not the prose.</p>
+<ul>
+<li><b>Request.</b> The maestro names a new session; the licence agent opens a round. Every generation needs its own licence.</li>
+<li><b>Four reviews at once.</b> Joiners and leavers checks who the agent is; the behaviour policy agent its lane, yes-gates and denials; security its key, commits and secrets; the accountant its budget. Each review is a JSON file signed in the reviewer's own repository.</li>
+<li><b>Verified, then issued.</b> Each review is copied in only after its commit is checked against the reviewer's published key. The issuing script refuses unless all four pass, the agent's key file names the same agent and session, and the agent's repository shows its licence again after compaction. The licence names the agent's key fingerprint, so a swapped key needs a new licence.</li>
+<li><b>Ledger.</b> Each licence is a row with its state: issued, suspended, revoked or expired. A <code>halt</code> line at the top stops them all.</li>
+<li><b>Badge and expiry.</b> A script draws each licence as an image, taking its state from the ledger, not from the licence. A licence expires with its session.</li>
+</ul>
+<p>By about 10:00 UTC this morning, account B's ledger held 27 licences: 10 issued and 17 expired, none suspended or revoked, and the halt empty. The licence agent signed 17 of them; the other 10 are its own, signed by the maestro, because the issuer does not license itself. Its latest was issued at 09:21 today, after its reviewers raised five conditions and saw them met within a minute. Account A has a licence agent running rounds but no licence yet; account C's 11 are still signed by its maestro.</p>
+<p>What is generic is the shape: signed independent reviews, a gate that refuses without them, a licence bound to a key, a ledger with states and a halt, a badge drawn from data. What is ours alone is what is hard-coded: folder paths, reviewer roster, conditions, environment note, and Claude Code's session format and compaction hook. That split makes packaging possible.</p>
+<h2 id="landscape">What the landscape has, and lacks</h2>
+<p>A research agent looked at who licenses, registers, certifies or attests AI agents today. The findings that matter here:</p>
+<ul>
+<li><b>Identity is well served, inside each platform.</b> Google's Agent Identity gives each agent a SPIFFE-based identity with certificates valid for 24 hours. AWS has AgentCore Identity for agents as workloads. Microsoft's Entra Agent ID creates agent identities from a blueprint; disabling it stops them all authenticating, a halt at the identity layer. Microsoft is clear about the limit: "These configurations are declarations that don't grant authorization by themselves."</li>
+<li><b>Inventory is arriving,</b> with Microsoft's Agent 365 and Google's Agent Registry, each inside one tenant or platform.</li>
+<li><b>Access is handled by OAuth and its extensions:</b> MCP authorization, and Okta and Auth0's Cross App Access, where the company's identity provider decides which app an agent may reach. That governs access, not purpose.</li>
+<li><b>Agents describe themselves.</b> An A2A Agent Card is a JSON file an agent publishes about its skills and how to call it, optionally signed. The specification says: "Signatures allow clients to verify that an Agent Card has not been tampered with." That proves authorship, not truth, and a card lists what an agent offers, not what it may not do: a phase-0 licence without denials or a person accepting it.</li>
+<li><b>Certification exists for products.</b> AIUC-1 is audited by accredited auditors, valid for a year with quarterly retests, and has been tied to insurance for voice agents. The Cloud Security Alliance has a draft agentic scheme with a self-assessment level, a third-party level and continuous certification, for "a specific agent system or agent service". That ladder looks a lot like our phases, applied to products.</li>
+<li><b>Registers for regulators and commerce.</b> The EU AI Act makes providers register high-risk systems before use; know-your-agent vendors issue passports for commerce after verifying the developer.</li>
+</ul>
+<p>What I could not find is a document per agent, per deployment, that records its reach, its mandate and its denials, the reviews behind it, who issued it, its live state and a halt, readable by anyone. A licence does not compete with the pieces above; it can cite them, pointing to an Entra Agent ID or a SPIFFE ID for identity and an AIUC-1 certificate as phase-3 evidence.</p>
+<h2 id="brief">The brief</h2>
+<p>This is a proposal, not a product: we want to build it. It is written as a brief that the licence agents on the three accounts, with the behaviour policy agent, can pick up, and as a record of where we are on 10 December:</p>
+<ol>
+<li><b>A public starter repository, in beta</b>, that gives any agent its first licence. The owner picks its software licence; nobody here should.</li>
+<li><b>A schema</b> from our version-2 draft: one fact per field, conditions and denials as catalogue ids with parameters, and a <code>phase</code> field, 0 to 3, saying what the licence is worth.</li>
+<li><b>A phase-0 skill</b>: a prompt an agent runs to map its own reach and draft its own licence, then stop for a person to accept it.</li>
+<li><b>One shape for every review</b>, so phase 1 and phase 2 reviews look the same and the issuing tool stops accepting several spellings of "pass".</li>
+<li><b>The tools, made generic</b>: verify, issue and draw the badge, with our paths and conditions moved to a config file.</li>
+<li><b>A ledger and a CI check</b>: the build fails if the agent has no issued licence, if the halt is set, or if the licence names a different key from the one signing commits. Proposed since 7 December, never built.</li>
+<li><b>A register page</b> from the ledgers, with the planned static API: index, halt, ledgers, revocations.</li>
+</ol>
+<p>The test: a person with one agent gets from nothing to a phase-0 licence and a badge in an afternoon.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>The numbers</b> are from account B's ledger at about 10:00 UTC on 9 December. One maestro appears twice as issued, likely an older generation never marked expired.</li>
+<li><b>A licence is not a boundary.</b> It records what was checked and allowed; it stops nothing until something above the agent reads it (<a href="documented-or-working.html">documented or working?</a>).</li>
+<li><b>The halt and revocation have never been used</b>; the public register does not yet list account B.</li>
+<li><b>Phases 0 and 1 are proposals</b>, grounded in parts of our practice, not run end to end. Nothing is at phase 3.</li>
+<li><b>The landscape is a snapshot</b>: several products are in preview, and some findings came from summaries of vendor pages; the research note marks which.</li>
+<li><b>The starter is proposed, not built.</b> We want to build it; nothing here has a price.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li>The licence agent's repository, <a href="https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate">Site__Agent__Licence-to-Operate</a>: README, proposal, account B's role file, <code>issue.py</code>, <code>publish.py</code>, <code>lto-render.py</code>, the version-2 schema draft and the three ledgers, read at commit 624ccd7 on 9 December 2026. The public register repository, <a href="https://github.com/SovereignWebsite/Site__Licences-To-Operate">Site__Licences-To-Operate</a>, read the same day.</li>
+<li>Read 9 December 2026: Microsoft, <a href="https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint">agent identity blueprints</a>; Google Cloud, <a href="https://docs.cloud.google.com/iam/docs/agent-identity-overview">Agent Identity</a>; AWS, <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html">AgentCore Identity</a>; Auth0, <a href="https://auth0.com/docs/ai-agents-mcp/cross-app-access">Cross App Access</a>; the <a href="https://a2a-protocol.org/latest/specification/">A2A specification</a>; the <a href="https://modelcontextprotocol.io/registry/about">MCP Registry</a>; <a href="https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization">MCP authorization</a>;</li>
+<li><a href="https://www.aiuc-1.com/">AIUC-1</a> and <a href="https://elevenlabs.io/blog/aiuc-announcement">ElevenLabs on AIUC-1 insurance</a>; the Cloud Security Alliance's <a href="https://labs.cloudsecurityalliance.org/agentic/agentic-star-ai-certification-scheme-v1">draft agentic certification scheme</a>; the <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-49">EU AI Act, Article 49</a>; NIST's <a href="https://www.nist.gov/news-events/news/2026/02/new-concept-paper-identity-and-authority-software-agents">concept paper on agent identity and authorization</a>; Trulioo on <a href="https://www.trulioo.com/blog/trust-and-safety/future-agentic-commerce-know-your-agent-kya">know your agent</a>; The Ethics Centre on the <a href="https://ethics.org.au/ethics-explainer-social-license-to-operate/">social licence to operate</a>.</li>
+<li>Earlier articles: <a href="the-first-licences-to-operate.html">the first licences to operate</a>, <a href="the-licence-agent.html">the licence agent</a>, <a href="the-implied-mandate.html">the implied mandate</a>, <a href="every-rule-needs-a-control.html">every rule needs a control</a> and <a href="governing-autonomous-agents.html">governing autonomous agents</a>.</li>
+<li>Researched by a sub-agent of this site's writer and checked by me; the diagram is mine.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-10" topics="agents-and-policy startups-and-strategy" title="Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Startups &amp; strategy</span> <a href="graphs.html#give-your-agents-a-licence">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="the-implied-mandate.html">The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model</a> <span class="dim">When nobody has written an agent's mandate, its reach is its mandate: map it, react, limit it with primitives held outside the model.</span></li><li><a href="every-rule-needs-a-control.html">Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model</a> <span class="dim">After a Black Hat session on sandboxes and hooks, I mapped our agents' rules to what holds each one: fewer than half are held outside the model.</span></li><li><a href="governs-enforces-attests.html">Governs, enforces, attests: what an Agent Behaviour Policy does, the three levels at which its rules are kept, and why an attestation layer on top is the piece a third party needs</a> <span class="dim">An ABP governs and names the enforcer at three levels: prompt, hooks, or a third-party system. An attestation layer signs it so a third party can verify.</span></li><li><a href="the-first-licences-to-operate.html">The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for</a> <span class="dim">Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.</span></li><li><a href="the-licence-agent.html">The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do</a> <span class="dim">Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.</span></li><li><a href="documented-or-working.html">Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens</a> <span class="dim">A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.</span></li><li><a href="governing-autonomous-agents.html">Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open</a> <span class="dim">Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.</span></li></ul></div></div>
+ <p class="small dim"><a href="index.html">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 611 &middot; <a href="../for/make.html#r=611">start a reading list with it</a></p>
+</section>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/give-your-agents-a-licence.jpg" download>give-your-agents-a-licence.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (137 of 150 characters): <span style="user-select:all">Give your agents a licence to operate: may it run, who said so, what it may not do. Four phases of who issues one, and a proposed starter</span></span><a href="banners/give-your-agents-a-licence.jpg" download><img class="lkit-cover" src="banners/give-your-agents-a-licence.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="index.html">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="give-your-agents-a-licence.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/index.html#all">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>
