@@ -1,0 +1,71 @@
+{
+ "slug": "the-identity-lost-at-the-gate",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "A single git push gave code execution on GitHub's storage servers; what was done well, and what to ask next.",
+   "para": "The identity lost at the gate.",
+   "hash": "b85234ab92be"
+  },
+  "in-short": {
+   "line": "One push, a good response, identity lost at the gate, not caught in the act, obscurity, what could have happened.",
+   "para": "In short.",
+   "hash": "2c0b5681055e"
+  },
+  "talk": {
+   "line": "Push options into an internal header, injected fields, an unsandboxed hook, code on shared storage nodes.",
+   "para": "The talk.",
+   "hash": "ccb9a0018823"
+  },
+  "response": {
+   "line": "A fix in under two hours, logs that answered, a CVE, patches, a public post and a $100,000 bounty.",
+   "para": "What GitHub did well.",
+   "hash": "86006a3403ce"
+  },
+  "critical": {
+   "line": "GitHub is critical infrastructure, and integrity, not only availability, is the worst case.",
+   "para": "GitHub is critical infrastructure.",
+   "hash": "dab39ae42e10"
+  },
+  "gate": {
+   "line": "The process serving one user's push could read every repository on the node; run each request as that user.",
+   "para": "The identity lost at the gate.",
+   "hash": "f8585844f79c"
+  },
+  "detection": {
+   "line": "A code path never used in normal operation ran and stopped only after the report; living off the land.",
+   "para": "Not caught in the act.",
+   "hash": "d33594b905cd"
+  },
+  "obscurity": {
+   "line": "Closed binaries were reverse engineered with Claude in about 48 hours; open the code to be reviewed.",
+   "para": "Obscurity no longer buys time.",
+   "hash": "771a923d1319"
+  },
+  "ghes": {
+   "line": "On Enterprise Server, push access to one repository meant all repositories and internal secrets.",
+   "para": "Enterprise Server may be worse.",
+   "hash": "4ce355ed0799"
+  },
+  "could-have": {
+   "line": "Ask how far it could go, how much of GitHub it reached, whose data was reachable, and who was told.",
+   "para": "What could have happened.",
+   "hash": "4b78fc0fadf9"
+  },
+  "system": {
+   "line": "Non-functional requirements go unfunded when customers are not told and cannot ask: a broken loop.",
+   "para": "The systemic story.",
+   "hash": "11756d203d04"
+  },
+  "limits": {
+   "line": "No evidence of other exploitation, Wiz read no contents, the room not checked, the design a proposal.",
+   "para": "What this does not claim.",
+   "hash": "452117b92908"
+  },
+  "sources": {
+   "line": "Wiz's write-up and podcast, GitHub's posts, the CVE and NVD records, and the release notes.",
+   "para": "Sources.",
+   "hash": "5ab9e14c7da3"
+  }
+ }
+}

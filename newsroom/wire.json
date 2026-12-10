@@ -73,6 +73,38 @@
   ],
   "articles": [
     {
+      "slug": "the-identity-lost-at-the-gate",
+      "title": "The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told",
+      "date": "2026-12-10",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-identity-lost-at-the-gate.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-identity-lost-at-the-gate.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-identity-lost-at-the-gate.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-identity-lost-at-the-gate.json",
+      "teaser": "One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.",
+      "summary": "Yesterday at Black Hat Europe, Sagi Tzadik of Wiz presented how one git push gave remote code execution on GitHub.com. Push option values were copied into an internal header without stripping the semicolon that separates its fields, so an attacker could add fields of their own, switch the environment the push was processed in, and run a program of their choice on shared storage nodes, where each node held millions of repositories from other users and organisations. GitHub responded well: a fix on GitHub.com in under two hours, a forensic investigation that found no other exploitation, a public post, a CVE, patched GitHub Enterprise Server releases, and a $100,000 bounty, more than it had ever paid before. My interest is in what came before and after. The process serving a user's push could reach every repository on the node: the user's identity was lost at the gate, and only business logic stood in the way. A code path never used in normal operation ran, and the exploit stopped after the report, not before it. The researchers had to reverse engineer closed binaries, which Claude now makes a matter of days. And the post answers what happened, not what could have happened. GitHub is critical infrastructure for the world's software; the questions should match.",
+      "topics": [
+        "news-and-evidence",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "github",
+        "security",
+        "black-hat-europe",
+        "cve-2026-3854",
+        "remote-code-execution",
+        "multi-tenancy",
+        "detection",
+        "incident-response",
+        "non-functional-requirements",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "keep-exploring-while-we-rebuild",
       "title": "Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall",
       "date": "2026-12-10",

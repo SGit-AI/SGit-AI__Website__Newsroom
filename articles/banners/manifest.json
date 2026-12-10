@@ -6,6 +6,23 @@
  "generated_by": "admin/build/build_pages.py",
  "entries": [
   {
+   "slug": "the-identity-lost-at-the-gate",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-10",
+   "author": "Dinis Cruz",
+   "title": "The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told",
+   "teaser": "One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.",
+   "ideas": [
+    "What could have happened",
+    "Per-user identity and keys",
+    "Detect never-used code paths"
+   ],
+   "hero": "articles/images/gh-gate.webp",
+   "url": "sgit.ai/articles/the-identity-lost-at-the-gate.html",
+   "out": "articles/banners/the-identity-lost-at-the-gate.jpg"
+  },
+  {
    "slug": "keep-exploring-while-we-rebuild",
    "kind": "article",
    "kicker": "SGit Newsroom",
@@ -10424,10 +10441,10 @@
     "Next: an issue picked for what you care about"
    ],
    "mosaic": [
+    "articles/cards/the-identity-lost-at-the-gate.webp",
     "articles/cards/keep-exploring-while-we-rebuild.webp",
     "articles/cards/the-crm-we-use-ourselves.webp",
-    "articles/cards/patches-in-a-vault.webp",
-    "articles/cards/sending-three-gigabytes.webp"
+    "articles/cards/patches-in-a-vault.webp"
    ],
    "url": "sgit.ai/subscribe/",
    "out": "articles/banners/subscribe.jpg"

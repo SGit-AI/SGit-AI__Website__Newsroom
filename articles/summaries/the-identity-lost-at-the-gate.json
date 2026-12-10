@@ -1,0 +1,110 @@
+{
+ "slug": "the-identity-lost-at-the-gate",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 216,
+   "line": "A single git push gave code execution on GitHub's storage servers; what was done well, and what to ask next.",
+   "para": "The identity lost at the gate.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 133,
+   "line": "One push, a good response, identity lost at the gate, not caught in the act, obscurity, what could have happened.",
+   "para": "In short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "talk",
+   "label": "The talk",
+   "words": 406,
+   "line": "Push options into an internal header, injected fields, an unsandboxed hook, code on shared storage nodes.",
+   "para": "The talk.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "response",
+   "label": "What GitHub did well",
+   "words": 229,
+   "line": "A fix in under two hours, logs that answered, a CVE, patches, a public post and a $100,000 bounty.",
+   "para": "What GitHub did well.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "critical",
+   "label": "GitHub is critical infrastructure",
+   "words": 156,
+   "line": "GitHub is critical infrastructure, and integrity, not only availability, is the worst case.",
+   "para": "GitHub is critical infrastructure.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "gate",
+   "label": "The identity lost at the gate",
+   "words": 228,
+   "line": "The process serving one user's push could read every repository on the node; run each request as that user.",
+   "para": "The identity lost at the gate.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "detection",
+   "label": "Not caught in the act",
+   "words": 219,
+   "line": "A code path never used in normal operation ran and stopped only after the report; living off the land.",
+   "para": "Not caught in the act.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "obscurity",
+   "label": "Obscurity no longer buys time",
+   "words": 131,
+   "line": "Closed binaries were reverse engineered with Claude in about 48 hours; open the code to be reviewed.",
+   "para": "Obscurity no longer buys time.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ghes",
+   "label": "Enterprise Server may be worse",
+   "words": 90,
+   "line": "On Enterprise Server, push access to one repository meant all repositories and internal secrets.",
+   "para": "Enterprise Server may be worse.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "could-have",
+   "label": "What could have happened",
+   "words": 308,
+   "line": "Ask how far it could go, how much of GitHub it reached, whose data was reachable, and who was told.",
+   "para": "What could have happened.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "system",
+   "label": "The systemic story",
+   "words": 273,
+   "line": "Non-functional requirements go unfunded when customers are not told and cannot ask: a broken loop.",
+   "para": "The systemic story.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 113,
+   "line": "No evidence of other exploitation, Wiz read no contents, the room not checked, the design a proposal.",
+   "para": "What this does not claim.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 131,
+   "line": "Wiz's write-up and podcast, GitHub's posts, the CVE and NVD records, and the release notes.",
+   "para": "Sources.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

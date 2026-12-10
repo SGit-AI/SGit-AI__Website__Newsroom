@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,486 | first published | this release | [current](../keep-exploring-while-we-rebuild.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,486 | first published | [`658dd9bef`](https://github.com/SGit-AI/SGit-AI__Website/commit/658dd9bef95dcc9034ba3bc9211f848fe18040d3) | [current](../keep-exploring-while-we-rebuild.md) |
 
 [← Back to the article](../keep-exploring-while-we-rebuild.md) · [All articles](../index.md)
 

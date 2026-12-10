@@ -55,6 +55,130 @@
   ],
   "articles": [
     {
+      "slug": "the-identity-lost-at-the-gate",
+      "title": "The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-identity-lost-at-the-gate.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-identity-lost-at-the-gate.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-identity-lost-at-the-gate.webp",
+      "teaser": "One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.",
+      "topics": [
+        "news-and-evidence",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "github",
+        "security",
+        "black-hat-europe",
+        "cve-2026-3854",
+        "remote-code-execution",
+        "multi-tenancy",
+        "detection",
+        "incident-response",
+        "non-functional-requirements",
+        "article"
+      ],
+      "links_out": [
+        "documented-or-working",
+        "town-planners-for-mission-critical-code",
+        "see-the-storm-coming",
+        "the-debt-has-come-due"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gh-gate.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gh-gate.webp",
+          "caption": "One git push, from push options to code on a shared storage node, and four places it could have been stopped.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-identity-lost-at-the-gate",
+        "teaser": "One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.",
+        "topics": [
+          "news-and-evidence",
+          "site-and-engineering"
+        ],
+        "core_idea": "CVE-2026-3854 let one git push run code on GitHub storage nodes that held millions of other tenants' repositories; the response was fast, but the bug shows the user's identity lost at the gate, a never-used code path that was not caught in the act, and an incident answered by what happened rather than by what could have happened.",
+        "nodes": [
+          {
+            "id": "cve-2026-3854",
+            "label": "CVE-2026-3854",
+            "kind": "artefact",
+            "summary": "Push options injected into an internal header gave code execution on GitHub storage nodes and GHES."
+          },
+          {
+            "id": "identity-lost-at-the-gate",
+            "label": "Identity lost at the gate",
+            "kind": "concept",
+            "summary": "The process serving a user request can reach everything; only business logic keeps the user in their own data."
+          },
+          {
+            "id": "per-user-keys",
+            "label": "Per-user identity and keys",
+            "kind": "method",
+            "summary": "Run each request as an identity for that user, with keys that only decrypt that user's data."
+          },
+          {
+            "id": "detect-never-used-paths",
+            "label": "Detect never-used code paths",
+            "kind": "method",
+            "summary": "A code path never used in normal operation should alert in real time, not only in the forensics."
+          },
+          {
+            "id": "what-could-have-happened",
+            "label": "What could have happened",
+            "kind": "claim",
+            "summary": "Incident answers should cover reach and who was exposed, not only evidence of what happened."
+          }
+        ],
+        "edges": [
+          {
+            "from": "identity-lost-at-the-gate",
+            "to": "cve-2026-3854",
+            "rel": "extends"
+          },
+          {
+            "from": "per-user-keys",
+            "to": "identity-lost-at-the-gate",
+            "rel": "depends-on"
+          },
+          {
+            "from": "detect-never-used-paths",
+            "to": "cve-2026-3854",
+            "rel": "extends"
+          },
+          {
+            "from": "what-could-have-happened",
+            "to": "cve-2026-3854",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "documented-or-working",
+            "town-planners-for-mission-critical-code",
+            "see-the-storm-coming",
+            "the-debt-has-come-due"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The exploit forces the server to take a code path that is never used during normal operations on github.com.",
+            "why": "Alexis Wales, GitHub CISO, 28 April 2026."
+          },
+          {
+            "text": "we could read any repository on the node, regardless of which organization or user owned it",
+            "why": "Wiz Research, 28 April 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "keep-exploring-while-we-rebuild",
       "title": "Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall",
       "date": "2026-12-10",
@@ -6123,6 +6247,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "the-identity-lost-at-the-gate",
         "every-rule-needs-a-control",
         "the-implied-mandate",
         "the-licence-agent",
@@ -6498,6 +6623,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "the-identity-lost-at-the-gate",
         "the-implied-mandate",
         "production-ai-experience",
         "accountable-all-the-way-up",
@@ -9600,6 +9726,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "the-identity-lost-at-the-gate",
         "keep-exploring-while-we-rebuild",
         "five-questions-the-evening-before",
         "regulation-is-europes-superpower",
@@ -34240,6 +34367,7 @@
         "ephemeral-town-planner-services"
       ],
       "links_in": [
+        "the-identity-lost-at-the-gate",
         "the-debt-has-come-due",
         "liability-or-asset-on-the-map",
         "decide-then-buy",
