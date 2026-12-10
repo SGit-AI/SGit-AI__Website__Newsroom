@@ -118,6 +118,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#give-y
 - [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
 - [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](governing-autonomous-agents.md) Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.
 
+### Continued by
+
+- [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](the-technical-engine.md) We want to be for agents what a special-effects house is for films: the open-source engine behind partners who keep the customers. Run agents well? Talk to us.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 611 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=611)

@@ -1,0 +1,95 @@
+{
+  "slug": "the-technical-engine",
+  "teaser": "We want to be for agents what a special-effects house is for films: the open-source engine behind partners who keep the customers. Run agents well? Talk to us.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "We position ourselves as the technical engine for agents, like a special-effects house for film studios: partners keep the customer, brand and story, while our open-source engine of vaults, keys, behaviour policies, licences, cells and agent teams does the hard part of running agents safely.",
+  "nodes": [
+    {
+      "id": "technical-engine",
+      "label": "The technical engine",
+      "kind": "concept",
+      "summary": "The machinery for running many agents safely, offered to partners."
+    },
+    {
+      "id": "effects-house",
+      "label": "The effects-house analogy",
+      "kind": "example",
+      "summary": "Industrial Light & Magic, set up in 1975 for Star Wars, works on films for other studios."
+    },
+    {
+      "id": "partner-split",
+      "label": "Partners own the front",
+      "kind": "method",
+      "summary": "Partners keep the customer, brand and story; we bring the engine, set-up and coaching."
+    },
+    {
+      "id": "open-source-engine",
+      "label": "Open source removes complexity",
+      "kind": "claim",
+      "summary": "Nothing to lock in, everything to inspect, and a partner who goes alone still runs our technology."
+    },
+    {
+      "id": "engine-parts",
+      "label": "What is in the engine",
+      "kind": "artefact",
+      "summary": "Vaults and lanes, keys, behaviour policies, licences to operate, the factory and cells, agent teams."
+    }
+  ],
+  "edges": [
+    {
+      "from": "effects-house",
+      "to": "technical-engine",
+      "rel": "extends"
+    },
+    {
+      "from": "partner-split",
+      "to": "technical-engine",
+      "rel": "depends-on"
+    },
+    {
+      "from": "open-source-engine",
+      "to": "partner-split",
+      "rel": "extends"
+    },
+    {
+      "from": "technical-engine",
+      "to": "engine-parts",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-intersection",
+      "a-container-per-user",
+      "every-rule-needs-a-control",
+      "give-your-agents-a-licence",
+      "the-cell-is-the-unit",
+      "partners-sell-we-build",
+      "partners-sell-the-agents-build",
+      "open-source-so-you-keep-it"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "we are the technical engine.",
+      "why": "The article, The line that lands."
+    },
+    {
+      "text": "You want to run agents in an effective way? Talk to us.",
+      "why": "The article, Talk to us."
+    }
+  ],
+  "figures": [
+    {
+      "file": "te-engine.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/te-engine.webp",
+      "caption": "Partners keep the customer, the brand and the story; the open-source engine underneath runs the agents.",
+      "kind": "figure"
+    }
+  ]
+}

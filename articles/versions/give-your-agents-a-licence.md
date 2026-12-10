@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 2,307 | first published | this release | [current](../give-your-agents-a-licence.md) |
+| **v1.0.0** | 2026-12-10 | published | 2,307 | first published | [`282f9f24e`](https://github.com/SGit-AI/SGit-AI__Website/commit/282f9f24e1a5404a7d4c62747ab6b62248028f70) | [current](../give-your-agents-a-licence.md) |
 
 [← Back to the article](../give-your-agents-a-licence.md) · [All articles](../index.md)
 

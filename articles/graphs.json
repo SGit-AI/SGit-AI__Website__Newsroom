@@ -55,6 +55,135 @@
   ],
   "articles": [
     {
+      "slug": "the-technical-engine",
+      "title": "The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-technical-engine.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-technical-engine.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-technical-engine.webp",
+      "teaser": "We want to be for agents what a special-effects house is for films: the open-source engine behind partners who keep the customers. Run agents well? Talk to us.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "strategy",
+        "partners",
+        "open-source",
+        "agents",
+        "engine",
+        "positioning",
+        "article"
+      ],
+      "links_out": [
+        "the-intersection",
+        "a-container-per-user",
+        "every-rule-needs-a-control",
+        "give-your-agents-a-licence",
+        "the-cell-is-the-unit",
+        "partners-sell-we-build",
+        "open-source-so-you-keep-it",
+        "partners-sell-the-agents-build"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "te-engine.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/te-engine.webp",
+          "caption": "Partners keep the customer, the brand and the story; the open-source engine underneath runs the agents.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-technical-engine",
+        "teaser": "We want to be for agents what a special-effects house is for films: the open-source engine behind partners who keep the customers. Run agents well? Talk to us.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "We position ourselves as the technical engine for agents, like a special-effects house for film studios: partners keep the customer, brand and story, while our open-source engine of vaults, keys, behaviour policies, licences, cells and agent teams does the hard part of running agents safely.",
+        "nodes": [
+          {
+            "id": "technical-engine",
+            "label": "The technical engine",
+            "kind": "concept",
+            "summary": "The machinery for running many agents safely, offered to partners."
+          },
+          {
+            "id": "effects-house",
+            "label": "The effects-house analogy",
+            "kind": "example",
+            "summary": "Industrial Light & Magic, set up in 1975 for Star Wars, works on films for other studios."
+          },
+          {
+            "id": "partner-split",
+            "label": "Partners own the front",
+            "kind": "method",
+            "summary": "Partners keep the customer, brand and story; we bring the engine, set-up and coaching."
+          },
+          {
+            "id": "open-source-engine",
+            "label": "Open source removes complexity",
+            "kind": "claim",
+            "summary": "Nothing to lock in, everything to inspect, and a partner who goes alone still runs our technology."
+          },
+          {
+            "id": "engine-parts",
+            "label": "What is in the engine",
+            "kind": "artefact",
+            "summary": "Vaults and lanes, keys, behaviour policies, licences to operate, the factory and cells, agent teams."
+          }
+        ],
+        "edges": [
+          {
+            "from": "effects-house",
+            "to": "technical-engine",
+            "rel": "extends"
+          },
+          {
+            "from": "partner-split",
+            "to": "technical-engine",
+            "rel": "depends-on"
+          },
+          {
+            "from": "open-source-engine",
+            "to": "partner-split",
+            "rel": "extends"
+          },
+          {
+            "from": "technical-engine",
+            "to": "engine-parts",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-intersection",
+            "a-container-per-user",
+            "every-rule-needs-a-control",
+            "give-your-agents-a-licence",
+            "the-cell-is-the-unit",
+            "partners-sell-we-build",
+            "partners-sell-the-agents-build",
+            "open-source-so-you-keep-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "we are the technical engine.",
+            "why": "The article, The line that lands."
+          },
+          {
+            "text": "You want to run agents in an effective way? Talk to us.",
+            "why": "The article, Talk to us."
+          }
+        ]
+      }
+    },
+    {
       "slug": "give-your-agents-a-licence",
       "title": "Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit",
       "date": "2026-12-10",
@@ -87,7 +216,9 @@
         "documented-or-working",
         "governing-autonomous-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-technical-engine"
+      ],
       "figures": [
         {
           "file": "lz-phases.webp",
@@ -839,7 +970,9 @@
         "the-sgit-server-factory",
         "the-code-you-do-not-ship"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-technical-engine"
+      ],
       "figures": [
         {
           "file": "cu-design.webp",
@@ -1732,6 +1865,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "the-technical-engine",
         "give-your-agents-a-licence"
       ],
       "figures": [
@@ -6776,6 +6910,7 @@
         "a-career-website-not-a-cv"
       ],
       "links_in": [
+        "the-technical-engine",
         "twenty-domains-one-link",
         "sane-small-and-controlled",
         "production-ai-experience",
@@ -23583,6 +23718,7 @@
         "integrate-with-whatever-is-on-the-other-side"
       ],
       "links_in": [
+        "the-technical-engine",
         "partners-sell-the-agents-build",
         "ask-for-another-one",
         "the-way-in",
@@ -28409,6 +28545,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "the-technical-engine",
         "the-cell-borrows-its-experts",
         "a-talk-made-overnight",
         "team-topologies-for-agents",
@@ -30022,6 +30159,7 @@
         "where-to-invest-in-sgit"
       ],
       "links_in": [
+        "the-technical-engine",
         "partners-sell-we-build",
         "governance-from-zero",
         "any-data-with-any-data",
@@ -70533,6 +70671,7 @@
         "can-you-sell-it"
       ],
       "links_in": [
+        "the-technical-engine",
         "humans-in-control-of-ai",
         "integrate-with-whatever-is-on-the-other-side",
         "investor-sgit-ai",
