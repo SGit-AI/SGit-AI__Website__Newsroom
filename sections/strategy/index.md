@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-226 articles, newest first.
+227 articles, newest first.
 
 ## December 2026
 
+- [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](../../articles/the-venn-of-a-follow-up.md), 2026-12-10, 6 min.
 - [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](../../articles/the-technical-engine.md), 2026-12-10, 6 min.
 - [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](../../articles/give-your-agents-a-licence.md), 2026-12-10, 9 min.
 - [Markdown or raw text to save tokens? A friend's question, and my answer that the format matters far less than what you choose to keep, because Markdown, JSON and graphs are compression you control, measured on this newsroom's own files](../../articles/markdown-is-compression-you-control.md), 2026-12-10, 6 min.

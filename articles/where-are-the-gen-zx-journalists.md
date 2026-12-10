@@ -115,6 +115,10 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#where-
 - [Paid by the read: a proposal to news editors who want more revenue from the journalism they already make, without another subscription, the evidence on micropayments and why it mostly failed, the meter that charges by how much of a page was read and runs in the reader's browser, free for any publisher, a revenue share when PrompTugal.news carries a newsroom's stories with their source, and the associations we should be talking to in the UK and Portugal](paid-by-the-read.md) A proposal to news editors: earn from the read, not the subscription, with free client-side code, a revenue share and the associations.
 - [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md) Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.
 
+### Continued by
+
+- [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 608 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=608)

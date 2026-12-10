@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,685 | first published | this release | [current](../the-technical-engine.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,685 | first published | [`e60939f57`](https://github.com/SGit-AI/SGit-AI__Website/commit/e60939f577c67bb3ef34dd46bf8bd43d8c0fb5ff) | [current](../the-technical-engine.md) |
 
 [← Back to the article](../the-technical-engine.md) · [All articles](../index.md)
 

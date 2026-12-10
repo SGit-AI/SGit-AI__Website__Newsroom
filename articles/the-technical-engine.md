@@ -117,6 +117,10 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-te
 - [Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it](open-source-so-you-keep-it.md) Nobody copies your open source ideas; the real advantage is that you keep using your own work from job to job, and a rough public history protects you.
 - [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](partners-sell-the-agents-build.md) A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.
 
+### Continued by
+
+- [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 612 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=612)

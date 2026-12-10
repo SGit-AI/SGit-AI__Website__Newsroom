@@ -55,6 +55,125 @@
   ],
   "articles": [
     {
+      "slug": "the-venn-of-a-follow-up",
+      "title": "The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-venn-of-a-follow-up.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-venn-of-a-follow-up.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-venn-of-a-follow-up.webp",
+      "teaser": "Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "founders",
+        "adoption",
+        "open-source",
+        "psychology",
+        "follow-up",
+        "article"
+      ],
+      "links_out": [
+        "open-source-so-you-keep-it",
+        "the-intersection",
+        "where-are-the-gen-zx-journalists",
+        "the-technical-engine"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "vf-venn.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/vf-venn.webp",
+          "caption": "Five circles a conversation must sit in before anything follows, and the gates after the yes.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-venn-of-a-follow-up",
+        "teaser": "Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "Ideas are rarely copied and good conversations rarely lead to action because the person must sit in a small overlap of understanding, relevance, fit, the power and time to act, and self-interest, then pass gates of next step, materials, solution and risk; the founder's job is to make helping easy, add value first and keep publishing.",
+        "nodes": [
+          {
+            "id": "copy-myth",
+            "label": "The copied-idea myth",
+            "kind": "claim",
+            "summary": "Seeing an idea is not enough to copy it; copying needs a decision, money, a person and time."
+          },
+          {
+            "id": "follow-up-venn",
+            "label": "The Venn of a follow-up",
+            "kind": "concept",
+            "summary": "Understand, relevant, fits the company, able and worth it, in their interest."
+          },
+          {
+            "id": "gates-after-yes",
+            "label": "Gates after the yes",
+            "kind": "method",
+            "summary": "A next step, the materials, a solution not a problem, real and safe enough."
+          },
+          {
+            "id": "public-evidence",
+            "label": "Public and not copied",
+            "kind": "example",
+            "summary": "513 articles, open repositories, an open newsroom and The Cyber Boardroom."
+          },
+          {
+            "id": "make-it-easy",
+            "label": "Make it easy to help",
+            "kind": "method",
+            "summary": "Add value first, let them try it, one link, materials ready; keep publishing."
+          }
+        ],
+        "edges": [
+          {
+            "from": "public-evidence",
+            "to": "copy-myth",
+            "rel": "extends"
+          },
+          {
+            "from": "follow-up-venn",
+            "to": "copy-myth",
+            "rel": "extends"
+          },
+          {
+            "from": "gates-after-yes",
+            "to": "follow-up-venn",
+            "rel": "depends-on"
+          },
+          {
+            "from": "make-it-easy",
+            "to": "gates-after-yes",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "open-source-so-you-keep-it",
+            "where-are-the-gen-zx-journalists",
+            "the-intersection",
+            "the-technical-engine"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Each circle is reasonable on its own. Together, the overlap is very small.",
+            "why": "The article, The Venn diagram."
+          },
+          {
+            "text": "make it easy for me to help you.",
+            "why": "The article, Make it easy to help."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-technical-engine",
       "title": "The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story",
       "date": "2026-12-10",
@@ -86,7 +205,9 @@
         "open-source-so-you-keep-it",
         "partners-sell-the-agents-build"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-venn-of-a-follow-up"
+      ],
       "figures": [
         {
           "file": "te-engine.webp",
@@ -599,7 +720,9 @@
         "paid-by-the-read",
         "generation-zx"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-venn-of-a-follow-up"
+      ],
       "figures": [
         {
           "file": "zj-chair.webp",
@@ -30159,6 +30282,7 @@
         "where-to-invest-in-sgit"
       ],
       "links_in": [
+        "the-venn-of-a-follow-up",
         "the-technical-engine",
         "partners-sell-we-build",
         "governance-from-zero",
@@ -70671,6 +70795,7 @@
         "can-you-sell-it"
       ],
       "links_in": [
+        "the-venn-of-a-follow-up",
         "the-technical-engine",
         "humans-in-control-of-ai",
         "integrate-with-whatever-is-on-the-other-side",
