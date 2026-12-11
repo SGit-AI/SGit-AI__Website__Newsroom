@@ -207,7 +207,9 @@
         "the-first-licences-to-operate",
         "every-rule-needs-a-control"
       ],
-      "links_in": [],
+      "links_in": [
+        "we-already-live-there"
+      ],
       "figures": [
         {
           "file": "rd-flow.webp",
@@ -740,7 +742,8 @@
       ],
       "links_in": [
         "the-refund-desk-proof",
-        "the-technical-engine"
+        "the-technical-engine",
+        "we-already-live-there"
       ],
       "figures": [
         {
@@ -1848,6 +1851,170 @@
       }
     },
     {
+      "slug": "we-already-live-there",
+      "title": "We already live there: a reply to Vijoy Pandey's two predictions and three wishes for 2027, how our agent teams already coordinate across accounts, owners and companies, the lessons that made it work, and the parts of his wishes we have not reached",
+      "date": "2026-12-10",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/we-already-live-there.html",
+      "markdown": "https://newsroom.sgit.ai/articles/we-already-live-there.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/we-already-live-there.webp",
+      "teaser": "A reply to Vijoy Pandey's 2027 wishes: our agent teams already coordinate across accounts, people and companies, by contract, not negotiation.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agents",
+        "coordination",
+        "multi-agent",
+        "licence-to-operate",
+        "agentic-cells",
+        "reply",
+        "outshift",
+        "article"
+      ],
+      "links_out": [
+        "more-roles-not-fewer",
+        "patches-in-a-vault",
+        "web-summit-humans-and-their-agents",
+        "the-refund-desk-proof",
+        "give-your-agents-a-licence",
+        "the-licence-agent",
+        "the-first-licences-to-operate",
+        "the-book-is-on-leanpub",
+        "a-talk-made-overnight",
+        "storm-charles-a-newsroom-built-in-a-night",
+        "a-guide-born-in-a-storm",
+        "promptugal-news-the-newsroom-we-ran",
+        "ten-days-at-web-summit",
+        "compaction-we-control",
+        "web-summit-how-we-work",
+        "the-implied-mandate",
+        "the-conductors-are-conducting",
+        "the-cell-borrows-its-experts"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "vp-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/vp-map.webp",
+          "caption": "His two predictions and three wishes, against what our agent teams run on 10 December 2026.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "we-already-live-there",
+        "teaser": "A reply to Vijoy Pandey's 2027 wishes: our agent teams already coordinate across accounts, people and companies, by contract, not negotiation.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "The coordinated, heterogeneous, cross-owner agent societies Vijoy Pandey predicts and wishes for in 2027 already run in our agent teams, coordinated by contract rather than negotiation: written roles and workflows, keys before work, licences that separate grant from mandate, checks outside the model and a person at each boundary; collectives already make what one session cannot, for reasons of context, quality and time; 60,160 agent commits by at least 985 named agents since 13 October, with 101 sessions committing in one hour; what is missing is a controlled equal-budget test, theory of mind, model diversity and discovery between strangers.",
+        "nodes": [
+          {
+            "id": "coordination-by-contract",
+            "label": "Coordination by contract",
+            "kind": "concept",
+            "summary": "Intent written down before work and enforced by keys, licences, CI and people, not negotiated by agents."
+          },
+          {
+            "id": "semantic-coordination",
+            "label": "Semantic coordination",
+            "kind": "concept",
+            "summary": "Pandey: connected agents must also agree on meaning, intent and trade-offs."
+          },
+          {
+            "id": "cross-owner-agents",
+            "label": "Agents across owners",
+            "kind": "claim",
+            "summary": "Our agents already work across Claude accounts, people and, with Summit Cognitive, companies."
+          },
+          {
+            "id": "grant-vs-mandate",
+            "label": "Grant versus mandate",
+            "kind": "method",
+            "summary": "A licence separates what a session can reach from what it is for."
+          },
+          {
+            "id": "checks-outside-model",
+            "label": "Checks outside the model",
+            "kind": "method",
+            "summary": "Persuasion does not move a CI check, a missing signature or an unpassed licence."
+          },
+          {
+            "id": "collectives-deliver",
+            "label": "Collectives already deliver",
+            "kind": "example",
+            "summary": "A talk in 19 hours, a 2,000-page site overnight and a 61-agent newsroom, none possible in one session."
+          },
+          {
+            "id": "context-limit",
+            "label": "One session runs out of context",
+            "kind": "claim",
+            "summary": "A long session spent 99.4% of its tokens re-reading itself; teams keep each context small."
+          }
+        ],
+        "edges": [
+          {
+            "from": "coordination-by-contract",
+            "to": "semantic-coordination",
+            "rel": "answers"
+          },
+          {
+            "from": "grant-vs-mandate",
+            "to": "coordination-by-contract",
+            "rel": "example-of"
+          },
+          {
+            "from": "checks-outside-model",
+            "to": "coordination-by-contract",
+            "rel": "example-of"
+          },
+          {
+            "from": "cross-owner-agents",
+            "to": "coordination-by-contract",
+            "rel": "depends-on"
+          },
+          {
+            "from": "context-limit",
+            "to": "collectives-deliver",
+            "rel": "leads-to"
+          },
+          {
+            "from": "collectives-deliver",
+            "to": "coordination-by-contract",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "more-roles-not-fewer",
+            "patches-in-a-vault",
+            "the-refund-desk-proof",
+            "the-licence-agent",
+            "give-your-agents-a-licence",
+            "the-conductors-are-conducting",
+            "the-cell-borrows-its-experts",
+            "the-implied-mandate"
+          ],
+          "pages": [],
+          "sites": [
+            "https://outshift.cisco.com/blog/insights/making-intelligence-collective-predictions-wishes-2027"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "connectivity alone gets us only so far",
+            "why": "Vijoy Pandey, Outshift by Cisco, 7 December 2026, quoted in the article."
+          },
+          {
+            "text": "Persuasion does not move a CI check, a missing signature or a licence that four reviewers have not passed.",
+            "why": "The article, the lessons."
+          }
+        ]
+      }
+    },
+    {
       "slug": "official-publication-portugal-and-uk",
       "title": "Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it",
       "date": "2026-12-10",
@@ -2129,7 +2296,9 @@
         "a-pull-request-by-another-name",
         "the-licence-agent"
       ],
-      "links_in": [],
+      "links_in": [
+        "we-already-live-there"
+      ],
       "figures": [
         {
           "file": "pv-flow.webp",
@@ -2643,6 +2812,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "we-already-live-there",
         "the-crm-we-use-ourselves",
         "patches-in-a-vault"
       ],
@@ -2770,6 +2940,7 @@
       ],
       "links_in": [
         "give-your-agents-a-licence",
+        "we-already-live-there",
         "every-rule-needs-a-control"
       ],
       "figures": [
@@ -2895,6 +3066,7 @@
       ],
       "links_in": [
         "give-your-agents-a-licence",
+        "we-already-live-there",
         "the-crm-we-use-ourselves",
         "patches-in-a-vault",
         "every-rule-needs-a-control",
@@ -3197,6 +3369,7 @@
         "ask-for-another-one"
       ],
       "links_in": [
+        "we-already-live-there",
         "the-cell-borrows-its-experts",
         "five-questions-the-evening-before"
       ],
@@ -3356,6 +3529,7 @@
       "links_in": [
         "the-refund-desk-proof",
         "give-your-agents-a-licence",
+        "we-already-live-there",
         "the-licence-agent",
         "a-talk-made-overnight"
       ],
@@ -5878,6 +6052,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "we-already-live-there",
         "the-cell-borrows-its-experts",
         "team-topologies-for-agents",
         "agents-pop-in-and-out",
@@ -10166,6 +10341,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "we-already-live-there",
         "five-questions-the-evening-before",
         "team-topologies-for-agents",
         "the-board-without-a-server",
@@ -10334,6 +10510,7 @@
       ],
       "links_in": [
         "markdown-is-compression-you-control",
+        "we-already-live-there",
         "the-first-licences-to-operate",
         "memory-that-knows-what-changed",
         "agents-pop-in-and-out",
@@ -23394,6 +23571,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "we-already-live-there",
         "whose-event-is-it",
         "ten-days-at-web-summit"
       ],
@@ -34985,6 +35163,7 @@
         "always-on-agents-at-team-scale"
       ],
       "links_in": [
+        "we-already-live-there",
         "where-journalists-start",
         "the-jobs-were-already-going",
         "programmatic-stories",
@@ -35905,6 +36084,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "we-already-live-there",
         "ai-is-the-new-apt",
         "websites-for-the-moment",
         "where-to-sell-the-book-and-the-appliances",
@@ -36236,6 +36416,7 @@
       ],
       "links_in": [
         "generation-zx",
+        "we-already-live-there",
         "where-journalists-start",
         "twenty-domains-one-link",
         "meet-the-a-team",
@@ -36823,6 +37004,7 @@
         "who-else-controls-ai-agents-at-web-summit"
       ],
       "links_in": [
+        "we-already-live-there",
         "where-journalists-start",
         "agents-that-retire-themselves",
         "ten-days-to-a-data-platform",
@@ -41874,6 +42056,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "we-already-live-there",
         "our-work-and-ycs-requests",
         "always-on-agents-at-team-scale",
         "web-summit-part-five",
@@ -46750,6 +46933,7 @@
         "web-summit-2026-the-plan"
       ],
       "links_in": [
+        "we-already-live-there",
         "always-on-agents-at-team-scale",
         "web-summit-part-four",
         "joining-algarve-evolution",
