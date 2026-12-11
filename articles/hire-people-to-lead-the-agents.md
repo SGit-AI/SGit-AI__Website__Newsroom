@@ -130,6 +130,10 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#hire-p
 - [The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first](the-cell-is-the-unit.md) The cell is the unit of AgentiCCells: one focused job with an objective, a deliverable and a behaviour policy, each with a page that sells it.
 - [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md) Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.
 
+### Continued by
+
+- [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](natal-de-elvas-the-music-video.md) Natal de Elvas, a Portuguese Christmas carol sung as a fado, made into a hand-painted portrait music video by one Claude agent through Suno, with its method.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 620 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=620)

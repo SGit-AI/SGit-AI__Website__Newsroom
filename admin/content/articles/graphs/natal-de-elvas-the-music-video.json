@@ -1,0 +1,28 @@
+{
+ "slug": "natal-de-elvas-the-music-video",
+ "teaser": "Natal de Elvas, a Portuguese Christmas carol sung as a fado, made into a hand-painted portrait music video by one Claude agent through Suno, with its method.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "One specialist agent, working through Suno's connector, turned a traditional carol into a 148.5-second gouache music video by researching, timing shots to the sung words, chaining first and last frames, checking an animatic before spending on clips and burning in karaoke captions, and wrote the method and its mistakes down so the next film can be made the same way.",
+ "nodes": [
+  {"id": "natal-de-elvas-film", "label": "Natal de Elvas, the music video", "kind": "artefact", "summary": "A 148.5-second portrait gouache animation of a traditional fado carol, AI-generated and labelled."},
+  {"id": "frame-chaining", "label": "First and last frame chaining", "kind": "method", "summary": "Each clip opens on its own keyframe and ends on the next, so the film flows from image to image."},
+  {"id": "free-animatic", "label": "A free animatic first", "kind": "method", "summary": "Export the stills to the song to check pacing before spending credits on video clips."},
+  {"id": "word-timed-captions", "label": "Word-timed captions", "kind": "method", "summary": "Lyric alignment drives karaoke captions that fill each word as it is sung, burned in with ffmpeg."},
+  {"id": "repeatable-method", "label": "A repeatable method", "kind": "claim", "summary": "The agent wrote down its steps, mistakes and costs so another agent can make the next film the same way."}
+ ],
+ "edges": [
+  {"from": "frame-chaining", "to": "natal-de-elvas-film", "rel": "produces"},
+  {"from": "free-animatic", "to": "natal-de-elvas-film", "rel": "leads-to"},
+  {"from": "word-timed-captions", "to": "natal-de-elvas-film", "rel": "produces"},
+  {"from": "natal-de-elvas-film", "to": "repeatable-method", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["the-cell-borrows-its-experts", "a-film-studio-on-a-laptop", "a-talk-made-overnight", "hire-people-to-lead-the-agents"],
+  "pages": [],
+  "sites": ["https://suno.com/song/413bf3e7-9005-48bf-9039-c0d77c978a0f", "https://www.bethsnotesplus.com/2018/10/natal-de-elvas.html", "https://whc.unesco.org/en/list/1367", "https://en.wikipedia.org/wiki/Elvas"]
+ },
+ "quotes": [
+  {"text": "uma fitinha pró chapéu", "why": "Natal de Elvas, first verse, quoted in the article."},
+  {"text": "filho duma rosa, dum cravo nascido", "why": "Natal de Elvas, refrain, quoted in the article."}
+ ]
+}

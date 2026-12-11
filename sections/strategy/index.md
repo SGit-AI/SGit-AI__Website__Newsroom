@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-234 articles, newest first.
+235 articles, newest first.
 
 ## December 2026
 
+- [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](../../articles/natal-de-elvas-the-music-video.md), 2026-12-11, 6 min.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](../../articles/hire-people-to-lead-the-agents.md), 2026-12-11, 9 min.
 - [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](../../articles/government-the-school.md), 2026-12-11, 7 min.
 - [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](../../articles/thirty-nine-days-for-five-books.md), 2026-12-10, 7 min.

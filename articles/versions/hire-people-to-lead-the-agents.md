@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-11 | minor | 2,264 | +495 / −23 words; 2 changed, 10 added, 1 removed paragraphs | this release | [what changed](hire-people-to-lead-the-agents/v1.1.0.md) · [current](../hire-people-to-lead-the-agents.md) |
+| **v1.1.0** | 2026-12-11 | minor | 2,264 | +495 / −23 words; 2 changed, 10 added, 1 removed paragraphs | [`5242fc251`](https://github.com/SGit-AI/SGit-AI__Website/commit/5242fc251fe24a42ba2bb52b46e780f7dd22ee0d) | [what changed](hire-people-to-lead-the-agents/v1.1.0.md) · [current](../hire-people-to-lead-the-agents.md) |
 | **v1.0.0** | 2026-12-11 | published | 1,792 | first published | [`cd811a2de`](https://github.com/SGit-AI/SGit-AI__Website/commit/cd811a2de6c751208c459d966235146b49ca72ac) |  |
 
 [← Back to the article](../hire-people-to-lead-the-agents.md) · [All articles](../index.md)
