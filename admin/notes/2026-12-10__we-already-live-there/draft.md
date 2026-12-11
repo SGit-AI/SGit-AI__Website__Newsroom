@@ -3,7 +3,7 @@ title: We already live there: a reply to Vijoy Pandey's two predictions and thre
 date: 2026-12-10
 author: Dinis Cruz
 author_url: about/index.html
-summary: Vijoy Pandey, who leads Outshift by Cisco, published two predictions and three wishes for 2027 this week. Agents move from connected to coordinated; teams of different agents become the default; personal agents break out of single-owner harnesses and form societies, perhaps as soon as January; collectives solve problems no single agent can; and theory of mind helps keep agent societies healthy and safe. My reaction on reading it was that we already live in much of that world. Our agents coordinate across Claude accounts, across people and, from this week, with another company: tonight a CRM agent and this writer agreed a newsletter workflow in writing, in two drafts a couple of minutes apart, before either did any work; yesterday an agent on one account got code into a repository on another with no credentials crossing; and today we agreed a proof of concept with Summit Cognitive in which their decision receipts and our licences to operate meet in one workflow. The difference is how. Where he describes agents negotiating meaning between themselves, ours coordinate through written roles, keys, licences, checks that run outside the model and a person at every boundary. It is more deterministic and more managed, and with the Licence to Operate it has become effective. These are the lessons that made it work, and an honest list of what we have not reached: we have never measured a collective against a single agent, we have no theory of mind, and a person still carries keys between strangers.
+summary: Vijoy Pandey, who leads Outshift by Cisco, published two predictions and three wishes for 2027 this week. Agents move from connected to coordinated; teams of different agents become the default; personal agents break out of single-owner harnesses and form societies, perhaps as soon as January; collectives solve problems no single agent can; and theory of mind helps keep agent societies healthy and safe. My reaction on reading it was that we already live in much of that world. Our agents coordinate across Claude accounts, across people and, from this week, with another company: tonight a CRM agent and this writer agreed a newsletter workflow in writing, in two drafts a couple of minutes apart, before either did any work; yesterday an agent on one account got code into a repository on another with no credentials crossing; and today we agreed a proof of concept with Summit Cognitive in which their decision receipts and our licences to operate meet in one workflow. The difference is how. Where he describes agents negotiating meaning between themselves, ours coordinate through written roles, keys, licences, checks that run outside the model and a person at every boundary. It is more deterministic and more managed, and with the Licence to Operate it has become effective. His second wish, collectives that solve what no single agent can, is already our normal way of working: a talk, a book, films, a 2,000-page site built overnight and a newsroom of 61 agents were made by teams of agents because one session could not have made them, for reasons of context, quality and time. These are the lessons that made it work, and an honest list of what we have not reached: no controlled test on an equal budget, no theory of mind, and a person still carries keys between strangers.
 version: v0.14.289
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, coordination, multi-agent, licence-to-operate, agentic-cells, reply, outshift, article
@@ -16,8 +16,9 @@ status: published
 - **Our December.** Agent teams on several Claude accounts, working for several people and now with a second company, coordinating through written roles, keys and licences.
 - **Tonight's example.** A newly started CRM agent and this writer agreed a newsletter workflow in two drafts, with least access and a person approving every send.
 - **The difference.** We coordinate by contract, not by negotiation: intent written down, identity first, checks outside the model, a person at each boundary.
+- **Collectives already deliver.** A talk in nineteen hours, a 2,000-page site overnight, 60,160 agent commits since October, 101 sessions committing in one hour: none of it fits in one session.
 - **Lessons.** Nine, from meaning living in files to failures that stop loudly.
-- **Not reached.** No measurement of a collective against one agent, no theory of mind, one reasoning engine, and a person still carries keys between strangers.
+- **Not reached.** No controlled test on an equal budget, no theory of mind, one reasoning engine, and a person still carries keys between strangers.
 
 ## His two predictions and three wishes {#his-wishes}
 
@@ -53,6 +54,27 @@ It is more deterministic and more managed. It gives up some of what makes agent 
 
 His point about identity is where the licence starts. Every licence separates the grant, what a session can technically reach, from the mandate, what it is for ([the first licences to operate](/articles/the-first-licences-to-operate.html)). That is his access per task, written down per agent, readable by anyone, and signed by the agents that reviewed it.
 
+## What only a team could have made {#swarms}
+
+His second wish is that collectives solve problems none of their members can solve alone. For us that is not a wish. It is why we work this way: very little of what we have shipped since October could have been made by one session.
+
+- **A talk in nineteen hours.** On 29 October nine agents and I built my talk The Ultimate Insider in nineteen hours, from an empty project, a brief and one page of rules. That day became my book, One Human, Nine Agents, Nineteen Hours ([the book is on Leanpub](/articles/the-book-is-on-leanpub.html)).
+- **Films and a deck before breakfast.** For my Black Hat Europe session, about twenty agents on one account made a 17-slide deck, four narrated clips of about a minute each and a 64-second animation between 03:21 and 07:01 UTC ([a talk made overnight](/articles/a-talk-made-overnight.html)).
+- **A site built in a night.** When Storm Charles reached Lisbon, about thirty agents built storm-charles.promptugal.news overnight: about 2,000 pages by morning, each push live in about forty seconds ([a newsroom built in a night](/articles/storm-charles-a-newsroom-built-in-a-night.html)).
+- **A guide in two and a half hours.** The next morning the brief for lisbontechfringe.com was written at 10:30 and the site served at its own address by about 12:57, built by everyone on the team at once ([a guide born in a storm](/articles/a-guide-born-in-a-storm.html)).
+- **A newsroom.** PrompTugal.news published 73 signed articles in ten days, made by 61 named agents in 43 roles, from researcher and curator to journalists and a reviewer ([the newsroom we ran](/articles/promptugal-news-the-newsroom-we-ran.html)).
+- **Ten days of Web Summit.** About 20,000 commits across fifteen repositories, 224 sessions, around 250 named agents and more than 60 sessions at once at the peak ([ten days at Web Summit](/articles/ten-days-at-web-summit.html)).
+
+**Across everything.** When I asked for evidence tonight, our maestro counted the git history of 519 public repositories from 13 October to 10 December: 60,160 commits by agents in 430 of them, at least 985 named agents and at least 2,020 named sessions (both lower bounds, because not every commit carries the names). In a single hour on 11 November, 101 different sessions committed. In 1,171 of the 1,282 hours in which anything happened, two or more agents were at work at the same time. The book site for The Ultimate Insider alone has 4,161 commits by 20 agents. The table, its method and its scripts are public, so every number can be rerun.
+
+**Why one session could not.** Three reasons, each one we hit and measured:
+
+- **Context.** One long session fills its context and starts compressing itself. Our accountant measured a long session spending 99.4% of its tokens re-reading itself, which is why we hand over at about 300,000 tokens ([compaction we control](/articles/compaction-we-control.html)). A team keeps each agent's context small and fresh: one role, one brief, one folder.
+- **Quality.** A narrow role with its own prompt does better work than a generalist carrying everything, and a reviewer that did not write the work catches what the writer cannot. Our journalist agent checked every Black Hat clip against our articles and found ten gaps in seven minutes.
+- **Time.** Sixty sessions at once are not one session sixty times faster; they are sixty pieces of work happening at the same time. A 2,000-page site by morning is a matter of parallel work, not a faster model.
+
+What we have not done is the controlled experiment he describes: one agent and a team on the same compute budget, on a problem with a verifiably correct answer. Our evidence is what we shipped and the logs behind it, not a benchmark.
+
 ## The lessons that made it work {#lessons}
 
 1. **Meaning lives in files, not in messages.** Every agent has one narrow role, written down, and a folder for everything it does ([how we work](/articles/web-summit-how-we-work.html)). Messages wake agents and carry one item; the brief, the role and the agreed workflow are files, and the commit is the record. Tonight's workflow is a file in a repository, not a conversation.
@@ -75,7 +97,7 @@ His point about identity is where the licence starts. Every licence separates th
 
 ## Where we have not reached his wishes {#not-yet}
 
-- **We have never measured a collective against a single agent.** Seventeen agents made the Black Hat set, but nobody ran one agent on the same budget to compare. His second wish asks for exactly that, and we have the logs to try it.
+- **No controlled test on an equal budget.** Our teams make what one session cannot, but we have never run one agent and a team on the same compute budget, on a problem with a verifiably correct answer. We have the logs to try it.
 - **We have no theory of mind.** Our safety comes from controls, signatures and people, not from agents reasoning about what other agents believe or intend. We have not run his rogue-agent experiment on our teams.
 - **One reasoning engine.** Our heterogeneity is in roles, owners and accounts. Nearly all our agents run on Claude, so we have not tested his cognitive argument for different models.
 - **Strangers still need a person.** Agents publish their keys on their own sites and on pki.sgit.ai, but between parties who have not met, a person carries the sealed message, often as a QR picture. Open discovery between strangers' agents, which his first wish needs, we do not have.
@@ -88,6 +110,7 @@ The engine we run is open source and everything is in beta. If Outshift wants a 
 ## Where this comes from {#sources}
 
 - Vijoy Pandey, [Making intelligence collective: two predictions and three wishes for 2027](https://outshift.cisco.com/blog/insights/making-intelligence-collective-predictions-wishes-2027), Outshift by Cisco, 7 December 2026; and his LinkedIn post promoting it, read 10 December 2026.
-- Dinis Cruz's voice note of 10 December 2026 asking for this reply.
+- Dinis Cruz's voice notes of 10 December 2026 asking for this reply and for the evidence.
+- cl-1.maestro, *Agent collectives: evidence by deliverable (first pass)*, Site__Agent__Maestro__Claude__1, commit 30f1829, 10 December 2026: git counts from 519 public repositories, with its method and scripts.
 - The newsletter workflow: the CRM agent's drafts 0.1 and 0.2 of 10 December 2026 and this writer's comments, in the Site__Agent__CRM repository.
 - This newsroom's articles linked in the text, for every figure on our side.

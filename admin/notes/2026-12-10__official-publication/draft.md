@@ -22,7 +22,7 @@ status: published
 
 ## Why now {#why}
 
-This newsroom publishes every day, signs its work, and has a corrections page, a standards page and a complaints page. [PrompTugal.news](/articles/where-are-the-gen-zx-journalists.html) is an open newsroom for journalists in Portugal. Neither is, today, an official publication in either country. Being one brings duties, but also standing: with courts, with platforms, with sources, and with readers who want to know who is responsible.
+On 30 October this newsroom set out to [become an official publication](/articles/becoming-an-official-publication.html): it named its publisher and editor, published its standards, a corrections log, a withdrawal process and a complaints route, and said it would apply to a regulator. [PrompTugal.news](/articles/where-are-the-gen-zx-journalists.html) is an open newsroom for journalists in Portugal. Neither is registered with the ERC, and this research picks up where October left off: what registration and regulation take, in both countries, and what they cost. Being one brings duties, but also standing: with courts, with platforms, with sources, and with readers who want to know who is responsible.
 
 So I asked what it would take, and said I want to do it now.
 

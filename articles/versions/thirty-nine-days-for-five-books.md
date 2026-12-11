@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-10 | published | 1,850 | first published | this release | [current](../thirty-nine-days-for-five-books.md) |
+| **v1.0.0** | 2026-12-10 | published | 1,850 | first published | [`94e60e439`](https://github.com/SGit-AI/SGit-AI__Website/commit/94e60e4391a6cef294075e496d6080d27e8f36c1) | [current](../thirty-nine-days-for-five-books.md) |
 
 [← Back to the article](../thirty-nine-days-for-five-books.md) · [All articles](../index.md)
 

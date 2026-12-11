@@ -14,13 +14,13 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-614 of 614 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+615 of 615 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-614 articles, 3335 links between them (5391 mentions in all). 551 articles cite an earlier one; 155 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (44 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 16 articles not yet linked either way.
+615 articles, 3337 links between them (5393 mentions in all). 552 articles cite an earlier one; 156 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (44 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 16 articles not yet linked either way.
 
 ## [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](thirty-nine-days-for-five-books.md)
 
@@ -228,7 +228,7 @@ An open, self-funded newsroom of agents designed to hire and lead with journalis
 
 > a cancer that attaches itself in an intellectual property sense to everything it touches Steve Ballmer, Chicago Sun-Times, 1 June 2001, via The Register.
 
-builds on [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](#where-journalists-start), [Newsrooms on open data: turning the public data feeds behind PrompTugal.news and the Storm Charles site into one data site, a vault per source with an API and its provenance, then building small, focused newsrooms on top, for farmers, investors, the sea, fire, tourism and AI, each run by an agentic team, each a possible company, and why this is exactly where journalism comes in](#newsrooms-on-open-data), [A call for help: journalists, editors, students and teachers wanted for a live newsroom run with agents, where every role should have a human, we cannot pay yet, and what we can offer instead](#a-call-for-help), [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](#the-jobs-were-already-going), [Paid by the read: a proposal to news editors who want more revenue from the journalism they already make, without another subscription, the evidence on micropayments and why it mostly failed, the meter that charges by how much of a page was read and runs in the reader's browser, free for any publisher, a revenue share when PrompTugal.news carries a newsroom's stories with their source, and the associations we should be talking to in the UK and Portugal](#paid-by-the-read), [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](#generation-zx); continued by [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](#the-venn-of-a-follow-up).
+builds on [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](#where-journalists-start), [Newsrooms on open data: turning the public data feeds behind PrompTugal.news and the Storm Charles site into one data site, a vault per source with an API and its provenance, then building small, focused newsrooms on top, for farmers, investors, the sea, fire, tourism and AI, each run by an agentic team, each a possible company, and why this is exactly where journalism comes in](#newsrooms-on-open-data), [A call for help: journalists, editors, students and teachers wanted for a live newsroom run with agents, where every role should have a human, we cannot pay yet, and what we can offer instead](#a-call-for-help), [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](#the-jobs-were-already-going), [Paid by the read: a proposal to news editors who want more revenue from the journalism they already make, without another subscription, the evidence on micropayments and why it mostly failed, the meter that charges by how much of a page was read and runs in the reader's browser, free for any publisher, a revenue share when PrompTugal.news carries a newsroom's stories with their source, and the associations we should be talking to in the UK and Portugal](#paid-by-the-read), [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](#generation-zx); continued by [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](#the-venn-of-a-follow-up), [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](#official-publication-portugal-and-uk).
 
 ## [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](the-economics-of-a-zero-day.md)
 
@@ -344,6 +344,29 @@ When a user hands over an app they built with an agent, the move from explorer t
 > Keeping that acceleration is the whole point. Dinis Cruz, 10 December 2026.
 
 builds on [Explorer coding: a better name for what people call vibe coding, what it is good for, and the handover to villagers and town planners before anyone depends on it](#explorer-coding), [The citizen developer is good news: the spreadsheet grown up, the best briefs ever written, and the handover from explorers to villagers and town planners that makes them last](#the-citizen-developer), [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](#the-debt-has-come-due), [Ephemeral town planner services: a better name than serverless, now that serverless includes things that bill you by the hour](#ephemeral-town-planner-services), [The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it](#the-sovereign-website), [Software vendors should become villagers and town planners: let users explore on top of the product, sell them the maintenance of what they build, and use Firefox as the example of what happens if you don't](#software-vendors-as-villagers).
+
+## [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](official-publication-portugal-and-uk.md)
+
+2026-12-10 · News & evidenceAgents & policy
+
+Portugal requires registration with the ERC and a carded director before an online title publishes; the UK has no licence, and official status comes from voluntary regulation and statutory definitions; both allow AI-written news with human review and labelling, but their definitions assume several human authors.
+
+*[diagram]*
+**concept**claim**method
+
+**5 nodes, 4 edges**
+
+- **ERC registration** (method) Online titles register before publishing, with a statute and a carded director.
+- **UK self-regulation** (concept) No licence; IMPRESS or IPSO membership and statutory definitions bring standing.
+- **Human review and labelling** (claim) Regulators and the EU allow AI content with human oversight and clear labels.
+- **Several authors assumed** (claim) UK definitions speak of different authors or persons; agents with one editor are untested.
+- **Two agents, one prompt** (method) One agent maps, a second writes and checks; disagreements show where to look.
+
+> Publishers must ensure human editorial oversight and clear labelling of AI-generated content. IMPRESS Standards Code, clause 10.5, quoted in the article.
+
+> Where two agents, working separately, reach different answers is exactly where a person should look. The article, The prompt.
+
+builds on [Becoming an official publication: the SGit Newsroom now has a publisher, an editor, standards, a corrections log, a withdrawal process and a complaints route, and is applying to a regulator](#becoming-an-official-publication), [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](#where-are-the-gen-zx-journalists).
 
 ## [The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults](the-crm-we-use-ourselves.md)
 
@@ -6985,7 +7008,7 @@ In the UK no licence makes a journalist; a publication becomes accountable by sa
 
 > But it cannot answer for what it publishes. Why the editor answers.
 
-builds on [Reviews on the record: other models, the editor and the desk check every article, and never the same text twice](#reviews-on-the-record).
+builds on [Reviews on the record: other models, the editor and the desk check every article, and never the same text twice](#reviews-on-the-record); continued by [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](#official-publication-portugal-and-uk).
 
 ## [Signed by the agent, vouched for by the person: a brief to give every email agent its own key, so each email carries a QR code that proves it is authentic](signed-email-from-the-agent.md)
 

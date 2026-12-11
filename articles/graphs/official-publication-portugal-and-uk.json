@@ -1,0 +1,92 @@
+{
+  "slug": "official-publication-portugal-and-uk",
+  "teaser": "Research: what it takes to be an official publication in Portugal and the UK, what it costs, and the questions we cannot yet answer, asked in public.",
+  "topics": [
+    "news-and-evidence",
+    "agents-and-policy"
+  ],
+  "core_idea": "Portugal requires registration with the ERC and a carded director before an online title publishes; the UK has no licence, and official status comes from voluntary regulation and statutory definitions; both allow AI-written news with human review and labelling, but their definitions assume several human authors.",
+  "nodes": [
+    {
+      "id": "erc-registration",
+      "label": "ERC registration",
+      "kind": "method",
+      "summary": "Online titles register before publishing, with a statute and a carded director."
+    },
+    {
+      "id": "uk-self-regulation",
+      "label": "UK self-regulation",
+      "kind": "concept",
+      "summary": "No licence; IMPRESS or IPSO membership and statutory definitions bring standing."
+    },
+    {
+      "id": "ai-human-review",
+      "label": "Human review and labelling",
+      "kind": "claim",
+      "summary": "Regulators and the EU allow AI content with human oversight and clear labels."
+    },
+    {
+      "id": "several-authors",
+      "label": "Several authors assumed",
+      "kind": "claim",
+      "summary": "UK definitions speak of different authors or persons; agents with one editor are untested."
+    },
+    {
+      "id": "two-agent-prompt",
+      "label": "Two agents, one prompt",
+      "kind": "method",
+      "summary": "One agent maps, a second writes and checks; disagreements show where to look."
+    }
+  ],
+  "edges": [
+    {
+      "from": "ai-human-review",
+      "to": "erc-registration",
+      "rel": "extends"
+    },
+    {
+      "from": "ai-human-review",
+      "to": "uk-self-regulation",
+      "rel": "extends"
+    },
+    {
+      "from": "several-authors",
+      "to": "uk-self-regulation",
+      "rel": "depends-on"
+    },
+    {
+      "from": "two-agent-prompt",
+      "to": "erc-registration",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "where-are-the-gen-zx-journalists",
+      "becoming-an-official-publication"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.erc.pt/en/registration-of-entities-carrying-out-media-activities",
+      "https://www.impressorg.com/join-us/membership/how-to-join/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Publishers must ensure human editorial oversight and clear labelling of AI-generated content.",
+      "why": "IMPRESS Standards Code, clause 10.5, quoted in the article."
+    },
+    {
+      "text": "Where two agents, working separately, reach different answers is exactly where a person should look.",
+      "why": "The article, The prompt."
+    }
+  ],
+  "figures": [
+    {
+      "file": "op-costs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/op-costs.webp",
+      "caption": "What each country asks for, and what it costs in the first year, from the regulators' own fee pages.",
+      "kind": "figure"
+    }
+  ]
+}

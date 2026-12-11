@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.287 · 614 articles since 2026-08-17; the newest is 2026-12-10. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 615 articles since 2026-08-17; the newest is 2026-12-10. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -20,7 +20,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## The last five days
 
-### Thursday 10 December 2026 (14 articles)
+### Thursday 10 December 2026 (15 articles)
 
 - Startups & strategy: [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](articles/thirty-nine-days-for-five-books.md), 7 min.
 - Startups & strategy: [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](articles/the-refund-desk-proof.md), 7 min.
@@ -36,6 +36,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](articles/a-container-per-user.md), 7 min.
 - Startups & strategy: [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](articles/the-identity-lost-at-the-gate.md), 11 min.
 - Startups & strategy: [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](articles/keep-exploring-while-we-rebuild.md), 6 min.
+- Startups & strategy: [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](articles/official-publication-portugal-and-uk.md), 10 min.
 
 ### Wednesday 9 December 2026 (3 articles)
 
@@ -105,7 +106,7 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
 - [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
-### [Startups & strategy](sections/strategy/index.md) (230)
+### [Startups & strategy](sections/strategy/index.md) (231)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 - [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](articles/thirty-nine-days-for-five-books.md), 2026-12-10.
 - [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](articles/the-refund-desk-proof.md), 2026-12-10.

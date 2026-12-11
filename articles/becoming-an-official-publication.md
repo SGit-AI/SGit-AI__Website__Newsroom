@@ -105,6 +105,10 @@ News & evidenceSite & engineering[This article as a graph →](graphs.md#becomin
 
 - [Reviews on the record: other models, the editor and the desk check every article, and never the same text twice](reviews-on-the-record.md) Published criteria, one record per article and text, five at a time, answered finding by finding: reviews by other models, the editor and the desk.
 
+### Continued by
+
+- [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](official-publication-portugal-and-uk.md) Research: what it takes to be an official publication in Portugal and the UK, what it costs, and the questions we cannot yet answer, asked in public.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 334 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=334)
