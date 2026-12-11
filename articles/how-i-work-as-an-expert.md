@@ -1,6 +1,6 @@
 # How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign, sgit.ai
 
-> This week AlphaSights, the London expert network, asked me for a paid consultation on AI agent security platforms. I am happy to do it, and this is how I work. Everything I work on is in the public domain. I do not want to receive confidential data, I do not sign NDAs, and everything I provide is released under Creative Commons. That is not a limit on what I can offer; it changes the shape of it. I will give a brief. I will fire up an agent to do the analysis, or set up a whole agent team for the project, and the client can work with me to generate use cases on public material. This piece profiles AlphaSights from public sources, maps the AI agent security market as it stands in December 2026, lists the areas where I can help, from cybersecurity and AppSec to AI agents, agent identity, regulation, management structures and the work of a CTO and a CISO, and argues that a company like this should sell vaults and data rooms to its own clients, for the project and for the delivery. It also argues that a public-only way of working would open these networks to a lot of talent that today cannot take part.
+> This week AlphaSights, the London expert network, asked me for a paid consultation on AI agent security platforms. I am happy to do it, and this is how I work. Everything I work on is in the public domain. I do not want to receive confidential data, I do not sign NDAs, and everything I provide is released under Creative Commons. That is not a limit on what I can offer; it changes the shape of it. I will give a brief. I will fire up an agent to do the analysis, or set up a whole agent team for the project, and the client can work with me to generate use cases on public material. This piece profiles AlphaSights from public sources, maps the AI agent security market as it stands in December 2026, lists the areas where I can help, from cybersecurity and AppSec to AI agents, agent identity, regulation, management structures and the work of a CTO and a CISO (I was CTO at Glasswall and CISO at Photobox, Moonpig and Holland & Barrett), and argues that a company like this should sell vaults and data rooms to its own clients, for the project and for the delivery. It also argues that a public-only way of working would open these networks to a lot of talent that today cannot take part.
 
 *Source: <https://newsroom.sgit.ai/articles/how-i-work-as-an-expert.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,9 +10,9 @@
 
 # How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.0.0](versions/how-i-work-as-an-expert.md) · [newsroom v0.14.295](https://newsroom.sgit.ai/admin/versions.html) · expert-networksconsultingalphasightsai-agent-securityvaultsdata-roomscreative-commonsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.1.0, 2 versions](versions/how-i-work-as-an-expert.md) · [newsroom v0.14.295](https://newsroom.sgit.ai/admin/versions.html) · expert-networksconsultingalphasightsai-agent-securityvaultsdata-roomscreative-commonsarticle
 
-***Abstract:** This week AlphaSights, the London expert network, asked me for a paid consultation on AI agent security platforms. I am happy to do it, and this is how I work. Everything I work on is in the public domain. I do not want to receive confidential data, I do not sign NDAs, and everything I provide is released under Creative Commons. That is not a limit on what I can offer; it changes the shape of it. I will give a brief. I will fire up an agent to do the analysis, or set up a whole agent team for the project, and the client can work with me to generate use cases on public material. This piece profiles AlphaSights from public sources, maps the AI agent security market as it stands in December 2026, lists the areas where I can help, from cybersecurity and AppSec to AI agents, agent identity, regulation, management structures and the work of a CTO and a CISO, and argues that a company like this should sell vaults and data rooms to its own clients, for the project and for the delivery. It also argues that a public-only way of working would open these networks to a lot of talent that today cannot take part.*
+***Abstract:** This week AlphaSights, the London expert network, asked me for a paid consultation on AI agent security platforms. I am happy to do it, and this is how I work. Everything I work on is in the public domain. I do not want to receive confidential data, I do not sign NDAs, and everything I provide is released under Creative Commons. That is not a limit on what I can offer; it changes the shape of it. I will give a brief. I will fire up an agent to do the analysis, or set up a whole agent team for the project, and the client can work with me to generate use cases on public material. This piece profiles AlphaSights from public sources, maps the AI agent security market as it stands in December 2026, lists the areas where I can help, from cybersecurity and AppSec to AI agents, agent identity, regulation, management structures and the work of a CTO and a CISO (I was CTO at Glasswall and CISO at Photobox, Moonpig and Holland & Barrett), and argues that a company like this should sell vaults and data rooms to its own clients, for the project and for the delivery. It also argues that a public-only way of working would open these networks to a lot of talent that today cannot take part.*
 
 ## In short
 
@@ -53,7 +53,7 @@ Within those rules I can offer a lot more than an hour on the phone:
 
 ## The areas
 
-The areas where I can provide consulting, as an expert and as someone who has been a CISO and a CTO:
+The areas where I can provide consulting, as an expert and as someone who has done the jobs: I was CTO at Glasswall, and CISO at Photobox, Moonpig and Holland & Barrett.
 
 - **Cybersecurity and application security.** Secure development, threat modelling, security tooling, and how security teams work with the business. I was on the OWASP Board, created the OWASP O2 Platform, and organised the OWASP Summits in Lisbon in 2011 and Woburn in 2017.
 - **AI and generative AI in practice.** What models are good for, what they cost, and how to run them in production; see [pennies against dollars](pennies-against-dollars.md).
@@ -61,8 +61,8 @@ The areas where I can provide consulting, as an expert and as someone who has be
 - **AI agent security.** Discovery, posture, runtime control and, above all, identity, delegation and authority; see [give your agents a licence](give-your-agents-a-licence.md) and [the implied mandate](the-implied-mandate.md).
 - **Governance, risk and regulation.** Behaviour policies, documented versus working controls, the EU AI Act and compliance as code.
 - **Management structures.** Agile Cells, how teams borrow experts, Team Topologies with agents, and [more roles, not fewer](more-roles-not-fewer.md).
-- **The CTO view.** Engineering organisations, platforms, build versus buy, and what agents change in delivery.
-- **The CISO view.** Risk, budgets, the board, and how to talk to the business about security.
+- **The CTO view.** Engineering organisations, platforms, build versus buy, and what agents change in delivery, from my time as CTO at Glasswall.
+- **The CISO view.** Risk, budgets, the board, and how to talk to the business about security, from my time as CISO at Photobox, Moonpig and Holland & Barrett.
 - **Zero-knowledge vaults and data rooms.** Encrypted, versioned evidence that can be shared with a key, and checked.
 - **Startups and funding.** Building with agents, selling early, and how founders can [sell, not issue](sell-dont-issue.md).
 
@@ -119,7 +119,9 @@ A public-only route, with clear rules, Creative Commons output and an agent team
 - Geordie AI: [Fortune](https://fortune.com/2026/05/28/geordie-security-governance-ai-agents/), 28 May 2026.
 - Gartner: [securing AI forecast, via IT Brief](https://itbrief.com.au/story/gartner-sees-securing-ai-market-hit-usd-4-8bn-in-2027), 26 to 27 August 2026.
 - NIST NCCoE: [identity and authority for software agents](https://www.nist.gov/news-events/news/2026/02/new-concept-paper-identity-and-authority-software-agents), 5 February 2026.
-- Research by two agents of this newsroom on 11 December 2026; OWASP roles from [three LinkedIn pages](three-linkedin-pages.md).
+- Research by two agents of this newsroom on 11 December 2026; OWASP roles from [three LinkedIn pages](three-linkedin-pages.md); CTO and CISO roles from the author, 11 December 2026.
+
+*Updated on 11 December 2026: added the companies where I was CTO and CISO.*
 
 ## Threads
 
