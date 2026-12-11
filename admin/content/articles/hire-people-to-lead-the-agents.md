@@ -3,7 +3,7 @@ title: Ready for investment: I want to sell shares in my companies to hire peopl
 date: 2026-12-11
 author: Dinis Cruz
 author_url: about/index.html
-summary: I am now ready for investment. I want to sell shares in the companies I have, and I want that money to hire people. Not to buy more agents: I already run a fleet of about a hundred of them, and they are cheap. What the fleet needs is people, and the means to pay them. I want to hire journalists, reporters, developers, librarians, project managers, designers, film makers, architects, lawyers, domain experts, even athletes, and give each of them an agent team to lead in one area. These are roles that never really scaled, because one person's output was bounded by their own hours. With a team of agents behind them, they scale, and the work we have published this autumn shows what that looks like: a newsroom of 61 named agents in 43 roles, a project coordinator with no technical background running more than 20 agents, a site factory that goes from a commit to a live site in minutes. Each of those roles should have a person on the other side, and today, for nearly all of them, that person is me. In October I wrote that I could not pay anyone. This piece is about changing that. My view is that the model works and the services can make money; the numbers belong in a conversation with investors, not on this page, and this is not an offer of shares.
+summary: I am now ready for investment. I want to sell shares in the companies I have, and I want that money to hire people. Not to buy more agents: I already run a fleet of about a hundred of them, and they are cheap. What the fleet needs is people, and the means to pay them. I want to hire journalists, reporters, developers, librarians, project managers, designers, film makers, architects, lawyers, HR managers, domain experts, even athletes, and give each of them an agent team to lead in one area. They will be a worldwide, distributed team, like the freelancer network I built through Upwork, paid a good rate for where they are and what they bring; how to give them some of what employees have, within each country's law, is still to be mapped. These are roles that never really scaled, because one person's output was bounded by their own hours. With a team of agents behind them, they scale, and the work we have published this autumn shows what that looks like: a newsroom of 61 named agents in 43 roles, a project coordinator with no technical background running more than 20 agents, a site factory that goes from a commit to a live site in minutes. Each of those roles should have a person on the other side, and today, for nearly all of them, that person is me. In October I wrote that I could not pay anyone. This piece is about changing that. My view is that the model works and the services can make money; the numbers belong in a conversation with investors, not on this page, and this is not an offer of shares.
 version: v0.14.292
 license: https://creativecommons.org/licenses/by/4.0/
 tags: investment, hiring, agent-teams, roles, startups, services, article
@@ -14,9 +14,11 @@ status: published
 
 - **Ready for investment.** I want to sell shares in the companies I have, and use the money to hire people.
 - **People, not agents.** I already run a fleet of about a hundred agents. They are cheap. What is missing is the people to lead them.
-- **Roles that never scaled.** Journalists, reporters, developers, librarians, project managers, designers, film makers, architects, lawyers, domain experts, athletes.
+- **Roles that never scaled.** Journalists, reporters, developers, librarians, project managers, designers, film makers, architects, lawyers, HR managers, domain experts, athletes.
 - **One person, one agent team, one area.** Each hire leads a team of agents and owns a service we can sell.
 - **A factory of services.** The teams build, sell and serve customers; my job is to keep the factory running.
+- **A worldwide team.** We go where the talent is and pay well for the place, the role and the time, not the least we can get away with.
+- **Benefits still to map.** How to give a distributed team some of what employees have, country by country, is work for lawyers and HR.
 - **Not an offer.** This says what I want and why. It is not an offer or an invitation to buy shares.
 
 !shot iv-roles.webp | images/ | One person, one agent team, one area: the roles I want to hire, and work we have published that shows each one. | figure
@@ -48,7 +50,8 @@ These are the people I want to hire:
 - **Designers.** A Sovereign Website delivery comes with five designs ([the investment case](/articles/sovereign-websites-the-investment-case.html)). A designer would set the direction the agents work to.
 - **Film makers.** We built [a film studio on a laptop](/articles/a-film-studio-on-a-laptop.html), from a chat to a rendered film. A film maker would bring the story and the eye.
 - **Architects.** Every team needs someone who sees the whole system and decides how its parts fit.
-- **Lawyers.** We are designing [a limited power of attorney for agents](/articles/lawyers-in-the-loop.html). A lawyer should own that, and the contracts around every service.
+- **Lawyers.** We are designing [a limited power of attorney for agents](/articles/lawyers-in-the-loop.html). A lawyer should own that, the contracts around every service, and the law in each country where our people work.
+- **HR managers.** A distributed team needs someone who looks after the people in it: how they are hired, paid and supported, wherever they are.
 - **Domain experts.** Security, finance, health, the public sector: each needs a person who knows it from the inside, with a team that borrows that knowledge.
 - **Athletes.** Someone who knows a sport from the inside could lead a team that turns that knowledge into services for clubs, coaches and fans.
 
@@ -63,6 +66,14 @@ The shape I want is the one our [Agile Cells](/articles/the-cell-is-the-unit.htm
 Each team is also a service. A newsroom can be sold to an association or a region. A site factory can deliver sites. A film team can make films for brands. A legal team can review what other teams sign. The teams build, sell, and serve customers, and each one has a person whose name is on it.
 
 That is what I mean by a factory of services. I have spent this autumn building the machinery: the agents, their licences, the vaults, the factory pipelines, the way teams hand work to each other. What is left is executing it, and execution needs people.
+
+## A worldwide team, paid well {#worldwide}
+
+Yes, the money is for salaries, but not for an office of people in one city. What I want to build is a worldwide, distributed team, closer to the network of freelancers I built through Upwork than to a conventional company: people who work where they live, on work that is written down and handed over in vaults and repositories, with agent teams that do not care which time zone their lead is in.
+
+That means going to where the talent is, and paying people a good rate for where they are and what they bring. It is not a race to the bottom, to find the cheapest person who will do the job. The aim is the opposite: to pay as well as we can for the role and the time it takes, at a level that is good where that person lives. People who are paid well stay, care about the work, and tell others.
+
+There is a piece of work here that is not done yet. People on a payroll have advantages that freelancers often do not: paid holidays, sick pay, parental leave, pensions, health cover, training, some security. I want to map how we can give a distributed team some of those advantages and privileges, and that mapping has to take into account the law in each country where someone works, because what is allowed, required or taxed differs from one place to the next. That is one reason lawyers and HR managers are on the list of people I want to hire: they would lead that work, with their own agent teams, and it would apply to everyone else we hire.
 
 ## What I think the money buys {#money}
 
@@ -85,8 +96,11 @@ If you are one of the people on that list, and you want to lead a team of agents
 - Dinis Cruz, voice note of 11 December 2026 (admin/notes/2026-12-11__hire-people-to-lead-the-agents/draft.md).
 - [A call for help](/articles/a-call-for-help.html), October 2026, and [where are the Gen ZX journalists?](/articles/where-are-the-gen-zx-journalists.html): "I cannot pay right now".
 - [Sell, don't issue](/articles/sell-dont-issue.html): the funding model.
+- Dinis Cruz, message of 11 December 2026: a worldwide, distributed team like the freelancer network built through Upwork, good local rates, and the benefits mapping.
 - [We already live there](/articles/we-already-live-there.html): the agent teams' record, the maestro's counts and PrompTugal.news's 73 articles.
 - [Pennies against dollars](/articles/pennies-against-dollars.html): 216 model calls for 6.8 cents.
 - [The cell borrows its experts](/articles/the-cell-borrows-its-experts.html): "Each kind of agent should connect to a person accountable for it."
 - [Types, seats and sessions](/articles/types-seats-and-sessions.html) and [more roles, not fewer](/articles/more-roles-not-fewer.html): about 250 role types.
 - [The site factory works](/articles/the-site-factory-works.html), [the librarian](/articles/the-librarian.html), [a film studio on a laptop](/articles/a-film-studio-on-a-laptop.html), [lawyers in the loop](/articles/lawyers-in-the-loop.html), [sovereign websites, the investment case](/articles/sovereign-websites-the-investment-case.html), [the cell is the unit](/articles/the-cell-is-the-unit.html), [Generation ZX](/articles/generation-zx.html).
+
+*Updated on 11 December 2026: added the worldwide, distributed team, how we want to pay, the benefits still to map, and HR managers on the list.*

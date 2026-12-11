@@ -6,7 +6,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 
 ## December 2026
 
-- [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](../../articles/hire-people-to-lead-the-agents.md), 2026-12-11, 7 min.
+- [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](../../articles/hire-people-to-lead-the-agents.md), 2026-12-11, 9 min.
 - [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](../../articles/government-the-school.md), 2026-12-11, 7 min.
 - [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](../../articles/thirty-nine-days-for-five-books.md), 2026-12-10, 7 min.
 - [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](../../articles/the-refund-desk-proof.md), 2026-12-10, 7 min.

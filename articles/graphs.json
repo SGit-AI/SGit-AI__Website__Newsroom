@@ -140,6 +140,12 @@
             "label": "Investment to hire people",
             "kind": "claim",
             "summary": "Selling shares to pay people to lead agent teams, stated as intent, not an offer."
+          },
+          {
+            "id": "worldwide-fair-pay",
+            "label": "A worldwide team, paid well",
+            "kind": "method",
+            "summary": "Hire where the talent is, pay a good rate for the place, role and time, and map employee-like benefits country by country."
           }
         ],
         "edges": [
@@ -162,6 +168,11 @@
             "from": "investment-for-people",
             "to": "person-led-team",
             "rel": "answers"
+          },
+          {
+            "from": "worldwide-fair-pay",
+            "to": "person-led-team",
+            "rel": "depends-on"
           }
         ],
         "links": {

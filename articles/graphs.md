@@ -31,13 +31,14 @@ Agents are cheap and already run at the scale of about a hundred; what is missin
 *[diagram]*
 **concept**claim**method
 
-**5 nodes, 4 edges**
+**6 nodes, 5 edges**
 
 - **People, not agents** (claim) Agents cost little to run; the bottleneck is a person accountable on the other side of each role.
 - **Roles that never scaled** (concept) Work bounded by one skilled person's hours grows when that person leads a team of agents.
 - **One person, one agent team** (method) Each hire leads an agent team in one area, owns its policies and output, and borrows specialists from other teams.
 - **A factory of services** (concept) Person-led agent teams that build, sell and serve customers, each with a name on it.
 - **Investment to hire people** (claim) Selling shares to pay people to lead agent teams, stated as intent, not an offer.
+- **A worldwide team, paid well** (method) Hire where the talent is, pay a good rate for the place, role and time, and map employee-like benefits country by country.
 
 > Each kind of agent should connect to a person accountable for it. The cell borrows its experts, quoted in the article.
 
