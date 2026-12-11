@@ -6,7 +6,7 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 |---|---:|---:|---|
 | generator | 1995 | | pages imported from sgit.ai's build; goes when the generator is ported here |
 | network | 2666 | 7141 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
-| words | 5074 | 32198 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| words | 5075 | 32202 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 246 | 701 | links to a vault: the one dependency that stays |
 
 ## Network links, by target

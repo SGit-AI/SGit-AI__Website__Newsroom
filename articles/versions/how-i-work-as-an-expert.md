@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-11 | minor | 2,173 | +9 / −0 words; 4 changed, 0 added, 0 removed paragraphs | this release | [what changed](how-i-work-as-an-expert/v1.2.0.md) · [current](../how-i-work-as-an-expert.md) |
+| **v1.2.0** | 2026-12-11 | minor | 2,173 | +9 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`d1591ac09`](https://github.com/SGit-AI/SGit-AI__Website/commit/d1591ac09474119916bb46b5b619c3ccfaa4cd4d) | [what changed](how-i-work-as-an-expert/v1.2.0.md) · [current](../how-i-work-as-an-expert.md) |
 | **v1.1.0** | 2026-12-11 | minor | 2,164 | +86 / −18 words; 4 changed, 2 added, 1 removed paragraphs | [`8fba1b47f`](https://github.com/SGit-AI/SGit-AI__Website/commit/8fba1b47fb15568a1f3e231e7f9ffd6c086a5e68) | [what changed](how-i-work-as-an-expert/v1.1.0.md) |
 | **v1.0.0** | 2026-12-11 | published | 2,096 | first published | [`e124ef664`](https://github.com/SGit-AI/SGit-AI__Website/commit/e124ef6640898f6dee3ada1063e3ea25ddafffe3) |  |
 

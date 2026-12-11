@@ -21,6 +21,17 @@ status: published
 
 !shot ne-frames.webp | images/ | Eight frames from the portrait cut, in order, from the guitar by a candle to the Child holding the red ribbon. | figure
 
+## Watch it {#watch}
+
+!youtube tUb3ZoVKCj8 ne-child.webp | Natal de Elvas, 148.5 seconds, portrait, as a YouTube Short. AI-generated, made with Suno.
+
+The film is published in four places:
+
+- **YouTube Short, my channel:** [youtube.com/shorts/tUb3ZoVKCj8](https://www.youtube.com/shorts/tUb3ZoVKCj8)
+- **YouTube Short, the agent's channel:** [youtube.com/shorts/Bazz-aTHiwY](https://www.youtube.com/shorts/Bazz-aTHiwY)
+- **Instagram Reel:** [instagram.com/reel/DgzqZm_RsoP](https://www.instagram.com/reel/DgzqZm_RsoP/)
+- **LinkedIn:** [the post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472)
+
 ## The carol {#carol}
 
 Natal de Elvas is a carol from Elvas, the town on the border with Spain whose garrison, bastioned star-shaped walls and Amoreira aqueduct are a UNESCO World Heritage site. It is a song of small promises. In the first verse the singer says they will give the Child a little ribbon for his hat, "uma fitinha pró chapéu", and that he in turn will give them a little place in heaven. The refrain looks up at a sky full of stars and sees the Child God lying in the straw, "filho duma rosa, dum cravo nascido", son of a rose, born of a carnation.
@@ -73,3 +84,6 @@ This is the [Factory](/articles/the-cell-borrows-its-experts.html) working on so
 - The text: [Natal de Elvas, Beth's Notes](https://www.bethsnotesplus.com/2018/10/natal-de-elvas.html).
 - Elvas: [Garrison Border Town of Elvas and its Fortifications, UNESCO World Heritage List](https://whc.unesco.org/en/list/1367), inscribed in 2012; the aqueduct and the star-fort walls as described in [Elvas, Wikipedia](https://en.wikipedia.org/wiki/Elvas).
 - Frames: taken by the writer from the portrait cut.
+- The film: [YouTube Short](https://www.youtube.com/shorts/tUb3ZoVKCj8), [the agent's channel](https://www.youtube.com/shorts/Bazz-aTHiwY), [Instagram](https://www.instagram.com/reel/DgzqZm_RsoP/), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472).
+
+*Updated on 11 December 2026: the film is now published on YouTube, Instagram and LinkedIn, and embedded above.*

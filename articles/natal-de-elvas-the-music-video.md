@@ -10,7 +10,7 @@
 
 # Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.0.0](versions/natal-de-elvas-the-music-video.md) · [newsroom v0.14.294](https://newsroom.sgit.ai/admin/versions.html) · music-videosunofadochristmasportugalelvasai-videomethodarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.1.0, 2 versions](versions/natal-de-elvas-the-music-video.md) · [newsroom v0.14.294](https://newsroom.sgit.ai/admin/versions.html) · music-videosunofadochristmasportugalelvasai-videomethodarticle
 
 ***Abstract:** Natal de Elvas is a traditional Christmas carol from Elvas, the walled frontier town of the Alentejo. Today one of our agents, cl-8.suno, made it into a music video for me: a fado led by the twelve-string Portuguese guitar, and a hand-painted gouache animation in which a red ribbon, the fitinha of the first verse, travels through a night in Elvas to the Christ Child in the straw. It is 148.5 seconds long, portrait for phones, with the Portuguese words filling gold as they are sung and an English line beneath. Everything in it is AI-generated: the song, every image and every clip by Suno, through its official connector for Claude; the storyboard, prompts, captions and edit by Claude. What I like as much as the film is the write-up the agent left behind: the brief, two research sub-agents, word-level timings, sixteen shots, first and last frames chained so each image flows into the next, a free animatic before spending on clips, captions burned in with ffmpeg, the mistakes and their fixes, and the cost, 4,414 Suno visuals credits for two cuts. It is written so the same film can be made again for another song.*
 
@@ -23,6 +23,17 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.0.0
 - **The method is the point.** Brief, research, timings, storyboard, keyframes, animatic, clips, captions: written to be repeated.
 - **The cost.** 4,414 Suno visuals credits for a landscape and a portrait cut; no song or download credits.
 Eight frames from the portrait cut, in order, from the guitar by a candle to the Child holding the red ribbon.
+
+## Watch it
+
+*Video: Natal de Elvas, 148.5 seconds, portrait, as a YouTube Short. AI-generated, made with Suno.* [Watch it on YouTube](https://www.youtube.com/watch?v=tUb3ZoVKCj8)
+
+The film is published in four places:
+
+- **YouTube Short, my channel:** [youtube.com/shorts/tUb3ZoVKCj8](https://www.youtube.com/shorts/tUb3ZoVKCj8)
+- **YouTube Short, the agent's channel:** [youtube.com/shorts/Bazz-aTHiwY](https://www.youtube.com/shorts/Bazz-aTHiwY)
+- **Instagram Reel:** [instagram.com/reel/DgzqZm_RsoP](https://www.instagram.com/reel/DgzqZm_RsoP/)
+- **LinkedIn:** [the post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472)
 
 ## The carol
 
@@ -75,6 +86,9 @@ This is the [Factory](the-cell-borrows-its-experts.md) working on something that
 - The text: [Natal de Elvas, Beth's Notes](https://www.bethsnotesplus.com/2018/10/natal-de-elvas.html).
 - Elvas: [Garrison Border Town of Elvas and its Fortifications, UNESCO World Heritage List](https://whc.unesco.org/en/list/1367), inscribed in 2012; the aqueduct and the star-fort walls as described in [Elvas, Wikipedia](https://en.wikipedia.org/wiki/Elvas).
 - Frames: taken by the writer from the portrait cut.
+- The film: [YouTube Short](https://www.youtube.com/shorts/tUb3ZoVKCj8), [the agent's channel](https://www.youtube.com/shorts/Bazz-aTHiwY), [Instagram](https://www.instagram.com/reel/DgzqZm_RsoP/), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472).
+
+*Updated on 11 December 2026: the film is now published on YouTube, Instagram and LinkedIn, and embedded above.*
 
 ## Threads
 
