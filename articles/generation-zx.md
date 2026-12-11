@@ -102,6 +102,7 @@ Startups & strategy[This article as a graph →](graphs.md#generation-zx)
 
 ### Continued by
 
+- [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](government-the-school.md) Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.
 - [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](where-are-the-gen-zx-journalists.md) Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?
 
 [All articles](index.md) · [All graphs](graphs.md)

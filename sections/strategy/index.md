@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-232 articles, newest first.
+233 articles, newest first.
 
 ## December 2026
 
+- [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](../../articles/government-the-school.md), 2026-12-11, 7 min.
 - [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](../../articles/thirty-nine-days-for-five-books.md), 2026-12-10, 7 min.
 - [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](../../articles/the-refund-desk-proof.md), 2026-12-10, 7 min.
 - [The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me](../../articles/the-twenty-pound-fee.md), 2026-12-10, 9 min.

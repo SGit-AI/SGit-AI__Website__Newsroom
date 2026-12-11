@@ -117,6 +117,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#where-
 
 ### Continued by
 
+- [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](government-the-school.md) Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.
 - [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.
 - [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](official-publication-portugal-and-uk.md) Research: what it takes to be an official publication in Portugal and the UK, what it costs, and the questions we cannot yet answer, asked in public.
 

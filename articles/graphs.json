@@ -55,6 +55,138 @@
   ],
   "articles": [
     {
+      "slug": "government-the-school",
+      "title": "Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever",
+      "date": "2026-12-11",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/government-the-school.html",
+      "markdown": "https://newsroom.sgit.ai/articles/government-the-school.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/government-the-school.webp",
+      "teaser": "Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "government",
+        "civil-service",
+        "careers",
+        "entry-jobs",
+        "ai",
+        "onboarding",
+        "handover",
+        "black-hat",
+        "article"
+      ],
+      "links_out": [
+        "more-roles-not-fewer",
+        "generation-zx",
+        "where-are-the-gen-zx-journalists",
+        "the-cell-is-the-unit",
+        "start-stop-slow-down",
+        "compaction-we-control",
+        "the-licence-agent"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gv-deal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gv-deal.webp",
+          "caption": "What government cannot offer, what it can, and what agents change about joining and leaving.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "government-the-school",
+        "teaser": "Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Government cannot match private-sector pay but can offer mandate, access, responsibility and scale; with AI taking the mechanical part of entry work and agents making onboarding and handover cheap, government can hire more people earlier, give them real work, expect them to move on and keep their work, forming the next generation of leaders.",
+        "nodes": [
+          {
+            "id": "do-more-not-cut",
+            "label": "Do more, not cut",
+            "kind": "claim",
+            "summary": "In government the work never ends, so AI is a way to do more of it, not to cut people."
+          },
+          {
+            "id": "interesting-entry-jobs",
+            "label": "Interesting entry jobs",
+            "kind": "claim",
+            "summary": "AI takes the mechanical part of entry work; the person starts with the work that teaches."
+          },
+          {
+            "id": "government-as-school",
+            "label": "Government as the school",
+            "kind": "concept",
+            "summary": "Government forms the next generation by offering mandate, access, responsibility and scale instead of pay."
+          },
+          {
+            "id": "cheap-handover",
+            "label": "Cheap onboarding and handover",
+            "kind": "method",
+            "summary": "Work written down as it happens and handed over by debrief makes joining and leaving fast."
+          },
+          {
+            "id": "public-service-deal",
+            "label": "The public-service deal",
+            "kind": "concept",
+            "summary": "Hire more people earlier, with AI from day one, a mandate, and a handover that keeps their work."
+          }
+        ],
+        "edges": [
+          {
+            "from": "do-more-not-cut",
+            "to": "government-as-school",
+            "rel": "leads-to"
+          },
+          {
+            "from": "interesting-entry-jobs",
+            "to": "government-as-school",
+            "rel": "leads-to"
+          },
+          {
+            "from": "cheap-handover",
+            "to": "public-service-deal",
+            "rel": "depends-on"
+          },
+          {
+            "from": "government-as-school",
+            "to": "public-service-deal",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "more-roles-not-fewer",
+            "generation-zx",
+            "where-are-the-gen-zx-journalists",
+            "the-cell-is-the-unit",
+            "start-stop-slow-down",
+            "compaction-we-control",
+            "the-licence-agent"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.civilserviceworld.com/professions/article/uncompetitive-tech-salaries-hindering-recruitment-and-retention-and-missions",
+            "https://www.instituteforgovernment.org.uk/explainer/staff-turnover-civil-service"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "now stands about 19% below where it would be",
+            "why": "Stanford Digital Economy Lab, August 2026 update, quoted in the article."
+          },
+          {
+            "text": "We cannot pay you what the private sector can.",
+            "why": "The article, Government as the school."
+          }
+        ]
+      }
+    },
+    {
       "slug": "thirty-nine-days-for-five-books",
       "title": "Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this",
       "date": "2026-12-10",
@@ -1126,6 +1258,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "government-the-school",
         "the-venn-of-a-follow-up",
         "official-publication-portugal-and-uk"
       ],
@@ -1372,6 +1505,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "government-the-school",
         "where-are-the-gen-zx-journalists"
       ],
       "figures": [
@@ -3065,6 +3199,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "government-the-school",
         "give-your-agents-a-licence",
         "we-already-live-there",
         "the-crm-we-use-ourselves",
@@ -6052,6 +6187,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "government-the-school",
         "we-already-live-there",
         "the-cell-borrows-its-experts",
         "team-topologies-for-agents",
@@ -10509,6 +10645,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "government-the-school",
         "markdown-is-compression-you-control",
         "we-already-live-there",
         "the-first-licences-to-operate",
@@ -15085,6 +15222,7 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "government-the-school",
         "the-conductors-are-conducting",
         "humans-in-control-of-ai",
         "one-person-many-accounts",
@@ -29375,6 +29513,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "government-the-school",
         "the-technical-engine",
         "the-cell-borrows-its-experts",
         "a-talk-made-overnight",
