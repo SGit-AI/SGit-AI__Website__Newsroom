@@ -109,8 +109,8 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 111,
-   "secondary_count": 110,
+   "count": 112,
+   "secondary_count": 111,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -143,7 +143,7 @@
      "why": "Where the argument lands on 11 October: agents will pay to read, because it is cheaper than not paying."
     }
    ],
-   "count": 79,
+   "count": 80,
    "secondary_count": 60,
    "series": [
     "reading-meter",
@@ -179,7 +179,7 @@
     }
    ],
    "count": 135,
-   "secondary_count": 89,
+   "secondary_count": 90,
    "series": [
     "startup-loop"
    ]
@@ -187,10 +187,10 @@
  ],
  "topics_today": {
   "agents-and-policy": 387,
-  "vaults-and-method": 144,
-  "news-and-evidence": 99,
+  "vaults-and-method": 145,
+  "news-and-evidence": 100,
   "startups-and-strategy": 252,
-  "graphs-and-knowledge": 52,
+  "graphs-and-knowledge": 54,
   "site-and-engineering": 176
  },
  "vocabulary": [
@@ -1218,7 +1218,7 @@
     ],
     [
      "evidence",
-     18
+     19
     ],
     [
      "evidence-levels",
@@ -1237,7 +1237,7 @@
      7
     ]
    ],
-   "count": 64
+   "count": 65
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1297,7 +1297,7 @@
    "absorbs": [
     [
      "method",
-     6
+     7
     ],
     [
      "publishing",
@@ -1324,7 +1324,7 @@
      5
     ]
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "privacy",
@@ -1467,7 +1467,7 @@
    "absorbs": [
     [
      "journalism",
-     21
+     22
     ],
     [
      "news",
@@ -1482,7 +1482,7 @@
      8
     ]
    ],
-   "count": 33
+   "count": 34
   },
   {
    "id": "the-newsroom",
@@ -1713,14 +1713,14 @@
     ],
     [
      "copyright",
-     3
+     4
     ],
     [
      "content-creators",
      1
     ]
    ],
-   "count": 83
+   "count": 84
   },
   {
    "id": "strategy",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   613,
+   615,
    "format"
   ],
   [
@@ -1782,7 +1782,7 @@
   ],
   [
    "vaults",
-   133,
+   135,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   87,
+   88,
    "product"
   ],
   [
@@ -2093,6 +2093,10 @@
   ],
   [
    "agentics-foundation",
+   1
+  ],
+  [
+   "agile-cell",
    1
   ],
   [
@@ -2746,6 +2750,10 @@
   [
    "containers",
    3
+  ],
+  [
+   "contradictions",
+   1
   ],
   [
    "contributors",
@@ -3757,7 +3765,7 @@
   ],
   [
    "knowledge-graphs",
-   8
+   10
   ],
   [
    "knowledge-management",
@@ -4156,6 +4164,10 @@
    1
   ],
   [
+   "nieman-lab",
+   2
+  ],
+  [
    "nis2",
    1
   ],
@@ -4484,6 +4496,10 @@
    1
   ],
   [
+   "predictions-2027",
+   2
+  ],
+  [
    "premiums",
    1
   ],
@@ -4557,7 +4573,7 @@
   ],
   [
    "promptugal",
-   34
+   35
   ],
   [
    "prontaprint",
@@ -4653,7 +4669,7 @@
   ],
   [
    "rdf",
-   1
+   3
   ],
   [
    "reach",
@@ -5100,6 +5116,10 @@
    40
   ],
   [
+   "sparql",
+   1
+  ],
+  [
    "specialist-agents",
    2
   ],
@@ -5429,7 +5449,7 @@
   ],
   [
    "vault-app",
-   1
+   2
   ],
   [
    "vault-in-vault",
@@ -6003,21 +6023,89 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 531,
+   "analysis": 532,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
-   "how-to": 17,
+   "how-to": 18,
    "interview": 1,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1256,
-  "uses": 5519,
-  "singletons": 680
+  "distinct": 1261,
+  "uses": 5541,
+  "singletons": 681
  },
  "articles": {
+  "predictions-2027-mapped": {
+   "desk": "news",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 5, next Vaults & provenance 3",
+   "tags": [
+    "journalism",
+    "provenance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2254,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "103 pieces, one evening",
+    "The cell",
+    "What it made",
+    "Seven themes",
+    "Two of the nine contradictions",
+    "How strong the evidence is",
+    "Sixteen to score in December 2027",
+    "The gap",
+    "Our view, in short",
+    "The video",
+    "The vault",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "inside-the-predictions-2027-vault": {
+   "desk": "vaults",
+   "desk2": "strategy",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Strategy & startups 3",
+   "tags": [
+    "open-source",
+    "publishing-method"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 1690,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "Three pages, one delivery",
+    "Open it or clone it",
+    "What is in each folder",
+    "What the app shows",
+    "The graphs: JSON, Turtle and SPARQL",
+    "The analysis files",
+    "Rerunning it as the collection grows",
+    "What it cost",
+    "The copyright rules",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "how-i-work-as-an-expert": {
    "desk": "strategy",
    "desk2": "security",

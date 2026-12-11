@@ -1,0 +1,103 @@
+{
+  "slug": "inside-the-predictions-2027-vault",
+  "teaser": "A guide to the public vault that maps Nieman Lab's 103 predictions for 2027: what is in it, how to open it, and the rules it keeps.",
+  "topics": [
+    "vaults-and-method",
+    "graphs-and-knowledge"
+  ],
+  "core_idea": "The Predictions 2027 vault opens as an app with views per theme, prediction, author, contradiction and evidence, sits on plain JSON, Turtle and SPARQL files anyone can clone with a public read key, can be rebuilt as the collection grows, cost about 4.25 US dollars in image calls, and keeps Nieman Lab's text theirs.",
+  "nodes": [
+    {
+      "id": "vault-app",
+      "label": "The vault app",
+      "kind": "artefact",
+      "summary": "Overview, predictions, authors, contradictions and evidence, opened with the vault."
+    },
+    {
+      "id": "plain-files",
+      "label": "Plain files under the app",
+      "kind": "artefact",
+      "summary": "Records, graphs as JSON and Turtle, SPARQL, analysis, images, drafts and the video."
+    },
+    {
+      "id": "read-key",
+      "label": "A public read key",
+      "kind": "concept",
+      "summary": "Reads every file and changes none; no write key is published."
+    },
+    {
+      "id": "rerun-chain",
+      "label": "The build chain",
+      "kind": "method",
+      "summary": "Import new extracts, then rebuild corpus, analysis, graphs, Turtle, charts and vault."
+    },
+    {
+      "id": "copyright-rules",
+      "label": "Nieman Lab's text is theirs",
+      "kind": "method",
+      "summary": "Paraphrase, quotes of 20 words or fewer, a link on every summary, no logo or photos."
+    },
+    {
+      "id": "low-cost",
+      "label": "About 4.25 US dollars",
+      "kind": "claim",
+      "summary": "107 image calls for 103 infographics; the video took no paid calls."
+    }
+  ],
+  "edges": [
+    {
+      "from": "vault-app",
+      "to": "plain-files",
+      "rel": "depends-on"
+    },
+    {
+      "from": "read-key",
+      "to": "plain-files",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rerun-chain",
+      "to": "plain-files",
+      "rel": "produces"
+    },
+    {
+      "from": "copyright-rules",
+      "to": "vault-app",
+      "rel": "extends"
+    },
+    {
+      "from": "low-cost",
+      "to": "plain-files",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "predictions-2027-mapped",
+      "how-a-vault-works"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.niemanlab.org/collection/predictions-2027/",
+      "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "The key is a read key. It can read every file and change none of them.",
+      "why": "What the published key can do."
+    },
+    {
+      "text": "Nieman Lab's text is theirs.",
+      "why": "The rule the vault keeps."
+    }
+  ],
+  "figures": [
+    {
+      "file": "p27-rinehart.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/p27-rinehart.webp",
+      "caption": "One of the 103 infographics: the piece's figures, each with its source, and a link to the original.",
+      "kind": "infographic"
+    }
+  ]
+}

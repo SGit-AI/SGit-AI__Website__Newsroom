@@ -55,6 +55,322 @@
   ],
   "articles": [
     {
+      "slug": "predictions-2027-mapped",
+      "title": "Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes",
+      "date": "2026-12-11",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/predictions-2027-mapped.html",
+      "markdown": "https://newsroom.sgit.ai/articles/predictions-2027-mapped.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/predictions-2027-mapped.webp",
+      "teaser": "Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.",
+      "topics": [
+        "news-and-evidence",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "nieman-lab",
+        "predictions-2027",
+        "journalism",
+        "agile-cell",
+        "knowledge-graphs",
+        "rdf",
+        "contradictions",
+        "evidence",
+        "vaults",
+        "promptugal",
+        "article"
+      ],
+      "links_out": [
+        "inside-the-predictions-2027-vault",
+        "knowledge-graphs-for-kgell",
+        "how-a-vault-works"
+      ],
+      "links_in": [
+        "inside-the-predictions-2027-vault"
+      ],
+      "figures": [
+        {
+          "file": "p27-video.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-video.webp",
+          "caption": "Six frames from the 102-second explainer: the title, the collection, a theme, the evidence, the gap, the credits.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "p27-themes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-themes.webp",
+          "caption": "Pieces per theme: business models leads with 36. A piece can sit in two themes, so the bars add to more than 103.",
+          "kind": "chart"
+        },
+        {
+          "file": "p27-allison.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-allison.webp",
+          "caption": "One side of the first contradiction: Simon Allison's piece as our infographic summarises it, linked to the original.",
+          "kind": "infographic"
+        },
+        {
+          "file": "p27-pachal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-pachal.webp",
+          "caption": "One side of the second: Pete Pachal expects publishers to treat bots as paying customers, with figures as cited.",
+          "kind": "infographic"
+        },
+        {
+          "file": "p27-evidence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-evidence.webp",
+          "caption": "What each theme's pieces rest on. Sceptics and going offline has no piece resting on data.",
+          "kind": "chart"
+        }
+      ],
+      "graph": {
+        "slug": "predictions-2027-mapped",
+        "teaser": "Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.",
+        "topics": [
+          "news-and-evidence",
+          "graphs-and-knowledge"
+        ],
+        "core_idea": "An agile cell of agents turned Nieman Lab's 103 predictions for 2027 into records, graphs, themes, contradictions, evidence ratings, checkable predictions, infographics and a video in about an hour, and found that no piece proposes that sources own and license their own data, which is the lead's opinion piece.",
+        "nodes": [
+          {
+            "id": "agile-cell",
+            "label": "An agile cell of agents",
+            "kind": "method",
+            "summary": "A lead and six roles run as sub-agents in one session, with one job and one evening."
+          },
+          {
+            "id": "predictions-map",
+            "label": "The map of 103 predictions",
+            "kind": "artefact",
+            "summary": "Records, a graph per piece and per author, a corpus graph of 14,451 triples, analysis, infographics and a video."
+          },
+          {
+            "id": "contradictions",
+            "label": "Nine contradictions",
+            "kind": "claim",
+            "summary": "Of 110 relations between pieces, 24 contradict, grouped into nine places where the pieces disagree."
+          },
+          {
+            "id": "thin-evidence",
+            "label": "Thin evidence",
+            "kind": "claim",
+            "summary": "7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion."
+          },
+          {
+            "id": "source-ownership-gap",
+            "label": "Nobody puts the data with its source",
+            "kind": "claim",
+            "summary": "Every proposal on ownership, licensing or payment sits with a publisher, newsroom or coalition, never the source."
+          },
+          {
+            "id": "our-view",
+            "label": "Sources hold and license their data",
+            "kind": "concept",
+            "summary": "The lead's opinion: data in vaults its producers control, licences with the data, money back to the source."
+          },
+          {
+            "id": "public-vault",
+            "label": "The public vault",
+            "kind": "artefact",
+            "summary": "Everything the cell made, readable and clonable with a public read key, beta."
+          }
+        ],
+        "edges": [
+          {
+            "from": "agile-cell",
+            "to": "predictions-map",
+            "rel": "produces"
+          },
+          {
+            "from": "predictions-map",
+            "to": "contradictions",
+            "rel": "produces"
+          },
+          {
+            "from": "predictions-map",
+            "to": "thin-evidence",
+            "rel": "produces"
+          },
+          {
+            "from": "predictions-map",
+            "to": "source-ownership-gap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "our-view",
+            "to": "source-ownership-gap",
+            "rel": "answers"
+          },
+          {
+            "from": "public-vault",
+            "to": "our-view",
+            "rel": "example-of"
+          },
+          {
+            "from": "predictions-map",
+            "to": "public-vault",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "inside-the-predictions-2027-vault",
+            "knowledge-graphs-for-kgell",
+            "how-a-vault-works"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.niemanlab.org/collection/predictions-2027/",
+            "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Every proposal about ownership, licensing or payment sits with a publisher, a newsroom or a coalition of institutions.",
+            "why": "The gap the map found."
+          },
+          {
+            "text": "A prediction is not wrong for resting on argument. It is harder to check.",
+            "why": "Why evidence strength matters."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "inside-the-predictions-2027-vault",
+      "title": "Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps",
+      "date": "2026-12-11",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/inside-the-predictions-2027-vault.html",
+      "markdown": "https://newsroom.sgit.ai/articles/inside-the-predictions-2027-vault.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/inside-the-predictions-2027-vault.webp",
+      "teaser": "A guide to the public vault that maps Nieman Lab's 103 predictions for 2027: what is in it, how to open it, and the rules it keeps.",
+      "topics": [
+        "vaults-and-method",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "nieman-lab",
+        "predictions-2027",
+        "vaults",
+        "sgit",
+        "vault-app",
+        "knowledge-graphs",
+        "rdf",
+        "sparql",
+        "copyright",
+        "method",
+        "article"
+      ],
+      "links_out": [
+        "predictions-2027-mapped",
+        "how-a-vault-works"
+      ],
+      "links_in": [
+        "predictions-2027-mapped"
+      ],
+      "figures": [
+        {
+          "file": "p27-rinehart.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p27-rinehart.webp",
+          "caption": "One of the 103 infographics: the piece's figures, each with its source, and a link to the original.",
+          "kind": "infographic"
+        }
+      ],
+      "graph": {
+        "slug": "inside-the-predictions-2027-vault",
+        "teaser": "A guide to the public vault that maps Nieman Lab's 103 predictions for 2027: what is in it, how to open it, and the rules it keeps.",
+        "topics": [
+          "vaults-and-method",
+          "graphs-and-knowledge"
+        ],
+        "core_idea": "The Predictions 2027 vault opens as an app with views per theme, prediction, author, contradiction and evidence, sits on plain JSON, Turtle and SPARQL files anyone can clone with a public read key, can be rebuilt as the collection grows, cost about 4.25 US dollars in image calls, and keeps Nieman Lab's text theirs.",
+        "nodes": [
+          {
+            "id": "vault-app",
+            "label": "The vault app",
+            "kind": "artefact",
+            "summary": "Overview, predictions, authors, contradictions and evidence, opened with the vault."
+          },
+          {
+            "id": "plain-files",
+            "label": "Plain files under the app",
+            "kind": "artefact",
+            "summary": "Records, graphs as JSON and Turtle, SPARQL, analysis, images, drafts and the video."
+          },
+          {
+            "id": "read-key",
+            "label": "A public read key",
+            "kind": "concept",
+            "summary": "Reads every file and changes none; no write key is published."
+          },
+          {
+            "id": "rerun-chain",
+            "label": "The build chain",
+            "kind": "method",
+            "summary": "Import new extracts, then rebuild corpus, analysis, graphs, Turtle, charts and vault."
+          },
+          {
+            "id": "copyright-rules",
+            "label": "Nieman Lab's text is theirs",
+            "kind": "method",
+            "summary": "Paraphrase, quotes of 20 words or fewer, a link on every summary, no logo or photos."
+          },
+          {
+            "id": "low-cost",
+            "label": "About 4.25 US dollars",
+            "kind": "claim",
+            "summary": "107 image calls for 103 infographics; the video took no paid calls."
+          }
+        ],
+        "edges": [
+          {
+            "from": "vault-app",
+            "to": "plain-files",
+            "rel": "depends-on"
+          },
+          {
+            "from": "read-key",
+            "to": "plain-files",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rerun-chain",
+            "to": "plain-files",
+            "rel": "produces"
+          },
+          {
+            "from": "copyright-rules",
+            "to": "vault-app",
+            "rel": "extends"
+          },
+          {
+            "from": "low-cost",
+            "to": "plain-files",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "predictions-2027-mapped",
+            "how-a-vault-works"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.niemanlab.org/collection/predictions-2027/",
+            "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The key is a read key. It can read every file and change none of them.",
+            "why": "What the published key can do."
+          },
+          {
+            "text": "Nieman Lab's text is theirs.",
+            "why": "The rule the vault keeps."
+          }
+        ]
+      }
+    },
+    {
       "slug": "how-i-work-as-an-expert",
       "title": "How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign",
       "date": "2026-12-11",
@@ -40725,6 +41041,8 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "predictions-2027-mapped",
+        "inside-the-predictions-2027-vault",
         "the-crm-we-use-ourselves",
         "sending-three-gigabytes",
         "the-board-without-a-server",
@@ -53205,6 +53523,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "predictions-2027-mapped",
         "open-ontologies-reviewed",
         "the-librarian",
         "heritage-tech-together",

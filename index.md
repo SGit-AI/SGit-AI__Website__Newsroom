@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.299 · 620 articles since 2026-08-17; the newest is 2026-12-11. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 622 articles since 2026-08-17; the newest is 2026-12-11. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), 2026-12-11, 9 min. How I work as an expert: public material only, no NDAs, Creative Commons, agent teams, and why networks like AlphaSights should sell vaults and data rooms
+- [Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes](articles/predictions-2027-mapped.md), 2026-12-11, 10 min. Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.
 
 ## Five more
 
+- [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), Startups & strategy, 2026-12-11, 9 min.
+- [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), Startups & strategy, 2026-12-11, 6 min.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), Startups & strategy, 2026-12-11, 9 min.
 - [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](articles/government-the-school.md), Startups & strategy, 2026-12-11, 7 min.
 - [Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this](articles/thirty-nine-days-for-five-books.md), Startups & strategy, 2026-12-10, 7 min.
-- [The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks](articles/the-refund-desk-proof.md), Startups & strategy, 2026-12-10, 7 min.
-- [The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me](articles/the-twenty-pound-fee.md), Startups & strategy, 2026-12-10, 9 min.
 
 ## The last five days
 
-### Friday 11 December 2026 (4 articles)
+### Friday 11 December 2026 (6 articles)
 
+- The future of news: [Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes](articles/predictions-2027-mapped.md), 10 min.
+- Graphs & knowledge: [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), 7 min.
 - Startups & strategy: [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), 9 min.
 - Startups & strategy: [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), 6 min.
 - Startups & strategy: [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), 9 min.
@@ -94,13 +96,13 @@ Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vaul
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](articles/a-key-for-every-person.md), 2026-11-04.
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](articles/how-a-vault-works.md), 2026-11-03.
 
-### [The future of news](sections/news/index.md) (82)
+### [The future of news](sections/news/index.md) (83)
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- [Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes](articles/predictions-2027-mapped.md), 2026-12-11.
 - [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), 2026-12-02.
 - [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 2026-12-01.
 - [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](articles/nobody-needs-to-break-the-maths.md), 2026-12-01.
 - [A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits](articles/a-page-we-never-charge.md), 2026-11-19.
-- [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](articles/the-agents-that-didnt-get-the-memo.md), 2026-11-18.
 
 ### [Startups & strategy](sections/strategy/index.md) (236)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
@@ -118,13 +120,13 @@ How the site is built and released: the pipeline, the checks, no-server design, 
 - [A factory that films its work: a review of ESF, Mitko Vasilev's open-source Engineering Software Factory, one task into one microVM, one agent, deterministic gates and a verified patch with its evidence, the demo videos and review queue his post shows, which are not yet in the public repository, and what our own factories should take from it, starting with a recording made by the same run that proves the change](articles/a-factory-that-films-its-work.md), 2026-11-18.
 - [Shipping an iOS app with agents: how our agents build, test and send native apps to TestFlight from a Linux container, with CI on a Mac as the compiler, signing done once through the App Store Connect API, every green push in testers' hands, and what the three doors to users took for us, internal testers in about an hour, external testers in half a day to a day, and the App Store still waiting after eight days](articles/shipping-an-ios-app-with-agents.md), 2026-11-17.
 
-### [Graphs & knowledge](sections/graphs/index.md) (16)
+### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.
+- [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), 2026-12-11.
 - [HeritageTech, together: how our open-source stack could plug into UAlgTec Heritage, the University of the Algarve's new European centre of excellence for heritage science and technology, mapped from the dig to the museum, with encrypted evidence vaults per site, signed finds, graphs of every excavation, agents with written policies, and what I would write in its "start a conversation" form](articles/heritage-tech-together.md), 2026-11-17.
 - [Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not, how it compares with the way we keep graphs, as plain JSON files in encrypted, versioned sgit vaults, and why the two could work together, with Relate as the throwaway engine inside our Load, Extract, Transform, Save cycle](articles/relate-debriefed.md), 2026-11-17.
 - [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](articles/memory-is-a-lifecycle.md), 2026-11-17.
 - [Knowledge graphs in the era of LLMs: what the KGELL COST Action is doing, and what 309 graphs built by agents in a working newsroom can bring to its working group on construction](articles/knowledge-graphs-for-kgell.md), 2026-10-28.
-- [Ten questions, one graph: Phil Venables' acid test for a CISO's management tool, answered as a graph of the company, with risk acceptance, vaults and a twin you can open](articles/ten-questions-one-graph.md), 2026-10-19.
 
 ### [Running story: php2shell](sections/php2shell/index.md) (14)
 The two PHP flaws of October 2026, followed day by day, with every claim tied to a captured source. A running story: when it closes, it stays a section and stops being a band.
