@@ -214,6 +214,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#where-jour
 
 ### Continued by
 
+- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](promptugal-strategy.md) PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
 - [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](where-are-the-gen-zx-journalists.md) Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 

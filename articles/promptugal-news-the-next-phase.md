@@ -116,6 +116,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#prompt
 
 ### Continued by
 
+- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](promptugal-strategy.md) PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
 - [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](the-jobs-were-already-going.md) Journalism jobs were falling long before AI news tools. Why paying for journalism by use, not by rent, could create work for journalists.
 

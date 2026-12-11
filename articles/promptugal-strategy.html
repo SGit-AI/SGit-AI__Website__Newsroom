@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom</title>
+<meta name="description" content="PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use. I am now acting as its editor, and the time has come to run it as a proper news organisation: break news, be the source of material in the areas we know, and let other newsrooms collect data from us. The model has two halves. One is being a source: data and feeds, taken from public sources we have a legal right to reuse, Portugal's open data portal, the Diário da República, IPMA's weather, public contracts and more, loaded, extracted, transformed and saved, with their history and the graph of how they connect, and put behind APIs described in OpenAPI, credited, in a form that people and LLMs can use. The other is the articles and content we create on top: specialist coverage, starting with cybersecurity from our London correspondent office, and our own reporting, profiles and analysis. We charge for what is used: reads, usage, customisations, logic and signed verification, as earlier articles describe. The money goes to people: freelancers on good contracts, working from anywhere, and a royalty scheme, a proposal for now, where whoever added value to a piece keeps earning from it, like a song. We publish in Portuguese and English, with agents and people checking what we say. We measure success by usage, traffic and being quoted. And the first example is already done: Nieman Lab's 103 predictions for 2027, mapped in an evening.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/promptugal-strategy.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/promptugal-strategy.html">
+<meta property="og:title" content="The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom">
+<meta property="og:description" content="PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use. I am now acting as its editor, and the time has come to run it as a proper news organisation: break news, be the source of material in the areas we know, and let other newsrooms collect data from us. The model has two halves. One is being a source: data and feeds, taken from public sources we have a legal right to reuse, Portugal's open data portal, the Diário da República, IPMA's weather, public contracts and more, loaded, extracted, transformed and saved, with their history and the graph of how they connect, and put behind APIs described in OpenAPI, credited, in a form that people and LLMs can use. The other is the articles and content we create on top: specialist coverage, starting with cybersecurity from our London correspondent office, and our own reporting, profiles and analysis. We charge for what is used: reads, usage, customisations, logic and signed verification, as earlier articles describe. The money goes to people: freelancers on good contracts, working from anywhere, and a royalty scheme, a proposal for now, where whoever added value to a piece keeps earning from it, like a song. We publish in Portuguese and English, with agents and people checking what we say. We measure success by usage, traffic and being quoted. And the first example is already done: Nieman Lab's 103 predictions for 2027, mapped in an evening.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/promptugal-strategy.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/promptugal-strategy.jpg">
+<link rel="alternate" type="text/markdown" href="promptugal-strategy.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom", "headline": "The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom", "description": "PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use. I am now acting as its editor, and the time has come to run it as a proper news organisation: break news, be the source of material in the areas we know, and let other newsrooms collect data from us. The model has two halves. One is being a source: data and feeds, taken from public sources we have a legal right to reuse, Portugal's open data portal, the Diário da República, IPMA's weather, public contracts and more, loaded, extracted, transformed and saved, with their history and the graph of how they connect, and put behind APIs described in OpenAPI, credited, in a form that people and LLMs can use. The other is the articles and content we create on top: specialist coverage, starting with cybersecurity from our London correspondent office, and our own reporting, profiles and analysis. We charge for what is used: reads, usage, customisations, logic and signed verification, as earlier articles describe. The money goes to people: freelancers on good contracts, working from anywhere, and a royalty scheme, a proposal for now, where whoever added value to a piece keeps earning from it, like a song. We publish in Portuguese and English, with agents and people checking what we say. We measure success by usage, traffic and being quoted. And the first example is already done: Nieman Lab's 103 predictions for 2027, mapped in an evening.", "url": "https://newsroom.sgit.ai/articles/promptugal-strategy.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/index.html#all">Every article</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../newsroom/index.html">How it runs<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../newsroom/index.html#roles">The roles</a>
+      <a class="sl" href="../newsroom/policies.html">Behaviour policies</a>
+      <a class="sl" href="../newsroom/publish.html">How to publish</a>
+      <a class="sl" href="../newsroom/board.html">The board</a>
+      <a class="sl" href="../newsroom/log.html">The run log</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review: ChatGPT, Perplexity and the gate</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../design/index.html">Design<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../thesis/index.html">The thesis: sell the graph</a>
+      <a class="sl" href="../corrections/index.html">Corrections must propagate</a>
+      <a class="sl" href="../provenance/index.html">Provenance is the product</a>
+      <a class="sl" href="../economics/index.html">Paying the fact creator</a>
+      <a class="sl" href="../rights/index.html">Content rights: CC-Signed</a>
+      <a class="sl" href="../databases/index.html">Databases with no server</a>
+      <a class="sl" href="../shipped/index.html">What runs, what is designed</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../replicate/index.html">Replicate<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../meter/index.html">SG Meter: the reading meter</a>
+      <a class="sl" href="../meter/security.html">The meter's security model</a>
+      <a class="sl" href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+      <a class="sl" href="../demos/vaults/newsroom-synthetic-users/index.html">The study: five readers tested this site</a>
+      <a class="sl" href="../mvps/seed-companies.html">Seed companies</a>
+      <a class="sl" href="../newsroom-api/index.html">The reader API: a map, and a review</a>
+      <a class="sl" href="../passkey/index.html">The passkey lab</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../archive/index.html">The archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../world-news-day/stories/free-to-republish-is-not-a-licence.html">World News Day: free to republish is not a licence</a>
+      <a class="sl" href="../world-news-day/method.html">World News Day: the method</a>
+      <a class="sl" href="../archive/2026-08-22-home.html">The first home page (Aug 2026)</a>
+      <a class="sl" href="../governance/index.html">The Governance Wire (Aug 2026)</a>
+      <a class="sl" href="../portugal/index.html">Portugal Startups (Sep 2026)</a>
+      <a class="sl" href="../documents/index.html">The brief pack (Aug 2026)</a>
+      <a class="sl" href="../library/index.html">The library: prior art (2025)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/participant.html">About<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      <a class="sl" href="../engineering/index.html">Engineering: issues &amp; releases</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example</p>
+ <h1>The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-11 &middot; <a href="versions/promptugal-strategy.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.302</a> &middot; <span class="chip">promptugal</span><span class="chip">strategy</span><span class="chip">journalism</span><span class="chip">business-model</span><span class="chip">open-data</span><span class="chip">creative-commons</span><span class="chip">royalties</span><span class="chip">correspondents</span><span class="chip">cybersecurity</span><span class="chip">data-feeds</span><span class="chip">article</span></p>
+ <p class="abstract"><em><b>Abstract:</b> PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use. I am now acting as its editor, and the time has come to run it as a proper news organisation: break news, be the source of material in the areas we know, and let other newsrooms collect data from us. The model has two halves. One is being a source: data and feeds, taken from public sources we have a legal right to reuse, Portugal's open data portal, the Diário da República, IPMA's weather, public contracts and more, loaded, extracted, transformed and saved, with their history and the graph of how they connect, and put behind APIs described in OpenAPI, credited, in a form that people and LLMs can use. The other is the articles and content we create on top: specialist coverage, starting with cybersecurity from our London correspondent office, and our own reporting, profiles and analysis. We charge for what is used: reads, usage, customisations, logic and signed verification, as earlier articles describe. The money goes to people: freelancers on good contracts, working from anywhere, and a royalty scheme, a proposal for now, where whoever added value to a piece keeps earning from it, like a song. We publish in Portuguese and English, with agents and people checking what we say. We measure success by usage, traffic and being quoted. And the first example is already done: Nieman Lab's 103 predictions for 2027, mapped in an evening.</em></p>
+<figure class="shot" data-shot="pts-model.webp" data-dir="images/" data-alt="The model: sources in, a newsroom of agents and people, feeds and articles out, and the money back to people." data-kind="diagram"><figcaption>The model: sources in, a newsroom of agents and people, feeds and articles out, and the money back to people.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The principle:</b> PrompTugal.news exists to earn the revenue that pays its journalists and the people who run the newsroom.</li>
+<li><b>The people:</b> freelancers on good contracts, working from anywhere, with revenue connected back to them. A royalty scheme, so whoever added value to a piece keeps earning from it, is a proposal.</li>
+<li><b>I am the editor now.</b> The time has come to break news, be a source of material, and release what we make under Creative Commons.</li>
+<li><b>Be a source of data:</b> Portuguese public data we have a legal right to reuse, with its history and its graph, behind credited APIs that people and LLMs can use.</li>
+<li><b>Create content on top:</b> specialist coverage, cybersecurity first, from a London correspondent office, and our own reporting.</li>
+<li><b>We choose what we monetise, page by page:</b> if a source says its material cannot be monetised, we do not charge for it.</li>
+<li><b>Two languages, Portuguese and English,</b> with agents and people verifying what we publish.</li>
+<li><b>The human is at the centre,</b> and our agile cells are an open lesson for journalists in what comes next.</li>
+<li><b>The first example is done:</b> Nieman Lab's 2027 predictions, mapped in an evening, with its vault.</li>
+<li><b>Success is usage:</b> traffic, people using the site and app, and people quoting us.</li>
+</ul>
+<h2 id="principle">The principle: pay journalists</h2>
+<p>At the heart of PrompTugal.news is one principle: it has to generate revenue, and that revenue pays journalists, the journalist staff, and the wider staff a newsroom needs. Everything else in this strategy, the data, the agents, the licences, the languages, is there to serve that.</p>
+<p>I have been clear about this from the start. This is not about replacing journalists; it is about hiring more of them and putting them at the front, with the tools they always wanted (<a href="where-are-the-gen-zx-journalists.html">where are the Gen ZX journalists?</a>). I also said, in the same piece, that I cannot pay them yet. This strategy is how that changes.</p>
+<p>The economics are not kind to news. Only about 10% of people in the UK and 8% in Portugal pay for online news, and in Portugal 171 of 308 municipalities are news deserts, semi-deserts or at risk (<a href="paid-by-the-read.html">paid by the read</a>). Subscriptions are not going to fix that. What our agents change is the cost side: the work that used to need a room of people, capturing, sorting, checking and formatting, can now run on agents, which our measurements show are cheap when they are run well (<a href="pennies-against-dollars.html">pennies against dollars</a>). That frees the money for people.</p>
+<h2 id="contributors">Contributors, contracts and royalties</h2>
+<p>The model for people is the same one I described when I said I was ready for investment (<a href="hire-people-to-lead-the-agents.html">hire people to lead the agents</a>): a worldwide, distributed team, closer to the network of freelancers I built through Upwork than to an office. Freelancers, but on really good contracts, with perks, working from anywhere, paid well for where they are and what they bring. How to give them some of what employees have, country by country and within each country's law, is still to be mapped, and that is work for lawyers and HR.</p>
+<p>The part I want to add here is how the revenue connects back to the journalist. Every story on PrompTugal.news already carries its provenance: who captured it, who wrote it, who checked it, which sources it rests on (<a href="promptugal-news-the-next-phase.html">PrompTugal.news, the next phase</a>). Because we know who added value to a piece, we can pay them for it.</p>
+<p>So my proposal is a royalty scheme. If you contributed to an article and added value to it, you keep earning from it afterwards, the way a songwriter earns from a song or an album long after it was recorded. A reporter who found the story, a translator who made it readable in a second language, a person who verified it and signed it, a source who gave us the data: each has a share for as long as the piece is read or used.</p>
+<p>This is a proposal, not something in place. The pieces it needs exist in simulation: a page that shows how a reader's money would flow back to the sources they read, weighted by how each one was used, with no money moving yet (<a href="paying-the-sources.html">paying the sources</a>). Extending that from sources to contributors is the next step, and the contracts behind it need a lawyer before anyone signs one.</p>
+<h2 id="charges">What we charge for</h2>
+<p>We charge for what is used, never for a subscription. The pieces are in earlier articles, and I am not adding any new prices here:</p>
+<ul>
+<li><b>Reading.</b> Every reader starts with credit, every page costs a few pence, the reader pays for the share they actually read, and nothing is ever blocked (<a href="paid-by-the-read.html">paid by the read</a>). Our ratings can set a page's price from nothing to double (<a href="sellable-units.html">sellable units</a>). Some pages are never charged, when a source's terms require it (<a href="a-page-we-never-charge.html">a page we never charge</a>).</li>
+<li><b>Usage.</b> People and agents that use our data, feeds and APIs pay per use, at the source, with the price and the evidence on the page (<a href="free-to-copy-paid-at-the-source.html">free to copy, paid at the source</a>).</li>
+<li><b>Customisations and logic.</b> The article is the least of what we can sell: the graph of its argument, the vocabulary behind it, the evidence it rests on, a briefing for a board, a check that a quote was used correctly (<a href="i-just-want-to-buy-the-article.html">I just want to buy the article</a>). A site built on our data for one town, one industry or one business is a capability, not content (<a href="selling-capabilities-not-content.html">selling capabilities, not content</a>, <a href="sites-on-the-data.html">sites on the data</a>).</li>
+<li><b>Signing.</b> Something free to copy is still worth paying for at the official source when it has been reviewed, audited and signed (<a href="free-to-copy-paid-at-the-source.html">free to copy, paid at the source</a>). Our verification levels, from sourced and model-checked to signed by a person and confirmed by the source, are what a signature means.</li>
+<li><b>Revenue shares.</b> When PrompTugal.news carries another newsroom's story with its source tracked, that newsroom earns a share of what readers pay; that is a proposal too (<a href="paid-by-the-read.html">paid by the read</a>).</li>
+<li><b>Connections.</b> Connecting one dataset with another, two, five, fifty, is a product of its own (<a href="any-data-with-any-data.html">any data with any data</a>).</li>
+</ul>
+<p>Our revenue is small today, because our traffic is small, and I said so in <a href="paid-by-the-read.html">paid by the read</a>. Every service named here is beta.</p>
+<h2 id="editor">The editor, and Creative Commons</h2>
+<p>I now act as the editor of the PrompTugal.news newsroom. The time has come to run it as a proper news organisation: break news, be the source of material in the areas where we know more than others, and stand behind what we publish.</p>
+<p>On 4 December I asked the team to focus on raw material and native content we can create ourselves: our own data feeds from primary sources, as fresh as each source allows, with articles written on top. Government sources first, then companies.</p>
+<p>What we make is released under Creative Commons, so others can collect data from us, quote us and build on us. The data the sites serve already carries a link to its licence on every value, ours in green, CC BY 4.0, and others' on their own terms (<a href="paying-the-sources.html">paying the sources</a>). The rule I gave the team is that we do not relicense anything: a value keeps the licence its source gave it. Creative Commons and charging are not in conflict: the copy is free, and what people pay for is the use, the signature and the service at the source (<a href="free-to-copy-paid-at-the-source.html">free to copy, paid at the source</a>).</p>
+<h2 id="unique">What is unique about how we work</h2>
+<p>Two things, I think.</p>
+<p><b>Newsrooms staffed by agents, designed for people to join.</b> PrompTugal.news ran at Web Summit as desks of agents that captured, mapped, wrote and reviewed 73 signed articles in ten days, with a reviewer giving every draft one verdict and an outreach desk whose drafts no agent was allowed to send (<a href="promptugal-news-the-newsroom-we-ran.html">the newsroom we ran</a>). It now has an agent for every place, from the country to each Algarve town (<a href="promptugal-news-by-place.html">PrompTugal.news by place</a>). None of this was designed to run without people. It was designed so that when a person joins, there is a desk ready for them, with agents already doing the capture, the sorting and the first checks.</p>
+<p><b>The data and the graph of the data, together.</b> We do not only collect values; we keep the evidence, the materials and the connections between them, mapped together. The Storm Charles site put 34 public datasets in a catalogue, each with its hash, every line labelled fact, evidence or hypothesis (<a href="newsrooms-on-open-data.html">newsrooms on open data</a>). The place agents hold stories, organisations, events and the connections between places, each with its source (<a href="every-story-has-an-address.html">every story has an address</a>). Journalism's advantage is moving to how it observes the world, and a graph of observations with their evidence is what that looks like in practice (<a href="journalism-becomes-intelligence.html">journalism becomes intelligence</a>).</p>
+<h2 id="data-map">The data map</h2>
+<p>The data falls into four groups: what we already hold with its history, what we collect now, the vaults we have, and the places where we have a legal right to collect data, save it and expose it, credited, in a form that is easier to use.</p>
+<p>For every source the method is the same, and the editor agent calls it LETS: load what a source offers, extract the items, transform them, save every stage, and run it again. On top of that we put an API with an OpenAPI description, as the data site already does for its feeds (<a href="from-a-feed-to-meaning.html">from a feed to meaning</a>), and pages written for LLMs as well as people. My aim is for PrompTugal.news to be a good place for an LLM to come for Portuguese data: what is the weather in Portugal, what is in the latest Diário da República, what has this agency just published.</p>
+<p>Today the data desk collects and releases twice a day, at 07:03 and 18:03 UTC, reading 28 sources in the morning release and 22 in the evening, every release signed and reviewed by the security agent. A register lists 92 sources, the ones we read and the ones we do not, with the reason for each (<a href="gaining-speed.html">gaining speed</a>). One honest gap: on 10 December the homepage's data cards still showed an older release; the desk runs, the site does not yet show it.</p>
+<ul>
+<li><b>IPMA, Portugal's weather institute.</b> <em>Holds:</em> Warnings, observations, forecasts, fire risk, sea and UV. <em>Licence or legal basis:</em> Free use with the source credited, "desde que dessa utilização não decorram finalidades lucrativas" (not for profit); a rights ruling on our weather data waits on me. <em>What we add:</em> History since November, provenance per value, API, the sites built on it. <em>Status:</em> Collecting now, with history.</li>
+<li><b>Storm Charles, 11 and 12 November.</b> <em>Holds:</em> 34 public datasets behind one weather page, plus transport and flights. <em>Licence or legal basis:</em> Read only where each source's terms allowed; some refused, some held. <em>What we add:</em> Catalogue with hashes, each line labelled fact, evidence or hypothesis. <em>Status:</em> Have history.</li>
+<li><b>Portal BASE, public contracts.</b> <em>Holds:</em> 1,531 contracts in the current window from 11 September, buyer, supplier, amount, date, procedure. <em>Licence or legal basis:</em> Our rights agent's ruling: facts only, with the link and the read date, no bulk copying; sole traders counted, never named. <em>What we add:</em> Contracts by council and over time, linked to places. <em>Status:</em> Collecting now; one check open.</li>
+<li><b>Eurostat tourism.</b> <em>Holds:</em> Tourist nights by guests' country, for Portugal, the Algarve and Lisbon. <em>Licence or legal basis:</em> CC BY 4.0, per our rights agent's record, with credit and what we changed. <em>What we add:</em> Monthly trends by place. <em>Status:</em> Collecting now.</li>
+<li><b>Council and venue event listings.</b> <em>Holds:</em> Dates, places, kinds and organisers. <em>Licence or legal basis:</em> Facts only, in our own words, with a link. <em>What we add:</em> Events by town, on the place pages. <em>Status:</em> Collecting now.</li>
+<li><b>Cyber-threat feeds.</b> <em>Holds:</em> CISA's known exploited vulnerabilities and the CVE list. <em>Licence or legal basis:</em> Cleared to run by our security agent; sources that allow only non-commercial use wait for my decision. <em>What we add:</em> A feed for the cybersecurity desk. <em>Status:</em> Cleared to run.</li>
+<li><b>Official sources by town.</b> <em>Holds:</em> Councils, universities, agencies: every source tried, every request, items per week. <em>Licence or legal basis:</em> Only sources we can access legally, with robots.txt and terms recorded per source. <em>What we add:</em> A home per town, the graph of what each publishes. <em>Status:</em> Have history since 2 December.</li>
+<li><b>dados.gov.pt.</b> <em>Holds:</em> 21,069 datasets, counted through its API on 11 December. <em>Licence or legal basis:</em> Per dataset: 15,349 are CC BY 4.0, 314 CC0, and 5,162 say "licença não especificada". <em>What we add:</em> Extract, transform, history, graph, OpenAPI, LLM-friendly pages. <em>Status:</em> Planned; 109 dataset records held.</li>
+<li><b>Diário da República.</b> <em>Holds:</em> Laws, regulations and acts, legally binding in electronic form since 1 July 2006. <em>Licence or legal basis:</em> Free public access under Decree-Law 83/2016; Portugal's copyright code leaves compilations of official texts unprotected; the site's own reuse terms still to read. <em>What we add:</em> Acts linked to the places, bodies and companies they name. <em>Status:</em> Planned.</li>
+<li><b>INE and Banco de Portugal (BPstat).</b> <em>Holds:</em> National statistics; BPstat serves JSON-stat through an API. <em>Licence or legal basis:</em> Terms not yet read. <em>What we add:</em> Statistics joined to places and stories. <em>Status:</em> Planned.</li>
+<li><b>Our vaults.</b> <em>Holds:</em> The Predictions 2027 vault, the Mill Street Bridge vault, the journalism-as-intelligence vault. <em>Licence or legal basis:</em> Public read keys; ours under Creative Commons. <em>What we add:</em> Records, graphs, evidence, apps. <em>Status:</em> Have.</li>
+<li><b>Our own reporting.</b> <em>Holds:</em> 73 Web Summit articles; by-place stories, organisations and events. <em>Licence or legal basis:</em> Ours, CC BY 4.0. <em>What we add:</em> The feed other newsrooms can collect. <em>Status:</em> Have history.</li>
+</ul>
+<p>Three notes on the law, because this is where we add value only if we have the right to.</p>
+<p><b>The general right.</b> The EU Open Data Directive, (EU) 2019/1024, says public documents "shall be re-usable for commercial or non-commercial purposes", and names meteorological data, statistics, companies and mobility among the high-value categories that must be free of charge, machine readable and "provided via APIs". Portugal transposed it through Lei 68/2021, which amended Lei 26/2016, the law on access to administrative documents. That law now says administrative documents "podem ser reutilizados para fins comerciais ou não comerciais" (Article 19), excludes documents whose intellectual property is held by third parties (Article 20), and gives the oversight to the CADA, the independent body on access to administrative documents.</p>
+<p><b>Licences differ per dataset.</b> On dados.gov.pt, 5,162 of 21,069 datasets carry no stated licence. Those are not cleared by default: we read the publisher's terms or ask.</p>
+<p><b>IPMA is the hard one.</b> Its site and API conditions allow free use with the source credited, but not for profit, and its API asks users to tell it how they use the service. Our model charges for reading and usage, and IPMA's data was at the top of our simulated payout. So until IPMA agrees, or a lawyer confirms how the Directive's rules on meteorological data apply to its terms, pages built on IPMA data stay free, the same way we handled YouTube's rule (<a href="a-page-we-never-charge.html">a page we never charge</a>). I would rather ask IPMA, on the record, and make paying it part of the offer.</p>
+<p>This is a strength, not a gap. We can choose, page by page, what we charge for and what we do not, which I do not think many newspapers can do. The rule is plain: any source that tells us its material cannot be monetised, we do not monetise. So some parts of the site earn and others never will, and both can sit side by side with their sources credited.</p>
+<p>This is my reading of the sources, not legal advice. A lawyer checks it before anything is launched on top of it.</p>
+<h2 id="content">Content and feeds</h2>
+<p>The other half is content: our articles, interviews and materials; our connections to companies; profiles of companies and of industries; data stories that start from our feeds and cite them.</p>
+<p>I want PrompTugal.news to be a feed for other news organisations. Today none of them give us feeds, and that is fine: many block crawlers, and we respect that (<a href="where-are-the-gen-zx-journalists.html">where are the Gen ZX journalists?</a>). We go the other way. Everything we make is Creative Commons, with its sources and its date, so any newsroom can take it, credit it and build on it. If they find it useful, they come back for the signed version, the customised one, or the data underneath.</p>
+<h2 id="london">The London office and correspondents</h2>
+<p>PrompTugal.news now has a London correspondent office, and the correspondent is me. On 8 December I was at Black Hat Europe in London for my session on <a href="governing-autonomous-agents.html">governing autonomous agents</a>, and I can publish material from it as a correspondent: reports, analysis, and interviews where the person agreed to be recorded and named. Nobody is quoted or named without that consent.</p>
+<p>The editor agent has proposed a desk for this: I hand in a draft, a recording or notes; the editor lists every claim and quote; the rights agent checks consent and licences; the security agent checks the text; and nothing of mine goes live until I have read that exact version and signed it. Next time I am in Portugal I will do the same there, and others in Portugal can get interviews and join as correspondents.</p>
+<h2 id="two-kinds">Two kinds of article</h2>
+<p>We will publish two kinds of article.</p>
+<p><b>Specialist coverage, cybersecurity first.</b> It is the field I know, and it is where we already have feeds cleared to run. When there are cybersecurity events in Portugal, an incident, an advisory, a conference, I want PrompTugal.news to be a source of news that collects the information and the data and maps it: what happened, who said what, which systems and which vulnerabilities, with every claim tied to its source. We have done this kind of running story before, day by day (<a href="php-daily-2026-10-24.html">the running story on php2shell</a>).</p>
+<p><b>Content we create.</b> Data stories from our feeds, profiles, interviews, analysis, and pieces like the Predictions 2027 map below.</p>
+<p>So the business model, in short: be a source of news, through data and feeds, and create the articles and content we publish on top of it.</p>
+<h2 id="languages">Two languages and verification</h2>
+<p>PrompTugal.news publishes in at least two languages, Portuguese and English. The agents for translation are part of the pipeline, and so is the check that follows it: a translation is marked as one, and quotes are kept in their original language with the translation beside them.</p>
+<p>Verification is what makes the content worth paying for. The layer we set out says who has checked each story: sourced, model-checked, read and signed by a person, confirmed by the source, certified (<a href="promptugal-news-the-next-phase.html">PrompTugal.news, the next phase</a>). Every claim in a PrompTugal article is already re-checked by three models; the levels above that need people. In Portugal an online news title must also register with the ERC, the media regulator, and have a director with a journalist's card, and the AI rules that exist ask for human review and labelling, which is what we do (<a href="official-publication-portugal-and-uk.html">becoming an official publication</a>).</p>
+<h2 id="human">The human at the centre</h2>
+<p>The human is at the centre of the story: the people in it, and the people who report it. I want more journalists and more people involved. What we provide is the flow, the technology, and the agile cells: small teams of agents with a lead, built for one job, that a contributor can point at a story.</p>
+<p>For a journalist, that is a good way to learn. Working on a desk like this is a free lesson on the next phase of journalism: how to lead agents, how to keep evidence with every claim, how to publish in two languages, how to be paid by the read. The door is open, and the team costs them nothing (<a href="where-journalists-start.html">where journalists start</a>).</p>
+<h2 id="first-example">The first example: Predictions 2027</h2>
+<p>The first example of this strategy is already done. Nieman Lab published 103 predictions for journalism in 2027, and on 11 December an agile cell of agents mapped them in one evening into a public vault: a record and a graph for every piece and every author, seven themes, nine contradictions, an evidence rating, sixteen predictions to score in December 2027, and the gap none of the pieces covers: that sources own their data and license it themselves (<a href="predictions-2027-mapped.html">Nieman Lab's 2027 predictions, mapped</a>, <a href="inside-the-predictions-2027-vault.html">inside the Predictions 2027 vault</a>).</p>
+<p>That belongs on PrompTugal.news as analysis, with its vault, and as our contribution to that conversation. It says who we are and what we are trying to do: data with its source, licences with the data, and people who pay for what they consume, for reading and for content, with the money going back to whoever made it. The cell wrote its articles as drafts for PrompTugal, and that is where they go.</p>
+<h2 id="success">How we measure success</h2>
+<p>By use. Usage of the data and the APIs; traffic; people using the app and the website; and people quoting us, newsrooms, researchers, LLMs, citing PrompTugal.news as their source. We will publish those numbers as we have them, from the same pipeline that publishes everything else.</p>
+<h2 id="limits">What is open, and what this does not claim</h2>
+<ul>
+<li><b>The royalty scheme and the contracts are proposals,</b> not in place. No contributor is paid through them yet.</li>
+<li><b>The payout to sources is a simulation.</b> No money moves yet.</li>
+<li><b>Our revenue is small,</b> because our traffic is small. This strategy is how we try to change that, not proof that it works.</li>
+<li><b>The legal notes are my reading of the sources,</b> not legal advice. A lawyer checks them before launch, source by source.</li>
+<li><b>IPMA's terms exclude profit uses</b> as its site states them. Pages built on its data stay free until that is resolved.</li>
+<li><b>Several sources are planned, not collected:</b> dados.gov.pt's datasets, the Diário da República, INE and BPstat.</li>
+<li><b>The London desk is proposed,</b> and waits on my first material and the consent of anyone interviewed.</li>
+<li><b>Every service named here is beta.</b></li>
+</ul>
+<h2 id="sources">Sources</h2>
+<p>Earlier articles on this site, each linked where it is used: <a href="paid-by-the-read.html">paid by the read</a>, <a href="paying-the-sources.html">paying the sources</a>, <a href="selling-capabilities-not-content.html">selling capabilities, not content</a>, <a href="newsrooms-on-open-data.html">newsrooms on open data</a>, <a href="official-publication-portugal-and-uk.html">becoming an official publication</a>, <a href="sites-on-the-data.html">sites on the data</a>, <a href="gaining-speed.html">gaining speed</a>, <a href="pennies-against-dollars.html">pennies against dollars</a>, <a href="promptugal-news-the-next-phase.html">PrompTugal.news, the next phase</a>, <a href="promptugal-news-the-newsroom-we-ran.html">the newsroom we ran</a>, <a href="promptugal-news-by-place.html">PrompTugal.news by place</a>, <a href="hire-people-to-lead-the-agents.html">hire people to lead the agents</a>, <a href="where-are-the-gen-zx-journalists.html">where are the Gen ZX journalists?</a>, <a href="where-journalists-start.html">where journalists start</a>, <a href="journalism-becomes-intelligence.html">journalism becomes intelligence</a>, <a href="i-just-want-to-buy-the-article.html">I just want to buy the article</a>, <a href="from-a-feed-to-meaning.html">from a feed to meaning</a>, <a href="every-story-has-an-address.html">every story has an address</a>, <a href="any-data-with-any-data.html">any data with any data</a>, <a href="a-page-we-never-charge.html">a page we never charge</a>, <a href="sellable-units.html">sellable units</a>, <a href="free-to-copy-paid-at-the-source.html">free to copy, paid at the source</a>, <a href="governing-autonomous-agents.html">governing autonomous agents</a>, <a href="predictions-2027-mapped.html">Nieman Lab's 2027 predictions, mapped</a> and <a href="inside-the-predictions-2027-vault.html">inside the Predictions 2027 vault</a>.</p>
+<p>PrompTugal's own files, read on 11 December 2026: the editor agent's data inventory of 3 December, its note on more data sources (Portal BASE, events, Eurostat, with the rights agent's rulings), its LETS strategy of 2 December, and its UK correspondent desk proposal of 10 December; the maestro's plan of 4 December on PrompTugal as a source of data; and the maestro's debrief of 10 December, for the twice-daily releases, the 28 and 22 sources, the 1,531 contracts and the homepage's older data.</p>
+<p>The law and the licences: <a href="https://eur-lex.europa.eu/eli/dir/2019/1024/oj">Directive (EU) 2019/1024</a>, Articles 3, 14 and 17 and Annex I; <a href="https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2016-106603618">Lei 26/2016</a>, as amended by <a href="https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042">Lei 68/2021</a>, Articles 19, 20 and 28; the <a href="https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=484&amp;amp;tabela=leis">Código do Direito de Autor</a>, Articles 3 and 8; the <a href="https://dados.gov.pt/api/1/datasets/licenses/">dados.gov.pt API</a>, counted by licence on 11 December 2026; IPMA's <a href="https://api.ipma.pt/">API page</a> and <a href="https://www.ipma.pt/en/siteinfo/index.html">site conditions</a>; the EU Publications Office's <a href="https://op.europa.eu/en/web/forum/portugal-oj">page on the Diário da República</a>; and BPstat's <a href="https://bpstat.bportugal.pt/api/media/files/scripts/menu/api.html">API documentation</a>.</p>
+<sg-meter view="page" kind="article" date="2026-12-11" topics="news-and-evidence startups-and-strategy" title="The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">News &amp; evidence</span><span class="tchip">Startups &amp; strategy</span> <a href="graphs.html#promptugal-strategy">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="where-are-the-gen-zx-journalists.html">Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask</a> <span class="dim">Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?</span></li><li><a href="paid-by-the-read.html">Paid by the read: a proposal to news editors who want more revenue from the journalism they already make, without another subscription, the evidence on micropayments and why it mostly failed, the meter that charges by how much of a page was read and runs in the reader's browser, free for any publisher, a revenue share when PrompTugal.news carries a newsroom's stories with their source, and the associations we should be talking to in the UK and Portugal</a> <span class="dim">A proposal to news editors: earn from the read, not the subscription, with free client-side code, a revenue share and the associations.</span></li><li><a href="pennies-against-dollars.html">Pennies against dollars: what our agents actually cost at Web Summit, the swarm that ran 216 model calls on four open-weight models for under seven cents where the same tokens on a frontier model would have cost about two dollars, newsroom days of hundreds of API-equivalent dollars, almost all of it agents re-reading their own sessions, and the lesson that context is the cost and starting again is cheaper than remembering</a> <span class="dim">What our agents cost at Web Summit: 216 open-weight calls for 6.8 cents, and newsroom days where 98% of tokens were memory.</span></li><li><a href="hire-people-to-lead-the-agents.html">Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now</a> <span class="dim">I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.</span></li><li><a href="promptugal-news-the-next-phase.html">PrompTugal.news, the next phase: a roadmap for the team that ran it at Web Summit and the people who want to join, from outreach and contributors to local news partners, a subscribe box on every page, regional updates and a verification layer that says who has checked each story, with twelve task cards to point an agentic team at</a> <span class="dim">The PrompTugal.news team wants to continue. A roadmap: outreach by agentic teams, local partners, a subscribe box, a verification layer, twelve cards.</span></li><li><a href="paying-the-sources.html">Paying the sources: the business model behind PrompTugal.news's data, a reader's money flowing back to the sources the reader actually read, worked out in the open and simulated for now, a licence link on every value, a public register of who we read and who we do not, and why a platform built on public data with no lock-in can be a positive loop for everyone who feeds it</a> <span class="dim">The business model: a reader's money flowing back to the sources they read, simulated in the open, with a licence on every value.</span></li><li><a href="sellable-units.html">Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell</a> <span class="dim">The newsroom's reading meter on a composer's site: sellable units, pathways to a buyer, and CC BY with a paid licence.</span></li><li><a href="a-page-we-never-charge.html">A page we never charge: how the PrompTugal agents found that YouTube's terms forbid charging to watch an embedded player, on the one site of ours that bills, put the conflict to me as a question, quoted the six conditions from YouTube's own policies once I suggested a page that is never charged, and built the gate that refuses a YouTube player on any page that is, in 84 minutes of commits</a> <span class="dim">YouTube forbids charging to watch an embedded player, so promptugal.news, which bills, will show the replays on a page it never charges.</span></li><li><a href="free-to-copy-paid-at-the-source.html">Free to copy, paid at the source: why an official website can charge per use for open policies and hooks, and why we will have them reviewed, audited and signed</a> <span class="dim">Open policies and hooks, free to copy, can still earn per use at the official source, if others review them and we sign them.</span></li><li><a href="i-just-want-to-buy-the-article.html">I just want to buy the article: what happened when I tried to pay Harvard Business Review for one piece I wanted to answer, the arithmetic of a subscription, and ten things HBR could sell a reader like me, most of them already running on this newsroom</a> <span class="dim">I tried to pay HBR for one article and was offered a subscription. The arithmetic says 24p to 55p; and ten things HBR could sell a reader like me.</span></li><li><a href="selling-capabilities-not-content.html">Selling capabilities, not content: a reply to Florent Daudens' "We have the protocols. Where are the products?", from two newsrooms built for agents, PrompTugal.news going local and a storm site built in a night, and what we think the products are</a> <span class="dim">A reply to Florent Daudens: sell capabilities, not content. A storm site built in a night and PrompTugal.news by place show what the products can be.</span></li><li><a href="sites-on-the-data.html">Sites on the data: what happens when a data platform meets a factory that makes a site in minutes, a page that draws IPMA's data six ways, an invented holiday-homes company whose bookings are simulated and whose weather, sea and events are real, demos for weather, events and cyber, and how each experiment, a new industry, a new view, a new idea, is now a site published in ten or twenty minutes</a> <span class="dim">When a data platform meets a site factory, every idea becomes a site: IPMA six ways, and holiday homes with real weather and events.</span></li><li><a href="any-data-with-any-data.html">Any data, with any data: why I am now comfortable saying we can connect any data source with any other, the nine steps from access to a vault, a key and a map on the other side, how each owner keeps control, where the person stays in charge, and why connecting two, five, fifty or a hundred datasets should be something an agentic cell sells</a> <span class="dim">Why we can now connect any data source with any other: nine steps, owners keep control, a person approves every key, sold as cells.</span></li><li><a href="promptugal-news-the-newsroom-we-ran.html">PrompTugal.news, the newsroom we ran at Web Summit: desks of agents that captured, mapped, wrote and reviewed 73 signed articles in ten days, an accountant that counted every run, and fifty outreach drafts that no agent was allowed to send</a> <span class="dim">PrompTugal.news: 73 signed articles in ten days from desks of agents, a reviewer for every draft, and fifty outreach drafts no agent could send.</span></li><li><a href="promptugal-news-by-place.html">PrompTugal.news by place: one publication for Portugal, the Algarve and every Algarve town, each place on its own subdomain from the start, each site a lens on one shared semantic graph, and one test for every story, does it connect to AI</a> <span class="dim">PrompTugal.news goes local: Portugal, the Algarve and every Algarve town, each on its own subdomain, each a lens on one graph, every story tied to AI.</span></li><li><a href="newsrooms-on-open-data.html">Newsrooms on open data: turning the public data feeds behind PrompTugal.news and the Storm Charles site into one data site, a vault per source with an API and its provenance, then building small, focused newsrooms on top, for farmers, investors, the sea, fire, tourism and AI, each run by an agentic team, each a possible company, and why this is exactly where journalism comes in</a> <span class="dim">Turning PrompTugal.news's public data feeds into one data site, then small focused newsrooms on top, each run by an agentic team.</span></li><li><a href="every-story-has-an-address.html">Every story has an address: a design proposal for PrompTugal.news as a ground-up newsroom, where news is filed where it happens and climbs to the region and the country with its proof, mocked up from the live data of 19 local editions</a> <span class="dim">A design proposal for PrompTugal.news as a ground-up newsroom: every story filed at an address, climbing with its proof. Mockups from live data.</span></li><li><a href="journalism-becomes-intelligence.html">When journalism becomes intelligence, built: an observation desk for one data-center buildout, from an atlas of 78 events to a community impact tracker, in a vault you can open</a> <span class="dim">Marconi's deck on journalism as intelligence, built as a working vault: 78 event types, an ontology, 17 observations and a community tracker, all synthetic.</span></li><li><a href="from-a-feed-to-meaning.html">From a feed to meaning: what the Storm Charles site did with public data that our new data site does not do yet, finding a source, reading its terms, writing parsers, keeping provenance, drawing it and saying what it means, three source sites to show it hourly, for the weather, the sea and fire risk, and the relay of briefs from this newsroom to the agents that will build them</a> <span class="dim">What the Storm Charles site did with public data that our data site does not yet, and three hourly source sites to show it.</span></li><li><a href="gaining-speed.html">Gaining speed: a series on what happens when you productise the way you build, PrompTugal.news going from a newsroom at Web Summit to a data intelligence platform for Portugal's places in two weeks, a factory that turns one commit into a site with its owner, money that flows back to the sources, sites built on the data in minutes, the librarian, and a team like this for sale</a> <span class="dim">A series on what happens when you productise how you build: PrompTugal.news from a summit newsroom to a data platform in two weeks.</span></li><li><a href="governing-autonomous-agents.html">Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open</a> <span class="dim">Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.</span></li><li><a href="php-daily-2026-10-24.html">PHP October 2026, update 3: a vendor withdraws the first claim of a break-in, a third flaw, a pipeline of agents that review each other, and a control room for all of it (24 October, 23:40 UTC)</a> <span class="dim">Update 3: no confirmed victim after three days, a vendor claim withdrawn, a third flaw, and agents that review each other.</span></li><li><a href="official-publication-portugal-and-uk.html">Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it</a> <span class="dim">Research: what it takes to be an official publication in Portugal and the UK, what it costs, and the questions we cannot yet answer, asked in public.</span></li><li><a href="where-journalists-start.html">Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom</a> <span class="dim">For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.</span></li><li><a href="predictions-2027-mapped.html">Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes</a> <span class="dim">Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.</span></li><li><a href="inside-the-predictions-2027-vault.html">Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps</a> <span class="dim">A guide to the public vault that maps Nieman Lab's 103 predictions for 2027: what is in it, how to open it, and the rules it keeps.</span></li></ul></div></div>
+ <p class="small dim"><a href="index.html">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 625 &middot; <a href="../for/make.html#r=625">start a reading list with it</a></p>
+</section>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/promptugal-strategy.jpg" download>promptugal-strategy.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (123 of 150 characters): <span style="user-select:all">The strategy for PrompTugal.news: revenue that pays journalists, Portuguese public data as open feeds, and Creative Commons</span></span><a href="banners/promptugal-strategy.jpg" download><img class="lkit-cover" src="banners/promptugal-strategy.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="index.html">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="promptugal-strategy.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/index.html#all">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

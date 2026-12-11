@@ -1,0 +1,136 @@
+{
+  "slug": "promptugal-strategy",
+  "teaser": "PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.",
+  "topics": [
+    "news-and-evidence",
+    "startups-and-strategy"
+  ],
+  "core_idea": "PrompTugal.news, with Dinis Cruz as its editor, aims to earn revenue that pays journalists by being a source of news, Portuguese public data turned into credited feeds and APIs with their history and graph, and by publishing content on top, cybersecurity first, in two languages and under Creative Commons, charging for reads, usage, customisations and signing, with royalties for contributors proposed.",
+  "nodes": [
+    {
+      "id": "pay-journalists",
+      "label": "Revenue that pays journalists",
+      "kind": "concept",
+      "summary": "The core principle: the newsroom earns money to pay journalists and newsroom staff."
+    },
+    {
+      "id": "royalty-scheme",
+      "label": "Royalties for contributors",
+      "kind": "concept",
+      "summary": "A proposal: whoever added value to a piece keeps earning from it, like a song."
+    },
+    {
+      "id": "source-of-data",
+      "label": "A source of data",
+      "kind": "method",
+      "summary": "Public data loaded, extracted, transformed and saved, with history and graph, behind credited APIs."
+    },
+    {
+      "id": "creative-commons",
+      "label": "Creative Commons by default",
+      "kind": "concept",
+      "summary": "What we make is released for others to collect; others' data keeps its own licence."
+    },
+    {
+      "id": "pay-per-use",
+      "label": "Paid by use, not subscription",
+      "kind": "method",
+      "summary": "Reads, usage, customisations, logic and signed verification, as earlier articles describe."
+    },
+    {
+      "id": "london-desk",
+      "label": "London correspondent office",
+      "kind": "artefact",
+      "summary": "Correspondent reports and consented interviews, starting with Black Hat Europe."
+    },
+    {
+      "id": "predictions-2027",
+      "label": "Predictions 2027, mapped",
+      "kind": "artefact",
+      "summary": "The first example: an agile cell's map of 103 predictions, with its vault."
+    },
+    {
+      "id": "ipma-terms",
+      "label": "IPMA's not-for-profit terms",
+      "kind": "claim",
+      "summary": "IPMA's conditions allow free use but not for profit, so pages on its data stay free for now."
+    }
+  ],
+  "edges": [
+    {
+      "from": "pay-per-use",
+      "to": "pay-journalists",
+      "rel": "produces"
+    },
+    {
+      "from": "royalty-scheme",
+      "to": "pay-journalists",
+      "rel": "extends"
+    },
+    {
+      "from": "source-of-data",
+      "to": "pay-per-use",
+      "rel": "leads-to"
+    },
+    {
+      "from": "creative-commons",
+      "to": "source-of-data",
+      "rel": "depends-on"
+    },
+    {
+      "from": "london-desk",
+      "to": "source-of-data",
+      "rel": "compared-with"
+    },
+    {
+      "from": "predictions-2027",
+      "to": "source-of-data",
+      "rel": "example-of"
+    },
+    {
+      "from": "ipma-terms",
+      "to": "pay-per-use",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "paid-by-the-read",
+      "paying-the-sources",
+      "selling-capabilities-not-content",
+      "newsrooms-on-open-data",
+      "hire-people-to-lead-the-agents",
+      "free-to-copy-paid-at-the-source",
+      "predictions-2027-mapped",
+      "inside-the-predictions-2027-vault",
+      "a-page-we-never-charge"
+    ],
+    "pages": [],
+    "sites": [
+      "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2016-106603618",
+      "https://dados.gov.pt/api/1/datasets/licenses/",
+      "https://api.ipma.pt/",
+      "https://www.ipma.pt/en/siteinfo/index.html",
+      "https://op.europa.eu/en/web/forum/portugal-oj"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "The rule I gave the team is that we do not relicense anything: a value keeps the licence its source gave it.",
+      "why": "How licences travel."
+    },
+    {
+      "text": "If you contributed to an article and added value to it, you keep earning from it afterwards",
+      "why": "The royalty proposal."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pts-model.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pts-model.webp",
+      "caption": "The model: sources in, a newsroom of agents and people, feeds and articles out, and the money back to people.",
+      "kind": "diagram"
+    }
+  ]
+}

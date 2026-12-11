@@ -55,6 +55,198 @@
   ],
   "articles": [
     {
+      "slug": "promptugal-strategy",
+      "title": "The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example",
+      "date": "2026-12-11",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/promptugal-strategy.html",
+      "markdown": "https://newsroom.sgit.ai/articles/promptugal-strategy.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/promptugal-strategy.webp",
+      "teaser": "PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "promptugal",
+        "strategy",
+        "journalism",
+        "business-model",
+        "open-data",
+        "creative-commons",
+        "royalties",
+        "correspondents",
+        "cybersecurity",
+        "data-feeds",
+        "article"
+      ],
+      "links_out": [
+        "where-are-the-gen-zx-journalists",
+        "paid-by-the-read",
+        "pennies-against-dollars",
+        "hire-people-to-lead-the-agents",
+        "promptugal-news-the-next-phase",
+        "paying-the-sources",
+        "sellable-units",
+        "a-page-we-never-charge",
+        "free-to-copy-paid-at-the-source",
+        "i-just-want-to-buy-the-article",
+        "selling-capabilities-not-content",
+        "sites-on-the-data",
+        "any-data-with-any-data",
+        "promptugal-news-the-newsroom-we-ran",
+        "promptugal-news-by-place",
+        "newsrooms-on-open-data",
+        "every-story-has-an-address",
+        "journalism-becomes-intelligence",
+        "from-a-feed-to-meaning",
+        "gaining-speed",
+        "governing-autonomous-agents",
+        "php-daily-2026-10-24",
+        "official-publication-portugal-and-uk",
+        "where-journalists-start",
+        "predictions-2027-mapped",
+        "inside-the-predictions-2027-vault"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pts-model.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pts-model.webp",
+          "caption": "The model: sources in, a newsroom of agents and people, feeds and articles out, and the money back to people.",
+          "kind": "diagram"
+        }
+      ],
+      "graph": {
+        "slug": "promptugal-strategy",
+        "teaser": "PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "PrompTugal.news, with Dinis Cruz as its editor, aims to earn revenue that pays journalists by being a source of news, Portuguese public data turned into credited feeds and APIs with their history and graph, and by publishing content on top, cybersecurity first, in two languages and under Creative Commons, charging for reads, usage, customisations and signing, with royalties for contributors proposed.",
+        "nodes": [
+          {
+            "id": "pay-journalists",
+            "label": "Revenue that pays journalists",
+            "kind": "concept",
+            "summary": "The core principle: the newsroom earns money to pay journalists and newsroom staff."
+          },
+          {
+            "id": "royalty-scheme",
+            "label": "Royalties for contributors",
+            "kind": "concept",
+            "summary": "A proposal: whoever added value to a piece keeps earning from it, like a song."
+          },
+          {
+            "id": "source-of-data",
+            "label": "A source of data",
+            "kind": "method",
+            "summary": "Public data loaded, extracted, transformed and saved, with history and graph, behind credited APIs."
+          },
+          {
+            "id": "creative-commons",
+            "label": "Creative Commons by default",
+            "kind": "concept",
+            "summary": "What we make is released for others to collect; others' data keeps its own licence."
+          },
+          {
+            "id": "pay-per-use",
+            "label": "Paid by use, not subscription",
+            "kind": "method",
+            "summary": "Reads, usage, customisations, logic and signed verification, as earlier articles describe."
+          },
+          {
+            "id": "london-desk",
+            "label": "London correspondent office",
+            "kind": "artefact",
+            "summary": "Correspondent reports and consented interviews, starting with Black Hat Europe."
+          },
+          {
+            "id": "predictions-2027",
+            "label": "Predictions 2027, mapped",
+            "kind": "artefact",
+            "summary": "The first example: an agile cell's map of 103 predictions, with its vault."
+          },
+          {
+            "id": "ipma-terms",
+            "label": "IPMA's not-for-profit terms",
+            "kind": "claim",
+            "summary": "IPMA's conditions allow free use but not for profit, so pages on its data stay free for now."
+          }
+        ],
+        "edges": [
+          {
+            "from": "pay-per-use",
+            "to": "pay-journalists",
+            "rel": "produces"
+          },
+          {
+            "from": "royalty-scheme",
+            "to": "pay-journalists",
+            "rel": "extends"
+          },
+          {
+            "from": "source-of-data",
+            "to": "pay-per-use",
+            "rel": "leads-to"
+          },
+          {
+            "from": "creative-commons",
+            "to": "source-of-data",
+            "rel": "depends-on"
+          },
+          {
+            "from": "london-desk",
+            "to": "source-of-data",
+            "rel": "compared-with"
+          },
+          {
+            "from": "predictions-2027",
+            "to": "source-of-data",
+            "rel": "example-of"
+          },
+          {
+            "from": "ipma-terms",
+            "to": "pay-per-use",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "paid-by-the-read",
+            "paying-the-sources",
+            "selling-capabilities-not-content",
+            "newsrooms-on-open-data",
+            "hire-people-to-lead-the-agents",
+            "free-to-copy-paid-at-the-source",
+            "predictions-2027-mapped",
+            "inside-the-predictions-2027-vault",
+            "a-page-we-never-charge"
+          ],
+          "pages": [],
+          "sites": [
+            "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+            "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2016-106603618",
+            "https://dados.gov.pt/api/1/datasets/licenses/",
+            "https://api.ipma.pt/",
+            "https://www.ipma.pt/en/siteinfo/index.html",
+            "https://op.europa.eu/en/web/forum/portugal-oj"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "The rule I gave the team is that we do not relicense anything: a value keeps the licence its source gave it.",
+            "why": "How licences travel."
+          },
+          {
+            "text": "If you contributed to an article and added value to it, you keep earning from it afterwards",
+            "why": "The royalty proposal."
+          }
+        ]
+      }
+    },
+    {
       "slug": "predictions-2027-mapped",
       "title": "Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes",
       "date": "2026-12-11",
@@ -86,6 +278,7 @@
         "how-a-vault-works"
       ],
       "links_in": [
+        "promptugal-strategy",
         "inside-the-predictions-2027-vault"
       ],
       "figures": [
@@ -264,6 +457,7 @@
         "how-a-vault-works"
       ],
       "links_in": [
+        "promptugal-strategy",
         "predictions-2027-mapped"
       ],
       "figures": [
@@ -686,6 +880,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "promptugal-strategy",
         "how-i-work-as-an-expert",
         "natal-de-elvas-the-music-video"
       ],
@@ -2009,6 +2204,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "promptugal-strategy",
         "hire-people-to-lead-the-agents",
         "government-the-school",
         "the-venn-of-a-follow-up",
@@ -2932,7 +3128,9 @@
         "becoming-an-official-publication",
         "where-are-the-gen-zx-journalists"
       ],
-      "links_in": [],
+      "links_in": [
+        "promptugal-strategy"
+      ],
       "figures": [
         {
           "file": "op-costs.webp",
@@ -7379,6 +7577,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-are-the-gen-zx-journalists",
         "repos-built-to-be-used"
       ],
@@ -10320,6 +10519,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "promptugal-strategy",
         "give-your-agents-a-licence",
         "every-rule-needs-a-control",
         "the-implied-mandate",
@@ -22153,6 +22353,7 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "promptugal-strategy",
         "policies-in-practice",
         "feature-behaviour-policies"
       ],
@@ -22853,6 +23054,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "promptugal-strategy",
         "how-i-work-as-an-expert",
         "hire-people-to-lead-the-agents",
         "compaction-we-control",
@@ -23293,6 +23495,7 @@
         "the-website-cell"
       ],
       "links_in": [
+        "promptugal-strategy",
         "the-sovereign-website",
         "gaining-speed",
         "a-team-like-this"
@@ -23437,6 +23640,7 @@
         "governance-from-zero"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-journalists-start",
         "the-jobs-were-already-going",
         "gaining-speed"
@@ -23728,6 +23932,7 @@
         "whose-event-is-it"
       ],
       "links_in": [
+        "promptugal-strategy",
         "the-librarian",
         "ten-days-to-a-data-platform",
         "sites-on-the-data",
@@ -24638,6 +24843,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "promptugal-strategy",
         "the-librarian",
         "gaining-speed"
       ],
@@ -25977,6 +26183,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-are-the-gen-zx-journalists",
         "where-journalists-start",
         "the-jobs-were-already-going",
@@ -26151,6 +26358,7 @@
         "paid-by-the-read"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-are-the-gen-zx-journalists",
         "our-work-and-ycs-requests",
         "ten-days-to-a-data-platform",
@@ -26479,6 +26687,7 @@
         "the-intersection"
       ],
       "links_in": [
+        "promptugal-strategy",
         "markdown-is-compression-you-control",
         "langgraph-and-us",
         "from-a-feed-to-meaning",
@@ -31142,6 +31351,7 @@
         "dont-micromanage-your-agents"
       ],
       "links_in": [
+        "promptugal-strategy",
         "production-ai-experience",
         "the-jobs-were-already-going"
       ],
@@ -32615,6 +32825,7 @@
         "selling-capabilities-not-content"
       ],
       "links_in": [
+        "promptugal-strategy",
         "working-with-wizpress",
         "promptugal-news-the-next-phase",
         "odoo-and-our-stack",
@@ -33212,6 +33423,7 @@
         "a-market-for-sweets"
       ],
       "links_in": [
+        "promptugal-strategy",
         "every-story-has-an-address"
       ],
       "figures": [
@@ -33363,6 +33575,7 @@
         "from-a-commit-to-a-live-website"
       ],
       "links_in": [
+        "promptugal-strategy",
         "ten-days-to-a-data-platform",
         "newsrooms-on-open-data",
         "any-data-with-any-data",
@@ -36074,6 +36287,7 @@
         "always-on-agents-at-team-scale"
       ],
       "links_in": [
+        "promptugal-strategy",
         "we-already-live-there",
         "where-journalists-start",
         "the-jobs-were-already-going",
@@ -43927,6 +44141,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "promptugal-strategy",
         "a-teacher-and-agents-she-can-trust",
         "a-solution-not-a-problem"
       ],
@@ -59109,7 +59324,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "promptugal-strategy"
+      ],
       "figures": [
         {
           "file": "u3-control.webp",
@@ -69270,6 +69487,7 @@
         "pki-everywhere"
       ],
       "links_in": [
+        "promptugal-strategy",
         "paid-by-the-read",
         "would-you-pay-to-plug-this-newsroom-in",
         "agentic-readers",
@@ -81675,6 +81893,7 @@
         "the-agent-is-the-reader"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-journalists-start",
         "paid-by-the-read",
         "agentic-readers",
@@ -88056,6 +88275,7 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "promptugal-strategy",
         "where-journalists-start",
         "inside-the-mesa-ranch-desk"
       ],

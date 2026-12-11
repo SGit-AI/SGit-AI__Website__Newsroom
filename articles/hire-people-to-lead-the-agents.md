@@ -132,6 +132,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#hire-p
 
 ### Continued by
 
+- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](promptugal-strategy.md) PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
 - [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](how-i-work-as-an-expert.md) How I work as an expert: public material only, no NDAs, Creative Commons, agent teams, and why networks like AlphaSights should sell vaults and data rooms
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](natal-de-elvas-the-music-video.md) Natal de Elvas, a Portuguese Christmas carol sung as a fado, made into a hand-painted portrait music video by one Claude agent through Suno, with its method.
 

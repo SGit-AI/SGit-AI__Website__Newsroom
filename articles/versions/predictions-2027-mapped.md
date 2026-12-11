@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 2,365 | first published | this release | [current](../predictions-2027-mapped.md) |
+| **v1.0.0** | 2026-12-11 | published | 2,365 | first published | [`066ccc5a0`](https://github.com/SGit-AI/SGit-AI__Website/commit/066ccc5a01ef5ded1fd9639caf8d269e910a251a) | [current](../predictions-2027-mapped.md) |
 
 [← Back to the article](../predictions-2027-mapped.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 1,834 | first published | this release | [current](../inside-the-predictions-2027-vault.md) |
+| **v1.0.0** | 2026-12-11 | published | 1,834 | first published | [`066ccc5a0`](https://github.com/SGit-AI/SGit-AI__Website/commit/066ccc5a01ef5ded1fd9639caf8d269e910a251a) | [current](../inside-the-predictions-2027-vault.md) |
 
 [← Back to the article](../inside-the-predictions-2027-vault.md) · [All articles](../index.md)
 
