@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 1,442 | first published | this release | [current](../natal-de-elvas-the-music-video.md) |
+| **v1.0.0** | 2026-12-11 | published | 1,442 | first published | [`464f6810e`](https://github.com/SGit-AI/SGit-AI__Website/commit/464f6810e02d429e16b2ca212c3a50b607ed6aa0) | [current](../natal-de-elvas-the-music-video.md) |
 
 [← Back to the article](../natal-de-elvas-the-music-video.md) · [All articles](../index.md)
 

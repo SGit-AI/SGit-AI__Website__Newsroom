@@ -146,6 +146,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#we-already
 
 ### Continued by
 
+- [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](how-i-work-as-an-expert.md) How I work as an expert: public material only, no NDAs, Creative Commons, agent teams, and why networks like AlphaSights should sell vaults and data rooms
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](hire-people-to-lead-the-agents.md) I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.
 
 [All articles](index.md) · [All graphs](graphs.md)

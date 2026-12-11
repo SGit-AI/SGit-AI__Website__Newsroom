@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.14.294",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -579,9 +579,9 @@
    "path": "articles/ids.json",
    "what": "A number for every article: the contract reading lists are built on",
    "from": "this site, generated",
-   "lines": 8718,
-   "bytes": 402465,
-   "sha256": "9f83e67f5738d5bcdcd23d4e7eaf74b07798e852176d7702c5865937f82a387d",
+   "lines": 8732,
+   "bytes": 403156,
+   "sha256": "3a3701f8cde44d9bce927e1e5aece1b09d7573d842843d5d4f33823892b44934",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -611,9 +611,9 @@
    "path": "articles/graphs.json",
    "what": "The feed the picks and the graph read: every article with topics, tags and citations",
    "from": "sgit.ai, imported",
-   "lines": 123274,
-   "bytes": 4576962,
-   "sha256": "0187d0375d9b0c14476a44a8a0262b4247f7ac996fbeaef2666304802b5b7a07",
+   "lines": 123430,
+   "bytes": 4583206,
+   "sha256": "f73d623a42e38b75562e810df0dd2bf4c7a6b60753bd7173c8704897719d23e0",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -1549,7 +1549,7 @@
  "loader": {
   "lines": 17,
   "sha256": "f114004ba2928d82754ef83afff66b889bed92db083064323e78440d488e1e91",
-  "pages_that_eval": 1946
+  "pages_that_eval": 1948
  },
  "frozen": [
   {
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 2729,
+  "page": 2732,
   "personas": 1,
   "share": 1,
   "topped-up": 1,

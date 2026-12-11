@@ -1,0 +1,104 @@
+{
+  "slug": "how-i-work-as-an-expert",
+  "teaser": "How I work as an expert: public material only, no NDAs, Creative Commons, agent teams, and why networks like AlphaSights should sell vaults and data rooms",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "An expert who works only on public material, signs no NDAs and releases everything under Creative Commons removes the confidentiality risk by design, can bring an agent team to every brief, and opens expert networks to talent that will not sign; those networks should also sell vaults and data rooms for each project and its delivery.",
+  "nodes": [
+    {
+      "id": "public-only-expert",
+      "label": "The public-only expert",
+      "kind": "method",
+      "summary": "No confidential data in, no NDA, everything out under Creative Commons."
+    },
+    {
+      "id": "agent-team-on-the-brief",
+      "label": "An agent team on the brief",
+      "kind": "method",
+      "summary": "An agent or a team maps the question from public sources with every claim sourced."
+    },
+    {
+      "id": "vault-per-project",
+      "label": "A vault per project",
+      "kind": "artefact",
+      "summary": "Calls, briefs and analysis for one project in one encrypted, versioned, shareable vault."
+    },
+    {
+      "id": "data-room-per-client",
+      "label": "A data room per client",
+      "kind": "concept",
+      "summary": "Client material and network work side by side, with access and a record the client controls."
+    },
+    {
+      "id": "talent-beyond-the-nda",
+      "label": "Talent beyond the NDA",
+      "kind": "claim",
+      "summary": "A public-only route lets people who will not sign NDAs take part in expert work."
+    }
+  ],
+  "edges": [
+    {
+      "from": "public-only-expert",
+      "to": "agent-team-on-the-brief",
+      "rel": "depends-on"
+    },
+    {
+      "from": "agent-team-on-the-brief",
+      "to": "vault-per-project",
+      "rel": "produces"
+    },
+    {
+      "from": "vault-per-project",
+      "to": "data-room-per-client",
+      "rel": "leads-to"
+    },
+    {
+      "from": "public-only-expert",
+      "to": "talent-beyond-the-nda",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-cell-borrows-its-experts",
+      "fifteen-minutes-of-an-expert",
+      "pennies-against-dollars",
+      "we-already-live-there",
+      "give-your-agents-a-licence",
+      "the-implied-mandate",
+      "more-roles-not-fewer",
+      "sell-dont-issue",
+      "research-delivered-as-a-vault",
+      "the-refund-desk-proof",
+      "hire-people-to-lead-the-agents",
+      "three-linkedin-pages"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.alphasights.com/expert-professional-code-of-conduct/",
+      "https://find-and-update.company-information.service.gov.uk/company/06534480",
+      "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/ffiv-20261203.htm",
+      "https://itbrief.com.au/story/gartner-sees-securing-ai-market-hit-usd-4-8bn-in-2027"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "must not disclose any material non-public, confidential or proprietary information about any subject matter",
+      "why": "AlphaSights Expert Code of Conduct, quoted in the article."
+    },
+    {
+      "text": "I do not want to receive any confidential data.",
+      "why": "The article."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pe-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pe-loop.webp",
+      "caption": "Public in, public out: a brief, an agent team, a vault under Creative Commons, and use cases built with the client.",
+      "kind": "figure"
+    }
+  ]
+}

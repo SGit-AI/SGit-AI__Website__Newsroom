@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-235 articles, newest first.
+236 articles, newest first.
 
 ## December 2026
 
+- [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](../../articles/how-i-work-as-an-expert.md), 2026-12-11, 9 min.
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](../../articles/natal-de-elvas-the-music-video.md), 2026-12-11, 6 min.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](../../articles/hire-people-to-lead-the-agents.md), 2026-12-11, 9 min.
 - [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](../../articles/government-the-school.md), 2026-12-11, 7 min.
