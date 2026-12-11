@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 1,763 | first published | this release | [current](../government-the-school.md) |
+| **v1.0.0** | 2026-12-11 | published | 1,763 | first published | [`ffd96daa1`](https://github.com/SGit-AI/SGit-AI__Website/commit/ffd96daa1038bfdace970d8215604f124da1dbed) | [current](../government-the-school.md) |
 
 [← Back to the article](../government-the-school.md) · [All articles](../index.md)
 

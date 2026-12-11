@@ -55,6 +55,149 @@
   ],
   "articles": [
     {
+      "slug": "hire-people-to-lead-the-agents",
+      "title": "Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now",
+      "date": "2026-12-11",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/hire-people-to-lead-the-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/hire-people-to-lead-the-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/hire-people-to-lead-the-agents.webp",
+      "teaser": "I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "investment",
+        "hiring",
+        "agent-teams",
+        "roles",
+        "startups",
+        "services",
+        "article"
+      ],
+      "links_out": [
+        "a-call-for-help",
+        "where-are-the-gen-zx-journalists",
+        "sell-dont-issue",
+        "we-already-live-there",
+        "pennies-against-dollars",
+        "the-cell-borrows-its-experts",
+        "types-seats-and-sessions",
+        "the-site-factory-works",
+        "the-librarian",
+        "sovereign-websites-the-investment-case",
+        "a-film-studio-on-a-laptop",
+        "lawyers-in-the-loop",
+        "more-roles-not-fewer",
+        "the-cell-is-the-unit",
+        "generation-zx"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "iv-roles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iv-roles.webp",
+          "caption": "One person, one agent team, one area: the roles I want to hire, and work we have published that shows each one.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "hire-people-to-lead-the-agents",
+        "teaser": "I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Agents are cheap and already run at the scale of about a hundred; what is missing is a person accountable for each role, so investment should pay people (journalists, developers, librarians, designers, film makers, lawyers, domain experts and others) to each lead an agent team that becomes a service, turning roles bounded by one person's hours into roles that scale.",
+        "nodes": [
+          {
+            "id": "people-not-agents",
+            "label": "People, not agents",
+            "kind": "claim",
+            "summary": "Agents cost little to run; the bottleneck is a person accountable on the other side of each role."
+          },
+          {
+            "id": "roles-that-scale",
+            "label": "Roles that never scaled",
+            "kind": "concept",
+            "summary": "Work bounded by one skilled person's hours grows when that person leads a team of agents."
+          },
+          {
+            "id": "person-led-team",
+            "label": "One person, one agent team",
+            "kind": "method",
+            "summary": "Each hire leads an agent team in one area, owns its policies and output, and borrows specialists from other teams."
+          },
+          {
+            "id": "factory-of-services",
+            "label": "A factory of services",
+            "kind": "concept",
+            "summary": "Person-led agent teams that build, sell and serve customers, each with a name on it."
+          },
+          {
+            "id": "investment-for-people",
+            "label": "Investment to hire people",
+            "kind": "claim",
+            "summary": "Selling shares to pay people to lead agent teams, stated as intent, not an offer."
+          }
+        ],
+        "edges": [
+          {
+            "from": "people-not-agents",
+            "to": "investment-for-people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "roles-that-scale",
+            "to": "person-led-team",
+            "rel": "depends-on"
+          },
+          {
+            "from": "person-led-team",
+            "to": "factory-of-services",
+            "rel": "produces"
+          },
+          {
+            "from": "investment-for-people",
+            "to": "person-led-team",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-call-for-help",
+            "where-are-the-gen-zx-journalists",
+            "sell-dont-issue",
+            "we-already-live-there",
+            "pennies-against-dollars",
+            "the-cell-borrows-its-experts",
+            "types-seats-and-sessions",
+            "more-roles-not-fewer",
+            "the-site-factory-works",
+            "the-librarian",
+            "a-film-studio-on-a-laptop",
+            "lawyers-in-the-loop",
+            "sovereign-websites-the-investment-case",
+            "the-cell-is-the-unit",
+            "generation-zx"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Each kind of agent should connect to a person accountable for it.",
+            "why": "The cell borrows its experts, quoted in the article."
+          },
+          {
+            "text": "This is not an offer of shares or an invitation to buy them.",
+            "why": "The article."
+          }
+        ]
+      }
+    },
+    {
       "slug": "government-the-school",
       "title": "Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever",
       "date": "2026-12-11",
@@ -1258,6 +1401,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "government-the-school",
         "the-venn-of-a-follow-up",
         "official-publication-portugal-and-uk"
@@ -1505,6 +1649,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "government-the-school",
         "where-are-the-gen-zx-journalists"
       ],
@@ -2027,7 +2172,9 @@
         "the-conductors-are-conducting",
         "the-cell-borrows-its-experts"
       ],
-      "links_in": [],
+      "links_in": [
+        "hire-people-to-lead-the-agents"
+      ],
       "figures": [
         {
           "file": "vp-map.webp",
@@ -2946,6 +3093,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "we-already-live-there",
         "the-crm-we-use-ourselves",
         "patches-in-a-vault"
@@ -5488,6 +5636,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "team-topologies-for-agents",
         "agents-pop-in-and-out",
         "multica-debriefed",
@@ -6187,6 +6336,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "government-the-school",
         "we-already-live-there",
         "the-cell-borrows-its-experts",
@@ -14196,6 +14346,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "five-questions-the-evening-before",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
@@ -19262,6 +19413,7 @@
         "simple-on-top-of-years"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "the-way-in",
         "transcription-for-a-sector",
         "the-launch-plan-in-eleven-turns",
@@ -22086,6 +22238,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "compaction-we-control",
         "deepseek-in-our-workflows",
         "one-night-on-mistral",
@@ -22232,6 +22385,7 @@
         "from-a-feed-to-meaning"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "markdown-is-compression-you-control",
         "memory-that-knows-what-changed",
         "gaining-speed",
@@ -29513,6 +29667,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "government-the-school",
         "the-technical-engine",
         "the-cell-borrows-its-experts",
@@ -31324,6 +31479,7 @@
         "ci-behaviour-policies"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "our-work-and-ycs-requests",
         "the-primitives-of-trust",
         "the-sgit-server-factory",
@@ -36775,6 +36931,7 @@
         "coding-standards-are-behaviour-policies"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "always-on-agents-at-team-scale",
         "every-hour-is-twenty-years",
         "know-the-reach"
@@ -56983,6 +57140,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "where-are-the-gen-zx-journalists",
         "more-roles-not-fewer",
         "where-journalists-start"
@@ -82862,6 +83020,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "hire-people-to-lead-the-agents",
         "investor-sgit-ai",
         "the-exit-is-when-you-sell-control",
         "a-small-slice-sets-the-price",
