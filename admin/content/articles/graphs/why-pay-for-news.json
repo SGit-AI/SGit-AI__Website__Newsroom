@@ -12,7 +12,15 @@
   {"id": "first-record", "label": "The first record is proprietary", "kind": "claim", "summary": "Checkable, scarce and owned by whoever made it."},
   {"id": "claim", "label": "Value moves to the scarce input", "kind": "claim", "summary": "Aggregation is commodity; local capture and expert analysis are custom."},
   {"id": "against", "label": "Local news is still closing", "kind": "concept", "summary": "213 US news desert counties; 45 in Portugal (Medill, LabCom)."},
-  {"id": "bottom-up", "label": "Capture from the bottom up", "kind": "claim", "summary": "Journalists, creators and experts on the record, rewarded for it."}
+  {"id": "bottom-up", "label": "Capture from the bottom up", "kind": "claim", "summary": "Journalists, creators and experts on the record, rewarded for it."},
+  {"id": "provenance", "label": "Pay for provenance", "kind": "claim", "summary": "Validating news and vouching for it: who saw it, who wrote it, who checked it, signed."},
+  {"id": "determinism", "label": "Pay for determinism", "kind": "concept", "summary": "Read the record again and get the same thing, with a hash to show it has not changed."},
+  {"id": "experts", "label": "Subject-matter experts", "kind": "concept", "summary": "The people who actually know a subject, not only the local, who have trust and gain it."},
+  {"id": "trust-currency", "label": "A trust currency", "kind": "claim", "summary": "Trust builds with time, is put at stake when vouching, and is visible because it is signed."},
+  {"id": "eyeballs", "label": "The eyeballs model", "kind": "concept", "summary": "Business models that chase attention instead of paying for content and journalism."},
+  {"id": "time", "label": "Personalisation saves time", "kind": "claim", "summary": "Personalisation and customisation ultimately save time, which is what people pay for."},
+  {"id": "awareness", "label": "Time, decisions and situational awareness", "kind": "claim", "summary": "You do not pay for news; you pay for time, decision making and situational awareness."},
+  {"id": "bridges", "label": "The Lusoponte bridges, read hourly", "kind": "example", "summary": "The Storm Charles transport desk read operators hourly from their own sites."}
  ],
  "edges": [
   {"from": "local", "to": "question", "rel": "answers"},
@@ -22,10 +30,20 @@
   {"from": "ai-layer", "to": "claim", "rel": "leads-to"},
   {"from": "brands", "to": "first-record", "rel": "compared-with"},
   {"from": "against", "to": "local", "rel": "contrasts"},
-  {"from": "bottom-up", "to": "first-record", "rel": "produces"}
+  {"from": "bottom-up", "to": "first-record", "rel": "produces"},
+  {"from": "provenance", "to": "question", "rel": "answers"},
+  {"from": "determinism", "to": "provenance", "rel": "extends"},
+  {"from": "experts", "to": "local", "rel": "extends"},
+  {"from": "trust-currency", "to": "experts", "rel": "depends-on"},
+  {"from": "trust-currency", "to": "provenance", "rel": "depends-on"},
+  {"from": "eyeballs", "to": "trust-currency", "rel": "contrasts"},
+  {"from": "time", "to": "question", "rel": "answers"},
+  {"from": "bridges", "to": "time", "rel": "example-of"},
+  {"from": "awareness", "to": "time", "rel": "extends"},
+  {"from": "time", "to": "awareness", "rel": "leads-to"}
  ],
  "links": {
-  "articles": ["promptugal-strategy", "predictions-2027-mapped", "local-trust-certified-upwards", "pennies-against-dollars", "journalism-becomes-intelligence", "newsroom-for-decisions"],
+  "articles": ["promptugal-strategy", "predictions-2027-mapped", "local-trust-certified-upwards", "pennies-against-dollars", "journalism-becomes-intelligence", "newsroom-for-decisions", "who-steered-this", "signed-by-the-source", "on-the-record", "paid-by-the-read", "storm-charles-a-newsroom-built-in-a-night", "after-the-storm", "a-newsroom-for-one"],
   "pages": [],
   "sites": ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary", "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/", "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/", "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/"]
  },
