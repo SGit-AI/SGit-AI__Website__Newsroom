@@ -274,7 +274,13 @@
       ],
       "links_out": [
         "why-pay-for-news",
+        "decide-then-buy",
+        "liability-or-asset-on-the-map",
         "hire-people-to-lead-the-agents",
+        "application-behaviour-policies",
+        "what-can-your-agent-reach",
+        "pki-everywhere",
+        "how-a-vault-works",
         "who-owns-the-stop-button",
         "a-talk-made-overnight",
         "jobs-that-never-scaled",
@@ -298,6 +304,24 @@
           "file": "corp-map.webp",
           "url": "https://newsroom.sgit.ai/articles/images/corp-map.webp",
           "caption": "Newsroom roles, and the roles they become inside a company.",
+          "kind": "concept"
+        },
+        {
+          "file": "corp-ooda.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-ooda.webp",
+          "caption": "The decision loop: reporters observe, the record orients, the decision owner decides, teams act.",
+          "kind": "process"
+        },
+        {
+          "file": "corp-wardley.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-wardley.webp",
+          "caption": "Wardley-style map, editorial view: extraction, record and translation stay custom; summarising and storage, commodity.",
+          "kind": "chart"
+        },
+        {
+          "file": "corp-access.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-access.webp",
+          "caption": "Not one agent with every key: a reporter and a key per team, briefings filtered by what each reader may open.",
           "kind": "concept"
         },
         {
@@ -394,6 +418,9 @@
           "articles": [
             "why-pay-for-news",
             "the-intersection",
+            "pki-everywhere",
+            "how-a-vault-works",
+            "what-can-your-agent-reach",
             "promptugal-strategy",
             "journalism-becomes-intelligence",
             "a-newsroom-for-one",
@@ -401,12 +428,18 @@
             "php-october-at-8pm",
             "storm-charles-a-newsroom-built-in-a-night",
             "jobs-that-never-scaled",
-            "portugal-2024-genai-in-portuguese"
+            "portugal-2024-genai-in-portuguese",
+            "decide-then-buy",
+            "liability-or-asset-on-the-map",
+            "application-behaviour-policies"
           ],
           "pages": [],
           "sites": [
             "https://sre.google/sre-book/managing-incidents/",
-            "https://en.wikipedia.org/wiki/Situation_awareness"
+            "https://en.wikipedia.org/wiki/Situation_awareness",
+            "https://blog.gardeviance.org/2015/02/an-introduction-to-wardley-value-chain.html",
+            "https://learnwardleymapping.com/introduction/",
+            "https://en.wikipedia.org/wiki/OODA_loop"
           ]
         },
         "quotes": [
@@ -15821,6 +15854,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "the-part-we-use",
         "the-debt-has-come-due",
         "data-centres-are-the-wrong-conversation",
@@ -36755,6 +36789,7 @@
         "when-the-customer-becomes-the-commodity"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "reading-your-way-into-an-agentic-team",
         "starting-agenticcells",
         "an-agentic-console",
@@ -42361,6 +42396,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "predictions-2027-mapped",
         "inside-the-predictions-2027-vault",
         "the-crm-we-use-ourselves",
@@ -63778,6 +63814,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
         "the-first-licences-to-operate",
         "policies-in-practice",
@@ -70978,6 +71015,7 @@
         "the-editors-channel"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
         "our-work-and-ycs-requests",
         "a-web-of-trust-for-careers",
@@ -80421,6 +80459,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "gpt-6-3-astra",
         "skills-with-teams",
         "see-the-storm-coming",

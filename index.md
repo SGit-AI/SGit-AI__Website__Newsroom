@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.308 · 629 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 629 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -23,7 +23,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ### Saturday 12 December 2026 (6 articles)
 
 - The future of news: [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 9 min.
-- Startups & strategy: [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 10 min.
+- Startups & strategy: [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 14 min.
 - Working with agents: [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), 8 min.
 - Startups & strategy: [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](articles/skills-with-teams.md), 6 min.
 - Working with agents: [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), 19 min.

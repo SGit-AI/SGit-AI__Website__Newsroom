@@ -6,7 +6,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 
 ## December 2026
 
-- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](../../articles/newsroom-for-decisions.md), 2026-12-12, 10 min.
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](../../articles/newsroom-for-decisions.md), 2026-12-12, 14 min.
 - [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](../../articles/skills-with-teams.md), 2026-12-12, 6 min.
 - [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](../../articles/how-i-work-as-an-expert.md), 2026-12-11, 9 min.
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](../../articles/natal-de-elvas-the-music-video.md), 2026-12-11, 6 min.

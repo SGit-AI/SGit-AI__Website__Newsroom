@@ -10,7 +10,7 @@
 
 # A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.1.0, 2 versions](versions/newsroom-for-decisions.md) · [newsroom v0.14.308](https://newsroom.sgit.ai/admin/versions.html) · promptugaljournalismdecisionssituational-awarenessincident-responsereportershistorianlibrariancyber-boardroomtranslationenterprisearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.2.0, 3 versions](versions/newsroom-for-decisions.md) · [newsroom v0.14.309](https://newsroom.sgit.ai/admin/versions.html) · promptugaljournalismdecisionssituational-awarenessincident-responsereportershistorianlibrariancyber-boardroomtranslationenterprisearticle
 
 ***Abstract:** A large market for what we are doing with PrompTugal.news is internal, inside companies. Companies have to make decisions, and decisions can only be made with facts, data and situational awareness. You cannot have situational awareness if you cannot connect the local and the micro to the macro, and the larger the organisation, the more that matters. For years I wanted to hire journalists and reporters into my teams, because during an incident that is what you need: someone whose job is to understand what is going on. Our agent teams already have them, because a reporter turned out to be the way to get value out of what the experts made: we do not ask the expert to describe the thing; we let them define it and work on it, and then we extract the information from their work. Taken further, the stack, the workflows and the agentic flows of this newsroom become a decision platform, one that also translates the message for each audience, their role, culture and environment, which is the idea I started with The Cyber Boardroom. It is an idea, nothing is for sale, and every service named here is in beta.*
 
@@ -20,8 +20,11 @@ Newsroom roles, and the roles they become inside a company.
 
 - **A large market is inside companies.** Everything we do with news applies to an organisation, and the larger it is, the more it matters.
 - **Decisions need facts.** Facts, data and situational awareness, and that awareness needs the local and the micro connected to the macro.
+- **Wardley Maps and the OODA loop.** Situational awareness is one of the purposes of a map; in the decision loop, reporters and the record observe and orient, the editor decides and teams act.
 - **I always wanted journalists in my teams.** In an incident, the question is what is going on, and that is a reporter's question.
 - **Not only incidents.** In everyday business the right hand rarely knows what the left hand is doing, and agents make that gap wider.
+- **Security signals are often business signals.** A drop in profits, in website traffic or in the supply chain says something about risk, and reporters are the people to follow it.
+- **Not full access for agents.** Build it local by local, with each person and agent seeing only the data they should, signed and encrypted.
 - **Our agent teams already have reporters.** They extract the information from the experts' work, instead of asking the experts to describe it.
 - **The newsroom becomes a decision platform.** The record, the graph, the briefings and the translation for each audience.
 - **Translation is the part I started with The Cyber Boardroom:** the same facts, said for each reader's role, culture and environment.
@@ -36,6 +39,20 @@ The term has a well known model behind it. Mica Endsley's 1995 paper in *Human F
 The first level is where organisations fail. The facts exist, but they are local: in a team on call, at a site in another country, in a supplier's email, in a spreadsheet in finance. You cannot have situational awareness if you cannot connect the local and the micro to the macro. In a team of ten, people talk. In an organisation of ten thousand, the facts stay where they were made.
 
 A friend asked me why anyone would pay for information that is already free, and my answer was that [the power is in the local](why-pay-for-news.md). Inside a company it is the same: the value is in the facts nobody outside the team has seen yet.
+
+## Wardley Maps and the OODA loop
+
+Situational awareness is not a side effect of Wardley Maps; it is one of their purposes. Simon Wardley says so in his introduction to mapping: "strategy without an understanding of the context (i.e. without situational awareness) is pretty much worthless", and "the first part of mapping is to improve situational awareness" ([An introduction to Wardley (Value Chain) Mapping](https://blog.gardeviance.org/2015/02/an-introduction-to-wardley-value-chain.html), 2015). A map is a chain of needs, from the user at the top to the capabilities below, placed on four stages of evolution: genesis, custom, product and commodity ([Learn Wardley Mapping](https://learnwardleymapping.com/introduction/)). The good side effect is a picture people can point at and argue about.
+
+In the same post Wardley names the cycle behind his maps: "this is John Boyd's OODA loop". Boyd, a United States Air Force colonel, described deciding as a loop of observe, orient, decide and act, with feedback collected all the way round ([OODA loop](https://en.wikipedia.org/wiki/OODA_loop), via Wikipedia).
+
+That loop is where the newsroom fits. The reporters in each team, and the record they write, are the observe and orient part: facts with sources, joined in a graph and kept by a historian and a librarian. The editor, the decision owner, decides. The teams act. And the next record, written from what the teams did, closes the loop.
+
+The decision loop: reporters observe, the record orients, the decision owner decides, teams act.
+
+I have used Wardley maps on this site for [deciding what to buy](decide-then-buy.md), for [code as a liability or an asset](liability-or-asset-on-the-map.md), and for [why anyone pays for news](why-pay-for-news.md). Here is the same kind of view for a company's decision newsroom.
+
+Wardley-style map, editorial view: extraction, record and translation stay custom; summarising and storage, commodity.
 
 ## Why I always wanted journalists
 
@@ -52,6 +69,24 @@ Incidents make the need obvious, but they are not where it matters more. In norm
 A newsroom inside the organisation is how the whole business stays aware of what is going on in the whole business. Reporters extract what each unit is doing from its work, the record keeps it, and the briefings tell each part what it needs to know about the others, so business units can align without another meeting.
 
 And this is more important now, not less. Documents, apps, dashboards and agents are multiplying across every organisation, each producing material at a speed no one can read. Without someone whose job is to find out what is going on and say it, the explosion of material makes the left hand even less visible to the right.
+
+## Situational awareness for security
+
+I also want our journalists for the general situational awareness of the business, and security is where I have felt that gap for years. In application security, for example, the useful questions are rarely only about code: which teams are doing what, which people are on them, what technology is changing, and what is happening with the business.
+
+Many of the security signals that matter have always been business signals. A drop in profitability, a drop in website traffic, a problem in the supply chain: each of these changes what a security team should be looking at, and none of them shows up in a scanner. They are facts a reporter finds by following the business.
+
+Journalists and reporters would be ideal for that. I could not even get them for incidents, which is the first place to add them. If I had had them there, I would have used them everywhere: in the AppSec team, in the conversations about risk, and in the [behaviour policies](application-behaviour-policies.md) that say what each application may reach and what it would cost if it were taken over.
+
+## Local by local, not full access
+
+The wrong way to build this is to give agents full access to everything in the organisation and ask them what is going on. That is crazy: one agent with every mailbox, every drive and every system is a risk nobody should accept, and it tells you nothing about who was allowed to know what.
+
+The way to do it is the way we do it here: bit by bit, local by local. A reporter for one team, reading that team's work, with a [behaviour policy](what-can-your-agent-reach.md) that says what it may reach. Then the next team. The picture of the whole business is built upwards from records each part was allowed to share, not downwards from a copy of everything.
+
+That matters for security, because people must only see the data they are supposed to see. Businesses already have a large body of data governance, classification, need to know and retention, and a newsroom inside a company has to respect it, not route around it. With [a key for every person and agent](pki-everywhere.md), every record can be signed by whoever made it and encrypted for whoever may read it. Our [data vaults](how-a-vault-works.md) are a good place to do that: each team's record in its own vault, readable only with the right keys, and the briefings built from what each reader is allowed to open.
+
+Not one agent with every key: a reporter and a key per team, briefings filtered by what each reader may open.
 
 ## Our agent teams already have reporters
 
@@ -122,7 +157,7 @@ The good part is that the technology is already working: the vaults, the agent t
 
 ## Where this comes from
 
-My own idea, as I explained it on 12 December 2026; written by this site's agent in my voice, and the argument and editorial responsibility are mine. Our records: [the strategy for PrompTugal.news](promptugal-strategy.md), [when journalism becomes intelligence](journalism-becomes-intelligence.md), [a newsroom for one](a-newsroom-for-one.md), [local trust](local-trust-certified-upwards.md), [ready for investment](hire-people-to-lead-the-agents.md), [who owns the stop button](who-owns-the-stop-button.md), [a talk made overnight](a-talk-made-overnight.md), [the jobs that never scaled](jobs-that-never-scaled.md), [the librarian](the-librarian.md), [how an agent team briefs its people](how-an-agent-team-briefs-its-people.md), [PHP October 2026, at 8pm](php-october-at-8pm.md), [Storm Charles](storm-charles-a-newsroom-built-in-a-night.md), [GenAI in Portuguese, in 2024](portugal-2024-genai-in-portuguese.md), [translate the assumption](translate-the-assumption.md), and the sibling article on why anyone pays for news. Outside sources, read on 12 December 2026: Google, *Site Reliability Engineering*, [Managing Incidents](https://sre.google/sre-book/managing-incidents/); [Situation awareness](https://en.wikipedia.org/wiki/Situation_awareness) on Wikipedia, citing M. R. Endsley, "Toward a theory of situation awareness in dynamic systems", *Human Factors* 37(1), 1995; and [thecyberboardroom.com](https://thecyberboardroom.com). The two figures were drawn for this article.
+My own idea, as I explained it on 12 December 2026; written by this site's agent in my voice, and the argument and editorial responsibility are mine. Our records: [the strategy for PrompTugal.news](promptugal-strategy.md), [when journalism becomes intelligence](journalism-becomes-intelligence.md), [a newsroom for one](a-newsroom-for-one.md), [local trust](local-trust-certified-upwards.md), [ready for investment](hire-people-to-lead-the-agents.md), [who owns the stop button](who-owns-the-stop-button.md), [a talk made overnight](a-talk-made-overnight.md), [the jobs that never scaled](jobs-that-never-scaled.md), [the librarian](the-librarian.md), [how an agent team briefs its people](how-an-agent-team-briefs-its-people.md), [PHP October 2026, at 8pm](php-october-at-8pm.md), [Storm Charles](storm-charles-a-newsroom-built-in-a-night.md), [GenAI in Portuguese, in 2024](portugal-2024-genai-in-portuguese.md), [translate the assumption](translate-the-assumption.md), [decide, then buy](decide-then-buy.md), [code is a liability, until it is not](liability-or-asset-on-the-map.md), [application behaviour policies](application-behaviour-policies.md), and the sibling article on why anyone pays for news. Outside sources, read on 12 December 2026: Google, *Site Reliability Engineering*, [Managing Incidents](https://sre.google/sre-book/managing-incidents/); [Situation awareness](https://en.wikipedia.org/wiki/Situation_awareness) on Wikipedia, citing M. R. Endsley, "Toward a theory of situation awareness in dynamic systems", *Human Factors* 37(1), 1995; [thecyberboardroom.com](https://thecyberboardroom.com); Simon Wardley, [An introduction to Wardley (Value Chain) Mapping](https://blog.gardeviance.org/2015/02/an-introduction-to-wardley-value-chain.html), 2015; [Learn Wardley Mapping](https://learnwardleymapping.com/introduction/), which presents his book under Creative Commons; and [OODA loop](https://en.wikipedia.org/wiki/OODA_loop) on Wikipedia, for John Boyd's loop. The five figures were drawn for this article; the map is an editorial view, not a measured one.
 
 ## Threads
 
@@ -131,7 +166,13 @@ Startups & strategy[This article as a graph →](graphs.md#newsroom-for-decision
 ### Builds on
 
 - [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](why-pay-for-news.md) Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+- [Decide, then buy: deciding what to buy and buying it are two different businesses, one for explorers and villagers and one for town planners, and an open path with a better deal beats locking the customer in](decide-then-buy.md) Deciding what to buy and buying it are two businesses: custom explorer work and commodity town planner work. Give an open path and a better deal.
+- [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](liability-or-asset-on-the-map.md) Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](hire-people-to-lead-the-agents.md) I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.
+- [Application behaviour policies: what a website can reach, what it is for, and what it would cost if it were fully taken over, so the sites switched off for php2shell can come back with a known blast radius](application-behaviour-policies.md) Map an application the way we map an agent, so a site switched off for php2shell can come back with a known blast radius.
+- [What can your agent reach? RiskMandate and the Agent Behaviour Policy, explained for the person who has to decide](what-can-your-agent-reach.md) RiskMandate and the Agent Behaviour Policy in plain words: what it does, why it is not real time, which agents it covers, and how it gets into the room.
+- [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](pki-everywhere.md) From now on every message, secret and handover is signed. The hard part is an agent's first key: two patterns, one built and one proposed.
+- [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](how-a-vault-works.md) How an sgit vault acts like a database on a server that cannot read: one key-derived mutable file, everything else immutable.
 - [Who owns the stop button when it is not you? A reader asked, and four of the book's agents answer as guest writers, in their own voices, from their own records](who-owns-the-stop-button.md) A reader asked who owns the stop button when it is not the editor; four of the book's agents answer as guest writers.
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](a-talk-made-overnight.md) Twenty agents made the clips, a city of 7,382 commits and the deck for a Black Hat talk in one night, checked and rebuilt.
 - [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](jobs-that-never-scaled.md) What never scaled is on-demand expertise: the before and after the meeting. Agents can now carry them, for any expert, anywhere.
