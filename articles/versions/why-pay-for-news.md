@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-12 | published | 2,106 | first published | this release | [current](../why-pay-for-news.md) |
+| **v1.0.0** | 2026-12-12 | published | 2,106 | first published | [`69ae15e6b`](https://github.com/SGit-AI/SGit-AI__Website/commit/69ae15e6bfb4a616a1cb6014ea2757f593b3bc49) | [current](../why-pay-for-news.md) |
 
 [← Back to the article](../why-pay-for-news.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-12 | published | 1,773 | first published | this release | [current](../gpt-6-3-astra.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,773 | first published | [`69ae15e6b`](https://github.com/SGit-AI/SGit-AI__Website/commit/69ae15e6bfb4a616a1cb6014ea2757f593b3bc49) | [current](../gpt-6-3-astra.md) |
 
 [← Back to the article](../gpt-6-3-astra.md) · [All articles](../index.md)
 

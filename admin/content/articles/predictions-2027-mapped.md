@@ -128,6 +128,12 @@ Everything is in a public [sgit vault](https://sgit.ai), encrypted, versioned, a
 
 Open it in the [vault browser (beta)](https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y), or clone it with `pip install sgit-ai` and `sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027`. The key is a read key: it cannot change the vault. The figures here were rechecked against the vault at commit `e3a827045fed`, its head on 12 December, after the review fixes; a signed list of every file's hash is in the cell's repository. [Inside the vault](/articles/inside-the-predictions-2027-vault.html) walks through it.
 
+## How the pages were read, and where they went next {#reading}
+
+We learned more about this after publishing, because PrompTugal.news's rights agent asked the right question before republishing: how were Nieman Lab's pages read? The cell's logs answer it. Seven agents fetched the pages with Claude Code's web fetch tool, 107 requests on 11 December, with no errors and no refusal, block or challenge from the site. What came back were model-written extracts of each page, and no full copy of any page was kept. What we cannot say is which user agent the tool sent, or whether it checked the site's robots.txt; the logs do not record either.
+
+The editor cleared it on that answer, and the predictions went live on PrompTugal.news on 12 December, as text, free and in beta ([stories 39 to 49](https://promptugal.news/stories/s39/)). Each record keeps its one short quote, attributed to its author and linked to the page: a quote that says it is a quote, with its source, is how a newsroom should use other people's words.
+
 ## What this does not claim {#limits}
 
 - **The summaries are ours, not Nieman Lab's.** They were paraphrased by agents from extracts of each page and checked against those extracts, not yet against every page. The cell's own fact-checker, an agent checking each record against its extract, rated nothing high severity; that is the cell assessing its own work, not an independent review. Quotes are as extracted.

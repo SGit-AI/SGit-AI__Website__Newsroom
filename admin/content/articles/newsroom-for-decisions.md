@@ -4,7 +4,7 @@ date: 2026-12-12
 author: Dinis Cruz
 author_url: about/index.html
 summary: A large market for what we are doing with PrompTugal.news is internal, inside companies. Companies have to make decisions, and decisions can only be made with facts, data and situational awareness. You cannot have situational awareness if you cannot connect the local and the micro to the macro, and the larger the organisation, the more that matters. For years I wanted to hire journalists and reporters into my teams, because during an incident that is what you need: someone whose job is to understand what is going on. Our agent teams already have them, because a reporter turned out to be the way to get value out of what the experts made: we do not ask the expert to describe the thing; we let them define it and work on it, and then we extract the information from their work. Taken further, the stack, the workflows and the agentic flows of this newsroom become a decision platform, one that also translates the message for each audience, their role, culture and environment, which is the idea I started with The Cyber Boardroom. It is an idea, nothing is for sale, and every service named here is in beta.
-version: v0.14.307
+version: v0.14.308
 license: https://creativecommons.org/licenses/by/4.0/
 tags: promptugal, journalism, decisions, situational-awareness, incident-response, reporters, historian, librarian, cyber-boardroom, translation, enterprise, article
 status: published
@@ -17,10 +17,11 @@ status: published
 - **A large market is inside companies.** Everything we do with news applies to an organisation, and the larger it is, the more it matters.
 - **Decisions need facts.** Facts, data and situational awareness, and that awareness needs the local and the micro connected to the macro.
 - **I always wanted journalists in my teams.** In an incident, the question is what is going on, and that is a reporter's question.
+- **Not only incidents.** In everyday business the right hand rarely knows what the left hand is doing, and agents make that gap wider.
 - **Our agent teams already have reporters.** They extract the information from the experts' work, instead of asking the experts to describe it.
 - **The newsroom becomes a decision platform.** The record, the graph, the briefings and the translation for each audience.
 - **Translation is the part I started with The Cyber Boardroom:** the same facts, said for each reader's role, culture and environment.
-- **It is an idea.** Nothing is sold, and every service named here is in beta.
+- **We sell this.** I will build one of these newsrooms for a company, at the £20,000 step of our ladder; the technology already works, only the data changes.
 
 ## Decisions need situational awareness {#awareness}
 
@@ -39,6 +40,14 @@ One of the roles I always wanted to hire for my teams was journalists and report
 During an incident, the hard question is not technical. It is: what is going on? Who knows what, what has been tried, what has changed in the last hour, and what do we tell the board, the engineers and the regulator? The people fixing the problem should not be the ones answering that, because every minute they spend writing updates is a minute away from the fix.
 
 Good incident practice already separates this. Google's SRE book describes a communication role in incident management as "the public face of the incident response task force", whose duties include "issuing periodic updates to the incident response team and stakeholders", while the operations team "should be the only group modifying the system" ([Managing Incidents](https://sre.google/sre-book/managing-incidents/)). That role is a reporter's job. I wanted it in every team, every day, not only when something breaks. When I said I was [ready for investment](/articles/hire-people-to-lead-the-agents.html), journalists and reporters were first on the list of people I want to hire.
+
+## Not only incidents: the right hand and the left hand {#business}
+
+Incidents make the need obvious, but they are not where it matters more. In normal business activity, in companies and in governments, the challenge I keep meeting is the same: the right hand does not know what the left hand is doing. One business unit is solving a problem another solved last quarter; a team changes a process that three others depend on; a decision is made with half of the facts sitting one floor away.
+
+A newsroom inside the organisation is how the whole business stays aware of what is going on in the whole business. Reporters extract what each unit is doing from its work, the record keeps it, and the briefings tell each part what it needs to know about the others, so business units can align without another meeting.
+
+And this is more important now, not less. Documents, apps, dashboards and agents are multiplying across every organisation, each producing material at a speed no one can read. Without someone whose job is to find out what is going on and say it, the explosion of material makes the left hand even less visible to the right.
 
 ## Our agent teams already have reporters {#reporters}
 
@@ -94,10 +103,15 @@ Put it together and the stack, the workflows and the agentic flows of this newsr
 
 Collecting and summarising text is becoming a commodity. What stays close to each company, and has to be built for it, is the extraction, the record and the translation.
 
+## We sell this {#sell}
+
+This is not only an idea. I will build one of these newsrooms for a company that wants one, as a consulting project at the £20,000 step of the ladder our companies share ([the intersection](/articles/the-intersection.html)), alongside the Agent Behaviour Policies and [RiskMandate](https://riskmandate.ai/) work it sits next to. It is the natural next step from the customisation and workflows we already do.
+
+The good part is that the technology is already working: the vaults, the agent teams, the reporters, the record, the graphs and the briefings run every day in this newsroom and on PrompTugal.news. For a company it is the same stack with different data sets: its incidents, its teams, its sites and its audiences, and the behaviour policies that say what each agent may reach.
+
 ## What this does not claim {#limits}
 
-- **It is an idea.** Nothing here is a product, and nothing is for sale.
-- **We do not run this inside any company today.** The examples are our own teams and our public newsroom.
+- **We do not run this inside any company today.** The examples are our own teams and our public newsroom; a company's newsroom would be built on its own data.
 - **Every service named is in beta,** PrompTugal.news, the PHP and Storm Charles sites, the library and The Cyber Boardroom included.
 - **Agents do not replace people.** I want journalists and reporters to lead these teams.
 - **The Cyber Boardroom is described only from our own articles,** and its public page.
