@@ -4,32 +4,35 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.303 · 624 articles since 2026-08-17; the newest is 2026-12-11. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 624 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](articles/promptugal-strategy.md), 2026-12-11, 18 min. PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
+- [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 2026-12-12, 13 min. Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.
 
 ## Five more
 
+- [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](articles/predictions-2027-mapped.md), The future of news, 2026-12-11, 12 min.
 - [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), Graphs & knowledge, 2026-12-11, 7 min.
 - [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), Startups & strategy, 2026-12-11, 9 min.
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), Startups & strategy, 2026-12-11, 6 min.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), Startups & strategy, 2026-12-11, 9 min.
-- [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](articles/government-the-school.md), Startups & strategy, 2026-12-11, 7 min.
 
 ## The last five days
 
-### Friday 11 December 2026 (8 articles)
+### Saturday 12 December 2026 (1 article)
+
+- Working with agents: [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 13 min.
+
+### Friday 11 December 2026 (7 articles)
 
 - The future of news: [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](articles/promptugal-strategy.md), 18 min.
-- The future of news: [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](articles/predictions-2027-mapped.md), 11 min.
+- The future of news: [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](articles/predictions-2027-mapped.md), 12 min.
 - Graphs & knowledge: [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), 7 min.
 - Startups & strategy: [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), 9 min.
 - Startups & strategy: [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), 6 min.
 - Startups & strategy: [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), 9 min.
 - Startups & strategy: [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](articles/government-the-school.md), 7 min.
-- Working with agents: [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 13 min.
 
 ### Thursday 10 December 2026 (16 articles)
 
@@ -64,12 +67,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 7 min.
 - Startups & strategy: [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](articles/the-licence-agent.md), 9 min.
 
-### Monday 7 December 2026 (3 articles)
-
-- Startups & strategy: [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](articles/five-questions-the-evening-before.md), 14 min.
-- Startups & strategy: [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](articles/a-talk-made-overnight.md), 10 min.
-- Startups & strategy: [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](articles/the-first-licences-to-operate.md), 8 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -84,7 +81,7 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 
 ### [Working with agents](sections/agents/index.md) (76)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
-- [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 2026-12-11.
+- [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 2026-12-12.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), 2026-12-01.
 - [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 2026-12-01.
 - [Open Ontologies, reviewed: a Terraform for knowledge graphs with a proof you can check without trusting it, where it meets our ideas, how to integrate, and what to learn](articles/open-ontologies-reviewed.md), 2026-11-29.

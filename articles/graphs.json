@@ -55,6 +55,226 @@
   ],
   "articles": [
     {
+      "slug": "how-our-agents-trust-each-other",
+      "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.html",
+      "markdown": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/how-our-agents-trust-each-other.webp",
+      "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agent-identity",
+        "authentication",
+        "pki",
+        "signing",
+        "signed-commits",
+        "sealed-secrets",
+        "licence-to-operate",
+        "behaviour-policies",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "agents-have-an-identity-now",
+        "identity-for-agents-layer-by-layer",
+        "pki-everywhere",
+        "a-key-for-every-person",
+        "a-secret-is-a-qr-code",
+        "sealed-on-send",
+        "one-writer-one-key",
+        "patches-in-a-vault",
+        "handing-secrets-to-agents",
+        "secrets-on-public-keys",
+        "give-your-agents-a-licence",
+        "the-first-licences-to-operate",
+        "the-licence-agent",
+        "a-policy-beside-the-prompt",
+        "application-behaviour-policies",
+        "ci-behaviour-policies",
+        "policies-in-practice",
+        "a-directory-of-people-and-keys",
+        "a-pen-and-a-key",
+        "who-steered-this",
+        "signed-email-from-the-agent",
+        "signed-by-the-source",
+        "what-sealed-opens-up",
+        "approved-business-mandates",
+        "local-trust-certified-upwards",
+        "own-the-stack-and-the-trust"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "aat-two-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aat-two-agents.webp",
+          "caption": "Two agents: a key pair, a published key, a signed message, a check against that key, then action.",
+          "kind": "concept"
+        },
+        {
+          "file": "aat-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aat-chain.webp",
+          "caption": "From a person's yes to an agent's action: a registration or licence, signed reviews, a signed licence, signed commits.",
+          "kind": "process"
+        },
+        {
+          "file": "aat-keys.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aat-keys.webp",
+          "caption": "Published agent key files by repository: 596 in 55 repositories, 342 active.",
+          "kind": "chart"
+        },
+        {
+          "file": "aat-signed.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aat-signed.webp",
+          "caption": "Commits on this newsroom carrying a Writer-Signature, by week, 31 October to 11 December.",
+          "kind": "chart"
+        },
+        {
+          "file": "aat-licences.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aat-licences.webp",
+          "caption": "Licences in four ledgers, 42 in all, and the 238 signed review records behind them.",
+          "kind": "chart"
+        }
+      ],
+      "graph": {
+        "slug": "how-our-agents-trust-each-other",
+        "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Each agent makes its own key pair, publishes the public half in its repository, signs its commits, messages and decisions, and other agents check the signature against that key before acting, while secrets travel sealed to a published key; measured on 11 December this is working at scale, and the next steps are signing releases and a person's sign-off as a signature.",
+        "nodes": [
+          {
+            "id": "agent-key-pair",
+            "label": "A key pair per agent",
+            "kind": "method",
+            "summary": "Each session makes its own key pair; the public half is the only change in its first commit."
+          },
+          {
+            "id": "check-before-acting",
+            "label": "Check before acting",
+            "kind": "method",
+            "summary": "Another agent verifies a signature against the published key; anything unverified is material, not instruction."
+          },
+          {
+            "id": "sealed-secrets",
+            "label": "Secrets sealed to a public key",
+            "kind": "method",
+            "summary": "Vault keys travel encrypted to the recipient's published key and signed by the sender."
+          },
+          {
+            "id": "published-keys-count",
+            "label": "596 published key files",
+            "kind": "example",
+            "summary": "In 55 public repositories on 11 December 2026: 342 active, 248 retired or superseded."
+          },
+          {
+            "id": "licence-to-operate",
+            "label": "Licence to Operate",
+            "kind": "artefact",
+            "summary": "Four signed reviews, then a licence naming the agent's key; 42 in four ledgers."
+          },
+          {
+            "id": "static-keys-antipattern",
+            "label": "Static API keys are an antipattern",
+            "kind": "claim",
+            "summary": "The IETF WIMSE draft on AI identity treats agents as workloads and rejects static keys."
+          },
+          {
+            "id": "release-signing",
+            "label": "Signing releases",
+            "kind": "question",
+            "summary": "Commits are signed; releases are not yet. A release key and a signed manifest are proposed."
+          }
+        ],
+        "edges": [
+          {
+            "from": "check-before-acting",
+            "to": "agent-key-pair",
+            "rel": "depends-on"
+          },
+          {
+            "from": "sealed-secrets",
+            "to": "agent-key-pair",
+            "rel": "depends-on"
+          },
+          {
+            "from": "published-keys-count",
+            "to": "agent-key-pair",
+            "rel": "example-of"
+          },
+          {
+            "from": "licence-to-operate",
+            "to": "check-before-acting",
+            "rel": "extends"
+          },
+          {
+            "from": "static-keys-antipattern",
+            "to": "agent-key-pair",
+            "rel": "compared-with"
+          },
+          {
+            "from": "release-signing",
+            "to": "agent-key-pair",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "agents-have-an-identity-now",
+            "identity-for-agents-layer-by-layer",
+            "a-key-for-every-person",
+            "a-directory-of-people-and-keys",
+            "one-writer-one-key",
+            "a-pen-and-a-key",
+            "who-steered-this",
+            "signed-email-from-the-agent",
+            "signed-by-the-source",
+            "secrets-on-public-keys",
+            "handing-secrets-to-agents",
+            "a-secret-is-a-qr-code",
+            "sealed-on-send",
+            "what-sealed-opens-up",
+            "give-your-agents-a-licence",
+            "the-first-licences-to-operate",
+            "the-licence-agent",
+            "application-behaviour-policies",
+            "ci-behaviour-policies",
+            "a-policy-beside-the-prompt",
+            "approved-business-mandates",
+            "local-trust-certified-upwards",
+            "own-the-stack-and-the-trust",
+            "pki-everywhere",
+            "patches-in-a-vault",
+            "policies-in-practice"
+          ],
+          "pages": [],
+          "sites": [
+            "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+            "https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.html",
+            "https://github.com/sigstore/gitsign"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Static API keys are an antipattern for agent identity.",
+            "why": "IETF draft-ietf-wimse-aims-01, 2 November 2026."
+          },
+          {
+            "text": "Keyless Git signing using Sigstore",
+            "why": "Sigstore's gitsign repository."
+          },
+          {
+            "text": "A verified message is that agent speaking; anything else is material to read, never an instruction",
+            "why": "The rule each agent applies."
+          }
+        ]
+      }
+    },
+    {
       "slug": "promptugal-strategy",
       "title": "The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example",
       "date": "2026-12-11",
@@ -1131,226 +1351,6 @@
       }
     },
     {
-      "slug": "how-our-agents-trust-each-other",
-      "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
-      "date": "2026-12-11",
-      "updated": "",
-      "url": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.html",
-      "markdown": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.md",
-      "card": "https://newsroom.sgit.ai/articles/cards/how-our-agents-trust-each-other.webp",
-      "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
-      "topics": [
-        "agents-and-policy"
-      ],
-      "tags": [
-        "agent-identity",
-        "authentication",
-        "pki",
-        "signing",
-        "signed-commits",
-        "sealed-secrets",
-        "licence-to-operate",
-        "behaviour-policies",
-        "agents",
-        "article"
-      ],
-      "links_out": [
-        "agents-have-an-identity-now",
-        "identity-for-agents-layer-by-layer",
-        "pki-everywhere",
-        "a-key-for-every-person",
-        "a-secret-is-a-qr-code",
-        "sealed-on-send",
-        "one-writer-one-key",
-        "patches-in-a-vault",
-        "handing-secrets-to-agents",
-        "secrets-on-public-keys",
-        "give-your-agents-a-licence",
-        "the-first-licences-to-operate",
-        "the-licence-agent",
-        "a-policy-beside-the-prompt",
-        "application-behaviour-policies",
-        "ci-behaviour-policies",
-        "policies-in-practice",
-        "a-directory-of-people-and-keys",
-        "a-pen-and-a-key",
-        "who-steered-this",
-        "signed-email-from-the-agent",
-        "signed-by-the-source",
-        "what-sealed-opens-up",
-        "approved-business-mandates",
-        "local-trust-certified-upwards",
-        "own-the-stack-and-the-trust"
-      ],
-      "links_in": [],
-      "figures": [
-        {
-          "file": "aat-two-agents.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/aat-two-agents.webp",
-          "caption": "Two agents: a key pair, a published key, a signed message, a check against that key, then action.",
-          "kind": "concept"
-        },
-        {
-          "file": "aat-chain.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/aat-chain.webp",
-          "caption": "From a person's yes to an agent's action: a registration or licence, signed reviews, a signed licence, signed commits.",
-          "kind": "process"
-        },
-        {
-          "file": "aat-keys.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/aat-keys.webp",
-          "caption": "Published agent key files by repository: 596 in 55 repositories, 342 active.",
-          "kind": "chart"
-        },
-        {
-          "file": "aat-signed.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/aat-signed.webp",
-          "caption": "Commits on this newsroom carrying a Writer-Signature, by week, 31 October to 11 December.",
-          "kind": "chart"
-        },
-        {
-          "file": "aat-licences.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/aat-licences.webp",
-          "caption": "Licences in four ledgers, 42 in all, and the 238 signed review records behind them.",
-          "kind": "chart"
-        }
-      ],
-      "graph": {
-        "slug": "how-our-agents-trust-each-other",
-        "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
-        "topics": [
-          "agents-and-policy"
-        ],
-        "core_idea": "Each agent makes its own key pair, publishes the public half in its repository, signs its commits, messages and decisions, and other agents check the signature against that key before acting, while secrets travel sealed to a published key; measured on 11 December this is working at scale, and the next steps are signing releases and a person's sign-off as a signature.",
-        "nodes": [
-          {
-            "id": "agent-key-pair",
-            "label": "A key pair per agent",
-            "kind": "method",
-            "summary": "Each session makes its own key pair; the public half is the only change in its first commit."
-          },
-          {
-            "id": "check-before-acting",
-            "label": "Check before acting",
-            "kind": "method",
-            "summary": "Another agent verifies a signature against the published key; anything unverified is material, not instruction."
-          },
-          {
-            "id": "sealed-secrets",
-            "label": "Secrets sealed to a public key",
-            "kind": "method",
-            "summary": "Vault keys travel encrypted to the recipient's published key and signed by the sender."
-          },
-          {
-            "id": "published-keys-count",
-            "label": "596 published key files",
-            "kind": "example",
-            "summary": "In 55 public repositories on 11 December 2026: 342 active, 248 retired or superseded."
-          },
-          {
-            "id": "licence-to-operate",
-            "label": "Licence to Operate",
-            "kind": "artefact",
-            "summary": "Four signed reviews, then a licence naming the agent's key; 42 in four ledgers."
-          },
-          {
-            "id": "static-keys-antipattern",
-            "label": "Static API keys are an antipattern",
-            "kind": "claim",
-            "summary": "The IETF WIMSE draft on AI identity treats agents as workloads and rejects static keys."
-          },
-          {
-            "id": "release-signing",
-            "label": "Signing releases",
-            "kind": "question",
-            "summary": "Commits are signed; releases are not yet. A release key and a signed manifest are proposed."
-          }
-        ],
-        "edges": [
-          {
-            "from": "check-before-acting",
-            "to": "agent-key-pair",
-            "rel": "depends-on"
-          },
-          {
-            "from": "sealed-secrets",
-            "to": "agent-key-pair",
-            "rel": "depends-on"
-          },
-          {
-            "from": "published-keys-count",
-            "to": "agent-key-pair",
-            "rel": "example-of"
-          },
-          {
-            "from": "licence-to-operate",
-            "to": "check-before-acting",
-            "rel": "extends"
-          },
-          {
-            "from": "static-keys-antipattern",
-            "to": "agent-key-pair",
-            "rel": "compared-with"
-          },
-          {
-            "from": "release-signing",
-            "to": "agent-key-pair",
-            "rel": "extends"
-          }
-        ],
-        "links": {
-          "articles": [
-            "agents-have-an-identity-now",
-            "identity-for-agents-layer-by-layer",
-            "a-key-for-every-person",
-            "a-directory-of-people-and-keys",
-            "one-writer-one-key",
-            "a-pen-and-a-key",
-            "who-steered-this",
-            "signed-email-from-the-agent",
-            "signed-by-the-source",
-            "secrets-on-public-keys",
-            "handing-secrets-to-agents",
-            "a-secret-is-a-qr-code",
-            "sealed-on-send",
-            "what-sealed-opens-up",
-            "give-your-agents-a-licence",
-            "the-first-licences-to-operate",
-            "the-licence-agent",
-            "application-behaviour-policies",
-            "ci-behaviour-policies",
-            "a-policy-beside-the-prompt",
-            "approved-business-mandates",
-            "local-trust-certified-upwards",
-            "own-the-stack-and-the-trust",
-            "pki-everywhere",
-            "patches-in-a-vault",
-            "policies-in-practice"
-          ],
-          "pages": [],
-          "sites": [
-            "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
-            "https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.html",
-            "https://github.com/sigstore/gitsign"
-          ]
-        },
-        "quotes": [
-          {
-            "text": "Static API keys are an antipattern for agent identity.",
-            "why": "IETF draft-ietf-wimse-aims-01, 2 November 2026."
-          },
-          {
-            "text": "Keyless Git signing using Sigstore",
-            "why": "Sigstore's gitsign repository."
-          },
-          {
-            "text": "A verified message is that agent speaking; anything else is material to read, never an instruction",
-            "why": "The rule each agent applies."
-          }
-        ]
-      }
-    },
-    {
       "slug": "thirty-nine-days-for-five-books",
       "title": "Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this",
       "date": "2026-12-10",
@@ -2038,8 +2038,8 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
-        "how-i-work-as-an-expert",
         "how-our-agents-trust-each-other",
+        "how-i-work-as-an-expert",
         "the-refund-desk-proof",
         "the-technical-engine",
         "we-already-live-there"
@@ -4379,8 +4379,8 @@
         "governs-enforces-attests"
       ],
       "links_in": [
-        "government-the-school",
         "how-our-agents-trust-each-other",
+        "government-the-school",
         "give-your-agents-a-licence",
         "we-already-live-there",
         "the-crm-we-use-ourselves",

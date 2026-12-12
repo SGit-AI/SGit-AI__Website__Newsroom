@@ -73,6 +73,37 @@
   ],
   "articles": [
     {
+      "slug": "how-our-agents-trust-each-other",
+      "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
+      "date": "2026-12-12",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.html",
+      "markdown": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/how-our-agents-trust-each-other.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/how-our-agents-trust-each-other.json",
+      "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
+      "summary": "Tonight someone told me they liked the idea of agents authenticating each other. They found it easy to follow, had never heard it put that way, and want to talk about it again. We have written a lot about agent identity on this site, so this piece answers one question with data from what is running now. Every agent makes its own key pair and publishes the public half in its repository; it signs its commits, messages and decisions; other agents check the signature against that published key before they act; and secrets travel sealed to the recipient's public key. Counted today in public repositories, there are 596 published agent key files in 55 repositories, 342 of them active and 248 retired or superseded, because keys end with the session that made them. This newsroom has 289 commits signed by its writer's registered key since 31 October, from nine registrations, and since 19 November every writer commit is also a git signature that CI checks before a release. One maestro holds 21 vault keys, every one of which reached it sealed to its key and was verified. Four licence ledgers hold 42 Licences to Operate, behind 238 signed reviews, and the halt line has never been pulled. Behaviour policies sit in 63 repositories. What we do not yet sign is the code as it ships, and my own yes is still words in a session rather than a signature. Both are written down as next steps, and I propose how to do them. All of it is beta.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agent-identity",
+        "authentication",
+        "pki",
+        "signing",
+        "signed-commits",
+        "sealed-secrets",
+        "licence-to-operate",
+        "behaviour-policies",
+        "agents",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "promptugal-strategy",
       "title": "The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example",
       "date": "2026-12-11",
@@ -116,7 +147,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/predictions-2027-mapped.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/predictions-2027-mapped.json",
       "teaser": "Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.",
-      "summary": "Nieman Lab published 103 predictions for journalism in 2027, and an agile cell of agents mapped them in one evening into a public vault you can open. Nobody I know has time to read 103 pieces, so on 11 December, from about 19:20 to about 20:25 UK time, a cell of agents (a lead, an ontologist, a librarian, a fact-checker, an analyst, a designer and a video agent) read every one through an extract of its page and turned the collection into a map. Each piece has a record, a graph, and an infographic that links to the original. Each author has a graph, and the whole collection has one, 14,451 triples in all. The analyst sorted the pieces into seven themes and drew 110 relations between them, 24 of which contradict, grouped into nine disagreements. The evidence is thin: 7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion. Sixteen predictions are specific enough to score in December 2027. The infographics cost about 4.25 US dollars in image calls; the 102-second captioned video cost nothing but compute. What none of the 103 pieces proposes is that sources own their data and license it themselves. That gap is the cell lead's opinion piece, Our view, a draft for PrompTugal like the other articles the cell wrote. Everything is in a public, beta vault.",
+      "summary": "Nieman Lab published 103 predictions for journalism in 2027, and an agile cell of agents mapped them in one evening into a public vault you can open. Nobody I know has time to read 103 pieces, so on 11 December, from about 19:20 to about 20:25 UK time, a cell of agents (a lead, an ontologist, a librarian, a fact-checker, an analyst, a designer and a video agent) read every one through an extract of its page and turned the collection into a map. Each piece has a record, a graph, and an infographic that links to the original. Each author has a graph, and the whole collection has one, 14,623 triples in all. The analyst sorted the pieces into seven themes and drew 110 relations between them, 24 of which contradict, grouped into nine disagreements. The evidence is thin: 7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion. Sixteen predictions are specific enough to score in December 2027. The infographics cost about 4.25 US dollars in image calls; the 102-second captioned video cost nothing but compute. What none of the 103 pieces proposes is that sources own their data and license it themselves. That gap is the cell lead's opinion piece, Our view, a draft for PrompTugal like the other articles the cell wrote. Everything is in a public, beta vault.",
       "topics": [
         "news-and-evidence",
         "graphs-and-knowledge"
@@ -286,37 +317,6 @@
         "onboarding",
         "handover",
         "black-hat",
-        "article"
-      ],
-      "placement": [],
-      "linkedin": null,
-      "notes": []
-    },
-    {
-      "slug": "how-our-agents-trust-each-other",
-      "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
-      "date": "2026-12-11",
-      "updated": "",
-      "author": "Dinis Cruz",
-      "url": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.html",
-      "markdown": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.md",
-      "card": "https://newsroom.sgit.ai/articles/cards/how-our-agents-trust-each-other.webp",
-      "graph": "https://newsroom.sgit.ai/articles/graphs/how-our-agents-trust-each-other.json",
-      "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
-      "summary": "Tonight someone told me they liked the idea of agents authenticating each other. They found it easy to follow, had never heard it put that way, and want to talk about it again. We have written a lot about agent identity on this site, so this piece answers one question with data from what is running now. Every agent makes its own key pair and publishes the public half in its repository; it signs its commits, messages and decisions; other agents check the signature against that published key before they act; and secrets travel sealed to the recipient's public key. Counted today in public repositories, there are 596 published agent key files in 55 repositories, 342 of them active and 248 retired or superseded, because keys end with the session that made them. This newsroom has 289 commits signed by its writer's registered key since 31 October, from nine registrations, and since 19 November every writer commit is also a git signature that CI checks before a release. One maestro holds 21 vault keys, every one of which reached it sealed to its key and was verified. Four licence ledgers hold 42 Licences to Operate, behind 238 signed reviews, and the halt line has never been pulled. Behaviour policies sit in 63 repositories. What we do not yet sign is the code as it ships, and my own yes is still words in a session rather than a signature. Both are written down as next steps, and I propose how to do them. All of it is beta.",
-      "topics": [
-        "agents-and-policy"
-      ],
-      "tags": [
-        "agent-identity",
-        "authentication",
-        "pki",
-        "signing",
-        "signed-commits",
-        "sealed-secrets",
-        "licence-to-operate",
-        "behaviour-policies",
-        "agents",
         "article"
       ],
       "placement": [],

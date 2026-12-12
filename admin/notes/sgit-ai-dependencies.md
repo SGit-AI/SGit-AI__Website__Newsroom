@@ -5,15 +5,15 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 | kind | files | references | what it is |
 |---|---:|---:|---|
 | generator | 2007 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 2675 | 7449 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
-| words | 5088 | 32267 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| network | 2675 | 7595 | links to sgit.ai's pages and the network sites (1339 files this site writes itself) |
+| words | 5089 | 32253 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 252 | 717 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2397 × `sgit.ai/about/index.html`
+- 2399 × `sgit.ai/about/index.html`
 - 1202 × `sgit.ai/about/index.md`
-- 216 × `sgit.ai/admin/versions.html`
+- 224 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 152 × `pki.sgit.ai/`
 - 128 × `sgit.ai/`
@@ -21,21 +21,21 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 - 72 × `sgit.ai/api/append-lanes.html`
 - 50 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
 - 48 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
+- 46 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 45 × `sgit.ai/docs/credentials.html`
 - 44 × `sgit.ai/docs/append-lane-messaging.html`
-- 43 × `sgit.ai/docs/credentials.html`
-- 42 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 42 × `sgit.ai/demos/vaults/index.html`
 - 40 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
-- 38 × `sgit.ai/demos/vaults/index.html`
+- 38 × `sgit.ai/network/index.html`
 - 36 × `sgit.ai/docs/append-lane-messaging.md`
-- 34 × `sgit.ai/network/index.html`
+- 35 × `sgit.ai/startups/business-plans.html`
+- 35 × `sgit.ai/updates/index.html`
+- 34 × `sgit.ai/security/index.html`
 - 34 × `nhi.sgit.ai/`
-- 33 × `sgit.ai/startups/business-plans.html`
-- 33 × `sgit.ai/updates/index.html`
 - 32 × `sgit.ai/demos/vaults/aiuc-1-conformance/index.html`
 - 32 × `graphs.sgit.ai/v2/books/index.html`
 - 32 × `graphs.sgit.ai/v1/docs/fractal-risk-registers.html`
 - 32 × `sgit.ai/demos/vaults/regulation-graph/index.html`
-- 30 × `sgit.ai/security/index.html`
 - 30 × `sgit.ai/demos/vaults/code-review-graphs/index.html`
 - 28 × `sgit.ai/docs/pki.md`
 - 28 × `sgit.ai/demos/vaults/hope-or-enforcement/index.html`
@@ -44,13 +44,13 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 - 26 × `pki.sgit.ai/directory/index.json`
 - 26 × `sgit.ai/docs/credentials.md`
 - 26 × `sgit.ai/api/append-lanes.md`
+- 25 × `sgit.ai/demos/fractal-graphs/index.html`
+- 25 × `sgit.ai/team/index.html`
+- 25 × `sgit.ai/why/index.html`
 - 24 × `graphs.sgit.ai/v1/altitudes/index.html`
 - 24 × `graphs.sgit.ai/v2/team/index.html`
 - 24 × `sgit.ai/demos/vaults/risk-acceptance/index.md`
 - 24 × `sgit.ai/network/index.md`
-- 24 × `sgit.ai/docs/agent-contact.html`
-- 24 × `sgit.ai/docs/agent-contact.md`
-- 23 × `sgit.ai/demos/fractal-graphs/index.html`
 
 ## Network links in pages this site writes itself
 

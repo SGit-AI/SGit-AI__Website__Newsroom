@@ -64,7 +64,7 @@
   "2026-12-11__openai-chatgpt.json#f3": {
    "status": "fixed",
    "at": "2026-12-11",
-   "note": "The article now says 'nine disagreements', and the limits say 'contradicts' is the label in the data, with the reviewer's reading that eight of the nine are tensions or approaches that can coexist. Splitting the label in the RDF and re-reviewing the 24 edges is asked of the cell; this answer covers the article only.",
+   "note": "The article now says 'nine disagreements', and the limits say 'contradicts' is the label in the data, with the reviewer's reading that eight of the nine are tensions or approaches that can coexist. Splitting the label in the RDF and re-reviewing the 24 edges is asked of the cell; this answer covers the article only. Done in the data on 12 December: the 24 links are now 17 tension, 6 complementary and 1 incompatible, each keeping 'contradicts' as its earlier label; the nine groups are 5 tension, 3 complementary and 1 incompatible. The article says so from v0.14.304.",
    "in": "v0.14.303"
   },
   "2026-12-11__openai-chatgpt.json#f4": {
@@ -74,9 +74,10 @@
    "in": "v0.14.303"
   },
   "2026-12-11__openai-chatgpt.json#f5": {
-   "status": "open",
-   "at": "2026-12-11",
-   "note": "The limits now say the vault is not yet fully reproducible. The analysis script (analysis/build.py) is in the vault; the cell's prompts and other scripts are not. Asked of the cell. Model identifiers stay out of the newsroom's pages by house rule."
+   "status": "fixed",
+   "in": "v0.14.304",
+   "at": "2026-12-12",
+   "note": "The vault now holds build/ (scripts, pinned repository references, versions, the brief and the prompts) and RECOUNT.md, a one-line recount for every number. The article's limits say a rebuild still starts from the extracts. Model identifiers stay out of the newsroom's pages by house rule."
   },
   "2026-12-11__openai-chatgpt.json#f6": {
    "status": "fixed",
@@ -91,9 +92,10 @@
    "in": "v0.14.303"
   },
   "2026-12-11__openai-chatgpt.json#f8": {
-   "status": "open",
-   "at": "2026-12-11",
-   "note": "Asked of the cell: freeze measurable criteria, deadlines and allowed evidence for each of the 16 in analysis/checkable.json before any resolve."
+   "status": "fixed",
+   "in": "v0.14.304",
+   "at": "2026-12-12",
+   "note": "Each of the 16 in analysis/checkable.json now has a fixed test, a deadline (31 December 2027) and the evidence allowed, frozen on 12 December with its hash recorded. The article says so."
   },
   "2026-12-11__openai-chatgpt.json#f9": {
    "status": "fixed",
@@ -104,7 +106,7 @@
   "2026-12-11__openai-chatgpt.json#f10": {
    "status": "fixed",
    "at": "2026-12-11",
-   "note": "The vault section now names the commit the figures were rechecked against, c88a3f39a27e. A signed manifest outside the vault is not built yet.",
+   "note": "The vault section names the commit the figures were rechecked against: c88a3f39a27e in v0.14.303, e3a827045fed (after the review fixes) from v0.14.304. A signed list of every file's hash (758 files) is in the cell's repository, outside the vault.",
    "in": "v0.14.303"
   }
  }

@@ -6,6 +6,23 @@
  "generated_by": "admin/build/build_pages.py",
  "entries": [
   {
+   "slug": "how-our-agents-trust-each-other",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-12",
+   "author": "Dinis Cruz",
+   "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
+   "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
+   "ideas": [
+    "Static API keys are an antipattern",
+    "A key pair per agent",
+    "Check before acting"
+   ],
+   "hero": "articles/images/aat-two-agents.webp",
+   "url": "sgit.ai/articles/how-our-agents-trust-each-other.html",
+   "out": "articles/banners/how-our-agents-trust-each-other.jpg"
+  },
+  {
    "slug": "promptugal-strategy",
    "kind": "article",
    "kicker": "SGit Newsroom",
@@ -123,23 +140,6 @@
    "hero": "articles/images/gv-deal.webp",
    "url": "sgit.ai/articles/government-the-school.html",
    "out": "articles/banners/government-the-school.jpg"
-  },
-  {
-   "slug": "how-our-agents-trust-each-other",
-   "kind": "article",
-   "kicker": "SGit Newsroom",
-   "date": "2026-12-11",
-   "author": "Dinis Cruz",
-   "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
-   "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
-   "ideas": [
-    "Static API keys are an antipattern",
-    "A key pair per agent",
-    "Check before acting"
-   ],
-   "hero": "articles/images/aat-two-agents.webp",
-   "url": "sgit.ai/articles/how-our-agents-trust-each-other.html",
-   "out": "articles/banners/how-our-agents-trust-each-other.jpg"
   },
   {
    "slug": "thirty-nine-days-for-five-books",
@@ -10815,10 +10815,10 @@
     "Next: an issue picked for what you care about"
    ],
    "mosaic": [
+    "articles/cards/how-our-agents-trust-each-other.webp",
     "articles/cards/promptugal-strategy.webp",
     "articles/cards/predictions-2027-mapped.webp",
-    "articles/cards/inside-the-predictions-2027-vault.webp",
-    "articles/cards/how-i-work-as-an-expert.webp"
+    "articles/cards/inside-the-predictions-2027-vault.webp"
    ],
    "url": "sgit.ai/subscribe/",
    "out": "articles/banners/subscribe.jpg"
