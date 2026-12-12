@@ -100,6 +100,7 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#reading
 
 ### Continued by
 
+- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](slop-is-not-journalism.md) AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
 - [143 notes in a day: how my pen on a printed release candidate became a record, decisions with their provenance, a review hub and a plan for the next candidate, read by agents](a-pen-on-a-release-candidate.md) 143 notes in a day: how a pen on a printed release candidate became a record, decisions with provenance and a review hub, read by agents.
 - [A composer's agent: a plan to read a piano score from a PDF into Sibelius, then the composer's own handwriting, with MusicXML in the middle and a check by rendering back](a-composers-agent.md) A composer's agent: a plan to read a piano PDF into Sibelius, then the composer's handwriting, with MusicXML in the middle and a check.
 - [The book of the talk by morning: RC1 of The Ultimate Insider, written from the record, read cold by a second team, with a companion PDF that turns reviews into tick boxes](the-book-of-the-talk-and-its-companion.md) Two agent teams, one night: RC1 of the book of The Ultimate Insider, a cold read by a team that knew only the record, and a companion PDF of tick boxes.

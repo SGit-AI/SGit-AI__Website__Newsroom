@@ -1,0 +1,181 @@
+{
+  "slug": "slop-is-not-journalism",
+  "teaser": "AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.",
+  "topics": [
+    "news-and-evidence"
+  ],
+  "core_idea": "Publishing what an AI produces at the press of a button is not journalism; journalists investigate, own the narrative and have a point of view, and agents built for them change how they work and think, as earlier technology did, while provenance keeps the work honest.",
+  "nodes": [
+    {
+      "id": "challenge",
+      "label": "Journalists fear AI slop",
+      "kind": "question",
+      "summary": "Producing slop faster could mean never being taken seriously again."
+    },
+    {
+      "id": "slop",
+      "label": "Button-press publishing is not journalism",
+      "kind": "claim",
+      "summary": "It is people who do not understand the domain producing content."
+    },
+    {
+      "id": "journalist",
+      "label": "Journalists investigate and own the narrative",
+      "kind": "concept",
+      "summary": "A point of view, with a name on it."
+    },
+    {
+      "id": "history",
+      "label": "Technology already changed how journalists work",
+      "kind": "example",
+      "summary": "From typewriter to filing from the field with laptop, phone and email."
+    },
+    {
+      "id": "think",
+      "label": "Workflows that make journalists think better",
+      "kind": "claim",
+      "summary": "Not only the boring tasks: how journalists work and think."
+    },
+    {
+      "id": "pen",
+      "label": "A pen on paper, captured by agents",
+      "kind": "example",
+      "summary": "143 notes in a day from one review of a printed release candidate."
+    },
+    {
+      "id": "numbers",
+      "label": "532 articles, median about 1,830 words",
+      "kind": "artefact",
+      "summary": "Joined by 2,875 links between articles and indexed by the librarian."
+    },
+    {
+      "id": "tools",
+      "label": "Technology built for journalists",
+      "kind": "claim",
+      "summary": "Agents shaped around one journalist's beat, sources and way of thinking."
+    },
+    {
+      "id": "interview",
+      "label": "Challenge the statement in the interview",
+      "kind": "claim",
+      "summary": "Good data lets a journalist say that does not add up, as it is said."
+    },
+    {
+      "id": "talent",
+      "label": "Do not lose the talent",
+      "kind": "claim",
+      "summary": "As happened to infrastructure engineers when the cloud arrived."
+    },
+    {
+      "id": "provenance",
+      "label": "Provenance keeps it honest",
+      "kind": "concept",
+      "summary": "Who wrote it, who steered it, and what it is based on."
+    }
+  ],
+  "edges": [
+    {
+      "from": "slop",
+      "to": "challenge",
+      "rel": "answers"
+    },
+    {
+      "from": "journalist",
+      "to": "slop",
+      "rel": "contrasts"
+    },
+    {
+      "from": "history",
+      "to": "think",
+      "rel": "leads-to"
+    },
+    {
+      "from": "think",
+      "to": "challenge",
+      "rel": "answers"
+    },
+    {
+      "from": "pen",
+      "to": "think",
+      "rel": "example-of"
+    },
+    {
+      "from": "numbers",
+      "to": "slop",
+      "rel": "contrasts"
+    },
+    {
+      "from": "tools",
+      "to": "journalist",
+      "rel": "depends-on"
+    },
+    {
+      "from": "interview",
+      "to": "tools",
+      "rel": "produces"
+    },
+    {
+      "from": "talent",
+      "to": "journalist",
+      "rel": "depends-on"
+    },
+    {
+      "from": "provenance",
+      "to": "challenge",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "where-are-the-gen-zx-journalists",
+      "reading-with-a-pen",
+      "a-pen-on-a-release-candidate",
+      "the-librarian",
+      "why-pay-for-news",
+      "who-steered-this",
+      "generation-zx"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.science.org/doi/10.1126/science.adg7879"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "find a better screenshot",
+      "why": "Dinis Cruz, a handwritten note on the release candidate of his book."
+    }
+  ],
+  "figures": [
+    {
+      "file": "slop-pen-2.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/slop-pen-2.webp",
+      "caption": "A release candidate of my book, reviewed with a pen. Agents read the handwriting and turn it into decisions.",
+      "kind": "figure"
+    },
+    {
+      "file": "slop-comment.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/slop-comment.webp",
+      "caption": "The comment, posted publicly on my LinkedIn post of the Gen ZX journalists article.",
+      "kind": "figure"
+    },
+    {
+      "file": "slop-pen-1.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/slop-pen-1.webp",
+      "caption": "My notes: find a better statistic, find a better screenshot, add the version number and PDF date.",
+      "kind": "figure"
+    },
+    {
+      "file": "slop-pen-3.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/slop-pen-3.webp",
+      "caption": "Two pages of the book with my notes on why one idea matters and what it should explain.",
+      "kind": "figure"
+    },
+    {
+      "file": "slop-lengths.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/slop-lengths.webp",
+      "caption": "Words per article across 532 published articles: median about 1,830, none under 300.",
+      "kind": "chart"
+    }
+  ]
+}

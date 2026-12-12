@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.310 · 629 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 630 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 2026-12-12, 13 min. Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 2026-12-12, 7 min. AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
 
 ## Five more
 
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), Startups & strategy, 2026-12-12, 14 min.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), Working with agents, 2026-12-12, 8 min.
 - [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](articles/skills-with-teams.md), Startups & strategy, 2026-12-12, 6 min.
 - [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), Working with agents, 2026-12-12, 19 min.
 - [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), Working with agents, 2026-12-12, 13 min.
-- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](articles/promptugal-strategy.md), The future of news, 2026-12-11, 18 min.
 
 ## The last five days
 
-### Saturday 12 December 2026 (6 articles)
+### Saturday 12 December 2026 (7 articles)
 
+- The future of news: [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 7 min.
 - The future of news: [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 13 min.
 - Startups & strategy: [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 14 min.
 - Working with agents: [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), 8 min.
@@ -100,13 +101,13 @@ Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vaul
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](articles/a-key-for-every-person.md), 2026-11-04.
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](articles/how-a-vault-works.md), 2026-11-03.
 
-### [The future of news](sections/news/index.md) (85)
+### [The future of news](sections/news/index.md) (86)
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 2026-12-12.
 - [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 2026-12-12.
 - [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](articles/promptugal-strategy.md), 2026-12-11.
 - [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](articles/predictions-2027-mapped.md), 2026-12-11.
 - [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), 2026-12-02.
-- [The next generation of tools: from Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale, and most damage came from systems nobody paid to fix](articles/the-next-generation-of-tools.md), 2026-12-01.
 
 ### [Startups & strategy](sections/strategy/index.md) (238)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.

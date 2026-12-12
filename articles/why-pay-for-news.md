@@ -164,6 +164,7 @@ News & evidence[This article as a graph →](graphs.md#why-pay-for-news)
 
 ### Continued by
 
+- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](slop-is-not-journalism.md) AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
 - [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-12 | minor | 3,392 | +92 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](newsroom-for-decisions/v1.3.0.md) · [current](../newsroom-for-decisions.md) |
+| **v1.3.0** | 2026-12-12 | minor | 3,392 | +92 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`84fcb1f3a`](https://github.com/SGit-AI/SGit-AI__Website/commit/84fcb1f3af641376390260ce82206b4f57b53b74) | [what changed](newsroom-for-decisions/v1.3.0.md) · [current](../newsroom-for-decisions.md) |
 | **v1.2.0** | 2026-12-12 | minor | 3,300 | +891 / −0 words; 1 changed, 19 added, 0 removed paragraphs | [`e2fcdb195`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2fcdb19548692b540be3f1160f60fbcd3839bfa) | [what changed](newsroom-for-decisions/v1.2.0.md) |
 | **v1.1.0** | 2026-12-12 | minor | 2,409 | +400 / −35 words; 1 changed, 9 added, 2 removed paragraphs | [`902a05e17`](https://github.com/SGit-AI/SGit-AI__Website/commit/902a05e1730d2430e13283fa8cf73ab1275a3b25) | [what changed](newsroom-for-decisions/v1.1.0.md) |
 | **v1.0.0** | 2026-12-12 | published | 2,044 | first published | [`69ae15e6b`](https://github.com/SGit-AI/SGit-AI__Website/commit/69ae15e6bfb4a616a1cb6014ea2757f593b3bc49) |  |

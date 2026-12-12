@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-12 | minor | 3,038 | +1,056 / −124 words; 3 changed, 18 added, 2 removed paragraphs | this release | [what changed](why-pay-for-news/v1.1.0.md) · [current](../why-pay-for-news.md) |
+| **v1.1.0** | 2026-12-12 | minor | 3,038 | +1,056 / −124 words; 3 changed, 18 added, 2 removed paragraphs | [`84fcb1f3a`](https://github.com/SGit-AI/SGit-AI__Website/commit/84fcb1f3af641376390260ce82206b4f57b53b74) | [what changed](why-pay-for-news/v1.1.0.md) · [current](../why-pay-for-news.md) |
 | **v1.0.0** | 2026-12-12 | published | 2,106 | first published | [`69ae15e6b`](https://github.com/SGit-AI/SGit-AI__Website/commit/69ae15e6bfb4a616a1cb6014ea2757f593b3bc49) |  |
 
 [← Back to the article](../why-pay-for-news.md) · [All articles](../index.md)
