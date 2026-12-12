@@ -103,6 +103,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#own-th
 
 ### Continued by
 
+- [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](how-our-agents-trust-each-other.md) Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.
 - [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 
 [All articles](index.md) · [All graphs](graphs.md)

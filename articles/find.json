@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 201,
+   "count": 202,
    "secondary_count": 165,
    "series": [
     "nadella-answer",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 112,
-   "secondary_count": 111,
+   "secondary_count": 112,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,7 +186,7 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 387,
+  "agents-and-policy": 388,
   "vaults-and-method": 145,
   "news-and-evidence": 101,
   "startups-and-strategy": 253,
@@ -391,7 +391,7 @@
     ],
     [
      "licence-to-operate",
-     12
+     13
     ],
     [
      "insurance",
@@ -402,7 +402,7 @@
      8
     ]
    ],
-   "count": 43
+   "count": 44
   },
   {
    "id": "threat-modelling",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     53
+     54
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 69
+   "count": 70
   },
   {
    "id": "provenance",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   616,
+   617,
    "format"
   ],
   [
    "agents",
-   292,
+   293,
    "too broad to choose from"
   ],
   [
@@ -2017,6 +2017,10 @@
   ],
   [
    "agent-governance",
+   1
+  ],
+  [
+   "agent-identity",
    1
   ],
   [
@@ -2348,6 +2352,10 @@
    4
   ],
   [
+   "authentication",
+   1
+  ],
+  [
    "authorisation",
    2
   ],
@@ -2373,7 +2381,7 @@
   ],
   [
    "behaviour-policies",
-   42
+   43
   ],
   [
    "behaviour-policy",
@@ -4956,6 +4964,10 @@
    1
   ],
   [
+   "sealed-secrets",
+   1
+  ],
+  [
    "search",
    2
   ],
@@ -5048,8 +5060,12 @@
    1
   ],
   [
+   "signed-commits",
+   1
+  ],
+  [
    "signing",
-   5
+   6
   ],
   [
    "simplicity",
@@ -6035,7 +6051,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 533,
+   "analysis": 534,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6045,9 +6061,9 @@
   }
  },
  "raw_tags": {
-  "distinct": 1264,
-  "uses": 5552,
-  "singletons": 684
+  "distinct": 1268,
+  "uses": 5562,
+  "singletons": 688
  },
  "articles": {
   "promptugal-strategy": {
@@ -6102,16 +6118,16 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2254,
-   "minutes": 10,
+   "words": 2591,
+   "minutes": 11,
    "headings": [
     "In short",
     "103 pieces, one evening",
     "The cell",
     "What it made",
     "Seven themes",
-    "Two of the nine contradictions",
-    "How strong the evidence is",
+    "Two of the nine disagreements",
+    "What kind of evidence each piece offers",
     "Sixteen to score in December 2027",
     "The gap",
     "Our view, in short",
@@ -6266,6 +6282,39 @@
     "People leave, and that is fine",
     "Joining and leaving get cheap",
     "The deal",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "how-our-agents-trust-each-other": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Vaults & provenance 3",
+   "tags": [
+    "encryption-and-keys",
+    "risk-acceptance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 3076,
+   "minutes": 13,
+   "headings": [
+    "In short",
+    "Why I am writing this now",
+    "The idea, said plainly",
+    "How agents usually get credentials",
+    "Published keys, counted",
+    "Signed commits, counted",
+    "Secrets swapped between agents",
+    "Signed off: the licence to operate",
+    "Behaviour policies, working",
+    "What went wrong, and what we found",
+    "Signing the code: what exists and what is next",
     "What this does not claim",
     "Where this comes from"
    ]

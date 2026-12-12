@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 623,
- "next": 626,
+ "count": 624,
+ "next": 627,
  "personas": [
   {
    "id": "founder",
@@ -8745,9 +8745,9 @@
   {
    "n": 624,
    "slug": "predictions-2027-mapped",
-   "title": "Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes",
+   "title": "Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes",
    "date": "2026-12-11",
-   "minutes": 11,
+   "minutes": 13,
    "teaser": "Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.",
    "topics": [
     "news-and-evidence",
@@ -8769,6 +8769,19 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/promptugal-strategy.html"
+  },
+  {
+   "n": 626,
+   "slug": "how-our-agents-trust-each-other",
+   "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
+   "date": "2026-12-11",
+   "minutes": 15,
+   "teaser": "Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.",
+   "topics": [
+    "agents-and-policy"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/how-our-agents-trust-each-other.html"
   }
  ]
 }

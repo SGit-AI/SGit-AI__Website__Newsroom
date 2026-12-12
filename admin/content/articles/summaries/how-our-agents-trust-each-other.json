@@ -1,0 +1,71 @@
+{
+ "slug": "how-our-agents-trust-each-other",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "A key pair per agent, published; signed work; checks before acting; sealed secrets; the counts; code signing next.",
+   "para": "In short.",
+   "hash": "a7f1b12b81fa"
+  },
+  "why": {
+   "line": "Someone tonight had never heard of agents authenticating each other; one question, now with a lot of data.",
+   "para": "Why I am writing this now.",
+   "hash": "2aae78186ea1"
+  },
+  "idea": {
+   "line": "Own key pair, public half in the repository, sign everything, check before acting, seal secrets, my yes in the chain.",
+   "para": "The idea, said plainly.",
+   "hash": "c4174e29e0a8"
+  },
+  "unusual": {
+   "line": "Agents often borrow a shared credential; the IETF calls static API keys an antipattern; our keys are the agents' own.",
+   "para": "How agents usually get credentials.",
+   "hash": "7a5321be20a6"
+  },
+  "keys": {
+   "line": "596 published agent key files in 55 repositories, 342 active, 248 retired or superseded as sessions recycle.",
+   "para": "Published keys, counted.",
+   "hash": "c66e00a86c73"
+  },
+  "commits": {
+   "line": "289 commits signed by the writer's key since 31 October; git signatures checked in CI since 19 November.",
+   "para": "Signed commits, counted.",
+   "hash": "15aa187b961f"
+  },
+  "secrets": {
+   "line": "Account A's maestro holds 21 vault keys, each received sealed and verified; a key re-sealed between agents.",
+   "para": "Secrets swapped between agents.",
+   "hash": "4fd486d847e3"
+  },
+  "licence": {
+   "line": "42 licences in four ledgers, 238 signed reviews, halt never pulled; DR1 to DR9 on one new agent, all met.",
+   "para": "Signed off: the licence to operate.",
+   "hash": "89423a298eac"
+  },
+  "policies": {
+   "line": "Behaviour policies in 63 repositories; an agent that refused work outside its lane; what the rounds caught.",
+   "para": "Behaviour policies, working.",
+   "hash": "81793b214b3b"
+  },
+  "wrong": {
+   "line": "A writer collision, a refused licence, a withheld agent, keys rotated by the hundred, two written limits.",
+   "para": "What went wrong, and what we found.",
+   "hash": "a1892620af3f"
+  },
+  "signing": {
+   "line": "We sign commits, not releases; plans to sign registrations and licences; a proposal to sign each release.",
+   "para": "Signing the code: what exists and what is next.",
+   "hash": "561afd3b61f4"
+  },
+  "limits": {
+   "line": "Counts from repositories we had read, rules read not each signature, halt untested, my yes not yet signed, beta.",
+   "para": "What this does not claim.",
+   "hash": "74c4a2da4302"
+  },
+  "sources": {
+   "line": "This repository's log and register, agent repositories cloned read-only, licence ledgers, the IETF draft, gitsign.",
+   "para": "Where this comes from.",
+   "hash": "05e0e39bbdd1"
+  }
+ }
+}

@@ -1,9 +1,9 @@
 ---
-title: Nieman Lab's 2027 predictions, mapped: 103 pieces read in one evening by an agile cell of agents, turned into graphs, seven themes, nine contradictions, an evidence rating, an infographic per piece and a short video, all in a public vault, and the one idea none of them proposes
+title: Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes
 date: 2026-12-11
 author: Dinis Cruz
 author_url: about/index.html
-summary: Nieman Lab published 103 predictions for journalism in 2027, and an agile cell of agents mapped them in one evening into a public vault you can open. Nobody I know has time to read 103 pieces, so on 11 December, from about 19:20 to about 20:25 UK time, a cell of agents (a lead, an ontologist, a librarian, a fact-checker, an analyst, a designer and a video agent) read every one through an extract of its page and turned the collection into a map. Each piece has a record, a graph, and an infographic that links to the original. Each author has a graph, and the whole collection has one, 14,451 triples in all. The analyst sorted the pieces into seven themes and drew 110 relations between them, 24 of which contradict, grouped into nine contradictions. The evidence is thin: 7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion. Sixteen predictions are specific enough to score in December 2027. The infographics cost about 4.25 US dollars in image calls; the 102-second captioned video cost nothing but compute. What none of the 103 pieces proposes is that sources own their data and license it themselves. That gap is the cell lead's opinion piece, Our view, a draft for PrompTugal like the other articles the cell wrote. Everything is in a public, beta vault.
+summary: Nieman Lab published 103 predictions for journalism in 2027, and an agile cell of agents mapped them in one evening into a public vault you can open. Nobody I know has time to read 103 pieces, so on 11 December, from about 19:20 to about 20:25 UK time, a cell of agents (a lead, an ontologist, a librarian, a fact-checker, an analyst, a designer and a video agent) read every one through an extract of its page and turned the collection into a map. Each piece has a record, a graph, and an infographic that links to the original. Each author has a graph, and the whole collection has one, 14,451 triples in all. The analyst sorted the pieces into seven themes and drew 110 relations between them, 24 of which contradict, grouped into nine disagreements. The evidence is thin: 7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion. Sixteen predictions are specific enough to score in December 2027. The infographics cost about 4.25 US dollars in image calls; the 102-second captioned video cost nothing but compute. What none of the 103 pieces proposes is that sources own their data and license it themselves. That gap is the cell lead's opinion piece, Our view, a draft for PrompTugal like the other articles the cell wrote. Everything is in a public, beta vault.
 version: v0.14.300
 license: https://creativecommons.org/licenses/by/4.0/
 tags: nieman-lab, predictions-2027, journalism, agile-cell, knowledge-graphs, rdf, contradictions, evidence, vaults, promptugal, article
@@ -48,7 +48,7 @@ The brief went out at about 19:20 UK time on 11 December. The cell's last commit
 
 - **A record per piece:** author and role as the page states them, our paraphrase of the thesis, every figure with what it measures and its cited source, the organisations named, one short quote, and tags. 103 records, from 103 authors.
 - **A graph per prediction** (103), **a graph per author** (103) and **one for the corpus,** with shared organisations and the agreements and contradictions between pieces. As RDF/Turtle that is 14,451 triples, with four SPARQL queries.
-- **The analysis:** seven themes, 110 relations, nine contradictions, an evidence rating per piece, the stakes of each author's organisation, 16 checkable predictions and a list of gaps.
+- **The analysis:** seven themes, 110 relations, nine disagreements, the type of evidence behind each piece, the stakes of each author's organisation, 16 checkable predictions and a list of gaps.
 - **An infographic per piece** (103), from our paraphrase and the piece's own figures, each stating "Summary by PrompTugal from" and the piece's address. They took 107 image calls, about 4.25 US dollars.
 - **Four charts** drawn in code, and **a 102-second video** with captions burned in and no voice.
 - **Ten draft articles for PrompTugal:** a hub, one per theme, the contradictions, and Our view. They are drafts, not yet published.
@@ -61,9 +61,9 @@ The analyst re-read each record and gave it one or two themes. Business models h
 
 The themes are a reading, not a verdict. What they show is where the conversation sits: much more on who pays for journalism than on what AI firms owe it.
 
-## Two of the nine contradictions {#contradictions}
+## Two of the nine disagreements {#contradictions}
 
-Read one at a time, each piece sounds sure of itself. Read together, they disagree. Of the 110 relations the analyst drew between pieces, 65 say one supports another, 21 that one extends another, and 24 that one contradicts another. Those 24 group into nine contradictions. Here are two; the vault has all nine, both sides linked.
+Read one at a time, each piece sounds sure of itself. Read together, they disagree. Of the 110 relations the analyst drew between pieces, 65 say one supports another, 21 that one extends another, and 24 that one contradicts another. Those 24 group into nine disagreements. Here are two; the vault has all nine, both sides linked.
 
 !shot p27-allison.webp | images/ | One side of the first contradiction: Simon Allison's piece as our infographic summarises it, linked to the original. | infographic
 
@@ -81,13 +81,13 @@ Read one at a time, each piece sounds sure of itself. Read together, they disagr
 
 The other seven: AI at scale against the subsidy trap and going offline; credentialing creators or letting audiences judge the work; agents in 2027 or not yet; show the person or the process; serve the audience or provoke it; nonprofit or for-profit local news; video podcasts or listening.
 
-## How strong the evidence is {#evidence}
+## What kind of evidence each piece offers {#evidence}
 
 !shot p27-evidence.webp | images/ | What each theme's pieces rest on. Sceptics and going offline has no piece resting on data. | chart
 
 The analyst rated each piece from its record. "Data" means named figures under the prediction; "mixed" means a named study or report alongside argument; "anecdote" means examples, often the author's own; "opinion" means an argument with no evidence offered. Of the 103, 7 rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion; 12 ratings were corrected from the first import.
 
-Business models holds four of the seven data pieces. Sceptics and going offline holds none, and 8 of its 15 rest on opinion. A prediction is not wrong for resting on argument. It is harder to check.
+Business models holds four of the seven data pieces. Sceptics and going offline holds none, and 8 of its 15 rest on opinion. A prediction is not wrong for resting on argument. It is harder to check. This is the type of evidence, not its quality: a figure can be weak and an editor's judgement sound, and no one here rated how good the evidence is.
 
 ## Sixteen to score in December 2027 {#checkable}
 
@@ -126,18 +126,25 @@ The video agent cut a 102-second explainer from the infographics and charts: wha
 
 Everything is in a public [sgit vault](https://sgit.ai), encrypted, versioned, and readable by anyone with its public read key, which is published here. It holds an app that opens with the vault, the 103 records, the graphs as JSON and RDF/Turtle with SPARQL, the analysis, the infographics and charts, the draft articles and the video.
 
-Open it in the [vault browser (beta)](https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y), or clone it with `pip install sgit-ai` and `sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027`. The key is a read key: it cannot change the vault. [Inside the vault](/articles/inside-the-predictions-2027-vault.html) walks through it.
+Open it in the [vault browser (beta)](https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y), or clone it with `pip install sgit-ai` and `sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027`. The key is a read key: it cannot change the vault. The figures here were rechecked against the vault at commit `c88a3f39a27e`, its head on 11 December. [Inside the vault](/articles/inside-the-predictions-2027-vault.html) walks through it.
 
 ## What this does not claim {#limits}
 
-- **The summaries are ours, not Nieman Lab's.** They were paraphrased by agents from extracts of each page and checked against those extracts, not yet against every page. The fact-check found no high-severity issue; quotes are as extracted.
-- **The themes, ratings, stakes and contradictions are a reading.** Nieman Lab and the authors did not take part, and nothing here speaks for them.
+- **The summaries are ours, not Nieman Lab's.** They were paraphrased by agents from extracts of each page and checked against those extracts, not yet against every page. The cell's own fact-checker, an agent checking each record against its extract, rated nothing high severity; that is the cell assessing its own work, not an independent review. Quotes are as extracted.
+- **Every number here is in the vault and can be recounted:** the evidence ratings and the 12 the analyst corrected in `analysis/evidence.json`, the themes in `analysis/themes.json` (business models holds four of the seven data pieces), the 16 checkable predictions in `analysis/checkable.json`, and the 14,451 triples in `data/rdf/all.ttl`. The cell's repository holds the same files as `corpus/` and `graphs/`; the vault holds them under `data/`. Rinehart's is the only record that mentions a vault.
+- **Each piece has one author in our records,** 103 pieces by 103 people, none co-written.
+- **The themes, ratings, stakes and contradictions are a reading.** "Contradicts" is the analyst's call: some pairs could both come true, such as bots paying as customers and newsrooms building their own networks. Nieman Lab and the authors did not take part, and nothing here speaks for them.
+- **"Contradicts" is the label in the data, "disagreement" the word here.** A reviewer read eight of the nine as tensions or approaches that can coexist, and one (when agents arrive) as a forecast that can be tested, rather than claims that cannot both be true; we are asking the cell to split the label.
+- **The themes mix subjects and positions:** business models is a subject, sceptics is a position. One piece in five sits in "other topics".
+- **The 20-word quote limit is our editorial rule,** not a legal clearance. Our licence covers our analysis, not Nieman Lab's text or the authors'.
+- **The vault is not yet fully reproducible:** the analysis script is in it, but the cell's prompts and its other scripts are in its repository.
 - **The gap is "not in our 103 records",** not "nobody holds this view".
 - **The collection is still growing:** pieces added after 11 December are not in this map yet.
 - **The infographics are AI-generated.** They were checked by eye; the records are the source of truth for every figure.
 - **The cost covers image calls only,** not the agents' own time.
+- **The vault's encryption is sgit's design,** not something this article tests.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 
 ## Where this comes from {#sources}
 
-Nieman Lab, [Predictions for Journalism 2027](https://www.niemanlab.org/collection/predictions-2027/); every piece named here is linked to its original. The cell's files, on 11 December 2026: the start time and the image spend from `cell.json`; the end time from the cell's commit log; record and author counts from `corpus/corpus.json`; the triple count from `graphs/all.ttl`; themes from `analysis/themes.json`; relations from `analysis/relations.json`; contradictions from `analysis/contradictions.json`; evidence from `analysis/evidence.json`; the checkable predictions from `analysis/checkable.json`; the gaps from `analysis/gaps.md`; the video from `video/README.md` and `video/storyboard.json`. Our view: `articles/our-view.md`, by the cell's lead. Earlier on this site: [knowledge graphs for KGELL](/articles/knowledge-graphs-for-kgell.html), [how a vault works](/articles/how-a-vault-works.html).
+Nieman Lab, [Predictions for Journalism 2027](https://www.niemanlab.org/collection/predictions-2027/); every piece named here is linked to its original. The cell's files, on 11 December 2026: the start time and the image spend from `cell.json`; the end time from the cell's commit log; record and author counts from `data/corpus.json`; the triple count from `data/rdf/all.ttl`; themes from `analysis/themes.json`; relations from `analysis/relations.json`; contradictions from `analysis/contradictions.json`; evidence from `analysis/evidence.json`; the checkable predictions from `analysis/checkable.json`; the gaps from `analysis/gaps.md`; the video from `video/README.md` and `video/storyboard.json`. Our view: `articles/our-view.md`, by the cell's lead. Earlier on this site: [knowledge graphs for KGELL](/articles/knowledge-graphs-for-kgell.html), [how a vault works](/articles/how-a-vault-works.html).

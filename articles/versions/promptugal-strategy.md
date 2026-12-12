@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 4,267 | first published | this release | [current](../promptugal-strategy.md) |
+| **v1.0.0** | 2026-12-11 | published | 4,267 | first published | [`ab4252a2a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ab4252a2aec3c9b9b2273e9b675f183147825a89) | [current](../promptugal-strategy.md) |
 
 [← Back to the article](../promptugal-strategy.md) · [All articles](../index.md)
 
