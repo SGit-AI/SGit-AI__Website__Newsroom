@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-55 articles, newest first.
+56 articles, newest first.
 
 ## December 2026
 
+- [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](../../articles/squiggles-to-a-book.md), 2026-12-12, 5 min.
 - [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](../../articles/the-part-we-use.md), 2026-12-01, 7 min.
 
 ## November 2026

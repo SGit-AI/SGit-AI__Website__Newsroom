@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.311 · 630 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 631 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 2026-12-12, 7 min. AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
+- [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 2026-12-12, 5 min. From squiggles to a book: a pen on a printed copy, agents that apply the notes to a book built as code. Agile Cells for authors.
 
 ## Five more
 
+- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), The future of news, 2026-12-12, 13 min.
 - [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), Startups & strategy, 2026-12-12, 14 min.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), Working with agents, 2026-12-12, 8 min.
 - [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](articles/skills-with-teams.md), Startups & strategy, 2026-12-12, 6 min.
 - [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), Working with agents, 2026-12-12, 19 min.
-- [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), Working with agents, 2026-12-12, 13 min.
 
 ## The last five days
 
-### Saturday 12 December 2026 (7 articles)
+### Saturday 12 December 2026 (8 articles)
 
+- Engineering this newsroom: [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 5 min.
 - The future of news: [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 7 min.
 - The future of news: [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 13 min.
 - Startups & strategy: [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 14 min.
@@ -117,13 +118,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), 2026-12-11.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), 2026-12-11.
 
-### [Engineering this newsroom](sections/building/index.md) (55)
+### [Engineering this newsroom](sections/building/index.md) (56)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 2026-12-12.
 - [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), 2026-12-01.
 - [Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes, and the two places the rule did not reach](articles/versioned-api-sites.md), 2026-11-22.
 - [The second run: a forensic look at why a release of this newsroom takes about 24 minutes, measured stage by stage over two timed releases and 437 CI runs since 18 October, what each check protects, what runs twice, what can run side by side, and why, if nothing changed, the second run should do almost no work at all](articles/the-second-run.md), 2026-11-19.
 - [A factory that films its work: a review of ESF, Mitko Vasilev's open-source Engineering Software Factory, one task into one microVM, one agent, deterministic gates and a verified patch with its evidence, the demo videos and review queue his post shows, which are not yet in the public repository, and what our own factories should take from it, starting with a recording made by the same run that proves the change](articles/a-factory-that-films-its-work.md), 2026-11-18.
-- [Shipping an iOS app with agents: how our agents build, test and send native apps to TestFlight from a Linux container, with CI on a Mac as the compiler, signing done once through the App Store Connect API, every green push in testers' hands, and what the three doors to users took for us, internal testers in about an hour, external testers in half a day to a day, and the App Store still waiting after eight days](articles/shipping-an-ios-app-with-agents.md), 2026-11-17.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

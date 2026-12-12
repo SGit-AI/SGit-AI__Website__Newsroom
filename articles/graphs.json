@@ -55,6 +55,196 @@
   ],
   "articles": [
     {
+      "slug": "squiggles-to-a-book",
+      "title": "From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/squiggles-to-a-book.html",
+      "markdown": "https://newsroom.sgit.ai/articles/squiggles-to-a-book.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/squiggles-to-a-book.webp",
+      "teaser": "From squiggles to a book: a pen on a printed copy, agents that apply the notes to a book built as code. Agile Cells for authors.",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "books",
+        "pen-and-paper",
+        "agile-cells",
+        "book-writing",
+        "review",
+        "productivity",
+        "the-ultimate-insider",
+        "article"
+      ],
+      "links_out": [
+        "the-book-is-on-leanpub",
+        "a-pen-on-a-release-candidate",
+        "reading-with-a-pen",
+        "the-cell-borrows-its-experts",
+        "the-ultimate-insider-case-study"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pbk-pages.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-pages.webp",
+          "caption": "Today's review: a printed release candidate of my book, marked with a pen, before any agent has read it.",
+          "kind": "figure"
+        },
+        {
+          "file": "pbk-notes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-notes.webp",
+          "caption": "My notes: find a better stat, find a better screenshot, add the version number and PDF creation date.",
+          "kind": "figure"
+        },
+        {
+          "file": "pbk-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-loop.webp",
+          "caption": "Two more pages: why one idea matters, what to explain next, and where a section is needed.",
+          "kind": "figure"
+        },
+        {
+          "file": "pbk-build.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-build.webp",
+          "caption": "The book's RC2 page: a draft in review, rebuilt at every release, with its version and commit.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "pbk-hub.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-hub.webp",
+          "caption": "The review hub the agents built from my pen in October: every page, every note, and its status.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "squiggles-to-a-book",
+        "teaser": "From squiggles to a book: a pen on a printed copy, agents that apply the notes to a book built as code. Agile Cells for authors.",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "Marking a printed book was never the painful part; turning the marks into a finished book was. With the book built as code and a team of agents around it, handwritten notes become decisions and changes in the source, so authors can review on paper as often as they print.",
+        "nodes": [
+          {
+            "id": "pen",
+            "label": "A pen on a printed copy",
+            "kind": "example",
+            "summary": "Three spreads of the release candidate, marked on 12 December 2026."
+          },
+          {
+            "id": "pain",
+            "label": "The transfer was the pain",
+            "kind": "concept",
+            "summary": "From margin notes to manuscript to the next print, by hand."
+          },
+          {
+            "id": "read",
+            "label": "Agents read the handwriting",
+            "kind": "method",
+            "summary": "Every note captured with its page and passage, uncertain readings flagged."
+          },
+          {
+            "id": "decisions",
+            "label": "Notes become decisions",
+            "kind": "method",
+            "summary": "A change, a question, or a decision to sign: 128 decided, 12 open."
+          },
+          {
+            "id": "code",
+            "label": "A book built as code",
+            "kind": "artefact",
+            "summary": "Rebuilt at every release, with its version and commit."
+          },
+          {
+            "id": "october",
+            "label": "143 notes in a day",
+            "kind": "example",
+            "summary": "19 October: 19 pages, 11 readings flagged as uncertain, a review hub."
+          },
+          {
+            "id": "authors",
+            "label": "More rounds of review for authors",
+            "kind": "claim",
+            "summary": "Each review cheaper, so more of them, so a better book."
+          },
+          {
+            "id": "cell",
+            "label": "An Agile Cell for authors",
+            "kind": "concept",
+            "summary": "One author, the agents that build the book around them."
+          },
+          {
+            "id": "mine",
+            "label": "The squiggles are mine",
+            "kind": "claim",
+            "summary": "The creative part stays with the author."
+          }
+        ],
+        "edges": [
+          {
+            "from": "read",
+            "to": "pain",
+            "rel": "answers"
+          },
+          {
+            "from": "decisions",
+            "to": "read",
+            "rel": "extends"
+          },
+          {
+            "from": "code",
+            "to": "decisions",
+            "rel": "depends-on"
+          },
+          {
+            "from": "october",
+            "to": "read",
+            "rel": "example-of"
+          },
+          {
+            "from": "pen",
+            "to": "read",
+            "rel": "leads-to"
+          },
+          {
+            "from": "authors",
+            "to": "code",
+            "rel": "depends-on"
+          },
+          {
+            "from": "cell",
+            "to": "authors",
+            "rel": "produces"
+          },
+          {
+            "from": "mine",
+            "to": "cell",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-pen-on-a-release-candidate",
+            "reading-with-a-pen",
+            "the-cell-borrows-its-experts",
+            "the-ultimate-insider-case-study",
+            "the-book-is-on-leanpub"
+          ],
+          "pages": [],
+          "sites": [
+            "https://the-ultimate-insider.book.sgit.ai/rc2.html",
+            "https://the-ultimate-insider.book.sgit.ai/decisions/index.html",
+            "https://gen-z-developers.sgit.ai/reviews/paper/index.html"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Find a better stat.",
+            "why": "Dinis Cruz, a handwritten note on the release candidate."
+          }
+        ]
+      }
+    },
+    {
       "slug": "slop-is-not-journalism",
       "title": "AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge",
       "date": "2026-12-12",
@@ -5348,6 +5538,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "squiggles-to-a-book",
         "claude-skills-pyramid-mapped",
         "how-i-work-as-an-expert",
         "natal-de-elvas-the-music-video",
@@ -38686,6 +38877,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "squiggles-to-a-book",
         "we-already-live-there",
         "ai-is-the-new-apt",
         "websites-for-the-moment",
@@ -46751,6 +46943,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "squiggles-to-a-book",
         "slop-is-not-journalism",
         "fifteen-minutes-of-an-expert",
         "a-book-told-by-its-cast"
@@ -52561,6 +52754,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "squiggles-to-a-book",
         "ai-is-the-new-apt",
         "selling-mini-agentic-teams",
         "always-on-agents-at-team-scale",
@@ -74485,6 +74679,7 @@
         "a-pull-request-by-another-name"
       ],
       "links_in": [
+        "squiggles-to-a-book",
         "slop-is-not-journalism",
         "a-pen-on-a-release-candidate",
         "a-composers-agent",

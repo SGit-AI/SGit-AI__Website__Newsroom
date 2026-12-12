@@ -1,0 +1,3 @@
+# squiggles-to-a-book
+
+Written in Dinis Cruz's voice on 12 December 2026 from his voice memo, at his request, about his three photographs of a printed release candidate of One Human, Nine Agents, Nineteen Hours (the third cropped at the top). The October numbers come from a-pen-on-a-release-candidate; the decision counts and the RC2 build line were read from the book's site on 12 December 2026, and the two screenshots were taken then. Today's pages had not been processed by the book's team when this was written. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.
