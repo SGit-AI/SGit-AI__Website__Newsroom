@@ -10,7 +10,7 @@
 
 # Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.2.0, 3 versions](versions/predictions-2027-mapped.md) · [newsroom v0.14.300](https://newsroom.sgit.ai/admin/versions.html) · nieman-labpredictions-2027journalismagile-cellknowledge-graphsrdfcontradictionsevidencevaultspromptugalarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.3.0, 4 versions](versions/predictions-2027-mapped.md) · [newsroom v0.14.300](https://newsroom.sgit.ai/admin/versions.html) · nieman-labpredictions-2027journalismagile-cellknowledge-graphsrdfcontradictionsevidencevaultspromptugalarticle
 
 ***Abstract:** Nieman Lab published 103 predictions for journalism in 2027, and an agile cell of agents mapped them in one evening into a public vault you can open. Nobody I know has time to read 103 pieces, so on 11 December, from about 19:20 to about 20:25 UK time, a cell of agents (a lead, an ontologist, a librarian, a fact-checker, an analyst, a designer and a video agent) read every one through an extract of its page and turned the collection into a map. Each piece has a record, a graph, and an infographic that links to the original. Each author has a graph, and the whole collection has one, 14,623 triples in all. The analyst sorted the pieces into seven themes and drew 110 relations between them, 24 of which contradict, grouped into nine disagreements. The evidence is thin: 7 pieces rest on data, 41 are mixed, 23 rest on anecdote and 32 on opinion. Sixteen predictions are specific enough to score in December 2027. The infographics cost about 4.25 US dollars in image calls; the 102-second captioned video cost nothing but compute. What none of the 103 pieces proposes is that sources own their data and license it themselves. That gap is the cell lead's opinion piece, Our view, a draft for PrompTugal like the other articles the cell wrote. Everything is in a public, beta vault.*
 
@@ -69,7 +69,7 @@ The themes are a reading, not a verdict. What they show is where the conversatio
 
 Read one at a time, each piece sounds sure of itself. Read together, they disagree. Of the 110 relations the analyst drew between pieces, 65 say one supports another, 21 that one extends another, and 24 that they disagree. After two outside reviews the analyst looked again at those 24: 17 are tensions, 6 are approaches that can work together, and 1 is a pair of claims that cannot both be true. They group into nine disagreements: one incompatible (whether agents arrive in 2027), five tensions and three complementary. Here are two; the vault has all nine, both sides linked.
 
-One side of the first contradiction: Simon Allison's piece as our infographic summarises it, linked to the original.
+One side of the first disagreement: Simon Allison's piece as our infographic summarises it, linked to the original.
 
 **Meet audiences where they are, or bring them home.** Both sides agree that referrals from platforms and AI are falling. They differ on what to do.
 

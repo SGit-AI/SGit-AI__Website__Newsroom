@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.1** | 2026-12-12 | patch | 3,257 | front matter only (the text is unchanged) | this release | [what changed](how-our-agents-trust-each-other/v1.0.1.md) · [current](../how-our-agents-trust-each-other.md) |
+| **v1.0.1** | 2026-12-12 | patch | 3,257 | front matter only (the text is unchanged) | [`606ca5ad6`](https://github.com/SGit-AI/SGit-AI__Website/commit/606ca5ad6fab3fdd20fccc29cc6d197fbe8785ed) | [what changed](how-our-agents-trust-each-other/v1.0.1.md) · [current](../how-our-agents-trust-each-other.md) |
 | **v1.0.0** | 2026-12-12 | published | 3,257 | first published | [`80d275409`](https://github.com/SGit-AI/SGit-AI__Website/commit/80d27540902920f618a190a95a1494ebf468c102) |  |
 
 [← Back to the article](../how-our-agents-trust-each-other.md) · [All articles](../index.md)

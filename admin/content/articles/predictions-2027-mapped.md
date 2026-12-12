@@ -65,7 +65,7 @@ The themes are a reading, not a verdict. What they show is where the conversatio
 
 Read one at a time, each piece sounds sure of itself. Read together, they disagree. Of the 110 relations the analyst drew between pieces, 65 say one supports another, 21 that one extends another, and 24 that they disagree. After two outside reviews the analyst looked again at those 24: 17 are tensions, 6 are approaches that can work together, and 1 is a pair of claims that cannot both be true. They group into nine disagreements: one incompatible (whether agents arrive in 2027), five tensions and three complementary. Here are two; the vault has all nine, both sides linked.
 
-!shot p27-allison.webp | images/ | One side of the first contradiction: Simon Allison's piece as our infographic summarises it, linked to the original. | infographic
+!shot p27-allison.webp | images/ | One side of the first disagreement: Simon Allison's piece as our infographic summarises it, linked to the original. | infographic
 
 **Meet audiences where they are, or bring them home.** Both sides agree that referrals from platforms and AI are falling. They differ on what to do.
 
