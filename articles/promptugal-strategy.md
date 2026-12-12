@@ -205,6 +205,11 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#prompt
 - [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](predictions-2027-mapped.md) Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.
 - [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](inside-the-predictions-2027-vault.md) A guide to the public vault that maps Nieman Lab's 103 predictions for 2027: what is in it, how to open it, and the rules it keeps.
 
+### Continued by
+
+- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](why-pay-for-news.md) Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 625 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=625)

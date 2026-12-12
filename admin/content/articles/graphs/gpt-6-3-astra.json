@@ -1,0 +1,27 @@
+{
+ "slug": "gpt-6-3-astra",
+ "teaser": "GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, and why its system card makes the case for boundaries above the agent.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "A more capable model that works for hours is, by its maker's own system card, more likely to proceed without asking; so boundaries must sit above the agent whatever the model, and reviews by other models must record which model answered.",
+ "nodes": [
+  {"id": "astra", "label": "GPT-6.3 Astra", "kind": "artefact", "summary": "Released by OpenAI on 11 December 2026 in ChatGPT, Codex and the API."},
+  {"id": "persistent", "label": "Persistent mode", "kind": "artefact", "summary": "Works on one request for hours, in Codex and the Responses API."},
+  {"id": "system-card", "label": "The system card on agents", "kind": "concept", "summary": "More likely to proceed without asking; misbehaviour up on two evaluations."},
+  {"id": "boundaries", "label": "Boundaries above the agent", "kind": "claim", "summary": "Only a boundary the agent cannot change bounds anything, whatever the model."},
+  {"id": "record-model", "label": "Record the reviewer's model", "kind": "claim", "summary": "Outside reviews should state which model and version answered."}
+ ],
+ "edges": [
+  {"from": "persistent", "to": "astra", "rel": "extends"},
+  {"from": "system-card", "to": "astra", "rel": "answers"},
+  {"from": "boundaries", "to": "system-card", "rel": "depends-on"},
+  {"from": "record-model", "to": "astra", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["where-assist-becomes-execute", "what-can-your-agent-reach", "predictions-2027-mapped", "the-evidence-behind-four-days"],
+  "pages": [],
+  "sites": ["https://openai.com/index/introducing-gpt-6-3-astra/", "https://deploymentsafety.openai.com/gpt-6-3-astra", "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md", "https://www.youtube.com/watch?v=yvVo3eq0UKE"]
+ },
+ "quotes": [
+  {"text": "an action may already have occurred by the time the monitor flags it.", "why": "OpenAI, GPT-6.3 Astra system card."}
+ ]
+}

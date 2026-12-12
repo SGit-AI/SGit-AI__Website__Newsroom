@@ -146,7 +146,9 @@ Jeremiah Grossman's LinkedIn post on php2shell, written four days after the disc
 
 News & evidence[This article as a graph →](graphs.md#the-evidence-behind-four-days)
 
-No other article links here yet.
+### Continued by
+
+- [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](gpt-6-3-astra.md) GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, and why its system card makes the case for boundaries above the agent.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -85,7 +85,9 @@ Adelina Chalmers' post on LinkedIn and its table, "5 stages of a executive minds
 
 Startups & strategyNews & evidence[This article as a graph →](graphs.md#translate-the-assumption)
 
-No other article links here yet.
+### Continued by
+
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

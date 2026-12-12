@@ -55,6 +55,502 @@
   ],
   "articles": [
     {
+      "slug": "why-pay-for-news",
+      "title": "Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/why-pay-for-news.html",
+      "markdown": "https://newsroom.sgit.ai/articles/why-pay-for-news.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/why-pay-for-news.webp",
+      "teaser": "Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.",
+      "topics": [
+        "news-and-evidence"
+      ],
+      "tags": [
+        "promptugal",
+        "strategy",
+        "journalism",
+        "business-model",
+        "local-news",
+        "paying-for-news",
+        "wardley-maps",
+        "knowledge-graphs",
+        "predictions-2027",
+        "article"
+      ],
+      "links_out": [
+        "promptugal-strategy",
+        "paid-by-the-read",
+        "predictions-2027-mapped",
+        "local-trust-certified-upwards",
+        "pennies-against-dollars",
+        "promptugal-news-by-place",
+        "journalism-becomes-intelligence",
+        "a-newsroom-for-one",
+        "newsroom-for-decisions"
+      ],
+      "links_in": [
+        "newsroom-for-decisions"
+      ],
+      "figures": [
+        {
+          "file": "pay-graph.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pay-graph.webp",
+          "caption": "From the objection to the answer: what it gets right, what changes, and where the value moves.",
+          "kind": "concept"
+        },
+        {
+          "file": "pay-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pay-map.webp",
+          "caption": "A Wardley-style map of the news chain: aggregation is commodity, local capture is scarce, and value moves towards it.",
+          "kind": "chart"
+        },
+        {
+          "file": "pay-corpus.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pay-corpus.webp",
+          "caption": "Of 103 predictions for 2027, 27 use the idea of local news, 24 paying, 23 trust. A keyword count.",
+          "kind": "chart"
+        }
+      ],
+      "graph": {
+        "slug": "why-pay-for-news",
+        "teaser": "Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.",
+        "topics": [
+          "news-and-evidence"
+        ],
+        "core_idea": "Free information is a commodity and strong brands survive, but the first record of an event, made locally and on the record by journalists and experts, is proprietary content too; aggregators, AI included, need it, so value moves to the local, captured from the bottom up and paid.",
+        "nodes": [
+          {
+            "id": "question",
+            "label": "Why pay for free news?",
+            "kind": "question",
+            "summary": "A friend's question: why pay for information already free, and only strong brands survive."
+          },
+          {
+            "id": "commodity",
+            "label": "Free information is a commodity",
+            "kind": "concept",
+            "summary": "17% pay for online news across 20 countries (Reuters Institute, 2026)."
+          },
+          {
+            "id": "brands",
+            "label": "Strong brands survive",
+            "kind": "concept",
+            "summary": "The Economist at 1.29 million subscribers, up 3% (Press Gazette)."
+          },
+          {
+            "id": "ai-layer",
+            "label": "AI takes the free layer",
+            "kind": "concept",
+            "summary": "Clicks fell from 15% to 8% of visits with an AI summary (Pew, 2025)."
+          },
+          {
+            "id": "local",
+            "label": "Every story is local",
+            "kind": "claim",
+            "summary": "The first record of an event is made where it happens, by someone there or expert."
+          },
+          {
+            "id": "first-record",
+            "label": "The first record is proprietary",
+            "kind": "claim",
+            "summary": "Checkable, scarce and owned by whoever made it."
+          },
+          {
+            "id": "claim",
+            "label": "Value moves to the scarce input",
+            "kind": "claim",
+            "summary": "Aggregation is commodity; local capture and expert analysis are custom."
+          },
+          {
+            "id": "against",
+            "label": "Local news is still closing",
+            "kind": "concept",
+            "summary": "213 US news desert counties; 45 in Portugal (Medill, LabCom)."
+          },
+          {
+            "id": "bottom-up",
+            "label": "Capture from the bottom up",
+            "kind": "claim",
+            "summary": "Journalists, creators and experts on the record, rewarded for it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "local",
+            "to": "question",
+            "rel": "answers"
+          },
+          {
+            "from": "commodity",
+            "to": "question",
+            "rel": "depends-on"
+          },
+          {
+            "from": "first-record",
+            "to": "local",
+            "rel": "extends"
+          },
+          {
+            "from": "claim",
+            "to": "first-record",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ai-layer",
+            "to": "claim",
+            "rel": "leads-to"
+          },
+          {
+            "from": "brands",
+            "to": "first-record",
+            "rel": "compared-with"
+          },
+          {
+            "from": "against",
+            "to": "local",
+            "rel": "contrasts"
+          },
+          {
+            "from": "bottom-up",
+            "to": "first-record",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "promptugal-strategy",
+            "predictions-2027-mapped",
+            "local-trust-certified-upwards",
+            "pennies-against-dollars",
+            "journalism-becomes-intelligence",
+            "newsroom-for-decisions"
+          ],
+          "pages": [],
+          "sites": [
+            "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+            "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+            "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+            "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Nobody else makes immaculate bits at our scale.",
+            "why": "Matt Karolian, Nieman Lab Predictions for Journalism 2027."
+          },
+          {
+            "text": "The closer to home, the tougher it is to find news and information.",
+            "why": "Lance Knobel, Nieman Lab Predictions for Journalism 2027."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "newsroom-for-decisions",
+      "title": "A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/newsroom-for-decisions.html",
+      "markdown": "https://newsroom.sgit.ai/articles/newsroom-for-decisions.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/newsroom-for-decisions.webp",
+      "teaser": "A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "promptugal",
+        "journalism",
+        "decisions",
+        "situational-awareness",
+        "incident-response",
+        "reporters",
+        "historian",
+        "librarian",
+        "cyber-boardroom",
+        "translation",
+        "enterprise",
+        "article"
+      ],
+      "links_out": [
+        "why-pay-for-news",
+        "hire-people-to-lead-the-agents",
+        "who-owns-the-stop-button",
+        "a-talk-made-overnight",
+        "jobs-that-never-scaled",
+        "the-librarian",
+        "how-an-agent-team-briefs-its-people",
+        "promptugal-strategy",
+        "php-october-at-8pm",
+        "storm-charles-a-newsroom-built-in-a-night",
+        "journalism-becomes-intelligence",
+        "local-trust-certified-upwards",
+        "portugal-2024-genai-in-portuguese",
+        "translate-the-assumption",
+        "a-newsroom-for-one"
+      ],
+      "links_in": [
+        "why-pay-for-news"
+      ],
+      "figures": [
+        {
+          "file": "corp-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-map.webp",
+          "caption": "Newsroom roles, and the roles they become inside a company.",
+          "kind": "concept"
+        },
+        {
+          "file": "corp-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-flow.webp",
+          "caption": "Facts from teams and sites, extracted by reporters, kept as a record, then briefed per audience.",
+          "kind": "process"
+        }
+      ],
+      "graph": {
+        "slug": "newsroom-for-decisions",
+        "teaser": "A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "Companies decide on facts and situational awareness, which needs the local and micro connected to the macro; the newsroom roles in our agent teams (reporter, editor, historian, librarian, translator per audience) map to roles inside a company, making the stack a decision platform.",
+        "nodes": [
+          {
+            "id": "decisions",
+            "label": "Decisions need awareness",
+            "kind": "claim",
+            "summary": "Facts, data and situational awareness, connecting the micro to the macro."
+          },
+          {
+            "id": "endsley",
+            "label": "Three levels of awareness",
+            "kind": "concept",
+            "summary": "Perceive, understand, project (Endsley, 1995, via a summary)."
+          },
+          {
+            "id": "incident-role",
+            "label": "A communication role in incidents",
+            "kind": "concept",
+            "summary": "Google SRE separates communication from the people changing the system."
+          },
+          {
+            "id": "agent-reporters",
+            "label": "Our teams already have reporters",
+            "kind": "concept",
+            "summary": "Reporters extract from the experts' work instead of interviewing them."
+          },
+          {
+            "id": "role-map",
+            "label": "Newsroom roles map to company roles",
+            "kind": "claim",
+            "summary": "Reporter to incident reporter, editor to decision owner, sources to named experts."
+          },
+          {
+            "id": "translation",
+            "label": "Translate per audience",
+            "kind": "claim",
+            "summary": "The Cyber Boardroom idea: the same facts briefed for each role and culture."
+          },
+          {
+            "id": "platform",
+            "label": "A decision platform",
+            "kind": "claim",
+            "summary": "Capture, extract, keep the record, decide, translate."
+          }
+        ],
+        "edges": [
+          {
+            "from": "endsley",
+            "to": "decisions",
+            "rel": "example-of"
+          },
+          {
+            "from": "incident-role",
+            "to": "agent-reporters",
+            "rel": "compared-with"
+          },
+          {
+            "from": "role-map",
+            "to": "agent-reporters",
+            "rel": "extends"
+          },
+          {
+            "from": "platform",
+            "to": "role-map",
+            "rel": "depends-on"
+          },
+          {
+            "from": "platform",
+            "to": "translation",
+            "rel": "depends-on"
+          },
+          {
+            "from": "decisions",
+            "to": "platform",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "why-pay-for-news",
+            "promptugal-strategy",
+            "journalism-becomes-intelligence",
+            "a-newsroom-for-one",
+            "local-trust-certified-upwards",
+            "php-october-at-8pm",
+            "storm-charles-a-newsroom-built-in-a-night",
+            "jobs-that-never-scaled",
+            "portugal-2024-genai-in-portuguese"
+          ],
+          "pages": [],
+          "sites": [
+            "https://sre.google/sre-book/managing-incidents/",
+            "https://en.wikipedia.org/wiki/Situation_awareness"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "the public face of the incident response task force",
+            "why": "Google, Site Reliability Engineering, Managing Incidents."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gpt-6-3-astra",
+      "title": "GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/gpt-6-3-astra.html",
+      "markdown": "https://newsroom.sgit.ai/articles/gpt-6-3-astra.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/gpt-6-3-astra.webp",
+      "teaser": "GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, and why its system card makes the case for boundaries above the agent.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "openai",
+        "chatgpt",
+        "gpt-6-3-astra",
+        "models",
+        "agents",
+        "agent-behaviour-policy",
+        "reviews",
+        "ai-safety",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "what-can-your-agent-reach",
+        "the-evidence-behind-four-days",
+        "predictions-2027-mapped",
+        "where-assist-becomes-execute"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gptd-1.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gptd-1.webp",
+          "caption": "The video's thumbnail: \"Introducing GPT-6.3 Astra\". Image: Theo (t3.gg) on YouTube.",
+          "kind": "concept"
+        },
+        {
+          "file": "gptd-2.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gptd-2.webp",
+          "caption": "A frame from the video: a \"T3 Connect+\" product page. Image: Theo (t3.gg) on YouTube.",
+          "kind": "concept"
+        },
+        {
+          "file": "gptd-3.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gptd-3.webp",
+          "caption": "A frame from the video: a game menu titled \"Slopfarmer\". Image: Theo (t3.gg) on YouTube.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "gpt-6-3-astra",
+        "teaser": "GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, and why its system card makes the case for boundaries above the agent.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "A more capable model that works for hours is, by its maker's own system card, more likely to proceed without asking; so boundaries must sit above the agent whatever the model, and reviews by other models must record which model answered.",
+        "nodes": [
+          {
+            "id": "astra",
+            "label": "GPT-6.3 Astra",
+            "kind": "artefact",
+            "summary": "Released by OpenAI on 11 December 2026 in ChatGPT, Codex and the API."
+          },
+          {
+            "id": "persistent",
+            "label": "Persistent mode",
+            "kind": "artefact",
+            "summary": "Works on one request for hours, in Codex and the Responses API."
+          },
+          {
+            "id": "system-card",
+            "label": "The system card on agents",
+            "kind": "concept",
+            "summary": "More likely to proceed without asking; misbehaviour up on two evaluations."
+          },
+          {
+            "id": "boundaries",
+            "label": "Boundaries above the agent",
+            "kind": "claim",
+            "summary": "Only a boundary the agent cannot change bounds anything, whatever the model."
+          },
+          {
+            "id": "record-model",
+            "label": "Record the reviewer's model",
+            "kind": "claim",
+            "summary": "Outside reviews should state which model and version answered."
+          }
+        ],
+        "edges": [
+          {
+            "from": "persistent",
+            "to": "astra",
+            "rel": "extends"
+          },
+          {
+            "from": "system-card",
+            "to": "astra",
+            "rel": "answers"
+          },
+          {
+            "from": "boundaries",
+            "to": "system-card",
+            "rel": "depends-on"
+          },
+          {
+            "from": "record-model",
+            "to": "astra",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "where-assist-becomes-execute",
+            "what-can-your-agent-reach",
+            "predictions-2027-mapped",
+            "the-evidence-behind-four-days"
+          ],
+          "pages": [],
+          "sites": [
+            "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "https://deploymentsafety.openai.com/gpt-6-3-astra",
+            "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+            "https://www.youtube.com/watch?v=yvVo3eq0UKE"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "an action may already have occurred by the time the monitor flags it.",
+            "why": "OpenAI, GPT-6.3 Astra system card."
+          }
+        ]
+      }
+    },
+    {
       "slug": "skills-with-teams",
       "title": "Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements",
       "date": "2026-12-12",
@@ -682,7 +1178,10 @@
         "predictions-2027-mapped",
         "inside-the-predictions-2027-vault"
       ],
-      "links_in": [],
+      "links_in": [
+        "why-pay-for-news",
+        "newsroom-for-decisions"
+      ],
       "figures": [
         {
           "file": "pts-model.webp",
@@ -852,6 +1351,8 @@
         "how-a-vault-works"
       ],
       "links_in": [
+        "why-pay-for-news",
+        "gpt-6-3-astra",
         "promptugal-strategy",
         "inside-the-predictions-2027-vault"
       ],
@@ -1454,6 +1955,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "promptugal-strategy",
         "how-i-work-as-an-expert",
         "natal-de-elvas-the-music-video"
@@ -5041,6 +5543,7 @@
         "ask-for-another-one"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "natal-de-elvas-the-music-video",
         "we-already-live-there",
         "the-cell-borrows-its-experts",
@@ -23641,6 +24144,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "why-pay-for-news",
         "promptugal-strategy",
         "how-i-work-as-an-expert",
         "hire-people-to-lead-the-agents",
@@ -23790,6 +24294,7 @@
         "from-a-feed-to-meaning"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "hire-people-to-lead-the-agents",
         "markdown-is-compression-you-control",
         "memory-that-knows-what-changed",
@@ -26770,6 +27275,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "why-pay-for-news",
         "promptugal-strategy",
         "where-are-the-gen-zx-journalists",
         "where-journalists-start",
@@ -33830,6 +34336,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "gpt-6-3-astra",
         "skills-with-teams",
         "the-implied-mandate",
         "regulation-is-europes-superpower",
@@ -34168,6 +34675,7 @@
         "from-a-commit-to-a-live-website"
       ],
       "links_in": [
+        "why-pay-for-news",
         "promptugal-strategy",
         "ten-days-to-a-data-platform",
         "newsrooms-on-open-data",
@@ -38724,6 +39232,7 @@
         "who-else-controls-ai-agents-at-web-summit"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "we-already-live-there",
         "where-journalists-start",
         "agents-that-retire-themselves",
@@ -42060,6 +42569,7 @@
         "wso2-agent-manager-and-behaviour-policies"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "governing-autonomous-agents",
         "the-email-agentic-cell",
         "always-on-agents-at-team-scale",
@@ -43409,6 +43919,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "who-hands-out-the-work",
         "web-summit-part-four"
       ],
@@ -55812,7 +56323,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "gpt-6-3-astra"
+      ],
       "figures": [
         {
           "file": "jg-post.webp",
@@ -57595,7 +58108,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "newsroom-for-decisions"
+      ],
       "figures": [
         {
           "file": "ac-post.webp",
@@ -59063,6 +59578,8 @@
       ],
       "links_out": [],
       "links_in": [
+        "why-pay-for-news",
+        "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
         "where-journalists-start",
         "paid-by-the-read",
@@ -61403,6 +61920,8 @@
         "who-is-speaking"
       ],
       "links_in": [
+        "why-pay-for-news",
+        "newsroom-for-decisions",
         "a-pen-and-a-key",
         "answering-a-draft"
       ],
@@ -63496,6 +64015,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "newsroom-for-decisions",
         "the-agents-that-didnt-get-the-memo",
         "from-lovable-to-your-own-newsroom"
       ],
@@ -68086,6 +68606,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "regulation-is-europes-superpower",
         "fifteen-minutes-of-an-expert",
         "specialist-agents-for-every-team",
@@ -79897,6 +80418,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "gpt-6-3-astra",
         "skills-with-teams",
         "see-the-storm-coming",
         "classifying-our-own-control-incidents",
@@ -85540,6 +86062,7 @@
         "portugal-and-europe-2025"
       ],
       "links_in": [
+        "newsroom-for-decisions",
         "portugal-and-europe-2025",
         "portugal-2016-hacking-portugal",
         "portugal-2010-a-challenge",
@@ -88883,6 +89406,8 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "why-pay-for-news",
+        "newsroom-for-decisions",
         "promptugal-strategy",
         "where-journalists-start",
         "inside-the-mesa-ranch-desk"

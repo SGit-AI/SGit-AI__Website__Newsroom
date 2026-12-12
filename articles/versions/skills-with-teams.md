@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-12 | published | 1,627 | first published | this release | [current](../skills-with-teams.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,627 | first published | [`41fa0b17b`](https://github.com/SGit-AI/SGit-AI__Website/commit/41fa0b17b1117b220b2e95ab9ec2ecc95e380892) | [current](../skills-with-teams.md) |
 
 [← Back to the article](../skills-with-teams.md) · [All articles](../index.md)
 

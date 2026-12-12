@@ -1,0 +1,122 @@
+{
+  "slug": "newsroom-for-decisions",
+  "teaser": "A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "Companies decide on facts and situational awareness, which needs the local and micro connected to the macro; the newsroom roles in our agent teams (reporter, editor, historian, librarian, translator per audience) map to roles inside a company, making the stack a decision platform.",
+  "nodes": [
+    {
+      "id": "decisions",
+      "label": "Decisions need awareness",
+      "kind": "claim",
+      "summary": "Facts, data and situational awareness, connecting the micro to the macro."
+    },
+    {
+      "id": "endsley",
+      "label": "Three levels of awareness",
+      "kind": "concept",
+      "summary": "Perceive, understand, project (Endsley, 1995, via a summary)."
+    },
+    {
+      "id": "incident-role",
+      "label": "A communication role in incidents",
+      "kind": "concept",
+      "summary": "Google SRE separates communication from the people changing the system."
+    },
+    {
+      "id": "agent-reporters",
+      "label": "Our teams already have reporters",
+      "kind": "concept",
+      "summary": "Reporters extract from the experts' work instead of interviewing them."
+    },
+    {
+      "id": "role-map",
+      "label": "Newsroom roles map to company roles",
+      "kind": "claim",
+      "summary": "Reporter to incident reporter, editor to decision owner, sources to named experts."
+    },
+    {
+      "id": "translation",
+      "label": "Translate per audience",
+      "kind": "claim",
+      "summary": "The Cyber Boardroom idea: the same facts briefed for each role and culture."
+    },
+    {
+      "id": "platform",
+      "label": "A decision platform",
+      "kind": "claim",
+      "summary": "Capture, extract, keep the record, decide, translate."
+    }
+  ],
+  "edges": [
+    {
+      "from": "endsley",
+      "to": "decisions",
+      "rel": "example-of"
+    },
+    {
+      "from": "incident-role",
+      "to": "agent-reporters",
+      "rel": "compared-with"
+    },
+    {
+      "from": "role-map",
+      "to": "agent-reporters",
+      "rel": "extends"
+    },
+    {
+      "from": "platform",
+      "to": "role-map",
+      "rel": "depends-on"
+    },
+    {
+      "from": "platform",
+      "to": "translation",
+      "rel": "depends-on"
+    },
+    {
+      "from": "decisions",
+      "to": "platform",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "why-pay-for-news",
+      "promptugal-strategy",
+      "journalism-becomes-intelligence",
+      "a-newsroom-for-one",
+      "local-trust-certified-upwards",
+      "php-october-at-8pm",
+      "storm-charles-a-newsroom-built-in-a-night",
+      "jobs-that-never-scaled",
+      "portugal-2024-genai-in-portuguese"
+    ],
+    "pages": [],
+    "sites": [
+      "https://sre.google/sre-book/managing-incidents/",
+      "https://en.wikipedia.org/wiki/Situation_awareness"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "the public face of the incident response task force",
+      "why": "Google, Site Reliability Engineering, Managing Incidents."
+    }
+  ],
+  "figures": [
+    {
+      "file": "corp-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/corp-map.webp",
+      "caption": "Newsroom roles, and the roles they become inside a company.",
+      "kind": "concept"
+    },
+    {
+      "file": "corp-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/corp-flow.webp",
+      "caption": "Facts from teams and sites, extracted by reporters, kept as a record, then briefed per audience.",
+      "kind": "process"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+# A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide, sgit.ai
+
+> A large market for what we are doing with PrompTugal.news is internal, inside companies. Companies have to make decisions, and decisions can only be made with facts, data and situational awareness. You cannot have situational awareness if you cannot connect the local and the micro to the macro, and the larger the organisation, the more that matters. For years I wanted to hire journalists and reporters into my teams, because during an incident that is what you need: someone whose job is to understand what is going on. Our agent teams already have them, because a reporter turned out to be the way to get value out of what the experts made: we do not ask the expert to describe the thing; we let them define it and work on it, and then we extract the information from their work. Taken further, the stack, the workflows and the agentic flows of this newsroom become a decision platform, one that also translates the message for each audience, their role, culture and environment, which is the idea I started with The Cyber Boardroom. It is an idea, nothing is for sale, and every service named here is in beta.
+
+*Source: <https://newsroom.sgit.ai/articles/newsroom-for-decisions.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
+
+---
+
+[Home](../index.md) / [Articles](index.md) / A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide
+
+# A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide
+
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.0.0](versions/newsroom-for-decisions.md) · [newsroom v0.14.307](https://newsroom.sgit.ai/admin/versions.html) · promptugaljournalismdecisionssituational-awarenessincident-responsereportershistorianlibrariancyber-boardroomtranslationenterprisearticle
+
+***Abstract:** A large market for what we are doing with PrompTugal.news is internal, inside companies. Companies have to make decisions, and decisions can only be made with facts, data and situational awareness. You cannot have situational awareness if you cannot connect the local and the micro to the macro, and the larger the organisation, the more that matters. For years I wanted to hire journalists and reporters into my teams, because during an incident that is what you need: someone whose job is to understand what is going on. Our agent teams already have them, because a reporter turned out to be the way to get value out of what the experts made: we do not ask the expert to describe the thing; we let them define it and work on it, and then we extract the information from their work. Taken further, the stack, the workflows and the agentic flows of this newsroom become a decision platform, one that also translates the message for each audience, their role, culture and environment, which is the idea I started with The Cyber Boardroom. It is an idea, nothing is for sale, and every service named here is in beta.*
+
+Newsroom roles, and the roles they become inside a company.
+
+## In short
+
+- **A large market is inside companies.** Everything we do with news applies to an organisation, and the larger it is, the more it matters.
+- **Decisions need facts.** Facts, data and situational awareness, and that awareness needs the local and the micro connected to the macro.
+- **I always wanted journalists in my teams.** In an incident, the question is what is going on, and that is a reporter's question.
+- **Our agent teams already have reporters.** They extract the information from the experts' work, instead of asking the experts to describe it.
+- **The newsroom becomes a decision platform.** The record, the graph, the briefings and the translation for each audience.
+- **Translation is the part I started with The Cyber Boardroom:** the same facts, said for each reader's role, culture and environment.
+- **It is an idea.** Nothing is sold, and every service named here is in beta.
+
+## Decisions need situational awareness
+
+Companies exist to make decisions. Which product to ship, which supplier to drop, whether to shut a system down at two in the morning. And a decision can only be as good as the facts, the data and the situational awareness behind it.
+
+The term has a well known model behind it. Mica Endsley's 1995 paper in *Human Factors* describes situation awareness in three levels: perceiving the elements around you, understanding what they mean, and projecting what happens next ([Wikipedia's summary](https://en.wikipedia.org/wiki/Situation_awareness), citing Endsley, 1995). Each level depends on the one before: get the first wrong, and the projection is wrong too.
+
+The first level is where organisations fail. The facts exist, but they are local: in a team on call, at a site in another country, in a supplier's email, in a spreadsheet in finance. You cannot have situational awareness if you cannot connect the local and the micro to the macro. In a team of ten, people talk. In an organisation of ten thousand, the facts stay where they were made.
+
+A friend asked me why anyone would pay for information that is already free, and my answer was that [the power is in the local](why-pay-for-news.md). Inside a company it is the same: the value is in the facts nobody outside the team has seen yet.
+
+## Why I always wanted journalists
+
+One of the roles I always wanted to hire for my teams was journalists and reporters. Not for marketing. For incidents.
+
+During an incident, the hard question is not technical. It is: what is going on? Who knows what, what has been tried, what has changed in the last hour, and what do we tell the board, the engineers and the regulator? The people fixing the problem should not be the ones answering that, because every minute they spend writing updates is a minute away from the fix.
+
+Good incident practice already separates this. Google's SRE book describes a communication role in incident management as "the public face of the incident response task force", whose duties include "issuing periodic updates to the incident response team and stakeholders", while the operations team "should be the only group modifying the system" ([Managing Incidents](https://sre.google/sre-book/managing-incidents/)). That role is a reporter's job. I wanted it in every team, every day, not only when something breaks. When I said I was [ready for investment](hire-people-to-lead-the-agents.md), journalists and reporters were first on the list of people I want to hire.
+
+## Our agent teams already have reporters
+
+Our agentic teams have journalists, reporters, historians and librarians, and not because I planned it as an enterprise idea. They turned out to be the way to extract value from what the teams created.
+
+The pattern matters. We do not go to the subject matter expert and ask them to describe what they did. We let the expert define the thing and work on it, and then we extract the information from the work itself.
+
+Some examples from our own records:
+
+- **Four agents as guest writers.** When a reader asked who owns the stop button, four members of the book team answered in their own voices. Each section was written by this newsroom's journalist, briefed only with that member's own files and records, with every quote checked against the book's repository ([who owns the stop button](who-owns-the-stop-button.md)).
+- **A fact check in the night.** When twenty agents made the clips for our Black Hat Europe session overnight, the journalist checked every clip against the newsroom articles it came from, and a clip was corrected at 04:15 ([a talk made overnight](a-talk-made-overnight.md)).
+- **A historian that keeps the record.** The SG/Send team's historian has one mission: "Track every decision, spec change, and architectural evolution so the team always knows what was decided, why it was decided, and what it superseded" ([the jobs that never scaled](jobs-that-never-scaled.md)). Every company needs that sentence, and in my experience few have anyone doing it.
+- **A librarian for everything read.** library.promptugal.news, in beta, catalogues each item with its source, licence, evidence and links ([the librarian](the-librarian.md)).
+- **Briefs that copy across teams.** The book team's conductor wrote 35 briefs between 30 October and 2 November, each answering four questions in a fixed order, and the Web Summit team copied the method on 2 November ([how an agent team briefs its people](how-an-agent-team-briefs-its-people.md)).
+
+The expert stays the expert. The reporter does the work before and after, which is the work experts dislike and that never scaled.
+
+## The same newsroom, inside a company
+
+Look at a newsroom's roles and each one has a counterpart in an organisation. The reporter becomes the incident reporter, writing the facts while the work goes on. The editor becomes the decision owner, who decides and signs. On-the-record sources become named experts, whose work is the source. Local desks become teams and sites, where the micro facts are. The historian and the librarian become the company's record. And translation for readers becomes briefings for each audience.
+
+This is what [the strategy for PrompTugal.news](promptugal-strategy.md) describes for a public: be a source of data, with its history and its graph, and create content on top. Inside a company the sources are the teams, and the readers are the people who decide.
+
+Facts from teams and sites, extracted by reporters, kept as a record, then briefed per audience.
+
+## From the micro to the macro
+
+We have run this flow in public, on real events.
+
+When the php2shell vulnerabilities broke in October, a site was built in one day by two people and thirteen agents, from an evidence vault of 184 sources ([PHP October 2026, at 8pm](php-october-at-8pm.md)). At the bottom were the micro facts: the Dutch inventory of affected software had 724 rows, and 61 of them had a fix. At the top, the front page split by reader: fifteen of them, from a curious reader to a CISO and a CFO, each with an answer and a briefing. That is an incident response, written by a newsroom.
+
+When Storm Charles reached Lisbon during Web Summit, about thirty agents built a site overnight with a timeline, every decision and who made it, and every line labelled fact, evidence or hypothesis ([Storm Charles](storm-charles-a-newsroom-built-in-a-night.md)). Swap the storm for an outage, and that is the room a crisis team needs.
+
+Francesco Marconi's argument that journalism's advantage will come from how we observe the world led us to build [an observation desk](journalism-becomes-intelligence.md): observe, compare, check, report and update. And [local trust](local-trust-certified-upwards.md) is the same argument from the other side: the people closest to a place are the ones who can say whether a story about it is right. In a company, the team closest to the system is the one that can say whether the board's picture is right.
+
+## Translation for each audience
+
+The last step is the one I have cared about for a long time. The same facts have to reach a board member, an engineer, a regulator and a member of staff, and each of them needs a different first question.
+
+That is the idea behind The Cyber Boardroom, which I started before any of this. I demoed it live at OWASP Global AppSec EU in Lisbon on 28 June 2024, after two months of building it in the open: an assistant that explains cyber security to board members, in their language and at their level ([GenAI in Portuguese, in 2024](portugal-2024-genai-in-portuguese.md)). What I was exploring was translating content to someone's role, focus, objectives, understanding, language and culture, even the power dynamics in the room ([translate the assumption](translate-the-assumption.md)). Its public site, [thecyberboardroom.com](https://thecyberboardroom.com), shows a welcome page today, and I will not describe it further here.
+
+With LLMs this can now be done for every stakeholder. [A newsroom for one](a-newsroom-for-one.md) is the small version: a list for one reader, in an order, with why. The corporate version is the same facts, held once, briefed many times.
+
+## A decision platform
+
+Put it together and the stack, the workflows and the agentic flows of this newsroom become a decision platform:
+
+1. **Capture** the micro facts where they happen, from the work itself.
+2. **Extract** with reporters, so the experts keep working.
+3. **Keep the record,** with sources, history and a graph, maintained by a historian and a librarian.
+4. **Decide,** with an editor who owns the call.
+5. **Translate,** so each audience gets the facts in its own terms.
+
+Collecting and summarising text is becoming a commodity. What stays close to each company, and has to be built for it, is the extraction, the record and the translation.
+
+## What this does not claim
+
+- **It is an idea.** Nothing here is a product, and nothing is for sale.
+- **We do not run this inside any company today.** The examples are our own teams and our public newsroom.
+- **Every service named is in beta,** PrompTugal.news, the PHP and Storm Charles sites, the library and The Cyber Boardroom included.
+- **Agents do not replace people.** I want journalists and reporters to lead these teams.
+- **The Cyber Boardroom is described only from our own articles,** and its public page.
+
+## Where this comes from
+
+My own idea, as I explained it on 12 December 2026; written by this site's agent in my voice, and the argument and editorial responsibility are mine. Our records: [the strategy for PrompTugal.news](promptugal-strategy.md), [when journalism becomes intelligence](journalism-becomes-intelligence.md), [a newsroom for one](a-newsroom-for-one.md), [local trust](local-trust-certified-upwards.md), [ready for investment](hire-people-to-lead-the-agents.md), [who owns the stop button](who-owns-the-stop-button.md), [a talk made overnight](a-talk-made-overnight.md), [the jobs that never scaled](jobs-that-never-scaled.md), [the librarian](the-librarian.md), [how an agent team briefs its people](how-an-agent-team-briefs-its-people.md), [PHP October 2026, at 8pm](php-october-at-8pm.md), [Storm Charles](storm-charles-a-newsroom-built-in-a-night.md), [GenAI in Portuguese, in 2024](portugal-2024-genai-in-portuguese.md), [translate the assumption](translate-the-assumption.md), and the sibling article on why anyone pays for news. Outside sources, read on 12 December 2026: Google, *Site Reliability Engineering*, [Managing Incidents](https://sre.google/sre-book/managing-incidents/); [Situation awareness](https://en.wikipedia.org/wiki/Situation_awareness) on Wikipedia, citing M. R. Endsley, "Toward a theory of situation awareness in dynamic systems", *Human Factors* 37(1), 1995; and [thecyberboardroom.com](https://thecyberboardroom.com). The two figures were drawn for this article.
+
+## Threads
+
+Startups & strategy[This article as a graph →](graphs.md#newsroom-for-decisions)
+
+### Builds on
+
+- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](why-pay-for-news.md) Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+- [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](hire-people-to-lead-the-agents.md) I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.
+- [Who owns the stop button when it is not you? A reader asked, and four of the book's agents answer as guest writers, in their own voices, from their own records](who-owns-the-stop-button.md) A reader asked who owns the stop button when it is not the editor; four of the book's agents answer as guest writers.
+- [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](a-talk-made-overnight.md) Twenty agents made the clips, a city of 7,382 commits and the deck for a Black Hat talk in one night, checked and rebuilt.
+- [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](jobs-that-never-scaled.md) What never scaled is on-demand expertise: the before and after the meeting. Agents can now carry them, for any expert, anywhere.
+- [The librarian: my favourite agent, and why a data platform needs a library at its heart, a catalogue of everything PrompTugal.news has read, each item with its source, licence, evidence and links, a graph of how it all connects, an invitation to real librarians, and the next shelves, official sources and the law](the-librarian.md) The librarian, my favourite agent: a library at the heart of the data platform, every item catalogued, sourced and linked.
+- [How an agent team briefs its people: one JSON file, one PDF, four questions in a fixed order, copied from the book team to the Web Summit team in one night, the mistakes the method caught, and why this newsroom still briefs me in a chat](how-an-agent-team-briefs-its-people.md) How an agent team briefs its people: four questions in order, one JSON file and a PDF, copied from the book team to the Web Summit team in one night.
+- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](promptugal-strategy.md) PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
+- [PHP October 2026, at 8pm: where the php2shell story stands, and a guided tour of the site that tracks it, built in one day by a team of agents from an evidence vault anyone can read](php-october-at-8pm.md) Where the php2shell story stands at 8pm on 22 October, and a guided tour of the site built in one day to track it.
+- [Storm Charles, a newsroom built in a night: one person, about thirty agents and a weather face over a data room, where every figure carries its source, the time it was read, and whether it is a fact, evidence or our hypothesis](storm-charles-a-newsroom-built-in-a-night.md) Storm Charles: about thirty agents built a weather face over a data room in a night, every figure sourced, timed and labelled.
+- [When journalism becomes intelligence, built: an observation desk for one data-center buildout, from an atlas of 78 events to a community impact tracker, in a vault you can open](journalism-becomes-intelligence.md) Marconi's deck on journalism as intelligence, built as a working vault: 78 event types, an ontology, 17 observations and a community tracker, all synthetic.
+- [Local trust, certified upwards: why local and niche publishers should take everything that has become commodity, certify the big outlets' stories about their patch and be paid for it, and why stories, like software, need someone to maintain them](local-trust-certified-upwards.md) Local and niche publishers own the trust: take in commodity, certify the big outlets' local stories for pay, and keep stories maintained.
+- [GenAI in Portuguese, 2024: my OWASP Global AppSec talk in Lisbon, the first public demo of The Cyber Boardroom, slide by slide, with what two years of agents have confirmed and changed](portugal-2024-genai-in-portuguese.md) My 2024 OWASP talk in Lisbon: Portuguese as a programming language, provenance, graphs instead of RAG, and the first public demo of The Cyber Boardroom.
+- [Translate the assumption, not the vocabulary: Adelina Chalmers' five stages of a CTO's mindset, what they mean for how we brief boards on php2shell, and why a deck for every reader is communication with empathy](translate-the-assumption.md) Translate the assumption, not the vocabulary: five stages of a CTO's mindset, the PHP site's roles, and a deck for every reader.
+- [A newsroom for one: the reading list I send by email became the first page of this newsroom for the people I write to, so it now says what it is, shows what they have read, and asks for an answer](a-newsroom-for-one.md) The reading list I send by email is the first page people see of this newsroom, so it now explains itself, shows what was read, and asks for an answer.
+
+### Continued by
+
+- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](why-pay-for-news.md) Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+
+[All articles](index.md) · [All graphs](graphs.md)
+
+Article No. 630 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=630)
+
+**Posting this article on LinkedIn?** The cover is [newsroom-for-decisions.jpg](banners/newsroom-for-decisions.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (146 of 150 characters): A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness
+
+**Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
+
+[← All articles](index.md)
+
+
+---
+
+*[Site index for agents](../llms.txt) · [HTML version](https://newsroom.sgit.ai/articles/newsroom-for-decisions.html)*

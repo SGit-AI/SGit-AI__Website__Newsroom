@@ -1,0 +1,153 @@
+{
+  "slug": "why-pay-for-news",
+  "teaser": "Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.",
+  "topics": [
+    "news-and-evidence"
+  ],
+  "core_idea": "Free information is a commodity and strong brands survive, but the first record of an event, made locally and on the record by journalists and experts, is proprietary content too; aggregators, AI included, need it, so value moves to the local, captured from the bottom up and paid.",
+  "nodes": [
+    {
+      "id": "question",
+      "label": "Why pay for free news?",
+      "kind": "question",
+      "summary": "A friend's question: why pay for information already free, and only strong brands survive."
+    },
+    {
+      "id": "commodity",
+      "label": "Free information is a commodity",
+      "kind": "concept",
+      "summary": "17% pay for online news across 20 countries (Reuters Institute, 2026)."
+    },
+    {
+      "id": "brands",
+      "label": "Strong brands survive",
+      "kind": "concept",
+      "summary": "The Economist at 1.29 million subscribers, up 3% (Press Gazette)."
+    },
+    {
+      "id": "ai-layer",
+      "label": "AI takes the free layer",
+      "kind": "concept",
+      "summary": "Clicks fell from 15% to 8% of visits with an AI summary (Pew, 2025)."
+    },
+    {
+      "id": "local",
+      "label": "Every story is local",
+      "kind": "claim",
+      "summary": "The first record of an event is made where it happens, by someone there or expert."
+    },
+    {
+      "id": "first-record",
+      "label": "The first record is proprietary",
+      "kind": "claim",
+      "summary": "Checkable, scarce and owned by whoever made it."
+    },
+    {
+      "id": "claim",
+      "label": "Value moves to the scarce input",
+      "kind": "claim",
+      "summary": "Aggregation is commodity; local capture and expert analysis are custom."
+    },
+    {
+      "id": "against",
+      "label": "Local news is still closing",
+      "kind": "concept",
+      "summary": "213 US news desert counties; 45 in Portugal (Medill, LabCom)."
+    },
+    {
+      "id": "bottom-up",
+      "label": "Capture from the bottom up",
+      "kind": "claim",
+      "summary": "Journalists, creators and experts on the record, rewarded for it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "local",
+      "to": "question",
+      "rel": "answers"
+    },
+    {
+      "from": "commodity",
+      "to": "question",
+      "rel": "depends-on"
+    },
+    {
+      "from": "first-record",
+      "to": "local",
+      "rel": "extends"
+    },
+    {
+      "from": "claim",
+      "to": "first-record",
+      "rel": "leads-to"
+    },
+    {
+      "from": "ai-layer",
+      "to": "claim",
+      "rel": "leads-to"
+    },
+    {
+      "from": "brands",
+      "to": "first-record",
+      "rel": "compared-with"
+    },
+    {
+      "from": "against",
+      "to": "local",
+      "rel": "contrasts"
+    },
+    {
+      "from": "bottom-up",
+      "to": "first-record",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "promptugal-strategy",
+      "predictions-2027-mapped",
+      "local-trust-certified-upwards",
+      "pennies-against-dollars",
+      "journalism-becomes-intelligence",
+      "newsroom-for-decisions"
+    ],
+    "pages": [],
+    "sites": [
+      "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+      "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+      "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Nobody else makes immaculate bits at our scale.",
+      "why": "Matt Karolian, Nieman Lab Predictions for Journalism 2027."
+    },
+    {
+      "text": "The closer to home, the tougher it is to find news and information.",
+      "why": "Lance Knobel, Nieman Lab Predictions for Journalism 2027."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pay-graph.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pay-graph.webp",
+      "caption": "From the objection to the answer: what it gets right, what changes, and where the value moves.",
+      "kind": "concept"
+    },
+    {
+      "file": "pay-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pay-map.webp",
+      "caption": "A Wardley-style map of the news chain: aggregation is commodity, local capture is scarce, and value moves towards it.",
+      "kind": "chart"
+    },
+    {
+      "file": "pay-corpus.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pay-corpus.webp",
+      "caption": "Of 103 predictions for 2027, 27 use the idea of local news, 24 paying, 23 trust. A keyword count.",
+      "kind": "chart"
+    }
+  ]
+}
