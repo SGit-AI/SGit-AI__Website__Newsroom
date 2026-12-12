@@ -73,6 +73,67 @@
   ],
   "articles": [
     {
+      "slug": "skills-with-teams",
+      "title": "Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements",
+      "date": "2026-12-12",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/skills-with-teams.html",
+      "markdown": "https://newsroom.sgit.ai/articles/skills-with-teams.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/skills-with-teams.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/skills-with-teams.json",
+      "teaser": "Skills with teams: a skill sold with an Agent Behaviour Policy and a team of agents that checks its outputs. An idea, in beta.",
+      "summary": "Skills with teams is a new idea for how we deliver: deliver, and sell, particular skills. Today a skill is a set of instructions a model loads. It says what to do, and it makes no promise about what comes out, about what it can reach where it runs, or about who checks. That is fine for a skill I use myself, and not enough for a skill someone buys. A buyer cares about outputs, and outputs need the non-functional requirements: security, review, tests and a record. So a skill with a team is three things together: the skill, pinned and read in full; an Agent Behaviour Policy that says what it may reach and whether each action can be undone; and a team of checking agents, for security, review, tests and provenance, that enforce that policy on every output. The team is the non-functional requirements. A buyer gets outputs that were checked, a policy they can read before they buy, and a signed record of what ran. I walk through one example, Cloudflare's security audit skill from Charlie Hills' Claude Skills Pyramid, on its own and with a team. It is an idea and in beta, and the first candidates come from skills we have already read in depth.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "skills",
+        "skills-with-teams",
+        "claude-skills",
+        "behaviour-policies",
+        "agent-behaviour-policy",
+        "non-functional-requirements",
+        "specialist-agents",
+        "review",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "claude-skills-pyramid-mapped",
+      "title": "The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it",
+      "date": "2026-12-12",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/claude-skills-pyramid-mapped.html",
+      "markdown": "https://newsroom.sgit.ai/articles/claude-skills-pyramid-mapped.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/claude-skills-pyramid-mapped.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/claude-skills-pyramid-mapped.json",
+      "teaser": "Charlie Hills' Claude Skills Pyramid, 40 skills with 3.8M+ stars, mapped to how we work: 1 to check, 7 to use, 20 to learn from, 12 not for us.",
+      "summary": "Charlie Hills sorted 40 Claude skills from GitHub into a pyramid of five tiers, picked by stars and growth, and it is a good list. I asked for every one of the 40 repositories to be found and read, and mapped each against how we use skills today. We have written our own skills, eight of them, but we use few skills written by others, and we owe ourselves a skills check: Anthropic's own skills, seven of which share names with the general bundle in our sessions, are the first thing it should read. Seven we should use, each after a behaviour policy and a pinned copy: Matt Pocock's skills (grill-me), Cloudflare's security audit, graphify in code-only mode, an FFmpeg skill with no cloud and no keys, a diagram skill, a design skill with no scripts, and Jane Street's Socratic tutor. Twenty we can learn from, and twelve are not for us, because of their reach or fit, not their quality. Together the 40 had 3,837,837 stars when we read them, which matches his 3.8M+. I read three in depth: grill-me is instructions only and a person must call it; Cloudflare's audit asks before it sends anything out; graphify keeps code local but installs itself unpinned while its hooks are pinned. A skill is code and instructions loaded into an agent with that agent's reach, so the same rule applies as for any dependency: a pinned copy, read in full, a policy, a licence decided by a person, and a signed commit. And the bigger job is ours: much of what our agents do should become skills, starting with our developer relations work. Skills with teams, a skill you can deliver and sell, gets an article of its own.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "skills",
+        "claude-skills",
+        "supply-chain",
+        "behaviour-policies",
+        "licence-to-operate",
+        "specialist-agents",
+        "skills-with-teams",
+        "agile-cells",
+        "review",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "how-our-agents-trust-each-other",
       "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
       "date": "2026-12-12",

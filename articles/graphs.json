@@ -55,6 +55,358 @@
   ],
   "articles": [
     {
+      "slug": "skills-with-teams",
+      "title": "Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/skills-with-teams.html",
+      "markdown": "https://newsroom.sgit.ai/articles/skills-with-teams.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/skills-with-teams.webp",
+      "teaser": "Skills with teams: a skill sold with an Agent Behaviour Policy and a team of agents that checks its outputs. An idea, in beta.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "skills",
+        "skills-with-teams",
+        "claude-skills",
+        "behaviour-policies",
+        "agent-behaviour-policy",
+        "non-functional-requirements",
+        "specialist-agents",
+        "review",
+        "article"
+      ],
+      "links_out": [
+        "claude-skills-pyramid-mapped",
+        "skill-behaviour-policy",
+        "governing-autonomous-agents",
+        "where-assist-becomes-execute",
+        "what-can-your-agent-reach",
+        "specialist-agents-for-every-team",
+        "three-policies-for-an-agent"
+      ],
+      "links_in": [
+        "claude-skills-pyramid-mapped"
+      ],
+      "figures": [
+        {
+          "file": "swt-team.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swt-team.webp",
+          "caption": "A skill on its own, and the same skill with its policy and a team of checking agents around its outputs.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "skills-with-teams",
+        "teaser": "Skills with teams: a skill sold with an Agent Behaviour Policy and a team of agents that checks its outputs. An idea, in beta.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "A skill is instructions with no promise about its outputs; to deliver and sell one, it needs an Agent Behaviour Policy and a team of checking agents that enforce the non-functional requirements (security, review, tests, provenance) on every output.",
+        "nodes": [
+          {
+            "id": "skill",
+            "label": "A skill",
+            "kind": "artefact",
+            "summary": "Instructions a model loads, running with the reach of the agent that loads it."
+          },
+          {
+            "id": "skill-with-team",
+            "label": "Skill with a team",
+            "kind": "claim",
+            "summary": "The skill, its Agent Behaviour Policy and a team of checking agents, delivered together."
+          },
+          {
+            "id": "nfr-team",
+            "label": "The team is the non-functional requirements",
+            "kind": "claim",
+            "summary": "Security, review, tests and provenance, enforced on outputs from outside the skill."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "method",
+            "summary": "What the skill may reach, and the undo class of each action."
+          },
+          {
+            "id": "cf-audit",
+            "label": "Cloudflare security audit",
+            "kind": "example",
+            "summary": "Read at commit b76cf16; findings are leads until review and tests confirm them."
+          },
+          {
+            "id": "buyer-gets",
+            "label": "What a buyer gets",
+            "kind": "claim",
+            "summary": "Checked outputs, a readable policy and a signed record."
+          }
+        ],
+        "edges": [
+          {
+            "from": "skill-with-team",
+            "to": "skill",
+            "rel": "extends"
+          },
+          {
+            "from": "skill-with-team",
+            "to": "nfr-team",
+            "rel": "depends-on"
+          },
+          {
+            "from": "skill-with-team",
+            "to": "abp",
+            "rel": "depends-on"
+          },
+          {
+            "from": "cf-audit",
+            "to": "skill-with-team",
+            "rel": "example-of"
+          },
+          {
+            "from": "skill-with-team",
+            "to": "buyer-gets",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "claude-skills-pyramid-mapped",
+            "skill-behaviour-policy",
+            "governing-autonomous-agents",
+            "where-assist-becomes-execute",
+            "what-can-your-agent-reach",
+            "specialist-agents-for-every-team",
+            "three-policies-for-an-agent"
+          ],
+          "pages": [],
+          "sites": [
+            "https://abp.sgit.ai/what-is-an-abp/index.html",
+            "https://github.com/cloudflare/security-audit-skill"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "Findings are strong leads from reading the code, not proof",
+            "why": "cloudflare/security-audit-skill, README."
+          },
+          {
+            "text": "the one step that sends data out",
+            "why": "cloudflare/security-audit-skill, SKILL.md."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "claude-skills-pyramid-mapped",
+      "title": "The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it",
+      "date": "2026-12-12",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/claude-skills-pyramid-mapped.html",
+      "markdown": "https://newsroom.sgit.ai/articles/claude-skills-pyramid-mapped.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/claude-skills-pyramid-mapped.webp",
+      "teaser": "Charlie Hills' Claude Skills Pyramid, 40 skills with 3.8M+ stars, mapped to how we work: 1 to check, 7 to use, 20 to learn from, 12 not for us.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "skills",
+        "claude-skills",
+        "supply-chain",
+        "behaviour-policies",
+        "licence-to-operate",
+        "specialist-agents",
+        "skills-with-teams",
+        "agile-cells",
+        "review",
+        "article"
+      ],
+      "links_out": [
+        "skill-behaviour-policy",
+        "a-policy-for-every-skill",
+        "multica-debriefed",
+        "four-principles-in-one-file",
+        "hooks-are-kernel-code",
+        "skills-with-teams",
+        "give-your-agents-a-licence",
+        "how-our-agents-trust-each-other",
+        "specialist-agents-for-every-team",
+        "the-cell-borrows-its-experts",
+        "the-first-licences-to-operate"
+      ],
+      "links_in": [
+        "skills-with-teams"
+      ],
+      "figures": [
+        {
+          "file": "skl-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/skl-map.webp",
+          "caption": "The 40 skills of the pyramid by tier, placed in our four groups: 1 to check, 7 should use, 20 learn from, 12 not for us.",
+          "kind": "chart"
+        },
+        {
+          "file": "skl-stars.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/skl-stars.webp",
+          "caption": "Stars on GitHub for the 40 repositories, read 12 December 2026, coloured by our group. 3,837,837 in all.",
+          "kind": "chart"
+        },
+        {
+          "file": "skl-gate.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/skl-gate.webp",
+          "caption": "Five steps before an agent may load a skill: pin, read, policy, licence, signed commit.",
+          "kind": "process"
+        }
+      ],
+      "graph": {
+        "slug": "claude-skills-pyramid-mapped",
+        "teaser": "Charlie Hills' Claude Skills Pyramid, 40 skills with 3.8M+ stars, mapped to how we work: 1 to check, 7 to use, 20 to learn from, 12 not for us.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "A popular list of 40 Claude skills, credited to Charlie Hills, read repository by repository against how we use skills: we write our own skills but use few by others and owe ourselves a skills check, much of the value is in ideas, a few skills are worth running after a behaviour policy and a pinned copy, and every skill, being code and instructions loaded with an agent's reach, needs the same gate as any dependency before our agents load it.",
+        "nodes": [
+          {
+            "id": "skills-pyramid",
+            "label": "The Claude Skills Pyramid",
+            "kind": "artefact",
+            "summary": "Charlie Hills' 40 skills from GitHub in five tiers, picked by stars and growth, 11 December 2026."
+          },
+          {
+            "id": "four-groups",
+            "label": "Four groups",
+            "kind": "method",
+            "summary": "Ours to check 1, should use 7, learn from 20, not for us 12, each with a reason."
+          },
+          {
+            "id": "grill-me",
+            "label": "Grill-me",
+            "kind": "example",
+            "summary": "Instructions only, user-invoked; asks decisions in rounds and finds facts itself."
+          },
+          {
+            "id": "security-audit",
+            "label": "Cloudflare's security audit skill",
+            "kind": "example",
+            "summary": "Declares its reach and asks before package names leave; estimates its own cost."
+          },
+          {
+            "id": "graphify",
+            "label": "Graphify",
+            "kind": "example",
+            "summary": "Local code graphs; unpinned install beside pinned hooks; backend chosen by whichever key is set."
+          },
+          {
+            "id": "skill-gate",
+            "label": "Before an agent loads a skill",
+            "kind": "method",
+            "summary": "Pin, read in full, behaviour policy, a person decides the licence, signed commit named on the licence."
+          },
+          {
+            "id": "skills-check",
+            "label": "The skills check we owe",
+            "kind": "method",
+            "summary": "Eight skills of our own, few by others; a check, then a skill per agent, developer relations first."
+          },
+          {
+            "id": "skills-with-teams",
+            "label": "Skills with teams",
+            "kind": "claim",
+            "summary": "A skill to deliver and sell needs an Agent Behaviour Policy and a team that enforces it."
+          },
+          {
+            "id": "skill-as-dependency",
+            "label": "A skill is a dependency",
+            "kind": "claim",
+            "summary": "Code and instructions loaded into an agent with that agent's reach."
+          }
+        ],
+        "edges": [
+          {
+            "from": "four-groups",
+            "to": "skills-pyramid",
+            "rel": "extends"
+          },
+          {
+            "from": "grill-me",
+            "to": "four-groups",
+            "rel": "example-of"
+          },
+          {
+            "from": "security-audit",
+            "to": "four-groups",
+            "rel": "example-of"
+          },
+          {
+            "from": "graphify",
+            "to": "four-groups",
+            "rel": "example-of"
+          },
+          {
+            "from": "skill-gate",
+            "to": "skill-as-dependency",
+            "rel": "depends-on"
+          },
+          {
+            "from": "skills-check",
+            "to": "skill-gate",
+            "rel": "depends-on"
+          },
+          {
+            "from": "skills-with-teams",
+            "to": "skill-as-dependency",
+            "rel": "extends"
+          },
+          {
+            "from": "graphify",
+            "to": "skill-gate",
+            "rel": "compared-with"
+          }
+        ],
+        "links": {
+          "articles": [
+            "skills-with-teams",
+            "skill-behaviour-policy",
+            "a-policy-for-every-skill",
+            "multica-debriefed",
+            "four-principles-in-one-file",
+            "hooks-are-kernel-code",
+            "specialist-agents-for-every-team",
+            "the-cell-borrows-its-experts",
+            "give-your-agents-a-licence",
+            "the-first-licences-to-operate",
+            "how-our-agents-trust-each-other"
+          ],
+          "pages": [],
+          "sites": [
+            "https://www.linkedin.com/posts/i-sorted-40-claude-skills-from-github-into-share-7537128252025262080-O_ia/",
+            "https://charliehills.ai/guides/claude-skills-pyramid",
+            "https://github.com/mattpocock/skills",
+            "https://github.com/cloudflare/security-audit-skill",
+            "https://github.com/Graphify-Labs/graphify",
+            "https://github.com/anthropics/skills"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "I picked them by stars and growth",
+            "why": "Charlie Hills, LinkedIn, 11 December 2026."
+          },
+          {
+            "text": "Finding _facts_ is your job, never the user's",
+            "why": "mattpocock/skills, the grilling skill."
+          },
+          {
+            "text": "the one step that sends data out (public package names and versions): ask the user first.",
+            "why": "cloudflare/security-audit-skill, SKILL.md."
+          },
+          {
+            "text": "it does not make injection impossible, but changes it from \"works on first try\" to \"requires evasion.\"",
+            "why": "Graphify-Labs/graphify, SECURITY.md."
+          }
+        ]
+      }
+    },
+    {
       "slug": "how-our-agents-trust-each-other",
       "title": "How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished",
       "date": "2026-12-12",
@@ -106,7 +458,9 @@
         "local-trust-certified-upwards",
         "own-the-stack-and-the-trust"
       ],
-      "links_in": [],
+      "links_in": [
+        "claude-skills-pyramid-mapped"
+      ],
       "figures": [
         {
           "file": "aat-two-agents.webp",
@@ -2038,6 +2392,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "how-our-agents-trust-each-other",
         "how-i-work-as-an-expert",
         "the-refund-desk-proof",
@@ -4122,6 +4477,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "how-i-work-as-an-expert",
         "natal-de-elvas-the-music-video",
         "hire-people-to-lead-the-agents",
@@ -4844,6 +5200,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "how-our-agents-trust-each-other",
         "the-refund-desk-proof",
         "give-your-agents-a-licence",
@@ -6272,6 +6629,7 @@
         "are-hooks-the-sweet-spot"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "the-board-without-a-server",
         "repos-built-to-be-used",
         "four-principles-in-one-file"
@@ -6479,6 +6837,7 @@
         "types-seats-and-sessions"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "repos-built-to-be-used",
         "multica-debriefed"
       ],
@@ -10745,6 +11104,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "skills-with-teams",
         "promptugal-strategy",
         "give-your-agents-a-licence",
         "every-rule-needs-a-control",
@@ -31419,6 +31779,8 @@
         "selling-mini-agentic-teams"
       ],
       "links_in": [
+        "skills-with-teams",
+        "claude-skills-pyramid-mapped",
         "the-cell-borrows-its-experts",
         "team-topologies-for-agents",
         "two-software-factories",
@@ -33468,6 +33830,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "skills-with-teams",
         "the-implied-mandate",
         "regulation-is-europes-superpower",
         "classifying-our-own-control-incidents",
@@ -79534,6 +79897,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "skills-with-teams",
         "see-the-storm-coming",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
@@ -80759,6 +81123,7 @@
         "agency-is-not-a-yes"
       ],
       "links_in": [
+        "skills-with-teams",
         "a-crm-to-run-agile-cells",
         "false-positives-and-the-harness",
         "jose-botas-two-agent-apps",
@@ -92196,6 +92561,8 @@
         "chainguard-mapped"
       ],
       "links_in": [
+        "skills-with-teams",
+        "claude-skills-pyramid-mapped",
         "multica-debriefed",
         "free-to-copy-paid-at-the-source",
         "a-briefing-for-the-ciso-summit",
@@ -92929,6 +93296,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "route-the-reads",
         "introducing-sharness",
         "how-a-memo-becomes-a-release",
@@ -95246,6 +95614,7 @@
         "riskmandate-ten-questions"
       ],
       "links_in": [
+        "claude-skills-pyramid-mapped",
         "multica-debriefed",
         "four-principles-in-one-file",
         "coding-standards-are-behaviour-policies",

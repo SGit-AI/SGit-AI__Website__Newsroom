@@ -192,6 +192,10 @@ Agents & policy[This article as a graph →](graphs.md#how-our-agents-trust-each
 - [Local trust, certified upwards: why local and niche publishers should take everything that has become commodity, certify the big outlets' stories about their patch and be paid for it, and why stories, like software, need someone to maintain them](local-trust-certified-upwards.md) Local and niche publishers own the trust: take in commodity, certify the big outlets' local stories for pay, and keep stories maintained.
 - [Own the stack, and the trust: a reply to Bert Kok on who gets paid for journalism when AI sits between the newsroom and the reader, with agents that augment journalists rather than replace them, and a tour of what we have built](own-the-stack-and-the-trust.md) A reply to Bert Kok: agents that augment journalists, publishers that own the now cheap stack, and the reader's trust above all.
 
+### Continued by
+
+- [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](claude-skills-pyramid-mapped.md) Charlie Hills' Claude Skills Pyramid, 40 skills with 3.8M+ stars, mapped to how we work: 1 to check, 7 to use, 20 to learn from, 12 not for us.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 626 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=626)

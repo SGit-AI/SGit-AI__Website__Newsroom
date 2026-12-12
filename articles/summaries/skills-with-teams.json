@@ -1,0 +1,86 @@
+{
+ "slug": "skills-with-teams",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 210,
+   "line": "Skills with teams is a new idea for how…",
+   "para": "Skills with teams is a new idea for how we deliver: deliver, and sell, particular skills. Today a skill is a set of instructions a model loads. It says what to do, and it makes no promise about what comes out, about what it can reach where it runs, or about who checks.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 124,
+   "line": "A new idea: sell a skill with its policy and a team of agents that checks its outputs.",
+   "para": "A skill today is instructions a model loads, with no promise about outputs. A skill with a team adds an Agent Behaviour Policy and checking agents. The team is the non-functional requirements.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "skill-today",
+   "label": "What a skill is today",
+   "words": 109,
+   "line": "A skill is a folder of instructions; it runs with the reach of the agent that loads it.",
+   "para": "In Claude's format a skill is a SKILL.md file, sometimes with scripts. When it goes wrong, nothing in the skill notices. Whatever the agent can reach, the skill's instructions can reach too.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "not-a-product",
+   "label": "Why a skill alone is not a product",
+   "words": 172,
+   "line": "A skill cannot say what its outputs will be like, what it can reach, or who checks.",
+   "para": "Cloudflare's audit calls its findings leads, not proof. Of 899 public skills we checked, 812 could reach beyond their own scripts. Outputs need the non-functional requirements, and none of them is in the folder.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "skill-with-team",
+   "label": "What a skill with a team is",
+   "words": 250,
+   "line": "The skill, pinned; its Agent Behaviour Policy; and a team for security, review, tests and provenance.",
+   "para": "The policy says what the skill may reach and whether each action can be undone. Four checking agents enforce it on every output. The team is the non-functional requirements of the skill.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "buyer",
+   "label": "What a buyer gets",
+   "words": 91,
+   "line": "Checked outputs, a policy to read before buying, and a signed record of what ran.",
+   "para": "Each output carries the checks it passed and failed. The record is produced by the work itself. There is no promise that every output is right; the checks narrow the risk.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "example",
+   "label": "One example: Cloudflare's security audit",
+   "words": 316,
+   "line": "Cloudflare's security audit, first as a skill and then with a policy and a team.",
+   "para": "On its own the skill asks before data leaves and calls findings leads. With a team, the policy bounds what it sends and spends, and review, tests and provenance turn leads into findings with evidence.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What we do next",
+   "words": 125,
+   "line": "First candidates are skills we read in depth; we try them on our own repositories first.",
+   "para": "Cloudflare's audit and grill-me come first, each with a policy and a team from agents we already run. We start on our own repositories, with the skills check. Only then would we ask about selling one.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 65,
+   "line": "An idea in beta: nothing built, sold or priced, and the example is a design.",
+   "para": "A checked output is not a proven one. We have read Cloudflare's skill, not run it, and a person decides on its licence.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 55,
+   "line": "My notes, Cloudflare's skill at a named commit, the pyramid article and abp.sgit.ai.",
+   "para": "The quotes come from Cloudflare's README and SKILL.md at commit b76cf16. Star counts are those read for the pyramid article. Earlier articles are linked where they are used.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

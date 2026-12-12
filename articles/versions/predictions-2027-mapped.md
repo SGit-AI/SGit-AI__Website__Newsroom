@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-12 | minor | 2,803 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](predictions-2027-mapped/v1.3.0.md) · [current](../predictions-2027-mapped.md) |
+| **v1.3.0** | 2026-12-12 | minor | 2,803 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`f97de85f7`](https://github.com/SGit-AI/SGit-AI__Website/commit/f97de85f78723abc3118f4eee59e4ca654076849) | [what changed](predictions-2027-mapped/v1.3.0.md) · [current](../predictions-2027-mapped.md) |
 | **v1.2.0** | 2026-12-12 | minor | 2,803 | +133 / −21 words; 10 changed, 0 added, 0 removed paragraphs | [`606ca5ad6`](https://github.com/SGit-AI/SGit-AI__Website/commit/606ca5ad6fab3fdd20fccc29cc6d197fbe8785ed) | [what changed](predictions-2027-mapped/v1.2.0.md) |
 | **v1.1.0** | 2026-12-12 | minor | 2,691 | +400 / −63 words; 9 changed, 9 added, 2 removed paragraphs | [`80d275409`](https://github.com/SGit-AI/SGit-AI__Website/commit/80d27540902920f618a190a95a1494ebf468c102) | [what changed](predictions-2027-mapped/v1.1.0.md) |
 | **v1.0.0** | 2026-12-11 | published | 2,365 | first published | [`066ccc5a0`](https://github.com/SGit-AI/SGit-AI__Website/commit/066ccc5a01ef5ded1fd9639caf8d269e910a251a) |  |

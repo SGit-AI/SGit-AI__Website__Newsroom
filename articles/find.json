@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 202,
+   "count": 204,
    "secondary_count": 165,
    "series": [
     "nadella-answer",
@@ -75,7 +75,7 @@
     }
    ],
    "count": 94,
-   "secondary_count": 128,
+   "secondary_count": 130,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -186,7 +186,7 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 388,
+  "agents-and-policy": 390,
   "vaults-and-method": 145,
   "news-and-evidence": 101,
   "startups-and-strategy": 253,
@@ -202,7 +202,7 @@
    "absorbs": [
     [
      "agent-behaviour-policy",
-     74
+     75
     ],
     [
      "agent-behaviour-policies",
@@ -257,7 +257,7 @@
      1
     ]
    ],
-   "count": 80
+   "count": 81
   },
   {
    "id": "blast-radius",
@@ -391,7 +391,7 @@
     ],
     [
      "licence-to-operate",
-     13
+     14
     ],
     [
      "insurance",
@@ -402,7 +402,7 @@
      8
     ]
    ],
-   "count": 44
+   "count": 45
   },
   {
    "id": "threat-modelling",
@@ -637,7 +637,7 @@
     ],
     [
      "skills",
-     5
+     7
     ],
     [
      "sessions",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 56
+   "count": 58
   },
   {
    "id": "multi-agent",
@@ -1755,7 +1755,7 @@
    "absorbs": [
     [
      "supply-chain",
-     12
+     13
     ],
     [
      "food",
@@ -1766,13 +1766,13 @@
      1
     ]
    ],
-   "count": 12
+   "count": 13
   }
  ],
  "rejected": [
   [
    "article",
-   617,
+   619,
    "format"
   ],
   [
@@ -2105,7 +2105,7 @@
   ],
   [
    "agile-cells",
-   16
+   17
   ],
   [
    "ai-act",
@@ -2381,7 +2381,7 @@
   ],
   [
    "behaviour-policies",
-   43
+   45
   ],
   [
    "behaviour-policy",
@@ -2618,6 +2618,10 @@
   [
    "claude-motion",
    1
+  ],
+  [
+   "claude-skills",
+   2
   ],
   [
    "cloudflare",
@@ -4201,7 +4205,7 @@
   ],
   [
    "non-functional-requirements",
-   6
+   7
   ],
   [
    "oauth",
@@ -4837,7 +4841,7 @@
   ],
   [
    "review",
-   10
+   12
   ],
   [
    "reviews",
@@ -5088,6 +5092,10 @@
    1
   ],
   [
+   "skills-with-teams",
+   2
+  ],
+  [
    "skillspector",
    1
   ],
@@ -5149,7 +5157,7 @@
   ],
   [
    "specialist-agents",
-   2
+   4
   ],
   [
    "specialists",
@@ -6051,7 +6059,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 534,
+   "analysis": 536,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6061,11 +6069,72 @@
   }
  },
  "raw_tags": {
-  "distinct": 1268,
-  "uses": 5562,
+  "distinct": 1270,
+  "uses": 5581,
   "singletons": 688
  },
  "articles": {
+  "skills-with-teams": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Building with agents 3",
+   "tags": [
+    "agent-tooling",
+    "behaviour-policy"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1421,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "What a skill is today",
+    "Why a skill alone is not a product",
+    "What a skill with a team is",
+    "What a buyer gets",
+    "One example: Cloudflare's security audit",
+    "What we do next",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "claude-skills-pyramid-mapped": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next Building with agents 3",
+   "tags": [
+    "agent-tooling",
+    "supply-chains",
+    "risk-acceptance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 4446,
+   "minutes": 19,
+   "headings": [
+    "In short",
+    "The pyramid, and who made it",
+    "How we use skills today",
+    "The mapping, all 40",
+    "Grill-me: a skill that asks, and waits",
+    "Cloudflare's security audit: a skill that declares its reach",
+    "Graphify: local code, an unpinned install",
+    "Skills with teams",
+    "What a skill needs before our agents may load it",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "how-our-agents-trust-each-other": {
    "desk": "security",
    "desk2": "vaults",

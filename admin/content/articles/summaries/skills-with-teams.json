@@ -1,0 +1,51 @@
+{
+ "slug": "skills-with-teams",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "A new idea: sell a skill with its policy and a team of agents that checks its outputs.",
+   "para": "A skill today is instructions a model loads, with no promise about outputs. A skill with a team adds an Agent Behaviour Policy and checking agents. The team is the non-functional requirements.",
+   "hash": "9066dee189aa"
+  },
+  "skill-today": {
+   "line": "A skill is a folder of instructions; it runs with the reach of the agent that loads it.",
+   "para": "In Claude's format a skill is a SKILL.md file, sometimes with scripts. When it goes wrong, nothing in the skill notices. Whatever the agent can reach, the skill's instructions can reach too.",
+   "hash": "672b0d935511"
+  },
+  "not-a-product": {
+   "line": "A skill cannot say what its outputs will be like, what it can reach, or who checks.",
+   "para": "Cloudflare's audit calls its findings leads, not proof. Of 899 public skills we checked, 812 could reach beyond their own scripts. Outputs need the non-functional requirements, and none of them is in the folder.",
+   "hash": "5222559ae034"
+  },
+  "skill-with-team": {
+   "line": "The skill, pinned; its Agent Behaviour Policy; and a team for security, review, tests and provenance.",
+   "para": "The policy says what the skill may reach and whether each action can be undone. Four checking agents enforce it on every output. The team is the non-functional requirements of the skill.",
+   "hash": "cdfeb7ded369"
+  },
+  "buyer": {
+   "line": "Checked outputs, a policy to read before buying, and a signed record of what ran.",
+   "para": "Each output carries the checks it passed and failed. The record is produced by the work itself. There is no promise that every output is right; the checks narrow the risk.",
+   "hash": "4872ce1f35b6"
+  },
+  "example": {
+   "line": "Cloudflare's security audit, first as a skill and then with a policy and a team.",
+   "para": "On its own the skill asks before data leaves and calls findings leads. With a team, the policy bounds what it sends and spends, and review, tests and provenance turn leads into findings with evidence.",
+   "hash": "6818242999e2"
+  },
+  "next": {
+   "line": "First candidates are skills we read in depth; we try them on our own repositories first.",
+   "para": "Cloudflare's audit and grill-me come first, each with a policy and a team from agents we already run. We start on our own repositories, with the skills check. Only then would we ask about selling one.",
+   "hash": "47130fea83a6"
+  },
+  "limits": {
+   "line": "An idea in beta: nothing built, sold or priced, and the example is a design.",
+   "para": "A checked output is not a proven one. We have read Cloudflare's skill, not run it, and a person decides on its licence.",
+   "hash": "058031b6dd1c"
+  },
+  "sources": {
+   "line": "My notes, Cloudflare's skill at a named commit, the pyramid article and abp.sgit.ai.",
+   "para": "The quotes come from Cloudflare's README and SKILL.md at commit b76cf16. Star counts are those read for the pyramid article. Earlier articles are linked where they are used.",
+   "hash": "a57d8ff01fc0"
+  }
+ }
+}

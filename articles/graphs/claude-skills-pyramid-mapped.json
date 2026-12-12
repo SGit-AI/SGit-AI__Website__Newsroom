@@ -1,0 +1,168 @@
+{
+  "slug": "claude-skills-pyramid-mapped",
+  "teaser": "Charlie Hills' Claude Skills Pyramid, 40 skills with 3.8M+ stars, mapped to how we work: 1 to check, 7 to use, 20 to learn from, 12 not for us.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "A popular list of 40 Claude skills, credited to Charlie Hills, read repository by repository against how we use skills: we write our own skills but use few by others and owe ourselves a skills check, much of the value is in ideas, a few skills are worth running after a behaviour policy and a pinned copy, and every skill, being code and instructions loaded with an agent's reach, needs the same gate as any dependency before our agents load it.",
+  "nodes": [
+    {
+      "id": "skills-pyramid",
+      "label": "The Claude Skills Pyramid",
+      "kind": "artefact",
+      "summary": "Charlie Hills' 40 skills from GitHub in five tiers, picked by stars and growth, 11 December 2026."
+    },
+    {
+      "id": "four-groups",
+      "label": "Four groups",
+      "kind": "method",
+      "summary": "Ours to check 1, should use 7, learn from 20, not for us 12, each with a reason."
+    },
+    {
+      "id": "grill-me",
+      "label": "Grill-me",
+      "kind": "example",
+      "summary": "Instructions only, user-invoked; asks decisions in rounds and finds facts itself."
+    },
+    {
+      "id": "security-audit",
+      "label": "Cloudflare's security audit skill",
+      "kind": "example",
+      "summary": "Declares its reach and asks before package names leave; estimates its own cost."
+    },
+    {
+      "id": "graphify",
+      "label": "Graphify",
+      "kind": "example",
+      "summary": "Local code graphs; unpinned install beside pinned hooks; backend chosen by whichever key is set."
+    },
+    {
+      "id": "skill-gate",
+      "label": "Before an agent loads a skill",
+      "kind": "method",
+      "summary": "Pin, read in full, behaviour policy, a person decides the licence, signed commit named on the licence."
+    },
+    {
+      "id": "skills-check",
+      "label": "The skills check we owe",
+      "kind": "method",
+      "summary": "Eight skills of our own, few by others; a check, then a skill per agent, developer relations first."
+    },
+    {
+      "id": "skills-with-teams",
+      "label": "Skills with teams",
+      "kind": "claim",
+      "summary": "A skill to deliver and sell needs an Agent Behaviour Policy and a team that enforces it."
+    },
+    {
+      "id": "skill-as-dependency",
+      "label": "A skill is a dependency",
+      "kind": "claim",
+      "summary": "Code and instructions loaded into an agent with that agent's reach."
+    }
+  ],
+  "edges": [
+    {
+      "from": "four-groups",
+      "to": "skills-pyramid",
+      "rel": "extends"
+    },
+    {
+      "from": "grill-me",
+      "to": "four-groups",
+      "rel": "example-of"
+    },
+    {
+      "from": "security-audit",
+      "to": "four-groups",
+      "rel": "example-of"
+    },
+    {
+      "from": "graphify",
+      "to": "four-groups",
+      "rel": "example-of"
+    },
+    {
+      "from": "skill-gate",
+      "to": "skill-as-dependency",
+      "rel": "depends-on"
+    },
+    {
+      "from": "skills-check",
+      "to": "skill-gate",
+      "rel": "depends-on"
+    },
+    {
+      "from": "skills-with-teams",
+      "to": "skill-as-dependency",
+      "rel": "extends"
+    },
+    {
+      "from": "graphify",
+      "to": "skill-gate",
+      "rel": "compared-with"
+    }
+  ],
+  "links": {
+    "articles": [
+      "skills-with-teams",
+      "skill-behaviour-policy",
+      "a-policy-for-every-skill",
+      "multica-debriefed",
+      "four-principles-in-one-file",
+      "hooks-are-kernel-code",
+      "specialist-agents-for-every-team",
+      "the-cell-borrows-its-experts",
+      "give-your-agents-a-licence",
+      "the-first-licences-to-operate",
+      "how-our-agents-trust-each-other"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.linkedin.com/posts/i-sorted-40-claude-skills-from-github-into-share-7537128252025262080-O_ia/",
+      "https://charliehills.ai/guides/claude-skills-pyramid",
+      "https://github.com/mattpocock/skills",
+      "https://github.com/cloudflare/security-audit-skill",
+      "https://github.com/Graphify-Labs/graphify",
+      "https://github.com/anthropics/skills"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "I picked them by stars and growth",
+      "why": "Charlie Hills, LinkedIn, 11 December 2026."
+    },
+    {
+      "text": "Finding _facts_ is your job, never the user's",
+      "why": "mattpocock/skills, the grilling skill."
+    },
+    {
+      "text": "the one step that sends data out (public package names and versions): ask the user first.",
+      "why": "cloudflare/security-audit-skill, SKILL.md."
+    },
+    {
+      "text": "it does not make injection impossible, but changes it from \"works on first try\" to \"requires evasion.\"",
+      "why": "Graphify-Labs/graphify, SECURITY.md."
+    }
+  ],
+  "figures": [
+    {
+      "file": "skl-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/skl-map.webp",
+      "caption": "The 40 skills of the pyramid by tier, placed in our four groups: 1 to check, 7 should use, 20 learn from, 12 not for us.",
+      "kind": "chart"
+    },
+    {
+      "file": "skl-stars.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/skl-stars.webp",
+      "caption": "Stars on GitHub for the 40 repositories, read 12 December 2026, coloured by our group. 3,837,837 in all.",
+      "kind": "chart"
+    },
+    {
+      "file": "skl-gate.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/skl-gate.webp",
+      "caption": "Five steps before an agent may load a skill: pin, read, policy, licence, signed commit.",
+      "kind": "process"
+    }
+  ]
+}
