@@ -1,0 +1,78 @@
+{
+ "slug": "google-as-the-data-store",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 145,
+   "line": "The health check uses a pattern I want to…",
+   "para": "The health check uses a pattern I want to use in many places. Google sign-in gives us a login. Google Drive gives us a place to store the data, in the person's own account: a hidden app data folder for keys and settings, and a file the app creates for the answers.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 65,
+   "line": "Google sign-in, data in the person's own Drive, no backend: the pattern behind the health check.",
+   "para": "Vaults are planned inside Drive. Since 13 December, Google can read the answers.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pattern",
+   "label": "The pattern",
+   "words": 110,
+   "line": "A static site with a token in page memory, talking to two Google APIs only.",
+   "para": "App data holds the key and settings; a file the app creates holds the encrypted answers.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "scopes",
+   "label": "Five scopes",
+   "words": 81,
+   "line": "Five scopes in one consent; the two Drive scopes are narrow and judged non-sensitive.",
+   "para": "No app verification is needed, and a token with extra scopes is revoked.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "vaults",
+   "label": "Why not vaults, for now",
+   "words": 115,
+   "line": "For this use case Google gives login, storage and no backend at once, so vaults can wait.",
+   "para": "Use what fits the problem. A versioned vault inside Drive is the planned next step.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits-now",
+   "label": "The limits",
+   "words": 107,
+   "line": "Google can read the answers, copies cannot be recalled, page scripts can use the token.",
+   "para": "Synthetic data only today; holding less does not remove our obligations.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "reuse",
+   "label": "Use it yourself",
+   "words": 38,
+   "line": "The template and library are public: fork, add your own Google client, and you have the pattern.",
+   "para": "No backend required.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 35,
+   "line": "Not approved for real health data, library attestation incomplete, Google has not endorsed it.",
+   "para": "Every service named is beta.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 50,
+   "line": "The template's README, store code, privacy page and library notes, the cell's records and Google's docs.",
+   "para": "Read on 13 December 2026.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

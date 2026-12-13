@@ -10,11 +10,11 @@
 
 # AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.0.0](versions/slop-is-not-journalism.md) · [newsroom v0.14.311](https://newsroom.sgit.ai/admin/versions.html) · journalismai-slopgeneration-zxpromptugalpen-and-paperprovenancenewsroomreplyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.1.0, 2 versions](versions/slop-is-not-journalism.md) · [newsroom v0.14.311](https://newsroom.sgit.ai/admin/versions.html) · journalismai-slopgeneration-zxpromptugalpen-and-paperprovenancenewsroomreplyarticle
 
 ***Abstract:** My post asking where the Gen ZX journalists are drew a fair challenge on LinkedIn from Shona Molyneux: journalists are worried about producing AI slop faster, and about never being taken seriously again once associated with it; use AI for boring administrative tasks or complex problem solving, and protect human creativity. I agree that slop is real and that it diminishes journalism. But pressing a button and publishing what comes out is not journalism; it is people who do not understand the domain producing text. Journalists investigate, own the narrative and have a point of view. And this is not about the boring tasks. It is about how journalists work and think, the way the laptop, the mobile phone and email changed how they filed from the field. My own work is the example: I review my book with a pen on paper, and agents capture every note. This newsroom has 532 articles with a median of about 1,830 words, joined by 2,875 links, none of them a paragraph made at the press of a button. Journalists have never had technology built for them; now they can. Good data lets them challenge a statement in the interview itself. And I hope we do not lose talent on the way, as we did when the cloud arrived and we decided we no longer needed infrastructure engineers.*
 
-A release candidate of my book, reviewed with a pen. Agents read the handwriting and turn it into decisions.
+Two paths: press a button and publish, or a journalist who investigates, with agents that capture and check.
 
 ## In short
 

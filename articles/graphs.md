@@ -14,13 +14,268 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-631 of 631 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+643 of 643 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-631 articles, 3520 links between them (5692 mentions in all). 568 articles cite an earlier one; 161 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (47 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 13 articles not yet linked either way.
+643 articles, 3569 links between them (5743 mentions in all). 576 articles cite an earlier one; 177 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (47 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 13 articles not yet linked either way.
+
+## [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](the-studio-for-creatives.md)
+
+2026-12-13 · Startups & strategy
+
+The technical engine becomes a studio when experts bring the idea and knowledge and agent teams build it; the knee work with OmKneeHealth is the first example.
+
+*[diagram]*
+**concept**claim**example
+
+**4 nodes, 3 edges**
+
+- **The studio analogy** (concept) The go-to place for agent teams.
+- **The first worked example** (example) Knee VR, the health check, a go-to-market.
+- **Any expert, any body part** (claim) The template is open.
+- **Beyond health** (claim) Any project needing an agent team.
+
+> None of that replaced Chim's expertise. It gave his expertise somewhere to go. The relationship between expert and engine.
+
+builds on [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](#the-technical-engine), [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](#chatgpt-in-the-team), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market); continued by [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market).
+
+## [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](the-knee-club.md)
+
+2026-12-13 · Startups & strategy
+
+A club packages the record, the score, education and discounted tests around the person, and referrers give it a way to grow without advertising.
+
+*[diagram]*
+**concept**method**artefact**question
+
+**4 nodes, 3 edges**
+
+- **A club** (concept) Somewhere to belong while dealing with a knee.
+- **The package** (artefact) Scans, tests, passport, KneeSchool, score.
+- **Referrers** (method) Send patients and offer the package.
+- **What is missing** (question) Membership, app, partners, prices.
+
+> They want somewhere to belong while they deal with it: a club. The idea in one line.
+
+builds on [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](#blood-tests-and-the-whole-person), [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day); continued by [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market).
+
+## [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](the-economics-of-a-health-cell.md)
+
+2026-12-13 · Startups & strategy
+
+A split of gross profit, with LLM costs counted first, works because a static site with Google storage makes each new customer cost very little to serve.
+
+*[diagram]*
+**concept**claim**method
+
+**5 nodes, 4 edges**
+
+- **25% and 75% of gross profit** (claim) RiskMandate and OmKneeHealth's company.
+- **LLMs are a cost** (method) Counted before the split.
+- **No backend** (concept) Static site, Google sign-in and storage.
+- **Profitable quickly** (claim) A new customer costs very little.
+- **Investors who like open source** (claim) Usage first, then hiring.
+
+> The architecture is the business model. Why the numbers can work.
+
+builds on [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](#the-technical-engine), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them); continued by [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online).
+
+## [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](outreach-for-the-health-cell.md)
+
+2026-12-13 · Startups & strategy
+
+A go-to-market plan names its audiences, what it offers and asks each, and what it measures, and in a team with agents a person still sends every message.
+
+*[diagram]*
+**concept**claim**method
+
+**4 nodes, 3 edges**
+
+- **Five audiences** (concept) Users, referrers, Google, investors, experts.
+- **Five measures** (method) Users, daily, returning, follow-ups, requests.
+- **Questions against data** (claim) Validates the questionnaire.
+- **People send messages** (claim) Agents draft and track.
+
+> Every email, post and introduction is sent by a person, after they have read it. The rule for agents.
+
+builds on [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them), [The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story](#the-technical-engine), [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](#chatgpt-in-the-team); continued by [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market).
+
+## [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](omkneehealth-go-to-market.md)
+
+2026-12-13 · Startups & strategy
+
+A free personal health record in the person's own Google account comes first; the knee score, blood tests and a club follow, on open source with no backend, and the revenue goes on people.
+
+*[diagram]*
+**concept**claim**method**artefact**question
+
+**8 nodes, 7 edges**
+
+- **Digital Me, free** (artefact) Phase one: a record in the person's own Google account.
+- **My Knee Score** (artefact) Questionnaire, 3D knee, daily record, follow-ups.
+- **Blood tests** (method) The whole person, tested again.
+- **The knee club** (concept) A package for patients and referrers.
+- **25% and 75% of gross profit** (claim) RiskMandate and OmKneeHealth, after LLM costs.
+- **Hire humans** (claim) UK jobs for physios, doctors and experts.
+- **Governance before real data** (question) Special category data; Google can read answers today.
+- **The studio model** (concept) An expert's idea, built by agent teams.
+
+> Phase one has no connection to a doctor. Keeps the first phase a personal record, not a clinical service.
+
+> Until then, the live sites use synthetic data only. States the condition before real health data.
+
+builds on [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](#blood-tests-and-the-whole-person), [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them), [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day), [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](#chatgpt-in-the-team), [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives); continued by [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives), [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open).
+
+## [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](my-knee-score-online.md)
+
+2026-12-13 · Startups & strategy
+
+A knee score becomes a daily record the patient owns, and the business comes from follow-ups the person chooses, with no doctor connection in phase one.
+
+*[diagram]*
+**claim**method**artefact**question
+
+**6 nodes, 5 edges**
+
+- **Ten questions, one score** (artefact) Today's My Knee Score.
+- **The 3D knee** (artefact) From Knee VR.
+- **A daily record** (method) Captured as it happens, in Digital Me.
+- **Follow-ups** (claim) MRIs, products, recommendations.
+- **No doctor connection yet** (claim) Phase one discovers the market.
+- **How people read the questions** (question) Answers against data validate the questionnaire.
+
+> The value proposition is the record. Names what the product is for.
+
+builds on [The expert founders: why the next startups will be built by the people who know the problem, and why Europe's slower, sceptical money suits them](#the-expert-founders), [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell); continued by [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](#blood-tests-and-the-whole-person).
+
+## [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](knee-vr-in-a-day.md)
+
+2026-12-13 · Site & engineering
+
+An Agile Cell on Claude and ChatGPT turned a request and a real MRI explanation into a working teaching site in about a day, with every gap stated.
+
+*[diagram]*
+**claim**method**artefact**example**question
+
+**6 nodes, 5 edges**
+
+- **Knee VR** (artefact) 17-structure knee, three ways in.
+- **My MRI as a lesson** (example) Eight chapters on the atlas knee.
+- **An Agile Cell** (method) Claude conductor and QA, a ChatGPT build.
+- **A patch, checked and committed** (method) Credited to ChatGPT.
+- **What is not done** (question) Real headsets, clinical review.
+- **A pattern for other topics** (claim) Other joints next.
+
+> What makes it interesting is the speed and the honesty together. The point of the example.
+
+continued by [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives), [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them), [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](#chatgpt-in-the-team).
+
+## [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](hire-humans-not-replace-them.md)
+
+2026-12-13 · Startups & strategy
+
+Agent teams do the building so that revenue can hire experts, and the brief a patient shares lets the expert start from the record rather than a blank page.
+
+*[diagram]*
+**concept**claim**method
+
+**4 nodes, 3 edges**
+
+- **UK companies, UK jobs** (claim) A new generation of startups.
+- **Agents build** (method) Sites built in days.
+- **The brief** (concept) The consultation starts before the patient enters the room.
+- **Open standards** (claim) Integrations, not closed copies.
+
+> The consultation starts before the patient enters the room. The change for the expert.
+
+builds on [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](#blood-tests-and-the-whole-person); continued by [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market).
+
+## [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](google-as-the-data-store.md)
+
+2026-12-13 · Site & engineering
+
+Google sign-in plus Drive app data and app-created files give a static site a login and private storage with no backend; for this case it does the vault's job for now.
+
+*[diagram]*
+**concept**claim**method**artefact**question
+
+**5 nodes, 4 edges**
+
+- **The pattern** (method) Static site, token in memory, two APIs.
+- **Five scopes** (artefact) Two narrow Drive scopes.
+- **Vaults, later** (claim) A vault inside Drive is planned.
+- **Use what fits** (concept) The open source lesson.
+- **The limits** (question) Google can read the answers today.
+
+> You do not push the technology you are working on into every solution; you look for the approach that fits. The open source lesson.
+
+builds on [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market); continued by [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open).
+
+## [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](digital-me-free-and-open.md)
+
+2026-12-13 · Startups & strategy
+
+A health record whose data lives in the person's own Google account can be free, open source and cheap to run, and it is the base layer everything else sits on.
+
+*[diagram]*
+**concept**claim**artefact**example**question
+
+**6 nodes, 5 edges**
+
+- **A record in your own account** (concept) Answers in your Drive, key in a hidden folder.
+- **The health check template** (artefact) 18 questions in five areas.
+- **Two days, one cell** (example) 108 commits and 58 versions by 13 December.
+- **Eight notes in a morning** (example) Body map within about half an hour.
+- **Free, sponsored, with a way to pay** (claim) OmKneeHealth and RiskMandate sponsor it.
+- **Not for real data yet** (question) Google can read the answers today.
+
+> That is the sovereignty point: the data is in the person's own account, and they can see it, export it, share a part of it, or delete it. The core of the design.
+
+builds on [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market); continued by [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives), [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them), [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](#chatgpt-in-the-team), [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](#blood-tests-and-the-whole-person).
+
+## [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](chatgpt-in-the-team.md)
+
+2026-12-13 · Agents & policy
+
+Two platforms work as one team when the rules and the state live in the repository, and the glue goes where each platform's limit is.
+
+*[diagram]*
+**concept**method**artefact
+
+**5 nodes, 4 edges**
+
+- **Patch route** (method) Knee VR: a person hands over the patch.
+- **Pull request route** (method) Health check: branches, review, scan.
+- **Signed at landing** (method) A keeper signs the squash commit.
+- **State in the repository** (concept) Not in a chat's memory.
+- **One behaviour policy** (artefact) Same rules for both platforms.
+
+> This is the pattern I like: use each platform for what it is good at, and put the glue where the limit is. The lesson.
+
+builds on [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](#knee-vr-in-a-day), [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open); continued by [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market).
+
+## [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](blood-tests-and-the-whole-person.md)
+
+2026-12-13 · Startups & strategy
+
+A blood profile kept in the person's own record turns a one-off test into a loop, but it is special category data and the governance must come first.
+
+*[diagram]*
+**concept**method**question
+
+**4 nodes, 3 edges**
+
+- **The blood profile** (concept) Blood count, inflammation, bone, minerals, lipids, vitamin D.
+- **One record, many professionals** (method) Shared on the person's say.
+- **Test, change, test again** (method) A supplement plan, then a retest.
+- **Special category data** (question) Review, consent, encryption and advice first.
+
+> The architecture is ready for it; the governance has to catch up first. States the order of work.
+
+builds on [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](#digital-me-free-and-open), [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online); continued by [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](#the-knee-club), [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](#omkneehealth-go-to-market), [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](#hire-humans-not-replace-them).
 
 ## [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](squiggles-to-a-book.md)
 
@@ -511,7 +766,7 @@ We position ourselves as the technical engine for agents, like a special-effects
 
 > You want to run agents in an effective way? Talk to us. The article, Talk to us.
 
-builds on [The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all](#the-intersection), [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](#a-container-per-user), [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](#every-rule-needs-a-control), [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](#give-your-agents-a-licence), [The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first](#the-cell-is-the-unit), [Partners sell, we build: the AgentiCCells partner programme in full, three kinds of partner, a freelancer, a small consultancy and a larger firm, what each one sells, the agent team behind even the smallest website cell, the rules of engagement, who owns what, who invoices, who gets paid and when, what stays with the partner, and why a partner who takes the open code and does it alone is still a win](#partners-sell-we-build), [Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it](#open-source-so-you-keep-it), [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](#partners-sell-the-agents-build); continued by [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](#the-venn-of-a-follow-up).
+builds on [The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all](#the-intersection), [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](#a-container-per-user), [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](#every-rule-needs-a-control), [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](#give-your-agents-a-licence), [The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first](#the-cell-is-the-unit), [Partners sell, we build: the AgentiCCells partner programme in full, three kinds of partner, a freelancer, a small consultancy and a larger firm, what each one sells, the agent team behind even the smallest website cell, the rules of engagement, who owns what, who invoices, who gets paid and when, what stays with the partner, and why a partner who takes the open code and does it alone is still a win](#partners-sell-we-build), [Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it](#open-source-so-you-keep-it), [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](#partners-sell-the-agents-build); continued by [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](#the-studio-for-creatives), [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](#the-economics-of-a-health-cell), [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](#outreach-for-the-health-cell), [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](#the-venn-of-a-follow-up).
 
 ## [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](give-your-agents-a-licence.md)
 
@@ -12881,7 +13136,7 @@ For twenty years the winning startup was often a clever outsider who found a pai
 
 > Prior experience in the specific industry predicts much greater rates of entrepreneurial success. The data on experts.
 
-builds on [Omnichannel programming: briefs by voice, reviews by voice, previews on the phone, and one shared state underneath, at every stage from explorer to town planner](#omnichannel-programming), [The citizen developer is good news: the spreadsheet grown up, the best briefs ever written, and the handover from explorers to villagers and town planners that makes them last](#the-citizen-developer), [Not a straight line: working for RiskMandate by working on the newsroom, and why the thinking is never wasted](#not-a-straight-line), [Ten hard questions for RiskMandate, answered: the mandate, the reach, the gap, and what we are deliberately not](#riskmandate-ten-questions), [From sending a file to sgit: eight months of SG/Send, told by its own briefs and commits, and how a file-sharing service became encrypted version control and vaults](#from-send-to-sgit), [The eyeballs get cheap: why open source is about to become the most secure software we have, and why secure, sovereign and paid-for meet at the least code in production](#the-eyeballs-get-cheap); continued by [The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all](#the-intersection), [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](#jobs-that-never-scaled), [When the customer becomes the commodity: where your customer sits on your Wardley map, why Google and Amazon lost my trust, and why local delivery should be infrastructure](#when-the-customer-becomes-the-commodity), [Fund it with time: what a startup needs most is time, the best place to find it is the job you have, and money is only ever a way to buy more of it](#fund-it-with-time), [Start a company: the UK, where it takes an afternoon, Portugal, where I learned the hard way, and Lithuania, where I would like to go next](#start-a-company), [Who will fix your mess? An answer to HBR's "deployment gap" from what this site has already published: explorers, villagers and town planners, a record of what the agents built, and open source so the answer never depends on one partner](#who-will-fix-your-mess), [The controllable founder: why investors pick one founder over another who looks just as good, and what record labels taught us about who the commodity is](#the-controllable-founder), [Sell, don't issue: a funding model for founders who have already won, where the investor buys the founder's shares, the founder lends the company what it needs, and open source keeps everyone honest](#sell-dont-issue), [Your own newsroom: how a founder can tell their story by voice memo, with an agent that checks it and publishes it to GitHub Pages, and readers who pay a little if they find it useful](#your-own-newsroom).
+builds on [Omnichannel programming: briefs by voice, reviews by voice, previews on the phone, and one shared state underneath, at every stage from explorer to town planner](#omnichannel-programming), [The citizen developer is good news: the spreadsheet grown up, the best briefs ever written, and the handover from explorers to villagers and town planners that makes them last](#the-citizen-developer), [Not a straight line: working for RiskMandate by working on the newsroom, and why the thinking is never wasted](#not-a-straight-line), [Ten hard questions for RiskMandate, answered: the mandate, the reach, the gap, and what we are deliberately not](#riskmandate-ten-questions), [From sending a file to sgit: eight months of SG/Send, told by its own briefs and commits, and how a file-sharing service became encrypted version control and vaults](#from-send-to-sgit), [The eyeballs get cheap: why open source is about to become the most secure software we have, and why secure, sovereign and paid-for meet at the least code in production](#the-eyeballs-get-cheap); continued by [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](#my-knee-score-online), [The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all](#the-intersection), [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](#jobs-that-never-scaled), [When the customer becomes the commodity: where your customer sits on your Wardley map, why Google and Amazon lost my trust, and why local delivery should be infrastructure](#when-the-customer-becomes-the-commodity), [Fund it with time: what a startup needs most is time, the best place to find it is the job you have, and money is only ever a way to buy more of it](#fund-it-with-time), [Start a company: the UK, where it takes an afternoon, Portugal, where I learned the hard way, and Lithuania, where I would like to go next](#start-a-company), [Who will fix your mess? An answer to HBR's "deployment gap" from what this site has already published: explorers, villagers and town planners, a record of what the agents built, and open source so the answer never depends on one partner](#who-will-fix-your-mess), [The controllable founder: why investors pick one founder over another who looks just as good, and what record labels taught us about who the commodity is](#the-controllable-founder), [Sell, don't issue: a funding model for founders who have already won, where the investor buys the founder's shares, the founder lends the company what it needs, and open source keeps everyone honest](#sell-dont-issue), [Your own newsroom: how a founder can tell their story by voice memo, with an agent that checks it and publishes it to GitHub Pages, and readers who pay a little if they find it useful](#your-own-newsroom).
 
 ## [Omnichannel programming: briefs by voice, reviews by voice, previews on the phone, and one shared state underneath, at every stage from explorer to town planner](omnichannel-programming.md)
 

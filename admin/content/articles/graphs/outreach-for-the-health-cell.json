@@ -1,0 +1,23 @@
+{
+ "slug": "outreach-for-the-health-cell",
+ "teaser": "Outreach for the health cell: five audiences, what we offer and ask each, five measures, and a person sends every message.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "A go-to-market plan names its audiences, what it offers and asks each, and what it measures, and in a team with agents a person still sends every message.",
+ "nodes": [
+  {"id": "aud", "label": "Five audiences", "kind": "concept", "summary": "Users, referrers, Google, investors, experts."},
+  {"id": "kpi", "label": "Five measures", "kind": "method", "summary": "Users, daily, returning, follow-ups, requests."},
+  {"id": "valid", "label": "Questions against data", "kind": "claim", "summary": "Validates the questionnaire."},
+  {"id": "rule", "label": "People send messages", "kind": "claim", "summary": "Agents draft and track."}
+ ],
+ "edges": [
+  {"from": "kpi", "to": "aud", "rel": "depends-on"},
+  {"from": "valid", "to": "kpi", "rel": "extends"},
+  {"from": "rule", "to": "aud", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["digital-me-free-and-open", "my-knee-score-online", "the-knee-club", "google-as-the-data-store", "the-economics-of-a-health-cell", "hire-humans-not-replace-them", "the-technical-engine", "chatgpt-in-the-team"]
+ },
+ "quotes": [
+  {"text": "Every email, post and introduction is sent by a person, after they have read it.", "why": "The rule for agents."}
+ ]
+}

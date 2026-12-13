@@ -2,10 +2,19 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-238 articles, newest first.
+247 articles, newest first.
 
 ## December 2026
 
+- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](../../articles/the-studio-for-creatives.md), 2026-12-13, 2 min.
+- [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](../../articles/the-knee-club.md), 2026-12-13, 2 min.
+- [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](../../articles/the-economics-of-a-health-cell.md), 2026-12-13, 3 min.
+- [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](../../articles/outreach-for-the-health-cell.md), 2026-12-13, 2 min.
+- [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](../../articles/omkneehealth-go-to-market.md), 2026-12-13, 3 min.
+- [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](../../articles/my-knee-score-online.md), 2026-12-13, 3 min.
+- [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](../../articles/hire-humans-not-replace-them.md), 2026-12-13, 2 min.
+- [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](../../articles/digital-me-free-and-open.md), 2026-12-13, 4 min.
+- [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](../../articles/blood-tests-and-the-whole-person.md), 2026-12-13, 2 min.
 - [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](../../articles/newsroom-for-decisions.md), 2026-12-12, 14 min.
 - [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](../../articles/skills-with-teams.md), 2026-12-12, 6 min.
 - [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](../../articles/how-i-work-as-an-expert.md), 2026-12-11, 9 min.

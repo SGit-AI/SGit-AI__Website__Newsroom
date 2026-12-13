@@ -10,13 +10,14 @@
 
 # Versions of: AI slop is not journalism
 
-1 published version of [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](../slop-is-not-journalism.md). The current one is **v1.0.0**.
+2 published versions of [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](../slop-is-not-journalism.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-12 | published | 1,855 | first published | [`b1286dc58`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1286dc580d05211027f5ce9dc90c9eb8de7350a) | [current](../slop-is-not-journalism.md) |
+| **v1.1.0** | 2026-12-13 | minor | 1,854 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](slop-is-not-journalism/v1.1.0.md) · [current](../slop-is-not-journalism.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,855 | first published | [`b1286dc58`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1286dc580d05211027f5ce9dc90c9eb8de7350a) |  |
 
 [← Back to the article](../slop-is-not-journalism.md) · [All articles](../index.md)
 

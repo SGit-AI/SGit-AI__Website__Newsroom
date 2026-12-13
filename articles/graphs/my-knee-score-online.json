@@ -1,0 +1,103 @@
+{
+  "slug": "my-knee-score-online",
+  "teaser": "My Knee Score goes online: the questionnaire, the 3D knee from Knee VR and a daily record in the patient's own Google account.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "A knee score becomes a daily record the patient owns, and the business comes from follow-ups the person chooses, with no doctor connection in phase one.",
+  "nodes": [
+    {
+      "id": "q",
+      "label": "Ten questions, one score",
+      "kind": "artefact",
+      "summary": "Today's My Knee Score."
+    },
+    {
+      "id": "knee",
+      "label": "The 3D knee",
+      "kind": "artefact",
+      "summary": "From Knee VR."
+    },
+    {
+      "id": "daily",
+      "label": "A daily record",
+      "kind": "method",
+      "summary": "Captured as it happens, in Digital Me."
+    },
+    {
+      "id": "fu",
+      "label": "Follow-ups",
+      "kind": "claim",
+      "summary": "MRIs, products, recommendations."
+    },
+    {
+      "id": "nodoc",
+      "label": "No doctor connection yet",
+      "kind": "claim",
+      "summary": "Phase one discovers the market."
+    },
+    {
+      "id": "valid",
+      "label": "How people read the questions",
+      "kind": "question",
+      "summary": "Answers against data validate the questionnaire."
+    }
+  ],
+  "edges": [
+    {
+      "from": "knee",
+      "to": "q",
+      "rel": "extends"
+    },
+    {
+      "from": "daily",
+      "to": "q",
+      "rel": "extends"
+    },
+    {
+      "from": "fu",
+      "to": "daily",
+      "rel": "depends-on"
+    },
+    {
+      "from": "nodoc",
+      "to": "fu",
+      "rel": "contrasts"
+    },
+    {
+      "from": "valid",
+      "to": "daily",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "knee-vr-in-a-day",
+      "digital-me-free-and-open",
+      "the-economics-of-a-health-cell",
+      "the-expert-founders"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The value proposition is the record.",
+      "why": "Names what the product is for."
+    }
+  ],
+  "figures": [
+    {
+      "file": "knee-explorer.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-explorer.webp",
+      "caption": "The 3D knee from Knee VR, which My Knee Score will use to show where a knee hurts.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "knee-classroom.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-classroom.webp",
+      "caption": "Knee VR's classroom: the same 17-structure knee, taken apart and bent, in a browser or a VR headset.",
+      "kind": "screenshot"
+    }
+  ]
+}

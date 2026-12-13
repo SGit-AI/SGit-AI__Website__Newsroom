@@ -1,0 +1,23 @@
+{
+ "slug": "blood-tests-and-the-whole-person",
+ "teaser": "Blood tests and the whole person: a blood profile in the same record, used by every professional, then tested again to see what changed.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "A blood profile kept in the person's own record turns a one-off test into a loop, but it is special category data and the governance must come first.",
+ "nodes": [
+  {"id": "profile", "label": "The blood profile", "kind": "concept", "summary": "Blood count, inflammation, bone, minerals, lipids, vitamin D."},
+  {"id": "one", "label": "One record, many professionals", "kind": "method", "summary": "Shared on the person's say."},
+  {"id": "loop", "label": "Test, change, test again", "kind": "method", "summary": "A supplement plan, then a retest."},
+  {"id": "sens", "label": "Special category data", "kind": "question", "summary": "Review, consent, encryption and advice first."}
+ ],
+ "edges": [
+  {"from": "one", "to": "profile", "rel": "depends-on"},
+  {"from": "loop", "to": "profile", "rel": "extends"},
+  {"from": "sens", "to": "one", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["digital-me-free-and-open", "my-knee-score-online", "the-knee-club"]
+ },
+ "quotes": [
+  {"text": "The architecture is ready for it; the governance has to catch up first.", "why": "States the order of work."}
+ ]
+}
