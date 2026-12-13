@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: Markus Franz, who leads the incubator lab at ippen.ai, drew a Wardley map of newsroom AI and made five predictions for 2027 from it. Drafting, tool calling, compute and MCP are commodities you pay for per use; permissions, trust calibration and agent identity sit in Genesis, where nobody sells them finished; and an editor reading every story is the mature practice, which is exactly why it holds. His five calls: review gives way format by format, correction rate gets counted, the first beat agents are built by hand, long-horizon judgment stays scarce, and plumbing and drafts become things you buy. He ends by asking which of the five you would bet against. I agree with four, with notes from what we run. The one I would bet against is the dot he left without an arrow: agent identity and accountability. In this newsroom every agent has its own key, every commit is signed and checked before a release, and today that check refused one of our own releases until the key was properly registered. Accountability is moving right faster than his map shows.
-version: v999.0.0
+version: v0.14.315
 license: https://creativecommons.org/licenses/by/4.0/
 tags: wardley-maps, predictions-2027, newsroom, agents, accountability, identity, markus-franz, article
 status: published
