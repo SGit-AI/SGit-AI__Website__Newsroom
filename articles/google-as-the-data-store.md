@@ -10,7 +10,7 @@
 
 # Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/google-as-the-data-store.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · googleoauthdrivedatasovereigntyopen-sourcevaultsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/google-as-the-data-store.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · googleoauthdrivedatasovereigntyopen-sourcevaultsarticle
 
 ***Abstract:** The health check uses a pattern I want to use in many places. Google sign-in gives us a login. Google Drive gives us a place to store the data, in the person's own account: a hidden app data folder for keys and settings, and a file the app creates for the answers. The site is static, with no backend, no database and no copy on our side. It asks for five scopes, two of them Drive scopes that Google treats as non-sensitive, so no app verification is needed. For this use case it does in the short term what our vaults would do, with less work, and that is the open source lesson: use what fits the problem, not the technology you happen to be building. Vaults are still planned, inside Drive. This article also sets out the limits, because they matter for health data.*
 

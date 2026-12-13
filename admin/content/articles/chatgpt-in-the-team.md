@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: In the last few days ChatGPT became a full member of our agent teams. On Knee VR, an agent in a ChatGPT project built the release that went live, delivered as a patch that a Claude agent checked, tested and committed. On the health check, a ChatGPT team works from GitHub branches and pull requests, and each pull request is reviewed and scanned by Claude agents before it lands. The trick was working with the limits of each platform rather than against them: ChatGPT could not sign commits, so a keeper lands each pull request as one signed commit that credits the ChatGPT agent. Both platforms read the same rulebook, the same behaviour policy, and keep their state in the repository rather than in a chat's memory.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, chatgpt, claude, github, behaviour-policies, agile-cells, article
 status: published

@@ -10,7 +10,7 @@
 
 # Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/omkneehealth-go-to-market.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · strategygo-to-marketomkneehealthriskmandatehealthopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/omkneehealth-go-to-market.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · strategygo-to-marketomkneehealthriskmandatehealthopen-sourcearticle
 
 ***Abstract:** On 13 December I met Chim Gupte and Thia to agree how we take what we have built to market. This article ties the plan together and links to an article on each part. Phase one is a free Digital Me, a personal health record in the person's own Google account, sponsored by OmKneeHealth and RiskMandate, with the ability to pay built in. Then My Knee Score: a questionnaire, a 3D knee and a daily record, with follow-ups such as MRIs and products. Thia's blood profile brings in the whole person. Chim's knee club packages it for patients and referrers. Commercially, we split gross profit 25% to RiskMandate and 75% to OmKneeHealth's company, with LLM costs counted. Phase one has no doctor connection and runs on synthetic data until the governance is in place. It is all open source, and it is about hiring people.*
 

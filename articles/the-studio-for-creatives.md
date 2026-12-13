@@ -10,7 +10,7 @@
 
 # The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/the-studio-for-creatives.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · strategystudioenginecreativesagile-cellshealtharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/the-studio-for-creatives.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · strategystudioenginecreativesagile-cellshealtharticle
 
 ***Abstract:** A few days ago I wrote that we want to be for agent teams what Industrial Light & Magic and Aardman are for films: the studio you go to when you need something built that you could not build alone. This week gave that idea its first worked example. A knee surgeon had an idea for a knee health product, and in about two days agent teams built a 3D knee site, a health check that stores data in the person's own Google account, and the start of a go-to-market. That is what I mean by working with creatives: the expert brings the idea and the knowledge; we bring the factory. The same pattern is open to any doctor or expert who wants a health check for their own part of the body, and beyond health, to anyone with a project that needs an agent team.*
 

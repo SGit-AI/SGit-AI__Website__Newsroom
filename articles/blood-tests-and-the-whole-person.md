@@ -10,7 +10,7 @@
 
 # Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/blood-tests-and-the-whole-person.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · blood-testshealthomkneehealthdigital-meholistic-healthdataarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/blood-tests-and-the-whole-person.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · blood-testshealthomkneehealthdigital-meholistic-healthdataarticle
 
 ***Abstract:** The third leg of what we are building with OmKneeHealth is about the whole person rather than one joint. Thia, who is working on the holistic side, described it in our meeting: a person's blood profile, full blood count, inflammatory markers, bone profile, omega and mineral levels, cholesterol and the lipid panel, vitamin D, kept in the same record as the rest of their data, so that every health professional involved in their care can use it. From there a supplement plan can be given, and the blood tested again to see what effect it had. That turns a one-off test into a loop. It fits the same architecture as Digital Me and My Knee Score: the data in the person's own account, the tools open source, nothing on our servers. It is also highly sensitive data, and this article is clear about what has to be true before real results go in.*
 

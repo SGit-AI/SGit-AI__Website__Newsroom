@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: The health check uses a pattern I want to use in many places. Google sign-in gives us a login. Google Drive gives us a place to store the data, in the person's own account: a hidden app data folder for keys and settings, and a file the app creates for the answers. The site is static, with no backend, no database and no copy on our side. It asks for five scopes, two of them Drive scopes that Google treats as non-sensitive, so no app verification is needed. For this use case it does in the short term what our vaults would do, with less work, and that is the open source lesson: use what fits the problem, not the technology you happen to be building. Vaults are still planned, inside Drive. This article also sets out the limits, because they matter for health data.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: google, oauth, drive, data, sovereignty, open-source, vaults, article
 status: published

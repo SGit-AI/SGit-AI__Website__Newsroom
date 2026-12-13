@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: In our meeting, Chim Gupte described the product that ties the pieces together: a club. Members get a package: discounted scans and blood tests, a personalised knee passport, access to KneeSchool, which Chim sees as the authority on knee issues, My Knee Score, and the data storage underneath it all. It should feel like a club, with an app, and be sold as a subscription or a one-off. And it is for two audiences: patients, and the referrers who send patients and can offer them the package. This article sets out the idea and how the pieces we have already built fit into it. Nothing here has a price or a member yet.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, omkneehealth, club, kneeschool, my-knee-score, article
 status: published

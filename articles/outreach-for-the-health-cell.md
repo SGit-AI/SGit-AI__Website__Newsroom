@@ -10,7 +10,7 @@
 
 # Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/outreach-for-the-health-cell.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · strategyoutreachcommercialkpisomkneehealtharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/outreach-for-the-health-cell.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · strategyoutreachcommercialkpisomkneehealtharticle
 
 ***Abstract:** A product is only half a go-to-market. This is the commercial and outreach plan for what we are building with OmKneeHealth, written so that the team, people and agents, works from the same page. It has five audiences: the people who use Digital Me and My Knee Score, the referrers who send patients, Google, investors who like open source, and other experts who want a health check for their own part of the body. For each, it says what we offer and what we ask. It also sets out what we measure in phase one: users, daily users, returning users, follow-ups and feature requests, and how well people understand the questions compared with what their data shows. One rule runs through it: agents draft and track, but a person sends every message.*
 

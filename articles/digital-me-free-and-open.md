@@ -10,7 +10,7 @@
 
 # Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/digital-me-free-and-open.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · digital-mehealthomkneehealthriskmandategoogleopen-sourceagile-cellsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/digital-me-free-and-open.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · digital-mehealthomkneehealthriskmandategoogleopen-sourceagile-cellsarticle
 
 ***Abstract:** Digital Me is the first thing we are taking to market with OmKneeHealth: a personal record of how you are, a questionnaire and a body that changes as you answer, whose data lives in your own Google account rather than on our servers. It started as a health check template, built by an Agile Cell of agents on Claude and ChatGPT in two days: live about 75 minutes after its repository was created, 108 commits and 58 versions later it had 18 questions in five areas, a body map that ties every question to parts of the body, a place to say where it hurts, and a link to share a report. When I tried it with my own Google account on the morning of 13 December, I sent eight notes; the body map and the admin page to override it were built within about half an hour. It will be free, sponsored by OmKneeHealth and RiskMandate, with the ability to pay built in from the start. It is open source, it has no backend, and it is not medical advice: today it asks for fictional answers, and no clinician monitors it.*
 

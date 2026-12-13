@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: My Knee Score is the first product we take online with OmKneeHealth. Today mykneescore.com offers ten questions about pain, movement and daily life, and one score out of 100. Our version builds on the questionnaire and the materials we have already created: the questions, the 3D knee from Knee VR, so that a person sees where their knee hurts on a model they can turn, and a daily record kept in their own Google account, through Digital Me. The value proposition is to be the place where a patient captures their knee data as it happens, every day, not once before an appointment. The business model is the follow-ups a person can choose: an MRI, products, recommendations. In this first phase there is no connection to doctors: the point is to learn how many people use it, how many use it every day, how many come back, and what they ask for next. It is open source, it has no backend, and it is not medical advice.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, omkneehealth, knee, knee-vr, digital-me, health, go-to-market, article
 status: published

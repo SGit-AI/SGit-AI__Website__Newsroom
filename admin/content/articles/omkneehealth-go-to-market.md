@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: On 13 December I met Chim Gupte and Thia to agree how we take what we have built to market. This article ties the plan together and links to an article on each part. Phase one is a free Digital Me, a personal health record in the person's own Google account, sponsored by OmKneeHealth and RiskMandate, with the ability to pay built in. Then My Knee Score: a questionnaire, a 3D knee and a daily record, with follow-ups such as MRIs and products. Thia's blood profile brings in the whole person. Chim's knee club packages it for patients and referrers. Commercially, we split gross profit 25% to RiskMandate and 75% to OmKneeHealth's company, with LLM costs counted. Phase one has no doctor connection and runs on synthetic data until the governance is in place. It is all open source, and it is about hiring people.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, go-to-market, omkneehealth, riskmandate, health, open-source, article
 status: published

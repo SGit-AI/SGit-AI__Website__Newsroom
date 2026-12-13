@@ -10,7 +10,7 @@
 
 # Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/hire-humans-not-replace-them.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · strategyjobsukopen-sourcehealthomkneehealtharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/hire-humans-not-replace-them.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · strategyjobsukopen-sourcehealthomkneehealtharticle
 
 ***Abstract:** Chim Gupte and I are both based in the UK, and what we are building is part of a new generation of startups: UK companies, creating UK jobs. The point of the revenue and any investment is not to replace people with agents. It is to hire humans: physiotherapists, doctors and other experts. Agents do the work around them, and the big change for an expert is the brief. A doctor who receives a patient's record, their knee score and their history before the appointment does not have to reverse-engineer the problem in the first ten minutes. The other half of the story is open source: we want to define the standards and allow integrations, so others can build on the same foundation.*
 

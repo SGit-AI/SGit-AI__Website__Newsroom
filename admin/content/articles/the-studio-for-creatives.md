@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: A few days ago I wrote that we want to be for agent teams what Industrial Light & Magic and Aardman are for films: the studio you go to when you need something built that you could not build alone. This week gave that idea its first worked example. A knee surgeon had an idea for a knee health product, and in about two days agent teams built a 3D knee site, a health check that stores data in the person's own Google account, and the start of a go-to-market. That is what I mean by working with creatives: the expert brings the idea and the knowledge; we bring the factory. The same pattern is open to any doctor or expert who wants a health check for their own part of the body, and beyond health, to anyone with a project that needs an agent team.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, studio, engine, creatives, agile-cells, health, article
 status: published

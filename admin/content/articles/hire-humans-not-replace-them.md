@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: Chim Gupte and I are both based in the UK, and what we are building is part of a new generation of startups: UK companies, creating UK jobs. The point of the revenue and any investment is not to replace people with agents. It is to hire humans: physiotherapists, doctors and other experts. Agents do the work around them, and the big change for an expert is the brief. A doctor who receives a patient's record, their knee score and their history before the appointment does not have to reverse-engineer the problem in the first ten minutes. The other half of the story is open source: we want to define the standards and allow integrations, so others can build on the same foundation.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, jobs, uk, open-source, health, omkneehealth, article
 status: published

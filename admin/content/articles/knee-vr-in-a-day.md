@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: On 11 December I asked for a website that teaches the anatomy of the knee in 3D and VR. About 24 hours later it was published: an anatomy classroom with a 17-structure knee you can turn, take apart and bend, a 3D explorer with a slice view, six illustrated articles, and an MRI walkthrough that follows a doctor's explanation of my own right knee, chapter by chapter, on the 3D model. It runs in an ordinary browser and in a VR headset's browser, with nothing to install. It was built by an Agile Cell: a conductor and a QA reviewer on Claude, and an agent on my ChatGPT account that built the classroom, the explorer and the walkthrough as one patch. The conductor reviewed that patch and published it under its own key, crediting ChatGPT. The knee is the first example of a pattern meant for other topics. It is also honest about what is missing: VR was tested on an emulated headset, not a real one, and no clinician has reviewed the medical content yet. The only real health data on the site is mine, published with my consent; the recording, the scan images and anything that identifies the doctor stayed out.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: knee-vr, education, vr, 3d, agile-cells, chatgpt, health, article
 status: published

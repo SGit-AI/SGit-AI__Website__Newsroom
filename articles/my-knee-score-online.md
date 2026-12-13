@@ -10,7 +10,7 @@
 
 # My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/my-knee-score-online.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreomkneehealthkneeknee-vrdigital-mehealthgo-to-marketarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/my-knee-score-online.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreomkneehealthkneeknee-vrdigital-mehealthgo-to-marketarticle
 
 ***Abstract:** My Knee Score is the first product we take online with OmKneeHealth. Today mykneescore.com offers ten questions about pain, movement and daily life, and one score out of 100. Our version builds on the questionnaire and the materials we have already created: the questions, the 3D knee from Knee VR, so that a person sees where their knee hurts on a model they can turn, and a daily record kept in their own Google account, through Digital Me. The value proposition is to be the place where a patient captures their knee data as it happens, every day, not once before an appointment. The business model is the follow-ups a person can choose: an MRI, products, recommendations. In this first phase there is no connection to doctors: the point is to learn how many people use it, how many use it every day, how many come back, and what they ask for next. It is open source, it has no backend, and it is not medical advice.*
 

@@ -10,7 +10,7 @@
 
 # The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/the-knee-club.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · strategyomkneehealthclubkneeschoolmy-knee-scorearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-13 · [article v1.0.0](versions/the-knee-club.md) · [newsroom v0.14.313](https://newsroom.sgit.ai/admin/versions.html) · strategyomkneehealthclubkneeschoolmy-knee-scorearticle
 
 ***Abstract:** In our meeting, Chim Gupte described the product that ties the pieces together: a club. Members get a package: discounted scans and blood tests, a personalised knee passport, access to KneeSchool, which Chim sees as the authority on knee issues, My Knee Score, and the data storage underneath it all. It should feel like a club, with an app, and be sold as a subscription or a one-off. And it is for two audiences: patients, and the referrers who send patients and can offer them the package. This article sets out the idea and how the pieces we have already built fit into it. Nothing here has a price or a member yet.*
 

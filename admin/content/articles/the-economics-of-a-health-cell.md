@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: The commercial side of what we are building with OmKneeHealth is a split of gross profit: 25% to RiskMandate, 75% to OmKneeHealth's company. Gross profit is calculated after the costs of delivering the service, and those include the LLMs, which are a real line in the numbers rather than a hidden subsidy. The reason this can become profitable quickly is the architecture: a static website, Google sign-in and storage in the person's own Google account, and no backend, so a new customer costs us close to nothing to serve. That changes who we want as investors: people who understand this model and like open source. This article sets out the model, what is counted, and what is not yet known. Nothing here has a price.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, economics, omkneehealth, riskmandate, open-source, investors, article
 status: published

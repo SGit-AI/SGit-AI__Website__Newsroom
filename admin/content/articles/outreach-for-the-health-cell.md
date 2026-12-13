@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: A product is only half a go-to-market. This is the commercial and outreach plan for what we are building with OmKneeHealth, written so that the team, people and agents, works from the same page. It has five audiences: the people who use Digital Me and My Knee Score, the referrers who send patients, Google, investors who like open source, and other experts who want a health check for their own part of the body. For each, it says what we offer and what we ask. It also sets out what we measure in phase one: users, daily users, returning users, follow-ups and feature requests, and how well people understand the questions compared with what their data shows. One rule runs through it: agents draft and track, but a person sends every message.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: strategy, outreach, commercial, kpis, omkneehealth, article
 status: published

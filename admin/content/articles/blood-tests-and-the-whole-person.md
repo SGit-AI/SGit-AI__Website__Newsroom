@@ -4,7 +4,7 @@ date: 2026-12-13
 author: Dinis Cruz
 author_url: about/index.html
 summary: The third leg of what we are building with OmKneeHealth is about the whole person rather than one joint. Thia, who is working on the holistic side, described it in our meeting: a person's blood profile, full blood count, inflammatory markers, bone profile, omega and mineral levels, cholesterol and the lipid panel, vitamin D, kept in the same record as the rest of their data, so that every health professional involved in their care can use it. From there a supplement plan can be given, and the blood tested again to see what effect it had. That turns a one-off test into a loop. It fits the same architecture as Digital Me and My Knee Score: the data in the person's own account, the tools open source, nothing on our servers. It is also highly sensitive data, and this article is clear about what has to be true before real results go in.
-version: v999.0.0
+version: v0.14.313
 license: https://creativecommons.org/licenses/by/4.0/
 tags: blood-tests, health, omkneehealth, digital-me, holistic-health, data, article
 status: published
