@@ -119,6 +119,9 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-te
 
 ### Continued by
 
+- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](the-studio-for-creatives.md) The studio for creatives: the knee and the health check are the first worked example of experts bringing ideas to our agent teams.
+- [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](the-economics-of-a-health-cell.md) The economics of a health cell: 25% RiskMandate, 75% OmKneeHealth, of gross profit, with LLM costs counted and no backend to run.
+- [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](outreach-for-the-health-cell.md) Outreach for the health cell: five audiences, what we offer and ask each, five measures, and a person sends every message.
 - [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.
 
 [All articles](index.md) · [All graphs](graphs.md)

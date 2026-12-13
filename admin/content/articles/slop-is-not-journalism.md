@@ -10,7 +10,7 @@ tags: journalism, ai-slop, generation-zx, promptugal, pen-and-paper, provenance,
 status: published
 ---
 
-!shot slop-pen-2.webp | images/ | A release candidate of my book, reviewed with a pen. Agents read the handwriting and turn it into decisions. | figure
+!shot slop-paths.webp | images/ | Two paths: press a button and publish, or a journalist who investigates, with agents that capture and check. | concept
 
 ## In short {#in-short}
 

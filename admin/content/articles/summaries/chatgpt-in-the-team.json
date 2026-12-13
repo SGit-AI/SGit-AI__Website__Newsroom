@@ -1,0 +1,41 @@
+{
+ "slug": "chatgpt-in-the-team",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "ChatGPT is now in the team, by patch on Knee VR and by pull request on the health check.",
+   "para": "ChatGPT could not sign commits, so a keeper lands each change signed. One rulebook covers both platforms.",
+   "hash": "b234b27dd139"
+  },
+  "routes": {
+   "line": "Two routes: a patch handed over by a person, or GitHub branches and pull requests.",
+   "para": "On the health check, Claude agents review and scan each pull request; ten landed this way.",
+   "hash": "958231dbd203"
+  },
+  "limits-platform": {
+   "line": "ChatGPT could not sign commits, so a keeper lands each pull request as one signed squash commit.",
+   "para": "The history stays signed and the credit stays with the ChatGPT agent. Put the glue where the limit is.",
+   "hash": "4b2f3d64542b"
+  },
+  "projects": {
+   "line": "Each ChatGPT agent starts in a project pointing to the shared AGENTS.md; state lives in the repository.",
+   "para": "A chat's memory is private to one agent; the repository is the team's memory.",
+   "hash": "f5eef6307ac0"
+  },
+  "policy": {
+   "line": "One behaviour policy for Claude and ChatGPT agents: what to change, what needs a yes, what never to do.",
+   "para": "Anything not listed is not allowed. Only the pipeline checks are enforced automatically today.",
+   "hash": "8f72b2226f31"
+  },
+  "limits": {
+   "line": "ChatGPT does not push to dev itself, and the agent rules are not yet checked automatically.",
+   "para": "Every service named is beta.",
+   "hash": "179d8352f679"
+  },
+  "sources": {
+   "line": "The three SovereignWebsite health and knee repositories, read on 13 December 2026.",
+   "para": "AGENTS.md, workflows, charter, now.md, git log and the behaviour policy.",
+   "hash": "652be36af414"
+  }
+ }
+}

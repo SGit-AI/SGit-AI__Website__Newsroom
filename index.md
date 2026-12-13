@@ -4,25 +4,40 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.312 · 631 articles since 2026-08-17; the newest is 2026-12-12. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 643 articles since 2026-08-17; the newest is 2026-12-13. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 2026-12-12, 5 min. From squiggles to a book: a pen on a printed copy, agents that apply the notes to a book built as code. Agile Cells for authors.
+- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), 2026-12-13, 2 min. The studio for creatives: the knee and the health check are the first worked example of experts bringing ideas to our agent teams.
 
 ## Five more
 
-- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), The future of news, 2026-12-12, 13 min.
-- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), Startups & strategy, 2026-12-12, 14 min.
-- [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), Working with agents, 2026-12-12, 8 min.
-- [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](articles/skills-with-teams.md), Startups & strategy, 2026-12-12, 6 min.
-- [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), Working with agents, 2026-12-12, 19 min.
+- [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](articles/the-economics-of-a-health-cell.md), Startups & strategy, 2026-12-13, 3 min.
+- [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](articles/outreach-for-the-health-cell.md), Startups & strategy, 2026-12-13, 2 min.
+- [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](articles/omkneehealth-go-to-market.md), Startups & strategy, 2026-12-13, 3 min.
+- [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](articles/my-knee-score-online.md), Startups & strategy, 2026-12-13, 3 min.
+- [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](articles/knee-vr-in-a-day.md), Engineering this newsroom, 2026-12-13, 5 min.
 
 ## The last five days
 
+### Sunday 13 December 2026 (12 articles)
+
+- Startups & strategy: [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), 2 min.
+- Startups & strategy: [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](articles/the-knee-club.md), 2 min.
+- Startups & strategy: [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](articles/the-economics-of-a-health-cell.md), 3 min.
+- Startups & strategy: [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](articles/outreach-for-the-health-cell.md), 2 min.
+- Startups & strategy: [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](articles/omkneehealth-go-to-market.md), 3 min.
+- Startups & strategy: [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](articles/my-knee-score-online.md), 3 min.
+- Engineering this newsroom: [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](articles/knee-vr-in-a-day.md), 5 min.
+- Startups & strategy: [Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does](articles/hire-humans-not-replace-them.md), 2 min.
+- Engineering this newsroom: [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](articles/google-as-the-data-store.md), 3 min.
+- Startups & strategy: [Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market](articles/digital-me-free-and-open.md), 4 min.
+- Working with agents: [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](articles/chatgpt-in-the-team.md), 3 min.
+- Startups & strategy: [Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed](articles/blood-tests-and-the-whole-person.md), 2 min.
+
 ### Saturday 12 December 2026 (8 articles)
 
-- Engineering this newsroom: [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 5 min.
+- Engineering this newsroom: [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 6 min.
 - The future of news: [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 7 min.
 - The future of news: [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 13 min.
 - Startups & strategy: [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 14 min.
@@ -66,14 +81,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [Patches in a vault: how an agent on one Claude account, with no push access, got its code into a repository on another, through an encrypted vault and a key sealed to the receiving agent's published public key](articles/patches-in-a-vault.md), 8 min.
 - Startups & strategy: [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](articles/sending-three-gigabytes.md), 7 min.
 
-### Tuesday 8 December 2026 (5 articles)
-
-- Startups & strategy: [Nano Banana 3 in the Factory: a debrief on Google's new image model, the routes we can use to reach it today, and a brief to our Factory cell to use it in deliveries and to build a page where anyone can try it with their own key](articles/nano-banana-3-in-the-factory.md), 9 min.
-- Startups & strategy: [Every rule needs a control: after a Black Hat Europe session on sandboxes and hooks for coding agents, I mapped our own behaviour policy rules to what actually holds each one, and fewer than half are held outside the model](articles/every-rule-needs-a-control.md), 9 min.
-- Startups & strategy: [The cell borrows its experts: why our Agile Cells no longer have to stay small, how a Factory delivery assembles the team it needs around one lead agent, and why every kind of specialist agent now has a single home that works like a guild](articles/the-cell-borrows-its-experts.md), 8 min.
-- Startups & strategy: [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](articles/the-implied-mandate.md), 7 min.
-- Startups & strategy: [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](articles/the-licence-agent.md), 9 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -86,13 +93,13 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 - [Policies in practice: four places a behaviour policy earns its keep, measured on a real Google key whose reach is five APIs while the feature uses one, a signed policy for the factory's CI changes, requests that carry the policies they act under, and release notes that say what each fix closes and what it must not open](articles/policies-in-practice.md), 2026-11-19.
 - [Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource, so that a feature's policy is also its description, what changed is the difference between two policies, the gap between what a resource can do and what a feature needs is where the vulnerabilities live, and signed policies travelling with each request make a bug or an attack a path that was never supposed to exist](articles/feature-behaviour-policies.md), 2026-11-19.
 
-### [Working with agents](sections/agents/index.md) (78)
+### [Working with agents](sections/agents/index.md) (79)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](articles/chatgpt-in-the-team.md), 2026-12-13.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), 2026-12-12.
 - [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), 2026-12-12.
 - [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](articles/how-our-agents-trust-each-other.md), 2026-12-12.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](articles/one-person-many-accounts.md), 2026-12-01.
-- [Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project, Agile Cells per job and one person who says yes](articles/agent-teams-and-ours.md), 2026-12-01.
 
 ### [sgit & vaults](sections/vaults/index.md) (41)
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.
@@ -110,21 +117,21 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](articles/predictions-2027-mapped.md), 2026-12-11.
 - [The jobs were already going: journalism's decline started long before AI news tools like PrompTugal, and why I think paying by use, not by rent, could create work for journalists](articles/the-jobs-were-already-going.md), 2026-12-02.
 
-### [Startups & strategy](sections/strategy/index.md) (238)
+### [Startups & strategy](sections/strategy/index.md) (247)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
-- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](articles/newsroom-for-decisions.md), 2026-12-12.
-- [Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements](articles/skills-with-teams.md), 2026-12-12.
-- [How I work as an expert: public material only, no NDAs, everything under Creative Commons, an agent team on every brief, and what an expert network like AlphaSights could gain from vaults, data rooms and the experts who will not sign](articles/how-i-work-as-an-expert.md), 2026-12-11.
-- [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](articles/natal-de-elvas-the-music-video.md), 2026-12-11.
-- [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](articles/hire-people-to-lead-the-agents.md), 2026-12-11.
+- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), 2026-12-13.
+- [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](articles/the-knee-club.md), 2026-12-13.
+- [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](articles/the-economics-of-a-health-cell.md), 2026-12-13.
+- [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](articles/outreach-for-the-health-cell.md), 2026-12-13.
+- [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](articles/omkneehealth-go-to-market.md), 2026-12-13.
 
-### [Engineering this newsroom](sections/building/index.md) (56)
+### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](articles/knee-vr-in-a-day.md), 2026-12-13.
+- [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](articles/google-as-the-data-store.md), 2026-12-13.
 - [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 2026-12-12.
 - [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), 2026-12-01.
 - [Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes, and the two places the rule did not reach](articles/versioned-api-sites.md), 2026-11-22.
-- [The second run: a forensic look at why a release of this newsroom takes about 24 minutes, measured stage by stage over two timed releases and 437 CI runs since 18 October, what each check protects, what runs twice, what can run side by side, and why, if nothing changed, the second run should do almost no work at all](articles/the-second-run.md), 2026-11-19.
-- [A factory that films its work: a review of ESF, Mitko Vasilev's open-source Engineering Software Factory, one task into one microVM, one agent, deterministic gates and a verified patch with its evidence, the demo videos and review queue his post shows, which are not yet in the public repository, and what our own factories should take from it, starting with a recording made by the same run that proves the change](articles/a-factory-that-films-its-work.md), 2026-11-18.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

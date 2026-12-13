@@ -1,0 +1,25 @@
+{
+ "slug": "the-economics-of-a-health-cell",
+ "teaser": "The economics of a health cell: 25% RiskMandate, 75% OmKneeHealth, of gross profit, with LLM costs counted and no backend to run.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "A split of gross profit, with LLM costs counted first, works because a static site with Google storage makes each new customer cost very little to serve.",
+ "nodes": [
+  {"id": "split", "label": "25% and 75% of gross profit", "kind": "claim", "summary": "RiskMandate and OmKneeHealth's company."},
+  {"id": "costs", "label": "LLMs are a cost", "kind": "method", "summary": "Counted before the split."},
+  {"id": "nob", "label": "No backend", "kind": "concept", "summary": "Static site, Google sign-in and storage."},
+  {"id": "fast", "label": "Profitable quickly", "kind": "claim", "summary": "A new customer costs very little."},
+  {"id": "inv", "label": "Investors who like open source", "kind": "claim", "summary": "Usage first, then hiring."}
+ ],
+ "edges": [
+  {"from": "costs", "to": "split", "rel": "depends-on"},
+  {"from": "nob", "to": "fast", "rel": "produces"},
+  {"from": "fast", "to": "split", "rel": "depends-on"},
+  {"from": "inv", "to": "fast", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-technical-engine", "digital-me-free-and-open", "google-as-the-data-store", "my-knee-score-online", "the-knee-club", "hire-humans-not-replace-them"]
+ },
+ "quotes": [
+  {"text": "The architecture is the business model.", "why": "Why the numbers can work."}
+ ]
+}

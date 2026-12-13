@@ -10,7 +10,7 @@ tags: books, pen-and-paper, agile-cells, book-writing, review, productivity, the
 status: published
 ---
 
-!shot pbk-pages.webp | images/ | Today's review: a printed release candidate of my book, marked with a pen, before any agent has read it. | figure
+!shot pbk-cycle.webp | images/ | The loop: pen on paper, a photograph, agents that read and propose, the source changed, the book rebuilt. | concept
 
 ## In short {#in-short}
 
@@ -25,6 +25,8 @@ status: published
 ## Three spreads and a pen {#pages}
 
 Today I sat with the printed release candidate of my book, [One Human, Nine Agents, Nineteen Hours](/articles/the-book-is-on-leanpub.html), and a pen. I wrote on it as I would on any book I care about, then took three photographs and sent them.
+
+!shot pbk-pages.webp | images/ | Today's review: a printed release candidate of my book, marked with a pen, before any agent has read it. | figure
 
 !shot pbk-notes.webp | images/ | My notes: find a better stat, find a better screenshot, add the version number and PDF creation date. | figure
 

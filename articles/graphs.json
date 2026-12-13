@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -55,6 +55,1505 @@
   ],
   "articles": [
     {
+      "slug": "the-studio-for-creatives",
+      "title": "The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-studio-for-creatives.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-studio-for-creatives.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-studio-for-creatives.webp",
+      "teaser": "The studio for creatives: the knee and the health check are the first worked example of experts bringing ideas to our agent teams.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "studio",
+        "engine",
+        "creatives",
+        "agile-cells",
+        "health",
+        "article"
+      ],
+      "links_out": [
+        "the-technical-engine",
+        "knee-vr-in-a-day",
+        "digital-me-free-and-open",
+        "chatgpt-in-the-team",
+        "omkneehealth-go-to-market"
+      ],
+      "links_in": [
+        "omkneehealth-go-to-market"
+      ],
+      "figures": [
+        {
+          "file": "knee-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-home.webp",
+          "caption": "Knee VR, the first project of the studio model in health: an expert's idea, built by agent teams.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "the-studio-for-creatives",
+        "teaser": "The studio for creatives: the knee and the health check are the first worked example of experts bringing ideas to our agent teams.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "The technical engine becomes a studio when experts bring the idea and knowledge and agent teams build it; the knee work with OmKneeHealth is the first example.",
+        "nodes": [
+          {
+            "id": "ilm",
+            "label": "The studio analogy",
+            "kind": "concept",
+            "summary": "The go-to place for agent teams."
+          },
+          {
+            "id": "ex",
+            "label": "The first worked example",
+            "kind": "example",
+            "summary": "Knee VR, the health check, a go-to-market."
+          },
+          {
+            "id": "any",
+            "label": "Any expert, any body part",
+            "kind": "claim",
+            "summary": "The template is open."
+          },
+          {
+            "id": "beyond",
+            "label": "Beyond health",
+            "kind": "claim",
+            "summary": "Any project needing an agent team."
+          }
+        ],
+        "edges": [
+          {
+            "from": "ex",
+            "to": "ilm",
+            "rel": "example-of"
+          },
+          {
+            "from": "any",
+            "to": "ex",
+            "rel": "extends"
+          },
+          {
+            "from": "beyond",
+            "to": "ilm",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-technical-engine",
+            "knee-vr-in-a-day",
+            "digital-me-free-and-open",
+            "chatgpt-in-the-team",
+            "omkneehealth-go-to-market"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "None of that replaced Chim's expertise. It gave his expertise somewhere to go.",
+            "why": "The relationship between expert and engine."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-knee-club",
+      "title": "The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-knee-club.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-knee-club.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-knee-club.webp",
+      "teaser": "The knee club: discounted scans and blood tests, a knee passport, KneeSchool and My Knee Score, for patients and referrers.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "omkneehealth",
+        "club",
+        "kneeschool",
+        "my-knee-score",
+        "article"
+      ],
+      "links_out": [
+        "my-knee-score-online",
+        "digital-me-free-and-open",
+        "blood-tests-and-the-whole-person",
+        "knee-vr-in-a-day"
+      ],
+      "links_in": [
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market"
+      ],
+      "figures": [
+        {
+          "file": "knee-club.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-club.webp",
+          "caption": "The knee club: scans and blood tests, a knee passport, KneeSchool and My Knee Score, on the person's own record.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "the-knee-club",
+        "teaser": "The knee club: discounted scans and blood tests, a knee passport, KneeSchool and My Knee Score, for patients and referrers.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A club packages the record, the score, education and discounted tests around the person, and referrers give it a way to grow without advertising.",
+        "nodes": [
+          {
+            "id": "club",
+            "label": "A club",
+            "kind": "concept",
+            "summary": "Somewhere to belong while dealing with a knee."
+          },
+          {
+            "id": "pkg",
+            "label": "The package",
+            "kind": "artefact",
+            "summary": "Scans, tests, passport, KneeSchool, score."
+          },
+          {
+            "id": "ref",
+            "label": "Referrers",
+            "kind": "method",
+            "summary": "Send patients and offer the package."
+          },
+          {
+            "id": "gap",
+            "label": "What is missing",
+            "kind": "question",
+            "summary": "Membership, app, partners, prices."
+          }
+        ],
+        "edges": [
+          {
+            "from": "pkg",
+            "to": "club",
+            "rel": "produces"
+          },
+          {
+            "from": "ref",
+            "to": "club",
+            "rel": "extends"
+          },
+          {
+            "from": "gap",
+            "to": "club",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "my-knee-score-online",
+            "digital-me-free-and-open",
+            "blood-tests-and-the-whole-person",
+            "knee-vr-in-a-day"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "They want somewhere to belong while they deal with it: a club.",
+            "why": "The idea in one line."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-economics-of-a-health-cell",
+      "title": "The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-economics-of-a-health-cell.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-economics-of-a-health-cell.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-economics-of-a-health-cell.webp",
+      "teaser": "The economics of a health cell: 25% RiskMandate, 75% OmKneeHealth, of gross profit, with LLM costs counted and no backend to run.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "economics",
+        "omkneehealth",
+        "riskmandate",
+        "open-source",
+        "investors",
+        "article"
+      ],
+      "links_out": [
+        "the-technical-engine",
+        "digital-me-free-and-open",
+        "google-as-the-data-store",
+        "my-knee-score-online",
+        "the-knee-club",
+        "hire-humans-not-replace-them"
+      ],
+      "links_in": [
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market",
+        "my-knee-score-online"
+      ],
+      "figures": [
+        {
+          "file": "econ-split.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/econ-split.webp",
+          "caption": "Revenue, minus the costs of delivery (LLMs included), gives gross profit, split 25% RiskMandate and 75% OmKneeHealth.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "the-economics-of-a-health-cell",
+        "teaser": "The economics of a health cell: 25% RiskMandate, 75% OmKneeHealth, of gross profit, with LLM costs counted and no backend to run.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A split of gross profit, with LLM costs counted first, works because a static site with Google storage makes each new customer cost very little to serve.",
+        "nodes": [
+          {
+            "id": "split",
+            "label": "25% and 75% of gross profit",
+            "kind": "claim",
+            "summary": "RiskMandate and OmKneeHealth's company."
+          },
+          {
+            "id": "costs",
+            "label": "LLMs are a cost",
+            "kind": "method",
+            "summary": "Counted before the split."
+          },
+          {
+            "id": "nob",
+            "label": "No backend",
+            "kind": "concept",
+            "summary": "Static site, Google sign-in and storage."
+          },
+          {
+            "id": "fast",
+            "label": "Profitable quickly",
+            "kind": "claim",
+            "summary": "A new customer costs very little."
+          },
+          {
+            "id": "inv",
+            "label": "Investors who like open source",
+            "kind": "claim",
+            "summary": "Usage first, then hiring."
+          }
+        ],
+        "edges": [
+          {
+            "from": "costs",
+            "to": "split",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nob",
+            "to": "fast",
+            "rel": "produces"
+          },
+          {
+            "from": "fast",
+            "to": "split",
+            "rel": "depends-on"
+          },
+          {
+            "from": "inv",
+            "to": "fast",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-technical-engine",
+            "digital-me-free-and-open",
+            "google-as-the-data-store",
+            "my-knee-score-online",
+            "the-knee-club",
+            "hire-humans-not-replace-them"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The architecture is the business model.",
+            "why": "Why the numbers can work."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "outreach-for-the-health-cell",
+      "title": "Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/outreach-for-the-health-cell.html",
+      "markdown": "https://newsroom.sgit.ai/articles/outreach-for-the-health-cell.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/outreach-for-the-health-cell.webp",
+      "teaser": "Outreach for the health cell: five audiences, what we offer and ask each, five measures, and a person sends every message.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "outreach",
+        "commercial",
+        "kpis",
+        "omkneehealth",
+        "article"
+      ],
+      "links_out": [
+        "digital-me-free-and-open",
+        "my-knee-score-online",
+        "the-knee-club",
+        "google-as-the-data-store",
+        "the-economics-of-a-health-cell",
+        "hire-humans-not-replace-them",
+        "the-technical-engine",
+        "chatgpt-in-the-team"
+      ],
+      "links_in": [
+        "omkneehealth-go-to-market"
+      ],
+      "figures": [
+        {
+          "file": "outreach-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/outreach-map.webp",
+          "caption": "Five audiences: users, referrers, Google, investors and other experts, each with what we offer and ask.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "outreach-for-the-health-cell",
+        "teaser": "Outreach for the health cell: five audiences, what we offer and ask each, five measures, and a person sends every message.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A go-to-market plan names its audiences, what it offers and asks each, and what it measures, and in a team with agents a person still sends every message.",
+        "nodes": [
+          {
+            "id": "aud",
+            "label": "Five audiences",
+            "kind": "concept",
+            "summary": "Users, referrers, Google, investors, experts."
+          },
+          {
+            "id": "kpi",
+            "label": "Five measures",
+            "kind": "method",
+            "summary": "Users, daily, returning, follow-ups, requests."
+          },
+          {
+            "id": "valid",
+            "label": "Questions against data",
+            "kind": "claim",
+            "summary": "Validates the questionnaire."
+          },
+          {
+            "id": "rule",
+            "label": "People send messages",
+            "kind": "claim",
+            "summary": "Agents draft and track."
+          }
+        ],
+        "edges": [
+          {
+            "from": "kpi",
+            "to": "aud",
+            "rel": "depends-on"
+          },
+          {
+            "from": "valid",
+            "to": "kpi",
+            "rel": "extends"
+          },
+          {
+            "from": "rule",
+            "to": "aud",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "digital-me-free-and-open",
+            "my-knee-score-online",
+            "the-knee-club",
+            "google-as-the-data-store",
+            "the-economics-of-a-health-cell",
+            "hire-humans-not-replace-them",
+            "the-technical-engine",
+            "chatgpt-in-the-team"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Every email, post and introduction is sent by a person, after they have read it.",
+            "why": "The rule for agents."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "omkneehealth-go-to-market",
+      "title": "Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/omkneehealth-go-to-market.html",
+      "markdown": "https://newsroom.sgit.ai/articles/omkneehealth-go-to-market.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/omkneehealth-go-to-market.webp",
+      "teaser": "Our go-to-market with OmKneeHealth: a free Digital Me, My Knee Score, blood tests, a knee club and a 25% and 75% split, on open source.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "go-to-market",
+        "omkneehealth",
+        "riskmandate",
+        "health",
+        "open-source",
+        "article"
+      ],
+      "links_out": [
+        "digital-me-free-and-open",
+        "my-knee-score-online",
+        "blood-tests-and-the-whole-person",
+        "the-knee-club",
+        "the-economics-of-a-health-cell",
+        "hire-humans-not-replace-them",
+        "knee-vr-in-a-day",
+        "chatgpt-in-the-team",
+        "google-as-the-data-store",
+        "outreach-for-the-health-cell",
+        "the-studio-for-creatives"
+      ],
+      "links_in": [
+        "the-studio-for-creatives",
+        "google-as-the-data-store",
+        "digital-me-free-and-open"
+      ],
+      "figures": [
+        {
+          "file": "gtm-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gtm-map.webp",
+          "caption": "The plan: Digital Me first, then My Knee Score and blood tests, packaged as a club, on the person's own record.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "omkneehealth-go-to-market",
+        "teaser": "Our go-to-market with OmKneeHealth: a free Digital Me, My Knee Score, blood tests, a knee club and a 25% and 75% split, on open source.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A free personal health record in the person's own Google account comes first; the knee score, blood tests and a club follow, on open source with no backend, and the revenue goes on people.",
+        "nodes": [
+          {
+            "id": "dm",
+            "label": "Digital Me, free",
+            "kind": "artefact",
+            "summary": "Phase one: a record in the person's own Google account."
+          },
+          {
+            "id": "mks",
+            "label": "My Knee Score",
+            "kind": "artefact",
+            "summary": "Questionnaire, 3D knee, daily record, follow-ups."
+          },
+          {
+            "id": "blood",
+            "label": "Blood tests",
+            "kind": "method",
+            "summary": "The whole person, tested again."
+          },
+          {
+            "id": "club",
+            "label": "The knee club",
+            "kind": "concept",
+            "summary": "A package for patients and referrers."
+          },
+          {
+            "id": "split",
+            "label": "25% and 75% of gross profit",
+            "kind": "claim",
+            "summary": "RiskMandate and OmKneeHealth, after LLM costs."
+          },
+          {
+            "id": "people",
+            "label": "Hire humans",
+            "kind": "claim",
+            "summary": "UK jobs for physios, doctors and experts."
+          },
+          {
+            "id": "gov",
+            "label": "Governance before real data",
+            "kind": "question",
+            "summary": "Special category data; Google can read answers today."
+          },
+          {
+            "id": "studio",
+            "label": "The studio model",
+            "kind": "concept",
+            "summary": "An expert's idea, built by agent teams."
+          }
+        ],
+        "edges": [
+          {
+            "from": "mks",
+            "to": "dm",
+            "rel": "depends-on"
+          },
+          {
+            "from": "blood",
+            "to": "dm",
+            "rel": "extends"
+          },
+          {
+            "from": "club",
+            "to": "mks",
+            "rel": "extends"
+          },
+          {
+            "from": "split",
+            "to": "club",
+            "rel": "depends-on"
+          },
+          {
+            "from": "people",
+            "to": "split",
+            "rel": "depends-on"
+          },
+          {
+            "from": "gov",
+            "to": "dm",
+            "rel": "depends-on"
+          },
+          {
+            "from": "dm",
+            "to": "studio",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "digital-me-free-and-open",
+            "my-knee-score-online",
+            "blood-tests-and-the-whole-person",
+            "the-economics-of-a-health-cell",
+            "hire-humans-not-replace-them",
+            "the-knee-club",
+            "outreach-for-the-health-cell",
+            "knee-vr-in-a-day",
+            "chatgpt-in-the-team",
+            "google-as-the-data-store",
+            "the-studio-for-creatives",
+            "the-expert-founders"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Phase one has no connection to a doctor.",
+            "why": "Keeps the first phase a personal record, not a clinical service."
+          },
+          {
+            "text": "Until then, the live sites use synthetic data only.",
+            "why": "States the condition before real health data."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "my-knee-score-online",
+      "title": "My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/my-knee-score-online.html",
+      "markdown": "https://newsroom.sgit.ai/articles/my-knee-score-online.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/my-knee-score-online.webp",
+      "teaser": "My Knee Score goes online: the questionnaire, the 3D knee from Knee VR and a daily record in the patient's own Google account.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "my-knee-score",
+        "omkneehealth",
+        "knee",
+        "knee-vr",
+        "digital-me",
+        "health",
+        "go-to-market",
+        "article"
+      ],
+      "links_out": [
+        "the-expert-founders",
+        "knee-vr-in-a-day",
+        "digital-me-free-and-open",
+        "the-economics-of-a-health-cell"
+      ],
+      "links_in": [
+        "the-knee-club",
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market",
+        "blood-tests-and-the-whole-person"
+      ],
+      "figures": [
+        {
+          "file": "knee-explorer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-explorer.webp",
+          "caption": "The 3D knee from Knee VR, which My Knee Score will use to show where a knee hurts.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "knee-classroom.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-classroom.webp",
+          "caption": "Knee VR's classroom: the same 17-structure knee, taken apart and bent, in a browser or a VR headset.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "my-knee-score-online",
+        "teaser": "My Knee Score goes online: the questionnaire, the 3D knee from Knee VR and a daily record in the patient's own Google account.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A knee score becomes a daily record the patient owns, and the business comes from follow-ups the person chooses, with no doctor connection in phase one.",
+        "nodes": [
+          {
+            "id": "q",
+            "label": "Ten questions, one score",
+            "kind": "artefact",
+            "summary": "Today's My Knee Score."
+          },
+          {
+            "id": "knee",
+            "label": "The 3D knee",
+            "kind": "artefact",
+            "summary": "From Knee VR."
+          },
+          {
+            "id": "daily",
+            "label": "A daily record",
+            "kind": "method",
+            "summary": "Captured as it happens, in Digital Me."
+          },
+          {
+            "id": "fu",
+            "label": "Follow-ups",
+            "kind": "claim",
+            "summary": "MRIs, products, recommendations."
+          },
+          {
+            "id": "nodoc",
+            "label": "No doctor connection yet",
+            "kind": "claim",
+            "summary": "Phase one discovers the market."
+          },
+          {
+            "id": "valid",
+            "label": "How people read the questions",
+            "kind": "question",
+            "summary": "Answers against data validate the questionnaire."
+          }
+        ],
+        "edges": [
+          {
+            "from": "knee",
+            "to": "q",
+            "rel": "extends"
+          },
+          {
+            "from": "daily",
+            "to": "q",
+            "rel": "extends"
+          },
+          {
+            "from": "fu",
+            "to": "daily",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nodoc",
+            "to": "fu",
+            "rel": "contrasts"
+          },
+          {
+            "from": "valid",
+            "to": "daily",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "knee-vr-in-a-day",
+            "digital-me-free-and-open",
+            "the-economics-of-a-health-cell",
+            "the-expert-founders"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The value proposition is the record.",
+            "why": "Names what the product is for."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "knee-vr-in-a-day",
+      "title": "Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/knee-vr-in-a-day.html",
+      "markdown": "https://newsroom.sgit.ai/articles/knee-vr-in-a-day.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/knee-vr-in-a-day.webp",
+      "teaser": "Knee VR: a site that teaches the knee in 3D and VR, live about 24 hours after I asked, with a walkthrough of my own MRI.",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "knee-vr",
+        "education",
+        "vr",
+        "3d",
+        "agile-cells",
+        "chatgpt",
+        "health",
+        "article"
+      ],
+      "links_out": [],
+      "links_in": [
+        "the-studio-for-creatives",
+        "the-knee-club",
+        "omkneehealth-go-to-market",
+        "my-knee-score-online",
+        "hire-humans-not-replace-them",
+        "chatgpt-in-the-team"
+      ],
+      "figures": [
+        {
+          "file": "knee-classroom.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-classroom.webp",
+          "caption": "The Knee VR anatomy classroom: a 17-structure left knee on a display table, ready to turn, bend or take apart.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "knee-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-home.webp",
+          "caption": "The Knee VR home page: see inside the knee, then walk through a real MRI.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "knee-explorer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-explorer.webp",
+          "caption": "The 3D explorer: anatomy layers, labels, flexion and an exploded view of the same knee.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "knee-walkthrough.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/knee-walkthrough.webp",
+          "caption": "The MRI walkthrough: the doctor's explanation in eight chapters, placed on the 3D knee.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "knee-vr-in-a-day",
+        "teaser": "Knee VR: a site that teaches the knee in 3D and VR, live about 24 hours after I asked, with a walkthrough of my own MRI.",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "An Agile Cell on Claude and ChatGPT turned a request and a real MRI explanation into a working teaching site in about a day, with every gap stated.",
+        "nodes": [
+          {
+            "id": "site",
+            "label": "Knee VR",
+            "kind": "artefact",
+            "summary": "17-structure knee, three ways in."
+          },
+          {
+            "id": "mri",
+            "label": "My MRI as a lesson",
+            "kind": "example",
+            "summary": "Eight chapters on the atlas knee."
+          },
+          {
+            "id": "cell",
+            "label": "An Agile Cell",
+            "kind": "method",
+            "summary": "Claude conductor and QA, a ChatGPT build."
+          },
+          {
+            "id": "patch",
+            "label": "A patch, checked and committed",
+            "kind": "method",
+            "summary": "Credited to ChatGPT."
+          },
+          {
+            "id": "gaps",
+            "label": "What is not done",
+            "kind": "question",
+            "summary": "Real headsets, clinical review."
+          },
+          {
+            "id": "pattern",
+            "label": "A pattern for other topics",
+            "kind": "claim",
+            "summary": "Other joints next."
+          }
+        ],
+        "edges": [
+          {
+            "from": "mri",
+            "to": "site",
+            "rel": "extends"
+          },
+          {
+            "from": "cell",
+            "to": "site",
+            "rel": "produces"
+          },
+          {
+            "from": "patch",
+            "to": "cell",
+            "rel": "example-of"
+          },
+          {
+            "from": "gaps",
+            "to": "site",
+            "rel": "contrasts"
+          },
+          {
+            "from": "pattern",
+            "to": "site",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "chatgpt-in-the-team",
+            "my-knee-score-online",
+            "the-studio-for-creatives"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "What makes it interesting is the speed and the honesty together.",
+            "why": "The point of the example."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hire-humans-not-replace-them",
+      "title": "Hire humans, not replace them: why the revenue from our health work with OmKneeHealth goes into UK jobs for physios, doctors and experts, made more effective by a brief that arrives before the patient does",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/hire-humans-not-replace-them.html",
+      "markdown": "https://newsroom.sgit.ai/articles/hire-humans-not-replace-them.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/hire-humans-not-replace-them.webp",
+      "teaser": "Hire humans, not replace them: our health revenue goes on UK jobs for physios, doctors and experts, made effective by a brief.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "strategy",
+        "jobs",
+        "uk",
+        "open-source",
+        "health",
+        "omkneehealth",
+        "article"
+      ],
+      "links_out": [
+        "knee-vr-in-a-day",
+        "digital-me-free-and-open",
+        "blood-tests-and-the-whole-person"
+      ],
+      "links_in": [
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market"
+      ],
+      "figures": [
+        {
+          "file": "hck-cell.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hck-cell.webp",
+          "caption": "The health check product cell: agents build and maintain the product, so the money can go on people.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "hire-humans-not-replace-them",
+        "teaser": "Hire humans, not replace them: our health revenue goes on UK jobs for physios, doctors and experts, made effective by a brief.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "Agent teams do the building so that revenue can hire experts, and the brief a patient shares lets the expert start from the record rather than a blank page.",
+        "nodes": [
+          {
+            "id": "uk",
+            "label": "UK companies, UK jobs",
+            "kind": "claim",
+            "summary": "A new generation of startups."
+          },
+          {
+            "id": "agents",
+            "label": "Agents build",
+            "kind": "method",
+            "summary": "Sites built in days."
+          },
+          {
+            "id": "brief",
+            "label": "The brief",
+            "kind": "concept",
+            "summary": "The consultation starts before the patient enters the room."
+          },
+          {
+            "id": "std",
+            "label": "Open standards",
+            "kind": "claim",
+            "summary": "Integrations, not closed copies."
+          }
+        ],
+        "edges": [
+          {
+            "from": "agents",
+            "to": "uk",
+            "rel": "leads-to"
+          },
+          {
+            "from": "brief",
+            "to": "uk",
+            "rel": "extends"
+          },
+          {
+            "from": "std",
+            "to": "brief",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "knee-vr-in-a-day",
+            "digital-me-free-and-open",
+            "blood-tests-and-the-whole-person",
+            "hire-people-to-lead-the-agents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The consultation starts before the patient enters the room.",
+            "why": "The change for the expert."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "google-as-the-data-store",
+      "title": "Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/google-as-the-data-store.html",
+      "markdown": "https://newsroom.sgit.ai/articles/google-as-the-data-store.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/google-as-the-data-store.webp",
+      "teaser": "Google as the data store: sign in with Google, keep data in the person's own Drive, run no backend, and state the limits plainly.",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "google",
+        "oauth",
+        "drive",
+        "data",
+        "sovereignty",
+        "open-source",
+        "vaults",
+        "article"
+      ],
+      "links_out": [
+        "digital-me-free-and-open",
+        "omkneehealth-go-to-market"
+      ],
+      "links_in": [
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market",
+        "digital-me-free-and-open"
+      ],
+      "figures": [
+        {
+          "file": "gdrive-pattern.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gdrive-pattern.webp",
+          "caption": "A static site, Google sign-in, and the data in the person's own Drive: app data for keys, a file for answers.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "google-as-the-data-store",
+        "teaser": "Google as the data store: sign in with Google, keep data in the person's own Drive, run no backend, and state the limits plainly.",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "Google sign-in plus Drive app data and app-created files give a static site a login and private storage with no backend; for this case it does the vault's job for now.",
+        "nodes": [
+          {
+            "id": "pat",
+            "label": "The pattern",
+            "kind": "method",
+            "summary": "Static site, token in memory, two APIs."
+          },
+          {
+            "id": "scopes",
+            "label": "Five scopes",
+            "kind": "artefact",
+            "summary": "Two narrow Drive scopes."
+          },
+          {
+            "id": "vault",
+            "label": "Vaults, later",
+            "kind": "claim",
+            "summary": "A vault inside Drive is planned."
+          },
+          {
+            "id": "oss",
+            "label": "Use what fits",
+            "kind": "concept",
+            "summary": "The open source lesson."
+          },
+          {
+            "id": "lim",
+            "label": "The limits",
+            "kind": "question",
+            "summary": "Google can read the answers today."
+          }
+        ],
+        "edges": [
+          {
+            "from": "scopes",
+            "to": "pat",
+            "rel": "depends-on"
+          },
+          {
+            "from": "vault",
+            "to": "pat",
+            "rel": "extends"
+          },
+          {
+            "from": "oss",
+            "to": "vault",
+            "rel": "answers"
+          },
+          {
+            "from": "lim",
+            "to": "pat",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "digital-me-free-and-open",
+            "omkneehealth-go-to-market"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "You do not push the technology you are working on into every solution; you look for the approach that fits.",
+            "why": "The open source lesson."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "digital-me-free-and-open",
+      "title": "Digital Me, free and open: a personal health record that lives in your own Google account, built in two days by an Agile Cell, and now the first thing OmKneeHealth and RiskMandate take to market",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/digital-me-free-and-open.html",
+      "markdown": "https://newsroom.sgit.ai/articles/digital-me-free-and-open.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/digital-me-free-and-open.webp",
+      "teaser": "Digital Me: a free, open source personal health record in your own Google account, built in two days, the first thing we take to market.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "digital-me",
+        "health",
+        "omkneehealth",
+        "riskmandate",
+        "google",
+        "open-source",
+        "agile-cells",
+        "article"
+      ],
+      "links_out": [
+        "google-as-the-data-store",
+        "omkneehealth-go-to-market"
+      ],
+      "links_in": [
+        "the-studio-for-creatives",
+        "the-knee-club",
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market",
+        "my-knee-score-online",
+        "hire-humans-not-replace-them",
+        "google-as-the-data-store",
+        "chatgpt-in-the-team",
+        "blood-tests-and-the-whole-person"
+      ],
+      "figures": [
+        {
+          "file": "hck-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hck-home.webp",
+          "caption": "The health check behind Digital Me: sign in with Google, and your answers go to your own Drive.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "hck-check.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hck-check.webp",
+          "caption": "The full check: 18 questions on one page, and a choice of where the answers go, demo or your own Google account.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "hck-demo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hck-demo.webp",
+          "caption": "The storage demo: five synthetic people, their answers encrypted in a simulated sheet, nothing sent anywhere.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "digital-me-free-and-open",
+        "teaser": "Digital Me: a free, open source personal health record in your own Google account, built in two days, the first thing we take to market.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A health record whose data lives in the person's own Google account can be free, open source and cheap to run, and it is the base layer everything else sits on.",
+        "nodes": [
+          {
+            "id": "rec",
+            "label": "A record in your own account",
+            "kind": "concept",
+            "summary": "Answers in your Drive, key in a hidden folder."
+          },
+          {
+            "id": "tpl",
+            "label": "The health check template",
+            "kind": "artefact",
+            "summary": "18 questions in five areas."
+          },
+          {
+            "id": "two",
+            "label": "Two days, one cell",
+            "kind": "example",
+            "summary": "108 commits and 58 versions by 13 December."
+          },
+          {
+            "id": "notes",
+            "label": "Eight notes in a morning",
+            "kind": "example",
+            "summary": "Body map within about half an hour."
+          },
+          {
+            "id": "free",
+            "label": "Free, sponsored, with a way to pay",
+            "kind": "claim",
+            "summary": "OmKneeHealth and RiskMandate sponsor it."
+          },
+          {
+            "id": "limit",
+            "label": "Not for real data yet",
+            "kind": "question",
+            "summary": "Google can read the answers today."
+          }
+        ],
+        "edges": [
+          {
+            "from": "tpl",
+            "to": "rec",
+            "rel": "produces"
+          },
+          {
+            "from": "two",
+            "to": "tpl",
+            "rel": "example-of"
+          },
+          {
+            "from": "notes",
+            "to": "two",
+            "rel": "extends"
+          },
+          {
+            "from": "free",
+            "to": "rec",
+            "rel": "depends-on"
+          },
+          {
+            "from": "limit",
+            "to": "rec",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "omkneehealth-go-to-market",
+            "google-as-the-data-store",
+            "chatgpt-in-the-team",
+            "my-knee-score-online"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "That is the sovereignty point: the data is in the person's own account, and they can see it, export it, share a part of it, or delete it.",
+            "why": "The core of the design."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "chatgpt-in-the-team",
+      "title": "ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/chatgpt-in-the-team.html",
+      "markdown": "https://newsroom.sgit.ai/articles/chatgpt-in-the-team.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/chatgpt-in-the-team.webp",
+      "teaser": "ChatGPT in the team: agents on ChatGPT work with our Claude agents through projects, pull requests and the same behaviour policy.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "chatgpt",
+        "claude",
+        "github",
+        "behaviour-policies",
+        "agile-cells",
+        "article"
+      ],
+      "links_out": [
+        "knee-vr-in-a-day",
+        "digital-me-free-and-open"
+      ],
+      "links_in": [
+        "the-studio-for-creatives",
+        "outreach-for-the-health-cell",
+        "omkneehealth-go-to-market"
+      ],
+      "figures": [
+        {
+          "file": "chatgpt-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/chatgpt-flow.webp",
+          "caption": "ChatGPT agents work on branches; Claude agents review, scan and land each change as one signed commit.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "chatgpt-in-the-team",
+        "teaser": "ChatGPT in the team: agents on ChatGPT work with our Claude agents through projects, pull requests and the same behaviour policy.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Two platforms work as one team when the rules and the state live in the repository, and the glue goes where each platform's limit is.",
+        "nodes": [
+          {
+            "id": "patch",
+            "label": "Patch route",
+            "kind": "method",
+            "summary": "Knee VR: a person hands over the patch."
+          },
+          {
+            "id": "pr",
+            "label": "Pull request route",
+            "kind": "method",
+            "summary": "Health check: branches, review, scan."
+          },
+          {
+            "id": "sign",
+            "label": "Signed at landing",
+            "kind": "method",
+            "summary": "A keeper signs the squash commit."
+          },
+          {
+            "id": "mem",
+            "label": "State in the repository",
+            "kind": "concept",
+            "summary": "Not in a chat's memory."
+          },
+          {
+            "id": "abp",
+            "label": "One behaviour policy",
+            "kind": "artefact",
+            "summary": "Same rules for both platforms."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sign",
+            "to": "pr",
+            "rel": "answers"
+          },
+          {
+            "from": "mem",
+            "to": "abp",
+            "rel": "extends"
+          },
+          {
+            "from": "pr",
+            "to": "abp",
+            "rel": "depends-on"
+          },
+          {
+            "from": "patch",
+            "to": "pr",
+            "rel": "compared-with"
+          }
+        ],
+        "links": {
+          "articles": [
+            "knee-vr-in-a-day",
+            "digital-me-free-and-open"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "This is the pattern I like: use each platform for what it is good at, and put the glue where the limit is.",
+            "why": "The lesson."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "blood-tests-and-the-whole-person",
+      "title": "Blood tests and the whole person: the third part of what we are building with OmKneeHealth, a person's blood profile kept with the rest of their record, used by everyone who looks after them, and tested again to see what changed",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/blood-tests-and-the-whole-person.html",
+      "markdown": "https://newsroom.sgit.ai/articles/blood-tests-and-the-whole-person.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/blood-tests-and-the-whole-person.webp",
+      "teaser": "Blood tests and the whole person: a blood profile in the same record, used by every professional, then tested again to see what changed.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "blood-tests",
+        "health",
+        "omkneehealth",
+        "digital-me",
+        "holistic-health",
+        "data",
+        "article"
+      ],
+      "links_out": [
+        "digital-me-free-and-open",
+        "my-knee-score-online"
+      ],
+      "links_in": [
+        "the-knee-club",
+        "omkneehealth-go-to-market",
+        "hire-humans-not-replace-them"
+      ],
+      "figures": [
+        {
+          "file": "hck-cell.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hck-cell.webp",
+          "caption": "The health check product cell, whose record and pipeline the blood test work would join.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "blood-tests-and-the-whole-person",
+        "teaser": "Blood tests and the whole person: a blood profile in the same record, used by every professional, then tested again to see what changed.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "A blood profile kept in the person's own record turns a one-off test into a loop, but it is special category data and the governance must come first.",
+        "nodes": [
+          {
+            "id": "profile",
+            "label": "The blood profile",
+            "kind": "concept",
+            "summary": "Blood count, inflammation, bone, minerals, lipids, vitamin D."
+          },
+          {
+            "id": "one",
+            "label": "One record, many professionals",
+            "kind": "method",
+            "summary": "Shared on the person's say."
+          },
+          {
+            "id": "loop",
+            "label": "Test, change, test again",
+            "kind": "method",
+            "summary": "A supplement plan, then a retest."
+          },
+          {
+            "id": "sens",
+            "label": "Special category data",
+            "kind": "question",
+            "summary": "Review, consent, encryption and advice first."
+          }
+        ],
+        "edges": [
+          {
+            "from": "one",
+            "to": "profile",
+            "rel": "depends-on"
+          },
+          {
+            "from": "loop",
+            "to": "profile",
+            "rel": "extends"
+          },
+          {
+            "from": "sens",
+            "to": "one",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "digital-me-free-and-open",
+            "my-knee-score-online",
+            "the-knee-club"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The architecture is ready for it; the governance has to catch up first.",
+            "why": "States the order of work."
+          }
+        ]
+      }
+    },
+    {
       "slug": "squiggles-to-a-book",
       "title": "From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like",
       "date": "2026-12-12",
@@ -85,6 +1584,12 @@
       ],
       "links_in": [],
       "figures": [
+        {
+          "file": "pbk-cycle.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pbk-cycle.webp",
+          "caption": "The loop: pen on paper, a photograph, agents that read and propose, the source changed, the book rebuilt.",
+          "kind": "concept"
+        },
         {
           "file": "pbk-pages.webp",
           "url": "https://newsroom.sgit.ai/articles/images/pbk-pages.webp",
@@ -279,10 +1784,10 @@
       "links_in": [],
       "figures": [
         {
-          "file": "slop-pen-2.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/slop-pen-2.webp",
-          "caption": "A release candidate of my book, reviewed with a pen. Agents read the handwriting and turn it into decisions.",
-          "kind": "figure"
+          "file": "slop-paths.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/slop-paths.webp",
+          "caption": "Two paths: press a button and publish, or a journalist who investigates, with agents that capture and check.",
+          "kind": "concept"
         },
         {
           "file": "slop-comment.webp",
@@ -3319,6 +4824,9 @@
         "partners-sell-the-agents-build"
       ],
       "links_in": [
+        "the-studio-for-creatives",
+        "the-economics-of-a-health-cell",
+        "outreach-for-the-health-cell",
         "the-venn-of-a-follow-up"
       ],
       "figures": [
@@ -90543,6 +92051,7 @@
         "the-eyeballs-get-cheap"
       ],
       "links_in": [
+        "my-knee-score-online",
         "the-intersection",
         "jobs-that-never-scaled",
         "when-the-customer-becomes-the-commodity",

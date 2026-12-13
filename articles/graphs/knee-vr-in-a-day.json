@@ -1,0 +1,114 @@
+{
+  "slug": "knee-vr-in-a-day",
+  "teaser": "Knee VR: a site that teaches the knee in 3D and VR, live about 24 hours after I asked, with a walkthrough of my own MRI.",
+  "topics": [
+    "site-and-engineering"
+  ],
+  "core_idea": "An Agile Cell on Claude and ChatGPT turned a request and a real MRI explanation into a working teaching site in about a day, with every gap stated.",
+  "nodes": [
+    {
+      "id": "site",
+      "label": "Knee VR",
+      "kind": "artefact",
+      "summary": "17-structure knee, three ways in."
+    },
+    {
+      "id": "mri",
+      "label": "My MRI as a lesson",
+      "kind": "example",
+      "summary": "Eight chapters on the atlas knee."
+    },
+    {
+      "id": "cell",
+      "label": "An Agile Cell",
+      "kind": "method",
+      "summary": "Claude conductor and QA, a ChatGPT build."
+    },
+    {
+      "id": "patch",
+      "label": "A patch, checked and committed",
+      "kind": "method",
+      "summary": "Credited to ChatGPT."
+    },
+    {
+      "id": "gaps",
+      "label": "What is not done",
+      "kind": "question",
+      "summary": "Real headsets, clinical review."
+    },
+    {
+      "id": "pattern",
+      "label": "A pattern for other topics",
+      "kind": "claim",
+      "summary": "Other joints next."
+    }
+  ],
+  "edges": [
+    {
+      "from": "mri",
+      "to": "site",
+      "rel": "extends"
+    },
+    {
+      "from": "cell",
+      "to": "site",
+      "rel": "produces"
+    },
+    {
+      "from": "patch",
+      "to": "cell",
+      "rel": "example-of"
+    },
+    {
+      "from": "gaps",
+      "to": "site",
+      "rel": "contrasts"
+    },
+    {
+      "from": "pattern",
+      "to": "site",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "chatgpt-in-the-team",
+      "my-knee-score-online",
+      "the-studio-for-creatives"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "What makes it interesting is the speed and the honesty together.",
+      "why": "The point of the example."
+    }
+  ],
+  "figures": [
+    {
+      "file": "knee-classroom.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-classroom.webp",
+      "caption": "The Knee VR anatomy classroom: a 17-structure left knee on a display table, ready to turn, bend or take apart.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "knee-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-home.webp",
+      "caption": "The Knee VR home page: see inside the knee, then walk through a real MRI.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "knee-explorer.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-explorer.webp",
+      "caption": "The 3D explorer: anatomy layers, labels, flexion and an exploded view of the same knee.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "knee-walkthrough.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/knee-walkthrough.webp",
+      "caption": "The MRI walkthrough: the doctor's explanation in eight chapters, placed on the 3D knee.",
+      "kind": "screenshot"
+    }
+  ]
+}

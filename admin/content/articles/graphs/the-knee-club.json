@@ -1,0 +1,23 @@
+{
+ "slug": "the-knee-club",
+ "teaser": "The knee club: discounted scans and blood tests, a knee passport, KneeSchool and My Knee Score, for patients and referrers.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "A club packages the record, the score, education and discounted tests around the person, and referrers give it a way to grow without advertising.",
+ "nodes": [
+  {"id": "club", "label": "A club", "kind": "concept", "summary": "Somewhere to belong while dealing with a knee."},
+  {"id": "pkg", "label": "The package", "kind": "artefact", "summary": "Scans, tests, passport, KneeSchool, score."},
+  {"id": "ref", "label": "Referrers", "kind": "method", "summary": "Send patients and offer the package."},
+  {"id": "gap", "label": "What is missing", "kind": "question", "summary": "Membership, app, partners, prices."}
+ ],
+ "edges": [
+  {"from": "pkg", "to": "club", "rel": "produces"},
+  {"from": "ref", "to": "club", "rel": "extends"},
+  {"from": "gap", "to": "club", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["my-knee-score-online", "digital-me-free-and-open", "blood-tests-and-the-whole-person", "knee-vr-in-a-day"]
+ },
+ "quotes": [
+  {"text": "They want somewhere to belong while they deal with it: a club.", "why": "The idea in one line."}
+ ]
+}

@@ -10,11 +10,11 @@
 
 # From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.0.0](versions/squiggles-to-a-book.md) · [newsroom v0.14.312](https://newsroom.sgit.ai/admin/versions.html) · bookspen-and-paperagile-cellsbook-writingreviewproductivitythe-ultimate-insiderarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.1.0, 2 versions](versions/squiggles-to-a-book.md) · [newsroom v0.14.312](https://newsroom.sgit.ai/admin/versions.html) · bookspen-and-paperagile-cellsbook-writingreviewproductivitythe-ultimate-insiderarticle
 
 ***Abstract:** Today I photographed three spreads of the printed release candidate of my book, One Human, Nine Agents, Nineteen Hours, covered in my handwriting: find a better stat, find a better screenshot, is this how the book is organised, add the version number and the PDF creation date. For me those pages are an example of technology and agents making me more productive. Reviewing a book like that used to be painful, not the marking, but everything after it: turning squiggles into actionable changes, the changes into the manuscript, and the manuscript into the next printed copy. It took me, or someone else, a lot of time, and it was the wrong use of that time. Now the book is built as code, rebuilt at every release with its version and commit, and a team of agents builds it. They read my handwriting, keep each note as a decision with its provenance, and apply the changes to the source. We have done it before: on 19 October one day of pen on paper became 143 notes, with 11 readings flagged as uncertain, and a review hub. Think how much more productive book writers can be if their squiggles on a print copy become changes in the book. That is what an Agile Cell for authors looks like: one author, a team of agents around the book, and the creative work left with the author.*
 
-Today's review: a printed release candidate of my book, marked with a pen, before any agent has read it.
+The loop: pen on paper, a photograph, agents that read and propose, the source changed, the book rebuilt.
 
 ## In short
 
@@ -30,7 +30,7 @@ Today's review: a printed release candidate of my book, marked with a pen, befor
 
 Today I sat with the printed release candidate of my book, [One Human, Nine Agents, Nineteen Hours](the-book-is-on-leanpub.md), and a pen. I wrote on it as I would on any book I care about, then took three photographs and sent them.
 
-My notes: find a better stat, find a better screenshot, add the version number and PDF creation date.
+Today's review: a printed release candidate of my book, marked with a pen, before any agent has read it.My notes: find a better stat, find a better screenshot, add the version number and PDF creation date.
 
 The notes are short. "Find a better stat." "Good topic, but find a better screenshot." "This screenshot doesn't make it clear." "Format so that this is not in two lines." "Is this how the book is organised? If so we need page numbers here, and each of these five areas needs a big section page, and it should say in the footer what section we are in."
 

@@ -10,13 +10,14 @@
 
 # Versions of: From squiggles to a book
 
-1 published version of [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](../squiggles-to-a-book.md). The current one is **v1.0.0**.
+2 published versions of [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](../squiggles-to-a-book.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-12 | published | 1,509 | first published | this release | [current](../squiggles-to-a-book.md) |
+| **v1.1.0** | 2026-12-13 | minor | 1,534 | +26 / −1 words; 1 changed, 1 added, 0 removed paragraphs | this release | [what changed](squiggles-to-a-book/v1.1.0.md) · [current](../squiggles-to-a-book.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,509 | first published | [`42cf062b0`](https://github.com/SGit-AI/SGit-AI__Website/commit/42cf062b0acf99eb7c12da5fc88297b0fc548e2e) |  |
 
 [← Back to the article](../squiggles-to-a-book.md) · [All articles](../index.md)
 
