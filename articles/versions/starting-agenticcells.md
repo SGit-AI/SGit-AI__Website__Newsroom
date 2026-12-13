@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-15 | minor | 1,713 | +28 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`d964d1b2a`](https://github.com/SGit-AI/SGit-AI__Website/commit/d964d1b2a6a6207e253c27ea1994c8953ec09719) | [what changed](starting-agenticcells/v1.1.0.md) · [current](../starting-agenticcells.md) |
-| **v1.0.0** | 2026-11-15 | published | 1,685 | first published | [`64a07e6f6`](https://github.com/SGit-AI/SGit-AI__Website/commit/64a07e6f6497fde4302a949bf828e71b1de7c18f) |  |
+| **v1.1.0** | 2026-11-15 | minor | 1,713 | +28 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`cf449639d`](https://github.com/SGit-AI/SGit-AI__Website/commit/cf449639d70f22e556e13123c94099df46511536) | [what changed](starting-agenticcells/v1.1.0.md) · [current](../starting-agenticcells.md) |
+| **v1.0.0** | 2026-11-15 | published | 1,685 | first published | [`703b03ae9`](https://github.com/SGit-AI/SGit-AI__Website/commit/703b03ae902f5a5114ad4f5bc69215bfb202f08a) |  |
 
 [← Back to the article](../starting-agenticcells.md) · [All articles](../index.md)
 

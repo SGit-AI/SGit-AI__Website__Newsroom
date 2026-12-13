@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-03 | published | 2,063 | first published | [`e6f45cbc7`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6f45cbc787be2d37f7bc2c59eb2d0f6d64748db) | [current](../a-belgium-of-new-emissions.md) |
+| **v1.0.0** | 2026-12-03 | published | 2,063 | first published | [`fb22cfbe2`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb22cfbe28ec29f9068918b92a28b584748c4f6c) | [current](../a-belgium-of-new-emissions.md) |
 
 [← Back to the article](../a-belgium-of-new-emissions.md) · [All articles](../index.md)
 

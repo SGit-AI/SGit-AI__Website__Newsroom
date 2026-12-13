@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-09 | published | 2,058 | first published | [`82e034451`](https://github.com/SGit-AI/SGit-AI__Website/commit/82e03445135bf60e6008340237fa87f0aa63f33b) | [current](../the-crm-we-use-ourselves.md) |
+| **v1.0.0** | 2026-12-09 | published | 2,058 | first published | [`56e4a0ca0`](https://github.com/SGit-AI/SGit-AI__Website/commit/56e4a0ca0c53c7fdd6aac895f2bc49aa835e4b99) | [current](../the-crm-we-use-ourselves.md) |
 
 [← Back to the article](../the-crm-we-use-ourselves.md) · [All articles](../index.md)
 

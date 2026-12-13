@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-04 | minor | 2,335 | +23 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`12b9663fa`](https://github.com/SGit-AI/SGit-AI__Website/commit/12b9663fa9e1bb23dac822d29a786667d3f324c3) | [what changed](classifying-our-own-control-incidents/v1.2.0.md) · [current](../classifying-our-own-control-incidents.md) |
-| **v1.1.0** | 2026-12-03 | minor | 2,312 | +161 / −2 words; 1 changed, 7 added, 0 removed paragraphs | [`e6f45cbc7`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6f45cbc787be2d37f7bc2c59eb2d0f6d64748db) | [what changed](classifying-our-own-control-incidents/v1.1.0.md) |
-| **v1.0.0** | 2026-12-03 | published | 2,153 | first published | [`3bea9f34c`](https://github.com/SGit-AI/SGit-AI__Website/commit/3bea9f34c6f84904a9215dfccde35fb740bd10f9) |  |
+| **v1.2.0** | 2026-12-04 | minor | 2,335 | +23 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`e7c38df4d`](https://github.com/SGit-AI/SGit-AI__Website/commit/e7c38df4d4b1a073bd76fa7f9d97afb4a4bcf492) | [what changed](classifying-our-own-control-incidents/v1.2.0.md) · [current](../classifying-our-own-control-incidents.md) |
+| **v1.1.0** | 2026-12-03 | minor | 2,312 | +161 / −2 words; 1 changed, 7 added, 0 removed paragraphs | [`fb22cfbe2`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb22cfbe28ec29f9068918b92a28b584748c4f6c) | [what changed](classifying-our-own-control-incidents/v1.1.0.md) |
+| **v1.0.0** | 2026-12-03 | published | 2,153 | first published | [`ae1570e8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/ae1570e8d2b38d66f58126aa63fc1c0d5b29f96f) |  |
 
 [← Back to the article](../classifying-our-own-control-incidents.md) · [All articles](../index.md)
 

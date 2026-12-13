@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-11-21 | minor | 1,504 | +117 / −0 words; 4 changed, 1 added, 0 removed paragraphs | [`364a7c7fc`](https://github.com/SGit-AI/SGit-AI__Website/commit/364a7c7fcee36113e45a01a63f1d5f9f0f2bae2f) | [what changed](a-european-brain/v1.2.0.md) · [current](../a-european-brain.md) |
-| **v1.1.0** | 2026-11-20 | minor | 1,387 | +10 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`9a1edb2e0`](https://github.com/SGit-AI/SGit-AI__Website/commit/9a1edb2e0f2538eb49abbdf11f7fabc783c55703) | [what changed](a-european-brain/v1.1.0.md) |
-| **v1.0.0** | 2026-11-20 | published | 1,377 | first published | [`ab2b4d754`](https://github.com/SGit-AI/SGit-AI__Website/commit/ab2b4d7544460e2f57a0c8f97b2ef89fe110ddd7) |  |
+| **v1.2.0** | 2026-11-21 | minor | 1,504 | +117 / −0 words; 4 changed, 1 added, 0 removed paragraphs | [`1f6e23cd9`](https://github.com/SGit-AI/SGit-AI__Website/commit/1f6e23cd999c51481b1d36c14f8d4c936d6970a7) | [what changed](a-european-brain/v1.2.0.md) · [current](../a-european-brain.md) |
+| **v1.1.0** | 2026-11-20 | minor | 1,387 | +10 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`55bf7a11d`](https://github.com/SGit-AI/SGit-AI__Website/commit/55bf7a11da6447cc5ade77d489222f4d54df8a4b) | [what changed](a-european-brain/v1.1.0.md) |
+| **v1.0.0** | 2026-11-20 | published | 1,377 | first published | [`2a48ee99a`](https://github.com/SGit-AI/SGit-AI__Website/commit/2a48ee99a137094b98b52f2430afc19065a1e90b) |  |
 
 [← Back to the article](../a-european-brain.md) · [All articles](../index.md)
 

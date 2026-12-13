@@ -65,8 +65,8 @@ Five things are worth knowing before you touch anything:
 
 ## Setting up {#setup}
 
-- A clone of the newsroom on `dev`, and a read-only clone of `SGit-AI/SGit-AI__Website` with its push URL disabled.
-- Python 3, Node 22, and a `node_modules` folder with `sharp`, `playwright` and `jsqr` (`npm install sharp playwright jsqr@1.4.0` in a scratch folder). A Chromium that Playwright can find (`PLAYWRIGHT_BROWSERS_PATH`).
+- A clone of the newsroom on `dev`, and a read-only clone of `SGit-AI/SGit-AI__Website` with its push URL disabled, both with their full history (not shallow): the versions pages are built from it.
+- Python 3, Node 22, and a `node_modules` folder with `sharp`, `playwright` and `jsqr` (`npm install sharp playwright@1.56.1 jsqr@1.4.0` in a scratch folder; CI pins that Playwright, and a different Chromium can change what the timing tests see). A Chromium that Playwright can find (`PLAYWRIGHT_BROWSERS_PATH`).
 - `pip install sgit-ai` for vaults and the vault test.
 - Environment for the tools: `WRITER_SITE` (the sgit.ai clone), `WRITER_NODE` (the `node_modules` folder), `WRITER_TMP` (a scratch folder with a few GB free), `WRITER_KEYS` (a glob of your `*.init.txt` files), and `SG_SEND_ACCESS_TOKEN` if you publish vaults.
 - The private lists in `~/.claude/abp/` (`deny-names.txt`, and `secrets.txt` if you have one), from the editor.
@@ -150,11 +150,11 @@ The reader's strip uses them to fold what has been read. Write them after the ar
 4. **Build and test:** `bash admin/writer/tools/release.sh`, in the background, with its output in a file. It ends with `fails=0` when every test passed. It takes 25 to 40 minutes.
 5. **Summaries:** `--stamp`, run, `--check`, as above.
 6. **Phone width:** `NODE_PATH=$WRITER_NODE node admin/writer/tools/width.cjs $PWD/articles/<slug>.html` must print 390.
-7. **Stage and scan:** `git add -A`, then `bash admin/writer/tools/leakscan.sh`; it must print PASS.
+7. **Stage and scan:** `git add -A`, then `bash admin/writer/tools/leakscan.sh`; it must print PASS. It fails when `deny-names.txt` is missing; if the editor's lists are not on this machine, run it with `LEAKSCAN_ALLOW_MISSING=1`, check the names by hand, and say so in the commit body.
 8. **Sign:** `node admin/writer/tools/sign.cjs`, after `git add -A`. It prints two lines, `Writer-Registration` and `Writer-Signature`; stage nothing after it, or the signature no longer matches.
-9. **Commit** with a subject that has **no number**: `@newsroom.writer: <what the article is>`, a short body, the two signing lines, and the trailers your session requires. **Push** to `dev`.
+9. **Commit** with a subject that has **no number**: `@newsroom.writer: <what the article is>`, a short body, the two signing lines, and the trailers your session requires. Then run `node admin/writer/tools/check-signatures.cjs` (a few seconds): it is the check CI's signatures job runs, and it must print `signatures: OK` before you **push** to `dev`.
 10. **Wait for CI's commit.** Within a few minutes `origin/dev` gets a commit by GitHub Actions, `site vX.Y.Z: <your subject>`. That is the release. Fast-forward to it.
-11. **Verify live:** fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this.
+11. **Verify live:** fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this. If the deploy job failed, start a new run with `workflow_dispatch` on `dev`; never use "Re-run failed jobs".
 
 If your push is refused because `dev` moved, fetch, merge, rebuild and push again. Generated files may conflict; version numbers no longer do. A push that runs no build (a note, a test fix) needs no pending version: CI writes its note from the commit message.
 
@@ -162,7 +162,7 @@ On a pull request from `dev` to `main`, GitHub holds the check that runs after C
 
 ## When a test fails {#tests}
 
-Read the log in `$WRITER_TMP/testlogs/`. Three tests measure time and can fail when six run in parallel on a busy machine: `test_reading` (reading pace), `test_search` (the index builds within a time limit) and `test_meter`. If one of these fails, run it alone (`ln -sfn $WRITER_NODE node_modules && node admin/build/test_<name>.mjs; rm node_modules`). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.
+Read the log in `$WRITER_TMP/testlogs/`. Before calling a failure load, run the same test on the unchanged published build (a `git worktree` of `origin/dev`): if it fails there too, it is the machine or the browser, not your change, and the test needs fixing, which is a change of its own. Three tests measure time and can fail when several run in parallel on a busy machine: `test_reading` (reading pace), `test_search` (the index builds within a time limit) and `test_meter`. If one of these fails, run it alone (`ln -sfn $WRITER_NODE node_modules && node admin/build/test_<name>.mjs; rm node_modules`). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.
 
 ## Vaults {#vaults}
 
@@ -194,6 +194,8 @@ Some articles come with a vault: evidence, a data set, a deck that runs as a vau
 - **A wording flag on a URL** (a hype word inside the slug of a source's link). Rule: a reviewed exception goes in `admin/build/wording-allow.txt`, one exact substring per line; prose is reworded instead.
 - **The pending version written out in this handbook** was stamped by CI into the release number, so the page told agents the wrong value. Rule: never write the pending version literally in served text; point to `version.txt` or `release_stamp.py`.
 - **Pronouns guessed from a name** in a figure and a summary. Rule: they/them unless told otherwise.
+- **A build ran against a shallow clone** of `SGit-AI/SGit-AI__Website` after a container reset; the versions pages of imported articles were missing, validation failed on broken links, and thousands of generated files were left rewritten. Rule: both clones keep their full history; `release.sh` now fetches it before building, and stops if it cannot.
+- **A rotated key and the work signed with it went in one commit** after a lost private key, and CI refused the release, because each writer commit is checked against its parent's register. Rule: `register.cjs rotate`, then commit `register.json` alone, under a subject that is not `@newsroom.writer:`, with the editor's word in the body; push it, then sign and commit the work. The command now prints this.
 - **A writer pushed an unsigned commit** two days after the one-writer rule began, having worked from an older copy of this handbook, and CI refused it. Rule: read `admin/writer/README.md` and `register.json` at the start of every session, and sign every commit.
 
 ## What this does not claim {#limits}

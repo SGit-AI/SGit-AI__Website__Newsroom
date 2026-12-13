@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-03 | minor | 2,144 | +177 / −0 words; 1 changed, 9 added, 0 removed paragraphs | [`e6f45cbc7`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6f45cbc787be2d37f7bc2c59eb2d0f6d64748db) | [what changed](data-centres-are-the-wrong-conversation/v1.2.0.md) · [current](../data-centres-are-the-wrong-conversation.md) |
-| **v1.1.0** | 2026-11-30 | minor | 1,967 | +32 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`4b96d696c`](https://github.com/SGit-AI/SGit-AI__Website/commit/4b96d696cc056cee7173a04e5179212b9d0ff533) | [what changed](data-centres-are-the-wrong-conversation/v1.1.0.md) |
-| **v1.0.0** | 2026-11-30 | published | 1,935 | first published | [`19dd9a825`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd9a825653a42a955836639a7d3a7d220c3bee) |  |
+| **v1.2.0** | 2026-12-03 | minor | 2,144 | +177 / −0 words; 1 changed, 9 added, 0 removed paragraphs | [`fb22cfbe2`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb22cfbe28ec29f9068918b92a28b584748c4f6c) | [what changed](data-centres-are-the-wrong-conversation/v1.2.0.md) · [current](../data-centres-are-the-wrong-conversation.md) |
+| **v1.1.0** | 2026-11-30 | minor | 1,967 | +32 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`2f3979d03`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f3979d037cc8a60dbcff0cd09aee92ea8fd44f7) | [what changed](data-centres-are-the-wrong-conversation/v1.1.0.md) |
+| **v1.0.0** | 2026-11-30 | published | 1,935 | first published | [`1e3b25244`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e3b252448c0bf214b6f9fac8326b0e7bdb7db3c) |  |
 
 [← Back to the article](../data-centres-are-the-wrong-conversation.md) · [All articles](../index.md)
 

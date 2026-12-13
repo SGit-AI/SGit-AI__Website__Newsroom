@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-19 | published | 1,533 | first published | [`26cb51aae`](https://github.com/SGit-AI/SGit-AI__Website/commit/26cb51aae5c249e50b2b0b33057c3020d47c9585) | [current](../watch-your-website-being-built.md) |
+| **v1.0.0** | 2026-11-19 | published | 1,533 | first published | [`f4deccdb6`](https://github.com/SGit-AI/SGit-AI__Website/commit/f4deccdb6dd3dc4149a258af6cfb51dd92c111dd) | [current](../watch-your-website-being-built.md) |
 
 [← Back to the article](../watch-your-website-being-built.md) · [All articles](../index.md)
 

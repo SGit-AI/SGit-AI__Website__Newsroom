@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 1,797 | first published | [`ec12126ab`](https://github.com/SGit-AI/SGit-AI__Website/commit/ec12126ab1c2a19f0fb8f0d14c9fbe4c07caa893) | [current](../aws-from-a-browser.md) |
+| **v1.0.0** | 2026-12-05 | published | 1,797 | first published | [`8e92a77eb`](https://github.com/SGit-AI/SGit-AI__Website/commit/8e92a77ebd2a3ddd2d0d9abc62ee7f226adf74a0) | [current](../aws-from-a-browser.md) |
 
 [← Back to the article](../aws-from-a-browser.md) · [All articles](../index.md)
 

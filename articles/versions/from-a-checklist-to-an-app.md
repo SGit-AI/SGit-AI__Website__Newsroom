@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-10-31 | minor | 1,495 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`4920af17c`](https://github.com/SGit-AI/SGit-AI__Website/commit/4920af17cbde7706d603957b53142fe5f6dbfde0) | [what changed](from-a-checklist-to-an-app/v1.1.0.md) · [current](../from-a-checklist-to-an-app.md) |
-| **v1.0.0** | 2026-10-31 | published | 1,495 | first published | [`f5a2a5981`](https://github.com/SGit-AI/SGit-AI__Website/commit/f5a2a59818148e72a4d1770b22ec29055d1bc1aa) |  |
+| **v1.1.0** | 2026-10-31 | minor | 1,495 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`2cc4fbfe7`](https://github.com/SGit-AI/SGit-AI__Website/commit/2cc4fbfe79ee2543d81c18785c216696e374aff6) | [what changed](from-a-checklist-to-an-app/v1.1.0.md) · [current](../from-a-checklist-to-an-app.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,495 | first published | [`a0f373c2c`](https://github.com/SGit-AI/SGit-AI__Website/commit/a0f373c2c39a62676f8aca9a4e310259982cb032) |  |
 
 [← Back to the article](../from-a-checklist-to-an-app.md) · [All articles](../index.md)
 

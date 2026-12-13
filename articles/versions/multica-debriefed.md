@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-06 | minor | 2,543 | +466 / −0 words; 1 changed, 22 added, 0 removed paragraphs | [`6e1842e43`](https://github.com/SGit-AI/SGit-AI__Website/commit/6e1842e434559bd9c7a0f93c13d63b0c4e5cf4d4) | [what changed](multica-debriefed/v1.1.0.md) · [current](../multica-debriefed.md) |
-| **v1.0.0** | 2026-12-06 | published | 2,077 | first published | [`db023e1e2`](https://github.com/SGit-AI/SGit-AI__Website/commit/db023e1e2316212fd44ba8e432759b3505e29c24) |  |
+| **v1.1.0** | 2026-12-06 | minor | 2,543 | +466 / −0 words; 1 changed, 22 added, 0 removed paragraphs | [`8099b8101`](https://github.com/SGit-AI/SGit-AI__Website/commit/8099b810100c25c518bde8ed8db340b00becae57) | [what changed](multica-debriefed/v1.1.0.md) · [current](../multica-debriefed.md) |
+| **v1.0.0** | 2026-12-06 | published | 2,077 | first published | [`2e2180212`](https://github.com/SGit-AI/SGit-AI__Website/commit/2e2180212705573f90a725d65a39d22aac7d9a7c) |  |
 
 [← Back to the article](../multica-debriefed.md) · [All articles](../index.md)
 

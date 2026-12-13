@@ -16,12 +16,12 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.5.0** | 2026-12-12 | minor | 2,993 | +17 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`e2fcdb195`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2fcdb19548692b540be3f1160f60fbcd3839bfa) | [what changed](predictions-2027-mapped/v1.5.0.md) · [current](../predictions-2027-mapped.md) |
-| **v1.4.0** | 2026-12-12 | minor | 2,976 | +173 / −0 words; 0 changed, 3 added, 0 removed paragraphs | [`902a05e17`](https://github.com/SGit-AI/SGit-AI__Website/commit/902a05e1730d2430e13283fa8cf73ab1275a3b25) | [what changed](predictions-2027-mapped/v1.4.0.md) |
-| **v1.3.0** | 2026-12-12 | minor | 2,803 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`f97de85f7`](https://github.com/SGit-AI/SGit-AI__Website/commit/f97de85f78723abc3118f4eee59e4ca654076849) | [what changed](predictions-2027-mapped/v1.3.0.md) |
-| **v1.2.0** | 2026-12-12 | minor | 2,803 | +133 / −21 words; 10 changed, 0 added, 0 removed paragraphs | [`606ca5ad6`](https://github.com/SGit-AI/SGit-AI__Website/commit/606ca5ad6fab3fdd20fccc29cc6d197fbe8785ed) | [what changed](predictions-2027-mapped/v1.2.0.md) |
-| **v1.1.0** | 2026-12-12 | minor | 2,691 | +400 / −63 words; 9 changed, 9 added, 2 removed paragraphs | [`80d275409`](https://github.com/SGit-AI/SGit-AI__Website/commit/80d27540902920f618a190a95a1494ebf468c102) | [what changed](predictions-2027-mapped/v1.1.0.md) |
-| **v1.0.0** | 2026-12-11 | published | 2,365 | first published | [`066ccc5a0`](https://github.com/SGit-AI/SGit-AI__Website/commit/066ccc5a01ef5ded1fd9639caf8d269e910a251a) |  |
+| **v1.5.0** | 2026-12-12 | minor | 2,993 | +17 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`36c4520f1`](https://github.com/SGit-AI/SGit-AI__Website/commit/36c4520f181b69711740700312b636fceadc8c88) | [what changed](predictions-2027-mapped/v1.5.0.md) · [current](../predictions-2027-mapped.md) |
+| **v1.4.0** | 2026-12-12 | minor | 2,976 | +173 / −0 words; 0 changed, 3 added, 0 removed paragraphs | [`26df8894e`](https://github.com/SGit-AI/SGit-AI__Website/commit/26df8894e48ef96d4f7f3538a92e04f38f29c10c) | [what changed](predictions-2027-mapped/v1.4.0.md) |
+| **v1.3.0** | 2026-12-12 | minor | 2,803 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`5c0198da3`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c0198da3400ba3e004c9e798e76c3abd537d71d) | [what changed](predictions-2027-mapped/v1.3.0.md) |
+| **v1.2.0** | 2026-12-12 | minor | 2,803 | +133 / −21 words; 10 changed, 0 added, 0 removed paragraphs | [`942731182`](https://github.com/SGit-AI/SGit-AI__Website/commit/9427311827cdf8646580ff8ccf2badcdd0419143) | [what changed](predictions-2027-mapped/v1.2.0.md) |
+| **v1.1.0** | 2026-12-12 | minor | 2,691 | +400 / −63 words; 9 changed, 9 added, 2 removed paragraphs | [`1a2ea35b0`](https://github.com/SGit-AI/SGit-AI__Website/commit/1a2ea35b089b182318c3152310d89df5774644d5) | [what changed](predictions-2027-mapped/v1.1.0.md) |
+| **v1.0.0** | 2026-12-11 | published | 2,365 | first published | [`dc2eece50`](https://github.com/SGit-AI/SGit-AI__Website/commit/dc2eece50c1b0dcc5b2654f932e232e21ecb7523) |  |
 
 [← Back to the article](../predictions-2027-mapped.md) · [All articles](../index.md)
 

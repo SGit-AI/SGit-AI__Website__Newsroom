@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-30 | published | 3,041 | first published | [`6b6d35aee`](https://github.com/SGit-AI/SGit-AI__Website/commit/6b6d35aeeb0944db4f9e9ef6ce5c12fd911e9a59) | [current](../the-book-of-the-talk-and-its-companion.md) |
+| **v1.0.0** | 2026-10-30 | published | 3,041 | first published | [`cb574aa99`](https://github.com/SGit-AI/SGit-AI__Website/commit/cb574aa994271268373e1d2edee21d2bd99698cb) | [current](../the-book-of-the-talk-and-its-companion.md) |
 
 [← Back to the article](../the-book-of-the-talk-and-its-companion.md) · [All articles](../index.md)
 

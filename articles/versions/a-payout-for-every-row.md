@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.4.0** | 2026-10-28 | minor | 3,968 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`39456fe18`](https://github.com/SGit-AI/SGit-AI__Website/commit/39456fe1866ffdbfd69df268870973982c3cf7e0) | [what changed](a-payout-for-every-row/v1.4.0.md) · [current](../a-payout-for-every-row.md) |
-| **v1.3.0** | 2026-10-28 | minor | 3,966 | +8 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`eecacaa73`](https://github.com/SGit-AI/SGit-AI__Website/commit/eecacaa73a1c0486e5a6d71ed54f9b7882a0631d) | [what changed](a-payout-for-every-row/v1.3.0.md) |
+| **v1.4.0** | 2026-10-28 | minor | 3,968 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c32727cbe`](https://github.com/SGit-AI/SGit-AI__Website/commit/c32727cbe202225a7d35887378e4b2a11b13c7fd) | [what changed](a-payout-for-every-row/v1.4.0.md) · [current](../a-payout-for-every-row.md) |
+| **v1.3.0** | 2026-10-28 | minor | 3,966 | +8 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`e3b12d230`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3b12d230ccf76ee20bbde5346dbf14dbc6ecc09) | [what changed](a-payout-for-every-row/v1.3.0.md) |
 | **v1.2.0** | 2026-10-28 | minor | 3,958 | +33 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7b80e2576`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b80e2576576cac52fbffe015dbb38300956e57f) | [what changed](a-payout-for-every-row/v1.2.0.md) |
 | **v1.1.0** | 2026-10-28 | minor | 3,925 | +180 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`6da043b74`](https://github.com/SGit-AI/SGit-AI__Website/commit/6da043b746f55467eb9f30200da16ccf4fe5f9bf) | [what changed](a-payout-for-every-row/v1.1.0.md) |
 | **v1.0.0** | 2026-10-28 | published | 3,745 | first published | [`4e1fc1720`](https://github.com/SGit-AI/SGit-AI__Website/commit/4e1fc1720e37a93a3debf4eb4a636693ac6d2174) |  |

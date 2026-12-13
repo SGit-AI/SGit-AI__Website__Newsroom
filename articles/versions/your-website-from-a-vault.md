@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-19 | published | 1,282 | first published | [`818a2ef1e`](https://github.com/SGit-AI/SGit-AI__Website/commit/818a2ef1e70c8f12bce285cfea83e3546ad62eef) | [current](../your-website-from-a-vault.md) |
+| **v1.0.0** | 2026-11-19 | published | 1,282 | first published | [`c5d362bf8`](https://github.com/SGit-AI/SGit-AI__Website/commit/c5d362bf8859b751f0dac8f8b82df4314a03e3f2) | [current](../your-website-from-a-vault.md) |
 
 [← Back to the article](../your-website-from-a-vault.md) · [All articles](../index.md)
 

@@ -8,8 +8,9 @@
 // moves to retired_keys and is never used again. Running out of tokens is a pause, not a reason to close: the same
 // session resumes as the same writer (the editor's word of 2 December 2026, admin/notes/2026-12-02__writer-15/memo-01.md).
 // Only open a registration at the editor's word, while fewer than max_open are open (null: no cap), on an account with no open writer.
-// A writer does not close itself: the editor closes it, or the commit that opens the next writer does
-// (close the old, open the new, sign with the new key), because a writer's commit must be signed while open.
+// A writer does not close itself: the editor closes it, or the commit that opens the next writer does. CI checks every
+// writer commit against its PARENT's register, so open, close and rotate each land in a commit of their own, under a
+// subject that is not "@newsroom.writer:", with the editor's word in the body; the writer's own commits come after.
 'use strict';
 const fs = require('fs'), path = require('path'), os = require('os'), crypto = require('crypto');
 const { fingerprint, REL } = require('../../build/writer_register');
@@ -41,6 +42,7 @@ if (cmd === 'open') {
   if (opt('agent')) entry.agent = opt('agent');
   reg.registrations.push(entry);
   console.log(`opened ${id}, key ${fingerprint(pub)}; private half in ${path.join(KEYS, id + '.pem')}`);
+  console.log(`next: commit ${REL} ALONE, under a subject that is not "@newsroom.writer:", with the editor's word in the body, and push it before ${id}'s first commit`);
 } else if (cmd === 'close') {
   const r = reg.registrations.find(x => x.id === id);
   if (!r || r.closed) { console.error(`refused: ${id} is not open`); process.exit(1); }
@@ -64,5 +66,10 @@ if (cmd === 'open') {
   fs.mkdirSync(KEYS, { recursive: true, mode: 0o700 });
   fs.writeFileSync(path.join(KEYS, id + '.pem'), privateKey.export({ format: 'pem', type: 'pkcs8' }), { mode: 0o600 });
   console.log(`rotated ${id}: new key ${fingerprint(pub)}; the old key is retired and never used again`);
+  // CI checks each writer commit against its PARENT's register (writer_register.js checkSignatures), so a writer commit
+  // that carries its own rotation is "signed by another key" and the release is refused (13 December 2026).
+  console.log(`next: commit ${REL} ALONE, under a subject that is not "@newsroom.writer:" ` +
+    `(e.g. "@newsroom.editor: rotate ${id}'s key, on the editor's word of <date>"), with the editor's word in the body, ` +
+    `and push it before any writer commit; then stage your work, sign and commit as usual`);
 } else { console.error('usage: register.cjs open|close|rotate --id ...'); process.exit(2); }
 fs.writeFileSync(FILE, JSON.stringify(reg, null, 1) + '\n');

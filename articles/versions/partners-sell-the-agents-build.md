@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-05 | minor | 2,040 | +0 / −113 words; 1 changed, 0 added, 6 removed paragraphs | [`b3bdf04d4`](https://github.com/SGit-AI/SGit-AI__Website/commit/b3bdf04d406ec406007de2fa4fce24f81e978fb0) | [what changed](partners-sell-the-agents-build/v1.1.0.md) · [current](../partners-sell-the-agents-build.md) |
-| **v1.0.0** | 2026-12-05 | published | 2,153 | first published | [`ace89376e`](https://github.com/SGit-AI/SGit-AI__Website/commit/ace89376ec7233c7d1d61d7af75b45046487e07d) |  |
+| **v1.1.0** | 2026-12-05 | minor | 2,040 | +0 / −113 words; 1 changed, 0 added, 6 removed paragraphs | [`1e4488d62`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e4488d62b84fd7bb18329c349c0c61825e43875) | [what changed](partners-sell-the-agents-build/v1.1.0.md) · [current](../partners-sell-the-agents-build.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,153 | first published | [`671814edd`](https://github.com/SGit-AI/SGit-AI__Website/commit/671814edd0088f44603acc8b97fdff784cc8732e) |  |
 
 [← Back to the article](../partners-sell-the-agents-build.md) · [All articles](../index.md)
 

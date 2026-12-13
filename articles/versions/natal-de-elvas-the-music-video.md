@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-11 | minor | 1,520 | +78 / −0 words; 0 changed, 9 added, 0 removed paragraphs | [`17a2e7cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/17a2e7cd7bf66ad8f67e0583a07ee7e87ec9f87e) | [what changed](natal-de-elvas-the-music-video/v1.1.0.md) · [current](../natal-de-elvas-the-music-video.md) |
-| **v1.0.0** | 2026-12-11 | published | 1,442 | first published | [`464f6810e`](https://github.com/SGit-AI/SGit-AI__Website/commit/464f6810e02d429e16b2ca212c3a50b607ed6aa0) |  |
+| **v1.1.0** | 2026-12-11 | minor | 1,520 | +78 / −0 words; 0 changed, 9 added, 0 removed paragraphs | [`1269c14c2`](https://github.com/SGit-AI/SGit-AI__Website/commit/1269c14c2d838d596f6a75cbc766d7e0c2ad3d5a) | [what changed](natal-de-elvas-the-music-video/v1.1.0.md) · [current](../natal-de-elvas-the-music-video.md) |
+| **v1.0.0** | 2026-12-11 | published | 1,442 | first published | [`17a7b76ac`](https://github.com/SGit-AI/SGit-AI__Website/commit/17a7b76ac40ea3554fb4046c9d47cac528ef8d1b) |  |
 
 [← Back to the article](../natal-de-elvas-the-music-video.md) · [All articles](../index.md)
 

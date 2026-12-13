@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-16 | minor | 1,910 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`23db0c45d`](https://github.com/SGit-AI/SGit-AI__Website/commit/23db0c45d58d5f621db4c86402b5421d2cd6d4b3) | [what changed](our-workflow-on-odoo-20/v1.1.0.md) · [current](../our-workflow-on-odoo-20.md) |
-| **v1.0.0** | 2026-11-16 | published | 1,896 | first published | [`a59d51108`](https://github.com/SGit-AI/SGit-AI__Website/commit/a59d51108391cf6137e2eabc527e329282135e18) |  |
+| **v1.1.0** | 2026-11-16 | minor | 1,910 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b13c4422b`](https://github.com/SGit-AI/SGit-AI__Website/commit/b13c4422b67d55c8922af50fd599704b12a0e0de) | [what changed](our-workflow-on-odoo-20/v1.1.0.md) · [current](../our-workflow-on-odoo-20.md) |
+| **v1.0.0** | 2026-11-16 | published | 1,896 | first published | [`5261466cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5261466cd365e328ec8b99d08aa8931a5c17a1e2) |  |
 
 [← Back to the article](../our-workflow-on-odoo-20.md) · [All articles](../index.md)
 

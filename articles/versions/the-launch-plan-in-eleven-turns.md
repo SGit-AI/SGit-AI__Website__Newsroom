@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-19 | published | 1,596 | first published | [`75c52291e`](https://github.com/SGit-AI/SGit-AI__Website/commit/75c52291ee8f77eea202e22ad4924a74fd896872) | [current](../the-launch-plan-in-eleven-turns.md) |
+| **v1.0.0** | 2026-11-19 | published | 1,596 | first published | [`5f49ab118`](https://github.com/SGit-AI/SGit-AI__Website/commit/5f49ab118932693540e75cf4bec34d78b9229f4f) | [current](../the-launch-plan-in-eleven-turns.md) |
 
 [← Back to the article](../the-launch-plan-in-eleven-turns.md) · [All articles](../index.md)
 

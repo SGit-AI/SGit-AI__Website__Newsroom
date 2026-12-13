@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-03 | published | 2,119 | first published | [`d61f36739`](https://github.com/SGit-AI/SGit-AI__Website/commit/d61f36739ca72e9c4bd73364da4b426769d11aa2) | [current](../the-shop-that-sells-time.md) |
+| **v1.0.0** | 2026-11-03 | published | 2,119 | first published | [`a80e8ff2e`](https://github.com/SGit-AI/SGit-AI__Website/commit/a80e8ff2e6e579bf9e29238f6e582b6d16137997) | [current](../the-shop-that-sells-time.md) |
 
 [← Back to the article](../the-shop-that-sells-time.md) · [All articles](../index.md)
 

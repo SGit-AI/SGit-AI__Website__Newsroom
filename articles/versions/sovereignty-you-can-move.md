@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.1** | 2026-11-19 | patch | 1,095 | front matter only (the text is unchanged) | [`006db3b3f`](https://github.com/SGit-AI/SGit-AI__Website/commit/006db3b3f759bd27a5bde4f10420c2ae8c54a07f) | [what changed](sovereignty-you-can-move/v1.0.1.md) · [current](../sovereignty-you-can-move.md) |
-| **v1.0.0** | 2026-11-19 | published | 1,095 | first published | [`32f10a6e6`](https://github.com/SGit-AI/SGit-AI__Website/commit/32f10a6e6eb9375ff84b67507ee699f45013d072) |  |
+| **v1.0.1** | 2026-11-19 | patch | 1,095 | front matter only (the text is unchanged) | [`78ae0abe2`](https://github.com/SGit-AI/SGit-AI__Website/commit/78ae0abe24848e7f412882a5f85c5e8b4d518742) | [what changed](sovereignty-you-can-move/v1.0.1.md) · [current](../sovereignty-you-can-move.md) |
+| **v1.0.0** | 2026-11-19 | published | 1,095 | first published | [`1acd44cc2`](https://github.com/SGit-AI/SGit-AI__Website/commit/1acd44cc2f6676b538233c755fe84465167f9bf9) |  |
 
 [← Back to the article](../sovereignty-you-can-move.md) · [All articles](../index.md)
 

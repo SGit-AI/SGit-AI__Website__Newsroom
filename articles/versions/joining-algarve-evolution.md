@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 1,422 | first published | [`158badc2c`](https://github.com/SGit-AI/SGit-AI__Website/commit/158badc2c28f8e084a15c4a4cde34f4bba537ea1) | [current](../joining-algarve-evolution.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,422 | first published | [`28238cb09`](https://github.com/SGit-AI/SGit-AI__Website/commit/28238cb09f5fb9268295938484128267bae6d458) | [current](../joining-algarve-evolution.md) |
 
 [← Back to the article](../joining-algarve-evolution.md) · [All articles](../index.md)
 

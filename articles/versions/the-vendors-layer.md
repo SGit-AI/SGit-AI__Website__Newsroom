@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-10-28 | minor | 2,530 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`39456fe18`](https://github.com/SGit-AI/SGit-AI__Website/commit/39456fe1866ffdbfd69df268870973982c3cf7e0) | [what changed](the-vendors-layer/v1.3.0.md) · [current](../the-vendors-layer.md) |
-| **v1.2.0** | 2026-10-28 | minor | 2,528 | +0 / −6 words; 1 changed, 0 added, 0 removed paragraphs | [`58a7dfe44`](https://github.com/SGit-AI/SGit-AI__Website/commit/58a7dfe446e85cefd895fa5b61f5ebec58ec67e2) | [what changed](the-vendors-layer/v1.2.0.md) |
-| **v1.1.0** | 2026-10-28 | minor | 2,534 | +37 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`20fd6bd33`](https://github.com/SGit-AI/SGit-AI__Website/commit/20fd6bd336836038c19ec6337ebfad3735dc692e) | [what changed](the-vendors-layer/v1.1.0.md) |
-| **v1.0.0** | 2026-10-28 | published | 2,497 | first published | [`eecacaa73`](https://github.com/SGit-AI/SGit-AI__Website/commit/eecacaa73a1c0486e5a6d71ed54f9b7882a0631d) |  |
+| **v1.3.0** | 2026-10-28 | minor | 2,530 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c32727cbe`](https://github.com/SGit-AI/SGit-AI__Website/commit/c32727cbe202225a7d35887378e4b2a11b13c7fd) | [what changed](the-vendors-layer/v1.3.0.md) · [current](../the-vendors-layer.md) |
+| **v1.2.0** | 2026-10-28 | minor | 2,528 | +0 / −6 words; 1 changed, 0 added, 0 removed paragraphs | [`475c832e3`](https://github.com/SGit-AI/SGit-AI__Website/commit/475c832e39cf534a88d481a86dd680ee176c3cba) | [what changed](the-vendors-layer/v1.2.0.md) |
+| **v1.1.0** | 2026-10-28 | minor | 2,534 | +37 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`9ed08a60a`](https://github.com/SGit-AI/SGit-AI__Website/commit/9ed08a60a6bebfc55e1d17131efb50d5efdfd99f) | [what changed](the-vendors-layer/v1.1.0.md) |
+| **v1.0.0** | 2026-10-28 | published | 2,497 | first published | [`e3b12d230`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3b12d230ccf76ee20bbde5346dbf14dbc6ecc09) |  |
 
 [← Back to the article](../the-vendors-layer.md) · [All articles](../index.md)
 

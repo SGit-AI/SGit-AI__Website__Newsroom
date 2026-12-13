@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-04 | published | 1,973 | first published | [`12b9663fa`](https://github.com/SGit-AI/SGit-AI__Website/commit/12b9663fa9e1bb23dac822d29a786667d3f324c3) | [current](../see-the-storm-coming.md) |
+| **v1.0.0** | 2026-12-04 | published | 1,973 | first published | [`e7c38df4d`](https://github.com/SGit-AI/SGit-AI__Website/commit/e7c38df4d4b1a073bd76fa7f9d97afb4a4bcf492) | [current](../see-the-storm-coming.md) |
 
 [← Back to the article](../see-the-storm-coming.md) · [All articles](../index.md)
 

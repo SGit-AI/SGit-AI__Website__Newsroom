@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-29 | published | 1,946 | first published | [`9ae69d479`](https://github.com/SGit-AI/SGit-AI__Website/commit/9ae69d4793a08bceba67469a8eb1e22ff8aba296) | [current](../investor-sgit-ai.md) |
+| **v1.0.0** | 2026-10-29 | published | 1,946 | first published | [`e2cc7987b`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2cc7987be7a4d099fa5de72211634b5415e00f3) | [current](../investor-sgit-ai.md) |
 
 [← Back to the article](../investor-sgit-ai.md) · [All articles](../index.md)
 

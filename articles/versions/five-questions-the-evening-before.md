@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-07 | published | 3,267 | first published | [`ab6fd5f5a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ab6fd5f5a4f838b7c0ce39f56e16a9e5ae4b4cbb) | [current](../five-questions-the-evening-before.md) |
+| **v1.0.0** | 2026-12-07 | published | 3,267 | first published | [`7e87c2c69`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e87c2c6920781020840abe6a9f015b9411dc586) | [current](../five-questions-the-evening-before.md) |
 
 [← Back to the article](../five-questions-the-evening-before.md) · [All articles](../index.md)
 

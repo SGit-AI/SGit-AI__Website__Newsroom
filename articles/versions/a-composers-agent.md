@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 1,473 | first published | [`30c3a1b49`](https://github.com/SGit-AI/SGit-AI__Website/commit/30c3a1b49700569cd49c5e590e2d5a4c768c9020) | [current](../a-composers-agent.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,473 | first published | [`91d66a4e4`](https://github.com/SGit-AI/SGit-AI__Website/commit/91d66a4e4a9f966a7fe44c448ce89193f7e1d22a) | [current](../a-composers-agent.md) |
 
 [← Back to the article](../a-composers-agent.md) · [All articles](../index.md)
 

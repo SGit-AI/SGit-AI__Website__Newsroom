@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 1,790 | first published | [`0945799d8`](https://github.com/SGit-AI/SGit-AI__Website/commit/0945799d8f793459333e4bed2bbe6f33ab520fa1) | [current](../a-pen-on-a-release-candidate.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,790 | first published | [`b738d0414`](https://github.com/SGit-AI/SGit-AI__Website/commit/b738d04142278da9695b530d6b746d02bcc408f6) | [current](../a-pen-on-a-release-candidate.md) |
 
 [← Back to the article](../a-pen-on-a-release-candidate.md) · [All articles](../index.md)
 

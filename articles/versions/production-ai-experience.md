@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-05 | minor | 2,252 | +0 / −13 words; 0 changed, 0 added, 1 removed paragraphs | [`b3bdf04d4`](https://github.com/SGit-AI/SGit-AI__Website/commit/b3bdf04d406ec406007de2fa4fce24f81e978fb0) | [what changed](production-ai-experience/v1.1.0.md) · [current](../production-ai-experience.md) |
-| **v1.0.0** | 2026-12-05 | published | 2,265 | first published | [`419d72823`](https://github.com/SGit-AI/SGit-AI__Website/commit/419d72823586f7332f81febb3fcd0104c77a48b4) |  |
+| **v1.1.0** | 2026-12-05 | minor | 2,252 | +0 / −13 words; 0 changed, 0 added, 1 removed paragraphs | [`1e4488d62`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e4488d62b84fd7bb18329c349c0c61825e43875) | [what changed](production-ai-experience/v1.1.0.md) · [current](../production-ai-experience.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,265 | first published | [`fa62c6405`](https://github.com/SGit-AI/SGit-AI__Website/commit/fa62c6405a4502a3ee70a3415b1f74ba3a9f8d72) |  |
 
 [← Back to the article](../production-ai-experience.md) · [All articles](../index.md)
 

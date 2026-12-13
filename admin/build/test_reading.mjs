@@ -304,13 +304,16 @@ let sec, needMs
       const h = document.getElementById(id), out = []
       window.scrollBy({ top: -1400, behavior: 'smooth' })
       const t0 = performance.now()
-      await new Promise(res => { (function step() { out.push([h.getBoundingClientRect().top, document.querySelectorAll('.rf-fold').length]); if (performance.now() - t0 < 3500) requestAnimationFrame(step); else res() })() })
+      await new Promise(res => { (function step() { out.push([h.getBoundingClientRect().top, document.querySelectorAll('.rf-fold').length, scrollY]); if (performance.now() - t0 < 3500) requestAnimationFrame(step); else res() })() })
       return out
     }, ids[7])
+    // "nothing more": until the fold, each frame moves the words by exactly the scroll, whatever speed the browser's
+    // smooth scroll runs at (a fixed per-frame step failed on a newer Chromium that scrolls faster, 13 December 2026)
+    const at = f.findIndex(x => x[1] > 0)
     let worst = 0, back = 0
-    for (let i = 1; i < f.length; i++) { const d = f[i][0] - f[i - 1][0]; worst = Math.max(worst, Math.abs(d)); if (d < -1) back++ }
-    const at = f.findIndex(x => x[1] > 0), moving = f.slice(0, Math.max(at, 1)).some((x, i, a) => i && Math.abs(x[0] - a[i - 1][0]) > 0.5)
-    check(at > 0 && worst < 150 && back === 0 && Math.abs(f[f.length - 1][0] - (f[0][0] + 1400)) < 3, `${mode}: a smooth scroll back up of 1400px moves the words in view by 1400px and nothing more (largest step ${Math.round(worst)}px, ${back} steps the wrong way, folded at frame ${at})`)
+    for (let i = 1; i < f.length; i++) { const d = f[i][0] - f[i - 1][0]; if (d < -1) back++; if (at < 0 || i < at) worst = Math.max(worst, Math.abs(d + (f[i][2] - f[i - 1][2]))) }
+    const moving = f.slice(0, Math.max(at, 1)).some((x, i, a) => i && Math.abs(x[0] - a[i - 1][0]) > 0.5)
+    check(at > 0 && worst < 2 && back === 0 && Math.abs(f[f.length - 1][0] - (f[0][0] + 1400)) < 3, `${mode}: a smooth scroll back up of 1400px moves the words in view by 1400px and nothing more (largest drift from the scroll ${worst.toFixed(1)}px, ${back} steps the wrong way, folded at frame ${at})`)
     check(moving && Math.abs(f[at][0] - f[at - 1][0]) < 1, `${mode}: the sections above fold after the scroll has stopped, and the words in view stay where they are`)
     await c2.close()
   }

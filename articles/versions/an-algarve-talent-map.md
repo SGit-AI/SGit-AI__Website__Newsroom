@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-01 | minor | 1,719 | +27 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`8bb7fb7b6`](https://github.com/SGit-AI/SGit-AI__Website/commit/8bb7fb7b687a3d2049af09e5aa7938df30eedc08) | [what changed](an-algarve-talent-map/v1.1.0.md) · [current](../an-algarve-talent-map.md) |
-| **v1.0.0** | 2026-10-31 | published | 1,692 | first published | [`c81d6ce30`](https://github.com/SGit-AI/SGit-AI__Website/commit/c81d6ce30a05991570d3c68cabe01ae59e67808f) |  |
+| **v1.1.0** | 2026-11-01 | minor | 1,719 | +27 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`9312a6510`](https://github.com/SGit-AI/SGit-AI__Website/commit/9312a651091b864db1bfcc38faaf0bf86402e451) | [what changed](an-algarve-talent-map/v1.1.0.md) · [current](../an-algarve-talent-map.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,692 | first published | [`abc25a3e4`](https://github.com/SGit-AI/SGit-AI__Website/commit/abc25a3e4dbc3062ebb9b4c5fd0e02d63a49b126) |  |
 
 [← Back to the article](../an-algarve-talent-map.md) · [All articles](../index.md)
 

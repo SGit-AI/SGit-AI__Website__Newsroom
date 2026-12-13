@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-17 | minor | 1,906 | +70 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`2dc035a75`](https://github.com/SGit-AI/SGit-AI__Website/commit/2dc035a755e81e68a266ad1154d8a3dc589559e8) | [what changed](who-steered-this/v1.1.0.md) · [current](../who-steered-this.md) |
-| **v1.0.0** | 2026-11-17 | published | 1,836 | first published | [`441b9a284`](https://github.com/SGit-AI/SGit-AI__Website/commit/441b9a2840183b9e0cc7cdb41be716e030eb3853) |  |
+| **v1.1.0** | 2026-11-17 | minor | 1,906 | +70 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`a9952c140`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9952c14076652cfcc9ca7bf5fb943d5c1938c50) | [what changed](who-steered-this/v1.1.0.md) · [current](../who-steered-this.md) |
+| **v1.0.0** | 2026-11-17 | published | 1,836 | first published | [`c2c718b93`](https://github.com/SGit-AI/SGit-AI__Website/commit/c2c718b939ba6fe12cbe087e91d75ccbc9a937d7) |  |
 
 [← Back to the article](../who-steered-this.md) · [All articles](../index.md)
 

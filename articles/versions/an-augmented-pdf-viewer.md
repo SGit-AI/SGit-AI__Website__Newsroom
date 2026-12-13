@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 1,906 | first published | [`7ad66cd13`](https://github.com/SGit-AI/SGit-AI__Website/commit/7ad66cd130218c978503e0fb02c09d179c9b2167) | [current](../an-augmented-pdf-viewer.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,906 | first published | [`7a9e25b3b`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a9e25b3b2073f0efc41aecb5d8f5aba4ff72002) | [current](../an-augmented-pdf-viewer.md) |
 
 [← Back to the article](../an-augmented-pdf-viewer.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-13 | published | 1,345 | first published | this release | [current](../knee-vr-in-a-day.md) |
+| **v1.0.0** | 2026-12-13 | published | 1,345 | first published | [`344b6a73c`](https://github.com/SGit-AI/SGit-AI__Website/commit/344b6a73c72e4c757b44d1b059033f4ced72f4de) | [current](../knee-vr-in-a-day.md) |
 
 [← Back to the article](../knee-vr-in-a-day.md) · [All articles](../index.md)
 

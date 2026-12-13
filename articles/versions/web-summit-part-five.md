@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-04 | minor | 1,421 | +8 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`7719dd410`](https://github.com/SGit-AI/SGit-AI__Website/commit/7719dd410d097242d3da3590887f66e8004ecd4b) | [what changed](web-summit-part-five/v1.1.0.md) · [current](../web-summit-part-five.md) |
-| **v1.0.0** | 2026-11-04 | published | 1,413 | first published | [`2c2b77130`](https://github.com/SGit-AI/SGit-AI__Website/commit/2c2b771309855ca42946cfdd34e341ef9444970f) |  |
+| **v1.1.0** | 2026-11-04 | minor | 1,421 | +8 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`e90c36117`](https://github.com/SGit-AI/SGit-AI__Website/commit/e90c36117f59c98aaa81cacdd3c7194d58877010) | [what changed](web-summit-part-five/v1.1.0.md) · [current](../web-summit-part-five.md) |
+| **v1.0.0** | 2026-11-04 | published | 1,413 | first published | [`6bf1da950`](https://github.com/SGit-AI/SGit-AI__Website/commit/6bf1da95074dbc499c9d4c2aab4c4bc87c72681d) |  |
 
 [← Back to the article](../web-summit-part-five.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-30 | published | 1,372 | first published | [`19dd9a825`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd9a825653a42a955836639a7d3a7d220c3bee) | [current](../one-campus-scotlands-homes.md) |
+| **v1.0.0** | 2026-11-30 | published | 1,372 | first published | [`1e3b25244`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e3b252448c0bf214b6f9fac8326b0e7bdb7db3c) | [current](../one-campus-scotlands-homes.md) |
 
 [← Back to the article](../one-campus-scotlands-homes.md) · [All articles](../index.md)
 

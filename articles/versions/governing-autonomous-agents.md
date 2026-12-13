@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-07 | minor | 3,178 | +113 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`4d13cee16`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d13cee16b275c66297bfa140a11e1c313fdcf39) | [what changed](governing-autonomous-agents/v1.3.0.md) · [current](../governing-autonomous-agents.md) |
-| **v1.2.0** | 2026-12-03 | minor | 3,065 | +65 / −0 words; 1 changed, 3 added, 0 removed paragraphs | [`e6f45cbc7`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6f45cbc787be2d37f7bc2c59eb2d0f6d64748db) | [what changed](governing-autonomous-agents/v1.2.0.md) |
-| **v1.1.0** | 2026-12-03 | minor | 3,000 | +47 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`3bea9f34c`](https://github.com/SGit-AI/SGit-AI__Website/commit/3bea9f34c6f84904a9215dfccde35fb740bd10f9) | [what changed](governing-autonomous-agents/v1.1.0.md) |
-| **v1.0.0** | 2026-12-03 | published | 2,953 | first published | [`ac2992b36`](https://github.com/SGit-AI/SGit-AI__Website/commit/ac2992b366e422d6a764a03d16822e7e24549009) |  |
+| **v1.3.0** | 2026-12-07 | minor | 3,178 | +113 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`592dfde10`](https://github.com/SGit-AI/SGit-AI__Website/commit/592dfde10f3eb69a82305fa1834a1e680f3d62ba) | [what changed](governing-autonomous-agents/v1.3.0.md) · [current](../governing-autonomous-agents.md) |
+| **v1.2.0** | 2026-12-03 | minor | 3,065 | +65 / −0 words; 1 changed, 3 added, 0 removed paragraphs | [`fb22cfbe2`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb22cfbe28ec29f9068918b92a28b584748c4f6c) | [what changed](governing-autonomous-agents/v1.2.0.md) |
+| **v1.1.0** | 2026-12-03 | minor | 3,000 | +47 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`ae1570e8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/ae1570e8d2b38d66f58126aa63fc1c0d5b29f96f) | [what changed](governing-autonomous-agents/v1.1.0.md) |
+| **v1.0.0** | 2026-12-03 | published | 2,953 | first published | [`307f7e23d`](https://github.com/SGit-AI/SGit-AI__Website/commit/307f7e23d31ad8c720a1d1650fcdc526de24d53c) |  |
 
 [← Back to the article](../governing-autonomous-agents.md) · [All articles](../index.md)
 

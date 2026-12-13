@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 2,225 | first published | [`2dbb12a46`](https://github.com/SGit-AI/SGit-AI__Website/commit/2dbb12a46d7128113bfbeadfcf128bef16898376) | [current](../an-ipad-to-review-the-book.md) |
+| **v1.0.0** | 2026-10-31 | published | 2,225 | first published | [`9f9966ff7`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f9966ff753f21922d89f0cd419147089fd7ea8c) | [current](../an-ipad-to-review-the-book.md) |
 
 [← Back to the article](../an-ipad-to-review-the-book.md) · [All articles](../index.md)
 

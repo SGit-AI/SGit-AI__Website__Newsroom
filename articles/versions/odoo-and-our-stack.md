@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-11-16 | minor | 2,522 | +89 / −0 words; 3 changed, 2 added, 0 removed paragraphs | [`a59d51108`](https://github.com/SGit-AI/SGit-AI__Website/commit/a59d51108391cf6137e2eabc527e329282135e18) | [what changed](odoo-and-our-stack/v1.2.0.md) · [current](../odoo-and-our-stack.md) |
-| **v1.1.0** | 2026-11-16 | minor | 2,433 | +776 / −16 words; 4 changed, 16 added, 1 removed paragraphs | [`f30b266e2`](https://github.com/SGit-AI/SGit-AI__Website/commit/f30b266e22d7dbb29d16179b1a7546e5b195924d) | [what changed](odoo-and-our-stack/v1.1.0.md) |
-| **v1.0.0** | 2026-11-16 | published | 1,694 | first published | [`695951e76`](https://github.com/SGit-AI/SGit-AI__Website/commit/695951e769287086fc556f14500504c3760b47b4) |  |
+| **v1.2.0** | 2026-11-16 | minor | 2,522 | +89 / −0 words; 3 changed, 2 added, 0 removed paragraphs | [`5261466cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5261466cd365e328ec8b99d08aa8931a5c17a1e2) | [what changed](odoo-and-our-stack/v1.2.0.md) · [current](../odoo-and-our-stack.md) |
+| **v1.1.0** | 2026-11-16 | minor | 2,433 | +776 / −16 words; 4 changed, 16 added, 1 removed paragraphs | [`1cf6b25b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/1cf6b25b8163f93dae8c1b74cb0ef5f94b82b8f6) | [what changed](odoo-and-our-stack/v1.1.0.md) |
+| **v1.0.0** | 2026-11-16 | published | 1,694 | first published | [`f4351cb50`](https://github.com/SGit-AI/SGit-AI__Website/commit/f4351cb50dd2e560bdb8922677447b9f72adcae0) |  |
 
 [← Back to the article](../odoo-and-our-stack.md) · [All articles](../index.md)
 

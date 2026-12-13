@@ -319,8 +319,15 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      # One artifact name per attempt: a re-run used to fail on "Multiple artifacts named github-pages", and a first
+      # attempt sometimes listed the artifacts before the upload showed ("No artifacts named"), 12 December 2026.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: /tmp/site
+          name: github-pages-${{ github.run_attempt }}
+      - name: Let the artifact list catch up
+        run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-19 | published | 1,794 | first published | [`a56c9bcb3`](https://github.com/SGit-AI/SGit-AI__Website/commit/a56c9bcb3061a886e4a2f38152175cd54682c983) | [current](../every-tool-its-own-website.md) |
+| **v1.0.0** | 2026-11-19 | published | 1,794 | first published | [`8bbbef2e5`](https://github.com/SGit-AI/SGit-AI__Website/commit/8bbbef2e51e335f4f1eb510bb24cb7ed47b40b81) | [current](../every-tool-its-own-website.md) |
 
 [← Back to the article](../every-tool-its-own-website.md) · [All articles](../index.md)
 

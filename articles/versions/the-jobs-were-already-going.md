@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-02 | minor | 2,080 | +155 / −3 words; 2 changed, 6 added, 0 removed paragraphs | [`322bf67e0`](https://github.com/SGit-AI/SGit-AI__Website/commit/322bf67e0807dbf952098ef90edd2e0064b50a35) | [what changed](the-jobs-were-already-going/v1.1.0.md) · [current](../the-jobs-were-already-going.md) |
-| **v1.0.1** | 2026-12-02 | patch | 1,928 | front matter only (the text is unchanged) | [`b215fd616`](https://github.com/SGit-AI/SGit-AI__Website/commit/b215fd6168c1ad3fecf590cc938978a6ab354522) | [what changed](the-jobs-were-already-going/v1.0.1.md) |
-| **v1.0.0** | 2026-12-02 | published | 1,928 | first published | [`2123f2521`](https://github.com/SGit-AI/SGit-AI__Website/commit/2123f2521ecf1e83b8b66301c8a16c3fdc8ffd02) |  |
+| **v1.1.0** | 2026-12-02 | minor | 2,080 | +155 / −3 words; 2 changed, 6 added, 0 removed paragraphs | [`94b3f0519`](https://github.com/SGit-AI/SGit-AI__Website/commit/94b3f05194c409cdb92aa4a3e3b19302d966078b) | [what changed](the-jobs-were-already-going/v1.1.0.md) · [current](../the-jobs-were-already-going.md) |
+| **v1.0.1** | 2026-12-02 | patch | 1,928 | front matter only (the text is unchanged) | [`bca94ed4b`](https://github.com/SGit-AI/SGit-AI__Website/commit/bca94ed4b3b294af9af931e3499935ce11dbc467) | [what changed](the-jobs-were-already-going/v1.0.1.md) |
+| **v1.0.0** | 2026-12-02 | published | 1,928 | first published | [`a06fc35ae`](https://github.com/SGit-AI/SGit-AI__Website/commit/a06fc35ae41fb2c9dce242ea3746bce57a208edf) |  |
 
 [← Back to the article](../the-jobs-were-already-going.md) · [All articles](../index.md)
 

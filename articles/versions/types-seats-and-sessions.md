@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-06 | minor | 3,062 | +877 / −359 words; 1 changed, 31 added, 10 removed paragraphs | [`78ddc9517`](https://github.com/SGit-AI/SGit-AI__Website/commit/78ddc9517d26d58ad9182590fee1628f844c0e6a) | [what changed](types-seats-and-sessions/v1.1.0.md) · [current](../types-seats-and-sessions.md) |
-| **v1.0.0** | 2026-12-05 | published | 2,544 | first published | [`9e194021b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9e194021ba115fe7da54421b5aa0fb82491ba6f1) |  |
+| **v1.1.0** | 2026-12-06 | minor | 3,062 | +877 / −359 words; 1 changed, 31 added, 10 removed paragraphs | [`52697d5ff`](https://github.com/SGit-AI/SGit-AI__Website/commit/52697d5ff13925359c8377a59d7388e8780c3b00) | [what changed](types-seats-and-sessions/v1.1.0.md) · [current](../types-seats-and-sessions.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,544 | first published | [`ce4c41a1a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ce4c41a1a07a5405a1c132d8207f0256df226fdd) |  |
 
 [← Back to the article](../types-seats-and-sessions.md) · [All articles](../index.md)
 

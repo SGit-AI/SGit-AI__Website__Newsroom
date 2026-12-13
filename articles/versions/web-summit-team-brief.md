@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-10-31 | minor | 2,051 | +85 / −12 words; 2 changed, 2 added, 1 removed paragraphs | [`2dbb12a46`](https://github.com/SGit-AI/SGit-AI__Website/commit/2dbb12a46d7128113bfbeadfcf128bef16898376) | [what changed](web-summit-team-brief/v1.1.0.md) · [current](../web-summit-team-brief.md) |
-| **v1.0.0** | 2026-10-30 | published | 1,978 | first published | [`08fb3f8a3`](https://github.com/SGit-AI/SGit-AI__Website/commit/08fb3f8a335c553ab16fb7ce3a6e1adc4a52e35c) |  |
+| **v1.1.0** | 2026-10-31 | minor | 2,051 | +85 / −12 words; 2 changed, 2 added, 1 removed paragraphs | [`9f9966ff7`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f9966ff753f21922d89f0cd419147089fd7ea8c) | [what changed](web-summit-team-brief/v1.1.0.md) · [current](../web-summit-team-brief.md) |
+| **v1.0.0** | 2026-10-30 | published | 1,978 | first published | [`ecf970419`](https://github.com/SGit-AI/SGit-AI__Website/commit/ecf9704194d318ee6d283faa2037d30840bd0363) |  |
 
 [← Back to the article](../web-summit-team-brief.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-03 | published | 1,768 | first published | [`e3f97954b`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3f97954bc1cb27a16f054967a79b49b455ab2dc) | [current](../no-tech-stack-to-maintain.md) |
+| **v1.0.0** | 2026-11-03 | published | 1,768 | first published | [`3b31d7121`](https://github.com/SGit-AI/SGit-AI__Website/commit/3b31d71216a1aef5e2fd4d09dc33b8a15fb70183) | [current](../no-tech-stack-to-maintain.md) |
 
 [← Back to the article](../no-tech-stack-to-maintain.md) · [All articles](../index.md)
 

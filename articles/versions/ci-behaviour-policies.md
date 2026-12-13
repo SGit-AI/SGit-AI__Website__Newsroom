@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-19 | minor | 1,833 | +406 / −0 words; 2 changed, 13 added, 0 removed paragraphs | [`eee87768e`](https://github.com/SGit-AI/SGit-AI__Website/commit/eee87768e585efa5f7a40d63eb9930ea069098c6) | [what changed](ci-behaviour-policies/v1.1.0.md) · [current](../ci-behaviour-policies.md) |
-| **v1.0.0** | 2026-11-16 | published | 1,427 | first published | [`2f1456a5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f1456a5b5ae0c21d45921baf935435be9d2e2fa) |  |
+| **v1.1.0** | 2026-11-19 | minor | 1,833 | +406 / −0 words; 2 changed, 13 added, 0 removed paragraphs | [`522711409`](https://github.com/SGit-AI/SGit-AI__Website/commit/522711409954dfb990f953930ba7b83526fb34eb) | [what changed](ci-behaviour-policies/v1.1.0.md) · [current](../ci-behaviour-policies.md) |
+| **v1.0.0** | 2026-11-16 | published | 1,427 | first published | [`f7c8eb7aa`](https://github.com/SGit-AI/SGit-AI__Website/commit/f7c8eb7aa977ddff87e600f6ad93b1182e270241) |  |
 
 [← Back to the article](../ci-behaviour-policies.md) · [All articles](../index.md)
 

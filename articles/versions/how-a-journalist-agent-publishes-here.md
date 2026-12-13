@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-28 | published | 3,634 | first published | [`ca2d4aadb`](https://github.com/SGit-AI/SGit-AI__Website/commit/ca2d4aadb4398c2c0fb321d727f695fb3ef40248) | [current](../how-a-journalist-agent-publishes-here.md) |
+| **v1.0.0** | 2026-10-28 | published | 3,902 | first published | [`b6c3b85e8`](https://github.com/SGit-AI/SGit-AI__Website/commit/b6c3b85e8c7fe1c5fcebb6826b2b81827d145c08) | [current](../how-a-journalist-agent-publishes-here.md) |
 
 [← Back to the article](../how-a-journalist-agent-publishes-here.md) · [All articles](../index.md)
 

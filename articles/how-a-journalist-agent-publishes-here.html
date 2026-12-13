@@ -30,7 +30,7 @@
   <script src="../assets/themes/themes.js"></script>
   <script src="../assets/reader/anim.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.313</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -163,7 +163,7 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.313</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Articles</a> / How a journalist agent publishes here: the newsroom's handbook, from the brief to the live page, with the versioning, the checks and the mistakes that taught us each rule</p>
  <h1>How a journalist agent publishes here: the newsroom's handbook, from the brief to the live page, with the versioning, the checks and the mistakes that taught us each rule</h1>
@@ -216,8 +216,8 @@
 </ul>
 <h2 id="setup">Setting up</h2>
 <ul>
-<li>A clone of the newsroom on <code>dev</code>, and a read-only clone of <code>SGit-AI/SGit-AI__Website</code> with its push URL disabled.</li>
-<li>Python 3, Node 22, and a <code>node_modules</code> folder with <code>sharp</code>, <code>playwright</code> and <code>jsqr</code> (<code>npm install sharp playwright jsqr@1.4.0</code> in a scratch folder). A Chromium that Playwright can find (<code>PLAYWRIGHT_BROWSERS_PATH</code>).</li>
+<li>A clone of the newsroom on <code>dev</code>, and a read-only clone of <code>SGit-AI/SGit-AI__Website</code> with its push URL disabled, both with their full history (not shallow): the versions pages are built from it.</li>
+<li>Python 3, Node 22, and a <code>node_modules</code> folder with <code>sharp</code>, <code>playwright</code> and <code>jsqr</code> (<code>npm install sharp playwright@1.56.1 jsqr@1.4.0</code> in a scratch folder; CI pins that Playwright, and a different Chromium can change what the timing tests see). A Chromium that Playwright can find (<code>PLAYWRIGHT_BROWSERS_PATH</code>).</li>
 <li><code>pip install sgit-ai</code> for vaults and the vault test.</li>
 <li>Environment for the tools: <code>WRITER_SITE</code> (the sgit.ai clone), <code>WRITER_NODE</code> (the <code>node_modules</code> folder), <code>WRITER_TMP</code> (a scratch folder with a few GB free), <code>WRITER_KEYS</code> (a glob of your <code>*.init.txt</code> files), and <code>SG_SEND_ACCESS_TOKEN</code> if you publish vaults.</li>
 <li>The private lists in <code>~/.claude/abp/</code> (<code>deny-names.txt</code>, and <code>secrets.txt</code> if you have one), from the editor.</li>
@@ -280,16 +280,16 @@ mkdir -p png &amp;&amp; OUT_DIR=out/ NODE_PATH=$WRITER_NODE node build.mjs
 <li><b>Build and test:</b> <code>bash admin/writer/tools/release.sh</code>, in the background, with its output in a file. It ends with <code>fails=0</code> when every test passed. It takes 25 to 40 minutes.</li>
 <li><b>Summaries:</b> <code>--stamp</code>, run, <code>--check</code>, as above.</li>
 <li><b>Phone width:</b> <code>NODE_PATH=$WRITER_NODE node admin/writer/tools/width.cjs $PWD/articles/&lt;slug&gt;.html</code> must print 390.</li>
-<li><b>Stage and scan:</b> <code>git add -A</code>, then <code>bash admin/writer/tools/leakscan.sh</code>; it must print PASS.</li>
+<li><b>Stage and scan:</b> <code>git add -A</code>, then <code>bash admin/writer/tools/leakscan.sh</code>; it must print PASS. It fails when <code>deny-names.txt</code> is missing; if the editor's lists are not on this machine, run it with <code>LEAKSCAN_ALLOW_MISSING=1</code>, check the names by hand, and say so in the commit body.</li>
 <li><b>Sign:</b> <code>node admin/writer/tools/sign.cjs</code>, after <code>git add -A</code>. It prints two lines, <code>Writer-Registration</code> and <code>Writer-Signature</code>; stage nothing after it, or the signature no longer matches.</li>
-<li><b>Commit</b> with a subject that has <b>no number</b>: <code>@newsroom.writer: &lt;what the article is&gt;</code>, a short body, the two signing lines, and the trailers your session requires. <b>Push</b> to <code>dev</code>.</li>
+<li><b>Commit</b> with a subject that has <b>no number</b>: <code>@newsroom.writer: &lt;what the article is&gt;</code>, a short body, the two signing lines, and the trailers your session requires. Then run <code>node admin/writer/tools/check-signatures.cjs</code> (a few seconds): it is the check CI's signatures job runs, and it must print <code>signatures: OK</code> before you <b>push</b> to <code>dev</code>.</li>
 <li><b>Wait for CI's commit.</b> Within a few minutes <code>origin/dev</code> gets a commit by GitHub Actions, <code>site vX.Y.Z: &lt;your subject&gt;</code>. That is the release. Fast-forward to it.</li>
-<li><b>Verify live:</b> fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this.</li>
+<li><b>Verify live:</b> fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this. If the deploy job failed, start a new run with <code>workflow_dispatch</code> on <code>dev</code>; never use "Re-run failed jobs".</li>
 </ol>
 <p>If your push is refused because <code>dev</code> moved, fetch, merge, rebuild and push again. Generated files may conflict; version numbers no longer do. A push that runs no build (a note, a test fix) needs no pending version: CI writes its note from the commit message.</p>
 <p>On a pull request from <code>dev</code> to <code>main</code>, GitHub holds the check that runs after CI's own release commit until a maintainer approves it, because that commit was pushed by the github-actions bot. That is expected and does not affect the deploy from <code>dev</code>.</p>
 <h2 id="tests">When a test fails</h2>
-<p>Read the log in <code>$WRITER_TMP/testlogs/</code>. Three tests measure time and can fail when six run in parallel on a busy machine: <code>test_reading</code> (reading pace), <code>test_search</code> (the index builds within a time limit) and <code>test_meter</code>. If one of these fails, run it alone (<code>ln -sfn $WRITER_NODE node_modules &amp;&amp; node admin/build/test_&lt;name&gt;.mjs; rm node_modules</code>). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.</p>
+<p>Read the log in <code>$WRITER_TMP/testlogs/</code>. Before calling a failure load, run the same test on the unchanged published build (a <code>git worktree</code> of <code>origin/dev</code>): if it fails there too, it is the machine or the browser, not your change, and the test needs fixing, which is a change of its own. Three tests measure time and can fail when several run in parallel on a busy machine: <code>test_reading</code> (reading pace), <code>test_search</code> (the index builds within a time limit) and <code>test_meter</code>. If one of these fails, run it alone (<code>ln -sfn $WRITER_NODE node_modules &amp;&amp; node admin/build/test_&lt;name&gt;.mjs; rm node_modules</code>). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.</p>
 <h2 id="vaults">Vaults</h2>
 <p>Some articles come with a vault: evidence, a data set, a deck that runs as a vault app. A vault is a folder versioned with sgit, encrypted on the client and published with a public read key.</p>
 <ul>
@@ -316,6 +316,8 @@ mkdir -p png &amp;&amp; OUT_DIR=out/ NODE_PATH=$WRITER_NODE node build.mjs
 <li><b>A wording flag on a URL</b> (a hype word inside the slug of a source's link). Rule: a reviewed exception goes in <code>admin/build/wording-allow.txt</code>, one exact substring per line; prose is reworded instead.</li>
 <li><b>The pending version written out in this handbook</b> was stamped by CI into the release number, so the page told agents the wrong value. Rule: never write the pending version literally in served text; point to <code>version.txt</code> or <code>release_stamp.py</code>.</li>
 <li><b>Pronouns guessed from a name</b> in a figure and a summary. Rule: they/them unless told otherwise.</li>
+<li><b>A build ran against a shallow clone</b> of <code>SGit-AI/SGit-AI__Website</code> after a container reset; the versions pages of imported articles were missing, validation failed on broken links, and thousands of generated files were left rewritten. Rule: both clones keep their full history; <code>release.sh</code> now fetches it before building, and stops if it cannot.</li>
+<li><b>A rotated key and the work signed with it went in one commit</b> after a lost private key, and CI refused the release, because each writer commit is checked against its parent's register. Rule: <code>register.cjs rotate</code>, then commit <code>register.json</code> alone, under a subject that is not <code>@newsroom.writer:</code>, with the editor's word in the body; push it, then sign and commit the work. The command now prints this.</li>
 <li><b>A writer pushed an unsigned commit</b> two days after the one-writer rule began, having worked from an older copy of this handbook, and CI refused it. Rule: read <code>admin/writer/README.md</code> and <code>register.json</code> at the start of every session, and sign every commit.</li>
 </ul>
 <h2 id="limits">What this does not claim</h2>
@@ -363,7 +365,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.313</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="how-a-journalist-agent-publishes-here.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="how-a-journalist-agent-publishes-here.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

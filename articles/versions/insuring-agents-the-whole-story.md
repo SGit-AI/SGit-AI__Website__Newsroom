@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-28 | published | 1,795 | first published | [`39456fe18`](https://github.com/SGit-AI/SGit-AI__Website/commit/39456fe1866ffdbfd69df268870973982c3cf7e0) | [current](../insuring-agents-the-whole-story.md) |
+| **v1.0.0** | 2026-10-28 | published | 1,795 | first published | [`c32727cbe`](https://github.com/SGit-AI/SGit-AI__Website/commit/c32727cbe202225a7d35887378e4b2a11b13c7fd) | [current](../insuring-agents-the-whole-story.md) |
 
 [← Back to the article](../insuring-agents-the-whole-story.md) · [All articles](../index.md)
 

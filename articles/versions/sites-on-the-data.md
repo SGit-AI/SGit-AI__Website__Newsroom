@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-18 | published | 967 | first published | [`e3e91bd32`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3e91bd32d24fd5e99abb5f49239f83d5e0f8e79) | [current](../sites-on-the-data.md) |
+| **v1.0.0** | 2026-11-18 | published | 967 | first published | [`2b6a4f744`](https://github.com/SGit-AI/SGit-AI__Website/commit/2b6a4f74443507929613209d6ee47669b1a30816) | [current](../sites-on-the-data.md) |
 
 [← Back to the article](../sites-on-the-data.md) · [All articles](../index.md)
 

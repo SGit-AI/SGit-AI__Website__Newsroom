@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-08 | published | 1,870 | first published | [`64e04ca64`](https://github.com/SGit-AI/SGit-AI__Website/commit/64e04ca6457e55ea3b15901189f113bad067428b) | [current](../the-implied-mandate.md) |
+| **v1.0.0** | 2026-12-08 | published | 1,870 | first published | [`560702053`](https://github.com/SGit-AI/SGit-AI__Website/commit/5607020534b4cdba7e6adfcf04e6436f2b2b77f9) | [current](../the-implied-mandate.md) |
 
 [← Back to the article](../the-implied-mandate.md) · [All articles](../index.md)
 

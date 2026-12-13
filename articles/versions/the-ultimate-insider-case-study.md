@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-30 | published | 3,022 | first published | [`b41dd4318`](https://github.com/SGit-AI/SGit-AI__Website/commit/b41dd431887f6e94ec904b9c5af5ea1485daa255) | [current](../the-ultimate-insider-case-study.md) |
+| **v1.0.0** | 2026-10-30 | published | 3,022 | first published | [`f4f307277`](https://github.com/SGit-AI/SGit-AI__Website/commit/f4f3072779e6c6bc7b1f9317e78e9c8502c56f42) | [current](../the-ultimate-insider-case-study.md) |
 
 [← Back to the article](../the-ultimate-insider-case-study.md) · [All articles](../index.md)
 

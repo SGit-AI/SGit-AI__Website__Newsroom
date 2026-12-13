@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-05 | published | 2,612 | first published | [`ddbb77fed`](https://github.com/SGit-AI/SGit-AI__Website/commit/ddbb77fed186bb29d9655659d8f1ddbb173cba22) | [current](../a-credit-score-for-agents.md) |
+| **v1.0.0** | 2026-12-05 | published | 2,612 | first published | [`18b293363`](https://github.com/SGit-AI/SGit-AI__Website/commit/18b2933639cef15a483feb035524e3580c8d0dee) | [current](../a-credit-score-for-agents.md) |
 
 [← Back to the article](../a-credit-score-for-agents.md) · [All articles](../index.md)
 

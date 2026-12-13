@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-11-15 | minor | 1,026 | +22 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`d3695d6f4`](https://github.com/SGit-AI/SGit-AI__Website/commit/d3695d6f4133c578514eb41f9fb7d883be51d146) | [what changed](know-the-reach/v1.2.0.md) · [current](../know-the-reach.md) |
-| **v1.1.0** | 2026-11-15 | minor | 1,004 | +39 / −14 words; 0 changed, 2 added, 1 removed paragraphs | [`dec14fe21`](https://github.com/SGit-AI/SGit-AI__Website/commit/dec14fe210e0020084c4dd52c66f81a801e00445) | [what changed](know-the-reach/v1.1.0.md) |
-| **v1.0.0** | 2026-11-15 | published | 979 | first published | [`cbf6e8678`](https://github.com/SGit-AI/SGit-AI__Website/commit/cbf6e867813f19f6df15bf087eb922aae46019b7) |  |
+| **v1.2.0** | 2026-11-15 | minor | 1,026 | +22 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`fd83d1f17`](https://github.com/SGit-AI/SGit-AI__Website/commit/fd83d1f172722d10da04b351e3080a996d5815c1) | [what changed](know-the-reach/v1.2.0.md) · [current](../know-the-reach.md) |
+| **v1.1.0** | 2026-11-15 | minor | 1,004 | +39 / −14 words; 0 changed, 2 added, 1 removed paragraphs | [`0f1eb77b5`](https://github.com/SGit-AI/SGit-AI__Website/commit/0f1eb77b50c17f981a729fb3e64d9d9d419490e6) | [what changed](know-the-reach/v1.1.0.md) |
+| **v1.0.0** | 2026-11-15 | published | 979 | first published | [`78a6078c1`](https://github.com/SGit-AI/SGit-AI__Website/commit/78a6078c177df2c0cedaeda2b460092a68ef51ba) |  |
 
 [← Back to the article](../know-the-reach.md) · [All articles](../index.md)
 

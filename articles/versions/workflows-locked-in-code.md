@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-01 | minor | 1,941 | +106 / −30 words; 1 changed, 2 added, 1 removed paragraphs | [`aa6ab805a`](https://github.com/SGit-AI/SGit-AI__Website/commit/aa6ab805ab2b79f10e642caa7138d0c7af7e5668) | [what changed](workflows-locked-in-code/v1.1.0.md) · [current](../workflows-locked-in-code.md) |
-| **v1.0.0** | 2026-11-29 | published | 1,865 | first published | [`dfb768ec0`](https://github.com/SGit-AI/SGit-AI__Website/commit/dfb768ec0e6eeeeb086919425459bead21df9f86) |  |
+| **v1.1.0** | 2026-12-01 | minor | 1,941 | +106 / −30 words; 1 changed, 2 added, 1 removed paragraphs | [`9bb49efbd`](https://github.com/SGit-AI/SGit-AI__Website/commit/9bb49efbd47dc4e235ac7513eb5abc0514052156) | [what changed](workflows-locked-in-code/v1.1.0.md) · [current](../workflows-locked-in-code.md) |
+| **v1.0.0** | 2026-11-29 | published | 1,865 | first published | [`a9ef37981`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9ef37981c2494b3c0781c76d75dd57b7740343c) |  |
 
 [← Back to the article](../workflows-locked-in-code.md) · [All articles](../index.md)
 

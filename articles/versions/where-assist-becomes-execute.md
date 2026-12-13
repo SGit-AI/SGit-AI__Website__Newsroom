@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-11-16 | minor | 1,363 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`5f2efbd82`](https://github.com/SGit-AI/SGit-AI__Website/commit/5f2efbd82ac6bbada57d7ea5480de4eafefbd099) | [what changed](where-assist-becomes-execute/v1.2.0.md) · [current](../where-assist-becomes-execute.md) |
-| **v1.1.0** | 2026-11-15 | minor | 1,361 | +21 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`77e6cf4dd`](https://github.com/SGit-AI/SGit-AI__Website/commit/77e6cf4ddf2b7944833ae9c199af28d2e55682b6) | [what changed](where-assist-becomes-execute/v1.1.0.md) |
-| **v1.0.0** | 2026-11-15 | published | 1,340 | first published | [`b4f1c24f9`](https://github.com/SGit-AI/SGit-AI__Website/commit/b4f1c24f9fd18de39c3d83e6f815d48126a16e03) |  |
+| **v1.2.0** | 2026-11-16 | minor | 1,363 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`210375f56`](https://github.com/SGit-AI/SGit-AI__Website/commit/210375f560f707d8ce2016323913ff0d3ec4a699) | [what changed](where-assist-becomes-execute/v1.2.0.md) · [current](../where-assist-becomes-execute.md) |
+| **v1.1.0** | 2026-11-15 | minor | 1,361 | +21 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7e9356f18`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e9356f187731232c5cfe61c816421a30b678007) | [what changed](where-assist-becomes-execute/v1.1.0.md) |
+| **v1.0.0** | 2026-11-15 | published | 1,340 | first published | [`075367133`](https://github.com/SGit-AI/SGit-AI__Website/commit/07536713320a5d49344183c0a5fa4dc8361ef3c2) |  |
 
 [← Back to the article](../where-assist-becomes-execute.md) · [All articles](../index.md)
 

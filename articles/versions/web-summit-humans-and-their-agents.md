@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-31 | published | 1,933 | first published | [`2dbb12a46`](https://github.com/SGit-AI/SGit-AI__Website/commit/2dbb12a46d7128113bfbeadfcf128bef16898376) | [current](../web-summit-humans-and-their-agents.md) |
+| **v1.0.0** | 2026-10-31 | published | 1,933 | first published | [`9f9966ff7`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f9966ff753f21922d89f0cd419147089fd7ea8c) | [current](../web-summit-humans-and-their-agents.md) |
 
 [← Back to the article](../web-summit-humans-and-their-agents.md) · [All articles](../index.md)
 

@@ -213,7 +213,9 @@ def release(new, since, branch):
         add_row(new, line)
         print(f"release_stamp: wrote the note and the row for {new} from {len(msgs)} commit message(s)")
     VERSION_FILE.write_text(new + "\n", encoding="utf-8")
-    for step in ("engineering", "chrome", "gen_sitemap", "gen_llms_full"):
+    # The same pages as pending(): the front page and the search index name the release too, and a push that ran no
+    # build left them on the previous number, failing test_front and test_search on the next five pushes (v0.14.299).
+    for step in ("front", "engineering", "search_index", "chrome", "gen_sitemap", "gen_llms_full"):
         subprocess.run([sys.executable, f"admin/build/{step}.py"], cwd=ROOT, check=True)
     print(f"release_stamp: {new} stamped")
 

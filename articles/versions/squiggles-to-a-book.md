@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-13 | minor | 1,534 | +26 / −1 words; 1 changed, 1 added, 0 removed paragraphs | this release | [what changed](squiggles-to-a-book/v1.1.0.md) · [current](../squiggles-to-a-book.md) |
-| **v1.0.0** | 2026-12-12 | published | 1,509 | first published | [`42cf062b0`](https://github.com/SGit-AI/SGit-AI__Website/commit/42cf062b0acf99eb7c12da5fc88297b0fc548e2e) |  |
+| **v1.1.0** | 2026-12-13 | minor | 1,534 | +26 / −1 words; 1 changed, 1 added, 0 removed paragraphs | [`344b6a73c`](https://github.com/SGit-AI/SGit-AI__Website/commit/344b6a73c72e4c757b44d1b059033f4ced72f4de) | [what changed](squiggles-to-a-book/v1.1.0.md) · [current](../squiggles-to-a-book.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,509 | first published | [`9b3aac96e`](https://github.com/SGit-AI/SGit-AI__Website/commit/9b3aac96ef4b5fcfefb43192a530c1b417ed4545) |  |
 
 [← Back to the article](../squiggles-to-a-book.md) · [All articles](../index.md)
 

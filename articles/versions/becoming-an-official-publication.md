@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-10-31 | minor | 1,766 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`2dbb12a46`](https://github.com/SGit-AI/SGit-AI__Website/commit/2dbb12a46d7128113bfbeadfcf128bef16898376) | [what changed](becoming-an-official-publication/v1.2.0.md) · [current](../becoming-an-official-publication.md) |
-| **v1.1.0** | 2026-10-31 | minor | 1,766 | +54 / −7 words; 5 changed, 0 added, 0 removed paragraphs | [`c2eb4ea59`](https://github.com/SGit-AI/SGit-AI__Website/commit/c2eb4ea594482f8969a3b91d9b02cf833ad65f27) | [what changed](becoming-an-official-publication/v1.1.0.md) |
-| **v1.0.0** | 2026-10-30 | published | 1,719 | first published | [`b0df1de4f`](https://github.com/SGit-AI/SGit-AI__Website/commit/b0df1de4f0fe4a2ee4f8f5e14f50ab349431de34) |  |
+| **v1.2.0** | 2026-10-31 | minor | 1,766 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`9f9966ff7`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f9966ff753f21922d89f0cd419147089fd7ea8c) | [what changed](becoming-an-official-publication/v1.2.0.md) · [current](../becoming-an-official-publication.md) |
+| **v1.1.0** | 2026-10-31 | minor | 1,766 | +54 / −7 words; 5 changed, 0 added, 0 removed paragraphs | [`8559e24fb`](https://github.com/SGit-AI/SGit-AI__Website/commit/8559e24fb93a9e21c4c8bc2240ad1fdfd760f6a5) | [what changed](becoming-an-official-publication/v1.1.0.md) |
+| **v1.0.0** | 2026-10-30 | published | 1,719 | first published | [`9178edd99`](https://github.com/SGit-AI/SGit-AI__Website/commit/9178edd996dedc325d4c7e36e2aa76a9a2b8f442) |  |
 
 [← Back to the article](../becoming-an-official-publication.md) · [All articles](../index.md)
 

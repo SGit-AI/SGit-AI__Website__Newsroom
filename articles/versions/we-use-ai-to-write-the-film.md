@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-11-29 | minor | 2,374 | +4 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`9108ffe79`](https://github.com/SGit-AI/SGit-AI__Website/commit/9108ffe7976a73f146e5b481c832cbf46f8c0cd7) | [what changed](we-use-ai-to-write-the-film/v1.1.0.md) · [current](../we-use-ai-to-write-the-film.md) |
-| **v1.0.1** | 2026-11-29 | patch | 2,370 | front matter only (the text is unchanged) | [`dabe42f14`](https://github.com/SGit-AI/SGit-AI__Website/commit/dabe42f14fb29d1416f67cdc34be75d3d70be41c) | [what changed](we-use-ai-to-write-the-film/v1.0.1.md) |
-| **v1.0.0** | 2026-11-29 | published | 2,370 | first published | [`c9d6f89b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/c9d6f89b8e7a58c7540d49da3fcd51d538356988) |  |
+| **v1.1.0** | 2026-11-29 | minor | 2,374 | +4 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`9ea40908b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9ea40908b945a092b0e07f344e3b50b4a6e913a7) | [what changed](we-use-ai-to-write-the-film/v1.1.0.md) · [current](../we-use-ai-to-write-the-film.md) |
+| **v1.0.1** | 2026-11-29 | patch | 2,370 | front matter only (the text is unchanged) | [`bd1992521`](https://github.com/SGit-AI/SGit-AI__Website/commit/bd1992521add059b654e0c28fc1be8dbe0d311e0) | [what changed](we-use-ai-to-write-the-film/v1.0.1.md) |
+| **v1.0.0** | 2026-11-29 | published | 2,370 | first published | [`af7dab539`](https://github.com/SGit-AI/SGit-AI__Website/commit/af7dab539d08cd374fe80dd5f919dfbdf144060e) |  |
 
 [← Back to the article](../we-use-ai-to-write-the-film.md) · [All articles](../index.md)
 

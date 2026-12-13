@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-13 | minor | 1,854 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](slop-is-not-journalism/v1.1.0.md) · [current](../slop-is-not-journalism.md) |
-| **v1.0.0** | 2026-12-12 | published | 1,855 | first published | [`b1286dc58`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1286dc580d05211027f5ce9dc90c9eb8de7350a) |  |
+| **v1.1.0** | 2026-12-13 | minor | 1,854 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`344b6a73c`](https://github.com/SGit-AI/SGit-AI__Website/commit/344b6a73c72e4c757b44d1b059033f4ced72f4de) | [what changed](slop-is-not-journalism/v1.1.0.md) · [current](../slop-is-not-journalism.md) |
+| **v1.0.0** | 2026-12-12 | published | 1,855 | first published | [`d21d9658d`](https://github.com/SGit-AI/SGit-AI__Website/commit/d21d9658dbb39c82ecc3bea6b5c997a2f555e338) |  |
 
 [← Back to the article](../slop-is-not-journalism.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-11-04 | published | 1,993 | first published | [`713f799ed`](https://github.com/SGit-AI/SGit-AI__Website/commit/713f799ede26d67331969281d61069ed1d00698e) | [current](../selling-at-the-right-altitude.md) |
+| **v1.0.0** | 2026-11-04 | published | 1,993 | first published | [`c81678372`](https://github.com/SGit-AI/SGit-AI__Website/commit/c816783728ccdc1814bac9aa1130895d3f0c097e) | [current](../selling-at-the-right-altitude.md) |
 
 [← Back to the article](../selling-at-the-right-altitude.md) · [All articles](../index.md)
 
