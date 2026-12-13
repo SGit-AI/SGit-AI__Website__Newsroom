@@ -1,0 +1,123 @@
+{
+  "slug": "five-predictions-on-a-wardley-map",
+  "teaser": "Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.",
+  "topics": [
+    "news-and-evidence"
+  ],
+  "core_idea": "A Wardley map of newsroom AI puts agent identity and accountability in Genesis with no arrow; a newsroom that already runs keys per agent, signed commits and a release check shows it is moving right, and identity is what lets review give way safely.",
+  "nodes": [
+    {
+      "id": "map",
+      "label": "A Wardley map of newsroom AI",
+      "kind": "artefact",
+      "summary": "Five predictions for 2027 from ippen.ai."
+    },
+    {
+      "id": "commodity",
+      "label": "Commodity infrastructure",
+      "kind": "concept",
+      "summary": "Drafting, tool calling, compute, MCP."
+    },
+    {
+      "id": "genesis",
+      "label": "Coordination lags capability",
+      "kind": "concept",
+      "summary": "Permissions, trust calibration, accountability."
+    },
+    {
+      "id": "review",
+      "label": "Review gives way by format",
+      "kind": "claim",
+      "summary": "Sampling plus live signals for high volume."
+    },
+    {
+      "id": "acct",
+      "label": "Accountability has an arrow",
+      "kind": "claim",
+      "summary": "Keys per agent, signed commits, a check that refuses."
+    },
+    {
+      "id": "evidence",
+      "label": "Our newsroom",
+      "kind": "example",
+      "summary": "596 key files, 15 registrations, CI signature check."
+    }
+  ],
+  "edges": [
+    {
+      "from": "acct",
+      "to": "genesis",
+      "rel": "contrasts"
+    },
+    {
+      "from": "evidence",
+      "to": "acct",
+      "rel": "example-of"
+    },
+    {
+      "from": "review",
+      "to": "acct",
+      "rel": "depends-on"
+    },
+    {
+      "from": "commodity",
+      "to": "map",
+      "rel": "extends"
+    },
+    {
+      "from": "genesis",
+      "to": "map",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "who-hands-out-the-work",
+      "a-pen-on-a-release-candidate",
+      "a-credit-score-for-agents",
+      "hire-people-to-lead-the-agents",
+      "no-lock-in",
+      "how-our-agents-trust-each-other",
+      "the-first-licences-to-operate",
+      "predictions-2027-mapped"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "positions are assessments, not measurements",
+      "why": "Markus Franz's own caveat on his map."
+    },
+    {
+      "text": "Name the person before the beat.",
+      "why": "His advice for beat agents."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wardley-five-calls.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wardley-five-calls.webp",
+      "caption": "Markus Franz's five predictions for 2027, and my call on each: four I agree with, one I would bet against.",
+      "kind": "concept"
+    },
+    {
+      "file": "wardley-moved.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wardley-moved.webp",
+      "caption": "His map, simplified, with one dot moved: accountability leaves Genesis for custom-built, heading to product.",
+      "kind": "wardley-map"
+    },
+    {
+      "file": "wardley-paid.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wardley-paid.webp",
+      "caption": "Paid by the read: what the reader pays for on the left, what we buy on the right, accountability between.",
+      "kind": "wardley-map"
+    },
+    {
+      "file": "wardley-collage.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wardley-collage.webp",
+      "caption": "Six earlier Wardley maps from this site, on news, publishing, buying and building.",
+      "kind": "collage"
+    }
+  ]
+}

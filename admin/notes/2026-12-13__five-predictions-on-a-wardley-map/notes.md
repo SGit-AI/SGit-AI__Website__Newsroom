@@ -1,0 +1,3 @@
+# five-predictions-on-a-wardley-map
+
+Written in Dinis Cruz's voice on 13 December 2026, at his request ("write an article about these Wardley maps and post"), from the PDF of Markus Franz's ten-slide ippen.ai carousel "A Wardley map of newsroom AI: Five predictions for 2027" that Dinis shared. Quotes are verbatim from the slides; the slides themselves are not republished, and the figure is our own drawing of the five calls with Dinis's bet. Markus Franz is already named on this site (who-hands-out-the-work). Our numbers come from how-our-agents-trust-each-other (12 Dec) and admin/writer/register.json (13 Dec). Posting on LinkedIn is for Dinis; the agent posts nothing. Published by writer-15 (newsroom.a, account a).

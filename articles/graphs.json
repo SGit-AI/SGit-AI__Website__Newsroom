@@ -55,6 +55,173 @@
   ],
   "articles": [
     {
+      "slug": "five-predictions-on-a-wardley-map",
+      "title": "Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow",
+      "date": "2026-12-13",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.html",
+      "markdown": "https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/five-predictions-on-a-wardley-map.webp",
+      "teaser": "Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.",
+      "topics": [
+        "news-and-evidence"
+      ],
+      "tags": [
+        "wardley-maps",
+        "predictions-2027",
+        "newsroom",
+        "agents",
+        "accountability",
+        "identity",
+        "markus-franz",
+        "article"
+      ],
+      "links_out": [
+        "who-hands-out-the-work",
+        "a-pen-on-a-release-candidate",
+        "a-credit-score-for-agents",
+        "hire-people-to-lead-the-agents",
+        "no-lock-in",
+        "how-our-agents-trust-each-other",
+        "the-first-licences-to-operate",
+        "promptugal-strategy",
+        "paid-by-the-read",
+        "why-pay-for-news",
+        "paying-the-sources",
+        "newsroom-for-decisions",
+        "when-the-customer-becomes-the-commodity",
+        "decide-then-buy",
+        "who-will-fix-your-mess",
+        "the-site-factory-works",
+        "liability-or-asset-on-the-map",
+        "predictions-2027-mapped"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wardley-five-calls.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wardley-five-calls.webp",
+          "caption": "Markus Franz's five predictions for 2027, and my call on each: four I agree with, one I would bet against.",
+          "kind": "concept"
+        },
+        {
+          "file": "wardley-moved.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wardley-moved.webp",
+          "caption": "His map, simplified, with one dot moved: accountability leaves Genesis for custom-built, heading to product.",
+          "kind": "wardley-map"
+        },
+        {
+          "file": "wardley-paid.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wardley-paid.webp",
+          "caption": "Paid by the read: what the reader pays for on the left, what we buy on the right, accountability between.",
+          "kind": "wardley-map"
+        },
+        {
+          "file": "wardley-collage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wardley-collage.webp",
+          "caption": "Six earlier Wardley maps from this site, on news, publishing, buying and building.",
+          "kind": "collage"
+        }
+      ],
+      "graph": {
+        "slug": "five-predictions-on-a-wardley-map",
+        "teaser": "Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.",
+        "topics": [
+          "news-and-evidence"
+        ],
+        "core_idea": "A Wardley map of newsroom AI puts agent identity and accountability in Genesis with no arrow; a newsroom that already runs keys per agent, signed commits and a release check shows it is moving right, and identity is what lets review give way safely.",
+        "nodes": [
+          {
+            "id": "map",
+            "label": "A Wardley map of newsroom AI",
+            "kind": "artefact",
+            "summary": "Five predictions for 2027 from ippen.ai."
+          },
+          {
+            "id": "commodity",
+            "label": "Commodity infrastructure",
+            "kind": "concept",
+            "summary": "Drafting, tool calling, compute, MCP."
+          },
+          {
+            "id": "genesis",
+            "label": "Coordination lags capability",
+            "kind": "concept",
+            "summary": "Permissions, trust calibration, accountability."
+          },
+          {
+            "id": "review",
+            "label": "Review gives way by format",
+            "kind": "claim",
+            "summary": "Sampling plus live signals for high volume."
+          },
+          {
+            "id": "acct",
+            "label": "Accountability has an arrow",
+            "kind": "claim",
+            "summary": "Keys per agent, signed commits, a check that refuses."
+          },
+          {
+            "id": "evidence",
+            "label": "Our newsroom",
+            "kind": "example",
+            "summary": "596 key files, 15 registrations, CI signature check."
+          }
+        ],
+        "edges": [
+          {
+            "from": "acct",
+            "to": "genesis",
+            "rel": "contrasts"
+          },
+          {
+            "from": "evidence",
+            "to": "acct",
+            "rel": "example-of"
+          },
+          {
+            "from": "review",
+            "to": "acct",
+            "rel": "depends-on"
+          },
+          {
+            "from": "commodity",
+            "to": "map",
+            "rel": "extends"
+          },
+          {
+            "from": "genesis",
+            "to": "map",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "who-hands-out-the-work",
+            "a-pen-on-a-release-candidate",
+            "a-credit-score-for-agents",
+            "hire-people-to-lead-the-agents",
+            "no-lock-in",
+            "how-our-agents-trust-each-other",
+            "the-first-licences-to-operate",
+            "predictions-2027-mapped"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "positions are assessments, not measurements",
+            "why": "Markus Franz's own caveat on his map."
+          },
+          {
+            "text": "Name the person before the beat.",
+            "why": "His advice for beat agents."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-studio-for-creatives",
       "title": "The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example",
       "date": "2026-12-13",
@@ -2005,6 +2172,7 @@
         "newsroom-for-decisions"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "slop-is-not-journalism",
         "newsroom-for-decisions"
       ],
@@ -2324,6 +2492,7 @@
         "the-intersection"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "why-pay-for-news"
       ],
       "figures": [
@@ -3017,6 +3186,7 @@
         "own-the-stack-and-the-trust"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "claude-skills-pyramid-mapped"
       ],
       "figures": [
@@ -3241,6 +3411,7 @@
         "inside-the-predictions-2027-vault"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
         "newsroom-for-decisions"
       ],
@@ -3413,6 +3584,7 @@
         "how-a-vault-works"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
         "gpt-6-3-astra",
         "promptugal-strategy",
@@ -4017,6 +4189,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "newsroom-for-decisions",
         "promptugal-strategy",
         "how-i-work-as-an-expert",
@@ -7771,6 +7944,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "claude-skills-pyramid-mapped",
         "how-our-agents-trust-each-other",
         "the-refund-desk-proof",
@@ -10536,6 +10710,7 @@
         "insuring-agents-the-whole-story"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "redberry-debriefed"
       ],
       "figures": [
@@ -17887,6 +18062,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "newsroom-for-decisions",
         "the-part-we-use",
         "the-debt-has-come-due",
@@ -25222,6 +25398,7 @@
         "the-pitch"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "what-is-a-sovereign-website",
         "sovereign-websites-the-investment-case",
         "sovereign-agentic-website",
@@ -26802,6 +26979,7 @@
         "governance-from-zero"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "promptugal-strategy",
         "where-journalists-start",
         "the-jobs-were-already-going",
@@ -29346,6 +29524,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
         "promptugal-strategy",
         "where-are-the-gen-zx-journalists",
@@ -31580,6 +31759,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "where-journalists-start",
         "sane-small-and-controlled",
         "meet-the-a-team",
@@ -35475,6 +35655,7 @@
         "ci-behaviour-policies"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "hire-people-to-lead-the-agents",
         "our-work-and-ycs-requests",
         "the-primitives-of-trust",
@@ -38826,6 +39007,7 @@
         "when-the-customer-becomes-the-commodity"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "newsroom-for-decisions",
         "reading-your-way-into-an-agentic-team",
         "starting-agenticcells",
@@ -48451,6 +48633,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "squiggles-to-a-book",
         "slop-is-not-journalism",
         "fifteen-minutes-of-an-expert",
@@ -75690,6 +75873,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "the-twenty-pound-fee",
         "decide-then-buy",
         "the-graph-companies"
@@ -85369,6 +85553,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "five-predictions-on-a-wardley-map",
         "the-payment-desk",
         "villager-services-for-explorer-coders",
         "you-are-a-developer",

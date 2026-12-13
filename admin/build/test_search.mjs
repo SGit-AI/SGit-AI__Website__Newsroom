@@ -53,7 +53,8 @@ check(at('passkey PRF door', 'articles/the-passkey-opens-the-vault.html', 1) ===
 check(at('passk', 'articles/the-passkey-opens-the-vault.html', 1) === 0, 'a word being typed is read as a prefix: passk')
 // in the top five, not three: sovereignty-you-can-move and the-sovereign-website (19 November 2026) are about it too and rank first
 check(at('sovereignty', 'articles/sovereignty-is-the-ability-to-move.html', 5) >= 0 && at('sovereignty', 'articles/move-the-cloud-not-the-code.html', 5) >= 0, 'sovereignty: both earlier articles on it in the first five')
-check(at('Wardley map', 'articles/why-i-love-wardley-maps.html', 1) === 0, 'Wardley map: Why I love Wardley maps first')
+// in the top three, not first: five-predictions-on-a-wardley-map (13 December 2026) has the phrase in its title and can rank first
+check(at('Wardley map', 'articles/why-i-love-wardley-maps.html', 3) >= 0, 'Wardley map: Why I love Wardley maps in the first three')
 check(top('agents', { group: 'wire' }).every(x => ['story', 'wire'].includes(x.doc.k)) && top('agents', { group: 'articles' }).every(x => ['article', 'newsletter', 'desk', 'collection', 'deck', 'view'].includes(x.doc.k)), 'a filter keeps only its kinds of page')
 check(top('').length === 0 && top('   ').length === 0 && top('the of and').length > 0, 'an empty query finds nothing; a query of common words alone still searches them')
 const sn = S.snippet('with a digression I have not stopped thinking about. Paraphrasing: the setup', '"I have not stopped thinking about"')
