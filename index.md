@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.327 · 655 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 656 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 2026-12-14, 9 min. Can I share what you publish? Yes: copy, sell, remix and modify it. Everything is Apache 2.0 or CC BY 4.0; just say where it came from.
+- [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](articles/a-library-of-songs-voices-and-accents.md), 2026-12-14, 7 min. Making songs from Portuguese traditions showed me what is being lost. A project: record, license and teach each region's songs, voices and accents.
 
 ## Five more
 
+- [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](articles/more-on-coffee-than-on-ai.md), The future of news, 2026-12-14, 5 min.
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](articles/from-capital-to-talent.md), Startups & strategy, 2026-12-14, 8 min.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), The future of news, 2026-12-14, 20 min.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), Agent security & behaviour policies, 2026-12-14, 12 min.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), Working with agents, 2026-12-14, 12 min.
-- [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), Startups & strategy, 2026-12-14, 5 min.
 
 ## The last five days
 
-### Monday 14 December 2026 (11 articles)
+### Monday 14 December 2026 (12 articles)
 
+- The future of news: [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](articles/a-library-of-songs-voices-and-accents.md), 7 min.
 - Agent security & behaviour policies: [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 9 min.
 - The future of news: [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](articles/more-on-coffee-than-on-ai.md), 5 min.
 - Startups & strategy: [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](articles/from-capital-to-talent.md), 8 min.
@@ -118,13 +119,13 @@ Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vaul
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](articles/a-key-for-every-person.md), 2026-11-04.
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](articles/how-a-vault-works.md), 2026-11-03.
 
-### [The future of news](sections/news/index.md) (91)
+### [The future of news](sections/news/index.md) (92)
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](articles/a-library-of-songs-voices-and-accents.md), 2026-12-14.
 - [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](articles/more-on-coffee-than-on-ai.md), 2026-12-14.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), 2026-12-14.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), 2026-12-14.
 - [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 2026-12-14.
-- [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](articles/five-predictions-on-a-wardley-map.md), 2026-12-13.
 
 ### [Startups & strategy](sections/strategy/index.md) (249)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.

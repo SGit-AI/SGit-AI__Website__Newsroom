@@ -154,6 +154,10 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#yes-yo
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
 - [Free to copy, paid at the source: why an official website can charge per use for open policies and hooks, and why we will have them reviewed, audited and signed](free-to-copy-paid-at-the-source.md) Open policies and hooks, free to copy, can still earn per use at the official source, if others review them and we sign them.
 
+### Continued by
+
+- [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](a-library-of-songs-voices-and-accents.md) Making songs from Portuguese traditions showed me what is being lost. A project: record, license and teach each region's songs, voices and accents.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 657 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=657)
