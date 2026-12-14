@@ -102,6 +102,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#separate-w
 
 ### Continued by
 
+- [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](it-was-not-ai-that-took-the-musicians-money.md) Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.
 - [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](sellable-units.md) The newsroom's reading meter on a composer's site: sellable units, pathways to a buyer, and CC BY with a paid licence.
 - [Four iPhones and an iPad: how my brother filmed a three-camera music video with old phones synced live to Final Cut Pro, a feature Apple shipped in 2024 that he found by accident](four-iphones-and-an-ipad.md) Three old iPhones and an iPad, synced live in Final Cut Pro: Apple's Live Multicam, found by accident.
 

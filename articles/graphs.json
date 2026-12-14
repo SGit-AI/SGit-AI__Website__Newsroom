@@ -55,6 +55,193 @@
   ],
   "articles": [
     {
+      "slug": "it-was-not-ai-that-took-the-musicians-money",
+      "title": "It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/it-was-not-ai-that-took-the-musicians-money.html",
+      "markdown": "https://newsroom.sgit.ai/articles/it-was-not-ai-that-took-the-musicians-money.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/it-was-not-ai-that-took-the-musicians-money.webp",
+      "teaser": "Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "music",
+        "musicians",
+        "suno",
+        "ai-music",
+        "jobs",
+        "capital",
+        "payola",
+        "record-labels",
+        "streaming",
+        "producers",
+        "article"
+      ],
+      "links_out": [
+        "the-jobs-were-already-going",
+        "natal-de-elvas-the-music-video",
+        "every-hour-is-twenty-years",
+        "sellable-units",
+        "separate-ways-explained"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "mu-timeline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mu-timeline.webp",
+          "caption": "Seventy years before Suno: technology changed who plays the parts, and capital decided who gets paid.",
+          "kind": "figure"
+        },
+        {
+          "file": "tjwag-causes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tjwag-causes.webp",
+          "caption": "In journalism, the causes the sources name came long before AI; search and AI answers are the new pressure.",
+          "kind": "concept"
+        },
+        {
+          "file": "mu-money.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mu-money.webp",
+          "caption": "Who gets paid in music: a living for few musicians, a fortune for few artists, a large share for capital.",
+          "kind": "figure"
+        },
+        {
+          "file": "mu-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mu-flow.webp",
+          "caption": "The musician as producer: an idea, many versions, the one chosen, played by people, and a fair share for them.",
+          "kind": "figure"
+        },
+        {
+          "file": "ne-frames.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ne-frames.webp",
+          "caption": "Natal de Elvas: eight frames from the portrait cut, a traditional carol from the Alentejo made as a fado.",
+          "kind": "figure"
+        },
+        {
+          "file": "eht-producer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/eht-producer.webp",
+          "caption": "The same vision, two ways to hear it: a produced project's team over weeks, or one producer and AI in minutes.",
+          "kind": "comparison"
+        },
+        {
+          "file": "eht-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/eht-loop.webp",
+          "caption": "The loop: experiment with AI, hear what lands, choose and curate, then record it with people.",
+          "kind": "concept"
+        },
+        {
+          "file": "sw-frames.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sw-frames.webp",
+          "caption": "Gabriel's Separate Ways video, three moments from three cameras: one musician, his studio, his choices.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "sel-units.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sel-units.webp",
+          "caption": "Sellable units: lessons, scores, analyses and masters as pages on his own site, each with the newsroom's meter.",
+          "kind": "figure"
+        },
+        {
+          "file": "tjwag-rent-use.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tjwag-rent-use.webp",
+          "caption": "Rent or use: a subscription to everything, or a payment per use, by people and agents, that reaches the sources.",
+          "kind": "comparison"
+        }
+      ],
+      "graph": {
+        "slug": "it-was-not-ai-that-took-the-musicians-money",
+        "teaser": "Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "AI is not the main cause of musicians being underpaid: technology replaced players for decades and capital took most of the value; AI music touches commodity work first, and can let musicians act as producers who choose, play and are paid.",
+        "nodes": [
+          {
+            "id": "tech",
+            "label": "Technology replaced players before",
+            "kind": "claim",
+            "summary": "Drum machines and synths in the 1980s; the 1982 Musicians' Union motion."
+          },
+          {
+            "id": "capital",
+            "label": "The money went to capital",
+            "kind": "claim",
+            "summary": "Payola, label control, and three majors with about 70% of recorded music."
+          },
+          {
+            "id": "census",
+            "label": "£20,700 average music income",
+            "kind": "example",
+            "summary": "UK Musicians' Census 2023; 43% under £14,000 from music."
+          },
+          {
+            "id": "commodity",
+            "label": "Commodity work is exposed",
+            "kind": "claim",
+            "summary": "Session and library work, as in the 1980s."
+          },
+          {
+            "id": "producer",
+            "label": "The musician as producer",
+            "kind": "method",
+            "summary": "Many versions, one chosen, played by people."
+          },
+          {
+            "id": "share",
+            "label": "A fair share",
+            "kind": "claim",
+            "summary": "Pay by use, so money reaches the people who made it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "tech",
+            "to": "commodity",
+            "rel": "produces"
+          },
+          {
+            "from": "capital",
+            "to": "census",
+            "rel": "produces"
+          },
+          {
+            "from": "producer",
+            "to": "share",
+            "rel": "produces"
+          },
+          {
+            "from": "commodity",
+            "to": "producer",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-jobs-were-already-going",
+            "natal-de-elvas-the-music-video",
+            "every-hour-is-twenty-years",
+            "separate-ways-explained",
+            "sellable-units"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "streaming needs a complete reset",
+            "why": "The UK DCMS Committee, July 2021, via Music Week."
+          },
+          {
+            "text": "What Suno does change is the cost of a draft.",
+            "why": "The argument in one line."
+          }
+        ]
+      }
+    },
+    {
       "slug": "insuring-agents-from-the-record-up",
       "title": "Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record",
       "date": "2026-12-14",
@@ -5540,7 +5727,9 @@
         "a-talk-made-overnight",
         "hire-people-to-lead-the-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "it-was-not-ai-that-took-the-musicians-money"
+      ],
       "figures": [
         {
           "file": "ne-frames.webp",
@@ -15945,6 +16134,7 @@
         "promptugal-news-the-next-phase"
       ],
       "links_in": [
+        "it-was-not-ai-that-took-the-musicians-money",
         "where-are-the-gen-zx-journalists",
         "where-journalists-start"
       ],
@@ -41563,6 +41753,7 @@
         "a-film-studio-on-a-laptop"
       ],
       "links_in": [
+        "it-was-not-ai-that-took-the-musicians-money",
         "a-portfolio-with-a-film-first",
         "always-on-agents-at-team-scale",
         "know-the-reach"
@@ -48836,6 +49027,7 @@
         "a-website-for-my-brother"
       ],
       "links_in": [
+        "it-was-not-ai-that-took-the-musicians-money",
         "sellable-units",
         "four-iphones-and-an-ipad"
       ],
@@ -49029,6 +49221,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "it-was-not-ai-that-took-the-musicians-money",
         "promptugal-strategy",
         "a-teacher-and-agents-she-can-trust",
         "a-solution-not-a-problem"

@@ -101,6 +101,10 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#natal-d
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](a-talk-made-overnight.md) Twenty agents made the clips, a city of 7,382 commits and the deck for a Black Hat talk in one night, checked and rebuilt.
 - [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](hire-people-to-lead-the-agents.md) I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.
 
+### Continued by
+
+- [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](it-was-not-ai-that-took-the-musicians-money.md) Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 621 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=621)

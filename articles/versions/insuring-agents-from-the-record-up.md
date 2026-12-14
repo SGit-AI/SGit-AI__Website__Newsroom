@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,983 | first published | this release | [current](../insuring-agents-from-the-record-up.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,983 | first published | [`63db43b44`](https://github.com/SGit-AI/SGit-AI__Website/commit/63db43b441097d0244fdcf5dc5845743f8f08a75) | [current](../insuring-agents-from-the-record-up.md) |
 
 [← Back to the article](../insuring-agents-from-the-record-up.md) · [All articles](../index.md)
 

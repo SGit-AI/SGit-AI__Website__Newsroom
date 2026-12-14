@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-14 | minor | 1,888 | +682 / −0 words; 1 changed, 20 added, 0 removed paragraphs | this release | [what changed](a-trusted-brand-is-a-record/v1.1.0.md) · [current](../a-trusted-brand-is-a-record.md) |
+| **v1.1.0** | 2026-12-14 | minor | 1,888 | +682 / −0 words; 1 changed, 20 added, 0 removed paragraphs | [`63db43b44`](https://github.com/SGit-AI/SGit-AI__Website/commit/63db43b441097d0244fdcf5dc5845743f8f08a75) | [what changed](a-trusted-brand-is-a-record/v1.1.0.md) · [current](../a-trusted-brand-is-a-record.md) |
 | **v1.0.0** | 2026-12-14 | published | 1,206 | first published | [`7b06b4dfb`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b06b4dfbbe86692e9f139c293ce6fd572705427) |  |
 
 [← Back to the article](../a-trusted-brand-is-a-record.md) · [All articles](../index.md)
