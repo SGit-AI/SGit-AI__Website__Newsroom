@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.326 · 655 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 655 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -13,7 +13,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ## Five more
 
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](articles/from-capital-to-talent.md), Startups & strategy, 2026-12-14, 8 min.
-- [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), The future of news, 2026-12-14, 14 min.
+- [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), The future of news, 2026-12-14, 20 min.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), Agent security & behaviour policies, 2026-12-14, 12 min.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), Working with agents, 2026-12-14, 12 min.
 - [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), Startups & strategy, 2026-12-14, 5 min.
@@ -25,7 +25,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Agent security & behaviour policies: [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 9 min.
 - The future of news: [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](articles/more-on-coffee-than-on-ai.md), 5 min.
 - Startups & strategy: [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](articles/from-capital-to-talent.md), 8 min.
-- The future of news: [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), 14 min.
+- The future of news: [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), 20 min.
 - Agent security & behaviour policies: [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), 12 min.
 - Working with agents: [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), 12 min.
 - Startups & strategy: [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 5 min.

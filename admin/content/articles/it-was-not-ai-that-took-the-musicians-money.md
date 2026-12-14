@@ -22,8 +22,11 @@ status: published
 - **Who does Suno touch first?** Session and library work: commodity work, which the 1980s machines already took on, and which I do not think was ever well paid.
 - **My counter-argument: AI can make more musicians, not fewer.** A musician becomes a producer: many versions, one chosen, then played by people.
 - **More people can make music.** People with an idea, who could never hire musicians, can now hear it; that grows the pool of people making music.
-- **Choosing songs was always part of the art.** Tina Turner wrote none of the songs on Private Dancer (1984); the UK's biggest hits of 2017 averaged 4.84 writers. A person choosing from AI drafts is doing a version of the same.
+- **Choosing songs was always part of the art.** Tina Turner wrote none of the songs on Private Dancer (1984); the UK's top 100 songs of 2017 averaged 4.84 writers. A person choosing from AI drafts is doing a version of the same.
 - **Platforms treat musicians as disposable.** Spotify removed over 75 million spam tracks in a year; an AI band passed a million monthly listeners. Music is a human connection, and the musician is the talent.
+- **Fans, not listeners.** Few businesses have the emotional connection that bands have with their fans, and bands have few ways to earn from it.
+- **Technology sparks creativity.** From Bach's keyboards to the four-track cassette Springsteen made Nebraska on, and Nirvana's first album, recorded for $606.17.
+- **A direct relationship is now buildable.** A band can know its fans by town, reach them directly and give them early songs, at low cost.
 - **That is how I use it.** Traditional Portuguese music researched with Claude and made with Suno, and RiskMandate's song, made by a musician, which we want to hear played live.
 
 ## The question {#question}
@@ -118,7 +121,7 @@ That increases the pool of people creating music, and the pool of people involve
 
 Many artists do not write their own songs; they find them. Tina Turner did not write any of the songs on Private Dancer, the 1984 album of her comeback. "What's Love Got to Do with It" was written by Terry Britten and Graham Lyle, who won the Grammy for Song of the Year for it. Britten got the job by sending demos to her manager, and by the engineer's account in Sound on Sound, Tina did not like the song at first. Choosing it, and making it hers, was the art.
 
-Today there is a whole profession of people who write songs for the artists at the top of the charts. Max Martin has written 30 Billboard Hot 100 number ones, second only to Paul McCartney's 32. A Music Week analysis found that the UK's 100 biggest songs of 2017 had an average of 4.84 credited writers each.
+Today there is a whole profession of people who write songs for the artists at the top of the charts. Max Martin has written 30 Billboard Hot 100 number ones, second only to Paul McCartney's 32. A Music Week analysis found that the UK's top 100 songs of 2017 had an average of 4.84 credited writers each.
 
 So what is the difference between that and someone using AI to draft a song, or a lyric? And it is never a one-off exercise. There is always an opinion, an art direction, a style, a focus and a lot of exploration behind the one that is published, built on years of work and experience. As with everything, the better someone is as a musician or a producer, the better the result.
 
@@ -131,6 +134,46 @@ This connects to my argument in [from capital to talent](/articles/from-capital-
 Even the platforms do not treat musicians as the talent. In Harper's in January 2025, Liz Pelly described a Spotify programme known inside the company as PFC, which put tracks from production companies under made-up artist names on mood and background playlists; "What I uncovered was an elaborate internal program," she said. In September 2025 Spotify said it had removed "over 75 million spammy tracks" in the previous 12 months. In July 2025 The Velvet Sundown, a band with over a million monthly listeners on Spotify, changed its bio to say its songs "are original creations generated with the assistance of artificial intelligence".
 
 That is music treated as disposable: filler, instead of connections, revenue streams and emotional bonds. But music is a very human art form. There is a connection with the musician, a story behind it. If a song is inspired by AI, and then a musician makes it their own, puts their style, their identity, their flow into it, and plays it to people, I think that is a much healthier way to use the technology than filling playlists with music nobody stands behind.
+
+## Fans, not listeners {#fans}
+
+!shot mu-fans.webp | images/ | Fans bring the moment, memories, values, identity and community; bands have few ways to earn from it. | figure
+
+One of the things I always find fascinating about the music industry is the strength of the connection, from a brand point of view. Music is a business, but there is a massive emotional connection to it. A song is not only a song: it is a moment in our lives, it is memories. Research backs this up. In 2013 Carol Krumhansl and Justin Zupnick at Cornell found a "reminiscence bump" in college students for the hits of their own childhood, and also for their parents' music.
+
+We also connect to artists who are aligned to how we think and to our values, to how we see ourselves and to our community. There is a massive sense of identity in it.
+
+That is why there is such a disconnect between music and "quality", in brackets, because what is quality? Music is not a Formula 1 race. It is not a sports competition about who plays the right notes. It is about what the artist is trying to create, the message, and the creativity at that moment in time.
+
+## Technology sparks creativity {#sparks}
+
+Music is also about technology. New technology has often sparked a wave of creativity, and it is no coincidence how often a technological change and a musical one arrive together, sometimes in one place, by a kind of serendipity.
+
+- **Bach and the keyboard.** In 1722 Bach wrote The Well-Tempered Clavier, preludes and fugues "through all the tones and semitones", for keyboards tuned to play in every key. He tried Gottfried Silbermann's early fortepianos, found fault with them, and by Agricola's account later gave the improved ones his approval; in 1747 he played the Silbermann fortepianos of Frederick the Great at Potsdam.
+- **The four-track cassette.** TEAC launched the 144 Portastudio, which TASCAM calls "the world's first 4-track cassette recorder", in September 1979. In January 1982 Bruce Springsteen recorded the songs of Nebraska on one, at home in New Jersey, and released them as the album.
+- **Seattle.** Sub Pop was incorporated in Seattle in April 1988, and Nirvana recorded their first album, Bleach, with Jack Endino at Reciprocal Recording in about 30 hours, for $606.17, by the commonly reported figure.
+
+Yes, the 1980s and 1990s cut the work for session musicians. But there was also a lot of creativity, because songwriters could suddenly record their songs and their ideas without going to expensive studios.
+
+And the expensive studio was always the game of the record deal. That is the whole point of the capital: you go in, you record, and you are in debt to the record company for a long time. The UK's competition regulator described it in 2022: the advance and the costs "will initially be used to pay off or recoup the upfront commitment", and "Only when the upfront commitment is fully recouped will the artist start to receive earnings directly from their royalties." In 1993 Steve Albini, in The Problem with Music, worked through a typical deal in which a band that had sold a quarter of a million records ended up $14,000 in the hole.
+
+## Who works for the band? {#band}
+
+So how many people in the music business are there to make money for the musicians, and how many to extract a rent or a percentage from them?
+
+Look at how few ways a band has to make money from fans who love them. Albums sell in small numbers now. Streaming pays little: Spotify says it does not pay per stream, but estimates put it at about $0.003 to $0.004 a stream. It is skewed to the big artists: Spotify paid out more than $11 billion in 2025, and more than 1,500 artists earned over $1 million from it.
+
+And Spotify was part-owned by the music industry from its early years. A 2009 cap table reported by TechCrunch gave Sony BMG 5.8%, Universal 4.8%, Warner 3.8%, EMI about 2% and Merlin about 1%. When Spotify listed, Warner sold its stake in 2018 for $504 million and credited about 25% to artists' accounts; Sony sold about half of its stake and said it would share the gain. So much for independence, and for looking after the small musician.
+
+## A direct relationship with fans {#direct}
+
+On Spotify and others there is little connection between an artist and their listeners, which I find crazy. Spotify tells me I am in an artist's top 1% of listeners, and in 2025 its Wrapped added a "Fan Leaderboard". Spotify's own Fan Study found that "super listeners" are about 2% of an artist's monthly listeners and over 18% of the streams. Its Fans First programme emails top fans with presales and offers.
+
+But why can't I talk to the other 1%? Why can't we swap ideas, and build a community there? I could not find a Spotify feature for that. It is pure technology, and it is also pure vision, because it would put a lot more power in the hands of the bands.
+
+Bands that have that emotional connection should have a direct relationship with their fans, and control it. Some bands want limited interaction with their fans, and that is fine. Others want to know how many fans they have in a particular town, talk to them, give them early songs and access to much more.
+
+In the past that was hard. Custom development, a custom CRM, custom connections, or publishing all the songs they record, was a complicated and expensive process for any band. Now they can do it, with agents, at low cost. And band members are full of creative people, who can now express their views.
 
 ## The industry I would like to see {#industry}
 
@@ -155,9 +198,14 @@ Technology always had an impact on musicians. I would argue the bigger impact wa
 - **The songwriting figures are snapshots.** The 4.84 writers is for the UK's 2017 top 100; Max Martin's count is Billboard's, as of June 2026.
 - **The Tina Turner details are from press and album credits,** not from an interview with her.
 - **Spotify disputes the ghost-artist reports.** It had called earlier reports of fake artists "categorically untrue".
+- **The per-stream figure is an estimate.** Spotify pays rights holders by share of streams, not per stream.
+- **The label stakes in Spotify are from a 2009 report** of a company filing; the stakes changed later.
+- **The Bleach cost is the commonly reported figure;** the Bach details are from Agricola's account, as reported.
 - **None of our songs has been played live yet.** That is the next step, not a result.
 
 ## Where this comes from {#sources}
+
+The sections on fans, technology, who works for the band and a direct relationship come from a third voice memo of 14 December 2026, with facts checked the same day: [Krumhansl and Zupnick, Cornell](https://news.cornell.edu/node/282295), 2013; [The Well-Tempered Clavier](https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier) and [Gottfried Silbermann](https://en.wikipedia.org/wiki/Gottfried_Silbermann); [TASCAM](https://tascam.com/us/support/news/433); [Ultimate Classic Rock on Nebraska](https://ultimateclassicrock.com/bruce-springsteen-nebraska-recording/); [KEXP on Sub Pop](https://www.kexp.org/read/2018/8/8/30-years-losers-sub-pops-bruce-pavitt-jonathan-poneman-and-megan-jasper-look-back-labels-history), 8 August 2018; [Bleach](https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)); [CMA, music and streaming final report](https://assets.publishing.service.gov.uk/media/6384f43ee90e077898ccb48e/Music_and_streaming_final_report.pdf), 29 November 2022; [Steve Albini, The Problem with Music](https://thebaffler.com/salvos/the-problem-with-music), 1993; [Digital Music News](https://www.digitalmusicnews.com/2024/03/19/spotify-loud-and-clear-2023/), 19 March 2024; [Spotify Loud and Clear](https://newsroom.spotify.com/2026-03-11/loud-and-clear-music-economics-highlights/), 11 March 2026; [TechCrunch, Spotify cap table](https://techcrunch.com/?p=90462), 2009; [Variety on Warner](https://variety.com/2018/biz/news/warner-music-group-sells-entire-stake-in-spotify-1202897605) and [on Sony](https://variety.com/2018/biz/news/sony-has-sold-half-of-its-spotify-shares-1202794230), 2018; [Spotify Wrapped 2025](https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/); [Spotify Fan Study](https://artists.spotify.com/fan-study); [Fans First](https://support.spotify.com/us/article/fans-first/).
 
 The sections on more people making music, choosing, and disposable musicians come from a second voice memo of 14 December 2026, with facts checked the same day: [Private Dancer](https://en.wikipedia.org/wiki/Private_Dancer) and [What's Love Got to Do with It](https://en.wikipedia.org/wiki/What%27s_Love_Got_to_Do_with_It_(song)) credits; [Sound on Sound, Classic Tracks](https://www.soundonsound.com/node/4915257); [Billboard, Hot 100 number ones by songwriter](https://www.billboard.com/?p=9348781); [Official Charts and Music Week](https://www.officialcharts.com/chart-news/it-now-takes-an-average-of-484-songwriters-to-pen-a-hit-single__23039), 29 May 2018; [Harper's, The Ghosts in the Machine](https://harpers.org/archive/2025/01/the-ghosts-in-the-machine-liz-pelly-spotify-musicians/) and [MusicRadar](https://musicradar.com/music-industry/what-i-uncovered-was-an-elaborate-internal-program-is-spotify-creating-fake-artists-to-flood-its-editorial-playlists), 19 December 2024; [Spotify](https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/), 25 September 2025; [American Songwriter](https://americansongwriter.com/viral-indie-rock-band-with-over-1-million-monthly-spotify-listeners-reveals-its-actually-ai/), 10 July 2025; [Far Out](https://faroutmagazine.co.uk/spotify-accused-of-using-ghost-artists/).
 
