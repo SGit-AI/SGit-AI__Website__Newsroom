@@ -4,26 +4,28 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.318 · 647 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 649 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 2026-12-14, 7 min. Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.
+- [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 2026-12-14, 5 min. Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.
 
 ## Five more
 
+- [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), The future of news, 2026-12-14, 11 min.
+- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), Working with agents, 2026-12-14, 14 min.
 - [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](articles/an-observatory-for-our-agents.md), Working with agents, 2026-12-14, 5 min.
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](articles/five-predictions-on-a-wardley-map.md), The future of news, 2026-12-13, 8 min.
 - [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), Startups & strategy, 2026-12-13, 2 min.
-- [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](articles/the-knee-club.md), Startups & strategy, 2026-12-13, 2 min.
-- [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](articles/the-economics-of-a-health-cell.md), Startups & strategy, 2026-12-13, 3 min.
 
 ## The last five days
 
-### Monday 14 December 2026 (3 articles)
+### Monday 14 December 2026 (5 articles)
 
-- The future of news: [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 7 min.
-- Working with agents: [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), 10 min.
+- Startups & strategy: [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 5 min.
+- The future of news: [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), 5 min.
+- The future of news: [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 11 min.
+- Working with agents: [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), 14 min.
 - Working with agents: [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](articles/an-observatory-for-our-agents.md), 5 min.
 
 ### Sunday 13 December 2026 (13 articles)
@@ -110,21 +112,21 @@ Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vaul
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](articles/a-key-for-every-person.md), 2026-11-04.
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](articles/how-a-vault-works.md), 2026-11-03.
 
-### [The future of news](sections/news/index.md) (88)
+### [The future of news](sections/news/index.md) (89)
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), 2026-12-14.
 - [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 2026-12-14.
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](articles/five-predictions-on-a-wardley-map.md), 2026-12-13.
 - [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](articles/slop-is-not-journalism.md), 2026-12-12.
 - [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](articles/why-pay-for-news.md), 2026-12-12.
-- [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](articles/promptugal-strategy.md), 2026-12-11.
 
-### [Startups & strategy](sections/strategy/index.md) (247)
+### [Startups & strategy](sections/strategy/index.md) (248)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 2026-12-14.
 - [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), 2026-12-13.
 - [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](articles/the-knee-club.md), 2026-12-13.
 - [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](articles/the-economics-of-a-health-cell.md), 2026-12-13.
 - [Outreach for the health cell: our commercial and outreach plan with OmKneeHealth, who we talk to, in what order, what we measure, and the rule that people send the messages, not agents](articles/outreach-for-the-health-cell.md), 2026-12-13.
-- [Our go-to-market with OmKneeHealth: a free Digital Me in your own Google account, My Knee Score with a 3D knee, blood tests for the whole person, a knee club, and a 25% and 75% split, all on open source with no backend](articles/omkneehealth-go-to-market.md), 2026-12-13.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

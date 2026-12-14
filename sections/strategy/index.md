@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-247 articles, newest first.
+248 articles, newest first.
 
 ## December 2026
 
+- [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](../../articles/root-causes-not-another-ciso-role.md), 2026-12-14, 5 min.
 - [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](../../articles/the-studio-for-creatives.md), 2026-12-13, 2 min.
 - [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](../../articles/the-knee-club.md), 2026-12-13, 2 min.
 - [The economics of a health cell: a 25% and 75% split of gross profit with OmKneeHealth, LLM costs counted from day one, no backend to run, and investors who like open source](../../articles/the-economics-of-a-health-cell.md), 2026-12-13, 3 min.

@@ -1,0 +1,88 @@
+{
+  "slug": "root-causes-not-another-ciso-role",
+  "teaser": "Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Hacking is the symptom; its root causes are engineering, resilience, risk management, alignment, proprietary lock-in and non-functional requirements, and open, copyable work on those causes can reach a whole industry, a larger impact for now than one CISO role.",
+  "nodes": [
+    {
+      "id": "symptom",
+      "label": "Hacking is the symptom",
+      "kind": "claim",
+      "summary": "What shows is the attack."
+    },
+    {
+      "id": "roots",
+      "label": "The root causes",
+      "kind": "claim",
+      "summary": "Engineering, resilience, risk, alignment, lock-in, NFRs."
+    },
+    {
+      "id": "open",
+      "label": "Open work on root causes",
+      "kind": "method",
+      "summary": "Tools, articles and templates anyone can copy."
+    },
+    {
+      "id": "ciso",
+      "label": "One CISO role",
+      "kind": "example",
+      "summary": "Deep but bounded: one company, one budget."
+    },
+    {
+      "id": "zone",
+      "label": "In the zone",
+      "kind": "claim",
+      "summary": "Never as productive; protect it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "roots",
+      "to": "symptom",
+      "rel": "produces"
+    },
+    {
+      "from": "open",
+      "to": "roots",
+      "rel": "extends"
+    },
+    {
+      "from": "ciso",
+      "to": "symptom",
+      "rel": "example-of"
+    },
+    {
+      "from": "zone",
+      "to": "open",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-trusted-brand-is-a-record",
+      "accountable-all-the-way-up",
+      "a-solution-not-a-problem",
+      "give-your-agents-a-licence",
+      "an-observatory-for-our-agents",
+      "who-maintains-the-php-you-run"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "I'm working on what they will need when they decide to really invest on the root causes of cyber security",
+      "why": "My reply to a friend, 14 December 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fu-roots.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fu-roots.webp",
+      "caption": "Hacking is the symptom; the root causes are engineering, resilience, risk, alignment, lock-in and NFRs.",
+      "kind": "concept"
+    }
+  ]
+}

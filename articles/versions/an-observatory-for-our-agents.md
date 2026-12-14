@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-14 | minor | 1,321 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](an-observatory-for-our-agents/v1.1.0.md) · [current](../an-observatory-for-our-agents.md) |
+| **v1.1.0** | 2026-12-14 | minor | 1,321 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`2e6459d54`](https://github.com/SGit-AI/SGit-AI__Website/commit/2e6459d545c994fac945fc0f9035b8222853e79c) | [what changed](an-observatory-for-our-agents/v1.1.0.md) · [current](../an-observatory-for-our-agents.md) |
 | **v1.0.0** | 2026-12-14 | published | 1,319 | first published | [`17057b602`](https://github.com/SGit-AI/SGit-AI__Website/commit/17057b602c9ba2b7b533cf4c586ff3330a8cda9a) |  |
 
 [← Back to the article](../an-observatory-for-our-agents.md) · [All articles](../index.md)

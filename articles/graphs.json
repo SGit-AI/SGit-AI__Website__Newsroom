@@ -55,6 +55,251 @@
   ],
   "articles": [
     {
+      "slug": "root-causes-not-another-ciso-role",
+      "title": "Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/root-causes-not-another-ciso-role.html",
+      "markdown": "https://newsroom.sgit.ai/articles/root-causes-not-another-ciso-role.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/root-causes-not-another-ciso-role.webp",
+      "teaser": "Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "ciso",
+        "root-causes",
+        "security",
+        "resilience",
+        "risk-management",
+        "nfrs",
+        "open-source",
+        "focus",
+        "career",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "a-trusted-brand-is-a-record",
+        "accountable-all-the-way-up",
+        "a-solution-not-a-problem",
+        "give-your-agents-a-licence",
+        "an-observatory-for-our-agents",
+        "newsroom-for-decisions",
+        "who-maintains-the-php-you-run",
+        "places-of-highest-leverage"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "fu-roots.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fu-roots.webp",
+          "caption": "Hacking is the symptom; the root causes are engineering, resilience, risk, alignment, lock-in and NFRs.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "root-causes-not-another-ciso-role",
+        "teaser": "Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Hacking is the symptom; its root causes are engineering, resilience, risk management, alignment, proprietary lock-in and non-functional requirements, and open, copyable work on those causes can reach a whole industry, a larger impact for now than one CISO role.",
+        "nodes": [
+          {
+            "id": "symptom",
+            "label": "Hacking is the symptom",
+            "kind": "claim",
+            "summary": "What shows is the attack."
+          },
+          {
+            "id": "roots",
+            "label": "The root causes",
+            "kind": "claim",
+            "summary": "Engineering, resilience, risk, alignment, lock-in, NFRs."
+          },
+          {
+            "id": "open",
+            "label": "Open work on root causes",
+            "kind": "method",
+            "summary": "Tools, articles and templates anyone can copy."
+          },
+          {
+            "id": "ciso",
+            "label": "One CISO role",
+            "kind": "example",
+            "summary": "Deep but bounded: one company, one budget."
+          },
+          {
+            "id": "zone",
+            "label": "In the zone",
+            "kind": "claim",
+            "summary": "Never as productive; protect it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "roots",
+            "to": "symptom",
+            "rel": "produces"
+          },
+          {
+            "from": "open",
+            "to": "roots",
+            "rel": "extends"
+          },
+          {
+            "from": "ciso",
+            "to": "symptom",
+            "rel": "example-of"
+          },
+          {
+            "from": "zone",
+            "to": "open",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-trusted-brand-is-a-record",
+            "accountable-all-the-way-up",
+            "a-solution-not-a-problem",
+            "give-your-agents-a-licence",
+            "an-observatory-for-our-agents",
+            "who-maintains-the-php-you-run"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "I'm working on what they will need when they decide to really invest on the root causes of cyber security",
+            "why": "My reply to a friend, 14 December 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-trusted-brand-is-a-record",
+      "title": "A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-trusted-brand-is-a-record.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-trusted-brand-is-a-record.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-trusted-brand-is-a-record.webp",
+      "teaser": "A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "trust",
+        "brands",
+        "moats",
+        "journalism",
+        "provenance",
+        "corrections",
+        "promptugal",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "why-pay-for-news",
+        "newsroom-for-decisions",
+        "why-i-love-wardley-maps",
+        "which-person-answers-for-it",
+        "paid-by-the-read"
+      ],
+      "links_in": [
+        "root-causes-not-another-ciso-role"
+      ],
+      "figures": [
+        {
+          "file": "fu-trust.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fu-trust.webp",
+          "caption": "My friend's five steps, and what a trusted brand is made of: a name, sources, versions, corrections, review.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "a-trusted-brand-is-a-record",
+        "teaser": "A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "When knowledge becomes a commodity, trust is the moat, and trust is not claimed but earned as a checkable record: signed authors, sources on the record, kept versions, public corrections and outside review, which also makes local producers reliable and pays them.",
+        "nodes": [
+          {
+            "id": "zero",
+            "label": "Knowledge trends to zero",
+            "kind": "claim",
+            "summary": "Copy and code have no moat."
+          },
+          {
+            "id": "tangible",
+            "label": "Value stays with the tangible",
+            "kind": "claim",
+            "summary": "Eyes on the ground, privileged access."
+          },
+          {
+            "id": "brand",
+            "label": "Trusted brands win",
+            "kind": "claim",
+            "summary": "Trust is the moat."
+          },
+          {
+            "id": "record",
+            "label": "Trust is a record",
+            "kind": "method",
+            "summary": "Signed, sourced, versioned, corrected, reviewed."
+          },
+          {
+            "id": "local",
+            "label": "Local producers made reliable",
+            "kind": "claim",
+            "summary": "Named, checked and paid by the read."
+          }
+        ],
+        "edges": [
+          {
+            "from": "zero",
+            "to": "tangible",
+            "rel": "produces"
+          },
+          {
+            "from": "tangible",
+            "to": "brand",
+            "rel": "produces"
+          },
+          {
+            "from": "record",
+            "to": "brand",
+            "rel": "produces"
+          },
+          {
+            "from": "record",
+            "to": "local",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "why-pay-for-news",
+            "newsroom-for-decisions",
+            "paid-by-the-read",
+            "which-person-answers-for-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Trust is not claimed by a brand. It is a record anyone can check.",
+            "why": "The condition on helping a newsroom build a trusted brand."
+          }
+        ]
+      }
+    },
+    {
       "slug": "which-person-answers-for-it",
       "title": "Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps",
       "date": "2026-12-14",
@@ -82,15 +327,19 @@
       "links_out": [
         "five-predictions-on-a-wardley-map",
         "the-licence-agent",
+        "give-your-agents-a-licence",
         "accountable-all-the-way-up",
         "approve-at-altitude",
         "insuring-agents-the-whole-story",
         "a-payout-for-every-row",
         "an-observatory-for-our-agents",
         "newsroom-for-decisions",
-        "why-i-love-wardley-maps"
+        "why-i-love-wardley-maps",
+        "the-first-licences-to-operate"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-trusted-brand-is-a-record"
+      ],
       "figures": [
         {
           "file": "wm-split.webp",
@@ -99,10 +348,117 @@
           "kind": "wardley-map"
         },
         {
+          "file": "l2-round.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/l2-round.webp",
+          "caption": "The licence round: four reviewers check a new agent at once; only the licence agent signs; a ledger keeps them all.",
+          "kind": "figure"
+        },
+        {
+          "file": "l2-badge.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/l2-badge.webp",
+          "caption": "A Licence to Operate as a badge: state, four reviews, conditions, and what the agent can reach but may not do."
+        },
+        {
+          "file": "lz-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lz-phases.webp",
+          "caption": "Who issues a Licence to Operate: self-issued, person-issued, peer-reviewed, and from outside. We run phase 2.",
+          "kind": "figure"
+        },
+        {
+          "file": "rsk-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-hero.webp",
+          "caption": "Accountable all the way up: one risk, signed for on every floor, from the agent's run to the board.",
+          "kind": "figure"
+        },
+        {
+          "file": "rsk-altitudes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-altitudes.webp",
+          "caption": "One risk at every altitude: the board, C-level, CISO and CTO, business owner, operator, and the agent's run.",
+          "kind": "figure"
+        },
+        {
+          "file": "dn-altitude.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dn-altitude.webp",
+          "caption": "Approve at altitude: one envelope, automatic refunds, followed from the board's risk appetite down to one agent's run.",
+          "kind": "concept"
+        },
+        {
+          "file": "rsk-role-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-role-map.webp",
+          "caption": "The Risk Graph Explorer vault: every risk assigned to somebody, and every risk reaching the board.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rsk-doors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-doors.webp",
+          "caption": "There is no deny button: accept for an interval, fund the work, or fix it. Silence escalates to the next level up.",
+          "kind": "figure"
+        },
+        {
+          "file": "rsk-ladder.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-ladder.webp",
+          "caption": "The interval is the decision: an hour to get data, four hours for an incident, a month by default, six months to wait.",
+          "kind": "figure"
+        },
+        {
+          "file": "rsk-escalated.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rsk-escalated.webp",
+          "caption": "The Risk Acceptance Office vault, day 15: an acceptance expired with its action undone, so the risk moved up.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "pr-rows.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pr-rows.webp",
+          "caption": "A behaviour policy read as an insurance policy: each row a risk, with a limit, its controls and a premium. Illustrative.",
+          "kind": "comparison"
+        },
+        {
+          "file": "pr-walk.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pr-walk.webp",
+          "caption": "The annual premium for £80,000 of cover as enforced controls are added one at a time. Illustrative figures.",
+          "kind": "comparison"
+        },
+        {
+          "file": "is-lto-simulation.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/is-lto-simulation.webp",
+          "caption": "The Licence to Operate simulation vault mid-conversation: licence held, a reply's cost, the grant against the mandate.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "is-vaults.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/is-vaults.webp",
+          "caption": "The vaults behind the insurance series: the simulation, the calculator, the decks, and AIUC-1 as a graph.",
+          "kind": "collage"
+        },
+        {
+          "file": "lq-timeline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lq-timeline.webp",
+          "caption": "Nine Licences to Operate to six agents in about twelve and a half hours, each a signed commit, and one withheld.",
+          "kind": "figure"
+        },
+        {
+          "file": "corp-ooda.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-ooda.webp",
+          "caption": "The decision loop inside a company: reporters observe, the record orients, the decision owner decides, teams act.",
+          "kind": "process"
+        },
+        {
           "file": "wm-ooda.webp",
           "url": "https://newsroom.sgit.ai/articles/images/wm-ooda.webp",
           "caption": "The four topics on the OODA loop: signed facts, awareness, a named person deciding, agents acting inside a licence.",
           "kind": "concept"
+        },
+        {
+          "file": "aob-galaxy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aob-galaxy.webp",
+          "caption": "The Agent Observatory: one cluster of stars per account, sized by records, with a replay bar along the bottom.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "corp-wardley.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/corp-wardley.webp",
+          "caption": "A decision newsroom, mapped: extraction and the record stay custom; summarising and storage are commodity.",
+          "kind": "chart"
         }
       ],
       "graph": {
@@ -227,15 +583,21 @@
         "article"
       ],
       "links_out": [
+        "an-observatory-for-our-agents",
+        "how-an-agent-team-briefs-its-people",
         "places-of-highest-leverage",
         "more-roles-not-fewer",
         "paid-by-the-read",
         "the-swarm-one-real-run-at-a-time",
         "not-a-straight-line",
         "agents-need-direction",
+        "jobs-that-never-scaled",
+        "the-cell-is-the-unit",
         "give-your-agents-a-licence",
-        "approve-at-altitude",
-        "an-observatory-for-our-agents"
+        "the-librarians-daily-brief",
+        "the-licence-agent",
+        "the-first-licences-to-operate",
+        "approve-at-altitude"
       ],
       "links_in": [],
       "figures": [
@@ -246,15 +608,57 @@
           "kind": "screenshot"
         },
         {
+          "file": "aob-directory.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/aob-directory.webp",
+          "caption": "The Agent Observatory's directory: each agent with its account, what it says it does, and its last record.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "brf-shape.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/brf-shape.webp",
+          "caption": "How an agent team briefs me: four questions in a fixed order, from one JSON file to a PDF of one to three pages.",
+          "kind": "architecture"
+        },
+        {
           "file": "pa-asks.webp",
           "url": "https://newsroom.sgit.ai/articles/images/pa-asks.webp",
           "caption": "The 37 asks by the day they were raised; the three dashed ones may close without my answer.",
           "kind": "chart"
         },
         {
+          "file": "tt-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-phases.webp",
+          "caption": "Explorers stay light on detail; villagers and town planners go deep. Working at two altitudes covers both.",
+          "kind": "figure"
+        },
+        {
+          "file": "mon-meter.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mon-meter.webp",
+          "caption": "The meter from paid by the read: £5 of credit, a few pence a page, charged by the share read, in the reader's browser.",
+          "kind": "process"
+        },
+        {
+          "file": "mon-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mon-flow.webp",
+          "caption": "A newsroom's story read on its own site and on PrompTugal.news, with the source tracked and a share paid back.",
+          "kind": "process"
+        },
+        {
+          "file": "swm-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swm-home.webp",
+          "caption": "The Swarm at swarm.promptugal.news: every run real, signed and replayable; model text never stored.",
+          "kind": "screenshot"
+        },
+        {
           "file": "pa-why.webp",
           "url": "https://newsroom.sgit.ai/articles/images/pa-why.webp",
-          "caption": "Follow the whys up: the news work in Portugal and the health sites' pricing meet at the same goal.",
+          "caption": "Follow the whys up: PrompTugal.news and the health sites' pricing both lead to stress-testing the behaviour policies.",
+          "kind": "concept"
+        },
+        {
+          "file": "dr-many.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dr-many.webp",
+          "caption": "One role, many skills, one scope: the historian at the centre, the roles it can also be, and the scope that contains it.",
           "kind": "concept"
         },
         {
@@ -262,6 +666,48 @@
           "url": "https://newsroom.sgit.ai/articles/images/pa-roles.webp",
           "caption": "A job spec split into focused roles; a person holds some of them for a while, and each needs an owner when they leave.",
           "kind": "concept"
+        },
+        {
+          "file": "rl-types.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rl-types.webp",
+          "caption": "PrompTugal.news: entries count every copy, types count each kind of agent once; 19 kinds became 49 in 17 days.",
+          "kind": "figure"
+        },
+        {
+          "file": "tt-shapes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tt-shapes.webp",
+          "caption": "Two shapes for a team with agents: fewer people coordinating, or more roles, each with a person.",
+          "kind": "figure"
+        },
+        {
+          "file": "js-jobs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/js-jobs.webp",
+          "caption": "Twelve jobs that never scaled, from historian and librarian to security lead, project manager and translator.",
+          "kind": "concept"
+        },
+        {
+          "file": "cel-anatomy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cel-anatomy.webp",
+          "caption": "The anatomy of a cell: an objective, a deliverable and a behaviour policy always; other parts as the job needs.",
+          "kind": "concept"
+        },
+        {
+          "file": "l2-round.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/l2-round.webp",
+          "caption": "The licence round: four reviewers check a new agent at once; only the licence agent signs; a ledger keeps them all.",
+          "kind": "figure"
+        },
+        {
+          "file": "lq-mandate.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lq-mandate.webp",
+          "caption": "Grant, mandate and today: what an agent's session can do, what it is for, and what it may do now.",
+          "kind": "medium When an agent is recycled, the next generation starts from its role file and its notes, so nothing it held is orphaned."
+        },
+        {
+          "file": "lb-brief.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lb-brief.webp",
+          "caption": "The librarian's daily brief: what it reads each morning, its page, and the loop back to me.",
+          "kind": "architecture"
         }
       ],
       "graph": {
@@ -412,6 +858,7 @@
         "the-first-licences-to-operate"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
         "which-person-answers-for-it",
         "a-pa-for-my-attention"
       ],
@@ -2657,6 +3104,7 @@
         "newsroom-for-decisions"
       ],
       "links_in": [
+        "a-trusted-brand-is-a-record",
         "five-predictions-on-a-wardley-map",
         "slop-is-not-journalism",
         "newsroom-for-decisions"
@@ -2977,6 +3425,8 @@
         "the-intersection"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
+        "a-trusted-brand-is-a-record",
         "which-person-answers-for-it",
         "five-predictions-on-a-wardley-map",
         "why-pay-for-news"
@@ -5619,6 +6069,8 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
+        "which-person-answers-for-it",
         "a-pa-for-my-attention",
         "claude-skills-pyramid-mapped",
         "how-our-agents-trust-each-other",
@@ -7967,6 +8419,7 @@
       ],
       "links_in": [
         "which-person-answers-for-it",
+        "a-pa-for-my-attention",
         "how-our-agents-trust-each-other",
         "government-the-school",
         "give-your-agents-a-licence",
@@ -8433,6 +8886,8 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "which-person-answers-for-it",
+        "a-pa-for-my-attention",
         "an-observatory-for-our-agents",
         "five-predictions-on-a-wardley-map",
         "claude-skills-pyramid-mapped",
@@ -13213,6 +13668,7 @@
         "approved-business-mandates"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
         "which-person-answers-for-it",
         "glucose-in-the-air",
         "five-questions-the-evening-before",
@@ -30018,6 +30474,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "a-trusted-brand-is-a-record",
         "a-pa-for-my-attention",
         "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
@@ -34334,6 +34791,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "hire-people-to-lead-the-agents",
         "government-the-school",
         "the-technical-engine",
@@ -46674,6 +47132,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "newsroom-for-decisions",
         "who-hands-out-the-work",
         "web-summit-part-four"
@@ -47430,6 +47889,7 @@
         "sellable-units"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
         "ask-for-another-one",
         "the-shop-that-sells-time",
         "sell-the-sleeve"
@@ -65830,6 +66290,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "root-causes-not-another-ciso-role",
         "the-debt-has-come-due",
         "maintaining-the-core-platforms",
         "selling-less-code",
@@ -71370,6 +71831,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "newsroom-for-decisions",
         "regulation-is-europes-superpower",
         "fifteen-minutes-of-an-expert",
@@ -80103,6 +80565,7 @@
         "the-briefs-so-far"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "meet-the-a-team",
         "bringing-my-past-work-back"
       ],
@@ -104437,6 +104900,7 @@
         "where-the-vault-keys-live"
       ],
       "links_in": [
+        "a-trusted-brand-is-a-record",
         "which-person-answers-for-it",
         "two-years-in-the-opposite",
         "the-controllable-founder",
@@ -104801,6 +105265,7 @@
         "how-much-of-this-did-i-write"
       ],
       "links_in": [
+        "root-causes-not-another-ciso-role",
         "a-pa-for-my-attention",
         "the-librarians-daily-brief",
         "the-graphs-books",

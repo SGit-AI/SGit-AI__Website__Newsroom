@@ -1,0 +1,86 @@
+{
+  "slug": "a-trusted-brand-is-a-record",
+  "teaser": "A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "When knowledge becomes a commodity, trust is the moat, and trust is not claimed but earned as a checkable record: signed authors, sources on the record, kept versions, public corrections and outside review, which also makes local producers reliable and pays them.",
+  "nodes": [
+    {
+      "id": "zero",
+      "label": "Knowledge trends to zero",
+      "kind": "claim",
+      "summary": "Copy and code have no moat."
+    },
+    {
+      "id": "tangible",
+      "label": "Value stays with the tangible",
+      "kind": "claim",
+      "summary": "Eyes on the ground, privileged access."
+    },
+    {
+      "id": "brand",
+      "label": "Trusted brands win",
+      "kind": "claim",
+      "summary": "Trust is the moat."
+    },
+    {
+      "id": "record",
+      "label": "Trust is a record",
+      "kind": "method",
+      "summary": "Signed, sourced, versioned, corrected, reviewed."
+    },
+    {
+      "id": "local",
+      "label": "Local producers made reliable",
+      "kind": "claim",
+      "summary": "Named, checked and paid by the read."
+    }
+  ],
+  "edges": [
+    {
+      "from": "zero",
+      "to": "tangible",
+      "rel": "produces"
+    },
+    {
+      "from": "tangible",
+      "to": "brand",
+      "rel": "produces"
+    },
+    {
+      "from": "record",
+      "to": "brand",
+      "rel": "produces"
+    },
+    {
+      "from": "record",
+      "to": "local",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "why-pay-for-news",
+      "newsroom-for-decisions",
+      "paid-by-the-read",
+      "which-person-answers-for-it"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Trust is not claimed by a brand. It is a record anyone can check.",
+      "why": "The condition on helping a newsroom build a trusted brand."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fu-trust.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fu-trust.webp",
+      "caption": "My friend's five steps, and what a trusted brand is made of: a name, sources, versions, corrections, review.",
+      "kind": "concept"
+    }
+  ]
+}

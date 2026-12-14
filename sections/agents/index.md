@@ -6,7 +6,7 @@ Agent teams in practice: how they run, what they remember, where they go wrong, 
 
 ## December 2026
 
-- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](../../articles/a-pa-for-my-attention.md), 2026-12-14, 10 min.
+- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](../../articles/a-pa-for-my-attention.md), 2026-12-14, 14 min.
 - [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](../../articles/an-observatory-for-our-agents.md), 2026-12-14, 5 min.
 - [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](../../articles/chatgpt-in-the-team.md), 2026-12-13, 3 min.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](../../articles/gpt-6-3-astra.md), 2026-12-12, 8 min.
