@@ -10,7 +10,7 @@
 
 # A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-trusted-brand-is-a-record.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · trustbrandsmoatsjournalismprovenancecorrectionspromptugalreplyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-trusted-brand-is-a-record.md) · [newsroom v0.14.319](https://newsroom.sgit.ai/admin/versions.html) · trustbrandsmoatsjournalismprovenancecorrectionspromptugalreplyarticle
 
 ***Abstract:** After I sent a friend my answers on why anyone would pay for news, and on a newsroom for decisions, they replied with a five-step argument. Anything that is only knowledge, copy or software, trends to zero, because it has no moat. The value left is in the connection with the tangible: eyes and feet on the ground, or privileged access. But unknown local producers are not reliable, for reasons from bias to changing personal circumstances. So only trusted brands will do well, and trust is the moat. And then the question: can you help them create or keep a trusted brand? I agree with all five steps, and my answer to the question is yes, with a condition. Trust is not something a brand claims. It is a record anyone can check: a named and signed author, sources on the record, every version kept, corrections in public, and review from outside. That record is what we build.*
 

@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: Speaking of moats, a friend asked, what am I doing? Widespread hacking has become a major issue, and every company and government agency is looking for experts to defend against it. It is a fair question to put to someone who was CISO at Photobox, Moonpig and Holland & Barrett. My answer was that I am working on what they will need when they decide to really invest in the root causes of cyber security: engineering, resilience, risk management, alignment, proprietary lock-in, and all the other non-functional requirements. Hacking is the symptom. This article is the longer answer, and the personal one: I think I can have a much bigger impact on my industry and the wider world by executing my current strategy than by going into another CISO role at the moment. I have never been as productive, or as much in the zone, as I am now, and I do not want to lose it.
-version: v999.0.0
+version: v0.14.319
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ciso, root-causes, security, resilience, risk-management, nfrs, open-source, focus, career, reply, article
 status: published

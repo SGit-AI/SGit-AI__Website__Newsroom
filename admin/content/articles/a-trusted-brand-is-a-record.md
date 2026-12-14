@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: After I sent a friend my answers on why anyone would pay for news, and on a newsroom for decisions, they replied with a five-step argument. Anything that is only knowledge, copy or software, trends to zero, because it has no moat. The value left is in the connection with the tangible: eyes and feet on the ground, or privileged access. But unknown local producers are not reliable, for reasons from bias to changing personal circumstances. So only trusted brands will do well, and trust is the moat. And then the question: can you help them create or keep a trusted brand? I agree with all five steps, and my answer to the question is yes, with a condition. Trust is not something a brand claims. It is a record anyone can check: a named and signed author, sources on the record, every version kept, corrections in public, and review from outside. That record is what we build.
-version: v999.0.0
+version: v0.14.319
 license: https://creativecommons.org/licenses/by/4.0/
 tags: trust, brands, moats, journalism, provenance, corrections, promptugal, reply, article
 status: published

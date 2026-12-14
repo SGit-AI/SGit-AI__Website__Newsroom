@@ -10,7 +10,7 @@
 
 # Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/root-causes-not-another-ciso-role.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · cisoroot-causessecurityresiliencerisk-managementnfrsopen-sourcefocuscareerreplyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/root-causes-not-another-ciso-role.md) · [newsroom v0.14.319](https://newsroom.sgit.ai/admin/versions.html) · cisoroot-causessecurityresiliencerisk-managementnfrsopen-sourcefocuscareerreplyarticle
 
 ***Abstract:** Speaking of moats, a friend asked, what am I doing? Widespread hacking has become a major issue, and every company and government agency is looking for experts to defend against it. It is a fair question to put to someone who was CISO at Photobox, Moonpig and Holland & Barrett. My answer was that I am working on what they will need when they decide to really invest in the root causes of cyber security: engineering, resilience, risk management, alignment, proprietary lock-in, and all the other non-functional requirements. Hacking is the symptom. This article is the longer answer, and the personal one: I think I can have a much bigger impact on my industry and the wider world by executing my current strategy than by going into another CISO role at the moment. I have never been as productive, or as much in the zone, as I am now, and I do not want to lose it.*
 
