@@ -157,6 +157,10 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#it-was
 - [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](sellable-units.md) The newsroom's reading meter on a composer's site: sellable units, pathways to a buyer, and CC BY with a paid licence.
 - [Separate Ways, explained: what my brother's synth video shows, frame by frame, and why describing work at the moment you make it is the first step to publishing it](separate-ways-explained.md) A composer's synth video of Journey's Separate Ways, explained frame by frame, and why describing work as you make it matters.
 
+### Continued by
+
+- [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 654 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=654)

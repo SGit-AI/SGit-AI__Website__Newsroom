@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-14 | minor | 2,379 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](it-was-not-ai-that-took-the-musicians-money/v1.1.0.md) · [current](../it-was-not-ai-that-took-the-musicians-money.md) |
+| **v1.1.0** | 2026-12-14 | minor | 2,379 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`490334098`](https://github.com/SGit-AI/SGit-AI__Website/commit/490334098b7ed52274b572ae52f99578b7d10f50) | [what changed](it-was-not-ai-that-took-the-musicians-money/v1.1.0.md) · [current](../it-was-not-ai-that-took-the-musicians-money.md) |
 | **v1.0.0** | 2026-12-14 | published | 2,379 | first published | [`740719f82`](https://github.com/SGit-AI/SGit-AI__Website/commit/740719f822adc15b6700b1d2183e98e5a157ac24) |  |
 
 [← Back to the article](../it-was-not-ai-that-took-the-musicians-money.md) · [All articles](../index.md)

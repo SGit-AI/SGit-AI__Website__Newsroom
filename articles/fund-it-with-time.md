@@ -96,6 +96,7 @@ Startups & strategy[This article as a graph →](graphs.md#fund-it-with-time)
 
 ### Continued by
 
+- [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
 - [Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it](open-source-so-you-keep-it.md) Nobody copies your open source ideas; the real advantage is that you keep using your own work from job to job, and a rough public history protects you.
 
 [All articles](index.md) · [All graphs](graphs.md)

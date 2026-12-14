@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-90 articles, newest first.
+91 articles, newest first.
 
 ## December 2026
 
+- [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](../../articles/more-on-coffee-than-on-ai.md), 2026-12-14, 5 min.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](../../articles/it-was-not-ai-that-took-the-musicians-money.md), 2026-12-14, 10 min.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](../../articles/a-trusted-brand-is-a-record.md), 2026-12-14, 8 min.
 - [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](../../articles/which-person-answers-for-it.md), 2026-12-14, 11 min.

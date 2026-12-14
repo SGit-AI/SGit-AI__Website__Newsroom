@@ -1,0 +1,25 @@
+{
+ "slug": "more-on-coffee-than-on-ai",
+ "teaser": "A latte every working day costs about £75 a month in the UK; an AI subscription about £19 or $20. The real question is whether you give it enough work.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "If you spend more on non-essentials than on AI in 2026 you are missing a trick; start cheap, learn, grow into it, and the hard part is giving AI enough work to be worth paying for.",
+ "nodes": [
+  {"id": "coffee", "label": "£75 a month on lattes", "kind": "example", "summary": "20 working days at £3.76."},
+  {"id": "sub", "label": "About £19 or $20 for AI", "kind": "example", "summary": "Google AI Pro £18.99; Claude Pro and ChatGPT Plus $20."},
+  {"id": "free", "label": "About 3% pay", "kind": "example", "summary": "Menlo Ventures, 2025."},
+  {"id": "grow", "label": "You grow into it", "kind": "method", "summary": "From £20 to £100 or £200 as the work grows."},
+  {"id": "work", "label": "Give it enough work", "kind": "claim", "summary": "The hard part is delegating enough to be worth paying for."}
+ ],
+ "edges": [
+  {"from": "coffee", "to": "sub", "rel": "extends"},
+  {"from": "free", "to": "grow", "rel": "extends"},
+  {"from": "grow", "to": "work", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["an-observatory-for-our-agents", "jobs-that-never-scaled", "hire-people-to-lead-the-agents", "from-capital-to-talent"]
+ },
+ "quotes": [
+  {"text": "So the question is not, are you spending £20? The question is, are you giving it enough work?", "why": "The argument in one line."},
+  {"text": "I am not saying give up coffee. I am saying compare.", "why": "The point of the comparison."}
+ ]
+}
