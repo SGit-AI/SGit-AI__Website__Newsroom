@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: Markus Franz answered my reply to his Wardley map of newsroom AI. He granted part of my bet, that keys per agent, signed commits and a check that refuses its own release show the accountability dot can leave Genesis faster than he drew it. Then he split the dot in two. "Which agent wrote this" is a technical question and can become something you pick off the shelf. "Which person answers for it" sits in each newsroom's own rules and legal liability, and he expects it to stay handmade for a while; even in my setup, a person signs the Licence to Operate. I agree with the split. The second half is where the important topics are: fractal risk management up to the board, risk acceptance and accountability, insurance tied to the Licence to Operate, and decisions based on facts. They are powered by OODA loops, situational awareness and Wardley maps. This article weaves together what I have written on each, and takes his bet for December 2027.
-version: v999.0.0
+version: v0.14.318
 license: https://creativecommons.org/licenses/by/4.0/
 tags: wardley-maps, accountability, risk-acceptance, fractal-risk, insurance, licence-to-operate, ooda, situational-awareness, decisions, reply, article
 status: published

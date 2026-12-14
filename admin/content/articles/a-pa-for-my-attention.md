@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: My newest agent is a personal assistant. I did not plan it; the environment needed it. With dozens of agent sessions asking me questions, its job is one list of what only I can answer, oldest first, with the line to type and where. On 12 December that list held 37 asks across 13 areas, and three of them may close without any answer at all. That is the point. Agents can create tasks forever, so being busy is easy; the PA's job is focus, the two or three things I want done today, and a daily report on the rest. The second idea is about roles. A job spec is too wide: the CISO MindMap 2026 has twelve top-level branches. Every task also needs its why, connected up to what we want to do. A job is a bundle of focused roles, and each role needs an owner, or it is orphaned when the person leaves.
-version: v999.0.0
+version: v0.14.318
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, personal-assistant, focus, decisions, roles, leverage, ciso, agent-teams, article
 status: published
