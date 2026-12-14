@@ -6,7 +6,7 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 
 ## December 2026
 
-- [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](../../articles/a-trusted-brand-is-a-record.md), 2026-12-14, 5 min.
+- [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](../../articles/a-trusted-brand-is-a-record.md), 2026-12-14, 8 min.
 - [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](../../articles/which-person-answers-for-it.md), 2026-12-14, 11 min.
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](../../articles/five-predictions-on-a-wardley-map.md), 2026-12-13, 8 min.
 - [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](../../articles/slop-is-not-journalism.md), 2026-12-12, 7 min.

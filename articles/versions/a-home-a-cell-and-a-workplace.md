@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,963 | first published | this release | [current](../a-home-a-cell-and-a-workplace.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,963 | first published | [`266afc9ed`](https://github.com/SGit-AI/SGit-AI__Website/commit/266afc9ed02ab466e862cb03d0d9608fa42c3613) | [current](../a-home-a-cell-and-a-workplace.md) |
 
 [← Back to the article](../a-home-a-cell-and-a-workplace.md) · [All articles](../index.md)
 

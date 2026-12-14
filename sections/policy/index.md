@@ -2,10 +2,11 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-101 articles, newest first.
+102 articles, newest first.
 
 ## December 2026
 
+- [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](../../articles/insuring-agents-from-the-record-up.md), 2026-12-14, 12 min.
 - [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](../../articles/assume-they-get-in.md), 2026-12-02, 6 min.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](../../articles/humans-in-control-of-ai.md), 2026-12-01, 11 min.
 
