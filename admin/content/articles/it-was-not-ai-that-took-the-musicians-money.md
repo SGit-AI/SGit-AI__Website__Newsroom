@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: When I said journalism's jobs were going long before AI, the same question came back about music: isn't Suno taking musicians' work? I think the record says something else. Technology has changed who plays the parts for decades: hits in the 1980s were made on drum machines, and in 1982 the UK Musicians' Union voted to ban synthesisers. And the money has been decided by capital for even longer: payola hearings in 1960, $30.75 million of payola settlements from four labels in 2005 and 2006, three labels with about 70% of recorded music, and a UK musician's average music income of £20,700. The work Suno touches first is commodity work that was already badly paid. What it can do is let musicians work as producers, try many versions, choose one, and then play it, which is how I am using it.
-version: v999.0.0
+version: v0.14.322
 license: https://creativecommons.org/licenses/by/4.0/
 tags: music, musicians, suno, ai-music, jobs, capital, payola, record-labels, streaming, producers, article
 status: published

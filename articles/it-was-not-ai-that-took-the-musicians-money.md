@@ -10,7 +10,7 @@
 
 # It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/it-was-not-ai-that-took-the-musicians-money.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · musicmusicianssunoai-musicjobscapitalpayolarecord-labelsstreamingproducersarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/it-was-not-ai-that-took-the-musicians-money.md) · [newsroom v0.14.322](https://newsroom.sgit.ai/admin/versions.html) · musicmusicianssunoai-musicjobscapitalpayolarecord-labelsstreamingproducersarticle
 
 ***Abstract:** When I said journalism's jobs were going long before AI, the same question came back about music: isn't Suno taking musicians' work? I think the record says something else. Technology has changed who plays the parts for decades: hits in the 1980s were made on drum machines, and in 1982 the UK Musicians' Union voted to ban synthesisers. And the money has been decided by capital for even longer: payola hearings in 1960, $30.75 million of payola settlements from four labels in 2005 and 2006, three labels with about 70% of recorded music, and a UK musician's average music income of £20,700. The work Suno touches first is commodity work that was already badly paid. What it can do is let musicians work as producers, try many versions, choose one, and then play it, which is how I am using it.*
 
