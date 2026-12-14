@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: I have been exploring creative ways to write songs with Suno and Claude, from Portuguese regional traditions to Christmas songs that are out of copyright, such as Jingle Bells, published in 1857. Some came out really nicely, and there is a lot of creative direction in them. But when I asked for the traditional songs of some areas, such as Loulé in the Algarve, the agents could not find the lyrics or the melodies, because they have never been published. That means they are starting to be lost. So here is a project for us: a real library of real songs, real playing and real voices, region by region, recorded with consent and released under an open licence, which can be used to make new music, to learn and teach regional accents, to teach voice models to speak them, and to help revive languages such as Mirandese. An accent has centuries of tradition behind it; it is heritage, and we should not lose it.
-version: v999.0.0
+version: v0.14.328
 license: https://creativecommons.org/licenses/by/4.0/
 tags: music, heritage, portugal, accents, languages, suno, public-domain, creative-commons, article
 status: published

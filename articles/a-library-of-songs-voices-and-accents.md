@@ -10,7 +10,7 @@
 
 # A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-library-of-songs-voices-and-accents.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · musicheritageportugalaccentslanguagessunopublic-domaincreative-commonsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-library-of-songs-voices-and-accents.md) · [newsroom v0.14.328](https://newsroom.sgit.ai/admin/versions.html) · musicheritageportugalaccentslanguagessunopublic-domaincreative-commonsarticle
 
 ***Abstract:** I have been exploring creative ways to write songs with Suno and Claude, from Portuguese regional traditions to Christmas songs that are out of copyright, such as Jingle Bells, published in 1857. Some came out really nicely, and there is a lot of creative direction in them. But when I asked for the traditional songs of some areas, such as Loulé in the Algarve, the agents could not find the lyrics or the melodies, because they have never been published. That means they are starting to be lost. So here is a project for us: a real library of real songs, real playing and real voices, region by region, recorded with consent and released under an open licence, which can be used to make new music, to learn and teach regional accents, to teach voice models to speak them, and to help revive languages such as Mirandese. An accent has centuries of tradition behind it; it is heritage, and we should not lose it.*
 
