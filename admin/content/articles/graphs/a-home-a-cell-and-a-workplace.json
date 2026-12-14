@@ -1,0 +1,31 @@
+{
+ "slug": "a-home-a-cell-and-a-workplace",
+ "teaser": "A brief for our maestros and conductors: they now compact instead of recycling, every agent has a home, a cell and a workplace, and three ways to use a role.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "Agents that start other sessions should keep their session and keep Git current, so compaction loses nothing; every agent has a role home, a cell and a workplace, heavy files live in vaults, and a cell can use a role as a sub-agent, a dedicated session or a guest.",
+ "nodes": [
+  {"id": "maestro", "label": "One maestro per account", "kind": "artefact", "summary": "Starts conductors and keeps the vault write keys."},
+  {"id": "compact", "label": "Compact, do not recycle", "kind": "claim", "summary": "A recycle loses the links between parent and child sessions."},
+  {"id": "git", "label": "Git is the memory", "kind": "method", "summary": "Push state as you go so any compaction loses nothing."},
+  {"id": "home", "label": "A role home works like a guild", "kind": "claim", "summary": "Skills, role definition, examples and learnings for one kind of agent."},
+  {"id": "cell", "label": "Every agent works in a cell", "kind": "claim", "summary": "The cell is where work is coordinated and made visible."},
+  {"id": "vault", "label": "Heavy files in vaults", "kind": "method", "summary": "Read key published in Git, write key with conductor and maestro."},
+  {"id": "modes", "label": "Three ways to use a role", "kind": "method", "summary": "Sub-agent, dedicated session, or guest."},
+  {"id": "guest", "label": "The GCP agent as a guest", "kind": "example", "summary": "Asked in for a client ID instead of starting a new session."}
+ ],
+ "edges": [
+  {"from": "compact", "to": "git", "rel": "produces"},
+  {"from": "maestro", "to": "compact", "rel": "example-of"},
+  {"from": "home", "to": "cell", "rel": "extends"},
+  {"from": "vault", "to": "home", "rel": "extends"},
+  {"from": "guest", "to": "modes", "rel": "example-of"},
+  {"from": "cell", "to": "modes", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-conductors-are-conducting", "types-seats-and-sessions", "compaction-we-control", "the-cell-borrows-its-experts", "the-cell-is-the-unit", "one-vault-ten-agents", "an-observatory-for-our-agents", "give-your-agents-a-licence"]
+ },
+ "quotes": [
+  {"text": "Maestros and conductors should not be recycled.", "why": "My rule to the maestros, 14 December 2026."},
+  {"text": "Git is the memory. The context is a working copy.", "why": "The lesson in one line."}
+ ]
+}

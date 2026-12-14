@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.319 · 649 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 650 articles since 2026-08-17; the newest is 2026-12-14. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 2026-12-14, 5 min. Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.
+- [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), 2026-12-14, 12 min. A brief for our maestros and conductors: they now compact instead of recycling, every agent has a home, a cell and a workplace, and three ways to use a role.
 
 ## Five more
 
+- [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), The future of news, 2026-12-14, 5 min.
 - [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), The future of news, 2026-12-14, 11 min.
 - [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), Working with agents, 2026-12-14, 14 min.
 - [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](articles/an-observatory-for-our-agents.md), Working with agents, 2026-12-14, 5 min.
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](articles/five-predictions-on-a-wardley-map.md), The future of news, 2026-12-13, 8 min.
-- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), Startups & strategy, 2026-12-13, 2 min.
 
 ## The last five days
 
-### Monday 14 December 2026 (5 articles)
+### Monday 14 December 2026 (6 articles)
 
+- Working with agents: [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), 12 min.
 - Startups & strategy: [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 5 min.
 - The future of news: [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), 5 min.
 - The future of news: [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](articles/which-person-answers-for-it.md), 11 min.
@@ -96,13 +97,13 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 - [Policies in practice: four places a behaviour policy earns its keep, measured on a real Google key whose reach is five APIs while the feature uses one, a signed policy for the factory's CI changes, requests that carry the policies they act under, and release notes that say what each fix closes and what it must not open](articles/policies-in-practice.md), 2026-11-19.
 - [Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource, so that a feature's policy is also its description, what changed is the difference between two policies, the gap between what a resource can do and what a feature needs is where the vulnerabilities live, and signed policies travelling with each request make a bug or an attack a path that was never supposed to exist](articles/feature-behaviour-policies.md), 2026-11-19.
 
-### [Working with agents](sections/agents/index.md) (81)
+### [Working with agents](sections/agents/index.md) (82)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), 2026-12-14.
 - [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), 2026-12-14.
 - [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](articles/an-observatory-for-our-agents.md), 2026-12-14.
 - [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](articles/chatgpt-in-the-team.md), 2026-12-13.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](articles/gpt-6-3-astra.md), 2026-12-12.
-- [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](articles/claude-skills-pyramid-mapped.md), 2026-12-12.
 
 ### [sgit & vaults](sections/vaults/index.md) (41)
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.

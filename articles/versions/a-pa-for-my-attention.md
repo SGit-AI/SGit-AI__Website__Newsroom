@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-14 | minor | 3,466 | +1,163 / −158 words; 1 changed, 30 added, 3 removed paragraphs | this release | [what changed](a-pa-for-my-attention/v1.1.0.md) · [current](../a-pa-for-my-attention.md) |
+| **v1.1.0** | 2026-12-14 | minor | 3,466 | +1,163 / −158 words; 1 changed, 30 added, 3 removed paragraphs | [`7b06b4dfb`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b06b4dfbbe86692e9f139c293ce6fd572705427) | [what changed](a-pa-for-my-attention/v1.1.0.md) · [current](../a-pa-for-my-attention.md) |
 | **v1.0.0** | 2026-12-14 | published | 2,461 | first published | [`2e6459d54`](https://github.com/SGit-AI/SGit-AI__Website/commit/2e6459d545c994fac945fc0f9035b8222853e79c) |  |
 
 [← Back to the article](../a-pa-for-my-attention.md) · [All articles](../index.md)

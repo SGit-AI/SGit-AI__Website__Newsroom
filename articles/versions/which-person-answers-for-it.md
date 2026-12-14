@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-14 | minor | 2,769 | +1,187 / −101 words; 1 changed, 35 added, 2 removed paragraphs | this release | [what changed](which-person-answers-for-it/v1.1.0.md) · [current](../which-person-answers-for-it.md) |
+| **v1.1.0** | 2026-12-14 | minor | 2,769 | +1,187 / −101 words; 1 changed, 35 added, 2 removed paragraphs | [`7b06b4dfb`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b06b4dfbbe86692e9f139c293ce6fd572705427) | [what changed](which-person-answers-for-it/v1.1.0.md) · [current](../which-person-answers-for-it.md) |
 | **v1.0.0** | 2026-12-14 | published | 1,683 | first published | [`2e6459d54`](https://github.com/SGit-AI/SGit-AI__Website/commit/2e6459d545c994fac945fc0f9035b8222853e79c) |  |
 
 [← Back to the article](../which-person-answers-for-it.md) · [All articles](../index.md)
