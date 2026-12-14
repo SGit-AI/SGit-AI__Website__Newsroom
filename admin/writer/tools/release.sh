@@ -20,7 +20,7 @@ for repo in . "$WRITER_SITE"; do
 done
 trap 'rc=$?; [ $rc -ne 0 ] && echo "release: stopped (exit $rc). The generated files may be half-rewritten. Your own work is under admin/; to put the rest back: git stash push -- admin/ && git checkout -- . && git clean -fdq -e admin/ && git stash pop"' EXIT
 python3 admin/build/publish.py --from "$WRITER_SITE" --node-modules "$WRITER_NODE"
-for n in publication find front desks sections publishers briefs deps ids hubs agents personas lists passkey_lab wire api_map archive engineering mesa_ranch_vault northstar_twin thistlewood_twin pellbridge_agents no_server_studio research_vault sgit_ruflo_video video_catalogue drafts page_fixes reviews series summaries gen_sitemap search_index chrome gen_sitemap gen_llms_full; do
+for n in publication find front article_archive desks sections publishers briefs deps ids hubs agents personas lists passkey_lab wire api_map archive engineering mesa_ranch_vault northstar_twin thistlewood_twin pellbridge_agents no_server_studio research_vault sgit_ruflo_video video_catalogue drafts page_fixes reviews series article_nav summaries gen_sitemap search_index chrome gen_sitemap gen_llms_full; do
   if [ -f admin/build/$n.py ]; then python3 admin/build/$n.py; else python3 admin/build/build_$n.py; fi
 done
 node admin/build/validate.js

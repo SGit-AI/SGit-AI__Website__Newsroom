@@ -75,6 +75,18 @@ What changes on the way in, and nothing else:
      into LinkedIn works now, so the cover is the only file to upload. The paragraph and the box must each be
      on an issue page exactly once, or the import stops. When the generator moves here, this goes into
      issue_body() and linkedin_kit() and the rule is retired.
+  20. The old front page at articles/index.html, the page that listed every article until the archive by month
+     (admin/build/article_archive.py, 13 December 2026), is titled for what it is now: "Every article: the front
+     page as it stood on <its edition date>". archive.py puts a dated note on it.
+  21. An article's page has no "Posting this article on LinkedIn?" box: it is the author's tool, and it sat on
+     every public page. Its markdown twin keeps it, so the author still has the cover and the title. Issues of
+     the newsletter keep theirs (item 15).
+  22. The meter page (meter/index.html and its twin) says what this site counts: the sentence "Nothing listens to these
+     on this site: there is no analytics" became untrue when page counting (assets/obs/sg-obs.js, chrome.py) went on,
+     so it names what listens, and the section "What this site counts" (Site__Template__Observability's
+     text/disclosure.md, with the Pause switch) goes before "What is stored".
+  Items 20 to 22 are also applied to the pages on disk by `--reapply`, which records their new hashes, so a rule
+  of this kind ships without a fresh import. A rule that `--reapply` runs must be idempotent on its own output.
 
 Scripts, styles, components and /.well-known/sgit-subscribe.json are copied byte for byte.
 The brief requires it twice: a published component path never changes, and the subscribe
@@ -315,6 +327,11 @@ NORMALISE = [
     (re.compile(r'<nav class="aseries"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by series.py
     (re.compile(r'<section class="aseries-all"[^>]*>[\s\S]*?</section>\n'), ''),  # stamped by series.py
     (re.compile(r'<nav class="trail-end"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by trail_end.py
+    (re.compile(r'\n<!--archived-->[\s\S]*?<!--/archived-->'), ''),  # stamped by archive.py
+    (re.compile(r'<nav class="asec"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by article_nav.py
+    (re.compile(r'<nav class="asec-more"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by article_nav.py
+    (re.compile(r'<a class="crumb-sec" href="[^"]*">[^<]*</a>'), '<a href="index.html">Articles</a>'),  # article_nav.py
+    (re.compile(r'<a href="archive/index.html" class="to-archive">'), '<a href="index.html">', 0),  # article_nav.py
 ]
 
 
@@ -624,6 +641,121 @@ def issue_foot(text, dest_file, kind):
     return ISSUE_KIT[kind].sub(kit, text, count=1)
 
 
+# Items 20 and 21: rules that --reapply can run again over the pages on disk (see the docstring).
+OLD_FRONT = "articles/index.html"
+OLD_FRONT_TITLE = "Every article: the front page as it stood on {}, SGit Newsroom"
+ARTICLE_KIT = re.compile(r'<aside class="lkit" aria-label="For LinkedIn">.*?</aside>\n?', re.S)
+
+
+def old_front_title(text):
+    m = re.search(r"Edition of (\d{4}-\d\d-\d\d)", text)
+    if not m:
+        return text
+    y, mo, d = (int(x) for x in m.group(1).split("-"))
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December"]
+    title = OLD_FRONT_TITLE.format(f"{d} {months[mo - 1]} {y}")
+    text = re.sub(r"(<title>).*?(</title>)", lambda m: m.group(1) + title + m.group(2), text, count=1, flags=re.S)
+    return re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*(")',
+                  lambda m: m.group(1) + html_lib.escape(title) + m.group(2), text)
+
+
+# Item 22: what this site counts, on the meter page.
+METER_PAGE = {"html": "meter/index.html", "md": "meter/index.md"}
+NO_ANALYTICS = ("Nothing listens to these on this site: there is no analytics. They are there so a site that wants to count, "
+                "for example, how many readers decline and why, can do it in its own code and say so.")
+COUNTS_SENTENCE = {
+    "html": 'On this site, the page counting described in <a href="#what-this-site-counts">What this site counts</a> listens '
+            'to <code>sg:meter.rated</code> and <code>sg:meter.declined</code> only.',
+    "md": "On this site, the page counting described in [What this site counts](#what-this-site-counts) listens to "
+          "`sg:meter.rated` and `sg:meter.declined` only.",
+}
+COUNTS_P = [
+    "This site counts how its pages are read, without cookies and without knowing who you are. When you open a page, your "
+    "browser sends one note; when you leave it, one more. The notes say which page, which site you came from (the site's "
+    "name only, not the page), whether the screen is a phone, tablet or desktop, how many seconds the page was in front of "
+    "you, how far down you scrolled, and, if you use the reading meter, the share you read, which sections you read, your "
+    "usefulness rating and any reason you gave for not paying. They never include your balance, what you paid, your "
+    "personas or your reading history.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. A random number links the two notes of one page visit; it is never stored and is "
+    "gone when you leave the page, so nothing links one visit to the next. We never see your IP address (the vault host "
+    "does, as any site your browser talks to does), and no other company is involved.",
+]
+COUNTS_WHAT = ("What we do with it: a daily report of page views and reading, as counts, read by Dinis Cruz and the agents "
+               "he names. The daily report is a private vault; Dinis Cruz and the agents he names hold its key.")
+# The template's public repository (confirmed public by cl-1.observability, 14 December 2026).
+OBS_TEMPLATE = "https://github.com/SovereignWebsite/Site__Template__Observability"
+# Before that link, item 22 ended its section with the snippet's path alone; a page carrying that wording is brought up to date.
+CODE_OPEN_OLD = {"html": '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>.</p>',
+                 "md": "[assets/obs/sg-obs.js](../assets/obs/sg-obs.js).\n"}
+COUNTS_SECTION = {
+    "html": ('  <h2 id="what-this-site-counts">What this site counts</h2>\n'
+             + "".join(f"  <p>{html_lib.escape(x, quote=False)}</p>\n" for x in COUNTS_P)
+             + "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on "
+               "this device: <span data-sg-obs-switch></span></p>\n"
+             + f"  <p>{COUNTS_WHAT} The code is open, on this site: "
+               '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is '
+               f'<a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>\n\n'),
+    "md": ("## What this site counts\n\n" + "".join(f"{x}\n\n" for x in COUNTS_P)
+           + "If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this "
+             "device, with the switch in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n"
+           + f"{COUNTS_WHAT} The code is open, on this site: [assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is "
+             f"[the template it comes from]({OBS_TEMPLATE}).\n\n"),
+}
+STORED_HEAD = {"html": '  <h2 id="storage">What is stored</h2>', "md": "## What is stored"}
+
+
+def what_this_site_counts(text, kind):
+    if "What this site counts" in text and NO_ANALYTICS not in text:
+        if OBS_TEMPLATE not in text and text.count(CODE_OPEN_OLD[kind]) == 1:      # applied before the template link existed
+            new = {"html": f'<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is <a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>',
+                   "md": f"[assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is [the template it comes from]({OBS_TEMPLATE}).\n"}[kind]
+            text = text.replace(CODE_OPEN_OLD[kind], new, 1)
+        return text                                       # already applied
+    for what, n in (("the no-analytics sentence", text.count(NO_ANALYTICS)), ('"What is stored"', text.count(STORED_HEAD[kind]))):
+        if n != 1:
+            sys.exit(f"sync: {METER_PAGE[kind]}: {what} is in the page {n} times, not once; sgit.ai changed the meter page, "
+                     f"so item 22 is stale")
+    text = text.replace(NO_ANALYTICS, COUNTS_SENTENCE[kind], 1)
+    return text.replace(STORED_HEAD[kind], COUNTS_SECTION[kind] + STORED_HEAD[kind], 1)
+
+
+def local_rules(text, dest_file, kind):
+    if dest_file == METER_PAGE.get(kind):
+        return what_this_site_counts(text, kind)                                         # item 22
+    if kind != "html":
+        return text
+    if dest_file == OLD_FRONT:
+        return old_front_title(text)                                                     # item 20
+    if re.fullmatch(r"articles/[^/]+\.html", dest_file) and dest_file != "articles/graphs.html":
+        return ARTICLE_KIT.sub("", text)                                                 # item 21
+    return text
+
+
+def reapply():
+    """Run local_rules over the imported pages on disk and record their new hashes; touches nothing else."""
+    record = json.loads(RECORD.read_text())
+    n = 0
+    for d, f in record["files"].items():
+        kind = d.rsplit(".", 1)[-1]
+        if kind not in ("html", "md"):
+            continue
+        p = ROOT / d
+        if not p.exists():
+            continue
+        before = p.read_text(encoding="utf-8")
+        if content_sha(before.encode("utf-8"), d) != f["sha256"]:
+            sys.exit(f"sync --reapply: {d} differs from what the last import wrote; run validate.js and fix that first")
+        after = local_rules(before, d, kind)
+        if after != before:
+            p.write_text(after, encoding="utf-8")
+            f["sha256"] = content_sha(after.encode("utf-8"), d)
+            n += 1
+    RECORD.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
+    print(f"sync --reapply: {n} imported page(s) rewritten by items 20 to 22, and their hashes recorded")
+
+
 def transform(text, src_file, dest_file, kind):
     text = unmoved(text, dest_file, kind)
     text = ABS_SRC.sub(rewrite_abs, text)
@@ -689,6 +821,7 @@ def transform(text, src_file, dest_file, kind):
         text = issue_foot(text, dest_file, "html")
         text = show_cover(text)                                  # item 17
         text = kit_title(text, dest_file, "html")                # item 19
+        text = local_rules(text, dest_file, "html")              # items 20 to 22
         if dest_file.startswith("articles/"):
             text = vault_video.html_text(text, dest_file)        # item 14
             text = youtube_embed.html_text(text, dest_file)      # item 15
@@ -710,6 +843,7 @@ def transform(text, src_file, dest_file, kind):
         text = apply_text_overrides(text, dest_file, "md")
         text = issue_foot(text, dest_file, "md")
         text = kit_title(text, dest_file, "md")                  # item 19
+        text = local_rules(text, dest_file, "md")                # item 22
         if dest_file.startswith("articles/"):
             text = vault_video.md_text(text)                       # item 14
             text = youtube_embed.md_text(text)                     # item 15
@@ -747,11 +881,16 @@ def plan(src):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--from", dest="src", required=True, help="a checkout of SGit-AI/SGit-AI__Website")
+    ap.add_argument("--from", dest="src", help="a checkout of SGit-AI/SGit-AI__Website")
+    ap.add_argument("--reapply", action="store_true", help="re-run items 20 to 22 over the pages on disk; no import")
     ap.add_argument("--check", action="store_true", help="report what would change, write nothing")
     ap.add_argument("--authored", default="", help="comma-separated slugs of articles written here (publish.py)")
     ap.add_argument("--source-meta", help="a JSON file that replaces the record's source (publish.py)")
     args = ap.parse_args()
+    if args.reapply:
+        return reapply()
+    if not args.src:
+        ap.error("--from is required")
     AUTHORED.update(x for x in args.authored.split(",") if x)
     src = Path(args.src).resolve()
     if not (src / "articles/index.html").exists() or not (src / "admin/build/build_pages.py").exists():

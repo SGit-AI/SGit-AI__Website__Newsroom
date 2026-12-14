@@ -416,6 +416,11 @@ try {
       [/<nav class="aseries"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by series.py
       [/<section class="aseries-all"[^>]*>[\s\S]*?<\/section>\n/, ''],  // stamped by series.py
       [/<nav class="trail-end"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by trail_end.py
+      [/\n<!--archived-->[\s\S]*?<!--\/archived-->/, ''],  // stamped by archive.py
+      [/<nav class="asec"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by article_nav.py
+      [/<nav class="asec-more"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by article_nav.py
+      [/<a class="crumb-sec" href="[^"]*">[^<]*<\/a>/, '<a href="index.html">Articles</a>'],  // article_nav.py
+      [/<a href="archive\/index.html" class="to-archive">/g, '<a href="index.html">'],  // article_nav.py
     ];
     let edited = 0;
     for (const [rel, entry] of Object.entries(record.files)) {
@@ -479,6 +484,30 @@ try {
         }
         if (doc.next < (base.next || 0)) errors.push(`articles/ids.json: "next" went down from ${base.next} to ${doc.next}`);
       }
+    }
+  }
+}
+
+// --- 13b. page counting is the pinned sg-obs, and only on this host ----------------
+// assets/obs/sg-obs.js is client/sg-obs.js of Site__Template__Observability (cl-1.observability, maestro repo dev,
+// commit 5a6a2f6), byte for byte: a changed snippet is a new version, reviewed there first. Its config may only send
+// from newsroom.sgit.ai, to the vault host, and must be on, because the meter page says the site counts.
+{
+  const nodeCrypto = require('crypto');
+  const OBS_SHA = 'f5d7f860d28592937d98ee8a703ea60317c94b26fc731a51c6a81bda93a69400';
+  const snippet = path.join(ROOT, 'assets/obs/sg-obs.js'), cfgFile = path.join(ROOT, 'assets/obs/config.js');
+  if (!fs.existsSync(snippet)) errors.push('assets/obs/sg-obs.js is missing');
+  else if (nodeCrypto.createHash('sha256').update(fs.readFileSync(snippet)).digest('hex') !== OBS_SHA)
+    errors.push('assets/obs/sg-obs.js differs from sg-obs v1.0.0 (template 5a6a2f6); change it upstream, then the pin');
+  if (!fs.existsSync(cfgFile)) errors.push('assets/obs/config.js is missing');
+  else {
+    let cfg = null;
+    try { const sandbox = { window: {} }; require('vm').runInNewContext(fs.readFileSync(cfgFile, 'utf8'), sandbox); cfg = sandbox.window.SG_OBS_CONFIG; } catch (e) { /* reported below */ }
+    if (!cfg) errors.push('assets/obs/config.js does not set window.SG_OBS_CONFIG');
+    else {
+      if (cfg.enabled !== true) errors.push('assets/obs/config.js: enabled is not true, but the meter page says this site counts');
+      if (JSON.stringify(cfg.hosts) !== JSON.stringify(['newsroom.sgit.ai'])) errors.push('assets/obs/config.js: hosts must be exactly ["newsroom.sgit.ai"]');
+      if (cfg.endpoint !== 'https://dev.send.sgraph.ai') errors.push('assets/obs/config.js: endpoint must be https://dev.send.sgraph.ai');
     }
   }
 }

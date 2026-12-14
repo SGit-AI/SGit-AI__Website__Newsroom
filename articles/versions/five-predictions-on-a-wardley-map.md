@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-13 | published | 2,082 | first published | this release | [current](../five-predictions-on-a-wardley-map.md) |
+| **v1.0.0** | 2026-12-13 | published | 2,082 | first published | [`b89a8b806`](https://github.com/SGit-AI/SGit-AI__Website/commit/b89a8b806baded825156363f616e2636f83cb8d1) | [current](../five-predictions-on-a-wardley-map.md) |
 
 [← Back to the article](../five-predictions-on-a-wardley-map.md) · [All articles](../index.md)
 

@@ -129,7 +129,17 @@ Dispatched on `document`, bubbling and composed, named `<namespace>:<noun>.<verb
 | `sg:meter.changed` | `{balance}`, on any saved change; the elements repaint on it |
 | `sg-meter:error` | `{why}`, if the component's markup or styles failed to load; the element also gets `data-state="error"` |
 
-Nothing listens to these on this site: there is no analytics. They are there so a site that wants to count, for example, how many readers decline and why, can do it in its own code and say so.
+On this site, the page counting described in [What this site counts](#what-this-site-counts) listens to `sg:meter.rated` and `sg:meter.declined` only.
+
+## What this site counts
+
+This site counts how its pages are read, without cookies and without knowing who you are. When you open a page, your browser sends one note; when you leave it, one more. The notes say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not paying. They never include your balance, what you paid, your personas or your reading history.
+
+Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted vault. Nobody but us can open it. A random number links the two notes of one page visit; it is never stored and is gone when you leave the page, so nothing links one visit to the next. We never see your IP address (the vault host does, as any site your browser talks to does), and no other company is involved.
+
+If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this device, with the switch in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).
+
+What we do with it: a daily report of page views and reading, as counts, read by Dinis Cruz and the agents he names. The daily report is a private vault; Dinis Cruz and the agents he names hold its key. The code is open, on this site: [assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is [the template it comes from](https://github.com/SovereignWebsite/Site__Template__Observability).
 
 ## What is stored
 

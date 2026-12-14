@@ -60,7 +60,10 @@
   var active = false, maxY = 0, opened = {}, summaries = null, applied = {}, want = null
 
   /* ---- the summaries ---- */
-  var slug = (location.pathname.match(/\/articles\/([^/]+)\.html$/) || [])[1]
+  // Only an article has summaries: articles/index.html and articles/graphs.html are pages under articles/ too,
+  // and asking for summaries/index.json was a 404 on every visit to the old front page (13 December 2026).
+  var slug = document.querySelector('sg-meter[view="page"][kind="article"]') &&
+    (location.pathname.match(/\/articles\/([^/]+)\.html$/) || [])[1]
   if (slug) fetch('summaries/' + slug + '.json').then(function (r) { return r.ok ? r.json() : null }).then(function (d) {
     if (!d) return
     summaries = {}; d.sections.forEach(function (s) { summaries[s.id] = s })

@@ -142,12 +142,21 @@ GROUPS = [
          "written": "23 August 2026 (the articles: February to October 2025)",
          "what": "Ten articles, 68,846 words, published at docs.diniscruz.ai in 2025.",
          "why": "Where the ideas started. The live argument is now the newsroom's articles.",
-         "now": [("Every article", "articles/index.html")]},
+         "now": [("Every article", "articles/archive/index.html")]},
         {"path": "economics/micro-and-nano-payments.html", "title": "Micro and nano payments (2025)",
          "written": "23 August 2026 (the article: 2 April 2025)",
          "what": "The longest treatment of paying for news in pence, written fifteen months before any payment rail for it existed.",
          "why": "Prior art. The newsroom's reading meter is what that argument became.",
          "now": [("A meter in the browser", "articles/a-meter-in-the-browser.html")]},
+    ]),
+    # An imported page can be archived too: its note sits between the nav and the page, and sync_newsroom.py and
+    # validate.js leave it out of the import's hash, like the other stamps this site adds after the import.
+    ("Pages the newsroom has replaced", [
+        {"path": "articles/index.html", "title": "Every article, on the front page of 8 October 2026",
+         "written": "8 October 2026", "archived": "13 December 2026",
+         "what": "The front page imported from sgit.ai, with every article under it in one list: 1.4 MB and over 8,000 links on one page.",
+         "why": "Its edition line stopped on 8 October, when the newsroom moved here; the list under it kept growing. Every article is now listed by month, one page per month.",
+         "now": [("Every article, by month", "articles/archive/index.html"), ("The front page", "index.html")]},
     ]),
 ]
 
@@ -173,7 +182,7 @@ def note(e, rel):
     return (f'{START}<div class="archived-note" role="note" style="max-width:1100px;margin:1rem auto 0;'
             f'padding:.75rem 1rem;border:1px solid #d6c79c;border-left:4px solid #b08d2c;background:#fbf7ea;'
             f'border-radius:6px;font-size:.9rem;line-height:1.55;color:#33301f">'
-            f'<b>In the archive since {ARCHIVED_ON}.</b> Written {e["written"]}. {e["why"]} '
+            f'<b>In the archive since {e.get("archived", ARCHIVED_ON)}.</b> Written {e["written"]}. {e["why"]} '
             f'The page is kept at the address it was published at, unchanged below this note. '
             f'<b>Now:</b> {now} &middot; <a href="{up}archive/index.html">the archive</a></div>{END}')
 

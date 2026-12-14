@@ -189,6 +189,35 @@ def build(sec, find, ids, feats, today):
     return page, data, placed, near
 
 
+SXI_STYLE = """<style>
+.sxi{list-style:none;padding:0;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:1.2rem 0 2rem}
+.sxi li{border:1px solid var(--line);border-left:4px solid var(--sc);border-radius:8px;padding:.75rem 1rem;background:var(--panel);min-width:0}
+main.doc ul.sxi{padding-left:0}
+main.doc .sxi li{margin:0}
+main.doc .sxi h2{font-size:1.08rem;margin:0 0 .3rem}
+.sxi h2 a{text-decoration:none}
+.sxi p{margin:.3rem 0;font-size:.92rem}
+.sxi .sxi-new{font-size:.88rem}
+</style>"""
+
+
+def topic_sections():
+    """The eight topic sections of the front page (admin/build/front.py), each with its count and its newest headline."""
+    from front import Front, day_short  # noqa: E402  front.py writes these pages; this is their index
+    f = Front()
+    out = []
+    for x in f.sections:
+        arts = f.in_section(x["id"])
+        if not arts:
+            continue
+        a = arts[0]
+        out.append(f'<li style="--sc:{esc(x["colour"])}"><h2 id="{esc(x["id"])}"><a href="{esc(x["id"])}/index.html">{esc(x["label"])}</a> '
+                   f'<span class="dim">{len(arts)}</span></h2><p>{esc(x["scope"])}</p>'
+                   f'<p class="sxi-new"><span class="dim">Newest, {day_short(a["date"])}:</span> '
+                   f'<a href="../articles/{esc(a["slug"])}.html">{esc(a["head"])}</a></p></li>')
+    return out
+
+
 def main():
     check = "--check" in sys.argv
     find, ids, feats = load("articles/find.json"), load("articles/ids.json"), load("admin/content/features.json")
@@ -210,14 +239,25 @@ def main():
     if check:
         return
     (ROOT / "sections" / "features.json").write_text(json.dumps(feats, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    body = (f'<p class="lead">A section is the newsroom as one audience reads it: what to start with, what is new, the features they can use, '
-            f'and every article placed for them by rule, so the section keeps itself current as the site changes.</p><ul>{"".join(cards)}</ul>'
-            f'<p class="dim">The sections are defined in <code>admin/content/sections/</code> and built by <code>admin/build/sections.py</code> '
+    topics = topic_sections()
+    body = (f'<p class="lead">Every article on this site is in exactly one of eight topic sections, chosen by the editor. Each section '
+            f'page lists all of its articles by month, newest first.</p>'
+            f'<ul class="sxi">{"".join(topics)}</ul>'
+            f'<h2 id="audiences">For an audience</h2>'
+            f'<p>An audience page is the newsroom as one kind of reader reads it: what to start with, what is new, the features they '
+            f'can use, and every article placed for them by rule, so the page keeps itself current as the site changes.</p><ul>{"".join(cards)}</ul>'
+            f'<p class="dim">The topic sections are set in <code>admin/content/front/sections.json</code> and built by <code>admin/build/front.py</code>. '
+            f'The audience pages are defined in <code>admin/content/sections/</code> and built by <code>admin/build/sections.py</code> '
             f'from <a href="../articles/find.json">articles/find.json</a> and the <a href="features.json">features register</a>. '
-            f'The five <a href="../desks/index.html">desks</a> place every article; a section draws on them for one audience.</p>')
-    if write("sections/index.html", newsroom_page("sections/index.html", "Sections", "The newsroom as one audience reads it.", body,
-                                                  eyebrow="The newsroom", agent=f"Sections of newsroom.sgit.ai: {', '.join(s['title'] for s in secs)}. "
-                                                  f"Each has a machine-readable twin at https://{HOST}/sections/<id>.json.")):
+            f'The five <a href="../desks/index.html">desks</a> place every article; an audience page draws on them for one reader. '
+            f'Every article by month: <a href="../articles/archive/index.html">the archive</a>.</p>'
+            + SXI_STYLE)
+    if write("sections/index.html", newsroom_page("sections/index.html", "Sections",
+                                                  "The newsroom in eight topic sections, and the pages for one audience.", body,
+                                                  eyebrow="The newsroom", wide=True,
+                                                  agent=f"The eight topic sections of newsroom.sgit.ai, each at https://{HOST}/sections/<id>/index.html "
+                                                  f"with a markdown twin at index.md; every article is in exactly one. The audience pages: "
+                                                  f"{', '.join(s['title'] for s in secs)}, each with a machine-readable twin at https://{HOST}/sections/<id>.json.")):
         changed.append("index")
     print(f"sections: {len(secs)} section(s); {len(changed)} page(s) written {changed}")
 

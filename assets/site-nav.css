@@ -10,7 +10,7 @@
 
    The shape now: the brand and the version on the left; the groups; then one cluster of
    tools on the right (Search, the balance, Vault, the theme, GitHub), which is one flex
-   item, so it moves as one thing and never splits across lines. Eight groups, not nine:
+   item, so it moves as one thing and never splits across lines. Eight groups, not nine (six since 13 December 2026):
    World News Day moved under Archive, where its pages already were in the footer, and the
    "part of sgit.ai" pill went, because the footer's network line says it on every page.
 
@@ -93,3 +93,22 @@ figure .anim-wrap{position:relative}
 figure .anim-frame{position:absolute;inset:0;width:100%;height:100%;border:1px solid var(--line);border-radius:10px;background:var(--term-bg)}
 figure .anim-btn{position:absolute;top:.6rem;right:.6rem;z-index:2;font:600 .75rem/1 var(--mono,monospace);padding:.45rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--accent);color:var(--on-accent);cursor:pointer}
 figure .anim-btn:hover,figure .anim-btn:focus-visible{background:var(--accent-dk);outline:2px solid var(--accent);outline-offset:1px}
+
+/* The way on from an article (admin/build/article_nav.py): its section under the byline, and at the foot the
+   five newest others in that section, then the older and the newer one. --sc is the section's colour. */
+.asec{font-family:var(--sans);font-size:.8rem;margin:.35rem 0 .9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .6rem}
+.asec-chip{display:inline-block;padding:.14rem .65rem;border-radius:999px;font-weight:600;text-decoration:none;
+  border:1px solid color-mix(in srgb,var(--sc) 55%,transparent);background:color-mix(in srgb,var(--sc) 10%,transparent);
+  color:color-mix(in srgb,var(--sc) 75%,var(--fg))}
+.asec-chip:hover{text-decoration:underline}
+.asec-more{display:block;border:1px solid var(--line);border-top:4px solid var(--sc);border-radius:10px;background:var(--panel);
+  padding:.9rem 1.1rem 1rem;margin:2rem 0 1.4rem}
+.asec-more .asec-h{font-size:1.05rem;margin:0 0 .5rem}
+.asec-more ol{margin:0 0 .8rem;padding-left:1.3rem}
+.asec-more li{margin:.35rem 0}
+.asec-pn{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.6rem 0}
+.asec-pn a{display:block;border:1px solid var(--line);border-radius:8px;padding:.5rem .7rem;text-decoration:none;font-weight:600;min-width:0}
+.asec-pn a:hover{border-color:var(--accent)}
+.asec-pn .dim{display:block;font-weight:400;font-size:.8rem;margin-bottom:.15rem}
+.asec-pn .asec-newer{text-align:right}
+@media (max-width:520px){.asec-pn{grid-template-columns:1fr}.asec-pn .asec-newer{text-align:left}}

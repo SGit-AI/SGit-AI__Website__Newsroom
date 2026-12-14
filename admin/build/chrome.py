@@ -13,6 +13,8 @@ Adding a page: add it to NAV or FOOTER if it belongs there, write the file with 
 nav/footer block at all, then run this. The block contents are replaced; the `here`
 state is set from the page's own path.
 """
+import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -29,7 +31,8 @@ PARENT_TITLE = ("sgit.ai — the parent project: the vault layer and the shipped
 #
 #   · A group label is always a link to a real page, never a menu-only stub.
 #   · `prefixes` decides the "here" state, so a page not itself in the nav still
-#     lights up the group it belongs to.
+#     lights up the group it belongs to. One group lights up: the one whose own page this is,
+#     else the one with the longest prefix that matches (articles/archive/ is Archive, not Newsroom).
 #
 # Since v0.6.0 the order is the reader's, not the argument's: the newsroom first, then the
 # reader's own account (what they read, what it costs, the newsroom it builds for them), then
@@ -38,24 +41,48 @@ PARENT_TITLE = ("sgit.ai — the parent project: the vault layer and the shipped
 # the people its outreach writes to land on it. Everything this site published before the
 # newsroom ran is in the archive, which is dated and kept at its original addresses
 # (admin/build/archive.py).
+def _topic_sections():
+    """The eight topic sections of the front page (admin/content/front/sections.json), for the Sections group."""
+    p = ROOT / "admin/content/front/sections.json"
+    if not p.exists():
+        return []
+    return [(html.escape(x["label"], quote=False), f"sections/{x['id']}/index.html")
+            for x in json.loads(p.read_text(encoding="utf-8"))["sections"]]
+
+
+def _months(n=3):
+    """The newest months of every article by month (admin/build/article_archive.py), for the Archive group."""
+    names = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+             "November", "December"]
+    pages = sorted((ROOT / "articles/archive").glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].html"), reverse=True)[:n]
+    return [(f"{names[int(q.stem[5:]) - 1]} {q.stem[:4]}", f"articles/archive/{q.name}") for q in pages]
+
+
+# Since 13 December 2026 the bar has six groups, in a reader's order: the newsroom, its eight topic sections, every
+# article by month, the wire, the reader's own account, and one group for everything about how the newsroom is run,
+# designed and replicated, and what it did before. Those were five groups (How it runs, Design, Replicate, Archive,
+# About), 42 links, which made the phone menu 80 links long. Every page that left the bar is on its hub page (How the
+# newsroom runs, The design, Replicate this newsroom, Earlier work, How this site is built) or in the footer, which
+# is on every page; nothing was removed from the site.
 NAV = [
     ("Newsroom", "index.html", [
         ("Front page", "index.html"),
-        ("Investigation: the PHP flaws", "php-flaws/index.html"),
-        ("For publishers: start here", "sections/publishers/index.html"),
-        ("Why this exists", "about/index.html"),
-        ("The five desks", "desks/index.html"),
-        ("Written by the agents", "agents/index.html"),
         ("Newsletter", "articles/newsletter/index.html"),
-        ("Every article", "articles/index.html#all"),
         ("Collections", "articles/collections/index.html"),
         ("From the desk", "articles/desk/index.html"),
+        ("Investigation: the PHP flaws", "php-flaws/index.html"),
         ("As graphs", "articles/graphs.html"),
         ("Our videos", "videos/index.html"),
-        ("Read as a persona", "persona/index.html"),
-        ("Make a reading list", "for/make.html"),
+        ("Written by the agents", "agents/index.html"),
         ("Subscribe", "subscribe/index.html"),
-    ], ("articles/", "subscribe/", "persona/", "for/", "sections/", "php-flaws/", "videos/")),
+    ], ("articles/", "subscribe/", "php-flaws/", "videos/", "agents/")),
+    ("Sections", "sections/index.html", _topic_sections() + [
+        ("For publishers: start here", "sections/publishers/index.html"),
+        ("The five desks", "desks/index.html"),
+    ], ("sections/", "desks/")),
+    ("Archive", "articles/archive/index.html", [
+        ("Every article, by month", "articles/archive/index.html"),
+    ] + _months(), ("articles/archive/",)),
     ("Industry Wire", "wire/index.html", [
         ("Today's edition", "wire/index.html"),
         ("The sources", "wire/sources.html"),
@@ -72,67 +99,30 @@ NAV = [
         ("Your newsroom", "account/newsroom.html"),
         ("A newsroom designed for you", "account/share.html"),
         ("Your personas", "account/personas.html"),
+        ("Read as a persona", "persona/index.html"),
+        ("Make a reading list", "for/make.html"),
         ("Top up", "account/top-up.html"),
         ("Your vault, between devices", "vault/index.html"),
-    ], ("account/", "vault/")),
-    ("How it runs", "newsroom/index.html", [
+    ], ("account/", "vault/", "persona/", "for/")),
+    ("About the newsroom", "about/index.html", [
+        ("Why this exists", "about/index.html"),
         ("How the newsroom runs", "newsroom/index.html"),
-        ("The roles", "newsroom/index.html#roles"),
-        ("Behaviour policies", "newsroom/policies.html"),
-        ("How to publish", "newsroom/publish.html"),
-        ("The board", "newsroom/board.html"),
-        ("The run log", "newsroom/log.html"),
-        ("The briefs: what is left to build", "briefs/index.html"),
         ("The team: who does what", "team/index.html"),
-        ("Independent review: ChatGPT, Perplexity and the gate", "reviews/index.html"),
-    ], ("newsroom/", "briefs/", "reviews/", "team/")),
-    ("Design", "design/index.html", [
+        ("Independent review", "reviews/index.html"),
+        ("The briefs: what is left to build", "briefs/index.html"),
         ("The design, and what runs", "design/index.html"),
-        ("The thesis: sell the graph", "thesis/index.html"),
-        ("Corrections must propagate", "corrections/index.html"),
-        ("Provenance is the product", "provenance/index.html"),
-        ("Paying the fact creator", "economics/index.html"),
-        ("Content rights: CC-Signed", "rights/index.html"),
-        ("Databases with no server", "databases/index.html"),
-        ("What runs, what is designed", "shipped/index.html"),
-    ], ("design/", "thesis/", "corrections/", "provenance/", "economics/", "rights/",
-        "databases/", "shipped/")),
-    ("Replicate", "replicate/index.html", [
         ("Replicate this newsroom", "replicate/index.html"),
         ("For publishers: what is live, how to try it", "publishers/index.html"),
-        ("SG Meter: the reading meter", "meter/index.html"),
-        ("The meter's security model", "meter/security.html"),
-        ("How to run synthetic users", "articles/how-to-run-synthetic-users.html"),
-        ("The study: five readers tested this site", "demos/vaults/newsroom-synthetic-users/index.html"),
-        ("Seed companies", "mvps/seed-companies.html"),
-        ("The reader API: a map, and a review", "newsroom-api/index.html"),
-        ("The passkey lab", "passkey/index.html"),
-        ("How this site is built", "admin/index.html"),
-    ], ("replicate/", "meter/", "mvps/seed-companies.html", "demos/vaults/newsroom-synthetic-users/", "publishers/", "newsroom-api/", "passkey/")),
-    # World News Day was its own group until v0.12.12 (card 037). It is a running instance,
-    # and the people its outreach writes to still land on it, by the links in that outreach,
-    # which a top-level group never carried. Its hub page is the door to its twelve pages;
-    # the group it sat in made the bar nine groups wide and broke the row.
-    ("Archive", "archive/index.html", [
-        ("The archive", "archive/index.html"),
+        ("Earlier work: the archive", "archive/index.html"),
         ("World News Day 2026: the corpus", "world-news-day/index.html"),
-        ("World News Day: free to republish is not a licence", "world-news-day/stories/free-to-republish-is-not-a-licence.html"),
-        ("World News Day: the method", "world-news-day/method.html"),
-        ("The first home page (Aug 2026)", "archive/2026-08-22-home.html"),
-        ("The Governance Wire (Aug 2026)", "governance/index.html"),
-        ("Portugal Startups (Sep 2026)", "portugal/index.html"),
-        ("The brief pack (Aug 2026)", "documents/index.html"),
-        ("The library: prior art (2025)", "library/index.html"),
-    ], ("archive/", "world-news-day/", "governance/", "portugal/", "pt-newsroom/", "documents/", "library/",
-        "mvps/index.html", "mvps/portugal.html")),
-    ("About", "about/participant.html", [
         ("Where we lose: the disclosure", "about/participant.html"),
-        ("The network", "network/index.html"),
         ("Release history", "admin/versions.html"),
-        ("Admin &amp; engineering", "admin/index.html"),
-        ("Engineering: issues &amp; releases", "engineering/index.html"),
-        ("Comms: tasks &amp; requests", "admin/comms.html"),
-    ], ("about/", "network/", "admin/", "engineering/")),
+        ("How this site is built", "admin/index.html"),
+    ], ("about/", "newsroom/", "briefs/", "reviews/", "team/",
+        "design/", "thesis/", "corrections/", "provenance/", "economics/", "rights/", "databases/", "shipped/",
+        "replicate/", "meter/", "mvps/", "demos/vaults/newsroom-synthetic-users/", "publishers/", "newsroom-api/", "passkey/",
+        "archive/", "world-news-day/", "governance/", "portugal/", "pt-newsroom/", "documents/", "library/",
+        "network/", "admin/", "engineering/")),
 ]
 
 FOOTER = [
@@ -145,7 +135,7 @@ FOOTER = [
         ("The OWASP Wire", "wire/owasp/index.html"),
         ("The AWS Wire", "wire/aws/index.html"),
         ("The Portugal Wire", "wire/portugal/index.html"),
-        ("Every article", "articles/index.html#all"),
+        ("Every article", "articles/archive/index.html"),
         ("The newsletter", "articles/newsletter/index.html"),
         ("Collections", "articles/collections/index.html"),
         ("From the desk", "articles/desk/index.html"),
@@ -192,12 +182,15 @@ FOOTER = [
         ("The method: fetch, freeze, hash", "world-news-day/method.html"),
         ("How to run synthetic users", "articles/how-to-run-synthetic-users.html"),
         ("Seed companies", "mvps/seed-companies.html"),
+        ("The reader API", "newsroom-api/index.html"),
+        ("The passkey lab", "passkey/index.html"),
     ]),
     ("Site", [
         ("The archive", "archive/index.html"),
         ("The network", "network/index.html"),
         ("Release history", "admin/versions.html"),
         ("Admin &amp; engineering", "admin/index.html"),
+        ("Engineering: issues &amp; releases", "engineering/index.html"),
         ("Where we lose", "about/participant.html"),
         ("llms.txt", "llms.txt"),
     ]),
@@ -233,8 +226,13 @@ def md_twin_of(text):
 
 def nav_html(rel, up, newsroom=False, meter=False):
     groups = []
-    for label, own, subs, prefixes in NAV:
-        active = rel == own or any(rel.startswith(pre) for pre in prefixes)
+
+    def score(own, prefixes):
+        return 10 ** 6 if rel == own else max((len(pre) for pre in prefixes if rel.startswith(pre)), default=0)
+    best = max(range(len(NAV)), key=lambda i: score(NAV[i][1], NAV[i][3]))
+    here = best if score(NAV[best][1], NAV[best][3]) else None
+    for k, (label, own, subs, prefixes) in enumerate(NAV):
+        active = k == here
         links = "\n".join(
             f'      <a class="sl{" here" if href == rel else ""}" href="{up}{href}">{text}</a>'
             for text, href in subs)
@@ -258,6 +256,12 @@ def nav_html(rel, up, newsroom=False, meter=False):
             f'  <script src="{up}assets/themes/themes.js"></script>\n'
             # the pause button on animated figures (v0.12.151), on every page
             f'  <script src="{up}assets/reader/anim.js" defer></script>\n'
+            # page counting (sg-obs, from Site__Template__Observability), on every page: its public config, then the
+            # snippet, deferred in that order. Anonymous view and read notes, sealed in the browser, sent only from
+            # newsroom.sgit.ai; off with Do Not Track, Global Privacy Control or Pause. What it sends and the Pause switch
+            # are on the meter page, meter/index.html#what-this-site-counts (sync_newsroom.py item 22).
+            f'  <script src="{up}assets/obs/config.js" defer></script>\n'
+            f'  <script src="{up}assets/obs/sg-obs.js" defer></script>\n'
             f'  <a class="brand" href="{up}index.html">newsroom<span>.sgit.ai</span></a>\n'
             f'  <a class="ver" href="{up}admin/versions.html" title="Site release history">{VERSION}</a>\n'
             f'  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>\n'

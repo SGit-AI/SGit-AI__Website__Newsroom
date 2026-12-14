@@ -67,6 +67,18 @@ def day_mid(s):
 
 
 HEAD_MAX = 72
+SECTION_OPEN = 40      # a section page shows its newest month, and the next ones while this many articles are open
+SECTION_STYLE = """<style>
+.secp-jump{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:1rem 0 1.2rem;font-size:.9rem}
+.secp-jump a{display:inline-block;padding:.2rem .6rem;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+.secp-m{border-top:1px solid var(--line);margin:.4rem 0}
+.secp-m > summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:.5rem}
+.secp-m > summary::-webkit-details-marker{display:none}
+.secp-m > summary::before{content:"\\25B8";font-size:.9rem;color:var(--dim)}
+.secp-m[open] > summary::before{content:"\\25BE"}
+.secp-m > summary h2{display:inline;margin:.6rem 0}
+.secp-m ul{scroll-margin-top:5rem}
+</style>"""
 
 
 def split_title(t):
@@ -318,26 +330,39 @@ class Front:
         months = {}
         for a in arts:
             months.setdefault(a["date"][:7], []).append(a)
-        body = [f'<p class="lead">{esc(x["scope"])}</p>', f'<p class="dim">{plural(len(arts), "article")}, newest first. '
-                f'Every article on this site is in exactly one of <a href="../../index.html#sections">eight sections</a>.</p>']
+        body = [f'<p class="lead">{esc(x["scope"])}</p>', f'<p class="dim">{plural(len(arts), "article")}, newest first, by month. '
+                f'Every article on this site is in exactly one of <a href="../index.html">eight sections</a>; '
+                f'every article by month is in <a href="../../articles/archive/index.html">the archive</a>.</p>']
+        # The months as jump links, and the older months folded (13 December 2026): Strategy had 247 articles on one
+        # page, 60 phone screens. The newest month is open, and the next ones while no more than SECTION_OPEN articles
+        # are open; each folded month opens with a tap, and a jump link to it opens it in browsers that open a
+        # <details> for its target. Every article stays on the page, so find-in-page and the markdown twin see all.
+        body.append('<nav class="secp-jump" id="months" aria-label="Months">' + "".join(
+            f'<a href="#m{ym}">{MONTHS[int(ym[5:]) - 1]} {ym[:4]} <span class="dim">{len(items)}</span></a>'
+            for ym, items in months.items()) + '</nav>')
         md = [f"# {x['label']}", "", x["scope"], "", f"{plural(len(arts), 'article')}, newest first.", ""]
-        for ym, items in months.items():
+        shown = 0
+        for k, (ym, items) in enumerate(months.items()):
             y, mth = ym.split("-")
             label = f"{MONTHS[int(mth) - 1]} {y}"
-            body.append(f'<h2 id="m{ym}">{label} <span class="dim">{len(items)}</span></h2><ul class="sec-list">')
+            is_open = k == 0 or shown + len(items) <= SECTION_OPEN
+            shown += len(items) if is_open else 0
+            body.append(f'<details class="secp-m"{" open" if is_open else ""}><summary><h2>{label} <span class="dim">{len(items)}</span></h2></summary>'
+                        f'<ul class="sec-list" id="m{ym}">')
             md += [f"## {label}", ""]
             for a in items:
                 body.append(f'<li><a href="../../{a["url"]}"><b>{esc(a["head"])}</b></a>'
                             f'{(" &middot; " + esc(self.short_dek(a, 200))) if (a["dek"] or a["teaser"]) else ""}'
                             f' <span class="dim">{day_short(a["date"])}{" &middot; " + mins(a["minutes"]) if a["minutes"] else ""}</span></li>')
                 md.append(f"- [{a['title']}](../../articles/{a['slug']}.md), {a['date']}{', ' + mins(a['minutes']) if a['minutes'] else ''}.")
-            body.append("</ul>")
+            body.append("</ul></details>")
             md.append("")
+        body.append(SECTION_STYLE)
         agent = (f"Section '{x['label']}' of newsroom.sgit.ai: {x['scope']} {len(arts)} articles, newest first, grouped by month. "
                  f"Every article is in exactly one of eight sections, set by the editor in admin/content/front/sections.json. "
                  f"The front page: https://{HOST}/index.html#sections.")
         html = newsroom_page(f"sections/{x['id']}/index.html", x["label"], x["scope"], "".join(body),
-                             eyebrow="Section", crumbs=(("Sections", "index.html#sections"),), agent=agent)
+                             eyebrow="Section", crumbs=(("Sections", "sections/index.html"),), agent=agent)
         return html, "\n".join(md) + "\n"
 
     # ---- A · Broadsheet ----
@@ -695,6 +720,10 @@ class Front:
                 parts.append("<ul>" + "".join(f"<li>{esc(p)}</li>" for p in s["points"]) + "</ul>")
             if s.get("disclosure"):
                 parts.append(f'<div class="note"><b>{esc(s["disclosure"])}</b> <a href="participant.html">Where we lose: the full disclosure</a>.</div>')
+            if s.get("link"):
+                parts.append(f'<p>{esc(s["link"]["text"])} <a href="{esc(s["link"]["href"])}">{esc(s["link"]["label"])}</a>.</p>')
+            if s.get("obs_switch"):       # sg-obs (assets/obs/sg-obs.js) fills it with the state and a Pause button
+                parts.append('<p class="small"><span data-sg-obs-switch></span></p>')
             if s.get("actions"):
                 parts.append("<ol>" + "".join(f'<li><b>{esc(a["label"])}.</b> {esc(a["text"])}</li>' for a in s["actions"]) + "</ol>")
         body = (f'<p class="lead">{esc(pu["standfirst"])}</p>' + "".join(parts)
