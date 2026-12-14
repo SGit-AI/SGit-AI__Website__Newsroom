@@ -55,6 +55,284 @@
   ],
   "articles": [
     {
+      "slug": "the-top-up-came-after-the-value",
+      "title": "The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-top-up-came-after-the-value.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-top-up-came-after-the-value.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-top-up-came-after-the-value.webp",
+      "teaser": "I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "reading-meter",
+        "pay-after-you-read",
+        "payments",
+        "psychology",
+        "personalisation",
+        "reading-account",
+        "newsroom",
+        "article"
+      ],
+      "links_out": [
+        "paying-after-the-value",
+        "the-reading-account-as-built",
+        "the-user-keeps-the-meter",
+        "pay-after-you-read",
+        "going-live-with-the-reading-meter",
+        "pay-to-keep-your-persona"
+      ],
+      "links_in": [
+        "how-wikipedia-could-pay-its-way"
+      ],
+      "figures": [
+        {
+          "file": "tu-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-flow.webp",
+          "caption": "Credit first, reading, a balance below zero with nothing blocked, then a top-up when it felt fair.",
+          "kind": "figure"
+        },
+        {
+          "file": "tu-below-zero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-below-zero.webp",
+          "caption": "My balance at minus 27p, after 308 pages and £5.27 of reading, with nothing blocked.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tu-graph.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-graph.webp",
+          "caption": "My reading graph on this phone: 48 articles, six topics, 53 citations between them.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tu-history.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-history.webp",
+          "caption": "My history: the same article at 4p when I read 40% of it, and 1p when I opened it and left.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tu-prices.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-prices.webp",
+          "caption": "What things cost, read to the end: 10p for a new article, 5p for an older one, less for other pages.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "tu-topped-up.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tu-topped-up.webp",
+          "caption": "The page the payment returns to: £5 added, balance £4.73, and a plain note that it cannot verify the payment.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "the-top-up-came-after-the-value",
+        "teaser": "I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A meter that charges by depth, lets the balance go below zero and never blocks puts the ask after the value, with the value in view; the same history makes the reading personal.",
+        "nodes": [
+          {
+            "id": "credit",
+            "label": "Credit first",
+            "kind": "method",
+            "summary": "£5 to start, nothing blocked."
+          },
+          {
+            "id": "meter",
+            "label": "Charge by depth",
+            "kind": "method",
+            "summary": "Price times share read, never less than a tenth."
+          },
+          {
+            "id": "below",
+            "label": "Below zero is a nudge",
+            "kind": "claim",
+            "summary": "A small orange number that grows only with use."
+          },
+          {
+            "id": "topup",
+            "label": "Top-up after the value",
+            "kind": "example",
+            "summary": "£5 after 308 pages; balance £4.73."
+          },
+          {
+            "id": "personal",
+            "label": "Personal from the same history",
+            "kind": "claim",
+            "summary": "Graph and personas from the reader's own history."
+          }
+        ],
+        "edges": [
+          {
+            "from": "credit",
+            "to": "meter",
+            "rel": "produces"
+          },
+          {
+            "from": "meter",
+            "to": "below",
+            "rel": "produces"
+          },
+          {
+            "from": "below",
+            "to": "topup",
+            "rel": "produces"
+          },
+          {
+            "from": "meter",
+            "to": "personal",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "paying-after-the-value",
+            "the-reading-account-as-built",
+            "the-user-keeps-the-meter",
+            "how-wikipedia-could-pay-its-way"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "By then the question was not \"will this be worth it?\" but \"was it?\", and I could answer it by scrolling.",
+            "why": "The argument in one line."
+          },
+          {
+            "text": "It is not debt. No one will ever collect it.",
+            "why": "On the negative balance."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "how-wikipedia-could-pay-its-way",
+      "title": "How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/how-wikipedia-could-pay-its-way.html",
+      "markdown": "https://newsroom.sgit.ai/articles/how-wikipedia-could-pay-its-way.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/how-wikipedia-could-pay-its-way.webp",
+      "teaser": "Wikipedia costs about a tenth of a cent a page view, yet asks once a year. A meter that nudges as you read, and never blocks, could fund much more.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "wikipedia",
+        "wikimedia",
+        "business-models",
+        "reading-meter",
+        "pay-after-you-read",
+        "fundraising",
+        "personalisation",
+        "journalism",
+        "proposal",
+        "article"
+      ],
+      "links_out": [
+        "the-top-up-came-after-the-value",
+        "paying-after-the-value",
+        "learning-from-wikipedia"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wk-meter.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wk-meter.webp",
+          "caption": "Wikipedia today asks once a year; a meter would nudge as you read, and never block.",
+          "kind": "comparison"
+        }
+      ],
+      "graph": {
+        "slug": "how-wikipedia-could-pay-its-way",
+        "teaser": "Wikipedia costs about a tenth of a cent a page view, yet asks once a year. A meter that nudges as you read, and never blocks, could fund much more.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Wikipedia's revenue is about a tenth of a US cent per page view but it asks once a year; a browser meter that nudges with use, never blocks and shows the value could fund journalists, more voices and personal reading.",
+        "nodes": [
+          {
+            "id": "today",
+            "label": "An ask once a year",
+            "kind": "example",
+            "summary": "US$208.6m, 7.7m donors, banners in December."
+          },
+          {
+            "id": "tenth",
+            "label": "A tenth of a cent a page",
+            "kind": "claim",
+            "summary": "Revenue over 2025 page views."
+          },
+          {
+            "id": "meter",
+            "label": "A meter that nudges",
+            "kind": "method",
+            "summary": "By depth, grows with use, never blocks."
+          },
+          {
+            "id": "market",
+            "label": "Not paying stays possible",
+            "kind": "claim",
+            "summary": "Those who clear the browser are not the market."
+          },
+          {
+            "id": "buy",
+            "label": "What steady money buys",
+            "kind": "claim",
+            "summary": "Journalists, more voices, a project that evolves, personal reading."
+          }
+        ],
+        "edges": [
+          {
+            "from": "today",
+            "to": "tenth",
+            "rel": "extends"
+          },
+          {
+            "from": "tenth",
+            "to": "meter",
+            "rel": "produces"
+          },
+          {
+            "from": "meter",
+            "to": "market",
+            "rel": "extends"
+          },
+          {
+            "from": "meter",
+            "to": "buy",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "paying-after-the-value",
+            "the-top-up-came-after-the-value",
+            "learning-from-wikipedia"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "That is the real price of Wikipedia, and it is tiny. But nobody is ever shown it.",
+            "why": "The argument in one line."
+          },
+          {
+            "text": "But those people are not the market.",
+            "why": "On readers who will not pay."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-grant-is-not-an-identity",
       "title": "A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it",
       "date": "2026-12-14",
@@ -22284,7 +22562,9 @@
         "the-first-round-trip",
         "the-showroom"
       ],
-      "links_in": [],
+      "links_in": [
+        "how-wikipedia-could-pay-its-way"
+      ],
       "figures": [
         {
           "file": "learn-plan.webp",
@@ -70611,6 +70891,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
         "paid-by-the-read",
         "sellable-units",
         "agentic-readers",
@@ -74390,6 +74671,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
         "sealed-on-send",
         "our-work-and-ycs-requests",
         "versioned-api-sites",
@@ -97091,6 +97373,8 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
+        "how-wikipedia-could-pay-its-way",
         "sealed-on-send",
         "would-you-pay-to-plug-this-newsroom-in",
         "sellable-units",
@@ -112205,6 +112489,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
         "a-section-for-publishers",
         "three-linkedin-pages",
         "on-the-record",
@@ -112958,6 +113243,7 @@
         "one-article-five-readers"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
         "i-just-want-to-buy-the-article",
         "paying-after-the-value",
         "hooks-are-kernel-code",
@@ -113349,6 +113635,7 @@
         "who-will-game-the-reading-meter"
       ],
       "links_in": [
+        "the-top-up-came-after-the-value",
         "scrolled-is-not-read",
         "paying-after-the-value",
         "no-server-by-design",

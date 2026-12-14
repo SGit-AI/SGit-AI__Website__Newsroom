@@ -1,0 +1,90 @@
+{
+  "slug": "how-wikipedia-could-pay-its-way",
+  "teaser": "Wikipedia costs about a tenth of a cent a page view, yet asks once a year. A meter that nudges as you read, and never blocks, could fund much more.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Wikipedia's revenue is about a tenth of a US cent per page view but it asks once a year; a browser meter that nudges with use, never blocks and shows the value could fund journalists, more voices and personal reading.",
+  "nodes": [
+    {
+      "id": "today",
+      "label": "An ask once a year",
+      "kind": "example",
+      "summary": "US$208.6m, 7.7m donors, banners in December."
+    },
+    {
+      "id": "tenth",
+      "label": "A tenth of a cent a page",
+      "kind": "claim",
+      "summary": "Revenue over 2025 page views."
+    },
+    {
+      "id": "meter",
+      "label": "A meter that nudges",
+      "kind": "method",
+      "summary": "By depth, grows with use, never blocks."
+    },
+    {
+      "id": "market",
+      "label": "Not paying stays possible",
+      "kind": "claim",
+      "summary": "Those who clear the browser are not the market."
+    },
+    {
+      "id": "buy",
+      "label": "What steady money buys",
+      "kind": "claim",
+      "summary": "Journalists, more voices, a project that evolves, personal reading."
+    }
+  ],
+  "edges": [
+    {
+      "from": "today",
+      "to": "tenth",
+      "rel": "extends"
+    },
+    {
+      "from": "tenth",
+      "to": "meter",
+      "rel": "produces"
+    },
+    {
+      "from": "meter",
+      "to": "market",
+      "rel": "extends"
+    },
+    {
+      "from": "meter",
+      "to": "buy",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "paying-after-the-value",
+      "the-top-up-came-after-the-value",
+      "learning-from-wikipedia"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "That is the real price of Wikipedia, and it is tiny. But nobody is ever shown it.",
+      "why": "The argument in one line."
+    },
+    {
+      "text": "But those people are not the market.",
+      "why": "On readers who will not pay."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wk-meter.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wk-meter.webp",
+      "caption": "Wikipedia today asks once a year; a meter would nudge as you read, and never block.",
+      "kind": "comparison"
+    }
+  ]
+}

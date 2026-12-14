@@ -102,6 +102,10 @@ Agents & policy[This article as a graph →](graphs.md#learning-from-wikipedia)
 - [The first round trip: a sovereign website made for Kate Curtis-Evans during our call, five designs from a design agent of its own, then handed over so she edits it herself from her own Claude, the friction that took multiple rounds to get through, what it says about over-privilege, and the next step, a signed and sealed channel from her site straight to the agent](the-first-round-trip.md) The first round trip of Sovereign Website with someone from outside: a site made during a call, handed over, and edited by its owner's own Claude.
 - [The showroom: what the Sovereign Website hub shows after its first days, 33 live sites from one pipeline, people's portfolios with five designs each, independent brochures for our startups, a provider guide, tools that run on the owner's own key, made-up businesses, a family of news sites, and the theme that is emerging across all of them, a site that is yours, says how it was made and can be worked on by your own AI](the-showroom.md) The Sovereign Website hub after its first days: 33 live sites from one pipeline, and the shared bones that are becoming the product.
 
+### Continued by
+
+- [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](how-wikipedia-could-pay-its-way.md) Wikipedia costs about a tenth of a cent a page view, yet asks once a year. A meter that nudges as you read, and never blocks, could fund much more.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 527 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=527)

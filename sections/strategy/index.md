@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-249 articles, newest first.
+251 articles, newest first.
 
 ## December 2026
 
+- [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](../../articles/the-top-up-came-after-the-value.md), 2026-12-14, 7 min.
+- [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](../../articles/how-wikipedia-could-pay-its-way.md), 2026-12-14, 7 min.
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](../../articles/from-capital-to-talent.md), 2026-12-14, 8 min.
 - [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](../../articles/root-causes-not-another-ciso-role.md), 2026-12-14, 5 min.
 - [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](../../articles/the-studio-for-creatives.md), 2026-12-13, 2 min.

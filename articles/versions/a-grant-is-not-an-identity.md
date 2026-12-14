@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 1,789 | first published | this release | [current](../a-grant-is-not-an-identity.md) |
+| **v1.0.0** | 2026-12-14 | published | 1,789 | first published | [`1d6e2f788`](https://github.com/SGit-AI/SGit-AI__Website/commit/1d6e2f788fa5046c239f7a4eaaa30544e6a1a228) | [current](../a-grant-is-not-an-identity.md) |
 
 [← Back to the article](../a-grant-is-not-an-identity.md) · [All articles](../index.md)
 
