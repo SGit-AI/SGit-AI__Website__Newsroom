@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: A question I now ask people: do you spend more a month on coffee, tea or beer than on AI? A latte every working day costs about £75 a month in the UK, and two pints a week about £46; an AI subscription costs about £19 or $20. If the coffee wins, you are missing a trick in 2026, because agents and workflows have made it worth joining the party. Many people tell me they use AI but do not pay; in 2025 Menlo Ventures estimated that about 3% of AI users pay. Paying is the easy part. It takes time to learn, and you grow into it, from £20 towards £100 or £200 a month. The hard part, and you would be surprised how hard, is giving it enough work to be worth paying for.
-version: v999.0.0
+version: v0.14.324
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai, subscriptions, productivity, learning, agents, personal-finance, adoption, article
 status: published

@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: For a long time, building anything needed capital first, to pay for people and things, with real risk. So the value went to capital, and the people who made the thing valuable, who spent the evenings and were the talent, were salaried and rewarded unevenly. Open source shows it at scale: a Harvard study put its value to the companies that use it at about $8.8 trillion, while the OpenSSL project behind Heartbleed lived on about $2,000 a year in donations. This is not an argument against capitalism; it is against an uneven distribution of the rewards, and for making markets work. Agents change the order. The professional who has the problem, and often the customers, can now build first, open source, find what works, and raise after, with investors as go-to-market specialists. For capital, people are a cost; for talent, they are the asset. I tell every professional I meet to start a company.
-version: v999.0.0
+version: v0.14.324
 license: https://creativecommons.org/licenses/by/4.0/
 tags: capital, talent, founders, open-source, startups, europe, smes, agents, enshittification, article
 status: published

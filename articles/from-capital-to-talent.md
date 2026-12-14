@@ -10,7 +10,7 @@
 
 # From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/from-capital-to-talent.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · capitaltalentfoundersopen-sourcestartupseuropesmesagentsenshittificationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/from-capital-to-talent.md) · [newsroom v0.14.324](https://newsroom.sgit.ai/admin/versions.html) · capitaltalentfoundersopen-sourcestartupseuropesmesagentsenshittificationarticle
 
 ***Abstract:** For a long time, building anything needed capital first, to pay for people and things, with real risk. So the value went to capital, and the people who made the thing valuable, who spent the evenings and were the talent, were salaried and rewarded unevenly. Open source shows it at scale: a Harvard study put its value to the companies that use it at about $8.8 trillion, while the OpenSSL project behind Heartbleed lived on about $2,000 a year in donations. This is not an argument against capitalism; it is against an uneven distribution of the rewards, and for making markets work. Agents change the order. The professional who has the problem, and often the customers, can now build first, open source, find what works, and raise after, with investors as go-to-market specialists. For capital, people are a cost; for talent, they are the asset. I tell every professional I meet to start a company.*
 

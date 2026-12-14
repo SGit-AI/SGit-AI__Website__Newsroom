@@ -10,7 +10,7 @@
 
 # More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/more-on-coffee-than-on-ai.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · aisubscriptionsproductivitylearningagentspersonal-financeadoptionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/more-on-coffee-than-on-ai.md) · [newsroom v0.14.324](https://newsroom.sgit.ai/admin/versions.html) · aisubscriptionsproductivitylearningagentspersonal-financeadoptionarticle
 
 ***Abstract:** A question I now ask people: do you spend more a month on coffee, tea or beer than on AI? A latte every working day costs about £75 a month in the UK, and two pints a week about £46; an AI subscription costs about £19 or $20. If the coffee wins, you are missing a trick in 2026, because agents and workflows have made it worth joining the party. Many people tell me they use AI but do not pay; in 2025 Menlo Ventures estimated that about 3% of AI users pay. Paying is the easy part. It takes time to learn, and you grow into it, from £20 towards £100 or £200 a month. The hard part, and you would be surprised how hard, is giving it enough work to be worth paying for.*
 
