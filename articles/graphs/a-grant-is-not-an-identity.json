@@ -1,0 +1,97 @@
+{
+  "slug": "a-grant-is-not-an-identity",
+  "teaser": "Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "WAG lets a platform vouch for an agent to outside OAuth servers; it does not attest, name a person, carry roles or revoke, which our keys, behaviour policies and licences do, so the two fit together.",
+  "nodes": [
+    {
+      "id": "wag",
+      "label": "Workload Authorization Grant",
+      "kind": "example",
+      "summary": "Platform-signed 10-minute token, exchanged under RFC 7523."
+    },
+    {
+      "id": "grant",
+      "label": "A grant is not an identity",
+      "kind": "claim",
+      "summary": "No attestation, person, roles or early revocation."
+    },
+    {
+      "id": "ours",
+      "label": "What we run",
+      "kind": "example",
+      "summary": "Session keys, signed work, ABP, Licences to Operate."
+    },
+    {
+      "id": "fit",
+      "label": "They fit together",
+      "kind": "claim",
+      "summary": "Outside trust from WAG; inside trust and limits from ours."
+    },
+    {
+      "id": "brief",
+      "label": "Five ways to adopt",
+      "kind": "method",
+      "summary": "Accept WAG, policy at the endpoint, publish licensed keys, keep the person, use it when it arrives."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wag",
+      "to": "grant",
+      "rel": "extends"
+    },
+    {
+      "from": "grant",
+      "to": "ours",
+      "rel": "extends"
+    },
+    {
+      "from": "ours",
+      "to": "fit",
+      "rel": "produces"
+    },
+    {
+      "from": "fit",
+      "to": "brief",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "agents-have-an-identity-now",
+      "how-our-agents-trust-each-other",
+      "identity-for-agents-layer-by-layer",
+      "the-licence-agent",
+      "secrets-on-public-keys"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "WAG is how the outside world can trust an agent; ours is how our agents trust each other and who signed for them.",
+      "why": "The argument in one line."
+    },
+    {
+      "text": "Tokens can't be revoked before they expire.",
+      "why": "From Claude's token reference."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wg-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wg-flow.webp",
+      "caption": "The Workload Authorization Grant: the platform signs a 10-minute token, your server exchanges it for a scoped one.",
+      "kind": "figure"
+    },
+    {
+      "file": "wg-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wg-map.webp",
+      "caption": "WAG against what our agent teams run: who the agent is, who vouches, what it may do, and how to stop it.",
+      "kind": "comparison"
+    }
+  ]
+}

@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-82 articles, newest first.
+83 articles, newest first.
 
 ## December 2026
 
+- [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](../../articles/a-grant-is-not-an-identity.md), 2026-12-14, 7 min.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](../../articles/a-home-a-cell-and-a-workplace.md), 2026-12-14, 12 min.
 - [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](../../articles/a-pa-for-my-attention.md), 2026-12-14, 14 min.
 - [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](../../articles/an-observatory-for-our-agents.md), 2026-12-14, 5 min.

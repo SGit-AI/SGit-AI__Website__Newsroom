@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom</title>
+<meta name="description" content="On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.html">
+<meta property="og:title" content="A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom">
+<meta property="og:description" content="On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/a-grant-is-not-an-identity.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/a-grant-is-not-an-identity.jpg">
+<link rel="alternate" type="text/markdown" href="a-grant-is-not-an-identity.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom", "headline": "A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom", "description": "On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.", "url": "https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/agents/index.html">Working with agents</a> / A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it</p>
+ <h1>A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-14 &middot; <a href="versions/a-grant-is-not-an-identity.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">agents</span><span class="chip">identity</span><span class="chip">oauth</span><span class="chip">wag</span><span class="chip">workload-identity</span><span class="chip">spiffe</span><span class="chip">licence-to-operate</span><span class="chip">agent-behaviour-policy</span><span class="chip">brief</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/agents/index.html" style="--sc:#1F4FD1">Working with agents</a> <span class="dim">83 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.</em></p>
+<figure class="shot" data-shot="wg-flow.webp" data-dir="images/" data-alt="The Workload Authorization Grant: the platform signs a 10-minute token, your server exchanges it for a scoped one." data-kind="figure"><figcaption>The Workload Authorization Grant: the platform signs a 10-minute token, your server exchanges it for a scoped one.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>What it is.</b> On 8 December 2026 Anthropic introduced the Workload Authorization Grant (WAG): "an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access".</li>
+<li><b>How it works.</b> Claude signs a 10-minute token naming one agent in one organisation; a third-party authorization server that trusts Claude once exchanges it for a scoped access token, under RFC 7523. No shared secrets, no per-agent registration.</li>
+<li><b>Where it runs today.</b> Public beta in Claude Tag, private beta in Claude Managed Agents. Not in the Claude Code sessions our agents run in.</li>
+<li><b>Is it a good idea?</b> Yes. It is an open draft at the IETF, co-authored with engineers from Defakto, Okta, OpenAI and Ping Identity.</li>
+<li><b>What it is not.</b> As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system. It does not attest a workload, name a person, carry roles, or revoke a token before it expires.</li>
+<li><b>What we already run</b> covers that half: a key pair per agent session, signed commits and messages, Agent Behaviour Policies, and Licences to Operate with a ledger and a halt line.</li>
+<li><b>They fit together.</b> WAG is how the outside world can trust an agent; ours is how our agents trust each other and who signed for them.</li>
+<li><b>The brief:</b> five ways to adopt it, from accepting WAG tokens on our own services to publishing our licensed agents' keys the same way.</li>
+</ul>
+<h2 id="what">What WAG is</h2>
+<p>The pattern will feel familiar to anyone who has deployed from GitHub Actions to AWS without stored keys. Claude's documentation for its federated access sets out the details:</p>
+<ul>
+<li><b>The issuer</b> is <code>https://identity.anthropic.com/agents</code>, which publishes its signing keys at a JWKS address. Tokens are signed with ES256 only.</li>
+<li><b>The token</b> lives for 600 seconds. Its subject names one agent in one organisation: <code>wimse://identity.anthropic.com/org/&lt;org&gt;/agent/&lt;agent&gt;</code>. It carries the organisation as <code>tenant</code>, an <code>agent_id</code>, and, from Slack, the workspace and channel.</li>
+<li><b>The exchange</b> is an HTTPS POST with <code>grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer</code> and the token as the assertion, under RFC 7523, with no client id or secret.</li>
+<li><b>The authorization server</b> must check the signature, <code>iss</code>, <code>aud</code> and <code>exp</code>, and reject any token whose subject does not start with the organisation's prefix. "Nothing tests this check for you," the docs say.</li>
+<li><b>The access token</b> it returns lives between 5 minutes and a day, and Claude caches it.</li>
+</ul>
+<p>The announcement names Okta as building support, Defakto as supporting it, and Datadog and PostHog as supporting it in their MCP servers. There is also an experimental MCP extension for it.</p>
+<h2 id="not-identity">A grant is not an identity</h2>
+<p>Matthew Bates, VP of Emerging Products at Keyfactor, put it well on LinkedIn: WAG is "a useful proposal, and a welcome move toward open, interoperable standards", but "strictly speaking, though, an OAuth grant is not an identity system".</p>
+<p>Cofide's analysis, published today, sets out the limits. WAG "does not define how a workload is attested, named, or governed across its lifecycle". It is a bearer token, protected by short lifetimes, the audience and a unique id, not bound to a key the agent holds. And it is "intentionally scoped to autonomous workload access, not multi-hop human-to-agent delegation"; for that, Cofide points to RFC 8693 token exchange, and for attesting workloads inside your own infrastructure, to SPIFFE and SPIRE. Cofide sells in this space, and Keyfactor has announced its intent to acquire it, so their comparison has a commercial interest; the points still stand.</p>
+<p>Claude's own docs are clear on the rest. "The token carries no claim that names the person behind the request, and no <code>groups</code>, <code>roles</code>, or <code>scope</code> claims." And: "Tokens can't be revoked before they expire."</p>
+<h2 id="ours">What we already run</h2>
+<figure class="shot" data-shot="wg-map.webp" data-dir="images/" data-alt="WAG against what our agent teams run: who the agent is, who vouches, what it may do, and how to stop it." data-kind="comparison"><figcaption>WAG against what our agent teams run: who the agent is, who vouches, what it may do, and how to stop it.</figcaption></figure>
+<p>The other half is the work we have been doing for two months, and written up on this site:</p>
+<ul>
+<li><b>A key pair per agent session.</b> Each session makes its own key, keeps the private half, and publishes the public half in its repository, as in <a href="agents-have-an-identity-now.html">agents have an identity now</a>. Many of these keys are P-256, the curve ES256 uses.</li>
+<li><b>Signed work.</b> Commits, messages and decisions are signed, and checked before anyone acts, as in <a href="how-our-agents-trust-each-other.html">how our agents trust each other</a>.</li>
+<li><b>A name that says who it acts for,</b> and an Agent Behaviour Policy that sets its paths, tools and hosts, as in <a href="identity-for-agents-layer-by-layer.html">identity for agents, layer by layer</a>.</li>
+<li><b>A Licence to Operate.</b> Other agents review each new session and a licence agent signs, into a ledger per account with one halt line that every check reads first, as in <a href="the-licence-agent.html">the licence agent</a>.</li>
+</ul>
+<p>In October I wrote that the cloud providers could give every agent a key it holds, published where anyone can find it. WAG is a different piece: it lets a platform vouch for an agent to someone outside it, in a format any OAuth server can check. Our gap is exactly that: an outsider can verify our agents only if it trusts our root. WAG's gap is ours covered: who the agent acts for, what it may do, and a way to stop it now.</p>
+<h2 id="adopt">Five ways to adopt it</h2>
+<ol>
+<li><b>Accept WAG on our own services.</b> Our services, such as the vault server, secrets.sgit.ai and the MCP servers we build, could run the WAG token endpoint: verify the ES256 signature against Claude's JWKS, check <code>iss</code>, <code>aud</code>, <code>exp</code> and the subject prefix, then mint a scoped token. Then any customer's Claude agent can use our services without a shared key.</li>
+<li><b>Put our policy where WAG says "local policy".</b> The token endpoint's decision is where our Agent Behaviour Policy and Licence to Operate fit: map an agent's role to scopes, and refuse an agent with no active licence or when the halt line is set.</li>
+<li><b>Publish our licensed agents the same way.</b> Our licence ledger could publish a JWKS of the public keys of active, licensed agents, with an HTTPS issuer of our own. Our agents could then sign RFC 7523 assertions with their own keys, and an outside server could check them with the same code it uses for Claude's. Removing a key from the JWKS, or setting the halt line, stops the agent.</li>
+<li><b>Keep the person and the delegation.</b> WAG names no person. Our names already say for whom an agent acts; where a service needs that, carry it as a claim of our own, and follow RFC 8693 for delegation rather than inventing one.</li>
+<li><b>Use it where our agents run, when it arrives.</b> Our agents run in Claude Code cloud sessions, which WAG does not cover today. If it comes to them, or to Managed Agents, our agents could reach outside services without the secrets they now carry.</li>
+</ol>
+<h2 id="brief">The brief</h2>
+<p>For each of our roles, the questions to answer and the work to propose, not to do without my yes:</p>
+<ul>
+<li><b>Maestros:</b> list which of our agents call outside services with a stored key or token today, per account, and which of those services support OAuth. That is the list WAG would remove secrets from.</li>
+<li><b>Conductors:</b> for each project, say whether its service could accept WAG tokens (way 1), and what the scopes would be. Start with one service, as a beta.</li>
+<li><b>The ABP agent:</b> draft the mapping from an Agent Behaviour Policy role to OAuth scopes, and the checks a token endpoint must make. Include the subject-prefix check the docs say nothing tests.</li>
+<li><b>The licence agent and the reviewers:</b> draft how the ledger would publish a JWKS of active, licensed keys (way 3), how a revocation or the halt line removes a key, and how fast. Compare it with WAG's 10 minutes.</li>
+<li><b>Everyone:</b> do not sign up for betas, contact vendors or change production auth without my yes. Report what you find to your conductor, in the cell's repository.</li>
+</ul>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>We have not used WAG.</b> This debrief is from Anthropic's announcement and documentation, Cofide's analysis and Matthew Bates's post; none of the five ways is built.</li>
+<li><b>It is a draft.</b> WAG is an individual IETF draft and a beta; the details may change, and Claude's docs say to configure from the docs where they differ from the draft.</li>
+<li><b>Our keys are not all the same kind.</b> Many agent keys are P-256; this newsroom's writer key is Ed25519, which ES256 cannot use.</li>
+<li><b>Our ledger is young.</b> As I wrote in the licence agent, its halt and revocation have not yet been used.</li>
+<li><b>Cofide's example token differs from Claude's docs,</b> in its type, subject, lifetime and a scope claim; this article follows Claude's docs.</li>
+<li><b>None of this is certification.</b> It is a design for how two pieces could fit.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<p>My note of 14 December 2026, with Matthew Bates's LinkedIn post. The sources were read on 14 December 2026 by an agent of this site:</p>
+<ul>
+<li>Claude, <a href="https://claude.com/resources/articles/workload-authorization-grant">the Workload Authorization Grant</a>, 8 December 2026; <a href="https://claude.com/docs/claude-tag/admins/federated-access/authorization-server">federated access: authorization server</a> and <a href="https://claude.com/docs/claude-tag/admins/federated-access/token-reference.md">token reference</a>.</li>
+<li>IETF, <a href="https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant">draft-carleton-workload-authz-grant</a>; Model Context Protocol, <a href="https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx">workload identity federation extension</a>.</li>
+<li>Cofide, <a href="https://www.cofide.io/resources/workload-authorization-grant-wag-spiffe-and-open-standards-for-ai-agents">WAG, SPIFFE and open standards for AI agents</a>, 14 December 2026.</li>
+</ul>
+<p>On this site: <a href="agents-have-an-identity-now.html">agents have an identity now</a>, <a href="how-our-agents-trust-each-other.html">how our agents trust each other</a>, <a href="identity-for-agents-layer-by-layer.html">identity for agents, layer by layer</a>, <a href="the-licence-agent.html">the licence agent</a> and <a href="secrets-on-public-keys.html">secrets.sgit.ai on public keys</a>.</p>
+<sg-meter view="page" kind="article" date="2026-12-14" topics="agents-and-policy" title="A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#a-grant-is-not-an-identity">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="agents-have-an-identity-now.html">Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add</a> <span class="dim">A key pair made in every agent session, published with its role in a repository, so any agent can seal a secret to it; what the clouds could add.</span></li><li><a href="how-our-agents-trust-each-other.html">How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished</a> <span class="dim">Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.</span></li><li><a href="identity-for-agents-layer-by-layer.html">Identity for AI agents, layer by layer: how our agent teams answer every row of Maya Dotan's map of 190 projects, with a key per agent, a name that says who it acts for, and a behaviour policy that sets its limits</a> <span class="dim">How our agent teams answer every row of a map of 190 agent identity projects: names, keys, behaviour policies and a signed record.</span></li><li><a href="the-licence-agent.html">The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do</a> <span class="dim">Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.</span></li><li><a href="secrets-on-public-keys.html">secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes</a> <span class="dim">secrets.sgit.ai becomes a service for moving a secret from A to B on public keys only: no shared keys, a vault for the private key, eight scenarios.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 659 &middot; <a href="../for/make.html#r=659">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Working with agents" style="--sc:#1F4FD1"><h2 class="asec-h">More in <a href="../sections/agents/index.html">Working with agents</a></h2><ol><li><a href="a-home-a-cell-and-a-workplace.html">A home, a cell and a workplace</a> <span class="dim">14 Dec &middot; 12 min</span></li><li><a href="a-pa-for-my-attention.html">A PA for my attention</a> <span class="dim">14 Dec &middot; 14 min</span></li><li><a href="an-observatory-for-our-agents.html">An observatory for our agents</a> <span class="dim">14 Dec &middot; 5 min</span></li><li><a href="chatgpt-in-the-team.html">ChatGPT in the team</a> <span class="dim">13 Dec &middot; 3 min</span></li><li><a href="gpt-6-3-astra.html">GPT-6.3 Astra, debriefed</a> <span class="dim">12 Dec &middot; 8 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="a-home-a-cell-and-a-workplace.html" rel="prev"><span class="dim">&larr; Older in this section</span>A home, a cell and a workplace</a><span></span></p><p class="small dim"><a href="../sections/agents/index.html">All 83 articles in Working with agents</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/a-grant-is-not-an-identity.jpg" download>a-grant-is-not-an-identity.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (144 of 150 characters): <span style="user-select:all">A grant is not an identity: a debrief on the Workload Authorization Grant Claude issues to agents, and a brief for our agents on how to adopt it</span></span><a href="banners/a-grant-is-not-an-identity.jpg" download><img class="lkit-cover" src="banners/a-grant-is-not-an-identity.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="a-grant-is-not-an-identity.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

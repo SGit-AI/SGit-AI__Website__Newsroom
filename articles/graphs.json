@@ -55,6 +55,136 @@
   ],
   "articles": [
     {
+      "slug": "a-grant-is-not-an-identity",
+      "title": "A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-grant-is-not-an-identity.webp",
+      "teaser": "Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "identity",
+        "oauth",
+        "wag",
+        "workload-identity",
+        "spiffe",
+        "licence-to-operate",
+        "agent-behaviour-policy",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "agents-have-an-identity-now",
+        "how-our-agents-trust-each-other",
+        "identity-for-agents-layer-by-layer",
+        "the-licence-agent",
+        "secrets-on-public-keys"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wg-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wg-flow.webp",
+          "caption": "The Workload Authorization Grant: the platform signs a 10-minute token, your server exchanges it for a scoped one.",
+          "kind": "figure"
+        },
+        {
+          "file": "wg-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wg-map.webp",
+          "caption": "WAG against what our agent teams run: who the agent is, who vouches, what it may do, and how to stop it.",
+          "kind": "comparison"
+        }
+      ],
+      "graph": {
+        "slug": "a-grant-is-not-an-identity",
+        "teaser": "Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "WAG lets a platform vouch for an agent to outside OAuth servers; it does not attest, name a person, carry roles or revoke, which our keys, behaviour policies and licences do, so the two fit together.",
+        "nodes": [
+          {
+            "id": "wag",
+            "label": "Workload Authorization Grant",
+            "kind": "example",
+            "summary": "Platform-signed 10-minute token, exchanged under RFC 7523."
+          },
+          {
+            "id": "grant",
+            "label": "A grant is not an identity",
+            "kind": "claim",
+            "summary": "No attestation, person, roles or early revocation."
+          },
+          {
+            "id": "ours",
+            "label": "What we run",
+            "kind": "example",
+            "summary": "Session keys, signed work, ABP, Licences to Operate."
+          },
+          {
+            "id": "fit",
+            "label": "They fit together",
+            "kind": "claim",
+            "summary": "Outside trust from WAG; inside trust and limits from ours."
+          },
+          {
+            "id": "brief",
+            "label": "Five ways to adopt",
+            "kind": "method",
+            "summary": "Accept WAG, policy at the endpoint, publish licensed keys, keep the person, use it when it arrives."
+          }
+        ],
+        "edges": [
+          {
+            "from": "wag",
+            "to": "grant",
+            "rel": "extends"
+          },
+          {
+            "from": "grant",
+            "to": "ours",
+            "rel": "extends"
+          },
+          {
+            "from": "ours",
+            "to": "fit",
+            "rel": "produces"
+          },
+          {
+            "from": "fit",
+            "to": "brief",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "agents-have-an-identity-now",
+            "how-our-agents-trust-each-other",
+            "identity-for-agents-layer-by-layer",
+            "the-licence-agent",
+            "secrets-on-public-keys"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "WAG is how the outside world can trust an agent; ours is how our agents trust each other and who signed for them.",
+            "why": "The argument in one line."
+          },
+          {
+            "text": "Tokens can't be revoked before they expire.",
+            "why": "From Claude's token reference."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-library-of-songs-voices-and-accents",
       "title": "A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech",
       "date": "2026-12-14",
@@ -5469,6 +5599,7 @@
         "own-the-stack-and-the-trust"
       ],
       "links_in": [
+        "a-grant-is-not-an-identity",
         "an-observatory-for-our-agents",
         "five-predictions-on-a-wardley-map",
         "claude-skills-pyramid-mapped"
@@ -9774,6 +9905,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "a-grant-is-not-an-identity",
         "which-person-answers-for-it",
         "a-pa-for-my-attention",
         "how-our-agents-trust-each-other",
@@ -38719,6 +38851,7 @@
         "your-agents-logs-are-a-self-report"
       ],
       "links_in": [
+        "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "governing-autonomous-agents",
         "the-intersection"
@@ -56539,6 +56672,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "patches-in-a-vault",
         "assume-they-get-in",
@@ -95079,6 +95213,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "sealed-on-send",
         "assume-they-get-in",

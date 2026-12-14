@@ -1,0 +1,46 @@
+{
+ "slug": "a-grant-is-not-an-identity",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Claude now issues a Workload Authorization Grant to agents; it is a good standard, but a grant is not an identity.",
+   "para": "Our keys, policies and licences cover the other half; five ways to adopt it, and a brief for our agents.",
+   "hash": "07a5be2facfa"
+  },
+  "what": {
+   "line": "Claude signs a 10-minute ES256 token naming one agent in one organisation; your server exchanges it under RFC 7523.",
+   "para": "No client secret or per-agent registration; the server must check the subject prefix itself.",
+   "hash": "1aca25063668"
+  },
+  "not-identity": {
+   "line": "WAG does not attest a workload, name a person, carry roles, or revoke a token before it expires.",
+   "para": "Matthew Bates and Cofide point to SPIFFE, SPIRE and RFC 8693 for the rest; Cofide has a commercial interest.",
+   "hash": "15263bed9ea1"
+  },
+  "ours": {
+   "line": "We already run a key pair per session, signed work, behaviour policies and Licences to Operate with a halt line.",
+   "para": "Our gap is that outsiders must trust our root; WAG's gap is who the agent acts for and how to stop it.",
+   "hash": "62588d403c4b"
+  },
+  "adopt": {
+   "line": "Five ways: accept WAG on our services, put our policy at the token endpoint, publish licensed keys as a JWKS, keep the person, use it when it arrives.",
+   "para": "Our own agents run in Claude Code sessions, which WAG does not cover today.",
+   "hash": "c1d8084781bd"
+  },
+  "brief": {
+   "line": "Tasks for maestros, conductors, the ABP agent and the licence agent, to propose, not to do.",
+   "para": "No betas, vendor contact or production auth changes without my yes.",
+   "hash": "110ea21c9549"
+  },
+  "limits": {
+   "line": "We have not used WAG; it is a draft and a beta.",
+   "para": "Our keys are not all P-256, our ledger is young, and none of this is certification.",
+   "hash": "af060c24c56e"
+  },
+  "sources": {
+   "line": "My note of 14 December and the sources read the same day.",
+   "para": "Claude's announcement and docs, the IETF draft, the MCP extension and Cofide's analysis.",
+   "hash": "4cf0f7db96af"
+  }
+ }
+}

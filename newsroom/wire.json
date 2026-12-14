@@ -73,6 +73,37 @@
   ],
   "articles": [
     {
+      "slug": "a-grant-is-not-an-identity",
+      "title": "A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it",
+      "date": "2026-12-14",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-grant-is-not-an-identity.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-grant-is-not-an-identity.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-grant-is-not-an-identity.json",
+      "teaser": "Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.",
+      "summary": "On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "identity",
+        "oauth",
+        "wag",
+        "workload-identity",
+        "spiffe",
+        "licence-to-operate",
+        "agent-behaviour-policy",
+        "brief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "a-library-of-songs-voices-and-accents",
       "title": "A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech",
       "date": "2026-12-14",

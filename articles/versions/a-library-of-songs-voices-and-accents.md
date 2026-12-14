@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 1,593 | first published | this release | [current](../a-library-of-songs-voices-and-accents.md) |
+| **v1.0.0** | 2026-12-14 | published | 1,593 | first published | [`86eaaa71c`](https://github.com/SGit-AI/SGit-AI__Website/commit/86eaaa71c03669ed5ba428e74de99e95b9c9ca6d) | [current](../a-library-of-songs-voices-and-accents.md) |
 
 [← Back to the article](../a-library-of-songs-voices-and-accents.md) · [All articles](../index.md)
 
