@@ -10,13 +10,14 @@
 
 # Versions of: It was not AI that took the musicians' money
 
-1 published version of [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](../it-was-not-ai-that-took-the-musicians-money.md). The current one is **v1.0.0**.
+2 published versions of [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](../it-was-not-ai-that-took-the-musicians-money.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,379 | first published | this release | [current](../it-was-not-ai-that-took-the-musicians-money.md) |
+| **v1.1.0** | 2026-12-14 | minor | 2,379 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](it-was-not-ai-that-took-the-musicians-money/v1.1.0.md) · [current](../it-was-not-ai-that-took-the-musicians-money.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,379 | first published | [`740719f82`](https://github.com/SGit-AI/SGit-AI__Website/commit/740719f822adc15b6700b1d2183e98e5a157ac24) |  |
 
 [← Back to the article](../it-was-not-ai-that-took-the-musicians-money.md) · [All articles](../index.md)
 

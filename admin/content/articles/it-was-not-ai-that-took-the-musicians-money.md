@@ -67,7 +67,7 @@ Streaming moved the distribution, not the split. In 2021 a UK parliamentary comm
 
 Meanwhile, the musicians. The UK's first Musicians' Census, from Help Musicians and the Musicians' Union in 2023, with nearly 6,000 replies, found an average annual income from music of £20,700, 43% earning less than £14,000 a year from music, and 53% sustaining their career with work outside music. At the top, Spotify says it paid out more than $11 billion for 2025, and that more than 1,500 artists generated over $1 million from it.
 
-There are always exceptions: incredible musicians and songs that are rightly celebrated. But they are a tiny fraction. For the rest, the squeeze started decades before AI.
+There are always exceptions: great musicians and songs that are rightly celebrated. But they are a tiny fraction. For the rest, the squeeze started decades before AI.
 
 ## What Suno changes, and what it does not {#suno}
 
