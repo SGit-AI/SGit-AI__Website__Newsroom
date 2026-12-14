@@ -10,7 +10,7 @@
 
 # Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/yes-you-can-copy-it.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · open-sourcecreative-commonslicensingapache-2cc-bycopyrightsharingarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/yes-you-can-copy-it.md) · [newsroom v0.14.325](https://newsroom.sgit.ai/admin/versions.html) · open-sourcecreative-commonslicensingapache-2cc-bycopyrightsharingarticle
 
 ***Abstract:** A question I am asked regularly: can I share some of the stuff you publish? Yes. Everything I create is released under the Apache License 2.0 (code) or Creative Commons CC BY 4.0 (text and images). You can copy it, share it, sell it, remix it, modify it, put your version under your own terms and relicense your changes. The condition is attribution: say where it came from, link the licence, say if you changed it, and keep the original notices. That the question still comes up shows how few people know what these licences do. And it matters, because copyright is automatic: without an open licence, people who see any risk in sharing make the logical, risk-averse choice and do nothing.*
 
