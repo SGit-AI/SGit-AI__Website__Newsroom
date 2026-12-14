@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: Tonight, on my phone, my reading balance on this site went below zero: minus 27p, after 308 pages opened and £5.27 of reading used. Nothing stopped me. The account page said "Nothing is blocked, and nothing will be. Top up when it feels fair." So I looked at what I had received: 48 articles in my reading graph, across six topics, with 53 citations between them, and a history that showed every page and what it cost, from 1p for a page I opened and left to 4p for one I read 40% of. Then I topped up £5, with Stripe and Apple Pay, and my balance became £4.73. That is the experiment working as designed: the payment came after a large amount of value, with the value in front of me, and the negative number was a small nudge, not a wall. I own this site, so my payment proves the flow and how it feels, not that readers will pay. But I think more organisations should try it, wherever the cost of serving one more reader is close to nothing.
-version: v999.0.0
+version: v0.14.330
 license: https://creativecommons.org/licenses/by/4.0/
 tags: reading-meter, pay-after-you-read, payments, psychology, personalisation, reading-account, newsroom, article
 status: published

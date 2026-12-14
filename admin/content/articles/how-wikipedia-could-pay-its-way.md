@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: Tonight I topped up my reading balance on this site after going 27p below zero, and it made me think about Wikipedia, which I value enormously and which funds itself in the opposite way. Its revenue in 2024 to 2025 was US$208.6 million, 91% of it donations, from 7.7 million donors giving an average of US$10.15, and about a third of its fundraising comes from banners. The ask arrives once a year, as a lump sum, at a moment when the value is not in view, and to me it feels close to begging. Spread over what is read, that revenue is about a tenth of a US cent per page view. So here is how I think it should work: a meter in the browser that adds a fraction of a penny per page, by how much you read; a nudge that grows the more you use it; nothing ever blocked; and a history, kept by the reader, that shows the value and makes the reading personal, with AI. People who do not want to pay can clear their browser, but they are not the market. And with steady money, Wikipedia could hire journalists, carry more voices, and keep evolving. This is a proposal from the outside, not a plan of Wikimedia's.
-version: v999.0.0
+version: v0.14.330
 license: https://creativecommons.org/licenses/by/4.0/
 tags: wikipedia, wikimedia, business-models, reading-meter, pay-after-you-read, fundraising, personalisation, journalism, proposal, article
 status: published
