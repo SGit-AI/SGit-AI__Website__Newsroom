@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.
-version: v999.0.0
+version: v0.14.329
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, identity, oauth, wag, workload-identity, spiffe, licence-to-operate, agent-behaviour-policy, brief, article
 status: published

@@ -10,7 +10,7 @@
 
 # A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-grant-is-not-an-identity.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · agentsidentityoauthwagworkload-identityspiffelicence-to-operateagent-behaviour-policybriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-grant-is-not-an-identity.md) · [newsroom v0.14.329](https://newsroom.sgit.ai/admin/versions.html) · agentsidentityoauthwagworkload-identityspiffelicence-to-operateagent-behaviour-policybriefarticle
 
 ***Abstract:** On 8 December Anthropic introduced the Workload Authorization Grant, WAG, an open standard built on OAuth and proposed as an IETF draft with Okta, OpenAI, Ping Identity and Defakto. The Claude platform signs a short-lived token that names one agent in one organisation, and a third-party authorization server, which trusts the platform once, exchanges it for a scoped access token. No shared secrets and no per-agent registration. It looks like a good idea and a good standard. As Matthew Bates of Keyfactor and Cofide point out, a grant is not an identity system: it does not attest a workload, name a person, carry roles, or revoke a token before it expires. That is the part our agent teams already run, with a key pair per session, signed commits, Agent Behaviour Policies and Licences to Operate. So the two fit together. This is the debrief, and a brief for our maestros, conductors, ABP and licence agents on five ways to adopt it.*
 
