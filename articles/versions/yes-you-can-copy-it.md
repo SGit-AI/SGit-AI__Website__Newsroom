@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,070 | first published | this release | [current](../yes-you-can-copy-it.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,070 | first published | [`4e42f13d0`](https://github.com/SGit-AI/SGit-AI__Website/commit/4e42f13d0e3afd81d5b26a5ff4c3c494c0cabebc) | [current](../yes-you-can-copy-it.md) |
 
 [← Back to the article](../yes-you-can-copy-it.md) · [All articles](../index.md)
 

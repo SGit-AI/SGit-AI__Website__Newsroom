@@ -138,6 +138,7 @@ Startups & strategy[This article as a graph →](graphs.md#from-capital-to-talen
 
 - [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](yes-you-can-copy-it.md) Can I share what you publish? Yes: copy, sell, remix and modify it. Everything is Apache 2.0 or CC BY 4.0; just say where it came from.
 - [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](more-on-coffee-than-on-ai.md) A latte every working day costs about £75 a month in the UK; an AI subscription about £19 or $20. The real question is whether you give it enough work.
+- [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](it-was-not-ai-that-took-the-musicians-money.md) Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

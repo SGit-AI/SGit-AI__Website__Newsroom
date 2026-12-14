@@ -21,6 +21,9 @@ status: published
 - **The split was already uneven.** In 2024 the three major labels held about 70% of recorded music; in 2023 a UK musician's average income from music was £20,700.
 - **Who does Suno touch first?** Session and library work: commodity work, which the 1980s machines already took on, and which I do not think was ever well paid.
 - **My counter-argument: AI can make more musicians, not fewer.** A musician becomes a producer: many versions, one chosen, then played by people.
+- **More people can make music.** People with an idea, who could never hire musicians, can now hear it; that grows the pool of people making music.
+- **Choosing songs was always part of the art.** Tina Turner wrote none of the songs on Private Dancer (1984); the UK's biggest hits of 2017 averaged 4.84 writers. A person choosing from AI drafts is doing a version of the same.
+- **Platforms treat musicians as disposable.** Spotify removed over 75 million spam tracks in a year; an AI band passed a million monthly listeners. Music is a human connection, and the musician is the talent.
 - **That is how I use it.** Traditional Portuguese music researched with Claude and made with Suno, and RiskMandate's song, made by a musician, which we want to hear played live.
 
 ## The question {#question}
@@ -105,6 +108,30 @@ That is the same answer I gave for journalism: pay by use, and make sure it reac
 
 !shot tjwag-rent-use.webp | images/ | Rent or use: a subscription to everything, or a payment per use, by people and agents, that reaches the sources. | comparison
 
+## More people making music {#more-people}
+
+Anything that brings more people to create music has to be a good thing. Think of the people who have an idea for a song, who know more or less what they want, but who could never hire musicians, never pay for a studio, and never had the ability to execute that vision. AI lets them hear it.
+
+That increases the pool of people creating music, and the pool of people involved in it. Some of them will go on to learn an instrument, to work with musicians, to play live. I think a larger pool is good for musicians, not bad for them.
+
+## Choosing was always part of the art {#choosing}
+
+Many artists do not write their own songs; they find them. Tina Turner did not write any of the songs on Private Dancer, the 1984 album of her comeback. "What's Love Got to Do with It" was written by Terry Britten and Graham Lyle, who won the Grammy for Song of the Year for it. Britten got the job by sending demos to her manager, and by the engineer's account in Sound on Sound, Tina did not like the song at first. Choosing it, and making it hers, was the art.
+
+Today there is a whole profession of people who write songs for the artists at the top of the charts. Max Martin has written 30 Billboard Hot 100 number ones, second only to Paul McCartney's 32. A Music Week analysis found that the UK's 100 biggest songs of 2017 had an average of 4.84 credited writers each.
+
+So what is the difference between that and someone using AI to draft a song, or a lyric? And it is never a one-off exercise. There is always an opinion, an art direction, a style, a focus and a lot of exploration behind the one that is published, built on years of work and experience. As with everything, the better someone is as a musician or a producer, the better the result.
+
+It is what film directors have always done: they hire people who can execute their vision. AI gives more people that outlet. It is another piece of technology, and a creative one.
+
+## Platforms treat musicians as disposable {#disposable}
+
+This connects to my argument in [from capital to talent](/articles/from-capital-to-talent.html): the value should go to the talent, and in music the talent is the musicians. I think musicians have always had a bad deal. Look at how few people in the industry are focused on maximising the musicians' and the bands' revenue.
+
+Even the platforms do not treat musicians as the talent. In Harper's in January 2025, Liz Pelly described a Spotify programme known inside the company as PFC, which put tracks from production companies under made-up artist names on mood and background playlists; "What I uncovered was an elaborate internal program," she said. In September 2025 Spotify said it had removed "over 75 million spammy tracks" in the previous 12 months. In July 2025 The Velvet Sundown, a band with over a million monthly listeners on Spotify, changed its bio to say its songs "are original creations generated with the assistance of artificial intelligence".
+
+That is music treated as disposable: filler, instead of connections, revenue streams and emotional bonds. But music is a very human art form. There is a connection with the musician, a story behind it. If a song is inspired by AI, and then a musician makes it their own, puts their style, their identity, their flow into it, and plays it to people, I think that is a much healthier way to use the technology than filling playlists with music nobody stands behind.
+
 ## The industry I would like to see {#industry}
 
 Put together, I think AI can create a flow that puts more musicians to work, not fewer:
@@ -125,9 +152,15 @@ Technology always had an impact on musicians. I would argue the bigger impact wa
 - **The 16% streaming share is a campaign's estimate,** not the committee's own finding.
 - **The 70% for the majors is arithmetic** from MIDiA's 29.7% for everyone else.
 - **Deezer's figures are its own.** Other platforms may see different shares.
+- **The songwriting figures are snapshots.** The 4.84 writers is for the UK's 2017 top 100; Max Martin's count is Billboard's, as of June 2026.
+- **The Tina Turner details are from press and album credits,** not from an interview with her.
+- **Spotify disputes the ghost-artist reports.** It had called earlier reports of fake artists "categorically untrue".
 - **None of our songs has been played live yet.** That is the next step, not a result.
 
 ## Where this comes from {#sources}
+
+The sections on more people making music, choosing, and disposable musicians come from a second voice memo of 14 December 2026, with facts checked the same day: [Private Dancer](https://en.wikipedia.org/wiki/Private_Dancer) and [What's Love Got to Do with It](https://en.wikipedia.org/wiki/What%27s_Love_Got_to_Do_with_It_(song)) credits; [Sound on Sound, Classic Tracks](https://www.soundonsound.com/node/4915257); [Billboard, Hot 100 number ones by songwriter](https://www.billboard.com/?p=9348781); [Official Charts and Music Week](https://www.officialcharts.com/chart-news/it-now-takes-an-average-of-484-songwriters-to-pen-a-hit-single__23039), 29 May 2018; [Harper's, The Ghosts in the Machine](https://harpers.org/archive/2025/01/the-ghosts-in-the-machine-liz-pelly-spotify-musicians/) and [MusicRadar](https://musicradar.com/music-industry/what-i-uncovered-was-an-elaborate-internal-program-is-spotify-creating-fake-artists-to-flood-its-editorial-playlists), 19 December 2024; [Spotify](https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/), 25 September 2025; [American Songwriter](https://americansongwriter.com/viral-indie-rock-band-with-over-1-million-monthly-spotify-listeners-reveals-its-actually-ai/), 10 July 2025; [Far Out](https://faroutmagazine.co.uk/spotify-accused-of-using-ghost-artists/).
+
 
 My voice memo of 14 December 2026. The figures were gathered on 14 December 2026 by a research agent of this site, which noted for each one whether it read the primary page or a secondary report:
 

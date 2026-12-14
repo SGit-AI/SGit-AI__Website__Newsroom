@@ -10,7 +10,7 @@
 
 # It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.1.0, 2 versions](versions/it-was-not-ai-that-took-the-musicians-money.md) · [newsroom v0.14.322](https://newsroom.sgit.ai/admin/versions.html) · musicmusicianssunoai-musicjobscapitalpayolarecord-labelsstreamingproducersarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.2.0, 3 versions](versions/it-was-not-ai-that-took-the-musicians-money.md) · [newsroom v0.14.322](https://newsroom.sgit.ai/admin/versions.html) · musicmusicianssunoai-musicjobscapitalpayolarecord-labelsstreamingproducersarticle
 
 ***Abstract:** When I said journalism's jobs were going long before AI, the same question came back about music: isn't Suno taking musicians' work? I think the record says something else. Technology has changed who plays the parts for decades: hits in the 1980s were made on drum machines, and in 1982 the UK Musicians' Union voted to ban synthesisers. And the money has been decided by capital for even longer: payola hearings in 1960, $30.75 million of payola settlements from four labels in 2005 and 2006, three labels with about 70% of recorded music, and a UK musician's average music income of £20,700. The work Suno touches first is commodity work that was already badly paid. What it can do is let musicians work as producers, try many versions, choose one, and then play it, which is how I am using it.*
 
@@ -25,6 +25,9 @@ Seventy years before Suno: technology changed who plays the parts, and capital d
 - **The split was already uneven.** In 2024 the three major labels held about 70% of recorded music; in 2023 a UK musician's average income from music was £20,700.
 - **Who does Suno touch first?** Session and library work: commodity work, which the 1980s machines already took on, and which I do not think was ever well paid.
 - **My counter-argument: AI can make more musicians, not fewer.** A musician becomes a producer: many versions, one chosen, then played by people.
+- **More people can make music.** People with an idea, who could never hire musicians, can now hear it; that grows the pool of people making music.
+- **Choosing songs was always part of the art.** Tina Turner wrote none of the songs on Private Dancer (1984); the UK's biggest hits of 2017 averaged 4.84 writers. A person choosing from AI drafts is doing a version of the same.
+- **Platforms treat musicians as disposable.** Spotify removed over 75 million spam tracks in a year; an AI band passed a million monthly listeners. Music is a human connection, and the musician is the talent.
 - **That is how I use it.** Traditional Portuguese music researched with Claude and made with Suno, and RiskMandate's song, made by a musician, which we want to hear played live.
 
 ## The question
@@ -107,6 +110,30 @@ That is the same answer I gave for journalism: pay by use, and make sure it reac
 
 Rent or use: a subscription to everything, or a payment per use, by people and agents, that reaches the sources.
 
+## More people making music
+
+Anything that brings more people to create music has to be a good thing. Think of the people who have an idea for a song, who know more or less what they want, but who could never hire musicians, never pay for a studio, and never had the ability to execute that vision. AI lets them hear it.
+
+That increases the pool of people creating music, and the pool of people involved in it. Some of them will go on to learn an instrument, to work with musicians, to play live. I think a larger pool is good for musicians, not bad for them.
+
+## Choosing was always part of the art
+
+Many artists do not write their own songs; they find them. Tina Turner did not write any of the songs on Private Dancer, the 1984 album of her comeback. "What's Love Got to Do with It" was written by Terry Britten and Graham Lyle, who won the Grammy for Song of the Year for it. Britten got the job by sending demos to her manager, and by the engineer's account in Sound on Sound, Tina did not like the song at first. Choosing it, and making it hers, was the art.
+
+Today there is a whole profession of people who write songs for the artists at the top of the charts. Max Martin has written 30 Billboard Hot 100 number ones, second only to Paul McCartney's 32. A Music Week analysis found that the UK's 100 biggest songs of 2017 had an average of 4.84 credited writers each.
+
+So what is the difference between that and someone using AI to draft a song, or a lyric? And it is never a one-off exercise. There is always an opinion, an art direction, a style, a focus and a lot of exploration behind the one that is published, built on years of work and experience. As with everything, the better someone is as a musician or a producer, the better the result.
+
+It is what film directors have always done: they hire people who can execute their vision. AI gives more people that outlet. It is another piece of technology, and a creative one.
+
+## Platforms treat musicians as disposable
+
+This connects to my argument in [from capital to talent](from-capital-to-talent.md): the value should go to the talent, and in music the talent is the musicians. I think musicians have always had a bad deal. Look at how few people in the industry are focused on maximising the musicians' and the bands' revenue.
+
+Even the platforms do not treat musicians as the talent. In Harper's in January 2025, Liz Pelly described a Spotify programme known inside the company as PFC, which put tracks from production companies under made-up artist names on mood and background playlists; "What I uncovered was an elaborate internal program," she said. In September 2025 Spotify said it had removed "over 75 million spammy tracks" in the previous 12 months. In July 2025 The Velvet Sundown, a band with over a million monthly listeners on Spotify, changed its bio to say its songs "are original creations generated with the assistance of artificial intelligence".
+
+That is music treated as disposable: filler, instead of connections, revenue streams and emotional bonds. But music is a very human art form. There is a connection with the musician, a story behind it. If a song is inspired by AI, and then a musician makes it their own, puts their style, their identity, their flow into it, and plays it to people, I think that is a much healthier way to use the technology than filling playlists with music nobody stands behind.
+
 ## The industry I would like to see
 
 Put together, I think AI can create a flow that puts more musicians to work, not fewer:
@@ -127,9 +154,14 @@ Technology always had an impact on musicians. I would argue the bigger impact wa
 - **The 16% streaming share is a campaign's estimate,** not the committee's own finding.
 - **The 70% for the majors is arithmetic** from MIDiA's 29.7% for everyone else.
 - **Deezer's figures are its own.** Other platforms may see different shares.
+- **The songwriting figures are snapshots.** The 4.84 writers is for the UK's 2017 top 100; Max Martin's count is Billboard's, as of June 2026.
+- **The Tina Turner details are from press and album credits,** not from an interview with her.
+- **Spotify disputes the ghost-artist reports.** It had called earlier reports of fake artists "categorically untrue".
 - **None of our songs has been played live yet.** That is the next step, not a result.
 
 ## Where this comes from
+
+The sections on more people making music, choosing, and disposable musicians come from a second voice memo of 14 December 2026, with facts checked the same day: [Private Dancer](https://en.wikipedia.org/wiki/Private_Dancer) and [What's Love Got to Do with It](https://en.wikipedia.org/wiki/What%27s_Love_Got_to_Do_with_It_(song)) credits; [Sound on Sound, Classic Tracks](https://www.soundonsound.com/node/4915257); [Billboard, Hot 100 number ones by songwriter](https://www.billboard.com/?p=9348781); [Official Charts and Music Week](https://www.officialcharts.com/chart-news/it-now-takes-an-average-of-484-songwriters-to-pen-a-hit-single__23039), 29 May 2018; [Harper's, The Ghosts in the Machine](https://harpers.org/archive/2025/01/the-ghosts-in-the-machine-liz-pelly-spotify-musicians/) and [MusicRadar](https://musicradar.com/music-industry/what-i-uncovered-was-an-elaborate-internal-program-is-spotify-creating-fake-artists-to-flood-its-editorial-playlists), 19 December 2024; [Spotify](https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/), 25 September 2025; [American Songwriter](https://americansongwriter.com/viral-indie-rock-band-with-over-1-million-monthly-spotify-listeners-reveals-its-actually-ai/), 10 July 2025; [Far Out](https://faroutmagazine.co.uk/spotify-accused-of-using-ghost-artists/).
 
 My voice memo of 14 December 2026. The figures were gathered on 14 December 2026 by a research agent of this site, which noted for each one whether it read the primary page or a secondary report:
 
@@ -155,6 +187,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#it-was
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](natal-de-elvas-the-music-video.md) Natal de Elvas, a Portuguese Christmas carol sung as a fado, made into a hand-painted portrait music video by one Claude agent through Suno, with its method.
 - [Every hour is twenty years: the human behind Know the Reach, and why making a song and its video with AI made them more Silvio Switha's, not less](every-hour-is-twenty-years.md) Know the Reach was made with AI and by a person: Silvio Switha, whose twenty years as a musician shaped every choice. AI changed the speed, not the vision.
 - [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](sellable-units.md) The newsroom's reading meter on a composer's site: sellable units, pathways to a buyer, and CC BY with a paid licence.
+- [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
 - [Separate Ways, explained: what my brother's synth video shows, frame by frame, and why describing work at the moment you make it is the first step to publishing it](separate-ways-explained.md) A composer's synth video of Journey's Separate Ways, explained frame by frame, and why describing work as you make it matters.
 
 ### Continued by
