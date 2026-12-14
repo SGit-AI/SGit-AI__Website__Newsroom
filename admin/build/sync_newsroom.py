@@ -78,9 +78,8 @@ What changes on the way in, and nothing else:
   20. The old front page at articles/index.html, the page that listed every article until the archive by month
      (admin/build/article_archive.py, 13 December 2026), is titled for what it is now: "Every article: the front
      page as it stood on <its edition date>". archive.py puts a dated note on it.
-  21. An article's page has no "Posting this article on LinkedIn?" box: it is the author's tool, and it sat on
-     every public page. Its markdown twin keeps it, so the author still has the cover and the title. Issues of
-     the newsletter keep theirs (item 15).
+  21. Retired on 14 December 2026 at the author's request: an article's page keeps its "Posting this article on
+     LinkedIn?" box, with the cover and the LinkedIn title (items 17 and 19), at the foot of the page.
   22. The meter page (meter/index.html and its twin) says what this site counts: the sentence "Nothing listens to these
      on this site: there is no analytics" became untrue when page counting (assets/obs/sg-obs.js, chrome.py) went on,
      so it names what listens, and the section "What this site counts" (Site__Template__Observability's
@@ -641,10 +640,9 @@ def issue_foot(text, dest_file, kind):
     return ISSUE_KIT[kind].sub(kit, text, count=1)
 
 
-# Items 20 and 21: rules that --reapply can run again over the pages on disk (see the docstring).
+# Item 20: a rule that --reapply can run again over the pages on disk (see the docstring).
 OLD_FRONT = "articles/index.html"
 OLD_FRONT_TITLE = "Every article: the front page as it stood on {}, SGit Newsroom"
-ARTICLE_KIT = re.compile(r'<aside class="lkit" aria-label="For LinkedIn">.*?</aside>\n?', re.S)
 
 
 def old_front_title(text):
@@ -728,8 +726,6 @@ def local_rules(text, dest_file, kind):
         return text
     if dest_file == OLD_FRONT:
         return old_front_title(text)                                                     # item 20
-    if re.fullmatch(r"articles/[^/]+\.html", dest_file) and dest_file != "articles/graphs.html":
-        return ARTICLE_KIT.sub("", text)                                                 # item 21
     return text
 
 

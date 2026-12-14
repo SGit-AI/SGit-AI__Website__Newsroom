@@ -10,7 +10,7 @@
 
 # An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/an-observatory-for-our-agents.md) · [newsroom v0.14.317](https://newsroom.sgit.ai/admin/versions.html) · agentsobservabilityidentityaccountabilityagent-teamssovereignwebsitevisualisationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.1.0, 2 versions](versions/an-observatory-for-our-agents.md) · [newsroom v0.14.317](https://newsroom.sgit.ai/admin/versions.html) · agentsobservabilityidentityaccountabilityagent-teamssovereignwebsitevisualisationarticle
 
 ***Abstract:** The Agent Observatory is a public page that reads every public repository of our SovereignWebsite organisations and draws what our agents did. Its export of 14 December holds 623 agent identity labels, 19,609 records since 30 November, 282 public repositories and 47 cell manifests. It draws them five ways: a galaxy of accounts, mission control, a directory, a timeline you can replay and a network of who works in which repository. It reads only public material, commit headlines with their Agent trailer, agent.json, cell.json and published keys, and says plainly what that can and cannot prove. Last night I bet that agent identity and accountability already has an arrow on the Wardley map. This is what that arrow looks like from the outside.*
 
@@ -100,6 +100,11 @@ Agents & policy[This article as a graph →](graphs.md#an-observatory-for-our-ag
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](five-predictions-on-a-wardley-map.md) Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.
 - [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](how-our-agents-trust-each-other.md) Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.
 - [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](the-first-licences-to-operate.md) Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.
+
+### Continued by
+
+- [Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps](which-person-answers-for-it.md) Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.
+- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](a-pa-for-my-attention.md) My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

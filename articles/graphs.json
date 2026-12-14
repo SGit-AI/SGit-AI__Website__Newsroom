@@ -55,6 +55,335 @@
   ],
   "articles": [
     {
+      "slug": "which-person-answers-for-it",
+      "title": "Which person answers for it: a follow-up for Markus Franz, who split my Wardley dot in two, and why the human half is fractal risk management, risk acceptance, insurance and decisions, powered by OODA loops, situational awareness and maps",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/which-person-answers-for-it.html",
+      "markdown": "https://newsroom.sgit.ai/articles/which-person-answers-for-it.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/which-person-answers-for-it.webp",
+      "teaser": "Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "wardley-maps",
+        "accountability",
+        "risk-acceptance",
+        "fractal-risk",
+        "insurance",
+        "licence-to-operate",
+        "ooda",
+        "situational-awareness",
+        "decisions",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "five-predictions-on-a-wardley-map",
+        "the-licence-agent",
+        "accountable-all-the-way-up",
+        "approve-at-altitude",
+        "insuring-agents-the-whole-story",
+        "a-payout-for-every-row",
+        "an-observatory-for-our-agents",
+        "newsroom-for-decisions",
+        "why-i-love-wardley-maps"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wm-split.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wm-split.webp",
+          "caption": "Markus's split on the map: which agent wrote this moves to product; which person answers for it stays custom-built.",
+          "kind": "wardley-map"
+        },
+        {
+          "file": "wm-ooda.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wm-ooda.webp",
+          "caption": "The four topics on the OODA loop: signed facts, awareness, a named person deciding, agents acting inside a licence.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "which-person-answers-for-it",
+        "teaser": "Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "Agent accountability splits in two: which agent wrote this is technical and moving to product, while which person answers for it stays custom-built in each organisation, but rests on repeatable pieces: fractal risk registers, risk acceptance with a name and an interval, insurance tied to the Licence to Operate, and fact-based decisions powered by OODA loops, situational awareness and Wardley maps.",
+        "nodes": [
+          {
+            "id": "split",
+            "label": "The dot split in two",
+            "kind": "claim",
+            "summary": "Which agent wrote this, and which person answers for it."
+          },
+          {
+            "id": "fractal",
+            "label": "Fractal risk management",
+            "kind": "method",
+            "summary": "Registers from operator to board, narrowing never widening."
+          },
+          {
+            "id": "accept",
+            "label": "Risk acceptance",
+            "kind": "method",
+            "summary": "A named person accepts for an interval, funds the fix, or fixes it."
+          },
+          {
+            "id": "ins",
+            "label": "Insurance tied to the licence",
+            "kind": "method",
+            "summary": "Policy rows with limits, priced from the Licence to Operate record."
+          },
+          {
+            "id": "ooda",
+            "label": "OODA, awareness and maps",
+            "kind": "method",
+            "summary": "Observe signed facts, orient with maps, decide by name, act in a licence."
+          },
+          {
+            "id": "bet",
+            "label": "The December 2027 bet",
+            "kind": "claim",
+            "summary": "Some newsrooms pick agent identity as a product."
+          }
+        ],
+        "edges": [
+          {
+            "from": "fractal",
+            "to": "split",
+            "rel": "extends"
+          },
+          {
+            "from": "accept",
+            "to": "split",
+            "rel": "extends"
+          },
+          {
+            "from": "ins",
+            "to": "accept",
+            "rel": "extends"
+          },
+          {
+            "from": "ooda",
+            "to": "accept",
+            "rel": "produces"
+          },
+          {
+            "from": "split",
+            "to": "bet",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "five-predictions-on-a-wardley-map",
+            "accountable-all-the-way-up",
+            "approve-at-altitude",
+            "the-licence-agent",
+            "insuring-agents-the-whole-story",
+            "a-payout-for-every-row",
+            "newsroom-for-decisions",
+            "an-observatory-for-our-agents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "sits in each newsroom's own rules and legal liability",
+            "why": "Markus Franz, LinkedIn, 14 December 2026."
+          },
+          {
+            "text": "In December 2027 we check whether some newsrooms picked agent identity as a product.",
+            "why": "Markus Franz takes the bet."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-pa-for-my-attention",
+      "title": "A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-pa-for-my-attention.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-pa-for-my-attention.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-pa-for-my-attention.webp",
+      "teaser": "My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "agents",
+        "personal-assistant",
+        "focus",
+        "decisions",
+        "roles",
+        "leverage",
+        "ciso",
+        "agent-teams",
+        "article"
+      ],
+      "links_out": [
+        "places-of-highest-leverage",
+        "more-roles-not-fewer",
+        "paid-by-the-read",
+        "the-swarm-one-real-run-at-a-time",
+        "not-a-straight-line",
+        "agents-need-direction",
+        "give-your-agents-a-licence",
+        "approve-at-altitude",
+        "an-observatory-for-our-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pa-attention.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-attention.webp",
+          "caption": "The PA's own picture of my day: 37 asks waiting on me, oldest first, and how they split by area.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "pa-asks.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-asks.webp",
+          "caption": "The 37 asks by the day they were raised; the three dashed ones may close without my answer.",
+          "kind": "chart"
+        },
+        {
+          "file": "pa-why.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-why.webp",
+          "caption": "Follow the whys up: the news work in Portugal and the health sites' pricing meet at the same goal.",
+          "kind": "concept"
+        },
+        {
+          "file": "pa-roles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-roles.webp",
+          "caption": "A job spec split into focused roles; a person holds some of them for a while, and each needs an owner when they leave.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "a-pa-for-my-attention",
+        "teaser": "My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "When agents can create tasks forever, the scarce thing is attention: a focused PA agent keeps one list of what only the person can answer, picks the few things that matter today, and shows that some tasks close by proxy; a job is a bundle of focused roles, each of which needs an owner.",
+        "nodes": [
+          {
+            "id": "pa",
+            "label": "The PA agent",
+            "kind": "artefact",
+            "summary": "One list of what needs my attention, oldest first."
+          },
+          {
+            "id": "asks",
+            "label": "37 asks on 12 December",
+            "kind": "example",
+            "summary": "13 areas, oldest from 5 December, three may close by proxy."
+          },
+          {
+            "id": "proxy",
+            "label": "Tasks close by proxy",
+            "kind": "claim",
+            "summary": "A decision elsewhere can make a task moot."
+          },
+          {
+            "id": "focus",
+            "label": "Focus over busy",
+            "kind": "claim",
+            "summary": "Pick the two or three things that matter today."
+          },
+          {
+            "id": "roles",
+            "label": "A job is a bundle of roles",
+            "kind": "claim",
+            "summary": "The CISO MindMap 2026 has twelve branches; each role needs an owner."
+          },
+          {
+            "id": "orphans",
+            "label": "Orphaned roles",
+            "kind": "claim",
+            "summary": "When someone leaves: hand over, drop or wait."
+          },
+          {
+            "id": "why",
+            "label": "Every task has a why",
+            "kind": "method",
+            "summary": "Connect each task to its reason, fractal to the top."
+          },
+          {
+            "id": "meter",
+            "label": "The meter moved from news to health",
+            "kind": "example",
+            "summary": "Per-page pricing built for news, reused by the health template."
+          }
+        ],
+        "edges": [
+          {
+            "from": "asks",
+            "to": "pa",
+            "rel": "example-of"
+          },
+          {
+            "from": "asks",
+            "to": "proxy",
+            "rel": "example-of"
+          },
+          {
+            "from": "pa",
+            "to": "focus",
+            "rel": "produces"
+          },
+          {
+            "from": "roles",
+            "to": "orphans",
+            "rel": "extends"
+          },
+          {
+            "from": "roles",
+            "to": "pa",
+            "rel": "extends"
+          },
+          {
+            "from": "meter",
+            "to": "why",
+            "rel": "example-of"
+          },
+          {
+            "from": "why",
+            "to": "focus",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "more-roles-not-fewer",
+            "agents-need-direction",
+            "approve-at-altitude",
+            "paid-by-the-read",
+            "the-swarm-one-real-run-at-a-time",
+            "an-observatory-for-our-agents",
+            "give-your-agents-a-licence"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The job of a Chief Information Security Officer (CISO) is complex.",
+            "why": "Rafeeq Rehman, CISO MindMap 2026."
+          },
+          {
+            "text": "answer this first: folding into cl-2 closes the iam and lambda asks",
+            "why": "A note on the PA's list: one answer closes two asks."
+          }
+        ]
+      }
+    },
+    {
       "slug": "an-observatory-for-our-agents",
       "title": "An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser",
       "date": "2026-12-14",
@@ -82,7 +411,10 @@
         "how-our-agents-trust-each-other",
         "the-first-licences-to-operate"
       ],
-      "links_in": [],
+      "links_in": [
+        "which-person-answers-for-it",
+        "a-pa-for-my-attention"
+      ],
       "figures": [
         {
           "file": "aob-galaxy.webp",
@@ -247,6 +579,7 @@
         "predictions-2027-mapped"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "an-observatory-for-our-agents"
       ],
       "figures": [
@@ -2644,6 +2977,7 @@
         "the-intersection"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "five-predictions-on-a-wardley-map",
         "why-pay-for-news"
       ],
@@ -5285,6 +5619,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "claude-skills-pyramid-mapped",
         "how-our-agents-trust-each-other",
         "how-i-work-as-an-expert",
@@ -7631,6 +7966,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "how-our-agents-trust-each-other",
         "government-the-school",
         "give-your-agents-a-licence",
@@ -10631,6 +10967,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "how-i-work-as-an-expert",
         "hire-people-to-lead-the-agents",
         "government-the-school",
@@ -12876,6 +13213,7 @@
         "approved-business-mandates"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "glucose-in-the-air",
         "five-questions-the-evening-before",
         "production-ai-experience",
@@ -21993,6 +22331,7 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "programmatic-stories",
         "can-you-find-me",
         "langgraph-and-us",
@@ -29679,6 +30018,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
         "promptugal-strategy",
@@ -55044,6 +55384,7 @@
         "where-to-build-the-agent-insurer"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "redberry-debriefed",
         "a-credit-score-for-agents",
         "resilience-when-the-workforce-includes-agents",
@@ -56162,6 +56503,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "redberry-debriefed",
         "a-credit-score-for-agents",
         "the-cost-of-your-agents",
@@ -61355,6 +61697,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "a-pa-for-my-attention",
         "stop-copying-and-pasting-between-your-agents"
       ],
       "figures": [
@@ -84742,6 +85085,8 @@
         "code-review-as-a-fractal-semantic-graph"
       ],
       "links_in": [
+        "which-person-answers-for-it",
+        "a-pa-for-my-attention",
         "more-roles-not-fewer",
         "two-software-factories",
         "accountable-all-the-way-up",
@@ -102799,6 +103144,7 @@
         "judo-for-small-countries"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "the-expert-founders",
         "every-link-points-back",
         "sixteen-notes-i-did-not-want-to-lose",
@@ -104091,6 +104437,7 @@
         "where-the-vault-keys-live"
       ],
       "links_in": [
+        "which-person-answers-for-it",
         "two-years-in-the-opposite",
         "the-controllable-founder",
         "the-citizen-developer",
@@ -104454,6 +104801,7 @@
         "how-much-of-this-did-i-write"
       ],
       "links_in": [
+        "a-pa-for-my-attention",
         "the-librarians-daily-brief",
         "the-graphs-books",
         "books-from-articles",

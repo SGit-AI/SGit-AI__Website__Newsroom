@@ -29,7 +29,7 @@ I have shown a live picture of a team before: [the galaxy of agents](/articles/a
 
 ## The numbers {#numbers}
 
-!shot aob-sky.webp | images/ | What the sky contains: the export's own count of labels, records, repositories and cells, and what it reads. | screenshot
+!shot aob-sky.webp | images/ | What the sky contains: the export's own count of labels, records, repositories and cells, and what it reads. | narrow | screenshot
 
 From the public export of 14 December 2026, 00:42 UTC, counted from its data file:
 

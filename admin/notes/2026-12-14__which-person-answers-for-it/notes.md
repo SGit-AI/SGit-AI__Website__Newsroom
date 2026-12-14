@@ -1,0 +1,3 @@
+# which-person-answers-for-it
+
+Written in Dinis Cruz's voice on 14 December 2026, at his request ("can you write a follow up article"), from two screenshots of the LinkedIn thread under his post of five-predictions-on-a-wardley-map: Markus Franz's reply and Dinis's answer listing the topics. Markus's words are quoted verbatim from the screenshot, as his reply was quoted in the earlier article. Every other claim comes from this site's published articles, linked in the sources. The charts name no person (the map footer says "the ippen.ai map and its author's reply"). No insurance contact is mentioned. Posting on LinkedIn is for Dinis; the agent posts nothing.

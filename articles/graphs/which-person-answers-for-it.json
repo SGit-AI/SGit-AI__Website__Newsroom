@@ -1,0 +1,111 @@
+{
+  "slug": "which-person-answers-for-it",
+  "teaser": "Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Agent accountability splits in two: which agent wrote this is technical and moving to product, while which person answers for it stays custom-built in each organisation, but rests on repeatable pieces: fractal risk registers, risk acceptance with a name and an interval, insurance tied to the Licence to Operate, and fact-based decisions powered by OODA loops, situational awareness and Wardley maps.",
+  "nodes": [
+    {
+      "id": "split",
+      "label": "The dot split in two",
+      "kind": "claim",
+      "summary": "Which agent wrote this, and which person answers for it."
+    },
+    {
+      "id": "fractal",
+      "label": "Fractal risk management",
+      "kind": "method",
+      "summary": "Registers from operator to board, narrowing never widening."
+    },
+    {
+      "id": "accept",
+      "label": "Risk acceptance",
+      "kind": "method",
+      "summary": "A named person accepts for an interval, funds the fix, or fixes it."
+    },
+    {
+      "id": "ins",
+      "label": "Insurance tied to the licence",
+      "kind": "method",
+      "summary": "Policy rows with limits, priced from the Licence to Operate record."
+    },
+    {
+      "id": "ooda",
+      "label": "OODA, awareness and maps",
+      "kind": "method",
+      "summary": "Observe signed facts, orient with maps, decide by name, act in a licence."
+    },
+    {
+      "id": "bet",
+      "label": "The December 2027 bet",
+      "kind": "claim",
+      "summary": "Some newsrooms pick agent identity as a product."
+    }
+  ],
+  "edges": [
+    {
+      "from": "fractal",
+      "to": "split",
+      "rel": "extends"
+    },
+    {
+      "from": "accept",
+      "to": "split",
+      "rel": "extends"
+    },
+    {
+      "from": "ins",
+      "to": "accept",
+      "rel": "extends"
+    },
+    {
+      "from": "ooda",
+      "to": "accept",
+      "rel": "produces"
+    },
+    {
+      "from": "split",
+      "to": "bet",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "five-predictions-on-a-wardley-map",
+      "accountable-all-the-way-up",
+      "approve-at-altitude",
+      "the-licence-agent",
+      "insuring-agents-the-whole-story",
+      "a-payout-for-every-row",
+      "newsroom-for-decisions",
+      "an-observatory-for-our-agents"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "sits in each newsroom's own rules and legal liability",
+      "why": "Markus Franz, LinkedIn, 14 December 2026."
+    },
+    {
+      "text": "In December 2027 we check whether some newsrooms picked agent identity as a product.",
+      "why": "Markus Franz takes the bet."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wm-split.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wm-split.webp",
+      "caption": "Markus's split on the map: which agent wrote this moves to product; which person answers for it stays custom-built.",
+      "kind": "wardley-map"
+    },
+    {
+      "file": "wm-ooda.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wm-ooda.webp",
+      "caption": "The four topics on the OODA loop: signed facts, awareness, a named person deciding, agents acting inside a licence.",
+      "kind": "concept"
+    }
+  ]
+}

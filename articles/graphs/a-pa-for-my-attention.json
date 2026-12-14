@@ -1,0 +1,144 @@
+{
+  "slug": "a-pa-for-my-attention",
+  "teaser": "My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "When agents can create tasks forever, the scarce thing is attention: a focused PA agent keeps one list of what only the person can answer, picks the few things that matter today, and shows that some tasks close by proxy; a job is a bundle of focused roles, each of which needs an owner.",
+  "nodes": [
+    {
+      "id": "pa",
+      "label": "The PA agent",
+      "kind": "artefact",
+      "summary": "One list of what needs my attention, oldest first."
+    },
+    {
+      "id": "asks",
+      "label": "37 asks on 12 December",
+      "kind": "example",
+      "summary": "13 areas, oldest from 5 December, three may close by proxy."
+    },
+    {
+      "id": "proxy",
+      "label": "Tasks close by proxy",
+      "kind": "claim",
+      "summary": "A decision elsewhere can make a task moot."
+    },
+    {
+      "id": "focus",
+      "label": "Focus over busy",
+      "kind": "claim",
+      "summary": "Pick the two or three things that matter today."
+    },
+    {
+      "id": "roles",
+      "label": "A job is a bundle of roles",
+      "kind": "claim",
+      "summary": "The CISO MindMap 2026 has twelve branches; each role needs an owner."
+    },
+    {
+      "id": "orphans",
+      "label": "Orphaned roles",
+      "kind": "claim",
+      "summary": "When someone leaves: hand over, drop or wait."
+    },
+    {
+      "id": "why",
+      "label": "Every task has a why",
+      "kind": "method",
+      "summary": "Connect each task to its reason, fractal to the top."
+    },
+    {
+      "id": "meter",
+      "label": "The meter moved from news to health",
+      "kind": "example",
+      "summary": "Per-page pricing built for news, reused by the health template."
+    }
+  ],
+  "edges": [
+    {
+      "from": "asks",
+      "to": "pa",
+      "rel": "example-of"
+    },
+    {
+      "from": "asks",
+      "to": "proxy",
+      "rel": "example-of"
+    },
+    {
+      "from": "pa",
+      "to": "focus",
+      "rel": "produces"
+    },
+    {
+      "from": "roles",
+      "to": "orphans",
+      "rel": "extends"
+    },
+    {
+      "from": "roles",
+      "to": "pa",
+      "rel": "extends"
+    },
+    {
+      "from": "meter",
+      "to": "why",
+      "rel": "example-of"
+    },
+    {
+      "from": "why",
+      "to": "focus",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "more-roles-not-fewer",
+      "agents-need-direction",
+      "approve-at-altitude",
+      "paid-by-the-read",
+      "the-swarm-one-real-run-at-a-time",
+      "an-observatory-for-our-agents",
+      "give-your-agents-a-licence"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The job of a Chief Information Security Officer (CISO) is complex.",
+      "why": "Rafeeq Rehman, CISO MindMap 2026."
+    },
+    {
+      "text": "answer this first: folding into cl-2 closes the iam and lambda asks",
+      "why": "A note on the PA's list: one answer closes two asks."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pa-attention.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-attention.webp",
+      "caption": "The PA's own picture of my day: 37 asks waiting on me, oldest first, and how they split by area.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "pa-asks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-asks.webp",
+      "caption": "The 37 asks by the day they were raised; the three dashed ones may close without my answer.",
+      "kind": "chart"
+    },
+    {
+      "file": "pa-why.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-why.webp",
+      "caption": "Follow the whys up: the news work in Portugal and the health sites' pricing meet at the same goal.",
+      "kind": "concept"
+    },
+    {
+      "file": "pa-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-roles.webp",
+      "caption": "A job spec split into focused roles; a person holds some of them for a while, and each needs an owner when they leave.",
+      "kind": "concept"
+    }
+  ]
+}
