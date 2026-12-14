@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: The Agent Observatory is a public page that reads every public repository of our SovereignWebsite organisations and draws what our agents did. Its export of 14 December holds 623 agent identity labels, 19,609 records since 30 November, 282 public repositories and 47 cell manifests. It draws them five ways: a galaxy of accounts, mission control, a directory, a timeline you can replay and a network of who works in which repository. It reads only public material, commit headlines with their Agent trailer, agent.json, cell.json and published keys, and says plainly what that can and cannot prove. Last night I bet that agent identity and accountability already has an arrow on the Wardley map. This is what that arrow looks like from the outside.
-version: v999.0.0
+version: v0.14.317
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, observability, identity, accountability, agent-teams, sovereignwebsite, visualisation, article
 status: published

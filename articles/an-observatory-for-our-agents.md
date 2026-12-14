@@ -10,7 +10,7 @@
 
 # An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/an-observatory-for-our-agents.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · agentsobservabilityidentityaccountabilityagent-teamssovereignwebsitevisualisationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/an-observatory-for-our-agents.md) · [newsroom v0.14.317](https://newsroom.sgit.ai/admin/versions.html) · agentsobservabilityidentityaccountabilityagent-teamssovereignwebsitevisualisationarticle
 
 ***Abstract:** The Agent Observatory is a public page that reads every public repository of our SovereignWebsite organisations and draws what our agents did. Its export of 14 December holds 623 agent identity labels, 19,609 records since 30 November, 282 public repositories and 47 cell manifests. It draws them five ways: a galaxy of accounts, mission control, a directory, a timeline you can replay and a network of who works in which repository. It reads only public material, commit headlines with their Agent trailer, agent.json, cell.json and published keys, and says plainly what that can and cannot prove. Last night I bet that agent identity and accountability already has an arrow on the Wardley map. This is what that arrow looks like from the outside.*
 
