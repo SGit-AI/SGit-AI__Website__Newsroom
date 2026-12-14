@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: I still feel we are not fully in sync on the structure of our repositories and our agents, so this is an article and a brief for our maestros and conductors. One maestro per account, conductors per project, and every agent inside an agile cell. As of today maestros and conductors compact instead of recycling, because a recycle loses the links between sessions, which means everything they know must be in Git. Every agent has a role home that works like a guild, a cell and a workplace, with heavy files in a vault. And a cell can use a role in three ways: as a sub-agent, as a dedicated session, or as a guest.
-version: v999.0.0
+version: v0.14.320
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, maestro, conductors, agile-cells, repositories, vaults, compaction, sessions, guilds, brief, article
 status: published

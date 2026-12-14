@@ -10,7 +10,7 @@
 
 # A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-home-a-cell-and-a-workplace.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · agentsmaestroconductorsagile-cellsrepositoriesvaultscompactionsessionsguildsbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.0.0](versions/a-home-a-cell-and-a-workplace.md) · [newsroom v0.14.320](https://newsroom.sgit.ai/admin/versions.html) · agentsmaestroconductorsagile-cellsrepositoriesvaultscompactionsessionsguildsbriefarticle
 
 ***Abstract:** I still feel we are not fully in sync on the structure of our repositories and our agents, so this is an article and a brief for our maestros and conductors. One maestro per account, conductors per project, and every agent inside an agile cell. As of today maestros and conductors compact instead of recycling, because a recycle loses the links between sessions, which means everything they know must be in Git. Every agent has a role home that works like a guild, a cell and a workplace, with heavy files in a vault. And a cell can use a role in three ways: as a sub-agent, as a dedicated session, or as a guest.*
 
