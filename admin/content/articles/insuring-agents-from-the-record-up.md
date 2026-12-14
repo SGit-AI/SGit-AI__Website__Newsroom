@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: Markus Franz wrote that insurance is the part of my list he had not put on his map, and may be the part that moves first, because an insurer pricing an agent will want its record: who signed off its work and how often it needed fixing. I agree, and since October we have written that record down in the open. This article brings it together as a guided tour. An agent's behaviour policy can be read as an insurance policy, priced row by row, where only enforced controls lower the premium and what it does not name is not covered. Several companies already sell AI agent cover, and none we found prices per row. The vendor should carry a share of each row. And there is a company to build: a managing agent in London first, raising once for the cover it means to sell. £10 million backs about £94 million to £188 million of cover. If you fund insurers, this is the proposal.
-version: v999.0.0
+version: v0.14.321
 license: https://creativecommons.org/licenses/by/4.0/
 tags: insurance, insuring-agents, underwriting, riskmandate, behaviour-policies, licence-to-operate, markus-franz, investors, consolidated, article
 status: published
