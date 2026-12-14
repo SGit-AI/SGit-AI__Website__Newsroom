@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,071 | first published | this release | [current](../from-capital-to-talent.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,071 | first published | [`e8b84709e`](https://github.com/SGit-AI/SGit-AI__Website/commit/e8b84709e1824f6ccda24396a8549bc4c3614597) | [current](../from-capital-to-talent.md) |
 
 [← Back to the article](../from-capital-to-talent.md) · [All articles](../index.md)
 

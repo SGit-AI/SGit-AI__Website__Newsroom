@@ -1,0 +1,98 @@
+{
+  "slug": "yes-you-can-copy-it",
+  "teaser": "Can I share what you publish? Yes: copy, sell, remix and modify it. Everything is Apache 2.0 or CC BY 4.0; just say where it came from.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Everything I publish is under Apache 2.0 or CC BY 4.0, so anyone may copy, share, sell, remix and relicense their changes with attribution; without an open licence, automatic copyright makes doing nothing the safe choice.",
+  "nodes": [
+    {
+      "id": "yes",
+      "label": "Yes, you can",
+      "kind": "claim",
+      "summary": "Copy, share, sell, remix, modify, relicense your changes."
+    },
+    {
+      "id": "credit",
+      "label": "Attribution",
+      "kind": "method",
+      "summary": "Credit, link the licence, mark changes, keep notices."
+    },
+    {
+      "id": "default",
+      "label": "Copyright is automatic",
+      "kind": "example",
+      "summary": "Berne Convention 1886, article 5(2)."
+    },
+    {
+      "id": "risk",
+      "label": "Doing nothing is the safe choice",
+      "kind": "claim",
+      "summary": "Without a licence, people who see risk do not share."
+    },
+    {
+      "id": "history",
+      "label": "From GNU to CC BY 4.0",
+      "kind": "example",
+      "summary": "1983 GNU, 1998 open source, 2001 Creative Commons, 2004 Apache 2.0, 2013 CC BY 4.0."
+    }
+  ],
+  "edges": [
+    {
+      "from": "default",
+      "to": "risk",
+      "rel": "produces"
+    },
+    {
+      "from": "yes",
+      "to": "credit",
+      "rel": "extends"
+    },
+    {
+      "from": "history",
+      "to": "yes",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-trusted-brand-is-a-record",
+      "open-source-so-you-keep-it",
+      "free-to-copy-paid-at-the-source",
+      "from-capital-to-talent"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Yes, you can. You can copy, share, sell, remix, remaster, modify, translate, close and relicense what I publish.",
+      "why": "The answer."
+    },
+    {
+      "text": "if a person thinks there is any risk in sharing, the logical, risk-averse decision is to do nothing.",
+      "why": "Why the licence matters."
+    }
+  ],
+  "figures": [
+    {
+      "file": "yc-yes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/yc-yes.webp",
+      "caption": "Yes, you can: copy, share, sell, remix, modify, close your version, relicense your changes. The ask: credit.",
+      "kind": "figure"
+    },
+    {
+      "file": "yc-risk.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/yc-risk.webp",
+      "caption": "Without a licence, the safe choice is to do nothing; with an open licence, people credit it and use it.",
+      "kind": "figure"
+    },
+    {
+      "file": "yc-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/yc-timeline.webp",
+      "caption": "From automatic copyright in 1886, to free software, open source, Apache and Creative Commons licences.",
+      "kind": "figure"
+    }
+  ]
+}

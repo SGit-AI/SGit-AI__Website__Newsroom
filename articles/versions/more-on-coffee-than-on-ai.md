@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 1,332 | first published | this release | [current](../more-on-coffee-than-on-ai.md) |
+| **v1.0.0** | 2026-12-14 | published | 1,332 | first published | [`e8b84709e`](https://github.com/SGit-AI/SGit-AI__Website/commit/e8b84709e1824f6ccda24396a8549bc4c3614597) | [current](../more-on-coffee-than-on-ai.md) |
 
 [← Back to the article](../more-on-coffee-than-on-ai.md) · [All articles](../index.md)
 

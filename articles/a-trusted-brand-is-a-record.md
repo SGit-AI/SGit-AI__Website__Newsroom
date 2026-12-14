@@ -134,6 +134,7 @@ Agents & policy[This article as a graph →](graphs.md#a-trusted-brand-is-a-reco
 
 ### Continued by
 
+- [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](yes-you-can-copy-it.md) Can I share what you publish? Yes: copy, sell, remix and modify it. Everything is Apache 2.0 or CC BY 4.0; just say where it came from.
 - [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](root-causes-not-another-ciso-role.md) Asked what I am doing while hacking dominates, I answer: the root causes, engineering to NFRs, in the open, rather than another CISO role right now.
 
 [All articles](index.md) · [All graphs](graphs.md)
