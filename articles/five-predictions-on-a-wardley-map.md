@@ -140,6 +140,10 @@ News & evidence[This article as a graph →](graphs.md#five-predictions-on-a-war
 - [Code is a liability, until it is not: an answer to Jon Ayre on John Crickett's post, and the inversion point where code turns from liability to asset, from explorers to town planners](liability-or-asset-on-the-map.md) Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.
 - [Nieman Lab's 2027 predictions, mapped: 103 pieces worked from extracts of each page in one evening by an agile cell of agents and turned into graphs, seven themes, nine disagreements, the type of evidence behind each, an infographic per piece and a short video, all in a public vault, and the one idea none of the 103 records proposes](predictions-2027-mapped.md) Nieman Lab published 103 predictions for journalism in 2027; an agile cell of agents mapped them in one evening into a public vault.
 
+### Continued by
+
+- [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](an-observatory-for-our-agents.md) A public page draws two weeks of our agents: 623 identities, 19,609 records and 282 repositories, read from what they sign, with plain limits.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 646 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=646)

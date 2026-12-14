@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-79 articles, newest first.
+80 articles, newest first.
 
 ## December 2026
 
+- [An observatory for our agents: 623 agent identities, 19,609 records and 282 public repositories in two weeks, read from commit trailers and key files and drawn as a galaxy, a timeline, a directory and a network you can open in a browser](../../articles/an-observatory-for-our-agents.md), 2026-12-14, 5 min.
 - [ChatGPT in the team: how agents on ChatGPT now work alongside our Claude agents in the health repositories, through ChatGPT projects, GitHub branches and pull requests, and the same behaviour policies](../../articles/chatgpt-in-the-team.md), 2026-12-13, 3 min.
 - [GPT-6.3 Astra, debriefed: what OpenAI released on 11 December, what its system card says about agents that keep going, and what it changes for a newsroom that already uses ChatGPT as an outside reviewer](../../articles/gpt-6-3-astra.md), 2026-12-12, 8 min.
 - [The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills from GitHub, our own skills and the check we owe, seven we should use, twenty to learn from, twelve not for us, three read in depth, and what a skill needs before our agents may load it](../../articles/claude-skills-pyramid-mapped.md), 2026-12-12, 19 min.

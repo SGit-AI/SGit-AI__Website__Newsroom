@@ -1,0 +1,120 @@
+{
+  "slug": "an-observatory-for-our-agents",
+  "teaser": "A public page draws two weeks of our agents: 623 identities, 19,609 records and 282 repositories, read from what they sign, with plain limits.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Agents that sign their commits and publish their keys can be observed from the outside: a public page reads trailers, manifests and keys and draws who did what, where and when, which is accountability with an arrow.",
+  "nodes": [
+    {
+      "id": "obs",
+      "label": "The Agent Observatory",
+      "kind": "artefact",
+      "summary": "Five views of our agents from public repositories."
+    },
+    {
+      "id": "data",
+      "label": "Two weeks of records",
+      "kind": "example",
+      "summary": "623 labels, 19,609 records, 282 repositories, 47 cells."
+    },
+    {
+      "id": "method",
+      "label": "Read what agents sign",
+      "kind": "method",
+      "summary": "Commit trailers, agent.json, cell.json, published keys."
+    },
+    {
+      "id": "limits",
+      "label": "Observed is not verified",
+      "kind": "claim",
+      "summary": "A key listing does not prove a signature."
+    },
+    {
+      "id": "arrow",
+      "label": "Accountability has an arrow",
+      "kind": "claim",
+      "summary": "Identity observable from outside, moving to product."
+    }
+  ],
+  "edges": [
+    {
+      "from": "data",
+      "to": "obs",
+      "rel": "produces"
+    },
+    {
+      "from": "method",
+      "to": "obs",
+      "rel": "produces"
+    },
+    {
+      "from": "limits",
+      "to": "method",
+      "rel": "extends"
+    },
+    {
+      "from": "obs",
+      "to": "arrow",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "five-predictions-on-a-wardley-map",
+      "a-galaxy-of-agents",
+      "how-our-agents-trust-each-other",
+      "the-first-licences-to-operate"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A key listing does not verify a signature.",
+      "why": "The page states what its evidence cannot prove."
+    },
+    {
+      "text": "Shared repositories suggest possible collaboration.",
+      "why": "The network view claims no more than it shows."
+    }
+  ],
+  "figures": [
+    {
+      "file": "aob-galaxy.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-galaxy.webp",
+      "caption": "The galaxy view: one cluster of stars per Claude account, sized by records, with a replay bar along the bottom.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "aob-sky.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-sky.webp",
+      "caption": "What the sky contains: the export's own count of labels, records, repositories and cells, and what it reads.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "aob-network.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-network.webp",
+      "caption": "The network view: repositories in the middle, the agents that committed to them on the right, line width by commits.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "aob-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-timeline.webp",
+      "caption": "The timeline: distinct agents over two weeks, records per three hours, and the event log underneath.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "aob-directory.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-directory.webp",
+      "caption": "The agent directory: each label with its account, its provider, what it says it does and its last record.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "aob-mission.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-mission.webp",
+      "caption": "Mission control: records, commits, decisions and handovers, the event log, and repositories ranked by records.",
+      "kind": "screenshot"
+    }
+  ]
+}

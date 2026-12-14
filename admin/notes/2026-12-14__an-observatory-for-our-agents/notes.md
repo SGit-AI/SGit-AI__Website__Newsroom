@@ -1,0 +1,3 @@
+# an-observatory-for-our-agents
+
+Written in Dinis Cruz's voice on 14 December 2026, at his request ("can you also write an article about https://maestro.agent.sovereignweb.site/observatory/ ... This is quite cool and visual. The data is also pretty incredible."), with six screenshots he sent. Every count was computed by the agent from the page's public export (data/snapshot.json, export of 14 Dec 00:42 UTC) and run log (data/runs.jsonl). The export also holds commit headlines that name things this site keeps out of articles (a partner account, a holding page, a company in talks); none of them is quoted or named, and the screenshots used show none of them. Posting on LinkedIn is for Dinis; the agent posts nothing.
