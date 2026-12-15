@@ -186,6 +186,7 @@ Agents & policy[This article as a graph →](graphs.md#a-home-a-cell-and-a-workp
 
 ### Continued by
 
+- [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](chatgpt-sessions-sharing-one-vault.md) Four ChatGPT sessions now hand work to each other through one encrypted SGit vault, with receipts. What exists elsewhere, and a skill to package it.
 - [Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy](gemini-neon-in-the-team.md) Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.
 
 [All articles](index.md) · [All graphs](graphs.md)

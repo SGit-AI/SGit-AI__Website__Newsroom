@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 99,
+   "count": 100,
    "secondary_count": 133,
    "series": [
     "agent-team",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 113,
-   "secondary_count": 113,
+   "secondary_count": 114,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,8 +186,8 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 402,
-  "vaults-and-method": 145,
+  "agents-and-policy": 403,
+  "vaults-and-method": 146,
   "news-and-evidence": 107,
   "startups-and-strategy": 270,
   "graphs-and-knowledge": 54,
@@ -617,7 +617,7 @@
    "absorbs": [
     [
      "claude",
-     20
+     21
     ],
     [
      "claude-code",
@@ -629,7 +629,7 @@
     ],
     [
      "chatgpt",
-     7
+     8
     ],
     [
      "hooks",
@@ -637,7 +637,7 @@
     ],
     [
      "skills",
-     7
+     8
     ],
     [
      "sessions",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 62
+   "count": 63
   },
   {
    "id": "multi-agent",
@@ -1772,17 +1772,17 @@
  "rejected": [
   [
    "article",
-   654,
+   655,
    "format"
   ],
   [
    "agents",
-   303,
+   304,
    "too broad to choose from"
   ],
   [
    "vaults",
-   137,
+   138,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   88,
+   89,
    "product"
   ],
   [
@@ -2705,7 +2705,7 @@
   ],
   [
    "collaboration",
-   2
+   3
   ],
   [
    "collage",
@@ -3745,7 +3745,7 @@
   ],
   [
    "inboxes",
-   1
+   2
   ],
   [
    "incident-response",
@@ -4757,7 +4757,7 @@
   ],
   [
    "promptugal",
-   40
+   41
   ],
   [
    "prontaprint",
@@ -6287,7 +6287,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 570,
+   "analysis": 571,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6298,66 +6298,38 @@
  },
  "raw_tags": {
   "distinct": 1327,
-  "uses": 5888,
-  "singletons": 719
+  "uses": 5898,
+  "singletons": 718
  },
  "articles": {
-  "gemini-neon-in-the-team": {
-   "desk": "news",
-   "desk2": "security",
-   "debatable": false,
-   "desk_by": "rule",
-   "desk_why": "Highest score: The future of news 3, next Agent security & policy 2",
-   "tags": [
-    "the-newsroom"
-   ],
-   "products": [],
-   "series": [],
-   "format": "analysis",
-   "format_label": "Analysis",
-   "format_by": "default",
-   "words": 1400,
-   "minutes": 6,
-   "headings": [
-    "In short",
-    "The question",
-    "What Gemini 4 Neon is",
-    "Antigravity, its coding home",
-    "Three routes into a cell",
-    "The same policy, enforced where it can be",
-    "What I would try first",
-    "What this does not claim",
-    "Where this comes from"
-   ]
-  },
-  "blender-without-a-gpu": {
+  "chatgpt-sessions-sharing-one-vault": {
    "desk": "building",
-   "desk2": null,
+   "desk2": "vaults",
    "debatable": false,
    "desk_by": "rule",
-   "desk_why": "Highest score: Building with agents 6",
+   "desk_why": "Highest score: Building with agents 3, next Vaults & provenance 2",
    "tags": [
-    "shipping",
-    "connectors"
+    "agent-tooling"
    ],
-   "products": [],
+   "products": [
+    "sgit"
+   ],
    "series": [],
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2091,
+   "words": 2166,
    "minutes": 9,
    "headings": [
     "In short",
-    "The question",
-    "What Blender is",
-    "How it works inside",
-    "What it can do that WebGL cannot",
-    "Why it is not Unreal",
-    "We tested it, with no GPU",
-    "Agents and Blender",
-    "What people make with it",
-    "What it could do for us",
+    "The PDF that would not open",
+    "One vault as a shared filesystem",
+    "How a file becomes a message",
+    "Read a little from a lot",
+    "Where Claude and GitHub fit",
+    "Has someone already built this?",
+    "The opportunity: a skill",
+    "What is not solved yet",
     "What this does not claim",
     "Where this comes from"
    ]
@@ -6813,6 +6785,66 @@
     "Five views",
     "What it reads, and what it does not claim",
     "Why it matters",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "gemini-neon-in-the-team": {
+   "desk": "news",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 3, next Agent security & policy 2",
+   "tags": [
+    "the-newsroom"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1400,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "The question",
+    "What Gemini 4 Neon is",
+    "Antigravity, its coding home",
+    "Three routes into a cell",
+    "The same policy, enforced where it can be",
+    "What I would try first",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "blender-without-a-gpu": {
+   "desk": "building",
+   "desk2": null,
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 6",
+   "tags": [
+    "shipping",
+    "connectors"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2091,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "The question",
+    "What Blender is",
+    "How it works inside",
+    "What it can do that WebGL cannot",
+    "Why it is not Unreal",
+    "We tested it, with no GPU",
+    "Agents and Blender",
+    "What people make with it",
+    "What it could do for us",
     "What this does not claim",
     "Where this comes from"
    ]

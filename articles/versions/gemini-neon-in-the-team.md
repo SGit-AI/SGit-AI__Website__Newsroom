@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 1,612 | first published | this release | [current](../gemini-neon-in-the-team.md) |
+| **v1.0.0** | 2026-12-15 | published | 1,612 | first published | [`6f10a345d`](https://github.com/SGit-AI/SGit-AI__Website/commit/6f10a345d9adff452d91d0271f5dcd2fb5b6a50f) | [current](../gemini-neon-in-the-team.md) |
 
 [← Back to the article](../gemini-neon-in-the-team.md) · [All articles](../index.md)
 

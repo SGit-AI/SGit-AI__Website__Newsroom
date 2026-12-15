@@ -1,0 +1,115 @@
+{
+  "slug": "chatgpt-sessions-sharing-one-vault",
+  "teaser": "Four ChatGPT sessions now hand work to each other through one encrypted SGit vault, with receipts. What exists elsewhere, and a skill to package it.",
+  "topics": [
+    "vaults-and-method",
+    "agents-and-policy"
+  ],
+  "core_idea": "An encrypted, versioned SGit vault used as a shared filesystem, with per-role inboxes and receiver-written receipts, lets ChatGPT and Claude sessions hand work across sessions; the parts exist elsewhere but not the combination, so package it as an open skill.",
+  "nodes": [
+    {
+      "id": "pdf",
+      "label": "A missing PDF",
+      "kind": "example",
+      "summary": "The only route to a file was the chat that made it."
+    },
+    {
+      "id": "vault",
+      "label": "One shared vault",
+      "kind": "method",
+      "summary": "Encrypted, versioned, per-role folders and inboxes."
+    },
+    {
+      "id": "receipt",
+      "label": "Receiver-written receipts",
+      "kind": "method",
+      "summary": "Bytes and SHA-256 checked by the recipient."
+    },
+    {
+      "id": "landscape",
+      "label": "Parts exist, not the combination",
+      "kind": "claim",
+      "summary": "Projects, messages, memory stores, Beads, Agent Mail."
+    },
+    {
+      "id": "skill",
+      "label": "An open skill",
+      "kind": "method",
+      "summary": "The protocol any session can load."
+    }
+  ],
+  "edges": [
+    {
+      "from": "pdf",
+      "to": "vault",
+      "rel": "produces"
+    },
+    {
+      "from": "vault",
+      "to": "receipt",
+      "rel": "extends"
+    },
+    {
+      "from": "receipt",
+      "to": "landscape",
+      "rel": "extends"
+    },
+    {
+      "from": "landscape",
+      "to": "skill",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "chatgpt-in-the-team",
+      "a-home-a-cell-and-a-workplace",
+      "an-inbox-only-your-agents-can-write-to",
+      "skills-with-teams"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The receiver owns the receipt. A sender can verify its upload but cannot acknowledge on behalf of another agent.",
+      "why": "The rule that makes receipts mean something."
+    },
+    {
+      "text": "The vault is the shared filesystem; the skill is the protocol.",
+      "why": "The proposal in one line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "xs-hub.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/xs-hub.webp",
+      "caption": "Four ChatGPT sessions, each with its own machine and lifetime, sharing one encrypted vault.",
+      "kind": "figure"
+    },
+    {
+      "file": "xs-stages.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/xs-stages.webp",
+      "caption": "Six stages from a file to a delivery, each with its own evidence; the receiver owns the receipt.",
+      "kind": "process"
+    },
+    {
+      "file": "xs-sparse.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/xs-sparse.webp",
+      "caption": "A sparse checkout read three files, about 0.04% of the full working bytes of the same vault.",
+      "kind": "chart"
+    },
+    {
+      "file": "xs-landscape.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/xs-landscape.webp",
+      "caption": "Existing tools against the five properties the vault combines: each part exists, but not the combination.",
+      "kind": "comparison"
+    },
+    {
+      "file": "xs-skill.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/xs-skill.webp",
+      "caption": "A proposed open Agent Skill for cross-session work: join, send, deliver, receive, read sparsely, never leak keys.",
+      "kind": "concept"
+    }
+  ]
+}

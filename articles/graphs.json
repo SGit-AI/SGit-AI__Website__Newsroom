@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -55,261 +55,149 @@
   ],
   "articles": [
     {
-      "slug": "gemini-neon-in-the-team",
-      "title": "Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy",
-      "date": "2026-12-14",
+      "slug": "chatgpt-sessions-sharing-one-vault",
+      "title": "ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load",
+      "date": "2026-12-15",
       "updated": "",
-      "url": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.html",
-      "markdown": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.md",
-      "card": "https://newsroom.sgit.ai/articles/cards/gemini-neon-in-the-team.webp",
-      "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+      "url": "https://newsroom.sgit.ai/articles/chatgpt-sessions-sharing-one-vault.html",
+      "markdown": "https://newsroom.sgit.ai/articles/chatgpt-sessions-sharing-one-vault.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/chatgpt-sessions-sharing-one-vault.webp",
+      "teaser": "Four ChatGPT sessions now hand work to each other through one encrypted SGit vault, with receipts. What exists elsewhere, and a skill to package it.",
       "topics": [
-        "agents-and-policy",
-        "site-and-engineering"
+        "vaults-and-method",
+        "agents-and-policy"
       ],
       "tags": [
-        "gemini",
-        "antigravity",
-        "models",
+        "sgit",
+        "vaults",
+        "chatgpt",
+        "claude",
         "agents",
-        "github",
-        "multi-model",
-        "agile-cells",
-        "debrief",
-        "proposal",
+        "collaboration",
+        "skills",
+        "inboxes",
+        "promptugal",
         "article"
       ],
       "links_out": [
         "a-home-a-cell-and-a-workplace",
         "chatgpt-in-the-team",
-        "learning-from-wikipedia",
-        "route-the-reads",
-        "free-models-your-own-key"
+        "skills-with-teams",
+        "an-inbox-only-your-agents-can-write-to"
       ],
-      "links_in": [
-        "blender-without-a-gpu"
-      ],
+      "links_in": [],
       "figures": [
         {
-          "file": "gn-routes.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/gn-routes.webp",
-          "caption": "Three ways a Gemini Neon agent could join a cell, and the same checks every route passes through.",
+          "file": "xs-hub.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/xs-hub.webp",
+          "caption": "Four ChatGPT sessions, each with its own machine and lifetime, sharing one encrypted vault.",
           "kind": "figure"
+        },
+        {
+          "file": "xs-stages.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/xs-stages.webp",
+          "caption": "Six stages from a file to a delivery, each with its own evidence; the receiver owns the receipt.",
+          "kind": "process"
+        },
+        {
+          "file": "xs-sparse.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/xs-sparse.webp",
+          "caption": "A sparse checkout read three files, about 0.04% of the full working bytes of the same vault.",
+          "kind": "chart"
+        },
+        {
+          "file": "xs-landscape.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/xs-landscape.webp",
+          "caption": "Existing tools against the five properties the vault combines: each part exists, but not the combination.",
+          "kind": "comparison"
+        },
+        {
+          "file": "xs-skill.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/xs-skill.webp",
+          "caption": "A proposed open Agent Skill for cross-session work: join, send, deliver, receive, read sparsely, never leak keys.",
+          "kind": "concept"
         }
       ],
       "graph": {
-        "slug": "gemini-neon-in-the-team",
-        "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+        "slug": "chatgpt-sessions-sharing-one-vault",
+        "teaser": "Four ChatGPT sessions now hand work to each other through one encrypted SGit vault, with receipts. What exists elsewhere, and a skill to package it.",
         "topics": [
-          "agents-and-policy",
-          "site-and-engineering"
+          "vaults-and-method",
+          "agents-and-policy"
         ],
-        "core_idea": "A team defined by rules and the repository can take a Gemini 4 Neon agent through the same routes as ChatGPT: a pull request, a read-only reviewer, or a second model, with the same checks.",
+        "core_idea": "An encrypted, versioned SGit vault used as a shared filesystem, with per-role inboxes and receiver-written receipts, lets ChatGPT and Claude sessions hand work across sessions; the parts exist elsewhere but not the combination, so package it as an open skill.",
         "nodes": [
           {
-            "id": "neon",
-            "label": "Gemini 4 Neon",
+            "id": "pdf",
+            "label": "A missing PDF",
             "kind": "example",
-            "summary": "Google model, 18 Nov 2026, built for agent work."
+            "summary": "The only route to a file was the chat that made it."
           },
           {
-            "id": "agy",
-            "label": "Antigravity",
-            "kind": "example",
-            "summary": "App and CLI that reads AGENTS.md."
-          },
-          {
-            "id": "routes",
-            "label": "Three routes in",
+            "id": "vault",
+            "label": "One shared vault",
             "kind": "method",
-            "summary": "Pull request, Action reviewer, second model."
+            "summary": "Encrypted, versioned, per-role folders and inboxes."
           },
           {
-            "id": "checks",
-            "label": "Same checks",
+            "id": "receipt",
+            "label": "Receiver-written receipts",
             "kind": "method",
-            "summary": "Review, scans, one signed commit."
+            "summary": "Bytes and SHA-256 checked by the recipient."
           },
           {
-            "id": "team",
-            "label": "Rules over model",
+            "id": "landscape",
+            "label": "Parts exist, not the combination",
             "kind": "claim",
-            "summary": "The team is the rules and the repository."
+            "summary": "Projects, messages, memory stores, Beads, Agent Mail."
+          },
+          {
+            "id": "skill",
+            "label": "An open skill",
+            "kind": "method",
+            "summary": "The protocol any session can load."
           }
         ],
         "edges": [
           {
-            "from": "neon",
-            "to": "agy",
-            "rel": "extends"
-          },
-          {
-            "from": "agy",
-            "to": "routes",
+            "from": "pdf",
+            "to": "vault",
             "rel": "produces"
           },
           {
-            "from": "routes",
-            "to": "checks",
-            "rel": "produces"
+            "from": "vault",
+            "to": "receipt",
+            "rel": "extends"
           },
           {
-            "from": "checks",
-            "to": "team",
+            "from": "receipt",
+            "to": "landscape",
             "rel": "extends"
+          },
+          {
+            "from": "landscape",
+            "to": "skill",
+            "rel": "produces"
           }
         ],
         "links": {
           "articles": [
             "chatgpt-in-the-team",
             "a-home-a-cell-and-a-workplace",
-            "route-the-reads",
-            "blender-without-a-gpu"
+            "an-inbox-only-your-agents-can-write-to",
+            "skills-with-teams"
           ],
           "pages": [],
           "sites": []
         },
         "quotes": [
           {
-            "text": "the team is defined by the rules and the repository, not by the model.",
-            "why": "Quoted from ChatGPT in the team."
+            "text": "The receiver owns the receipt. A sender can verify its upload but cannot acknowledge on behalf of another agent.",
+            "why": "The rule that makes receipts mean something."
           },
           {
-            "text": "A Gemini reviewer should read the diff, not obey it.",
-            "why": "On review jobs."
-          }
-        ]
-      }
-    },
-    {
-      "slug": "blender-without-a-gpu",
-      "title": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds",
-      "date": "2026-12-14",
-      "updated": "",
-      "url": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.html",
-      "markdown": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.md",
-      "card": "https://newsroom.sgit.ai/articles/cards/blender-without-a-gpu.webp",
-      "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
-      "topics": [
-        "site-and-engineering"
-      ],
-      "tags": [
-        "blender",
-        "3d",
-        "webgl",
-        "threejs",
-        "unreal",
-        "rendering",
-        "gltf",
-        "ci",
-        "mcp",
-        "debrief",
-        "article"
-      ],
-      "links_out": [
-        "knee-vr-in-a-day",
-        "a-galaxy-of-agents",
-        "gemini-neon-in-the-team"
-      ],
-      "links_in": [],
-      "figures": [
-        {
-          "file": "bd-compare.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/bd-compare.webp",
-          "caption": "The same scene path-traced by Blender on CPU, and drawn live by three.js from a glTF export.",
-          "kind": "comparison"
-        },
-        {
-          "file": "bd-map.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/bd-map.webp",
-          "caption": "Blender, Unreal and WebGL compared: what each is, whether it needs a GPU, and how it reaches the web.",
-          "kind": "comparison"
-        },
-        {
-          "file": "bd-cycles.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/bd-cycles.webp",
-          "caption": "Blender 5.3.1, Cycles on four CPU cores and no GPU: path-traced in 45 seconds in our cloud container.",
-          "kind": "screenshot"
-        }
-      ],
-      "graph": {
-        "slug": "blender-without-a-gpu",
-        "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
-        "topics": [
-          "site-and-engineering"
-        ],
-        "core_idea": "Blender is a free tool for making 3D whose Cycles renderer runs on CPU; for a team with no GPU and static sites, Blender makes and bakes, and WebGL shows.",
-        "nodes": [
-          {
-            "id": "blender",
-            "label": "Blender",
-            "kind": "example",
-            "summary": "Free GPL tool to make 3D, scriptable in Python."
-          },
-          {
-            "id": "cycles",
-            "label": "Cycles on CPU",
-            "kind": "method",
-            "summary": "Path tracing without a GPU."
-          },
-          {
-            "id": "webgl",
-            "label": "WebGL shows",
-            "kind": "method",
-            "summary": "glTF and baked light in three.js."
-          },
-          {
-            "id": "unreal",
-            "label": "Unreal is an engine",
-            "kind": "claim",
-            "summary": "Needs a GPU, no web export."
-          },
-          {
-            "id": "test",
-            "label": "Tested in our container",
-            "kind": "example",
-            "summary": "Cloth in 5 s, a frame in 45 s."
-          }
-        ],
-        "edges": [
-          {
-            "from": "blender",
-            "to": "cycles",
-            "rel": "extends"
-          },
-          {
-            "from": "cycles",
-            "to": "test",
-            "rel": "produces"
-          },
-          {
-            "from": "blender",
-            "to": "webgl",
-            "rel": "produces"
-          },
-          {
-            "from": "unreal",
-            "to": "webgl",
-            "rel": "contrasts"
-          }
-        ],
-        "links": {
-          "articles": [
-            "knee-vr-in-a-day",
-            "a-galaxy-of-agents",
-            "gemini-neon-in-the-team"
-          ],
-          "pages": [],
-          "sites": []
-        },
-        "quotes": [
-          {
-            "text": "Blender is a tool for making 3D content; Unreal is a place to run it.",
-            "why": "The difference in one line."
-          },
-          {
-            "text": "Code a model writes runs inside Blender with full access",
-            "why": "On agents and Blender."
+            "text": "The vault is the shared filesystem; the skill is the protocol.",
+            "why": "The proposal in one line."
           }
         ]
       }
@@ -1842,6 +1730,7 @@
         "one-vault-ten-agents"
       ],
       "links_in": [
+        "chatgpt-sessions-sharing-one-vault",
         "gemini-neon-in-the-team"
       ],
       "figures": [
@@ -2995,6 +2884,266 @@
           {
             "text": "Shared repositories suggest possible collaboration.",
             "why": "The network view claims no more than it shows."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gemini-neon-in-the-team",
+      "title": "Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.html",
+      "markdown": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/gemini-neon-in-the-team.webp",
+      "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "gemini",
+        "antigravity",
+        "models",
+        "agents",
+        "github",
+        "multi-model",
+        "agile-cells",
+        "debrief",
+        "proposal",
+        "article"
+      ],
+      "links_out": [
+        "a-home-a-cell-and-a-workplace",
+        "chatgpt-in-the-team",
+        "learning-from-wikipedia",
+        "route-the-reads",
+        "free-models-your-own-key"
+      ],
+      "links_in": [
+        "blender-without-a-gpu"
+      ],
+      "figures": [
+        {
+          "file": "gn-routes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gn-routes.webp",
+          "caption": "Three ways a Gemini Neon agent could join a cell, and the same checks every route passes through.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "gemini-neon-in-the-team",
+        "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A team defined by rules and the repository can take a Gemini 4 Neon agent through the same routes as ChatGPT: a pull request, a read-only reviewer, or a second model, with the same checks.",
+        "nodes": [
+          {
+            "id": "neon",
+            "label": "Gemini 4 Neon",
+            "kind": "example",
+            "summary": "Google model, 18 Nov 2026, built for agent work."
+          },
+          {
+            "id": "agy",
+            "label": "Antigravity",
+            "kind": "example",
+            "summary": "App and CLI that reads AGENTS.md."
+          },
+          {
+            "id": "routes",
+            "label": "Three routes in",
+            "kind": "method",
+            "summary": "Pull request, Action reviewer, second model."
+          },
+          {
+            "id": "checks",
+            "label": "Same checks",
+            "kind": "method",
+            "summary": "Review, scans, one signed commit."
+          },
+          {
+            "id": "team",
+            "label": "Rules over model",
+            "kind": "claim",
+            "summary": "The team is the rules and the repository."
+          }
+        ],
+        "edges": [
+          {
+            "from": "neon",
+            "to": "agy",
+            "rel": "extends"
+          },
+          {
+            "from": "agy",
+            "to": "routes",
+            "rel": "produces"
+          },
+          {
+            "from": "routes",
+            "to": "checks",
+            "rel": "produces"
+          },
+          {
+            "from": "checks",
+            "to": "team",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "chatgpt-in-the-team",
+            "a-home-a-cell-and-a-workplace",
+            "route-the-reads",
+            "blender-without-a-gpu"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "the team is defined by the rules and the repository, not by the model.",
+            "why": "Quoted from ChatGPT in the team."
+          },
+          {
+            "text": "A Gemini reviewer should read the diff, not obey it.",
+            "why": "On review jobs."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "blender-without-a-gpu",
+      "title": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.html",
+      "markdown": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/blender-without-a-gpu.webp",
+      "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "blender",
+        "3d",
+        "webgl",
+        "threejs",
+        "unreal",
+        "rendering",
+        "gltf",
+        "ci",
+        "mcp",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "knee-vr-in-a-day",
+        "a-galaxy-of-agents",
+        "gemini-neon-in-the-team"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "bd-compare.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-compare.webp",
+          "caption": "The same scene path-traced by Blender on CPU, and drawn live by three.js from a glTF export.",
+          "kind": "comparison"
+        },
+        {
+          "file": "bd-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-map.webp",
+          "caption": "Blender, Unreal and WebGL compared: what each is, whether it needs a GPU, and how it reaches the web.",
+          "kind": "comparison"
+        },
+        {
+          "file": "bd-cycles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-cycles.webp",
+          "caption": "Blender 5.3.1, Cycles on four CPU cores and no GPU: path-traced in 45 seconds in our cloud container.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "blender-without-a-gpu",
+        "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "Blender is a free tool for making 3D whose Cycles renderer runs on CPU; for a team with no GPU and static sites, Blender makes and bakes, and WebGL shows.",
+        "nodes": [
+          {
+            "id": "blender",
+            "label": "Blender",
+            "kind": "example",
+            "summary": "Free GPL tool to make 3D, scriptable in Python."
+          },
+          {
+            "id": "cycles",
+            "label": "Cycles on CPU",
+            "kind": "method",
+            "summary": "Path tracing without a GPU."
+          },
+          {
+            "id": "webgl",
+            "label": "WebGL shows",
+            "kind": "method",
+            "summary": "glTF and baked light in three.js."
+          },
+          {
+            "id": "unreal",
+            "label": "Unreal is an engine",
+            "kind": "claim",
+            "summary": "Needs a GPU, no web export."
+          },
+          {
+            "id": "test",
+            "label": "Tested in our container",
+            "kind": "example",
+            "summary": "Cloth in 5 s, a frame in 45 s."
+          }
+        ],
+        "edges": [
+          {
+            "from": "blender",
+            "to": "cycles",
+            "rel": "extends"
+          },
+          {
+            "from": "cycles",
+            "to": "test",
+            "rel": "produces"
+          },
+          {
+            "from": "blender",
+            "to": "webgl",
+            "rel": "produces"
+          },
+          {
+            "from": "unreal",
+            "to": "webgl",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "knee-vr-in-a-day",
+            "a-galaxy-of-agents",
+            "gemini-neon-in-the-team"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Blender is a tool for making 3D content; Unreal is a place to run it.",
+            "why": "The difference in one line."
+          },
+          {
+            "text": "Code a model writes runs inside Blender with full access",
+            "why": "On agents and Blender."
           }
         ]
       }
@@ -4476,6 +4625,7 @@
         "digital-me-free-and-open"
       ],
       "links_in": [
+        "chatgpt-sessions-sharing-one-vault",
         "gemini-neon-in-the-team",
         "the-studio-for-creatives",
         "outreach-for-the-health-cell",
@@ -5769,6 +5919,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "chatgpt-sessions-sharing-one-vault",
         "claude-skills-pyramid-mapped"
       ],
       "figures": [
@@ -22828,8 +22979,8 @@
         "the-showroom"
       ],
       "links_in": [
-        "gemini-neon-in-the-team",
-        "how-wikipedia-could-pay-its-way"
+        "how-wikipedia-could-pay-its-way",
+        "gemini-neon-in-the-team"
       ],
       "figures": [
         {
@@ -25125,8 +25276,8 @@
         "the-teams-operating-system"
       ],
       "links_in": [
-        "blender-without-a-gpu",
         "an-observatory-for-our-agents",
+        "blender-without-a-gpu",
         "meet-the-a-team",
         "person-graph",
         "one-night-on-mistral",
@@ -45867,6 +46018,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "chatgpt-sessions-sharing-one-vault",
         "what-sealed-opens-up",
         "sealed-on-send",
         "assume-they-get-in",

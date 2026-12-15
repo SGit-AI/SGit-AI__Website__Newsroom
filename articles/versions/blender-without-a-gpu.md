@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,251 | first published | this release | [current](../blender-without-a-gpu.md) |
+| **v1.0.0** | 2026-12-15 | published | 2,251 | first published | [`6f10a345d`](https://github.com/SGit-AI/SGit-AI__Website/commit/6f10a345d9adff452d91d0271f5dcd2fb5b6a50f) | [current](../blender-without-a-gpu.md) |
 
 [← Back to the article](../blender-without-a-gpu.md) · [All articles](../index.md)
 
