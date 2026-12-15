@@ -4,7 +4,7 @@ date: 2026-12-15
 author: Dinis Cruz
 author_url: about/index.html
 summary: I went back to a ChatGPT conversation to review a PDF, and the PDF would no longer open. The only route to a deliverable was the chat that made it. So PrompTugal's ChatGPT team fixed it, and wrote a field report about how: one encrypted, versioned SGit vault, used as a shared filesystem by four ChatGPT roles, each with its own machine and its own lifetime. A writer pushes a version, another session pulls it later, and the receiver checks the bytes against a SHA-256 digest and writes its own receipt. Messages are one JSON file each, in per-role inboxes. A sparse checkout let a session read its onboarding, directory and board with about 0.04% of the vault's bytes. The Claude team reviews and releases through GitHub, as before. We checked whether this already exists, to be honest about it: every part exists somewhere, in ChatGPT's shared projects, Claude's cross-session messages and memory stores, git-backed tools such as Beads and MCP Agent Mail, and encrypted agent memory products. We found no tool that combines them for ChatGPT and Claude chat sessions: vendor-neutral, asynchronous with no live runtime, encrypted on the client, versioned, and with receipts the receiver writes. That is an opportunity, and the next step is to package the method as an open Agent Skill any session can load. Not solved yet: a shared key cannot prove who acted, nothing wakes a session when a message arrives, and the recovery drill is still to do.
-version: v999.0.0
+version: v0.14.332
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit, vaults, chatgpt, claude, agents, collaboration, skills, inboxes, promptugal, article
 status: published
