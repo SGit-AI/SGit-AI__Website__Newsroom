@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.337 · 666 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 667 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 2026-12-15, 11 min. Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.
+- [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](articles/streaming-security-data.md), 2026-12-15, 9 min. Skydive points to the next security products: two live streams read by small, fast models. And one test for vendors: do you improve with each new model?
 
 ## Five more
 
+- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), Agent security & behaviour policies, 2026-12-15, 11 min.
 - [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), The future of news, 2026-12-15, 14 min.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), Working with agents, 2026-12-15, 7 min.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), Working with agents, 2026-12-15, 9 min.
 - [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](articles/the-top-up-came-after-the-value.md), Startups & strategy, 2026-12-14, 7 min.
-- [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](articles/how-wikipedia-could-pay-its-way.md), Startups & strategy, 2026-12-14, 7 min.
 
 ## The last five days
 
-### Tuesday 15 December 2026 (5 articles)
+### Tuesday 15 December 2026 (6 articles)
 
+- Startups & strategy: [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](articles/streaming-security-data.md), 9 min.
 - Working with agents: [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 11 min.
 - Agent security & behaviour policies: [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 11 min.
 - The future of news: [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 14 min.
@@ -121,13 +122,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](articles/it-was-not-ai-that-took-the-musicians-money.md), 2026-12-14.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](articles/a-trusted-brand-is-a-record.md), 2026-12-14.
 
-### [Startups & strategy](sections/strategy/index.md) (251)
+### [Startups & strategy](sections/strategy/index.md) (252)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](articles/streaming-security-data.md), 2026-12-15.
 - [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](articles/the-top-up-came-after-the-value.md), 2026-12-14.
 - [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](articles/how-wikipedia-could-pay-its-way.md), 2026-12-14.
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](articles/from-capital-to-talent.md), 2026-12-14.
 - [Root causes, not another CISO role: a friend asked what I am doing while hacking makes every company look for security experts, and why I think I can have a bigger impact by executing my current strategy than by taking another CISO job right now](articles/root-causes-not-another-ciso-role.md), 2026-12-14.
-- [The studio for creatives: what the knee and the health check show about being the technical engine, the place an expert comes to when they want an agent team to build their idea, with the health check as the first example](articles/the-studio-for-creatives.md), 2026-12-13.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

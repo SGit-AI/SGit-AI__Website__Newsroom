@@ -256,6 +256,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#skydive-an
 
 ### Continued by
 
+- [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](streaming-security-data.md) Skydive points to the next security products: two live streams read by small, fast models. And one test for vendors: do you improve with each new model?
 - [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](crowsnest-and-the-control-layer.md) Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.
 
 [All articles](index.md) · [All graphs](graphs.md)

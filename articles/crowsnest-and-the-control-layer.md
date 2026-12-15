@@ -231,6 +231,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#crowsn
 
 ### Continued by
 
+- [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](streaming-security-data.md) Skydive points to the next security products: two live streams read by small, fast models. And one test for vendors: do you improve with each new model?
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](gemini-on-a-workspace-account.md) Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.
 
 [All articles](index.md) · [All graphs](graphs.md)
