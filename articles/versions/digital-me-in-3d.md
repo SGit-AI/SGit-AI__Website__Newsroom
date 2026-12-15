@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-15 | published | 1,755 | first published | this release | [current](../digital-me-in-3d.md) |
+| **v1.0.0** | 2026-12-15 | published | 1,755 | first published | [`03d6e9794`](https://github.com/SGit-AI/SGit-AI__Website/commit/03d6e9794900184771b878461ba7e69c434400e2) | [current](../digital-me-in-3d.md) |
 
 [← Back to the article](../digital-me-in-3d.md) · [All articles](../index.md)
 

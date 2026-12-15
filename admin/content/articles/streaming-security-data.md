@@ -12,6 +12,8 @@ status: published
 
 !shot ss-streams.webp | images/ | Two live streams, what is happening and what is being done, read by small, fast models that escalate. | figure
 
+!shot ss-hf-streams.webp | images/ | Two rivers into fast scanner gates, a reasoning booth for what they flag, then allow or stop. Made with Nano Banana 3. | concept
+
 ## In short {#in-short}
 
 - **From Skydive.** OpenAI's new agent streams the whole desktop to a model, and checks what it is about to do in real time.
@@ -63,6 +65,8 @@ The product reads the second against the first. Is this action normal in this si
 
 !shot ss-domains.webp | images/ | The same two streams, pointed at five domains: email, network, actions, business activity and information. | figure
 
+!shot ss-hf-domains.webp | images/ | The same two streams piped into five rooms, from email to information. Made with Nano Banana 3. | concept
+
 Change what flows through the two streams and you get a different product:
 - **Email security.** The situation is who normally writes to whom, about what. The action is this email, this link, this request to change bank details.
 - **Network security.** The situation is the normal pattern of each device. The action is this connection, this transfer, this new destination.
@@ -75,6 +79,8 @@ Some of this exists in parts. Abnormal Security builds a behavioural baseline pe
 ## Small models for the bulk of decisions {#small}
 
 !shot ss-evidence.webp | images/ | Small, fast checks already screen everything and escalate the rest: probes, guard models, two tiers. | figure
+
+!shot ss-hf-evidence.webp | images/ | A stack of pixel frames against a light semantic screen that sends only the changes. Made with Nano Banana 3. | concept
 
 The bulk of security decisions do not need a frontier model. They need a fast answer to a narrow question, on every event, and a way to escalate the hard ones. The evidence that small models can do this:
 - **Probes.** Anthropic's next-generation Constitutional Classifiers screen all traffic with a linear probe on the model's own activations, then escalate. They add about 1% of compute, and wrongly refuse 0.05% of harmless queries ([Anthropic](https://www.anthropic.com/research/next-generation-constitutional-classifiers)).
@@ -93,6 +99,8 @@ Skydive is the moment it becomes concrete. My prediction is that security produc
 ## The test for a security product {#test}
 
 !shot ss-test.webp | images/ | The test for any security product: does it get better when a new model ships? | figure
+
+!shot ss-hf-test.webp | images/ | A new model arrives: one product builds a new floor, the other leaves it at the door. Made with Nano Banana 3. | concept
 
 Here is the test I would put to any security product: when OpenAI, Anthropic or Google ship a new model, does your product get better?
 
@@ -126,4 +134,5 @@ It is a large threat and a large opportunity, at the same time.
 - **Screens and streams.** [OSWorld](https://arxiv.org/html/2404.07972v2), [OmniParser V2](https://www.microsoft.com/en-us/research/articles/omniparser-v2-turning-any-llm-into-a-computer-use-agent/), [ScreenAI](https://arxiv.org/abs/2402.04615), [Ferret-UI](https://arxiv.org/abs/2404.05719), [TimeChat-Online](https://arxiv.org/abs/2504.17343), [Gemini video](https://aistudio.google.com/docs/video-understanding), [Playwright MCP](https://playwright.dev/mcp/snapshots).
 - **Small models.** [Anthropic](https://www.anthropic.com/research/next-generation-constitutional-classifiers), [Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M), [ShieldGemma](https://huggingface.co/google/shieldgemma-2b), [Sec-Gemini](https://blog.google/security/google-launches-sec-gemini-v1-new/), [Abnormal](https://abnormal.ai/blog/behavioral-ai), [Darktrace](https://www.darktrace.com/en/network).
 - **The market.** [Gartner](https://www.gartner.com/en/documents/6998666).
+- **Illustrations.** Made with Nano Banana 3 through OpenRouter, from the figures as references.
 - **Our earlier work.** [Skydive and real-time licences](/articles/skydive-and-real-time-licences.html) and [Crowsnest and the control layer](/articles/crowsnest-and-the-control-layer.html).

@@ -10,11 +10,11 @@
 
 # Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.0.0](versions/streaming-security-data.md) · [newsroom v0.14.338](https://newsroom.sgit.ai/admin/versions.html) · securitystreamingskydivesmall-modelsprobessituational-awarenesssemantic-graphscybersecurity-marketopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.1.0, 2 versions](versions/streaming-security-data.md) · [newsroom v0.14.338](https://newsroom.sgit.ai/admin/versions.html) · securitystreamingskydivesmall-modelsprobessituational-awarenesssemantic-graphscybersecurity-marketopen-sourcearticle
 
 ***Abstract:** OpenAI's Skydive streams a live video feed of the whole desktop to a model and checks what it is about to say or do in real time. OpenAI does not say how the video is processed. My hypothesis is that a light model turns the screen into a compact, semantic version of itself, something like a graph of what is on it, and that the model works on the changes, not on every pixel. Public research makes that plausible: a text view of a screen did better than screenshots in one benchmark, and a streaming video model dropped 82.8% of its visual tokens while keeping 98% of its accuracy. Take that idea out of the desktop and you have two streams: one of situational awareness, what is happening, and one of actions, what is being done. Point them at email, the network, agent actions, business activity or information, and the large majority of security decisions on them need far less than a frontier model. Small probes and classifiers already make those calls. This is how I would build the next generation of security products, and I expect them to be ten to a hundred times more capable than today's. The test for any security product is whether it gets better when OpenAI, Anthropic or Google ship a new model. If it does not, that is a problem. The security market is about $244 billion in 2026. My advice to vendors is to move to open source and combine the models with their knowledge of their sector. It is a large threat and a large opportunity.*
 
-Two live streams, what is happening and what is being done, read by small, fast models that escalate.
+Two live streams, what is happening and what is being done, read by small, fast models that escalate.Two rivers into fast scanner gates, a reasoning booth for what they flag, then allow or stop. Made with Nano Banana 3.
 
 ## In short
 
@@ -67,7 +67,7 @@ The product reads the second against the first. Is this action normal in this si
 
 ## Customise the streams
 
-The same two streams, pointed at five domains: email, network, actions, business activity and information.
+The same two streams, pointed at five domains: email, network, actions, business activity and information.The same two streams piped into five rooms, from email to information. Made with Nano Banana 3.
 
 Change what flows through the two streams and you get a different product:
 
@@ -81,7 +81,7 @@ Some of this exists in parts. Abnormal Security builds a behavioural baseline pe
 
 ## Small models for the bulk of decisions
 
-Small, fast checks already screen everything and escalate the rest: probes, guard models, two tiers.
+Small, fast checks already screen everything and escalate the rest: probes, guard models, two tiers.A stack of pixel frames against a light semantic screen that sends only the changes. Made with Nano Banana 3.
 
 The bulk of security decisions do not need a frontier model. They need a fast answer to a narrow question, on every event, and a way to escalate the hard ones. The evidence that small models can do this:
 
@@ -100,7 +100,7 @@ Skydive is the moment it becomes concrete. My prediction is that security produc
 
 ## The test for a security product
 
-The test for any security product: does it get better when a new model ships?
+The test for any security product: does it get better when a new model ships?A new model arrives: one product builds a new floor, the other leaves it at the door. Made with Nano Banana 3.
 
 Here is the test I would put to any security product: when OpenAI, Anthropic or Google ship a new model, does your product get better?
 
@@ -135,6 +135,7 @@ It is a large threat and a large opportunity, at the same time.
 - **Screens and streams.** [OSWorld](https://arxiv.org/html/2404.07972v2), [OmniParser V2](https://www.microsoft.com/en-us/research/articles/omniparser-v2-turning-any-llm-into-a-computer-use-agent/), [ScreenAI](https://arxiv.org/abs/2402.04615), [Ferret-UI](https://arxiv.org/abs/2404.05719), [TimeChat-Online](https://arxiv.org/abs/2504.17343), [Gemini video](https://aistudio.google.com/docs/video-understanding), [Playwright MCP](https://playwright.dev/mcp/snapshots).
 - **Small models.** [Anthropic](https://www.anthropic.com/research/next-generation-constitutional-classifiers), [Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M), [ShieldGemma](https://huggingface.co/google/shieldgemma-2b), [Sec-Gemini](https://blog.google/security/google-launches-sec-gemini-v1-new/), [Abnormal](https://abnormal.ai/blog/behavioral-ai), [Darktrace](https://www.darktrace.com/en/network).
 - **The market.** [Gartner](https://www.gartner.com/en/documents/6998666).
+- **Illustrations.** Made with Nano Banana 3 through OpenRouter, from the figures as references.
 - **Our earlier work.** [Skydive and real-time licences](skydive-and-real-time-licences.md) and [Crowsnest and the control layer](crowsnest-and-the-control-layer.md).
 
 ## Threads
