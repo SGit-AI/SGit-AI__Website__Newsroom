@@ -4,7 +4,7 @@ date: 2026-12-15
 author: Dinis Cruz
 author_url: about/index.html
 summary: On 13 December I wrote about Digital Me, the health check template whose answers live in your own Google account. Two days later it is a different product. The dashboard now opens on a body that turns through 360 degrees, with front, back and inside views and a 2D fallback, and a shape and size you choose yourself. You tap a part of the body and pick a number on one scale from 0 to 10: weakness from 0 to 2, stiffness from 3 to 6, pain from 7 to 10. Each rating is saved straight away as its own encrypted entry in a spreadsheet in your Drive, with an undo, and an over time strip shows how that part has changed. The body is drawn in software, not loaded from a 3D model. The repository went from 108 commits and 58 versions to 287 commits and 205 versions, built by an Agile Cell where a ChatGPT design agent proposes changes as pull requests and a Claude keeper reviews, scans and lands them, with 787 tests passing. It is still a template for test data only, and it is honest about its gaps: the key that unlocks the answers sits unencrypted in the site's hidden Drive folder, and the link for a doctor is not encrypted.
-version: v999.0.0
+version: v0.14.340
 license: https://creativecommons.org/licenses/by/4.0/
 tags: digital-me, health-check, sovereign-web, agile-cell, 3d, encryption, google-drive, chatgpt, claude, follow-up, article
 status: published
