@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: After I shared the article on homes, cells and workplaces, someone in a group chat asked whether I had used Gemini Neon, which they said gave them very good results, and whether our platform could work with models other than Claude; another member said Neon is essential right now. The short answer is yes: our agent teams are defined by the rules and the repository, not the model, and ChatGPT agents already work in them through branches and pull requests. Gemini 4 Neon is Google's new mid-tier frontier model, released on 18 November 2026, with a 1M-token context, built for long, tool-heavy agent work, at US$3 and US$15 per million input and output tokens and with no free API tier. Its main coding home is Antigravity, Google's agent app and CLI, which reads the same AGENTS.md file our agents read. There are three ways a Neon agent could join a cell: an Antigravity session that works on a branch and opens pull requests, reviewed by our Claude agents and landed as one signed commit; Neon as a reviewer in a GitHub Action, with care, because the headless CLI wants to skip its own permission checks; and Neon as a second model behind the API, for checking facts and reviews. The benchmarks are Google's and depend heavily on the harness. This is a debrief and a proposal: we have not run Neon yet.
-version: v999.0.0
+version: v0.14.331
 license: https://creativecommons.org/licenses/by/4.0/
 tags: gemini, antigravity, models, agents, github, multi-model, agile-cells, debrief, proposal, article
 status: published

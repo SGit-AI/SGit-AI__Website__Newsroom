@@ -4,7 +4,7 @@ date: 2026-12-14
 author: Dinis Cruz
 author_url: about/index.html
 summary: ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal. Blender is a free, GPL tool for making 3D: modelling, sculpting, simulation, animation, rendering, compositing and video editing, used for an Oscar-winning film. Underneath, every object lives in a self-describing data model, a dependency graph recomputes only what changed, and the whole of it is scriptable in Python. It has two main renderers: Cycles, a path tracer that runs on a CPU, and EEVEE, a real-time rasteriser that needs a graphics card. Unreal is a different thing, a game engine for real-time worlds, which needs a GPU and no longer exports to the web. So we tested the part that matters: Blender 5.3.1, installed with pip, in this newsroom's own cloud container with four CPU cores and no GPU, simulated a cloth for 45 frames in about 5 seconds and path-traced a 1400 by 700 frame in 45 seconds, then exported the scene as glTF, which three.js drew in a browser. The pattern is clear: Blender makes the asset and the still, WebGL shows it live, and anything the browser cannot compute is baked. And the AI angle is real: Blender is scriptable, and an MCP server with 39,000 stars lets a model drive it.
-version: v999.0.0
+version: v0.14.331
 license: https://creativecommons.org/licenses/by/4.0/
 tags: blender, 3d, webgl, threejs, unreal, rendering, gltf, ci, mcp, debrief, article
 status: published
