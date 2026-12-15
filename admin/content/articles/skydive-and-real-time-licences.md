@@ -12,6 +12,8 @@ status: published
 
 !shot sk-stream.webp | images/ | From a screenshot loop to a live stream, with a safety check between the model and every action. | figure
 
+!shot sk-hf-stream.webp | images/ | Illustrated: screen and voice stream in, and every action passes the checks. Made with Nano Banana 3. | concept
+
 ## In short {#in-short}
 
 - **What it is.** Skydive, launched 14 December, is an agent in the ChatGPT Mac app. It watches the whole screen as live video, hears your voice, and works your apps for you.
@@ -35,6 +37,8 @@ The speed claims, all OpenAI's own:
 - **Over ten times faster** than ChatGPT's existing computer use.
 - **Response time,** how fast it sees something new and clicks on it, 17 times faster at its Default speed and 26 times at its top speed tier.
 - **Tasks on OSWorld 2.1,** a desktop benchmark, take about 2 minutes instead of 11, at similar accuracy.
+
+!shot sk-hf-old-vs-new.webp | images/ | Before and after: a robot photographing its screen, then one watching a live stream. Made with Nano Banana 3. | concept
 
 Who can use it:
 
@@ -148,6 +152,8 @@ Even so, this is a security product: real-time detection of an agent going wrong
 
 !shot sk-lto.webp | images/ | A proposal: each action checked against the licence, fast rules first, an agent reviewer second, then the halt line. | figure
 
+!shot sk-hf-lto.webp | images/ | Real-time licences as a harbour: rules first, reviewers, the ledger and the halt lever. Made with Nano Banana 3. | concept
+
 ### What runs today
 
 Our [Licences to Operate](/articles/give-your-agents-a-licence.html) are checked when a session starts:
@@ -182,6 +188,8 @@ We have the parts: the licence as data, the ledger, the reviewers, the hooks, si
 ## Why this shakes the security market {#market}
 
 !shot sk-market.webp | images/ | Security today reads logs after the event; an agent-speed monitor reads intent and action before it happens. | figure
+
+!shot sk-hf-market.webp | images/ | Reading yesterday's logs, or deciding before the action. Made with Nano Banana 3. | concept
 
 A large part of the cyber security market is built on reading what happened:
 - logs collected after the event;
@@ -219,4 +227,4 @@ Research agents and I read:
 - the press coverage, cited inline;
 - the sources on Claude, Microsoft and Apple linked above.
 
-Quotes from OpenAI were checked against its pages on 15 December 2026.
+Quotes from OpenAI were checked against its pages on 15 December 2026. The illustrations were made with Google's Nano Banana 3 through OpenRouter, using our own figures as references: 19 images for about US$1.09 across both of the day's articles, eight kept after a check of every word in them.

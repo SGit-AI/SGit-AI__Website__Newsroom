@@ -10,11 +10,11 @@
 
 # Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.0.0](versions/skydive-and-real-time-licences.md) · [newsroom v0.14.334](https://newsroom.sgit.ai/admin/versions.html) · skydiveopenaicomputer-useaccessibilityremote-controlsecuritymonitoringlicence-to-operateagent-behaviour-policyprompt-injectionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.1.0, 2 versions](versions/skydive-and-real-time-licences.md) · [newsroom v0.14.334](https://newsroom.sgit.ai/admin/versions.html) · skydiveopenaicomputer-useaccessibilityremote-controlsecuritymonitoringlicence-to-operateagent-behaviour-policyprompt-injectionarticle
 
 ***Abstract:** On 14 December OpenAI launched Skydive, an agent in the ChatGPT desktop app for Mac that sees the screen as a continuous video stream, listens to your voice as audio tokens, and clicks, types and moves between apps for you. OpenAI says it is over ten times faster than its earlier computer use. A friend sent me the launch and I replied with three points. Accessibility is the big one, above all combined with remote work. Software built for one language and culture becomes usable by many more people. And this arrives before apps become agent native, which raises the question of why the agent is clicking at all. Skydive is the next step on a road we have watched for two years: Claude's computer use, the Remote Control I use every day, Microsoft's Recall and Copilot Actions, Apple's on-screen Siri. Two details matter for us. It runs on GPT-6.1 Terra, not on GPT-6.3 Astra, the flagship OpenAI released days earlier: speed beat peak capability. And to keep up, OpenAI rebuilt its safety monitors to check each response and action in real time, before it happens, with fast probes and a second-tier reasoning check. That is the idea I want for our Agent Behaviour Policies and Licences to Operate: a licence checked on every action, not once per session. If it works, it changes a large part of the security market, which is built to read logs after the event.*
 
-From a screenshot loop to a live stream, with a safety check between the model and every action.
+From a screenshot loop to a live stream, with a safety check between the model and every action.Illustrated: screen and voice stream in, and every action passes the checks. Made with Nano Banana 3.
 
 ## In short
 
@@ -39,6 +39,7 @@ The speed claims, all OpenAI's own:
 - **Over ten times faster** than ChatGPT's existing computer use.
 - **Response time,** how fast it sees something new and clicks on it, 17 times faster at its Default speed and 26 times at its top speed tier.
 - **Tasks on OSWorld 2.1,** a desktop benchmark, take about 2 minutes instead of 11, at similar accuracy.
+Before and after: a robot photographing its screen, then one watching a live stream. Made with Nano Banana 3.
 
 Who can use it:
 
@@ -159,7 +160,7 @@ Even so, this is a security product: real-time detection of an agent going wrong
 
 ## Real-time licences: what we should take from it
 
-A proposal: each action checked against the licence, fast rules first, an agent reviewer second, then the halt line.
+A proposal: each action checked against the licence, fast rules first, an agent reviewer second, then the halt line.Real-time licences as a harbour: rules first, reviewers, the ledger and the halt lever. Made with Nano Banana 3.
 
 ### What runs today
 
@@ -200,7 +201,7 @@ We have the parts: the licence as data, the ledger, the reviewers, the hooks, si
 
 ## Why this shakes the security market
 
-Security today reads logs after the event; an agent-speed monitor reads intent and action before it happens.
+Security today reads logs after the event; an agent-speed monitor reads intent and action before it happens.Reading yesterday's logs, or deciding before the action. Made with Nano Banana 3.
 
 A large part of the cyber security market is built on reading what happened:
 
@@ -240,7 +241,7 @@ Research agents and I read:
 - the press coverage, cited inline;
 - the sources on Claude, Microsoft and Apple linked above.
 
-Quotes from OpenAI were checked against its pages on 15 December 2026.
+Quotes from OpenAI were checked against its pages on 15 December 2026. The illustrations were made with Google's Nano Banana 3 through OpenRouter, using our own figures as references: 19 images for about US$1.09 across both of the day's articles, eight kept after a check of every word in them.
 
 ## Threads
 

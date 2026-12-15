@@ -12,6 +12,8 @@ status: published
 
 !shot cn-layer.webp | images/ | The control layer: outside the agent and its harness, turning policies into checks, evidence and decisions. | figure
 
+!shot cn-hf-layer.webp | images/ | The crow's nest over the harness: contracts, checks, evidence and decisions. Made with Nano Banana 3. | concept
+
 ## In short {#in-short}
 
 - **The briefing.** Robert Erenberg-Andersen, founder and CEO of Crowsnest, walked me through their product today.
@@ -100,6 +102,8 @@ That is why companies like Crowsnest exist. Our part is to write the policy, in 
 
 !shot cn-map.webp | images/ | One action, one contract, the controls it meets, and the frameworks those controls belong to. | figure
 
+!shot cn-hf-map.webp | images/ | An action to a standard as a rail map: release, contract, controls, frameworks. Made with Nano Banana 3. | concept
+
 The second idea I like is mapping. Crowsnest maps each check to the controls of the frameworks it supports, and Robert described going further: maps and graphs of standards, so that when an action is taken you can say which parts of which standards it meets. If you do this, you comply with X, Y and Z, and here is the evidence.
 
 That connects directly to work we have published:
@@ -121,6 +125,8 @@ They do not have a SaaS offering. We do not need one either to connect the dots.
 
 !shot cn-twin.webp | images/ | An open twin of part of the control layer, built from public pages and the briefing, ready to swap for the real thing. | figure
 
+!shot cn-hf-twin.webp | images/ | The open twin beside the on-prem engine, the same four plugs in each. Made with Nano Banana 3. | concept
+
 Crowsnest is not open source yet. So I propose we build a digital twin: an open simulation of part of their platform, made from their public pages and what Robert told us. It would be one of the Factory deliveries, like the ones in [The cell borrows its experts](/articles/the-cell-borrows-its-experts.html). We have built twins before: of AWS in [AWS from the vault](/articles/aws-from-the-vault.html), and of an invented retailer and bank.
 
 The twin would have four parts:
@@ -135,6 +141,8 @@ The rule for the twin: same shape as the real thing, so that where Crowsnest can
 ## Four use cases to start {#use-cases}
 
 !shot cn-uses.webp | images/ | Four first use cases from our own agents, each with a contract, where it is checked and the evidence it leaves. | figure
+
+!shot cn-hf-uses.webp | images/ | The four use cases as scenes: gate, live licence, locked checks, recorded yes. Made with Nano Banana 3. | concept
 
 Each of these is real, runs today, and has a weak spot that a control layer outside the agent would fix.
 
@@ -185,4 +193,4 @@ First steps:
 
 A voice memo of mine on 15 December 2026, recorded during the briefing with Robert Erenberg-Andersen of Crowsnest, who was there when I recorded it. Written by this site's agent in the voice of this site; the argument and the editorial responsibility are mine.
 
-The facts about Crowsnest are from its [site](https://www.crowsnestsecurity.com/), [about page](https://www.crowsnestsecurity.com/about), [pricing](https://www.crowsnestsecurity.com/pricing), [AI and SDLC page](https://www.crowsnestsecurity.com/solutions/ai-sdlc-security-validations), [blog](https://www.crowsnestsecurity.com/blog/the-fridge-was-set-to-cold) and [GitHub](https://github.com/crowsnest-security), read on 15 December 2026. Our own work is linked inline.
+The facts about Crowsnest are from its [site](https://www.crowsnestsecurity.com/), [about page](https://www.crowsnestsecurity.com/about), [pricing](https://www.crowsnestsecurity.com/pricing), [AI and SDLC page](https://www.crowsnestsecurity.com/solutions/ai-sdlc-security-validations), [blog](https://www.crowsnestsecurity.com/blog/the-fridge-was-set-to-cold) and [GitHub](https://github.com/crowsnest-security), read on 15 December 2026. Our own work is linked inline. The illustrations were made with Google's Nano Banana 3 through OpenRouter, from our own figures, and every word in them was checked against those figures.

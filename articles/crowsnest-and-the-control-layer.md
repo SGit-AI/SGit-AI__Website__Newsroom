@@ -10,11 +10,11 @@
 
 # Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.0.0](versions/crowsnest-and-the-control-layer.md) · [newsroom v0.14.335](https://newsroom.sgit.ai/admin/versions.html) · crowsnestcontrol-layerenforcement-as-codepolicy-as-codecompliancestandards-mappingagent-behaviour-policylicence-to-operatedigital-twindebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.1.0, 2 versions](versions/crowsnest-and-the-control-layer.md) · [newsroom v0.14.335](https://newsroom.sgit.ai/admin/versions.html) · crowsnestcontrol-layerenforcement-as-codepolicy-as-codecompliancestandards-mappingagent-behaviour-policylicence-to-operatedigital-twindebriefarticle
 
 ***Abstract:** Today I was briefed by Robert Erenberg-Andersen, founder and CEO of Crowsnest. My reading of what they do is that they work on the control layer. That is the thing outside the agent that takes a policy, such as one of our Agent Behaviour Policies, and checks that it is still valid and still being kept. It tracks decisions and helps make them. Their own pages call it a security contract engine: you write a contract in plain language, a framework template or code; it connects to your systems through APIs, webhooks or agents; and it checks every contract on every change and keeps the evidence. It maps that evidence to fifteen frameworks, from ISO 27001 and DORA to NIST and NIS2, and every plan runs on the customer's own infrastructure with an on-prem AI model. There is no SaaS. Two ideas in it matter for us. The first is enforcement as code, which we have been building ourselves in a secure harness, hooks and a sidecar repository, and would rather not maintain alone. The second is mapping actions to standards, so that doing a thing shows which controls it meets. Their code is not open yet, so I propose we build an open digital twin of part of their platform as one of our deliveries. I also propose four first use cases from our own agents: the publishing gate, the licences of our powerful agents, agents changing the pipeline that checks them, and recording my yes.*
 
-The control layer: outside the agent and its harness, turning policies into checks, evidence and decisions.
+The control layer: outside the agent and its harness, turning policies into checks, evidence and decisions.The crow's nest over the harness: contracts, checks, evidence and decisions. Made with Nano Banana 3.
 
 ## In short
 
@@ -106,7 +106,7 @@ That is why companies like Crowsnest exist. Our part is to write the policy, in 
 
 ## From an action to a standard
 
-One action, one contract, the controls it meets, and the frameworks those controls belong to.
+One action, one contract, the controls it meets, and the frameworks those controls belong to.An action to a standard as a rail map: release, contract, controls, frameworks. Made with Nano Banana 3.
 
 The second idea I like is mapping. Crowsnest maps each check to the controls of the frameworks it supports, and Robert described going further: maps and graphs of standards, so that when an action is taken you can say which parts of which standards it meets. If you do this, you comply with X, Y and Z, and here is the evidence.
 
@@ -129,7 +129,7 @@ They do not have a SaaS offering. We do not need one either to connect the dots.
 
 ## A digital twin of the control layer
 
-An open twin of part of the control layer, built from public pages and the briefing, ready to swap for the real thing.
+An open twin of part of the control layer, built from public pages and the briefing, ready to swap for the real thing.The open twin beside the on-prem engine, the same four plugs in each. Made with Nano Banana 3.
 
 Crowsnest is not open source yet. So I propose we build a digital twin: an open simulation of part of their platform, made from their public pages and what Robert told us. It would be one of the Factory deliveries, like the ones in [The cell borrows its experts](the-cell-borrows-its-experts.md). We have built twins before: of AWS in [AWS from the vault](aws-from-the-vault.md), and of an invented retailer and bank.
 
@@ -144,7 +144,7 @@ The rule for the twin: same shape as the real thing, so that where Crowsnest can
 
 ## Four use cases to start
 
-Four first use cases from our own agents, each with a contract, where it is checked and the evidence it leaves.
+Four first use cases from our own agents, each with a contract, where it is checked and the evidence it leaves.The four use cases as scenes: gate, live licence, locked checks, recorded yes. Made with Nano Banana 3.
 
 Each of these is real, runs today, and has a weak spot that a control layer outside the agent would fix.
 
@@ -191,7 +191,7 @@ First steps:
 
 A voice memo of mine on 15 December 2026, recorded during the briefing with Robert Erenberg-Andersen of Crowsnest, who was there when I recorded it. Written by this site's agent in the voice of this site; the argument and the editorial responsibility are mine.
 
-The facts about Crowsnest are from its [site](https://www.crowsnestsecurity.com/), [about page](https://www.crowsnestsecurity.com/about), [pricing](https://www.crowsnestsecurity.com/pricing), [AI and SDLC page](https://www.crowsnestsecurity.com/solutions/ai-sdlc-security-validations), [blog](https://www.crowsnestsecurity.com/blog/the-fridge-was-set-to-cold) and [GitHub](https://github.com/crowsnest-security), read on 15 December 2026. Our own work is linked inline.
+The facts about Crowsnest are from its [site](https://www.crowsnestsecurity.com/), [about page](https://www.crowsnestsecurity.com/about), [pricing](https://www.crowsnestsecurity.com/pricing), [AI and SDLC page](https://www.crowsnestsecurity.com/solutions/ai-sdlc-security-validations), [blog](https://www.crowsnestsecurity.com/blog/the-fridge-was-set-to-cold) and [GitHub](https://github.com/crowsnest-security), read on 15 December 2026. Our own work is linked inline. The illustrations were made with Google's Nano Banana 3 through OpenRouter, from our own figures, and every word in them was checked against those figures.
 
 ## Threads
 
