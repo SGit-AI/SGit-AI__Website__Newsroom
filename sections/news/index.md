@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-93 articles, newest first.
+94 articles, newest first.
 
 ## December 2026
 
+- [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](../../articles/skydive-and-real-time-licences.md), 2026-12-15, 14 min.
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](../../articles/a-library-of-songs-voices-and-accents.md), 2026-12-14, 7 min.
 - [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](../../articles/more-on-coffee-than-on-ai.md), 2026-12-14, 5 min.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](../../articles/it-was-not-ai-that-took-the-musicians-money.md), 2026-12-14, 20 min.

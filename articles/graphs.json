@@ -55,6 +55,166 @@
   ],
   "articles": [
     {
+      "slug": "skydive-and-real-time-licences",
+      "title": "Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action",
+      "date": "2026-12-15",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/skydive-and-real-time-licences.html",
+      "markdown": "https://newsroom.sgit.ai/articles/skydive-and-real-time-licences.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/skydive-and-real-time-licences.webp",
+      "teaser": "OpenAI's Skydive watches the screen as live video and acts at the speed of speech. Its real-time monitors are the idea our licences need.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "skydive",
+        "openai",
+        "computer-use",
+        "accessibility",
+        "remote-control",
+        "security",
+        "monitoring",
+        "licence-to-operate",
+        "agent-behaviour-policy",
+        "prompt-injection",
+        "article"
+      ],
+      "links_out": [
+        "an-agent-that-may-only-chat",
+        "the-licence-agent",
+        "give-your-agents-a-licence",
+        "are-hooks-the-sweet-spot"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "sk-stream.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sk-stream.webp",
+          "caption": "From a screenshot loop to a live stream, with a safety check between the model and every action.",
+          "kind": "figure"
+        },
+        {
+          "file": "sk-lineage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sk-lineage.webp",
+          "caption": "Two years of agents that see a screen: Claude, Microsoft, Apple and OpenAI, to Skydive.",
+          "kind": "figure"
+        },
+        {
+          "file": "sk-monitors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sk-monitors.webp",
+          "caption": "OpenAI's two-tier safeguards: a fast probe on every step, a reasoning check on what it flags, before the action runs.",
+          "kind": "figure"
+        },
+        {
+          "file": "sk-lto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sk-lto.webp",
+          "caption": "A proposal: each action checked against the licence, fast rules first, an agent reviewer second, then the halt line.",
+          "kind": "figure"
+        },
+        {
+          "file": "sk-market.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sk-market.webp",
+          "caption": "Security today reads logs after the event; an agent-speed monitor reads intent and action before it happens.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "skydive-and-real-time-licences",
+        "teaser": "OpenAI's Skydive watches the screen as live video and acts at the speed of speech. Its real-time monitors are the idea our licences need.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Skydive makes computer use fast enough that OpenAI had to put safety monitors in line with every action; the same pattern, applied to Licences to Operate and behaviour policies, moves security from reading logs to deciding before the action.",
+        "nodes": [
+          {
+            "id": "skydive",
+            "label": "Skydive",
+            "kind": "example",
+            "summary": "A live-stream computer-use agent, over ten times faster."
+          },
+          {
+            "id": "access",
+            "label": "Accessibility and language",
+            "kind": "claim",
+            "summary": "A computer driven by speech opens software to many more people."
+          },
+          {
+            "id": "terra",
+            "label": "Not the frontier model",
+            "kind": "claim",
+            "summary": "It runs on GPT-6.1 Terra, not GPT-6.3 Astra."
+          },
+          {
+            "id": "monitors",
+            "label": "Monitors in line",
+            "kind": "method",
+            "summary": "Fast probes and a reasoning check before each action."
+          },
+          {
+            "id": "rtlto",
+            "label": "Real-time licences",
+            "kind": "method",
+            "summary": "Licences and policies checked on every action."
+          },
+          {
+            "id": "market",
+            "label": "Security market shift",
+            "kind": "claim",
+            "summary": "From logs after the event to decisions before it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "skydive",
+            "to": "access",
+            "rel": "produces"
+          },
+          {
+            "from": "skydive",
+            "to": "terra",
+            "rel": "extends"
+          },
+          {
+            "from": "skydive",
+            "to": "monitors",
+            "rel": "produces"
+          },
+          {
+            "from": "monitors",
+            "to": "rtlto",
+            "rel": "produces"
+          },
+          {
+            "from": "rtlto",
+            "to": "market",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-licence-agent",
+            "give-your-agents-a-licence",
+            "are-hooks-the-sweet-spot",
+            "an-agent-that-may-only-chat"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Remote Control moves the human away from the keyboard. Skydive moves the keyboard away from the human.",
+            "why": "Lineage."
+          },
+          {
+            "text": "For work that runs in a loop, the model that answers in time beats the model that answers a little better, later.",
+            "why": "Why Terra."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-film-brief-for-blender",
       "title": "A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other",
       "date": "2026-12-15",
@@ -8396,6 +8556,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "skydive-and-real-time-licences",
         "insuring-agents-from-the-record-up",
         "a-home-a-cell-and-a-workplace",
         "root-causes-not-another-ciso-role",
@@ -10749,6 +10910,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "skydive-and-real-time-licences",
         "a-film-brief-for-blender",
         "a-grant-is-not-an-identity",
         "which-person-answers-for-it",
@@ -69138,6 +69300,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "skydive-and-real-time-licences",
         "a-credit-score-for-agents",
         "a-payout-for-every-row"
       ],
@@ -100751,6 +100914,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "skydive-and-real-time-licences",
         "multica-debriefed",
         "four-principles-in-one-file",
         "redberry-debriefed",

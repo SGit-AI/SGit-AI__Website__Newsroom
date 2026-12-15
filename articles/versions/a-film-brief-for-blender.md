@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-15 | published | 1,916 | first published | this release | [current](../a-film-brief-for-blender.md) |
+| **v1.0.0** | 2026-12-15 | published | 1,916 | first published | [`05c4d60ba`](https://github.com/SGit-AI/SGit-AI__Website/commit/05c4d60ba35df522a510a594b3e559b1f2a6da14) | [current](../a-film-brief-for-blender.md) |
 
 [← Back to the article](../a-film-brief-for-blender.md) · [All articles](../index.md)
 
