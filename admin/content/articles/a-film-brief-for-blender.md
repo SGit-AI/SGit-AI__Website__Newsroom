@@ -4,7 +4,7 @@ date: 2026-12-15
 author: Dinis Cruz
 author_url: about/index.html
 summary: The PrompTugal ChatGPT team used Blender to make a one-minute film: a Portuguese research station on Mars has been silent for seventeen years, an investigator follows the trail, finds a sign saying gone for coffee, back soon, and inside the whole crew is watching Benfica against Porto, still waiting for the video referee. It is funny, it is Portuguese to the bone, and it was made by an agent driving Blender, a full article on how will follow. It made me think about what else this can explain. Our agent behaviour policies, Licences to Operate and onboarding are abstract on a page, and they are spatial by nature: doors, desks, badges, lanes and a red line. So this is a brief, for ChatGPT and Blender, for a game-style world called Porto Agente, where each place stands for one part of how our agents work: an arrivals dock where a session starts and a key pair is cut, a guild hall for the role home, a licence office with four reviewer desks and a stamp, a halt line every check reads first, a workshop with floor zones in green, amber and red, a shipyard where only reviewed, signed work leaves, and mail lanes with sealed envelopes running through it all. A first film of about 90 seconds, in ten beats, made of one script per scene, with the same assets shipped to the web as glTF so the world can also be explored. And rules for the film agent itself: nothing real that is private, no keys on screen, and every claim true to what we run today.
-version: v999.0.0
+version: v0.14.333
 license: https://creativecommons.org/licenses/by/4.0/
 tags: blender, chatgpt, film, brief, agent-behaviour-policy, licence-to-operate, onboarding, game, 3d, promptugal, article
 status: published
