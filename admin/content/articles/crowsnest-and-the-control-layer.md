@@ -4,7 +4,7 @@ date: 2026-12-15
 author: Dinis Cruz
 author_url: about/index.html
 summary: Today I was briefed by Robert Erenberg-Andersen, founder and CEO of Crowsnest. My reading of what they do is that they work on the control layer. That is the thing outside the agent that takes a policy, such as one of our Agent Behaviour Policies, and checks that it is still valid and still being kept. It tracks decisions and helps make them. Their own pages call it a security contract engine: you write a contract in plain language, a framework template or code; it connects to your systems through APIs, webhooks or agents; and it checks every contract on every change and keeps the evidence. It maps that evidence to fifteen frameworks, from ISO 27001 and DORA to NIST and NIS2, and every plan runs on the customer's own infrastructure with an on-prem AI model. There is no SaaS. Two ideas in it matter for us. The first is enforcement as code, which we have been building ourselves in a secure harness, hooks and a sidecar repository, and would rather not maintain alone. The second is mapping actions to standards, so that doing a thing shows which controls it meets. Their code is not open yet, so I propose we build an open digital twin of part of their platform as one of our deliveries. I also propose four first use cases from our own agents: the publishing gate, the licences of our powerful agents, agents changing the pipeline that checks them, and recording my yes.
-version: v999.0.0
+version: v0.14.335
 license: https://creativecommons.org/licenses/by/4.0/
 tags: crowsnest, control-layer, enforcement-as-code, policy-as-code, compliance, standards-mapping, agent-behaviour-policy, licence-to-operate, digital-twin, debrief, article
 status: published
