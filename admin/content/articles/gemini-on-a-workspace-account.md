@@ -4,7 +4,7 @@ date: 2026-12-15
 author: Dinis Cruz
 author_url: about/index.html
 summary: After the article on Gemini Neon in the team, I tried to work out how to bring Gemini and Antigravity in the way we already bring in Claude and ChatGPT. Every account we have is on Google Workspace Business Starter, which we use for sign-in and storage. I have no personal Google accounts. I expected to buy seats, assign them to people and to agent accounts, and have those agents work in the cloud through our repositories and vaults, not on my laptop. That is not how it works today. Google sells AI through three separate worlds: consumer plans for personal accounts, Workspace editions and add-ons, and Google Cloud. Antigravity's paid limits live in the first and the third. Workspace accounts get only a starter quota, and the AI add-on that raises Gemini limits cannot be bought on Business Starter. Some of my assumptions were wrong. Editions can be mixed per user through Google sales or a partner, and Business Starter already has basic access to Neon in the Gemini app. This article maps the cloud routes that exist, the dead ends, and the first step I would take: an API key on a paid Cloud project, used by an agent that works through branches and pull requests.
-version: v999.0.0
+version: v0.14.339
 license: https://creativecommons.org/licenses/by/4.0/
 tags: gemini, gemini-4-neon, antigravity, google-workspace, licensing, seats, agent-accounts, cloud-agents, follow-up, article
 status: published
