@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom</title>
+<meta name="description" content="ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal. Blender is a free, GPL tool for making 3D: modelling, sculpting, simulation, animation, rendering, compositing and video editing, used for an Oscar-winning film. Underneath, every object lives in a self-describing data model, a dependency graph recomputes only what changed, and the whole of it is scriptable in Python. It has two main renderers: Cycles, a path tracer that runs on a CPU, and EEVEE, a real-time rasteriser that needs a graphics card. Unreal is a different thing, a game engine for real-time worlds, which needs a GPU and no longer exports to the web. So we tested the part that matters: Blender 5.3.1, installed with pip, in this newsroom's own cloud container with four CPU cores and no GPU, simulated a cloth for 45 frames in about 5 seconds and path-traced a 1400 by 700 frame in 45 seconds, then exported the scene as glTF, which three.js drew in a browser. The pattern is clear: Blender makes the asset and the still, WebGL shows it live, and anything the browser cannot compute is baked. And the AI angle is real: Blender is scriptable, and an MCP server with 39,000 stars lets a model drive it.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/blender-without-a-gpu.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/blender-without-a-gpu.html">
+<meta property="og:title" content="Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom">
+<meta property="og:description" content="ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal. Blender is a free, GPL tool for making 3D: modelling, sculpting, simulation, animation, rendering, compositing and video editing, used for an Oscar-winning film. Underneath, every object lives in a self-describing data model, a dependency graph recomputes only what changed, and the whole of it is scriptable in Python. It has two main renderers: Cycles, a path tracer that runs on a CPU, and EEVEE, a real-time rasteriser that needs a graphics card. Unreal is a different thing, a game engine for real-time worlds, which needs a GPU and no longer exports to the web. So we tested the part that matters: Blender 5.3.1, installed with pip, in this newsroom's own cloud container with four CPU cores and no GPU, simulated a cloth for 45 frames in about 5 seconds and path-traced a 1400 by 700 frame in 45 seconds, then exported the scene as glTF, which three.js drew in a browser. The pattern is clear: Blender makes the asset and the still, WebGL shows it live, and anything the browser cannot compute is baked. And the AI angle is real: Blender is scriptable, and an MCP server with 39,000 stars lets a model drive it.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/blender-without-a-gpu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/blender-without-a-gpu.jpg">
+<link rel="alternate" type="text/markdown" href="blender-without-a-gpu.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom", "headline": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom", "description": "ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal. Blender is a free, GPL tool for making 3D: modelling, sculpting, simulation, animation, rendering, compositing and video editing, used for an Oscar-winning film. Underneath, every object lives in a self-describing data model, a dependency graph recomputes only what changed, and the whole of it is scriptable in Python. It has two main renderers: Cycles, a path tracer that runs on a CPU, and EEVEE, a real-time rasteriser that needs a graphics card. Unreal is a different thing, a game engine for real-time worlds, which needs a GPU and no longer exports to the web. So we tested the part that matters: Blender 5.3.1, installed with pip, in this newsroom's own cloud container with four CPU cores and no GPU, simulated a cloth for 45 frames in about 5 seconds and path-traced a 1400 by 700 frame in 45 seconds, then exported the scene as glTF, which three.js drew in a browser. The pattern is clear: Blender makes the asset and the still, WebGL shows it live, and anything the browser cannot compute is baked. And the AI angle is real: Blender is scriptable, and an MCP server with 39,000 stars lets a model drive it.", "url": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/news/index.html">The future of news</a> / Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds</p>
+ <h1>Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-14 &middot; <a href="versions/blender-without-a-gpu.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">blender</span><span class="chip">3d</span><span class="chip">webgl</span><span class="chip">threejs</span><span class="chip">unreal</span><span class="chip">rendering</span><span class="chip">gltf</span><span class="chip">ci</span><span class="chip">mcp</span><span class="chip">debrief</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/news/index.html" style="--sc:#7C3AED">The future of news</a> <span class="dim">93 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal. Blender is a free, GPL tool for making 3D: modelling, sculpting, simulation, animation, rendering, compositing and video editing, used for an Oscar-winning film. Underneath, every object lives in a self-describing data model, a dependency graph recomputes only what changed, and the whole of it is scriptable in Python. It has two main renderers: Cycles, a path tracer that runs on a CPU, and EEVEE, a real-time rasteriser that needs a graphics card. Unreal is a different thing, a game engine for real-time worlds, which needs a GPU and no longer exports to the web. So we tested the part that matters: Blender 5.3.1, installed with pip, in this newsroom's own cloud container with four CPU cores and no GPU, simulated a cloth for 45 frames in about 5 seconds and path-traced a 1400 by 700 frame in 45 seconds, then exported the scene as glTF, which three.js drew in a browser. The pattern is clear: Blender makes the asset and the still, WebGL shows it live, and anything the browser cannot compute is baked. And the AI angle is real: Blender is scriptable, and an MCP server with 39,000 stars lets a model drive it.</em></p>
+<figure class="shot" data-shot="bd-compare.webp" data-dir="images/" data-alt="The same scene path-traced by Blender on CPU, and drawn live by three.js from a glTF export." data-kind="comparison"><figcaption>The same scene path-traced by Blender on CPU, and drawn live by three.js from a glTF export.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The question.</b> ChatGPT proposed Blender; what can it do for a team with no GPU and static sites?</li>
+<li><b>Blender makes 3D.</b> Model, sculpt, simulate, animate, render, composite and edit, free under the GPL.</li>
+<li><b>Inside, it is data and Python.</b> A self-describing data model, a dependency graph, and a Python API over all of it.</li>
+<li><b>Two renderers.</b> Cycles path-traces on a CPU; EEVEE is real time and needs a graphics card.</li>
+<li><b>Unreal is a game engine.</b> It needs a GPU and no longer exports to the web.</li>
+<li><b>We tested it.</b> In our own container, no GPU: a cloth simulation in about 5 seconds, a path-traced frame in 45.</li>
+<li><b>Blender makes, the browser shows.</b> Export as glTF, bake what WebGL cannot compute.</li>
+<li><b>Models can drive it.</b> Everything is Python, and an MCP server lets an agent work in Blender.</li>
+</ul>
+<h2 id="question">The question</h2>
+<p>A ChatGPT agent proposed Blender for our 3D work, and I realised I did not know what that would mean for us. Our constraints are specific: our agents run in cloud containers and GitHub Actions, with no GPU; we publish static websites; our 3D today is WebGL in the browser, as on <a href="knee-vr-in-a-day.html">Knee VR</a> and <a href="a-galaxy-of-agents.html">the Galaxy</a>; and we cannot run Unreal Engine. So this is a debrief: what Blender is, how it works, what it can do that WebGL cannot, how it compares with Unreal, and whether it runs where we run.</p>
+<h2 id="what">What Blender is</h2>
+<p>Blender is a free, open-source program for making 3D, released under the GPL. Its manual is clear about what the licence covers: you may use it "for any purpose", modify it, copy it and distribute it, and the licence covers the program, not the artwork you make with it. It is developed by the Blender Foundation and Blender Institute, with <a href="https://developer.blender.org/docs/handbook/release_process/release_cycle/">three stable releases a year</a>, one of which is supported for two years. The <a href="https://developer.blender.org/docs/release_notes/">current release</a> is Blender 5.3, from 10 November 2026; 5.2 is the long-term support version.</p>
+<p>It is funded in large part by its users. On 14 December, the <a href="https://fund.blender.org/">Development Fund</a> showed US$329,230 a month, from 7,925 individuals and 46 companies. In January 2026 Netflix Animation Studios became a patron at €240,000 a year, <a href="https://www.cgchannel.com/2026/01/netflix-donates-e240000year-to-the-blender-development-fund/">CG Channel reported</a>.</p>
+<p>What it does is broad: modelling, sculpting, rigging and animation, physics simulation of cloth, fluids and smoke, geometry nodes for procedural modelling, 2D animation with Grease Pencil, rendering, compositing and a video editor. A studio can make a whole film in it, and some have.</p>
+<h2 id="inside">How it works inside</h2>
+<p>Three ideas explain how Blender works.</p>
+<p><b>The data model.</b> Everything in a scene, every mesh, material, camera and keyframe, is a data block, and a <code>.blend</code> file stores them in a format that describes itself, so a file carries the definition of its own structures. Blender calls this layer <a href="https://developer.blender.org/docs/features/core/dna/">DNA</a>.</p>
+<p><b>The access layer.</b> On top of DNA sits <a href="https://developer.blender.org/docs/features/core/rna/">RNA</a>, which is "used to drive the UI, animation system, library overrides, and the Python API (bpy)." The practical consequence: anything you can click in the interface, a Python script can do. That is why an agent can work in Blender at all.</p>
+<p><b>The dependency graph.</b> When you move an object or change a modifier, Blender's <a href="https://developer.blender.org/docs/features/core/depsgraph/">depsgraph</a> "only updates what was dependent on the modified value." Modifiers, constraints, simulations and drivers form a graph, and only the affected part is recomputed.</p>
+<p>Then the renderers. <b>Cycles</b> is a path tracer: it follows rays of light as they bounce, refract and scatter, which is why glass bends what is behind it and light bleeds colour from one surface onto the next. It runs on a CPU, or on NVIDIA, AMD, Intel or Apple graphics. <b>EEVEE</b> is a rasteriser, like a game engine; its manual says it "is not a path tracer", and that "Cycles will always provide more physically accurate renders." It is fast, it was rewritten in Blender 4.2, and it needs a graphics card.</p>
+<h2 id="webgl">What it can do that WebGL cannot</h2>
+<p>WebGL, through libraries such as three.js, draws 3D in the browser, live, on any device. That is its strength, and it is the opposite job. Each frame must be ready in about 16 milliseconds, so it cannot follow light through hundreds of bounces, run a cloth or fluid simulation of any size, sculpt millions of polygons, or composite and edit video.</p>
+<p>Blender can do all of those, because it is not in a hurry. A frame can take seconds or hours. So the pattern, used across games and the web, is to do the expensive work in Blender and hand the browser the results: meshes, textures, animation clips, and lighting baked into textures. Cycles can <a href="https://docs.blender.org/manual/en/latest/render/cycles/baking.html">bake</a> "light maps to provide global illumination" for export. The bridge is glTF 2.0, the open format for 3D on the web; Blender's <a href="https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html">exporter</a>, maintained with Khronos, can compress meshes with Draco. One detail shows why baking matters: the exporter notes that Blender's "Area light type and World lighting are not supported by glTF, and will be ignored during export".</p>
+<h2 id="unreal">Why it is not Unreal</h2>
+<p>Unreal Engine is a game engine: a runtime for interactive worlds, with real-time global illumination and streamed geometry. Blender is a tool for making 3D content; Unreal is a place to run it. Many studios use both: model in Blender, play in Unreal.</p>
+<p>For us, Unreal has two hard limits. It needs a GPU, and we have none. And it no longer builds for the browser: its HTML5 output was deprecated in version 4.23 and moved out of the engine in 4.24, and an Epic-affiliated reply on its forum says there is "no plan to integrate it back". The way Unreal reaches a browser today is Pixel Streaming, which renders on a server with a graphics card and streams video to the page. That is a running GPU server, and a bill, for every viewer. Its licence also changed on 10 December 2026, with version 5.9; royalties remain 5% of revenue after the first US$1 million of a product.</p>
+<figure class="shot" data-shot="bd-map.webp" data-dir="images/" data-alt="Blender, Unreal and WebGL compared: what each is, whether it needs a GPU, and how it reaches the web." data-kind="comparison"><figcaption>Blender, Unreal and WebGL compared: what each is, whether it needs a GPU, and how it reaches the web.</figcaption></figure>
+<h2 id="test">We tested it, with no GPU</h2>
+<p>The question that mattered was whether Blender runs where we run. So this newsroom's agent installed it, in this session's cloud container: four CPU cores, 15 GB of memory, no GPU, the same shape as a free GitHub Actions runner for a public repository, which has four cores and 16 GB, and up to 6 hours per job, according to <a href="https://docs.github.com/en/actions/reference/runners/github-hosted-runners">GitHub's documentation</a>.</p>
+<p>Blender is on PyPI as the <code>bpy</code> module, and <code>pip install bpy==5.3.1</code> put the whole of Blender, 919 MB of it, into a Python environment. A short script then built a scene from nothing: a floor, a glass monkey, a gold sphere, a teal cube, and a cloth that falls onto the sphere. The results:</p>
+<ul>
+<li><b>Cloth simulation</b>, 45 frames on a 3,600-vertex grid: about 5 seconds.</li>
+<li><b>Path-traced render</b>, Cycles on CPU, 1400 by 700 pixels, 128 samples, denoised: 45 seconds.</li>
+<li><b>glTF export</b> of the whole scene: under a second, 1.1 MB.</li>
+</ul>
+<figure class="shot" data-shot="bd-cycles.webp" data-dir="images/" data-alt="Blender 5.3.1, Cycles on four CPU cores and no GPU: path-traced in 45 seconds in our cloud container." data-kind="screenshot"><figcaption>Blender 5.3.1, Cycles on four CPU cores and no GPU: path-traced in 45 seconds in our cloud container.</figcaption></figure>
+<p>Then three.js loaded the glTF in headless Chromium, with software WebGL, and drew it in about one and a half seconds, and from then on in real time. The comparison at the top of this article shows the trade. The browser's glass is a see-through surface; Cycles' glass bends the light. The browser's cloth arrives as a fixed shape, because the simulation was baked into the mesh before export. The browser has to be given an environment map to make metal look like metal; Cycles computes the room's light itself.</p>
+<p>The heart of the script is short:</p>
+<pre class="shell">
+import bpy
+sc = bpy.context.scene
+sc.render.engine = 'CYCLES'
+sc.cycles.device = 'CPU'
+sc.cycles.samples = 128
+bpy.ops.render.render(write_still=True)
+bpy.ops.export_scene.gltf(filepath='scene.glb', export_apply=True)
+</pre>
+<p>That is a render and an export that could run in a GitHub Action on every commit, with no GPU and no licence fee. EEVEE is the exception: it needs a graphics context, and running it with no GPU at all, in software, is not something we have confirmed, so Cycles on CPU is the reliable route.</p>
+<h2 id="ai">Agents and Blender</h2>
+<p>Because everything in Blender is reachable from Python, models are good at driving it. Writing <code>bpy</code> scripts with ChatGPT or Codex is a <a href="https://community.openai.com/t/using-codex-to-generate-blender-python-scripts-for-roblox-creatures/1400919">common practice</a>; we found no official OpenAI integration. The community <a href="https://github.com/ahujasid/blender-mcp">MCP for Blender</a> server, "Community plugin to control Blender 3D with any LLM of your choice", had 39,000 stars on GitHub on 14 December. Google's launch of Gemini 4 Neon demonstrated the model driving Blender through MCP, as the <a href="gemini-neon-in-the-team.html">previous article</a> notes. Blender itself also publishes an MCP server in its lab, which, by reports we could not confirm on its own page, warns that it runs model-written code without guards.</p>
+<p>Two cautions. Code a model writes runs inside Blender with full access, so in our setup it belongs in a container or a CI job, never on a laptop with keys. And Blender's own <a href="https://developer.blender.org/docs/handbook/contributing/ai_contributions/">policy on AI contributions</a> says "Blender is software made by humans for humans", and only humans may be commit authors on Blender itself; it does not apply to extensions or to what you make with it.</p>
+<h2 id="examples">What people make with it</h2>
+<ul>
+<li><b>Flow</b>, the wordless film about a cat after a flood, won the Academy Award for animated feature in March 2025; it was made in Blender, and, by reports, rendered with EEVEE.</li>
+<li><b>Blender Studio's open films</b>, made in Blender and released with their files: Spring (2019), Sprite Fright (2021), Charge (2022), Wing It! (2023) and Singularity (2026), listed on <a href="https://studio.blender.org/films/">Blender Studio</a>.</li>
+<li><b>Studios that switched or fund it</b>: Khara, the studio behind Evangelion, <a href="https://www.animenewsnetwork.com/news/2019-08-18/khara-to-completely-switch-to-blender-open-source-3d-software-after-evangelion-3.0-1.0/.150173">moved to Blender</a> in 2019; Ubisoft joined the fund the same year; Netflix in 2026.</li>
+<li><b>The free render farm</b>: <a href="https://www.sheepit-renderfarm.com/">SheepIt</a>, "a free distributed renderfarm for Blender", where people lend their computers' time to render each other's frames.</li>
+</ul>
+<h2 id="us">What it could do for us</h2>
+<p>A few ideas, as proposals:</p>
+<ol>
+<li><b>Better assets for our WebGL.</b> Knee VR's anatomy, modelled or cleaned up in Blender, with lighting baked into textures, so the browser model looks lit by a real room.</li>
+<li><b>Renders in CI.</b> Hero images, figures and short clips path-traced in a GitHub Action, from a script in the repository, on every change.</li>
+<li><b>An agent role for 3D.</b> A Blender agent in a container, writing <code>bpy</code> scripts under a behaviour policy, with its output reviewed like any other pull request.</li>
+<li><b>Video.</b> Blender's compositor and video editor, scripted, for the films we already make.</li>
+</ol>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>One test, one scene.</b> Timings are from a single run in this session's container, not a benchmark.</li>
+<li><b>The browser side ran in software WebGL.</b> On a phone or laptop GPU it would be faster.</li>
+<li><b>EEVEE without a GPU is unconfirmed.</b> We used Cycles on CPU.</li>
+<li><b>Some facts are from reports.</b> Flow's renderer and the details of Blender's lab MCP server could not be read on blender.org, which refused automated requests.</li>
+<li><b>Nothing here is built yet.</b> The ideas for us are proposals.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<p>A voice memo of mine on 14 December 2026, written by this site's agent in the voice of this site; the argument and the editorial responsibility are mine. A research agent read Blender's manual and developer documentation, PyPI, the Development Fund, Blender Studio, GitHub's runner documentation, Epic's forum and press reports the same day. The test render, the glTF export and the three.js view were made by this site's agent in its own container, with Blender 5.3.1 and three.js 0.170. The scene is our own.</p>
+<sg-meter view="page" kind="article" date="2026-12-14" topics="site-and-engineering" title="Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span> <a href="graphs.html#blender-without-a-gpu">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="knee-vr-in-a-day.html">Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI</a> <span class="dim">Knee VR: a site that teaches the knee in 3D and VR, live about 24 hours after I asked, with a walkthrough of my own MRI.</span></li><li><a href="a-galaxy-of-agents.html">A galaxy of agents: the Universe we showed at Web Summit, a live 3D solar system of the RiskMandate team where people are suns, their agents orbit them and their messages travel between them as arcs of light, read from the repositories as it happens, with each agent's behaviour policy one click away, and Gravity, the library it became, which can draw any system the same way</a> <span class="dim">The Galaxy from Web Summit: the RiskMandate team as a live 3D solar system of people, agents and messages, and the library it became.</span></li><li><a href="gemini-neon-in-the-team.html">Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy</a> <span class="dim">Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 662 &middot; <a href="../for/make.html#r=662">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in The future of news" style="--sc:#7C3AED"><h2 class="asec-h">More in <a href="../sections/news/index.html">The future of news</a></h2><ol><li><a href="a-library-of-songs-voices-and-accents.html">A library of songs, voices and accents</a> <span class="dim">14 Dec &middot; 7 min</span></li><li><a href="more-on-coffee-than-on-ai.html">More on coffee than on AI</a> <span class="dim">14 Dec &middot; 5 min</span></li><li><a href="it-was-not-ai-that-took-the-musicians-money.html">It was not AI that took the musicians&#x27; money</a> <span class="dim">14 Dec &middot; 20 min</span></li><li><a href="a-trusted-brand-is-a-record.html">A trusted brand is a record</a> <span class="dim">14 Dec &middot; 8 min</span></li><li><a href="which-person-answers-for-it.html">Which person answers for it</a> <span class="dim">14 Dec &middot; 11 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="a-library-of-songs-voices-and-accents.html" rel="prev"><span class="dim">&larr; Older in this section</span>A library of songs, voices and accents</a><span></span></p><p class="small dim"><a href="../sections/news/index.html">All 93 articles in The future of news</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/blender-without-a-gpu.jpg" download>blender-without-a-gpu.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (138 of 150 characters): <span style="user-select:all">Blender without a GPU: what Blender is, how it works, what it does that WebGL cannot, why it is not Unreal, and a CPU render in 45 seconds</span></span><a href="banners/blender-without-a-gpu.jpg" download><img class="lkit-cover" src="banners/blender-without-a-gpu.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="blender-without-a-gpu.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

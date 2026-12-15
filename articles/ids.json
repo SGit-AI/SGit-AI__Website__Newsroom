@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 659,
- "next": 662,
+ "count": 661,
+ "next": 664,
  "personas": [
   {
    "id": "founder",
@@ -9242,6 +9242,33 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/the-top-up-came-after-the-value.html"
+  },
+  {
+   "n": 662,
+   "slug": "blender-without-a-gpu",
+   "title": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds",
+   "date": "2026-12-14",
+   "minutes": 11,
+   "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
+   "topics": [
+    "site-and-engineering"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.html"
+  },
+  {
+   "n": 663,
+   "slug": "gemini-neon-in-the-team",
+   "title": "Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy",
+   "date": "2026-12-14",
+   "minutes": 8,
+   "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+   "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.html"
   }
  ]
 }

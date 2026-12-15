@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-83 articles, newest first.
+84 articles, newest first.
 
 ## December 2026
 
+- [Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy](../../articles/gemini-neon-in-the-team.md), 2026-12-14, 6 min.
 - [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](../../articles/a-grant-is-not-an-identity.md), 2026-12-14, 7 min.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](../../articles/a-home-a-cell-and-a-workplace.md), 2026-12-14, 12 min.
 - [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](../../articles/a-pa-for-my-attention.md), 2026-12-14, 14 min.

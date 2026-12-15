@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 1,740 | first published | this release | [current](../how-wikipedia-could-pay-its-way.md) |
+| **v1.0.0** | 2026-12-14 | published | 1,740 | first published | [`0c94fee4a`](https://github.com/SGit-AI/SGit-AI__Website/commit/0c94fee4a41c13bd72345e09ec1e7458bd9f4f18) | [current](../how-wikipedia-could-pay-its-way.md) |
 
 [← Back to the article](../how-wikipedia-could-pay-its-way.md) · [All articles](../index.md)
 

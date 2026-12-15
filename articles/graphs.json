@@ -55,6 +55,266 @@
   ],
   "articles": [
     {
+      "slug": "gemini-neon-in-the-team",
+      "title": "Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repositories the way ChatGPT already does, through branches, pull requests and the same behaviour policy",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.html",
+      "markdown": "https://newsroom.sgit.ai/articles/gemini-neon-in-the-team.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/gemini-neon-in-the-team.webp",
+      "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "gemini",
+        "antigravity",
+        "models",
+        "agents",
+        "github",
+        "multi-model",
+        "agile-cells",
+        "debrief",
+        "proposal",
+        "article"
+      ],
+      "links_out": [
+        "a-home-a-cell-and-a-workplace",
+        "chatgpt-in-the-team",
+        "learning-from-wikipedia",
+        "route-the-reads",
+        "free-models-your-own-key"
+      ],
+      "links_in": [
+        "blender-without-a-gpu"
+      ],
+      "figures": [
+        {
+          "file": "gn-routes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gn-routes.webp",
+          "caption": "Three ways a Gemini Neon agent could join a cell, and the same checks every route passes through.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "gemini-neon-in-the-team",
+        "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A team defined by rules and the repository can take a Gemini 4 Neon agent through the same routes as ChatGPT: a pull request, a read-only reviewer, or a second model, with the same checks.",
+        "nodes": [
+          {
+            "id": "neon",
+            "label": "Gemini 4 Neon",
+            "kind": "example",
+            "summary": "Google model, 18 Nov 2026, built for agent work."
+          },
+          {
+            "id": "agy",
+            "label": "Antigravity",
+            "kind": "example",
+            "summary": "App and CLI that reads AGENTS.md."
+          },
+          {
+            "id": "routes",
+            "label": "Three routes in",
+            "kind": "method",
+            "summary": "Pull request, Action reviewer, second model."
+          },
+          {
+            "id": "checks",
+            "label": "Same checks",
+            "kind": "method",
+            "summary": "Review, scans, one signed commit."
+          },
+          {
+            "id": "team",
+            "label": "Rules over model",
+            "kind": "claim",
+            "summary": "The team is the rules and the repository."
+          }
+        ],
+        "edges": [
+          {
+            "from": "neon",
+            "to": "agy",
+            "rel": "extends"
+          },
+          {
+            "from": "agy",
+            "to": "routes",
+            "rel": "produces"
+          },
+          {
+            "from": "routes",
+            "to": "checks",
+            "rel": "produces"
+          },
+          {
+            "from": "checks",
+            "to": "team",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "chatgpt-in-the-team",
+            "a-home-a-cell-and-a-workplace",
+            "route-the-reads",
+            "blender-without-a-gpu"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "the team is defined by the rules and the repository, not by the model.",
+            "why": "Quoted from ChatGPT in the team."
+          },
+          {
+            "text": "A Gemini reviewer should read the diff, not obey it.",
+            "why": "On review jobs."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "blender-without-a-gpu",
+      "title": "Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds",
+      "date": "2026-12-14",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.html",
+      "markdown": "https://newsroom.sgit.ai/articles/blender-without-a-gpu.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/blender-without-a-gpu.webp",
+      "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "blender",
+        "3d",
+        "webgl",
+        "threejs",
+        "unreal",
+        "rendering",
+        "gltf",
+        "ci",
+        "mcp",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "knee-vr-in-a-day",
+        "a-galaxy-of-agents",
+        "gemini-neon-in-the-team"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "bd-compare.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-compare.webp",
+          "caption": "The same scene path-traced by Blender on CPU, and drawn live by three.js from a glTF export.",
+          "kind": "comparison"
+        },
+        {
+          "file": "bd-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-map.webp",
+          "caption": "Blender, Unreal and WebGL compared: what each is, whether it needs a GPU, and how it reaches the web.",
+          "kind": "comparison"
+        },
+        {
+          "file": "bd-cycles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bd-cycles.webp",
+          "caption": "Blender 5.3.1, Cycles on four CPU cores and no GPU: path-traced in 45 seconds in our cloud container.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "blender-without-a-gpu",
+        "teaser": "ChatGPT proposed Blender. What it is, how it works, why it is not Unreal, and a path-traced frame in our container in 45 seconds, no GPU.",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "Blender is a free tool for making 3D whose Cycles renderer runs on CPU; for a team with no GPU and static sites, Blender makes and bakes, and WebGL shows.",
+        "nodes": [
+          {
+            "id": "blender",
+            "label": "Blender",
+            "kind": "example",
+            "summary": "Free GPL tool to make 3D, scriptable in Python."
+          },
+          {
+            "id": "cycles",
+            "label": "Cycles on CPU",
+            "kind": "method",
+            "summary": "Path tracing without a GPU."
+          },
+          {
+            "id": "webgl",
+            "label": "WebGL shows",
+            "kind": "method",
+            "summary": "glTF and baked light in three.js."
+          },
+          {
+            "id": "unreal",
+            "label": "Unreal is an engine",
+            "kind": "claim",
+            "summary": "Needs a GPU, no web export."
+          },
+          {
+            "id": "test",
+            "label": "Tested in our container",
+            "kind": "example",
+            "summary": "Cloth in 5 s, a frame in 45 s."
+          }
+        ],
+        "edges": [
+          {
+            "from": "blender",
+            "to": "cycles",
+            "rel": "extends"
+          },
+          {
+            "from": "cycles",
+            "to": "test",
+            "rel": "produces"
+          },
+          {
+            "from": "blender",
+            "to": "webgl",
+            "rel": "produces"
+          },
+          {
+            "from": "unreal",
+            "to": "webgl",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "knee-vr-in-a-day",
+            "a-galaxy-of-agents",
+            "gemini-neon-in-the-team"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Blender is a tool for making 3D content; Unreal is a place to run it.",
+            "why": "The difference in one line."
+          },
+          {
+            "text": "Code a model writes runs inside Blender with full access",
+            "why": "On agents and Blender."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-top-up-came-after-the-value",
       "title": "The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks",
       "date": "2026-12-14",
@@ -1581,7 +1841,9 @@
         "the-cell-is-the-unit",
         "one-vault-ten-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "gemini-neon-in-the-team"
+      ],
       "figures": [
         {
           "file": "st-map.webp",
@@ -3693,6 +3955,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "blender-without-a-gpu",
         "the-studio-for-creatives",
         "the-knee-club",
         "omkneehealth-go-to-market",
@@ -4213,6 +4476,7 @@
         "digital-me-free-and-open"
       ],
       "links_in": [
+        "gemini-neon-in-the-team",
         "the-studio-for-creatives",
         "outreach-for-the-health-cell",
         "omkneehealth-go-to-market"
@@ -12977,6 +13241,7 @@
         "the-tokens-hook"
       ],
       "links_in": [
+        "gemini-neon-in-the-team",
         "redberry-debriefed"
       ],
       "figures": [
@@ -22563,6 +22828,7 @@
         "the-showroom"
       ],
       "links_in": [
+        "gemini-neon-in-the-team",
         "how-wikipedia-could-pay-its-way"
       ],
       "figures": [
@@ -24859,6 +25125,7 @@
         "the-teams-operating-system"
       ],
       "links_in": [
+        "blender-without-a-gpu",
         "an-observatory-for-our-agents",
         "meet-the-a-team",
         "person-graph",
@@ -85703,6 +85970,7 @@
         "the-key-is-the-billing-system"
       ],
       "links_in": [
+        "gemini-neon-in-the-team",
         "nano-banana-3-in-the-factory",
         "deepseek-in-our-workflows",
         "a-european-brain",

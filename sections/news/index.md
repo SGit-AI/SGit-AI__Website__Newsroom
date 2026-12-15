@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-92 articles, newest first.
+93 articles, newest first.
 
 ## December 2026
 
+- [Blender without a GPU: a debrief on what Blender is, how it works inside, what it can do that WebGL cannot, why it is not Unreal, and a test render in our own cloud container, with no GPU, in 45 seconds](../../articles/blender-without-a-gpu.md), 2026-12-14, 9 min.
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](../../articles/a-library-of-songs-voices-and-accents.md), 2026-12-14, 7 min.
 - [More on coffee than on AI: if in 2026 you spend more on coffee, tea or beer than on the AI that could automate your work and teach you new skills, you are missing a trick, and the real question is not the £20 but whether you give it enough work](../../articles/more-on-coffee-than-on-ai.md), 2026-12-14, 5 min.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](../../articles/it-was-not-ai-that-took-the-musicians-money.md), 2026-12-14, 20 min.

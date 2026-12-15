@@ -1,0 +1,91 @@
+{
+  "slug": "gemini-neon-in-the-team",
+  "teaser": "Could our agent teams use models other than Claude? They already do. A debrief on Gemini 4 Neon and three ways it could join a cell.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "A team defined by rules and the repository can take a Gemini 4 Neon agent through the same routes as ChatGPT: a pull request, a read-only reviewer, or a second model, with the same checks.",
+  "nodes": [
+    {
+      "id": "neon",
+      "label": "Gemini 4 Neon",
+      "kind": "example",
+      "summary": "Google model, 18 Nov 2026, built for agent work."
+    },
+    {
+      "id": "agy",
+      "label": "Antigravity",
+      "kind": "example",
+      "summary": "App and CLI that reads AGENTS.md."
+    },
+    {
+      "id": "routes",
+      "label": "Three routes in",
+      "kind": "method",
+      "summary": "Pull request, Action reviewer, second model."
+    },
+    {
+      "id": "checks",
+      "label": "Same checks",
+      "kind": "method",
+      "summary": "Review, scans, one signed commit."
+    },
+    {
+      "id": "team",
+      "label": "Rules over model",
+      "kind": "claim",
+      "summary": "The team is the rules and the repository."
+    }
+  ],
+  "edges": [
+    {
+      "from": "neon",
+      "to": "agy",
+      "rel": "extends"
+    },
+    {
+      "from": "agy",
+      "to": "routes",
+      "rel": "produces"
+    },
+    {
+      "from": "routes",
+      "to": "checks",
+      "rel": "produces"
+    },
+    {
+      "from": "checks",
+      "to": "team",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "chatgpt-in-the-team",
+      "a-home-a-cell-and-a-workplace",
+      "route-the-reads",
+      "blender-without-a-gpu"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "the team is defined by the rules and the repository, not by the model.",
+      "why": "Quoted from ChatGPT in the team."
+    },
+    {
+      "text": "A Gemini reviewer should read the diff, not obey it.",
+      "why": "On review jobs."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gn-routes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gn-routes.webp",
+      "caption": "Three ways a Gemini Neon agent could join a cell, and the same checks every route passes through.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -41,7 +41,7 @@
     }
    ],
    "count": 210,
-   "secondary_count": 170,
+   "secondary_count": 171,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 98,
+   "count": 99,
    "secondary_count": 133,
    "series": [
     "agent-team",
@@ -143,7 +143,7 @@
      "why": "Where the argument lands on 11 October: agents will pay to read, because it is cheaper than not paying."
     }
    ],
-   "count": 89,
+   "count": 90,
    "secondary_count": 62,
    "series": [
     "reading-meter",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 401,
+  "agents-and-policy": 402,
   "vaults-and-method": 145,
   "news-and-evidence": 107,
   "startups-and-strategy": 270,
   "graphs-and-knowledge": 54,
-  "site-and-engineering": 180
+  "site-and-engineering": 182
  },
  "vocabulary": [
   {
@@ -785,7 +785,7 @@
     ],
     [
      "mcp",
-     15
+     16
     ],
     [
      "integrations",
@@ -804,7 +804,7 @@
      16
     ]
    ],
-   "count": 42
+   "count": 43
   },
   {
    "id": "agent-isolation",
@@ -1062,14 +1062,14 @@
     ],
     [
      "ci",
-     24
+     25
     ],
     [
      "deploy",
      1
     ]
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "custom-interfaces",
@@ -1540,14 +1540,14 @@
     ],
     [
      "gemini",
-     3
+     4
     ],
     [
      "openrouter",
      5
     ]
    ],
-   "count": 80
+   "count": 81
   },
   {
    "id": "agent-readable-web",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   652,
+   654,
    "format"
   ],
   [
    "agents",
-   302,
+   303,
    "too broad to choose from"
   ],
   [
@@ -1812,7 +1812,7 @@
   ],
   [
    "github",
-   15,
+   16,
    "third-party name with no subject of its own"
   ],
   [
@@ -1981,7 +1981,7 @@
  "unmapped": [
   [
    "3d",
-   1
+   2
   ],
   [
    "ab-testing",
@@ -2113,7 +2113,7 @@
   ],
   [
    "agile-cells",
-   23
+   24
   ],
   [
    "ai-act",
@@ -2261,6 +2261,10 @@
   ],
   [
    "anthropomorphism",
+   1
+  ],
+  [
+   "antigravity",
    1
   ],
   [
@@ -2429,6 +2433,10 @@
   ],
   [
    "black-hat-europe",
+   1
+  ],
+  [
+   "blender",
    1
   ],
   [
@@ -3057,7 +3065,7 @@
   ],
   [
    "debrief",
-   7
+   9
   ],
   [
    "debriefs",
@@ -3566,6 +3574,10 @@
   [
    "github-pages",
    6
+  ],
+  [
+   "gltf",
+   1
   ],
   [
    "glucose-monitors",
@@ -4197,7 +4209,7 @@
   ],
   [
    "models",
-   6
+   7
   ],
   [
    "monetisation",
@@ -4217,7 +4229,7 @@
   ],
   [
    "multi-model",
-   1
+   2
   ],
   [
    "multi-tenancy",
@@ -4761,7 +4773,7 @@
   ],
   [
    "proposal",
-   5
+   6
   ],
   [
    "psychology",
@@ -4961,6 +4973,10 @@
   ],
   [
    "remote-code-execution",
+   1
+  ],
+  [
+   "rendering",
    1
   ],
   [
@@ -5560,6 +5576,10 @@
    1
   ],
   [
+   "threejs",
+   1
+  ],
+  [
    "time",
    1
   ],
@@ -5645,6 +5665,10 @@
   ],
   [
    "universities",
+   1
+  ],
+  [
+   "unreal",
    1
   ],
   [
@@ -5789,7 +5813,7 @@
   ],
   [
    "webgl",
-   1
+   2
   ],
   [
    "webkit",
@@ -6263,7 +6287,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 568,
+   "analysis": 570,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6273,11 +6297,71 @@
   }
  },
  "raw_tags": {
-  "distinct": 1321,
-  "uses": 5867,
-  "singletons": 716
+  "distinct": 1327,
+  "uses": 5888,
+  "singletons": 719
  },
  "articles": {
+  "gemini-neon-in-the-team": {
+   "desk": "news",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 3, next Agent security & policy 2",
+   "tags": [
+    "the-newsroom"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1400,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "The question",
+    "What Gemini 4 Neon is",
+    "Antigravity, its coding home",
+    "Three routes into a cell",
+    "The same policy, enforced where it can be",
+    "What I would try first",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "blender-without-a-gpu": {
+   "desk": "building",
+   "desk2": null,
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 6",
+   "tags": [
+    "shipping",
+    "connectors"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2091,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "The question",
+    "What Blender is",
+    "How it works inside",
+    "What it can do that WebGL cannot",
+    "Why it is not Unreal",
+    "We tested it, with no GPU",
+    "Agents and Blender",
+    "What people make with it",
+    "What it could do for us",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "the-top-up-came-after-the-value": {
    "desk": "news",
    "desk2": "strategy",

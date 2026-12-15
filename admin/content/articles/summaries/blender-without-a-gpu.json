@@ -1,0 +1,66 @@
+{
+ "slug": "blender-without-a-gpu",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Blender makes 3D and runs on CPU; we path-traced a frame in 45 seconds with no GPU and showed it in three.js.",
+   "para": "Unreal needs a GPU and no longer exports to the web.",
+   "hash": "7e2ab321244e"
+  },
+  "question": {
+   "line": "ChatGPT proposed Blender; our agents have no GPU, publish static sites and cannot run Unreal.",
+   "para": "So this is a debrief and a test.",
+   "hash": "ca1b5f3cabbb"
+  },
+  "what": {
+   "line": "Blender is free under the GPL, now at 5.3, funded by its users at about US$329,000 a month.",
+   "para": "It models, sculpts, simulates, animates, renders, composites and edits video.",
+   "hash": "48a24947a70b"
+  },
+  "inside": {
+   "line": "A self-describing data model, an access layer that drives the UI and Python, and a dependency graph that recomputes only what changed.",
+   "para": "Cycles path-traces on CPU or GPU; EEVEE is real time and needs a graphics card.",
+   "hash": "163a094f5e4e"
+  },
+  "webgl": {
+   "line": "WebGL draws live in about 16 ms a frame, so it cannot path-trace, simulate or sculpt at scale.",
+   "para": "Do that in Blender and hand the browser glTF, textures and baked light.",
+   "hash": "55eb473208fd"
+  },
+  "unreal": {
+   "line": "Unreal is a game engine: it needs a GPU and dropped web export after version 4.23.",
+   "para": "It reaches browsers through Pixel Streaming, a GPU server per viewer.",
+   "hash": "f965a0b1b972"
+  },
+  "test": {
+   "line": "pip install bpy put Blender 5.3.1 in our container; a cloth simulated in about 5 s and Cycles rendered a frame in 45 s on 4 cores.",
+   "para": "three.js drew the glTF export in about 1.5 s; glass and cloth show the trade.",
+   "hash": "abcf9a863a8e"
+  },
+  "ai": {
+   "line": "Everything in Blender is Python, so models drive it; an MCP server has 39,000 stars.",
+   "para": "Model-written code runs with full access, so keep it in a container.",
+   "hash": "83ea9c105975"
+  },
+  "examples": {
+   "line": "Flow won the Academy Award in 2025; Blender Studio releases open films; Khara, Ubisoft and Netflix back it.",
+   "para": "SheepIt is a free distributed render farm.",
+   "hash": "3463e4d771c3"
+  },
+  "us": {
+   "line": "Better WebGL assets, renders in CI, a Blender agent role, and scripted video.",
+   "para": "Proposals only.",
+   "hash": "d1bd9a726933"
+  },
+  "limits": {
+   "line": "One run, one scene; software WebGL; EEVEE without a GPU unconfirmed.",
+   "para": "Some facts from reports, because blender.org refused automated requests.",
+   "hash": "a07a8147ffc7"
+  },
+  "sources": {
+   "line": "My memo of 14 December 2026, with Blender, GitHub and Epic sources read the same day.",
+   "para": "The test render was made in this site's own container.",
+   "hash": "b955ce62aa1d"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "blender-without-a-gpu",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 237,
+   "line": "ChatGPT proposed Blender for our 3D work, and I…",
+   "para": "ChatGPT proposed Blender for our 3D work, and I wanted to understand what that means for a team with no GPU, that runs on cloud containers and GitHub Actions, publishes static sites with WebGL, and cannot run Unreal.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 137,
+   "line": "Blender makes 3D and runs on CPU; we path-traced a frame in 45 seconds with no GPU and showed it in three.js.",
+   "para": "Unreal needs a GPU and no longer exports to the web.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "question",
+   "label": "The question",
+   "words": 93,
+   "line": "ChatGPT proposed Blender; our agents have no GPU, publish static sites and cannot run Unreal.",
+   "para": "So this is a debrief and a test.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "what",
+   "label": "What Blender is",
+   "words": 180,
+   "line": "Blender is free under the GPL, now at 5.3, funded by its users at about US$329,000 a month.",
+   "para": "It models, sculpts, simulates, animates, renders, composites and edits video.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "inside",
+   "label": "How it works inside",
+   "words": 233,
+   "line": "A self-describing data model, an access layer that drives the UI and Python, and a dependency graph that recomputes only what changed.",
+   "para": "Cycles path-traces on CPU or GPU; EEVEE is real time and needs a graphics card.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "webgl",
+   "label": "What it can do that WebGL cannot",
+   "words": 177,
+   "line": "WebGL draws live in about 16 ms a frame, so it cannot path-trace, simulate or sculpt at scale.",
+   "para": "Do that in Blender and hand the browser glTF, textures and baked light.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "unreal",
+   "label": "Why it is not Unreal",
+   "words": 162,
+   "line": "Unreal is a game engine: it needs a GPU and dropped web export after version 4.23.",
+   "para": "It reaches browsers through Pixel Streaming, a GPU server per viewer.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "test",
+   "label": "We tested it, with no GPU",
+   "words": 349,
+   "line": "pip install bpy put Blender 5.3.1 in our container; a cloth simulated in about 5 s and Cycles rendered a frame in 45 s on 4 cores.",
+   "para": "three.js drew the glTF export in about 1.5 s; glass and cloth show the trade.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ai",
+   "label": "Agents and Blender",
+   "words": 175,
+   "line": "Everything in Blender is Python, so models drive it; an MCP server has 39,000 stars.",
+   "para": "Model-written code runs with full access, so keep it in a container.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "examples",
+   "label": "What people make with it",
+   "words": 108,
+   "line": "Flow won the Academy Award in 2025; Blender Studio releases open films; Khara, Ubisoft and Netflix back it.",
+   "para": "SheepIt is a free distributed render farm.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "us",
+   "label": "What it could do for us",
+   "words": 97,
+   "line": "Better WebGL assets, renders in CI, a Blender agent role, and scripted video.",
+   "para": "Proposals only.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 82,
+   "line": "One run, one scene; software WebGL; EEVEE without a GPU unconfirmed.",
+   "para": "Some facts from reports, because blender.org refused automated requests.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 90,
+   "line": "My memo of 14 December 2026, with Blender, GitHub and Epic sources read the same day.",
+   "para": "The test render was made in this site's own container.",
+   "by": "newsroom.writer"
+  }
+ ]
+}
