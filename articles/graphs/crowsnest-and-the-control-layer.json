@@ -1,0 +1,121 @@
+{
+  "slug": "crowsnest-and-the-control-layer",
+  "teaser": "Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "The control layer outside the agent should be run by companies like Crowsnest while we write the policy in the open; an open twin and four use cases from our own agents are the way to start.",
+  "nodes": [
+    {
+      "id": "crowsnest",
+      "label": "Crowsnest",
+      "kind": "example",
+      "summary": "A security contract engine, on premises."
+    },
+    {
+      "id": "layer",
+      "label": "The control layer",
+      "kind": "concept",
+      "summary": "Outside the agent and its harness: contracts, checks, evidence, decisions."
+    },
+    {
+      "id": "eac",
+      "label": "Enforcement as code",
+      "kind": "method",
+      "summary": "The contract is checked against the real system on every change."
+    },
+    {
+      "id": "map",
+      "label": "Action to standard",
+      "kind": "method",
+      "summary": "Each check mapped to controls and frameworks."
+    },
+    {
+      "id": "twin",
+      "label": "A digital twin",
+      "kind": "method",
+      "summary": "An open simulation of part of the platform."
+    },
+    {
+      "id": "uses",
+      "label": "Four use cases",
+      "kind": "claim",
+      "summary": "Publishing, licences, pipeline changes, my yes."
+    }
+  ],
+  "edges": [
+    {
+      "from": "crowsnest",
+      "to": "layer",
+      "rel": "produces"
+    },
+    {
+      "from": "layer",
+      "to": "eac",
+      "rel": "extends"
+    },
+    {
+      "from": "layer",
+      "to": "map",
+      "rel": "extends"
+    },
+    {
+      "from": "crowsnest",
+      "to": "twin",
+      "rel": "produces"
+    },
+    {
+      "from": "twin",
+      "to": "uses",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "introducing-sharness",
+      "where-a-check-runs",
+      "the-licence-agent",
+      "four-frameworks-one-agent",
+      "skydive-and-real-time-licences"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Our part is to write the policy, in the open, as an Agent Behaviour Policy.",
+      "why": "The division of work."
+    },
+    {
+      "text": "The policy is the interface between us.",
+      "why": "Why it fits."
+    }
+  ],
+  "figures": [
+    {
+      "file": "cn-layer.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cn-layer.webp",
+      "caption": "The control layer: outside the agent and its harness, turning policies into checks, evidence and decisions.",
+      "kind": "figure"
+    },
+    {
+      "file": "cn-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cn-map.webp",
+      "caption": "One action, one contract, the controls it meets, and the frameworks those controls belong to.",
+      "kind": "figure"
+    },
+    {
+      "file": "cn-twin.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cn-twin.webp",
+      "caption": "An open twin of part of the control layer, built from public pages and the briefing, ready to swap for the real thing.",
+      "kind": "figure"
+    },
+    {
+      "file": "cn-uses.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cn-uses.webp",
+      "caption": "Four first use cases from our own agents, each with a contract, where it is checked and the evidence it leaves.",
+      "kind": "figure"
+    }
+  ]
+}

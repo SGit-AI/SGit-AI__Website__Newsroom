@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-15 | published | 3,276 | first published | this release | [current](../skydive-and-real-time-licences.md) |
+| **v1.0.0** | 2026-12-15 | published | 3,276 | first published | [`67e03891f`](https://github.com/SGit-AI/SGit-AI__Website/commit/67e03891f45f3a1a875f265c2ccfa45b4da3ae6d) | [current](../skydive-and-real-time-licences.md) |
 
 [← Back to the article](../skydive-and-real-time-licences.md) · [All articles](../index.md)
 

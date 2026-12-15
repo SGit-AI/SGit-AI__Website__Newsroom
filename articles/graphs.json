@@ -55,6 +55,174 @@
   ],
   "articles": [
     {
+      "slug": "crowsnest-and-the-control-layer",
+      "title": "Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents",
+      "date": "2026-12-15",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/crowsnest-and-the-control-layer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/crowsnest-and-the-control-layer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/crowsnest-and-the-control-layer.webp",
+      "teaser": "Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "crowsnest",
+        "control-layer",
+        "enforcement-as-code",
+        "policy-as-code",
+        "compliance",
+        "standards-mapping",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "digital-twin",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "are-hooks-the-sweet-spot",
+        "where-a-check-runs",
+        "introducing-sharness",
+        "the-sidecar-repository",
+        "cedar-and-the-policy-vault",
+        "proven-controls-for-agents",
+        "every-rule-needs-a-control",
+        "the-rules-of-the-game",
+        "four-frameworks-one-agent",
+        "your-agents-logs-are-a-self-report",
+        "the-cell-borrows-its-experts",
+        "aws-from-the-vault",
+        "one-writer-one-key",
+        "how-a-memo-becomes-a-release",
+        "the-licence-agent",
+        "skydive-and-real-time-licences",
+        "lawyers-in-the-loop"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cn-layer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cn-layer.webp",
+          "caption": "The control layer: outside the agent and its harness, turning policies into checks, evidence and decisions.",
+          "kind": "figure"
+        },
+        {
+          "file": "cn-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cn-map.webp",
+          "caption": "One action, one contract, the controls it meets, and the frameworks those controls belong to.",
+          "kind": "figure"
+        },
+        {
+          "file": "cn-twin.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cn-twin.webp",
+          "caption": "An open twin of part of the control layer, built from public pages and the briefing, ready to swap for the real thing.",
+          "kind": "figure"
+        },
+        {
+          "file": "cn-uses.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cn-uses.webp",
+          "caption": "Four first use cases from our own agents, each with a contract, where it is checked and the evidence it leaves.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "crowsnest-and-the-control-layer",
+        "teaser": "Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "The control layer outside the agent should be run by companies like Crowsnest while we write the policy in the open; an open twin and four use cases from our own agents are the way to start.",
+        "nodes": [
+          {
+            "id": "crowsnest",
+            "label": "Crowsnest",
+            "kind": "example",
+            "summary": "A security contract engine, on premises."
+          },
+          {
+            "id": "layer",
+            "label": "The control layer",
+            "kind": "concept",
+            "summary": "Outside the agent and its harness: contracts, checks, evidence, decisions."
+          },
+          {
+            "id": "eac",
+            "label": "Enforcement as code",
+            "kind": "method",
+            "summary": "The contract is checked against the real system on every change."
+          },
+          {
+            "id": "map",
+            "label": "Action to standard",
+            "kind": "method",
+            "summary": "Each check mapped to controls and frameworks."
+          },
+          {
+            "id": "twin",
+            "label": "A digital twin",
+            "kind": "method",
+            "summary": "An open simulation of part of the platform."
+          },
+          {
+            "id": "uses",
+            "label": "Four use cases",
+            "kind": "claim",
+            "summary": "Publishing, licences, pipeline changes, my yes."
+          }
+        ],
+        "edges": [
+          {
+            "from": "crowsnest",
+            "to": "layer",
+            "rel": "produces"
+          },
+          {
+            "from": "layer",
+            "to": "eac",
+            "rel": "extends"
+          },
+          {
+            "from": "layer",
+            "to": "map",
+            "rel": "extends"
+          },
+          {
+            "from": "crowsnest",
+            "to": "twin",
+            "rel": "produces"
+          },
+          {
+            "from": "twin",
+            "to": "uses",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "introducing-sharness",
+            "where-a-check-runs",
+            "the-licence-agent",
+            "four-frameworks-one-agent",
+            "skydive-and-real-time-licences"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Our part is to write the policy, in the open, as an Agent Behaviour Policy.",
+            "why": "The division of work."
+          },
+          {
+            "text": "The policy is the interface between us.",
+            "why": "Why it fits."
+          }
+        ]
+      }
+    },
+    {
       "slug": "skydive-and-real-time-licences",
       "title": "Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action",
       "date": "2026-12-15",
@@ -86,7 +254,9 @@
         "give-your-agents-a-licence",
         "are-hooks-the-sweet-spot"
       ],
-      "links_in": [],
+      "links_in": [
+        "crowsnest-and-the-control-layer"
+      ],
       "figures": [
         {
           "file": "sk-stream.webp",
@@ -10520,6 +10690,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "the-refund-desk-proof",
         "the-twenty-pound-fee",
         "the-technical-engine",
@@ -10650,6 +10821,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "a-home-a-cell-and-a-workplace",
         "squiggles-to-a-book",
         "claude-skills-pyramid-mapped",
@@ -10910,6 +11082,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "skydive-and-real-time-licences",
         "a-film-brief-for-blender",
         "a-grant-is-not-an-identity",
@@ -21946,6 +22119,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "hire-people-to-lead-the-agents",
         "five-questions-the-evening-before",
         "classifying-our-own-control-incidents",
@@ -54542,6 +54716,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "how-our-agents-trust-each-other",
         "humans-in-control-of-ai",
         "web-summit-part-four",
@@ -57216,6 +57391,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "a-container-per-user",
         "every-rule-needs-a-control",
         "redberry-debriefed",
@@ -58140,6 +58316,7 @@
         "agent-behaviour-policies-move-to-the-open-security-summit"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "lovable-with-sharness"
       ],
       "figures": [
@@ -70439,6 +70616,7 @@
         "the-delegation-record"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "always-on-agents-at-team-scale",
         "the-rules-of-the-game"
       ],
@@ -70625,6 +70803,7 @@
         "the-checks-measured"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "the-sidecar-repository"
       ],
       "figures": [
@@ -70814,6 +70993,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "route-the-reads",
         "the-second-run",
         "the-sidecar-repository",
@@ -75191,6 +75371,7 @@
         "agent-workflows-on-ephemeral-vaults"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "aws-from-a-browser",
         "the-attack-surface-you-do-not-have",
         "plural-for-the-family-singular-for-the-site"
@@ -75640,6 +75821,7 @@
         "the-riskmandate-roadmap"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "joining-algarve-evolution",
         "the-sgit-ai-sites-in-numbers"
       ],
@@ -94221,6 +94403,7 @@
         "a-policy-beside-the-prompt"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "identity-for-agents-layer-by-layer",
@@ -97611,6 +97794,7 @@
         "the-policy-draws-the-liability-line"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "open-ontologies-reviewed",
         "proven-controls-for-agents",
         "an-analysts-blueprint-for-riskmandate",
@@ -100914,6 +101098,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "skydive-and-real-time-licences",
         "multica-debriefed",
         "four-principles-in-one-file",
@@ -103161,6 +103346,7 @@
         "ai-baseline-control-framework"
       ],
       "links_in": [
+        "crowsnest-and-the-control-layer",
         "v0-12-in-numbers",
         "a-briefing-for-the-ciso-summit",
         "policy-as-code-needs-a-policy-first"

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.334 · 664 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 665 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 2026-12-15, 14 min. OpenAI's Skydive watches the screen as live video and acts at the speed of speech. Its real-time monitors are the idea our licences need.
+- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15, 11 min. Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.
 
 ## Five more
 
+- [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), Working with agents, 2026-12-15, 7 min.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), Working with agents, 2026-12-15, 9 min.
 - [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](articles/the-top-up-came-after-the-value.md), Startups & strategy, 2026-12-14, 7 min.
 - [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](articles/how-wikipedia-could-pay-its-way.md), Startups & strategy, 2026-12-14, 7 min.
 - [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](articles/a-grant-is-not-an-identity.md), Working with agents, 2026-12-14, 7 min.
-- [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](articles/a-library-of-songs-voices-and-accents.md), The future of news, 2026-12-14, 7 min.
 
 ## The last five days
 
-### Tuesday 15 December 2026 (3 articles)
+### Tuesday 15 December 2026 (4 articles)
 
+- Agent security & behaviour policies: [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 11 min.
 - The future of news: [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 14 min.
 - Working with agents: [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), 7 min.
 - Working with agents: [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), 9 min.
@@ -87,13 +88,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (103)
+### [Agent security & behaviour policies](sections/policy/index.md) (104)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15.
 - [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 2026-12-14.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), 2026-12-14.
 - [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](articles/assume-they-get-in.md), 2026-12-02.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](articles/humans-in-control-of-ai.md), 2026-12-01.
-- [Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it, and a way to buy a named person's signature when it matters](articles/lawyers-in-the-loop.md), 2026-11-22.
 
 ### [Working with agents](sections/agents/index.md) (86)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
