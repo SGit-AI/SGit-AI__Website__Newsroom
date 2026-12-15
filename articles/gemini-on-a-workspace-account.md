@@ -10,11 +10,11 @@
 
 # Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.0.0](versions/gemini-on-a-workspace-account.md) · [newsroom v0.14.337](https://newsroom.sgit.ai/admin/versions.html) · geminigemini-4-neonantigravitygoogle-workspacelicensingseatsagent-accountscloud-agentsfollow-uparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.1.0, 3 versions](versions/gemini-on-a-workspace-account.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · geminigemini-4-neonantigravitygoogle-workspacelicensingseatsagent-accountscloud-agentsfollow-uparticle
 
 ***Abstract:** After the article on Gemini Neon in the team, I tried to work out how to bring Gemini and Antigravity in the way we already bring in Claude and ChatGPT. Every account we have is on Google Workspace Business Starter, which we use for sign-in and storage. I have no personal Google accounts. I expected to buy seats, assign them to people and to agent accounts, and have those agents work in the cloud through our repositories and vaults, not on my laptop. That is not how it works today. Google sells AI through three separate worlds: consumer plans for personal accounts, Workspace editions and add-ons, and Google Cloud. Antigravity's paid limits live in the first and the third. Workspace accounts get only a starter quota, and the AI add-on that raises Gemini limits cannot be bought on Business Starter. Some of my assumptions were wrong. Editions can be mixed per user through Google sales or a partner, and Business Starter already has basic access to Neon in the Gemini app. This article maps the cloud routes that exist, the dead ends, and the first step I would take: an API key on a paid Cloud project, used by an agent that works through branches and pull requests.*
 
-Six routes to run Gemini 4 Neon from the cloud, and what each one needs from us.
+Six routes to run Gemini 4 Neon from the cloud, and what each one needs from us.Six cloud platforms, each an agent at work; the laptop crossed out. Made with Nano Banana 3.
 
 ## In short
 
@@ -47,7 +47,7 @@ A brief I had from Perplexity was a good start. Two research passes checked it a
 
 ## Three worlds, not one
 
-Google sells AI through three worlds: consumer plans, Workspace and Google Cloud, each with its own accounts.
+Google sells AI through three worlds: consumer plans, Workspace and Google Cloud, each with its own accounts.Three islands with thin bridges: consumer, Workspace, where we are, and Google Cloud. Made with Nano Banana 3.
 
 The thing that makes this confusing is that Google sells AI through three separate worlds:
 
@@ -97,7 +97,7 @@ Antigravity's remote control mode is not on this list, because it runs on your o
 
 ## The dead ends
 
-Five Google routes that are closing or closed to a Workspace team, with their dates.
+Five Google routes that are closing or closed to a Workspace team, with their dates.Five side roads to closed gates, and the main road on to Antigravity. Made with Nano Banana 3.
 
 These came up in my search and look like answers. They are not:
 
@@ -117,7 +117,7 @@ For us the gap is plain. There is no way to buy an Antigravity seat in the Works
 
 ## Where I would start
 
-Where I would start: a paid Cloud project, an API key, and an agent that works through branches and pull requests.
+Where I would start: a paid Cloud project, an API key, and an agent that works through branches and pull requests.A key in the cloud: project, key, agent, pull request, compare, ask. Made with Nano Banana 3.
 
 1. **A paid Cloud project and an API key.** It is billed per token, with no seat to assign. The key goes into the environment of a cloud container, the same way our other agents' credentials do.
 2. **A headless Antigravity agent in that container.** It runs `agy -p` against gemini-4-neon. It works through a branch and a pull request, under the same behaviour policy as our Claude and ChatGPT agents. Its commits carry its own signature.
@@ -141,6 +141,7 @@ People keep the Workspace accounts they have. The agent gets a key in the cloud,
 
 - Workspace: [edition comparison](https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions), [multiple editions](https://knowledge.workspace.google.com/admin/billing/if-you-have-multiple-google-workspace-editions), [switching to Business Standard](https://knowledge.workspace.google.com/admin/billing/switch-to-business-standard-edition?hl=en), [AI Expanded Access](https://knowledge.workspace.google.com/admin/gemini/ai-expanded-access), [AI Ultra Access](https://knowledge.workspace.google.com/admin/gemini/ai-ultra-access), [Gemini agent](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). - Antigravity: [FAQ](https://antigravity.google/docs/faq/), [plans](https://antigravity.google/docs/plans/), [Workspace](https://antigravity.google/docs/workspace/), [Enterprise](https://antigravity.google/docs/enterprise/). - Plans and seats: [consumer plans UK](https://gemini.google/gb/subscriptions/) and [US](https://gemini.google/subscriptions/), [Gemini for business](https://gemini.google/business/), [Gemini Code Assist release notes](https://docs.cloud.google.com/gemini/docs/release-notes), [conflicting accounts](https://support.google.com/accounts/answer/181526).
 
+- **Illustrations.** Made with Nano Banana 3 through OpenRouter, from the figures above as references.
 - **Our earlier work.** [Gemini Neon in the team](gemini-neon-in-the-team.md), [ChatGPT in the team](chatgpt-in-the-team.md) and [types, seats and sessions](types-seats-and-sessions.md).
 
 ## Threads
