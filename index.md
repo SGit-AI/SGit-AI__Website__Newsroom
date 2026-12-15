@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.336 · 665 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 666 articles since 2026-08-17; the newest is 2026-12-15. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15, 11 min. Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.
+- [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 2026-12-15, 11 min. Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.
 
 ## Five more
 
+- [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), The future of news, 2026-12-15, 14 min.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), Working with agents, 2026-12-15, 7 min.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), Working with agents, 2026-12-15, 9 min.
 - [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](articles/the-top-up-came-after-the-value.md), Startups & strategy, 2026-12-14, 7 min.
 - [How Wikipedia could pay its way: a meter that nudges more the more you read, never blocks, and funds journalists, more voices and a personal Wikipedia, instead of an ask once a year](articles/how-wikipedia-could-pay-its-way.md), Startups & strategy, 2026-12-14, 7 min.
-- [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](articles/a-grant-is-not-an-identity.md), Working with agents, 2026-12-14, 7 min.
 
 ## The last five days
 
-### Tuesday 15 December 2026 (4 articles)
+### Tuesday 15 December 2026 (5 articles)
 
+- Working with agents: [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 11 min.
 - Agent security & behaviour policies: [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 11 min.
 - The future of news: [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 14 min.
 - Working with agents: [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), 7 min.
@@ -96,13 +97,13 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 - [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](articles/assume-they-get-in.md), 2026-12-02.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](articles/humans-in-control-of-ai.md), 2026-12-01.
 
-### [Working with agents](sections/agents/index.md) (86)
+### [Working with agents](sections/agents/index.md) (87)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 2026-12-15.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), 2026-12-15.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), 2026-12-15.
 - [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](articles/a-grant-is-not-an-identity.md), 2026-12-14.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](articles/a-home-a-cell-and-a-workplace.md), 2026-12-14.
-- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](articles/a-pa-for-my-attention.md), 2026-12-14.
 
 ### [sgit & vaults](sections/vaults/index.md) (41)
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.

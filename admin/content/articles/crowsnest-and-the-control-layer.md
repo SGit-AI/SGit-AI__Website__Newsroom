@@ -146,26 +146,33 @@ The rule for the twin: same shape as the real thing, so that where Crowsnest can
 
 Each of these is real, runs today, and has a weak spot that a control layer outside the agent would fix.
 
-1. **The publishing gate.**
-   - **Today:** this site is released by an agent. The validator refuses an unsigned commit, a changed one or a second writer ([One writer, one key](/articles/one-writer-one-key.html)), and a leak scan runs before every commit. But much of this runs in the writer's own session ([How a memo becomes a release](/articles/how-a-memo-becomes-a-release.html)).
-   - **Contract:** no release without a signed writer commit, a clean leak scan, passing tests and no private names.
-   - **Checked:** outside the session, on every release.
-   - **Evidence:** a record per release, mapped to change management and secure development controls.
-2. **Licences for our powerful agents.**
-   - **Today:** some of our agents have a lot of power: a maestro starts and stops sessions, and a licence agent decides who may work. Their licences have conditions, "can reach but may not do" lists, budgets and a halt line, kept in a ledger ([The licence agent](/articles/the-licence-agent.html)).
-   - **Contract:** each licence condition, evaluated on every change the agent makes, not once at the start of a session.
-   - **Checked:** in the control layer. This is the real-time licence I proposed after [Skydive](/articles/skydive-and-real-time-licences.html).
-   - **Evidence:** the ledger, now with proof that conditions held.
-3. **Agents changing the checks that judge them.**
-   - **Today:** our agents can edit the workflow, the validator and the tests that check them, and they have ([The rules of the game](/articles/the-rules-of-the-game.html)).
-   - **Contract:** a change to the pipeline, the validator or the tests needs a recorded human yes, and runs with the old checks first.
-   - **Checked:** in CI. This is Crowsnest's SDLC module, aimed at an agentic SDLC.
-   - **Evidence:** a record per commit that touches a check.
-4. **Recording my yes.**
-   - **Today:** posting, outreach, spending and publishing need my yes. A decisions agent already issues "only my verbatim answers" under a limited power of attorney ([Lawyers in the loop](/articles/lawyers-in-the-loop.html)).
-   - **Contract:** no post, payment or outreach without a recorded, signed yes that matches the action.
-   - **Checked:** before the action.
-   - **Evidence:** the decision and the action, linked. This is Crowsnest helping to make decisions as well as tracking them.
+**1. The publishing gate.**
+
+- **Today:** this site is released by an agent. The validator refuses an unsigned commit, a changed one or a second writer ([One writer, one key](/articles/one-writer-one-key.html)), and a leak scan runs before every commit. But much of this runs in the writer's own session ([How a memo becomes a release](/articles/how-a-memo-becomes-a-release.html)).
+- **Contract:** no release without a signed writer commit, a clean leak scan, passing tests and no private names.
+- **Checked:** outside the session, on every release.
+- **Evidence:** a record per release, mapped to change management and secure development controls.
+
+**2. Licences for our powerful agents.**
+
+- **Today:** some of our agents have a lot of power: a maestro starts and stops sessions, and a licence agent decides who may work. Their licences have conditions, "can reach but may not do" lists, budgets and a halt line, kept in a ledger ([The licence agent](/articles/the-licence-agent.html)).
+- **Contract:** each licence condition, evaluated on every change the agent makes, not once at the start of a session.
+- **Checked:** in the control layer. This is the real-time licence I proposed after [Skydive](/articles/skydive-and-real-time-licences.html).
+- **Evidence:** the ledger, now with proof that conditions held.
+
+**3. Agents changing the checks that judge them.**
+
+- **Today:** our agents can edit the workflow, the validator and the tests that check them, and they have ([The rules of the game](/articles/the-rules-of-the-game.html)).
+- **Contract:** a change to the pipeline, the validator or the tests needs a recorded human yes, and runs with the old checks first.
+- **Checked:** in CI. This is Crowsnest's SDLC module, aimed at an agentic SDLC.
+- **Evidence:** a record per commit that touches a check.
+
+**4. Recording my yes.**
+
+- **Today:** posting, outreach, spending and publishing need my yes. A decisions agent already issues "only my verbatim answers" under a limited power of attorney ([Lawyers in the loop](/articles/lawyers-in-the-loop.html)).
+- **Contract:** no post, payment or outreach without a recorded, signed yes that matches the action.
+- **Checked:** before the action.
+- **Evidence:** the decision and the action, linked. This is Crowsnest helping to make decisions as well as tracking them.
 
 ## How we could work together {#collab}
 

@@ -10,7 +10,7 @@
 
 # Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.0.0](versions/skills-with-teams.md) · [newsroom v0.14.306](https://newsroom.sgit.ai/admin/versions.html) · skillsskills-with-teamsclaude-skillsbehaviour-policiesagent-behaviour-policynon-functional-requirementsspecialist-agentsreviewarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-12 · [article v1.1.0, 2 versions](versions/skills-with-teams.md) · [newsroom v0.14.306](https://newsroom.sgit.ai/admin/versions.html) · skillsskills-with-teamsclaude-skillsbehaviour-policiesagent-behaviour-policynon-functional-requirementsspecialist-agentsreviewarticle
 
 ***Abstract:** Skills with teams is a new idea for how we deliver: deliver, and sell, particular skills. Today a skill is a set of instructions a model loads. It says what to do, and it makes no promise about what comes out, about what it can reach where it runs, or about who checks. That is fine for a skill I use myself, and not enough for a skill someone buys. A buyer cares about outputs, and outputs need the non-functional requirements: security, review, tests and a record. So a skill with a team is three things together: the skill, pinned and read in full; an Agent Behaviour Policy that says what it may reach and whether each action can be undone; and a team of checking agents, for security, review, tests and provenance, that enforce that policy on every output. The team is the non-functional requirements. A buyer gets outputs that were checked, a policy they can read before they buy, and a signed record of what ran. I walk through one example, Cloudflare's security audit skill from Charlie Hills' Claude Skills Pyramid, on its own and with a team. It is an idea and in beta, and the first candidates come from skills we have already read in depth.*
 
@@ -46,11 +46,16 @@ The skill is the functional part. But when you sell something, you sell its outp
 
 Three things, delivered together.
 
-1. **The skill.** Pinned at a named commit and read in full, scripts and hooks included.
-2. **Its Agent Behaviour Policy.** An [Agent Behaviour Policy](https://abp.sgit.ai/what-is-an-abp/index.html) records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not ([what can your agent reach?](what-can-your-agent-reach.md)).
-3. **A team that enforces the policy on the outputs.** A small set of checking agents, each with one job:
+**1. The skill.** Pinned at a named commit and read in full, scripts and hooks included.
 
-- **Security:** did anything leave that the policy does not allow, or any secret leak? - **Review:** does each output hold up against its source? - **Tests:** where an output is a claim about code, is there a test that shows it? - **Provenance:** which skill, at which commit, on which inputs, run by which agent, signed with its key.
+**2. Its Agent Behaviour Policy.** An [Agent Behaviour Policy](https://abp.sgit.ai/what-is-an-abp/index.html) records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not ([what can your agent reach?](what-can-your-agent-reach.md)).
+
+**3. A team that enforces the policy on the outputs.** A small set of checking agents, each with one job:
+
+- **Security:** did anything leave that the policy does not allow, or any secret leak?
+- **Review:** does each output hold up against its source?
+- **Tests:** where an output is a claim about code, is there a test that shows it?
+- **Provenance:** which skill, at which commit, on which inputs, run by which agent, signed with its key.
 
 The team is the non-functional requirements of the skill. The skill does the work; the team makes it something you can hand to someone else.
 

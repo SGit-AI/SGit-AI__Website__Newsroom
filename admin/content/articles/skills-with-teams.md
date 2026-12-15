@@ -42,13 +42,16 @@ The skill is the functional part. But when you sell something, you sell its outp
 
 Three things, delivered together.
 
-1. **The skill.** Pinned at a named commit and read in full, scripts and hooks included.
-2. **Its Agent Behaviour Policy.** An [Agent Behaviour Policy](https://abp.sgit.ai/what-is-an-abp/index.html) records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not ([what can your agent reach?](/articles/what-can-your-agent-reach.html)).
-3. **A team that enforces the policy on the outputs.** A small set of checking agents, each with one job:
-   - **Security:** did anything leave that the policy does not allow, or any secret leak?
-   - **Review:** does each output hold up against its source?
-   - **Tests:** where an output is a claim about code, is there a test that shows it?
-   - **Provenance:** which skill, at which commit, on which inputs, run by which agent, signed with its key.
+**1. The skill.** Pinned at a named commit and read in full, scripts and hooks included.
+
+**2. Its Agent Behaviour Policy.** An [Agent Behaviour Policy](https://abp.sgit.ai/what-is-an-abp/index.html) records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not ([what can your agent reach?](/articles/what-can-your-agent-reach.html)).
+
+**3. A team that enforces the policy on the outputs.** A small set of checking agents, each with one job:
+
+- **Security:** did anything leave that the policy does not allow, or any secret leak?
+- **Review:** does each output hold up against its source?
+- **Tests:** where an output is a claim about code, is there a test that shows it?
+- **Provenance:** which skill, at which commit, on which inputs, run by which agent, signed with its key.
 
 The team is the non-functional requirements of the skill. The skill does the work; the team makes it something you can hand to someone else.
 

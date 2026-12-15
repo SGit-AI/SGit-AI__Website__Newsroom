@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.336</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -136,11 +136,11 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.336</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements</p>
  <h1>Skills with teams: a new idea for how we deliver, a skill you can sell that comes with an Agent Behaviour Policy and a team of agents that checks its outputs, because the team is the skill's non-functional requirements</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-12 &middot; <a href="versions/skills-with-teams.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.306</a> &middot; <span class="chip">skills</span><span class="chip">skills-with-teams</span><span class="chip">claude-skills</span><span class="chip">behaviour-policies</span><span class="chip">agent-behaviour-policy</span><span class="chip">non-functional-requirements</span><span class="chip">specialist-agents</span><span class="chip">review</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-12 &middot; <a href="versions/skills-with-teams.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.306</a> &middot; <span class="chip">skills</span><span class="chip">skills-with-teams</span><span class="chip">claude-skills</span><span class="chip">behaviour-policies</span><span class="chip">agent-behaviour-policy</span><span class="chip">non-functional-requirements</span><span class="chip">specialist-agents</span><span class="chip">review</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">251 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> Skills with teams is a new idea for how we deliver: deliver, and sell, particular skills. Today a skill is a set of instructions a model loads. It says what to do, and it makes no promise about what comes out, about what it can reach where it runs, or about who checks. That is fine for a skill I use myself, and not enough for a skill someone buys. A buyer cares about outputs, and outputs need the non-functional requirements: security, review, tests and a record. So a skill with a team is three things together: the skill, pinned and read in full; an Agent Behaviour Policy that says what it may reach and whether each action can be undone; and a team of checking agents, for security, review, tests and provenance, that enforce that policy on every output. The team is the non-functional requirements. A buyer gets outputs that were checked, a policy they can read before they buy, and a signed record of what ran. I walk through one example, Cloudflare's security audit skill from Charlie Hills' Claude Skills Pyramid, on its own and with a team. It is an idea and in beta, and the first candidates come from skills we have already read in depth.</em></p>
 <figure class="shot" data-shot="swt-team.webp" data-dir="images/" data-alt="A skill on its own, and the same skill with its policy and a team of checking agents around its outputs." data-kind="concept"><figcaption>A skill on its own, and the same skill with its policy and a team of checking agents around its outputs.</figcaption></figure>
@@ -167,12 +167,15 @@
 <p>The skill is the functional part. But when you sell something, you sell its outputs, and outputs need the non-functional requirements: nothing leaked, the result holds up, it was tested, and you can show what ran. None of that is in the folder.</p>
 <h2 id="skill-with-team">What a skill with a team is</h2>
 <p>Three things, delivered together.</p>
-<ol>
-<li><b>The skill.</b> Pinned at a named commit and read in full, scripts and hooks included.</li>
-<li><b>Its Agent Behaviour Policy.</b> An <a href="https://abp.sgit.ai/what-is-an-abp/index.html">Agent Behaviour Policy</a> records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not (<a href="what-can-your-agent-reach.html">what can your agent reach?</a>).</li>
-<li><b>A team that enforces the policy on the outputs.</b> A small set of checking agents, each with one job:</li>
-</ol>
-<p>- <b>Security:</b> did anything leave that the policy does not allow, or any secret leak? - <b>Review:</b> does each output hold up against its source? - <b>Tests:</b> where an output is a claim about code, is there a test that shows it? - <b>Provenance:</b> which skill, at which commit, on which inputs, run by which agent, signed with its key.</p>
+<p><b>1. The skill.</b> Pinned at a named commit and read in full, scripts and hooks included.</p>
+<p><b>2. Its Agent Behaviour Policy.</b> An <a href="https://abp.sgit.ai/what-is-an-abp/index.html">Agent Behaviour Policy</a> records what an agent can reach, what it was authorised to do, the gap between them, and what stands in the way of each capability. For a skill: what it may read, write and send, and whether each action can be undone with no loss, with effort, or not at all. Only a boundary enforced above the skill is a control; a line in its prompt is not (<a href="what-can-your-agent-reach.html">what can your agent reach?</a>).</p>
+<p><b>3. A team that enforces the policy on the outputs.</b> A small set of checking agents, each with one job:</p>
+<ul>
+<li><b>Security:</b> did anything leave that the policy does not allow, or any secret leak?</li>
+<li><b>Review:</b> does each output hold up against its source?</li>
+<li><b>Tests:</b> where an output is a claim about code, is there a test that shows it?</li>
+<li><b>Provenance:</b> which skill, at which commit, on which inputs, run by which agent, signed with its key.</li>
+</ul>
 <p>The team is the non-functional requirements of the skill. The skill does the work; the team makes it something you can hand to someone else.</p>
 <p>It is our <a href="specialist-agents-for-every-team.html">specialist agents for every team</a> turned around: there, an agent keeps know-how and reviews other teams' work; here, the checking team travels with the skill. When a check fails, who decides what happens next is a decision policy (<a href="three-policies-for-an-agent.html">three policies for an agent</a>).</p>
 <h2 id="buyer">What a buyer gets</h2>
@@ -249,7 +252,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.336</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="skills-with-teams.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="skills-with-teams.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

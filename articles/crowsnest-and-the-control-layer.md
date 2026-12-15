@@ -10,7 +10,7 @@
 
 # Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.1.0, 2 versions](versions/crowsnest-and-the-control-layer.md) · [newsroom v0.14.335](https://newsroom.sgit.ai/admin/versions.html) · crowsnestcontrol-layerenforcement-as-codepolicy-as-codecompliancestandards-mappingagent-behaviour-policylicence-to-operatedigital-twindebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-15 · [article v1.2.0, 3 versions](versions/crowsnest-and-the-control-layer.md) · [newsroom v0.14.335](https://newsroom.sgit.ai/admin/versions.html) · crowsnestcontrol-layerenforcement-as-codepolicy-as-codecompliancestandards-mappingagent-behaviour-policylicence-to-operatedigital-twindebriefarticle
 
 ***Abstract:** Today I was briefed by Robert Erenberg-Andersen, founder and CEO of Crowsnest. My reading of what they do is that they work on the control layer. That is the thing outside the agent that takes a policy, such as one of our Agent Behaviour Policies, and checks that it is still valid and still being kept. It tracks decisions and helps make them. Their own pages call it a security contract engine: you write a contract in plain language, a framework template or code; it connects to your systems through APIs, webhooks or agents; and it checks every contract on every change and keeps the evidence. It maps that evidence to fifteen frameworks, from ISO 27001 and DORA to NIST and NIS2, and every plan runs on the customer's own infrastructure with an on-prem AI model. There is no SaaS. Two ideas in it matter for us. The first is enforcement as code, which we have been building ourselves in a secure harness, hooks and a sidecar repository, and would rather not maintain alone. The second is mapping actions to standards, so that doing a thing shows which controls it meets. Their code is not open yet, so I propose we build an open digital twin of part of their platform as one of our deliveries. I also propose four first use cases from our own agents: the publishing gate, the licences of our powerful agents, agents changing the pipeline that checks them, and recording my yes.*
 
@@ -148,21 +148,33 @@ Four first use cases from our own agents, each with a contract, where it is chec
 
 Each of these is real, runs today, and has a weak spot that a control layer outside the agent would fix.
 
-1. **The publishing gate.**
+**1. The publishing gate.**
 
-- **Today:** this site is released by an agent. The validator refuses an unsigned commit, a changed one or a second writer ([One writer, one key](one-writer-one-key.md)), and a leak scan runs before every commit. But much of this runs in the writer's own session ([How a memo becomes a release](how-a-memo-becomes-a-release.md)). - **Contract:** no release without a signed writer commit, a clean leak scan, passing tests and no private names. - **Checked:** outside the session, on every release. - **Evidence:** a record per release, mapped to change management and secure development controls.
+- **Today:** this site is released by an agent. The validator refuses an unsigned commit, a changed one or a second writer ([One writer, one key](one-writer-one-key.md)), and a leak scan runs before every commit. But much of this runs in the writer's own session ([How a memo becomes a release](how-a-memo-becomes-a-release.md)).
+- **Contract:** no release without a signed writer commit, a clean leak scan, passing tests and no private names.
+- **Checked:** outside the session, on every release.
+- **Evidence:** a record per release, mapped to change management and secure development controls.
 
-1. **Licences for our powerful agents.**
+**2. Licences for our powerful agents.**
 
-- **Today:** some of our agents have a lot of power: a maestro starts and stops sessions, and a licence agent decides who may work. Their licences have conditions, "can reach but may not do" lists, budgets and a halt line, kept in a ledger ([The licence agent](the-licence-agent.md)). - **Contract:** each licence condition, evaluated on every change the agent makes, not once at the start of a session. - **Checked:** in the control layer. This is the real-time licence I proposed after [Skydive](skydive-and-real-time-licences.md). - **Evidence:** the ledger, now with proof that conditions held.
+- **Today:** some of our agents have a lot of power: a maestro starts and stops sessions, and a licence agent decides who may work. Their licences have conditions, "can reach but may not do" lists, budgets and a halt line, kept in a ledger ([The licence agent](the-licence-agent.md)).
+- **Contract:** each licence condition, evaluated on every change the agent makes, not once at the start of a session.
+- **Checked:** in the control layer. This is the real-time licence I proposed after [Skydive](skydive-and-real-time-licences.md).
+- **Evidence:** the ledger, now with proof that conditions held.
 
-1. **Agents changing the checks that judge them.**
+**3. Agents changing the checks that judge them.**
 
-- **Today:** our agents can edit the workflow, the validator and the tests that check them, and they have ([The rules of the game](the-rules-of-the-game.md)). - **Contract:** a change to the pipeline, the validator or the tests needs a recorded human yes, and runs with the old checks first. - **Checked:** in CI. This is Crowsnest's SDLC module, aimed at an agentic SDLC. - **Evidence:** a record per commit that touches a check.
+- **Today:** our agents can edit the workflow, the validator and the tests that check them, and they have ([The rules of the game](the-rules-of-the-game.md)).
+- **Contract:** a change to the pipeline, the validator or the tests needs a recorded human yes, and runs with the old checks first.
+- **Checked:** in CI. This is Crowsnest's SDLC module, aimed at an agentic SDLC.
+- **Evidence:** a record per commit that touches a check.
 
-1. **Recording my yes.**
+**4. Recording my yes.**
 
-- **Today:** posting, outreach, spending and publishing need my yes. A decisions agent already issues "only my verbatim answers" under a limited power of attorney ([Lawyers in the loop](lawyers-in-the-loop.md)). - **Contract:** no post, payment or outreach without a recorded, signed yes that matches the action. - **Checked:** before the action. - **Evidence:** the decision and the action, linked. This is Crowsnest helping to make decisions as well as tracking them.
+- **Today:** posting, outreach, spending and publishing need my yes. A decisions agent already issues "only my verbatim answers" under a limited power of attorney ([Lawyers in the loop](lawyers-in-the-loop.md)).
+- **Contract:** no post, payment or outreach without a recorded, signed yes that matches the action.
+- **Checked:** before the action.
+- **Evidence:** the decision and the action, linked. This is Crowsnest helping to make decisions as well as tracking them.
 
 ## How we could work together
 
@@ -216,6 +228,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#crowsn
 - [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](the-licence-agent.md) Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.
 - [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](skydive-and-real-time-licences.md) OpenAI's Skydive watches the screen as live video and acts at the speed of speech. Its real-time monitors are the idea our licences need.
 - [Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it, and a way to buy a named person's signature when it matters](lawyers-in-the-loop.md) A decisions agent under a limited power of attorney signed with my key, a counsel agent, and a paid loop to a named lawyer who answers for it.
+
+### Continued by
+
+- [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](gemini-on-a-workspace-account.md) Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

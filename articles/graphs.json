@@ -55,6 +55,154 @@
   ],
   "articles": [
     {
+      "slug": "gemini-on-a-workspace-account",
+      "title": "Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start",
+      "date": "2026-12-15",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/gemini-on-a-workspace-account.html",
+      "markdown": "https://newsroom.sgit.ai/articles/gemini-on-a-workspace-account.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/gemini-on-a-workspace-account.webp",
+      "teaser": "Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "gemini",
+        "gemini-4-neon",
+        "antigravity",
+        "google-workspace",
+        "licensing",
+        "seats",
+        "agent-accounts",
+        "cloud-agents",
+        "follow-up",
+        "article"
+      ],
+      "links_out": [
+        "gemini-neon-in-the-team",
+        "chatgpt-in-the-team",
+        "crowsnest-and-the-control-layer",
+        "types-seats-and-sessions"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gw-routes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-routes.webp",
+          "caption": "Six routes to run Gemini 4 Neon from the cloud, and what each one needs from us.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-worlds.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-worlds.webp",
+          "caption": "Google sells AI through three worlds: consumer plans, Workspace and Google Cloud, each with its own accounts.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-dead-ends.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-dead-ends.webp",
+          "caption": "Five Google routes that are closing or closed to a Workspace team, with their dates.",
+          "kind": "figure"
+        },
+        {
+          "file": "gw-start.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gw-start.webp",
+          "caption": "Where I would start: a paid Cloud project, an API key, and an agent that works through branches and pull requests.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "gemini-on-a-workspace-account",
+        "teaser": "Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Google sells AI through three worlds, and a Workspace Starter team cannot buy an Antigravity seat for an agent; the practical start is an API key on a paid Cloud project, used by a cloud agent that works through pull requests.",
+        "nodes": [
+          {
+            "id": "worlds",
+            "label": "Three worlds",
+            "kind": "concept",
+            "summary": "Consumer plans, Workspace and Google Cloud."
+          },
+          {
+            "id": "starter",
+            "label": "Business Starter",
+            "kind": "example",
+            "summary": "Basic Neon access, Antigravity starter quota, no AI add-on."
+          },
+          {
+            "id": "seats",
+            "label": "Gemini Enterprise seats",
+            "kind": "artefact",
+            "summary": "Per-seat licences assigned by a Cloud admin."
+          },
+          {
+            "id": "key",
+            "label": "An API key in our containers",
+            "kind": "method",
+            "summary": "agy -p headless with gemini-4-neon."
+          },
+          {
+            "id": "dead",
+            "label": "Dead ends",
+            "kind": "claim",
+            "summary": "Jules, Code Assist, the Gemini CLI, AI Ultra Access."
+          },
+          {
+            "id": "ask",
+            "label": "Two questions for Google",
+            "kind": "question",
+            "summary": "Enterprise seat for a Starter user; mixed editions."
+          }
+        ],
+        "edges": [
+          {
+            "from": "worlds",
+            "to": "starter",
+            "rel": "extends"
+          },
+          {
+            "from": "worlds",
+            "to": "seats",
+            "rel": "extends"
+          },
+          {
+            "from": "starter",
+            "to": "key",
+            "rel": "produces"
+          },
+          {
+            "from": "seats",
+            "to": "ask",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "gemini-neon-in-the-team",
+            "chatgpt-in-the-team",
+            "types-seats-and-sessions",
+            "crowsnest-and-the-control-layer"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Google has three, and the agent seats are in the one we do not use for people.",
+            "why": "The shape of the problem."
+          },
+          {
+            "text": "The agent gets a key in the cloud, not a seat on a laptop.",
+            "why": "The start."
+          }
+        ]
+      }
+    },
+    {
       "slug": "crowsnest-and-the-control-layer",
       "title": "Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents",
       "date": "2026-12-15",
@@ -99,7 +247,9 @@
         "skydive-and-real-time-licences",
         "lawyers-in-the-loop"
       ],
-      "links_in": [],
+      "links_in": [
+        "gemini-on-a-workspace-account"
+      ],
       "figures": [
         {
           "file": "cn-layer.webp",
@@ -3447,6 +3597,7 @@
         "free-models-your-own-key"
       ],
       "links_in": [
+        "gemini-on-a-workspace-account",
         "blender-without-a-gpu"
       ],
       "figures": [
@@ -5153,6 +5304,7 @@
         "digital-me-free-and-open"
       ],
       "links_in": [
+        "gemini-on-a-workspace-account",
         "a-film-brief-for-blender",
         "chatgpt-sessions-sharing-one-vault",
         "gemini-neon-in-the-team",
@@ -13438,6 +13590,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "gemini-on-a-workspace-account",
         "a-home-a-cell-and-a-workplace",
         "hire-people-to-lead-the-agents",
         "team-topologies-for-agents",
