@@ -73,6 +73,39 @@
   ],
   "articles": [
     {
+      "slug": "digital-me-in-3d",
+      "title": "Digital Me in 3D: two days after the first article, the health check template has a rotating body you tap to rate from 0 to 10, every rating saved as its own encrypted entry in your Drive, and an Agile Cell of Claude and ChatGPT agents that took it from 58 versions to 205",
+      "date": "2026-12-15",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/digital-me-in-3d.html",
+      "markdown": "https://newsroom.sgit.ai/articles/digital-me-in-3d.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/digital-me-in-3d.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/digital-me-in-3d.json",
+      "teaser": "Two days after the first article, Digital Me has a body you turn and tap to rate 0 to 10, each rating an encrypted entry in your own Drive.",
+      "summary": "On 13 December I wrote about Digital Me, the health check template whose answers live in your own Google account. Two days later it is a different product. The dashboard now opens on a body that turns through 360 degrees, with front, back and inside views and a 2D fallback, and a shape and size you choose yourself. You tap a part of the body and pick a number on one scale from 0 to 10: weakness from 0 to 2, stiffness from 3 to 6, pain from 7 to 10. Each rating is saved straight away as its own encrypted entry in a spreadsheet in your Drive, with an undo, and an over time strip shows how that part has changed. The body is drawn in software, not loaded from a 3D model. The repository went from 108 commits and 58 versions to 287 commits and 205 versions, built by an Agile Cell where a ChatGPT design agent proposes changes as pull requests and a Claude keeper reviews, scans and lands them, with 787 tests passing. It is still a template for test data only, and it is honest about its gaps: the key that unlocks the answers sits unencrypted in the site's hidden Drive folder, and the link for a doctor is not encrypted.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "digital-me",
+        "health-check",
+        "sovereign-web",
+        "agile-cell",
+        "3d",
+        "encryption",
+        "google-drive",
+        "chatgpt",
+        "claude",
+        "follow-up",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "streaming-security-data",
       "title": "Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships",
       "date": "2026-12-15",

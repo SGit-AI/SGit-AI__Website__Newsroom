@@ -1,0 +1,124 @@
+{
+  "slug": "digital-me-in-3d",
+  "teaser": "Two days after the first article, Digital Me has a body you turn and tap to rate 0 to 10, each rating an encrypted entry in your own Drive.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "In two days an Agile Cell of Claude and ChatGPT agents turned the health check template into a rotating Digital Me where every rating is its own encrypted entry in the user's Drive, while writing down its own gaps.",
+  "nodes": [
+    {
+      "id": "dm",
+      "label": "Digital Me",
+      "kind": "artefact",
+      "summary": "The health check template, v0.1.204."
+    },
+    {
+      "id": "body",
+      "label": "A body that turns",
+      "kind": "concept",
+      "summary": "Front, back, inside, 2D; shape and size chosen."
+    },
+    {
+      "id": "scale",
+      "label": "One 0 to 10 scale",
+      "kind": "method",
+      "summary": "Weakness, stiffness, pain."
+    },
+    {
+      "id": "entry",
+      "label": "Every rating an entry",
+      "kind": "method",
+      "summary": "Encrypted in the browser, appended in your Drive."
+    },
+    {
+      "id": "gaps",
+      "label": "Written-down gaps",
+      "kind": "claim",
+      "summary": "Data key in clear in app data; doctor link not encrypted."
+    },
+    {
+      "id": "cell",
+      "label": "An Agile Cell",
+      "kind": "example",
+      "summary": "ChatGPT proposes, Claude reviews, scans and lands."
+    }
+  ],
+  "edges": [
+    {
+      "from": "dm",
+      "to": "body",
+      "rel": "extends"
+    },
+    {
+      "from": "dm",
+      "to": "scale",
+      "rel": "extends"
+    },
+    {
+      "from": "scale",
+      "to": "entry",
+      "rel": "produces"
+    },
+    {
+      "from": "entry",
+      "to": "gaps",
+      "rel": "extends"
+    },
+    {
+      "from": "cell",
+      "to": "dm",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "digital-me-free-and-open",
+      "chatgpt-in-the-team"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "chosen explicitly and kept in memory, no inference, no profile field",
+      "why": "Shape and size."
+    },
+    {
+      "text": "Whatever the agent decrypts goes to the agent's provider.",
+      "why": "Agent access."
+    }
+  ],
+  "figures": [
+    {
+      "file": "dm3-knee.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dm3-knee.webp",
+      "caption": "Rate the left knee 8 out of 10: pain, saved as its own entry, with the change since the last check.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "dm3-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dm3-timeline.webp",
+      "caption": "108 commits and 58 versions on 13 December; 287 and 205 two days later, with the milestones between.",
+      "kind": "figure"
+    },
+    {
+      "file": "dm3-inside.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dm3-inside.webp",
+      "caption": "The inside view: tap the heart, and only 7 to 10 is offered; 12 questions are linked to it.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "dm3-save.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dm3-save.webp",
+      "caption": "A rating's path: encrypted in the browser, added to a log in your own Drive. Some fields stay readable.",
+      "kind": "figure"
+    },
+    {
+      "file": "dm3-sharing.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dm3-sharing.webp",
+      "caption": "The sharing page says what the link carries, and that it is not encrypted.",
+      "kind": "screenshot"
+    }
+  ]
+}

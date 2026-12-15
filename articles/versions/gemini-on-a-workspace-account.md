@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-15 | minor | 2,595 | +113 / −0 words; 0 changed, 5 added, 0 removed paragraphs | this release | [what changed](gemini-on-a-workspace-account/v1.1.0.md) · [current](../gemini-on-a-workspace-account.md) |
-| **v1.0.1** | 2026-12-15 | patch | 2,482 | front matter only (the text is unchanged) | [`095aed389`](https://github.com/SGit-AI/SGit-AI__Website/commit/095aed38960e39f89dab14fe9e8378127172cebe) | [what changed](gemini-on-a-workspace-account/v1.0.1.md) |
-| **v1.0.0** | 2026-12-15 | published | 2,482 | first published | [`b9813dcc5`](https://github.com/SGit-AI/SGit-AI__Website/commit/b9813dcc5fce37f0ea9017951193ab72d878e732) |  |
+| **v1.1.0** | 2026-12-15 | minor | 2,595 | +113 / −0 words; 0 changed, 5 added, 0 removed paragraphs | [`91d073718`](https://github.com/SGit-AI/SGit-AI__Website/commit/91d0737183f32cbba5674411ce1e41d23bcd836c) | [what changed](gemini-on-a-workspace-account/v1.1.0.md) · [current](../gemini-on-a-workspace-account.md) |
+| **v1.0.1** | 2026-12-15 | patch | 2,482 | front matter only (the text is unchanged) | [`a33701c53`](https://github.com/SGit-AI/SGit-AI__Website/commit/a33701c53da0aab7102a4454cecc27916c47601e) | [what changed](gemini-on-a-workspace-account/v1.0.1.md) |
+| **v1.0.0** | 2026-12-15 | published | 2,482 | first published | [`0f0345299`](https://github.com/SGit-AI/SGit-AI__Website/commit/0f0345299b075baca87a45a7c65b124e23d6f76f) |  |
 
 [← Back to the article](../gemini-on-a-workspace-account.md) · [All articles](../index.md)
 
