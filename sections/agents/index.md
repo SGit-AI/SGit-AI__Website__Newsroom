@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-85 articles, newest first.
+86 articles, newest first.
 
 ## December 2026
 
+- [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](../../articles/a-film-brief-for-blender.md), 2026-12-15, 7 min.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](../../articles/chatgpt-sessions-sharing-one-vault.md), 2026-12-15, 9 min.
 - [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](../../articles/a-grant-is-not-an-identity.md), 2026-12-14, 7 min.
 - [A home, a cell and a workplace: the structure our maestros and conductors keep in sync, why they now compact instead of recycling, where each kind of data lives, and the three ways a cell can use an agent](../../articles/a-home-a-cell-and-a-workplace.md), 2026-12-14, 12 min.

@@ -1,0 +1,26 @@
+{
+ "slug": "a-film-brief-for-blender",
+ "teaser": "ChatGPT made a one-minute Mars comedy in Blender. Here is a brief for a game world that shows how our agents join, get licensed and work.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "An agent driving Blender can direct a film; our agent rules are spatial by nature, so a game-style world where each place is one process can explain them, as a film and as a web world.",
+ "nodes": [
+  {"id": "mars", "label": "The Mars film", "kind": "example", "summary": "ChatGPT made a one-minute comedy in Blender."},
+  {"id": "spatial", "label": "Rules are places", "kind": "claim", "summary": "Permission is a door, review a desk, licence a badge."},
+  {"id": "world", "label": "Porto Agente", "kind": "method", "summary": "Six places linked by mail lanes."},
+  {"id": "beats", "label": "Ten beats", "kind": "method", "summary": "A 90-second first film."},
+  {"id": "rules", "label": "Rules for the film agent", "kind": "method", "summary": "Nothing private, no secrets, true to today."}
+ ],
+ "edges": [
+  {"from": "mars", "to": "spatial", "rel": "produces"},
+  {"from": "spatial", "to": "world", "rel": "produces"},
+  {"from": "world", "to": "beats", "rel": "extends"},
+  {"from": "beats", "to": "rules", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["blender-without-a-gpu", "the-licence-agent", "a-home-a-cell-and-a-workplace", "chatgpt-sessions-sharing-one-vault"]
+ },
+ "quotes": [
+  {"text": "The joke can be the agent; never the rule.", "why": "The one rule for humour."},
+  {"text": "A permission is a door. A review is a desk. A licence is a badge.", "why": "Why a world."}
+ ]
+}

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-15 | published | 2,362 | first published | this release | [current](../chatgpt-sessions-sharing-one-vault.md) |
+| **v1.0.0** | 2026-12-15 | published | 2,362 | first published | [`f3bbbc576`](https://github.com/SGit-AI/SGit-AI__Website/commit/f3bbbc57647451cb84b0061aeb0695d1ed052386) | [current](../chatgpt-sessions-sharing-one-vault.md) |
 
 [← Back to the article](../chatgpt-sessions-sharing-one-vault.md) · [All articles](../index.md)
 
