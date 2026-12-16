@@ -10,7 +10,7 @@
 
 # Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/replace-claude-with-a-colleague.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · ai-policyclaude-codemanagementmeetingspeer-reviewcontextaccountabilityways-of-workingarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/replace-claude-with-a-colleague.md) · [newsroom v0.14.353](https://newsroom.sgit.ai/admin/versions.html) · ai-policyclaude-codemanagementmeetingspeer-reviewcontextaccountabilityways-of-workingarticle
 
 ***Abstract:** Verso's co-founder and CTO, Camille Epitalon, has published the company's policy for using Claude Code, five rules for everyone from ops to sales. Own the work. Keep conversations short. Provide rich context. Don't let Claude speak for you. Ask for an independent review. They are good rules. Now do the cheeky thing and replace "Claude" with "a colleague", or "your boss", or "a meeting". The policy still works, and it reads like a management handbook. Come to a meeting prepared. Do not hide behind other people's work. Get a peer review. None of this is new: Amazon's silent memo reading, IBM's code inspections in 1976, the buck stops here. What is new is that companies rarely had good protocols for this, because with people the cost of skipping them was hidden and the cost of doing them was high. With agents, skipping them fails visibly and at once, and doing them is cheap. AI is bringing clarity, definitions and principles to how we work, and they were always about us.*
 

@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Verso's co-founder and CTO, Camille Epitalon, has published the company's policy for using Claude Code, five rules for everyone from ops to sales. Own the work. Keep conversations short. Provide rich context. Don't let Claude speak for you. Ask for an independent review. They are good rules. Now do the cheeky thing and replace "Claude" with "a colleague", or "your boss", or "a meeting". The policy still works, and it reads like a management handbook. Come to a meeting prepared. Do not hide behind other people's work. Get a peer review. None of this is new: Amazon's silent memo reading, IBM's code inspections in 1976, the buck stops here. What is new is that companies rarely had good protocols for this, because with people the cost of skipping them was hidden and the cost of doing them was high. With agents, skipping them fails visibly and at once, and doing them is cheap. AI is bringing clarity, definitions and principles to how we work, and they were always about us.
-version: v999.0.0
+version: v0.14.353
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai-policy, claude-code, management, meetings, peer-review, context, accountability, ways-of-working, article
 status: published
