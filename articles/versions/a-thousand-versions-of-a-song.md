@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,993 | first published | this release | [current](../a-thousand-versions-of-a-song.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,993 | first published | [`9a953d8a1`](https://github.com/SGit-AI/SGit-AI__Website/commit/9a953d8a12fdbcef3aec1f8456e88f827e96729e) | [current](../a-thousand-versions-of-a-song.md) |
 
 [← Back to the article](../a-thousand-versions-of-a-song.md) · [All articles](../index.md)
 

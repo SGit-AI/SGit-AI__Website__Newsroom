@@ -166,6 +166,10 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#a-thou
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](a-library-of-songs-voices-and-accents.md) Making songs from Portuguese traditions showed me what is being lost. A project: record, license and teach each region's songs, voices and accents.
 - [Every hour is twenty years: the human behind Know the Reach, and why making a song and its video with AI made them more Silvio Switha's, not less](every-hour-is-twenty-years.md) Know the Reach was made with AI and by a person: Silvio Switha, whose twenty years as a musician shaped every choice. AI changed the speed, not the vision.
 
+### Continued by
+
+- [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](before-there-were-computer-people.md) Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 672 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=672)

@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-95 articles, newest first.
+96 articles, newest first.
 
 ## December 2026
 
+- [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](../../articles/before-there-were-computer-people.md), 2026-12-16, 10 min.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](../../articles/a-thousand-versions-of-a-song.md), 2026-12-16, 13 min.
 - [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](../../articles/skydive-and-real-time-licences.md), 2026-12-15, 14 min.
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](../../articles/a-library-of-songs-voices-and-accents.md), 2026-12-14, 7 min.

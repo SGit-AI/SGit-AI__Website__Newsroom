@@ -55,6 +55,170 @@
   ],
   "articles": [
     {
+      "slug": "before-there-were-computer-people",
+      "title": "Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/before-there-were-computer-people.html",
+      "markdown": "https://newsroom.sgit.ai/articles/before-there-were-computer-people.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/before-there-were-computer-people.webp",
+      "teaser": "Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "ai",
+        "history-of-computing",
+        "bret-victor",
+        "creativity",
+        "gen-z",
+        "devops",
+        "cloud",
+        "musicians",
+        "teachers",
+        "voice",
+        "article"
+      ],
+      "links_out": [
+        "it-was-not-ai-that-took-the-musicians-money",
+        "a-thousand-versions-of-a-song",
+        "a-library-of-songs-voices-and-accents",
+        "generation-zx",
+        "you-are-a-developer",
+        "programming-taught-upside-down"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "bv-ideas.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-ideas.webp",
+          "caption": "In 1973 the future of programming was wide open: four ideas already shown, what won, and my reading of now.",
+          "kind": "figure"
+        },
+        {
+          "file": "bv-pioneers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-pioneers.webp",
+          "caption": "Before there were computer people: mathematics, radar, biology, jazz guitar and \"poetical science\".",
+          "kind": "figure"
+        },
+        {
+          "file": "bv-hf-1973.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-hf-1973.webp",
+          "caption": "Before there were computer people: a lab where mathematics, music, poetry, engineering and biology meet.",
+          "kind": "concept"
+        },
+        {
+          "file": "bv-voices.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-voices.webp",
+          "caption": "Allergic to AI and still using it: young people angrier and less excited, musicians worried about income.",
+          "kind": "figure"
+        },
+        {
+          "file": "bv-noops.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-noops.webp",
+          "caption": "The cloud did not make operations people disappear: from NoOps in 2011 to SRE and platform engineering.",
+          "kind": "figure"
+        },
+        {
+          "file": "bv-hf-voices.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bv-hf-voices.webp",
+          "caption": "Pull up a chair: the teachers, musicians, poets, scientists, engineers and operations people AI is missing.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "before-there-were-computer-people",
+        "teaser": "Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "The first generation of computing was built by people from other fields because there were no computer people; a few companies' vision then won; AI is a similar open moment, and the people allergic to it, as operations people were sidelined by the cloud, need a voice now.",
+        "nodes": [
+          {
+            "id": "talk",
+            "label": "The Future of Programming",
+            "kind": "example",
+            "summary": "Bret Victor, 2013, set in 1973."
+          },
+          {
+            "id": "pioneers",
+            "label": "No computer people yet",
+            "kind": "claim",
+            "summary": "Mathematicians, engineers, musicians and poets built computing."
+          },
+          {
+            "id": "winners",
+            "label": "The winners' vision",
+            "kind": "claim",
+            "summary": "A few companies won and their future happened."
+          },
+          {
+            "id": "allergy",
+            "label": "Allergy to AI",
+            "kind": "example",
+            "summary": "Gen Z excitement down, anger up; musicians worried."
+          },
+          {
+            "id": "noops",
+            "label": "NoOps and the cloud",
+            "kind": "example",
+            "summary": "Operations people sidelined, then needed."
+          },
+          {
+            "id": "voice",
+            "label": "A voice in AI",
+            "kind": "method",
+            "summary": "Bring scientists, poets, musicians, engineers and teachers in now."
+          }
+        ],
+        "edges": [
+          {
+            "from": "talk",
+            "to": "pioneers",
+            "rel": "produces"
+          },
+          {
+            "from": "pioneers",
+            "to": "winners",
+            "rel": "extends"
+          },
+          {
+            "from": "noops",
+            "to": "voice",
+            "rel": "extends"
+          },
+          {
+            "from": "allergy",
+            "to": "voice",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-thousand-versions-of-a-song",
+            "it-was-not-ai-that-took-the-musicians-money",
+            "generation-zx",
+            "you-are-a-developer",
+            "programming-taught-upside-down"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "If they are not involved, they will not have a voice,",
+            "why": "The core argument."
+          },
+          {
+            "text": "So the first generation of computer scientists were the mathematicians, the engineers, the musicians, the poets: everybody else.",
+            "why": "On the pioneers."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-thousand-versions-of-a-song",
       "title": "A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live",
       "date": "2026-12-16",
@@ -86,7 +250,9 @@
         "a-library-of-songs-voices-and-accents",
         "every-hour-is-twenty-years"
       ],
-      "links_in": [],
+      "links_in": [
+        "before-there-were-computer-people"
+      ],
       "figures": [
         {
           "file": "av-versions.webp",
@@ -2044,6 +2210,7 @@
         "yes-you-can-copy-it"
       ],
       "links_in": [
+        "before-there-were-computer-people",
         "a-thousand-versions-of-a-song"
       ],
       "figures": [
@@ -2642,6 +2809,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "before-there-were-computer-people",
         "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
         "from-capital-to-talent"
@@ -10305,6 +10473,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "before-there-were-computer-people",
         "from-capital-to-talent",
         "slop-is-not-journalism",
         "hire-people-to-lead-the-agents",
@@ -75287,6 +75456,7 @@
         "jobs-that-never-scaled"
       ],
       "links_in": [
+        "before-there-were-computer-people",
         "connect-your-dots-backwards"
       ],
       "figures": [
@@ -81176,6 +81346,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "before-there-were-computer-people",
         "programming-taught-upside-down",
         "reading-with-a-pen"
       ],

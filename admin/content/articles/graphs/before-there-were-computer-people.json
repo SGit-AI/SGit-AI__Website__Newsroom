@@ -1,0 +1,27 @@
+{
+ "slug": "before-there-were-computer-people",
+ "teaser": "Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.",
+ "topics": ["startups-and-strategy", "news-and-evidence"],
+ "core_idea": "The first generation of computing was built by people from other fields because there were no computer people; a few companies' vision then won; AI is a similar open moment, and the people allergic to it, as operations people were sidelined by the cloud, need a voice now.",
+ "nodes": [
+  {"id": "talk", "label": "The Future of Programming", "kind": "example", "summary": "Bret Victor, 2013, set in 1973."},
+  {"id": "pioneers", "label": "No computer people yet", "kind": "claim", "summary": "Mathematicians, engineers, musicians and poets built computing."},
+  {"id": "winners", "label": "The winners' vision", "kind": "claim", "summary": "A few companies won and their future happened."},
+  {"id": "allergy", "label": "Allergy to AI", "kind": "example", "summary": "Gen Z excitement down, anger up; musicians worried."},
+  {"id": "noops", "label": "NoOps and the cloud", "kind": "example", "summary": "Operations people sidelined, then needed."},
+  {"id": "voice", "label": "A voice in AI", "kind": "method", "summary": "Bring scientists, poets, musicians, engineers and teachers in now."}
+ ],
+ "edges": [
+  {"from": "talk", "to": "pioneers", "rel": "produces"},
+  {"from": "pioneers", "to": "winners", "rel": "extends"},
+  {"from": "noops", "to": "voice", "rel": "extends"},
+  {"from": "allergy", "to": "voice", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-thousand-versions-of-a-song", "it-was-not-ai-that-took-the-musicians-money", "generation-zx", "you-are-a-developer", "programming-taught-upside-down"]
+ },
+ "quotes": [
+  {"text": "If they are not involved, they will not have a voice,", "why": "The core argument."},
+  {"text": "So the first generation of computer scientists were the mathematicians, the engineers, the musicians, the poets: everybody else.", "why": "On the pioneers."}
+ ]
+}
