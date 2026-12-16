@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Pantomime, a great British tradition, is a good example of something I have thought about for a long time, the value of live performance. The audience shouts back, the jokes work for children and adults, the cast try to make each other laugh, and the band is in view. But the value is not only that it is live, it is that every performance is unique. What AI can do here, more than the logistics, is amplify that: scale the change, the rehearsals, the briefings and the writing, so a show keeps improving after it reaches a good level instead of freezing. New and topical jokes every week, scripts that work like game scripts, with an objective and many ways to get there, guest artists for a few nights, and the magic nights captured. Everything before the stage matters as much as the stage, and done well it makes change feel calm instead of chaotic. Done for the audience, not to squeeze them.
-version: v999.0.0
+version: v0.14.347
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pantomime, theatre, live-performance, musicians, audiences, streaming, logistics, non-functional-requirements, agents, uk, article
 status: published
