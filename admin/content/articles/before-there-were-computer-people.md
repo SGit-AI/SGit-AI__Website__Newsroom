@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: One of my favourite talks is Bret Victor's The Future of Programming, given in 2013 as if it were 1973. It shows that the first generation of computing was built by people from everywhere else, because there were no computer people yet: mathematicians, engineers, a biologist who played jazz guitar, a writer of "poetical science". Much of the innovation came before the 1980s; then a few companies won, and their vision of the future is the one we got. Now many people, young people included, are allergic to AI: in 2026 only 22% of Gen Z said it made them excited, and 31% said angry. When the cloud came, we thought we no longer needed operations people, and we were wrong. If the scientists, poets, musicians, engineers and teachers are not involved in AI, they will not have a voice in it, and they should.
-version: v999.0.0
+version: v0.14.344
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai, history-of-computing, bret-victor, creativity, gen-z, devops, cloud, musicians, teachers, voice, article
 status: published

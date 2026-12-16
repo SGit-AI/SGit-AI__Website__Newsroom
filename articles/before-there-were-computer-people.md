@@ -10,7 +10,7 @@
 
 # Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/before-there-were-computer-people.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · aihistory-of-computingbret-victorcreativitygen-zdevopscloudmusiciansteachersvoicearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/before-there-were-computer-people.md) · [newsroom v0.14.344](https://newsroom.sgit.ai/admin/versions.html) · aihistory-of-computingbret-victorcreativitygen-zdevopscloudmusiciansteachersvoicearticle
 
 ***Abstract:** One of my favourite talks is Bret Victor's The Future of Programming, given in 2013 as if it were 1973. It shows that the first generation of computing was built by people from everywhere else, because there were no computer people yet: mathematicians, engineers, a biologist who played jazz guitar, a writer of "poetical science". Much of the innovation came before the 1980s; then a few companies won, and their vision of the future is the one we got. Now many people, young people included, are allergic to AI: in 2026 only 22% of Gen Z said it made them excited, and 31% said angry. When the cloud came, we thought we no longer needed operations people, and we were wrong. If the scientists, poets, musicians, engineers and teachers are not involved in AI, they will not have a voice in it, and they should.*
 
