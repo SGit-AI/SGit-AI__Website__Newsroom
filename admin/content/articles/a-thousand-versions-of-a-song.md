@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: A follow-up to it was not AI that took the musicians' money. Artists have always chosen songs written by others, and the songs we love were always one of many versions: Strawberry Fields Forever is two takes in different keys joined together. The people who shaped those versions, producers, engineers, session players and singers such as Clare Torry, paid £30 in 1973, were often not paid by right, and artists such as Stevie Wonder in 1971, and RAYE in 2021, did their defining work once they won control. AI makes drafts a commodity, worth little each. I think the value moves to the version the artist chooses and then re-records or plays live, as Taylor Swift's re-recordings showed, and that AI can also keep traditions alive, such as the Portuguese songs our agents are researching.
-version: v999.0.0
+version: v0.14.343
 license: https://creativecommons.org/licenses/by/4.0/
 tags: music, musicians, suno, ai-music, producers, royalties, re-recording, creative-control, heritage, portugal, article
 status: published
