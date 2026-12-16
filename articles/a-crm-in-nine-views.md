@@ -205,6 +205,10 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 - [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](the-part-we-use.md) Build with AI only the small share of the big work suites a team needs, on the vendors' APIs, then let it shrink until it is just code.
 - [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](a-crm-to-run-agile-cells.md) Six pieces, in use or designed, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with workflows in code.
 
+### Continued by
+
+- [The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 671 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=671)

@@ -168,6 +168,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#a-thou
 
 ### Continued by
 
+- [The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](before-there-were-computer-people.md) Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.
 
 [All articles](index.md) · [All graphs](graphs.md)

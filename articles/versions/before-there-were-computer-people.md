@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,256 | first published | this release | [current](../before-there-were-computer-people.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,256 | first published | [`85ffb9a12`](https://github.com/SGit-AI/SGit-AI__Website/commit/85ffb9a12a0ce2c51d0715a23fb751fd4c477097) | [current](../before-there-were-computer-people.md) |
 
 [← Back to the article](../before-there-were-computer-people.md) · [All articles](../index.md)
 

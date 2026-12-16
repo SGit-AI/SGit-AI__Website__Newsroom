@@ -1,0 +1,27 @@
+{
+ "slug": "the-room-is-part-of-the-show",
+ "teaser": "A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.",
+ "topics": ["startups-and-strategy", "news-and-evidence"],
+ "core_idea": "Live shows such as pantomime create a connection that cannot be manufactured; what limits their reach is logistics and the non-functional work behind the stage, which agents can now take on in ways that add value for the audience.",
+ "nodes": [
+  {"id": "panto", "label": "Pantomime", "kind": "example", "summary": "A British Christmas show built on audience participation."},
+  {"id": "live", "label": "Only live", "kind": "claim", "summary": "The room, the shouting back and the cast having fun cannot be manufactured."},
+  {"id": "band", "label": "The band in view", "kind": "example", "summary": "Musicians add value when they are part of the show."},
+  {"id": "before", "label": "Everything before the stage", "kind": "concept", "summary": "The non-functional requirements of a show."},
+  {"id": "logistics", "label": "Logistics limit reach", "kind": "claim", "summary": "A show reaches only the room."},
+  {"id": "reach", "label": "Agents extend the reach", "kind": "method", "summary": "Streams, merch on demand, own channels, audience relationships."}
+ ],
+ "edges": [
+  {"from": "panto", "to": "live", "rel": "produces"},
+  {"from": "band", "to": "live", "rel": "extends"},
+  {"from": "before", "to": "live", "rel": "produces"},
+  {"from": "logistics", "to": "reach", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-thousand-versions-of-a-song", "it-was-not-ai-that-took-the-musicians-money", "a-crm-in-nine-views", "jobs-that-never-scaled", "when-the-customer-becomes-the-commodity"]
+ },
+ "quotes": [
+  {"text": "The amount of fun you have as a performer is as important, because that is the emotion, and that is what you cannot manufacture.", "why": "On performing."},
+  {"text": "Everything that happens before you get to the stage is as important as what happens on it.", "why": "The non-functional requirements of a show."}
+ ]
+}

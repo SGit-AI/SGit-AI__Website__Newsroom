@@ -55,6 +55,169 @@
   ],
   "articles": [
     {
+      "slug": "the-room-is-part-of-the-show",
+      "title": "The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-room-is-part-of-the-show.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-room-is-part-of-the-show.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-room-is-part-of-the-show.webp",
+      "teaser": "A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "pantomime",
+        "theatre",
+        "live-performance",
+        "musicians",
+        "audiences",
+        "streaming",
+        "logistics",
+        "non-functional-requirements",
+        "agents",
+        "uk",
+        "article"
+      ],
+      "links_out": [
+        "a-thousand-versions-of-a-song",
+        "a-crm-in-nine-views",
+        "jobs-that-never-scaled",
+        "when-the-customer-becomes-the-commodity",
+        "it-was-not-ai-that-took-the-musicians-money"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pa-panto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-panto.webp",
+          "caption": "What a panto is: the Dame, \"Oh no it isn't!\", jokes on two levels, and a cast trying to make each other laugh.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-hf-live.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-hf-live.webp",
+          "caption": "Only live: a packed theatre shouting \"He's behind you!\", a Dame, a band in view, a cast trying not to laugh.",
+          "kind": "concept"
+        },
+        {
+          "file": "pa-evidence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-evidence.webp",
+          "caption": "Panto pays many theatres' bills, and the evidence says a stream of a show brings more people in, not fewer.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-backstage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-backstage.webp",
+          "caption": "Everything before the stage matters: making, running and selling the show, and the back office behind it.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-hf-backstage.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-hf-backstage.webp",
+          "caption": "Everything before the stage: costumes, the band, the box office, merch, a stream and the back office.",
+          "kind": "concept"
+        },
+        {
+          "file": "pa-reach.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-reach.webp",
+          "caption": "From one room to everyone it reached: a stream, merch on demand, the show's own channels, and next year's show.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-room-is-part-of-the-show",
+        "teaser": "A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Live shows such as pantomime create a connection that cannot be manufactured; what limits their reach is logistics and the non-functional work behind the stage, which agents can now take on in ways that add value for the audience.",
+        "nodes": [
+          {
+            "id": "panto",
+            "label": "Pantomime",
+            "kind": "example",
+            "summary": "A British Christmas show built on audience participation."
+          },
+          {
+            "id": "live",
+            "label": "Only live",
+            "kind": "claim",
+            "summary": "The room, the shouting back and the cast having fun cannot be manufactured."
+          },
+          {
+            "id": "band",
+            "label": "The band in view",
+            "kind": "example",
+            "summary": "Musicians add value when they are part of the show."
+          },
+          {
+            "id": "before",
+            "label": "Everything before the stage",
+            "kind": "concept",
+            "summary": "The non-functional requirements of a show."
+          },
+          {
+            "id": "logistics",
+            "label": "Logistics limit reach",
+            "kind": "claim",
+            "summary": "A show reaches only the room."
+          },
+          {
+            "id": "reach",
+            "label": "Agents extend the reach",
+            "kind": "method",
+            "summary": "Streams, merch on demand, own channels, audience relationships."
+          }
+        ],
+        "edges": [
+          {
+            "from": "panto",
+            "to": "live",
+            "rel": "produces"
+          },
+          {
+            "from": "band",
+            "to": "live",
+            "rel": "extends"
+          },
+          {
+            "from": "before",
+            "to": "live",
+            "rel": "produces"
+          },
+          {
+            "from": "logistics",
+            "to": "reach",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-thousand-versions-of-a-song",
+            "it-was-not-ai-that-took-the-musicians-money",
+            "a-crm-in-nine-views",
+            "jobs-that-never-scaled",
+            "when-the-customer-becomes-the-commodity"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The amount of fun you have as a performer is as important, because that is the emotion, and that is what you cannot manufacture.",
+            "why": "On performing."
+          },
+          {
+            "text": "Everything that happens before you get to the stage is as important as what happens on it.",
+            "why": "The non-functional requirements of a show."
+          }
+        ]
+      }
+    },
+    {
       "slug": "before-there-were-computer-people",
       "title": "Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now",
       "date": "2026-12-16",
@@ -251,6 +414,7 @@
         "every-hour-is-twenty-years"
       ],
       "links_in": [
+        "the-room-is-part-of-the-show",
         "before-there-were-computer-people"
       ],
       "figures": [
@@ -415,7 +579,9 @@
         "the-part-we-use",
         "a-crm-to-run-agile-cells"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-room-is-part-of-the-show"
+      ],
       "figures": [
         {
           "file": "crm-model.webp",
@@ -2809,6 +2975,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "the-room-is-part-of-the-show",
         "before-there-were-computer-people",
         "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
@@ -75649,6 +75816,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "the-room-is-part-of-the-show",
         "more-on-coffee-than-on-ai",
         "a-pa-for-my-attention",
         "newsroom-for-decisions",
@@ -80657,6 +80825,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "the-room-is-part-of-the-show",
         "five-predictions-on-a-wardley-map",
         "the-twenty-pound-fee",
         "decide-then-buy",
