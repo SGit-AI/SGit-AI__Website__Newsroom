@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,665 | first published | this release | [current](../google-rules-for-ai-agents-on-gmail.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,665 | first published | [`2010c71ca`](https://github.com/SGit-AI/SGit-AI__Website/commit/2010c71ca23d42fa5e7a7384915ba4b0d6048ec8) | [current](../google-rules-for-ai-agents-on-gmail.md) |
 
 [← Back to the article](../google-rules-for-ai-agents-on-gmail.md) · [All articles](../index.md)
 

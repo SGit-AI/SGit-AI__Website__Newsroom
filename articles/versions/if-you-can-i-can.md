@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,263 | first published | this release | [current](../if-you-can-i-can.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,263 | first published | [`2010c71ca`](https://github.com/SGit-AI/SGit-AI__Website/commit/2010c71ca23d42fa5e7a7384915ba4b0d6048ec8) | [current](../if-you-can-i-can.md) |
 
 [← Back to the article](../if-you-can-i-can.md) · [All articles](../index.md)
 

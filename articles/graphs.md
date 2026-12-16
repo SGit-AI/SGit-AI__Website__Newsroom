@@ -14,13 +14,34 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-680 of 680 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+681 of 681 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-680 articles, 3799 links between them (6122 mentions in all). 612 articles cite an earlier one; 183 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (47 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 13 articles not yet linked either way.
+681 articles, 3799 links between them (6122 mentions in all). 612 articles cite an earlier one; 183 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (47 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 14 articles not yet linked either way.
+
+## [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](replace-claude-with-a-colleague.md)
+
+2026-12-16 · Agents & policyStartups & strategy
+
+Verso's five rules for using Claude Code survive replacing Claude with a colleague, a boss or a meeting, because they are good management with older names; companies rarely wrote such protocols down because with people the practices were costly and skipping them was invisible, while agents make skipping them fail at once and doing them cheap.
+
+*[diagram]*
+**concept**claim**method**example
+
+**5 nodes, 4 edges**
+
+- **Verso's Claude Code policy** (example) Five rules for every employee.
+- **Replace Claude with a colleague** (method) Every rule still reads as good management.
+- **Older names** (example) Truman, Amazon's memos, Fagan's inspections.
+- **Cost with people versus agents** (concept) Skipping fails visibly; doing is cheap.
+- **AI brings clarity and principles** (claim) Agents need the protocol written down.
+
+> Writing is thinking Verso policy, via Camille Epitalon.
+
+> in a kind of 'study hall.' Amazon 2017 letter to shareholders.
 
 ## [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](my-knee-score-next-steps.md)
 

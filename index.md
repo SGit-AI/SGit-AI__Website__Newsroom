@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.352 · 680 articles since 2026-08-17; the newest is 2026-12-16. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 681 articles since 2026-08-17; the newest is 2026-12-16. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](articles/my-knee-score-next-steps.md), 2026-12-16, 9 min. My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.
+- [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16, 5 min. Take Verso's five rules for Claude Code, replace Claude with a colleague, and they still work. They were always good management; agents make us write it down.
 
 ## Five more
 
+- [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), Agent security & behaviour policies, 2026-12-16, 9 min.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), The future of news, 2026-12-16, 10 min.
 - [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](articles/building-tools-is-the-rule.md), Startups & strategy, 2026-12-16, 8 min.
 - [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), Startups & strategy, 2026-12-16, 14 min.
 - [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](articles/pay-the-project.md), Startups & strategy, 2026-12-16, 10 min.
-- [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](articles/every-agent-on-the-map-needs-a-licence.md), Startups & strategy, 2026-12-16, 9 min.
 
 ## The last five days
 
-### Wednesday 16 December 2026 (12 articles)
+### Wednesday 16 December 2026 (13 articles)
 
+- Agent security & behaviour policies: [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 5 min.
 - Startups & strategy: [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](articles/my-knee-score-next-steps.md), 9 min.
 - Agent security & behaviour policies: [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), 9 min.
 - The future of news: [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 10 min.
@@ -96,13 +97,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (105)
+### [Agent security & behaviour policies](sections/policy/index.md) (106)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), 2026-12-16.
 - [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15.
 - [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 2026-12-14.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), 2026-12-14.
-- [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](articles/assume-they-get-in.md), 2026-12-02.
 
 ### [Working with agents](sections/agents/index.md) (87)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
