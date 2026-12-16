@@ -144,6 +144,10 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#before
 - [You are a developer, you just do not call it that: what every GenAI founder I know does all day, the sausage factory they never saw, and why the book may be called Generation ZX Founders](you-are-a-developer.md) Every GenAI founder I know is a developer and does not think so. They never saw the sausage factory. So the book may be Generation ZX Founders.
 - [Programming, taught upside down: what Lockhart said about maths applies to code, the tools that got the loop right, and why explorer coding finally starts at the right end](programming-taught-upside-down.md) We teach programming the way Lockhart says we teach maths: concepts first. Explorer coding starts where the hook is.
 
+### Continued by
+
+- [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](who-is-missing-from-the-ai-conversation.md) Slowing AI down is the wrong conversation. The generations, cultures and professions it could serve are missing, and today's models are good enough to start.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 673 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=673)

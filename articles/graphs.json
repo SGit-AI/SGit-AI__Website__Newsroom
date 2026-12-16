@@ -55,6 +55,188 @@
   ],
   "articles": [
     {
+      "slug": "who-is-missing-from-the-ai-conversation",
+      "title": "Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/who-is-missing-from-the-ai-conversation.html",
+      "markdown": "https://newsroom.sgit.ai/articles/who-is-missing-from-the-ai-conversation.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/who-is-missing-from-the-ai-conversation.webp",
+      "teaser": "Slowing AI down is the wrong conversation. The generations, cultures and professions it could serve are missing, and today's models are good enough to start.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "ai",
+        "society",
+        "participation",
+        "generations",
+        "cultures",
+        "education",
+        "teachers",
+        "agency",
+        "jobs",
+        "wardley-maps",
+        "article"
+      ],
+      "links_out": [
+        "before-there-were-computer-people",
+        "data-centres-are-the-wrong-conversation",
+        "from-capital-to-talent",
+        "a-teacher-and-agents-she-can-trust",
+        "a-library-of-songs-voices-and-accents",
+        "more-roles-not-fewer"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wc-conversation.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-conversation.webp",
+          "caption": "The wrong conversation, and the one we need: who is in the room, what AI does for people, and who gets the value.",
+          "kind": "figure"
+        },
+        {
+          "file": "wc-missing.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-missing.webp",
+          "caption": "Who is missing: 118 countries outside AI governance, English-heavy data, an unexcited generation, untrained teachers.",
+          "kind": "figure"
+        },
+        {
+          "file": "wc-hf-table.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-hf-table.webp",
+          "caption": "A seat at the table: elders, students, teachers, nurses, musicians and every culture, with chairs still empty.",
+          "kind": "concept"
+        },
+        {
+          "file": "wc-value.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-value.webp",
+          "caption": "The value is real and the work grows: 900m weekly ChatGPT users, and six in ten US jobs that did not exist in 1940.",
+          "kind": "figure"
+        },
+        {
+          "file": "wc-hf-classroom.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-hf-classroom.webp",
+          "caption": "Give people agency: a teacher at the heart of the classroom, AI helping every pupil, and the local scaled.",
+          "kind": "concept"
+        },
+        {
+          "file": "wc-agency.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-agency.webp",
+          "caption": "AI can take agency or give it: the same technology, and who is involved decides which.",
+          "kind": "figure"
+        },
+        {
+          "file": "wc-ecosystem.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wc-ecosystem.webp",
+          "caption": "People and models at every level: explorers, villagers and town planners, each with people and models that suit them.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "who-is-missing-from-the-ai-conversation",
+        "teaser": "Slowing AI down is the wrong conversation. The generations, cultures and professions it could serve are missing, and today's models are good enough to start.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "The AI debate focuses on slowing down and regulation, which society knows how to do, while the generations, cultures, countries and professions it could serve are pushed away; work is not zero-sum, today's models are good enough to start, and AI should give people agency, with humans thinking in the loop at every level.",
+        "nodes": [
+          {
+            "id": "wrong",
+            "label": "The wrong conversation",
+            "kind": "claim",
+            "summary": "Slowing down and regulation hide the real conversation."
+          },
+          {
+            "id": "missing",
+            "label": "Who is missing",
+            "kind": "example",
+            "summary": "Countries, languages, generations, professions."
+          },
+          {
+            "id": "value",
+            "label": "The value is real",
+            "kind": "example",
+            "summary": "Hundreds of millions use AI for their own lives."
+          },
+          {
+            "id": "jobs",
+            "label": "Work is not a fixed lump",
+            "kind": "claim",
+            "summary": "Six in ten US jobs did not exist in 1940."
+          },
+          {
+            "id": "education",
+            "label": "Teachers at the heart",
+            "kind": "method",
+            "summary": "Reinvent education with better-paid teachers."
+          },
+          {
+            "id": "agency",
+            "label": "Agency, given or taken",
+            "kind": "concept",
+            "summary": "The people served must drive it."
+          },
+          {
+            "id": "ecosystem",
+            "label": "An ecosystem",
+            "kind": "concept",
+            "summary": "People and models at every level of the work."
+          }
+        ],
+        "edges": [
+          {
+            "from": "wrong",
+            "to": "missing",
+            "rel": "produces"
+          },
+          {
+            "from": "value",
+            "to": "jobs",
+            "rel": "extends"
+          },
+          {
+            "from": "missing",
+            "to": "agency",
+            "rel": "produces"
+          },
+          {
+            "from": "education",
+            "to": "agency",
+            "rel": "extends"
+          },
+          {
+            "from": "agency",
+            "to": "ecosystem",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "before-there-were-computer-people",
+            "data-centres-are-the-wrong-conversation",
+            "from-capital-to-talent",
+            "a-teacher-and-agents-she-can-trust",
+            "more-roles-not-fewer",
+            "a-library-of-songs-voices-and-accents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The complexity, in a way, prevents the real conversations from happening.",
+            "why": "On the wrong conversation."
+          },
+          {
+            "text": "Not as a way to remove humans from the loop, but as a way to let humans think in the loop, and to scale professions at all levels.",
+            "why": "The ecosystem."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-room-is-part-of-the-show",
       "title": "The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched",
       "date": "2026-12-16",
@@ -251,7 +433,9 @@
         "you-are-a-developer",
         "programming-taught-upside-down"
       ],
-      "links_in": [],
+      "links_in": [
+        "who-is-missing-from-the-ai-conversation"
+      ],
       "figures": [
         {
           "file": "bv-ideas.webp",
@@ -2376,6 +2560,7 @@
         "yes-you-can-copy-it"
       ],
       "links_in": [
+        "who-is-missing-from-the-ai-conversation",
         "before-there-were-computer-people",
         "a-thousand-versions-of-a-song"
       ],
@@ -2781,6 +2966,7 @@
         "fund-it-with-time"
       ],
       "links_in": [
+        "who-is-missing-from-the-ai-conversation",
         "yes-you-can-copy-it",
         "more-on-coffee-than-on-ai",
         "it-was-not-ai-that-took-the-musicians-money"
@@ -15368,6 +15554,7 @@
         "a-villager-for-the-agents"
       ],
       "links_in": [
+        "who-is-missing-from-the-ai-conversation",
         "a-pa-for-my-attention",
         "how-i-work-as-an-expert",
         "hire-people-to-lead-the-agents",
@@ -21771,6 +21958,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "who-is-missing-from-the-ai-conversation",
         "a-belgium-of-new-emissions",
         "humans-in-control-of-ai",
         "one-campus-scotlands-homes"
@@ -50359,6 +50547,7 @@
         "sellable-units"
       ],
       "links_in": [
+        "who-is-missing-from-the-ai-conversation",
         "the-shop-that-sells-time",
         "inside-english-with-ines"
       ],

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,711 | first published | this release | [current](../the-room-is-part-of-the-show.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,711 | first published | [`839b78a83`](https://github.com/SGit-AI/SGit-AI__Website/commit/839b78a83246a8cdd6d3814ad0697fa3fb547bbc) | [current](../the-room-is-part-of-the-show.md) |
 
 [← Back to the article](../the-room-is-part-of-the-show.md) · [All articles](../index.md)
 
