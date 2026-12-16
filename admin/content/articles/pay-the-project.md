@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Open source runs the software of nearly every company, and the money that reaches it is small, and largely indirect. The Linux Foundation estimates $7.7bn a year goes into open source, and 86% of it is staff time, people paid by companies to work on projects, while 60% of maintainers say they are unpaid. My proposal is that the projects with large numbers of users and downloads should sell what those users actually need, a customised version that is smaller, safer, signed, hashed and maintained for a particular audience, and find the price point the market sets. Where a company sells those builds instead, part of the revenue should go straight to the project. That is the work of villagers and town planners, and it applies to vibe-coded apps, skills, documents, standards, books and songs too: a direct connection between the creator and the person using their work.
-version: v999.0.0
+version: v0.14.349
 license: https://creativecommons.org/licenses/by/4.0/
 tags: open-source, business-models, maintainers, sovereignty, customisation, town-planners, villagers, creative-commons, books, music, article
 status: published

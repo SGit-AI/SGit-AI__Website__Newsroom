@@ -10,7 +10,7 @@
 
 # Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/pay-the-project.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · open-sourcebusiness-modelsmaintainerssovereigntycustomisationtown-plannersvillagerscreative-commonsbooksmusicarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/pay-the-project.md) · [newsroom v0.14.349](https://newsroom.sgit.ai/admin/versions.html) · open-sourcebusiness-modelsmaintainerssovereigntycustomisationtown-plannersvillagerscreative-commonsbooksmusicarticle
 
 ***Abstract:** Open source runs the software of nearly every company, and the money that reaches it is small, and largely indirect. The Linux Foundation estimates $7.7bn a year goes into open source, and 86% of it is staff time, people paid by companies to work on projects, while 60% of maintainers say they are unpaid. My proposal is that the projects with large numbers of users and downloads should sell what those users actually need, a customised version that is smaller, safer, signed, hashed and maintained for a particular audience, and find the price point the market sets. Where a company sells those builds instead, part of the revenue should go straight to the project. That is the work of villagers and town planners, and it applies to vibe-coded apps, skills, documents, standards, books and songs too: a direct connection between the creator and the person using their work.*
 
