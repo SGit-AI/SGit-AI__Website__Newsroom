@@ -55,6 +55,174 @@
   ],
   "articles": [
     {
+      "slug": "every-agent-on-the-map-needs-a-licence",
+      "title": "Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/every-agent-on-the-map-needs-a-licence.html",
+      "markdown": "https://newsroom.sgit.ai/articles/every-agent-on-the-map-needs-a-licence.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/every-agent-on-the-map-needs-a-licence.webp",
+      "teaser": "31 of 133 insurance startups are agent-native, on the calls and claim files. Every one makes decisions, so each needs a licence and a behaviour policy first.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "insurance",
+        "insuring-agents",
+        "behaviour-policies",
+        "licence-to-operate",
+        "agents",
+        "riskmandate",
+        "vaults",
+        "certification",
+        "market-map",
+        "article"
+      ],
+      "links_out": [
+        "a-payout-for-every-row",
+        "give-your-agents-a-licence",
+        "insuring-agents-from-the-record-up",
+        "a-credit-score-for-agents",
+        "who-carries-the-risk"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "al-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-map.webp",
+          "caption": "Alan Lin's count: 31 of 133 insurance startups are agent-native, none in the core or in AI cover.",
+          "kind": "figure"
+        },
+        {
+          "file": "al-core.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-core.webp",
+          "caption": "2026: Duck Creek, Guidewire and adesso build and buy agents, and their releases talk about guardrails.",
+          "kind": "figure"
+        },
+        {
+          "file": "al-where.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-where.webp",
+          "caption": "Agents where a person talks or reads; none where the record, the proof or the liability sits.",
+          "kind": "figure"
+        },
+        {
+          "file": "al-decisions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-decisions.webp",
+          "caption": "Each kind of agent on the map, the decisions it makes, and a row its behaviour policy must name.",
+          "kind": "figure"
+        },
+        {
+          "file": "al-hf-desk.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-hf-desk.webp",
+          "caption": "Every agent that decides needs a licence: agents on the calls and the claim files, the record below.",
+          "kind": "concept"
+        },
+        {
+          "file": "al-stack.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-stack.webp",
+          "caption": "Before the insurance, the licence: the record, the policy and the licence that cover and certification rest on.",
+          "kind": "figure"
+        },
+        {
+          "file": "al-hf-stack.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/al-hf-stack.webp",
+          "caption": "Before the insurance, the licence: the bottom three layers are built first.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "every-agent-on-the-map-needs-a-licence",
+        "teaser": "31 of 133 insurance startups are agent-native, on the calls and claim files. Every one makes decisions, so each needs a licence and a behaviour policy first.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Every AI agent on Alan Lin's insurance map makes decisions, so each should have an Agent Behaviour Policy and a Licence to Operate with a signed record; that evidence is what AI cover and certification need, and it is missing from the map.",
+        "nodes": [
+          {
+            "id": "map",
+            "label": "Alan Lin's insurance map",
+            "kind": "example",
+            "summary": "133 startups, 31 agent-native, none in the core or AI cover."
+          },
+          {
+            "id": "edges",
+            "label": "Agents at the edges",
+            "kind": "claim",
+            "summary": "Agents sit where a person talks or reads."
+          },
+          {
+            "id": "core",
+            "label": "The core builds and buys",
+            "kind": "example",
+            "summary": "Duck Creek, Guidewire and adesso, selling agents on guardrails."
+          },
+          {
+            "id": "decisions",
+            "label": "Every agent makes decisions",
+            "kind": "claim",
+            "summary": "Each decision needs a row in a behaviour policy."
+          },
+          {
+            "id": "licence",
+            "label": "Licence to Operate",
+            "kind": "concept",
+            "summary": "Whether an agent may run, who said so, what it may not do."
+          },
+          {
+            "id": "cover",
+            "label": "AI cover and certification",
+            "kind": "concept",
+            "summary": "Needs the record, policy and licence to price an agent."
+          }
+        ],
+        "edges": [
+          {
+            "from": "map",
+            "to": "edges",
+            "rel": "produces"
+          },
+          {
+            "from": "decisions",
+            "to": "licence",
+            "rel": "produces"
+          },
+          {
+            "from": "licence",
+            "to": "cover",
+            "rel": "produces"
+          },
+          {
+            "from": "core",
+            "to": "decisions",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "give-your-agents-a-licence",
+            "a-payout-for-every-row",
+            "insuring-agents-from-the-record-up",
+            "a-credit-score-for-agents",
+            "who-carries-the-risk"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Every one of those 31 agents is making decisions.",
+            "why": "On the map."
+          },
+          {
+            "text": "But an insurer cannot price what nobody wrote down.",
+            "why": "Before the insurance, the licence."
+          }
+        ]
+      }
+    },
+    {
       "slug": "who-is-missing-from-the-ai-conversation",
       "title": "Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start",
       "date": "2026-12-16",
@@ -3398,6 +3566,7 @@
         "which-person-answers-for-it"
       ],
       "links_in": [
+        "every-agent-on-the-map-needs-a-licence",
         "a-trusted-brand-is-a-record"
       ],
       "figures": [
@@ -10214,6 +10383,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "every-agent-on-the-map-needs-a-licence",
         "skydive-and-real-time-licences",
         "insuring-agents-from-the-record-up",
         "a-home-a-cell-and-a-workplace",
@@ -15821,6 +15991,7 @@
         "insuring-agents-the-whole-story"
       ],
       "links_in": [
+        "every-agent-on-the-map-needs-a-licence",
         "insuring-agents-from-the-record-up",
         "five-predictions-on-a-wardley-map",
         "redberry-debriefed"
@@ -60896,6 +61067,7 @@
         "who-maintains-the-php-you-run"
       ],
       "links_in": [
+        "every-agent-on-the-map-needs-a-licence",
         "insuring-agents-from-the-record-up",
         "redberry-debriefed",
         "a-credit-score-for-agents",
@@ -61161,6 +61333,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "every-agent-on-the-map-needs-a-licence",
         "insuring-agents-from-the-record-up",
         "which-person-answers-for-it",
         "redberry-debriefed",

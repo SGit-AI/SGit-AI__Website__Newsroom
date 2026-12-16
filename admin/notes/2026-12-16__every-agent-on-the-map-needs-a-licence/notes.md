@@ -1,0 +1,3 @@
+# every-agent-on-the-map-needs-a-licence
+
+Source: Dinis's voice memo 16 Dec 2026 asking for the Alan Lin article, framed on AI cover and certification, claiming every agent needs Agent Behaviour Policies and a Licence to Operate before insurance; plus the morning analysis of Alan Lin's post (three screenshots). Map and brief read in full by curl on 16 Dec. Sources verified: Gallagher Re via Business Insurance (ajg page empty); Qusar via Cision/AAP and hyperexponential via SEC 8-K (guidewire.com 429). '$2.1bn' replaced by $1.7bn + up to $400m, signed not closed. Two funding totals on the map ($1.62bn/$1.64bn) not quoted. Alan Lin named as public author of a public post; not contacted. Illustrations: Nano Banana 3, desk take b, stack take a.

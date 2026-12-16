@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,745 | first published | [`832a9c635`](https://github.com/SGit-AI/SGit-AI__Website/commit/832a9c63582b5a3d142d23d4b797ea5c366efed7) | [current](../who-is-missing-from-the-ai-conversation.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,745 | first published | [`e4e720719`](https://github.com/SGit-AI/SGit-AI__Website/commit/e4e72071973ec8d450f11d1eab1d334a6ddf0c20) | [current](../who-is-missing-from-the-ai-conversation.md) |
 
 [← Back to the article](../who-is-missing-from-the-ai-conversation.md) · [All articles](../index.md)
 

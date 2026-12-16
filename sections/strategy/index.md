@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-254 articles, newest first.
+255 articles, newest first.
 
 ## December 2026
 
+- [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](../../articles/every-agent-on-the-map-needs-a-licence.md), 2026-12-16, 9 min.
 - [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](../../articles/a-crm-in-nine-views.md), 2026-12-16, 11 min.
 - [Digital Me in 3D: two days after the first article, the health check template has a rotating body you tap to rate from 0 to 10, every rating saved as its own encrypted entry in your Drive, and an Agile Cell of Claude and ChatGPT agents that took it from 58 versions to 205](../../articles/digital-me-in-3d.md), 2026-12-15, 7 min.
 - [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](../../articles/streaming-security-data.md), 2026-12-15, 9 min.

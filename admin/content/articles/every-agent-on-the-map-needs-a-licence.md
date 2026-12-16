@@ -1,0 +1,138 @@
+---
+title: Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance
+date: 2026-12-16
+author: Dinis Cruz
+author_url: about/index.html
+summary: Alan Lin, who started 8020brief, counted 133 private startups selling to insurers and found 31 that are agent-native, where the agent is the product. They sit where a person talks or reads, on the calls and the claim files; none are in the core systems, and none of the five in AI cover and certification. The core vendors are building and buying agents instead, and their own releases talk about guardrails, audit trails and traceability. My reading is that every one of those agents makes decisions, so every one of them should have an Agent Behaviour Policy and a Licence to Operate, with the record kept in a vault. Insurance for agents will come, and the five startups that sell it need exactly that evidence to price it. Before the insurance, we have a lot to offer.
+version: v999.0.0
+license: https://creativecommons.org/licenses/by/4.0/
+tags: insurance, insuring-agents, behaviour-policies, licence-to-operate, agents, riskmandate, vaults, certification, market-map, article
+status: published
+---
+
+!shot al-map.webp | images/ | Alan Lin's count: 31 of 133 insurance startups are agent-native, none in the core or in AI cover. | figure
+
+## In short {#in-short}
+
+- **Alan Lin counted the startups selling to insurers.** His map at 8020brief has 133, in 18 categories, and 31 of them are agent-native: "the agent is the product".
+- **The agents are at the edges.** 7 of 9 in policyholder service, the calls; 6 of 22 in claims handling, the claim files; none of the 10 in core systems and billing.
+- **The core vendors build and buy agents instead.** Duck Creek, Guidewire and adesso all did in 2026, and their releases talk about guardrails, audit trails and traceability.
+- **Every one of those agents makes decisions.** It changes a policy, moves a claim towards settlement, prices a risk, binds cover or moves money.
+- **So every one of them needs a licence to operate and a behaviour policy.** Whether it may run, who said so, and a row for each decision it is allowed to make.
+- **None of the 133 sells that.** Five sell AI cover and certification, and none of those is agent-native; what they need to price an agent is the record of what it did, under which policy.
+- **That is where we have a lot to offer,** before any insurance is sold: Agent Behaviour Policies, the Licence to Operate, and vaults that keep a signed record. All of it is beta, and we have no insurance customer yet.
+
+## What Alan counted {#count}
+
+Alan Lin started 8020brief in 2026, a map of startups building for the AI age. On 13 December he added insurance, and on 15 December he published a brief and a LinkedIn post on what it shows.
+
+His method is worth reading, because it is how a count like this should be done. He took every private company he found, of any age, that sells software or services to insurers, reinsurers, brokers, MGAs or claims firms, plus the AI-native insurers and MGAs that carry risk themselves. He left out listed companies, the firms they own, and any company valued at $5bn or more. Each startup sits under the one job its main product does, and a startup is agent-native when "the startup's own site presents AI agents doing the work as its main product".
+
+He starts from the money. By Gallagher Re's count, as reported by Business Insurance, AI-focused companies took 83.2% of the $1.36bn insurtechs raised in the third quarter of 2026.
+
+Then the count: 133 startups, 31 agent-native, 13 of them on the calls or the claim files.
+
+- **The calls.** "In policyholder service, 7 of 9 startups are agent-native." Their agents answer policyholders and brokers by phone, text and email, take claims and make policy changes.
+- **The claim files.** In claims handling, 6 of 22 are. Their agents read the documents, check cover and fraud, and move the claim towards settlement "while staff sign off".
+- **The core.** "In core systems and billing, the software that holds every policy and premium, none of the 10 startups is agent-native."
+
+His take is that the core vendors will build the basic agents themselves and buy the leading ones, and that more deals like Send will follow in 2027.
+
+## The core is buying, and talking about control {#core}
+
+The deals he cites all check out against the vendors' own releases, and they say something he did not dwell on: the vendors sell their agents on control.
+
+- **Duck Creek** launched an agentic AI platform on 28 April 2026, with "Built-in governance and guardrails delivering decision traceability, auditability".
+- **Duck Creek bought Send** on 7 July, an AI-native underwriting engine that "Supports underwriting rules, authority management, SLA tracking, audit trails, and compliance controls".
+- **Guidewire's Qusar release,** on 3 August, was announced as helping insurers "build and control AI agents".
+- **adesso bought omni:us** on 12 August, and says "explainability, human oversight, operational reliability and traceability are fixed guardrails".
+- **Guidewire agreed to buy hyperexponential** on 27 October, for $1.7bn in cash and up to $400m more if revenue targets are met. The deal is signed, not closed.
+
+!shot al-core.webp | images/ | 2026: Duck Creek, Guidewire and adesso build and buy agents, and their releases talk about guardrails. | figure
+
+Rules, authority, audit trails, guardrails: that is the vocabulary of a behaviour policy. The vendors are describing it inside their own platforms. What is missing is a way to write it down for each agent, in a form anyone can read, that travels with the agent wherever it runs.
+
+## Agents at the edges {#edges}
+
+Across all 18 categories, the pattern is clearer than in the three his post covers. Agents sit where a person talks or reads. They are missing wherever the job is to hold the record, prove what happened, or carry the liability.
+
+!shot al-where.webp | images/ | Agents where a person talks or reads; none where the record, the proof or the liability sits. | figure
+
+- **Where the agents are:** policyholder service 7 of 9, claims handling 6 of 22, underwriting decisions 4 of 12, broker, agency and quoting 6 of 26.
+- **Where none are:** core systems and policy admin 0 of 8, billing 0 of 2, estimating and fraud 0 of 4, and AI cover and certification 0 of 5.
+
+I searched the map for the words a governance layer would use. Behaviour, permissions, consent, provenance, guardrails and governance do not appear anywhere on it. Every "policy" on the page is an insurance policy. The closest are human sign-off, which several startups mention, and Harbor, which "blocks rule-breaking actions".
+
+## Every agent on the map makes decisions {#decisions}
+
+This is the point I want to make. Every one of those 31 agents is making decisions. It is connecting the dots between a caller, a policy and a claim, and acting on it. Some of those decisions are small, some move money, and some decide whether a person is covered.
+
+!shot al-decisions.webp | images/ | Each kind of agent on the map, the decisions it makes, and a row its behaviour policy must name. | figure
+
+- **The calls:** may it change a policy, or log a claim, without a person?
+- **The claim files:** up to what amount may it move a claim; who signs off; what may it never deny?
+- **Underwriting:** what limits may it bind; what data may it not use; when must it refer to a person?
+- **Selling and placing:** may it bind cover; what must it tell the customer?
+- **Money and documents:** may it move money, to whom, and with whose approval?
+
+Those are the rows of an [Agent Behaviour Policy](/articles/a-payout-for-every-row.html): each decision named, with its limit and its control, and what the policy does not name is not allowed. And in front of the policy sits the [Licence to Operate](/articles/give-your-agents-a-licence.html): one artefact per agent that says whether it may run, who said so, and what it may not do.
+
+So my claim is that every agent on this map, and every company behind one, should have both. Not because a regulator says so yet, but because they are all making decisions on someone else's behalf, and the first question anyone will ask after a mistake is: what was it allowed to do, and who said so?
+
+!shot al-hf-desk.webp | images/ | Every agent that decides needs a licence: agents on the calls and the claim files, the record below. | concept
+
+## Before the insurance, the licence {#licence}
+
+The one domain on the map with no agents at all is the one all the others will come to need: Insure AI. Five startups, none agent-native.
+
+- **AIUC** audits and certifies enterprise AI agents against its AIUC-1 standard, and ties insurance cover to the audit results; $40m disclosed.
+- **Harbor** inventories and scores a company's AI agents, blocks rule-breaking actions, and plans to insure the leftover risk as an MGA; $10m disclosed.
+- **Klaimee** scores and certifies AI agents, then backs them with a guarantee and AI liability insurance priced on the score; $6m disclosed.
+- **Armilla AI** is a Lloyd's coverholder and MGA selling standalone AI liability cover.
+- **Testudo** launched an insurance product covering damage caused when a generative AI system causes harm.
+
+Each of them needs the same thing to do its job: evidence of what an agent was allowed to do, and what it actually did. That evidence is a stack, and the top two layers are the only ones on the map.
+
+!shot al-stack.webp | images/ | Before the insurance, the licence: the record, the policy and the licence that cover and certification rest on. | figure
+
+- **The record:** signed, versioned and owned by the company, not by a platform. Who did what, under which policy.
+- **The Agent Behaviour Policy:** a row for each decision, with its limit, its approval and what it must never do.
+- **The Licence to Operate:** whether the agent may run, who said so, and what it may not do.
+- **Certification:** an outside party checks the agent against a standard.
+- **Insurance cover:** pays when the agent gets it wrong, priced on the evidence below it.
+
+Eventually, all of these agents will need insurance. But an insurer cannot price what nobody wrote down. As I put it in [insuring agents, from the record up](/articles/insuring-agents-from-the-record-up.html), the insurer will want the agent's record. The licence and the policy are what make that record mean something.
+
+!shot al-hf-stack.webp | images/ | Before the insurance, the licence: the bottom three layers are built first. | concept
+
+## What we have to offer {#offer}
+
+This is where we have a lot to offer, before any insurance is sold. We run it on our own agents, in public.
+
+- **Agent Behaviour Policies and RiskMandate:** the policy, written per agent, with a row for each decision, that an insurer can read as cover [row by row](/articles/a-payout-for-every-row.html).
+- **The Licence to Operate:** one artefact per agent; we have issued them to our own agents since 7 December, each after four reviews.
+- **The record in a vault:** every agent commits its work with its own key, and the history shows who did what, signed. An sgit vault is encrypted, versioned and owned by whoever holds the key, so agents from any vendor can read and write to it without a platform holding the data in the clear.
+- **"An agent never sends; a person does":** our own rule for anything that leaves the building, which is the kind of row a claims or calls agent needs.
+
+For the startups on Alan's map, that means they can keep their agent and add the licence, the policy and the record underneath it. For the core vendors, it is a way to write down the guardrails they already describe, per agent, in a form an outside party can check. For the five in Insure AI, it is the evidence they need.
+
+## What this does not claim {#limits}
+
+- **The counts are Alan Lin's,** from his map as counted on 13 December 2026; the map moves as startups join it. The page gives two 2026 funding totals, $1.62bn and $1.64bn, so I do not quote either.
+- **The Gallagher Re figure** comes from Business Insurance's report of it; the Gallagher Re page did not load for us.
+- **The Guidewire figures** come from its filing with the SEC; the Qusar release was read on a news wire, because Guidewire's site refused our requests.
+- **The decisions and the policy rows are my proposal,** not a description of what any startup on the map does.
+- **We have no insurance customer or pilot.** Agent Behaviour Policies, RiskMandate, the Licence to Operate and sgit vaults are beta.
+- **No startup on the map was contacted** for this article.
+
+## Where this comes from {#sources}
+
+My voice memo of 16 December 2026, after reading Alan Lin's post, and the analysis I asked for that morning. The facts were checked on 16 December 2026 by research agents of this site:
+
+- 8020brief, [the insurance startup map](https://8020brief.com/startups/insurance/), counted 13 December 2026, and [Insurance's AI agents work on calls and claim files, not core systems](https://8020brief.com/briefs/insurance-ai-agents/), 15 December 2026.
+- Business Insurance, [Q3 global insurtech funding drops 44.6%: Gallagher Re](https://www.businessinsurance.com/q3-global-insurtech-funding-drops-44-6-gallagher-re/), 5 November 2026.
+- Duck Creek, [launches its Agentic AI Platform](https://www.duckcreek.com/resource/press-releases/launch-agentic-ai-platform-underwriting-claims/), 28 April 2026, and [acquires Send](https://www.duckcreek.com/resource/press-releases/duck-creek-acquires-send-creating-the-industrys-only-agentic-underwriting-to-core-platform/), 7 July 2026.
+- Guidewire, [the Qusar release](https://www.aap.com.au/aapreleases/cision20260803ae17177/), 3 August 2026, via Cision, and [the agreement to acquire hyperexponential](https://www.sec.gov/Archives/edgar/data/0001528396/000119312526432656/d121813dex991.htm), 27 October 2026, via its SEC filing.
+- adesso, [acquires omni:us](https://www.adesso.de/en/news/presse/ai-agents-for-insurers-it-service-provider-adesso-acquires-leading-ai-claims-platform-omni-us.jsp), 12 August 2026.
+
+On this site: [give your agents a licence to operate](/articles/give-your-agents-a-licence.html), [a payout for every row](/articles/a-payout-for-every-row.html), [insuring agents, from the record up](/articles/insuring-agents-from-the-record-up.html), [a credit score for AI agents](/articles/a-credit-score-for-agents.html) and [who carries the risk](/articles/who-carries-the-risk.html).
