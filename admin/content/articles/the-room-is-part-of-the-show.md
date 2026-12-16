@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: I have just been to see a pantomime, a great British tradition, and it is a good example of what I have been writing about in music, the value of the live connection. The audience shouts back, the jokes work on two levels, for children and adults, the cast try to make each other laugh, and the band is in view. You can only get that in the room. Panto also keeps theatres going: over 260 professional pantos are staged in the UK each year, and in 2024 some theatres earned up to 45% of their annual income from it. What limits it is logistics: the show reaches only the room, and the connection ends at the stage door. Everything before the stage matters as much as the stage, like non-functional requirements, and I think that is where agents help: streams, merch on demand, the show's own channels and a relationship with the audience, done in ways that add value for them, not that squeeze them.
-version: v999.0.0
+version: v0.14.345
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pantomime, theatre, live-performance, musicians, audiences, streaming, logistics, non-functional-requirements, agents, uk, article
 status: published
