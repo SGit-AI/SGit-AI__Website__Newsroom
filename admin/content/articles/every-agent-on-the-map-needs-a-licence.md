@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Alan Lin, who started 8020brief, counted 133 private startups selling to insurers and found 31 that are agent-native, where the agent is the product. They sit where a person talks or reads, on the calls and the claim files; none are in the core systems, and none of the five in AI cover and certification. The core vendors are building and buying agents instead, and their own releases talk about guardrails, audit trails and traceability. My reading is that every one of those agents makes decisions, so every one of them should have an Agent Behaviour Policy and a Licence to Operate, with the record kept in a vault. Insurance for agents will come, and the five startups that sell it need exactly that evidence to price it. Before the insurance, we have a lot to offer.
-version: v999.0.0
+version: v0.14.348
 license: https://creativecommons.org/licenses/by/4.0/
 tags: insurance, insuring-agents, behaviour-policies, licence-to-operate, agents, riskmandate, vaults, certification, market-map, article
 status: published

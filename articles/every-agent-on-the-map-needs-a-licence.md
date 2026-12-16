@@ -10,7 +10,7 @@
 
 # Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/every-agent-on-the-map-needs-a-licence.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsbehaviour-policieslicence-to-operateagentsriskmandatevaultscertificationmarket-maparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/every-agent-on-the-map-needs-a-licence.md) · [newsroom v0.14.348](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsbehaviour-policieslicence-to-operateagentsriskmandatevaultscertificationmarket-maparticle
 
 ***Abstract:** Alan Lin, who started 8020brief, counted 133 private startups selling to insurers and found 31 that are agent-native, where the agent is the product. They sit where a person talks or reads, on the calls and the claim files; none are in the core systems, and none of the five in AI cover and certification. The core vendors are building and buying agents instead, and their own releases talk about guardrails, audit trails and traceability. My reading is that every one of those agents makes decisions, so every one of them should have an Agent Behaviour Policy and a Licence to Operate, with the record kept in a vault. Insurance for agents will come, and the five startups that sell it need exactly that evidence to price it. Before the insurance, we have a lot to offer.*
 
