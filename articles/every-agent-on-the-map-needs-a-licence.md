@@ -152,6 +152,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#every-
 - [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](a-credit-score-for-agents.md) A reply to Max Niederhofer's credit score for AI: price an agent's mistake row by row from its behaviour policy, rate it in two halves, and record near misses.
 - [Who carries the risk: the companies already insuring AI agents, the parts an insurer for agent behaviour policies would need, and why the first one starts as a managing agent on someone else's capital](who-carries-the-risk.md) Who already insures AI agents, the four parts an insurer for behaviour policies needs, why capital matters, and why the first one starts as a managing agent.
 
+### Continued by
+
+- [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](testing-past-dev-on-our-vaults.md) A plan to test past.dev's agent memory on our vaults: five test cases in the free tier, a benchmark and bug hunt, and six joint use cases.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 676 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=676)

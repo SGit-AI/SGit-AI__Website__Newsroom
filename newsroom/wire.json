@@ -73,6 +73,40 @@
   ],
   "articles": [
     {
+      "slug": "testing-past-dev-on-our-vaults",
+      "title": "Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory",
+      "date": "2026-12-16",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/testing-past-dev-on-our-vaults.html",
+      "markdown": "https://newsroom.sgit.ai/articles/testing-past-dev-on-our-vaults.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/testing-past-dev-on-our-vaults.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/testing-past-dev-on-our-vaults.json",
+      "teaser": "A plan to test past.dev's agent memory on our vaults: five test cases in the free tier, a benchmark and bug hunt, and six joint use cases.",
+      "summary": "Ten days ago I debriefed past.dev, a hosted memory API for agents that returns what is true now, what it replaced and where it came from. Since then we have started talking about working together. They asked us two things: where we could go to market together, and whether we would benchmark the platform against the use cases they focus on and look for problems in it. This is the plan. A small connector reads a vault's history and sends each revision of each file to past.dev, with the date the fact changed. Five test cases, built as vaults, ask questions whose answers we know now and knew then: a budget that moved, real public facts that were corrected, two readers who must not see each other's data, a file that is forgotten, and facts that arrive late or at the same time. The proof of concept needs about 300 credits, inside the 10,000 free credits past.dev now gives, down from 50,000 when I first read its pricing. The benchmark follows the abilities past.dev itself reports as its weaker ones, and anything we find goes to past.dev first. It is also a good moment to explain what we bring: SGit vaults as the record, and Agent Behaviour Policies, Licences to Operate and RiskMandate as the governance around the agents that use the memory. Six joint use cases follow. All of it is in beta, and nothing has been agreed.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "memory",
+        "agents",
+        "past-dev",
+        "proof-of-concept",
+        "benchmarks",
+        "vaults",
+        "sgit",
+        "behaviour-policies",
+        "licence-to-operate",
+        "riskmandate",
+        "go-to-market",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "pay-the-project",
       "title": "Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs",
       "date": "2026-12-16",

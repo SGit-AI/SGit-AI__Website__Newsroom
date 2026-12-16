@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.349 · 675 articles since 2026-08-17; the newest is 2026-12-16. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 676 articles since 2026-08-17; the newest is 2026-12-16. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](articles/pay-the-project.md), 2026-12-16, 10 min. Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.
+- [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), 2026-12-16, 14 min. A plan to test past.dev's agent memory on our vaults: five test cases in the free tier, a benchmark and bug hunt, and six joint use cases.
 
 ## Five more
 
+- [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](articles/every-agent-on-the-map-needs-a-licence.md), Startups & strategy, 2026-12-16, 9 min.
 - [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](articles/who-is-missing-from-the-ai-conversation.md), The future of news, 2026-12-16, 11 min.
 - [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](articles/the-room-is-part-of-the-show.md), The future of news, 2026-12-16, 17 min.
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), The future of news, 2026-12-16, 10 min.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), The future of news, 2026-12-16, 13 min.
-- [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](articles/a-crm-in-nine-views.md), Startups & strategy, 2026-12-16, 11 min.
 
 ## The last five days
 
-### Wednesday 16 December 2026 (7 articles)
+### Wednesday 16 December 2026 (8 articles)
 
+- Startups & strategy: [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), 14 min.
 - Startups & strategy: [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](articles/pay-the-project.md), 10 min.
 - Startups & strategy: [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](articles/every-agent-on-the-map-needs-a-licence.md), 9 min.
 - The future of news: [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](articles/who-is-missing-from-the-ai-conversation.md), 11 min.
@@ -123,13 +124,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 - [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 2026-12-15.
 
-### [Startups & strategy](sections/strategy/index.md) (256)
+### [Startups & strategy](sections/strategy/index.md) (257)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), 2026-12-16.
 - [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](articles/pay-the-project.md), 2026-12-16.
 - [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](articles/every-agent-on-the-map-needs-a-licence.md), 2026-12-16.
 - [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](articles/a-crm-in-nine-views.md), 2026-12-16.
 - [Digital Me in 3D: two days after the first article, the health check template has a rotating body you tap to rate from 0 to 10, every rating saved as its own encrypted entry in your Drive, and an Agile Cell of Claude and ChatGPT agents that took it from 58 versions to 205](articles/digital-me-in-3d.md), 2026-12-15.
-- [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](articles/streaming-security-data.md), 2026-12-15.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

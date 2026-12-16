@@ -1,0 +1,3 @@
+# testing-past-dev-on-our-vaults
+
+Source: Dinis's message 16 Dec 2026 (past.dev contact asked for joint go-to-market use cases and a benchmark incl. bug hunt). The contact is not named or quoted, per Dinis; their private plans are not published. past.dev pages read 16 Dec and saved in scratch: pricing.md, privacy.md, openapi.json, docs llms-full, leaderboard post (BEAM weak spots). Specific doc and SDK inconsistencies found while reading are held back for past.dev (responsible disclosure); the pd-hf-bench illustration was not used because its text listed them. Connector vault2past.py and test vaults tc1/tc2 built locally and dry-run only; no API call made; vault IDs not published. Illustration pd-hf-index: Nano Banana 3, take b.

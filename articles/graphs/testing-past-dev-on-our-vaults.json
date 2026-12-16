@@ -1,0 +1,158 @@
+{
+  "slug": "testing-past-dev-on-our-vaults",
+  "teaser": "A plan to test past.dev's agent memory on our vaults: five test cases in the free tier, a benchmark and bug hunt, and six joint use cases.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "A vault is the record and past.dev a rebuildable index of it: a connector ingests each revision with the date its fact changed, five vault test cases check current and as-of answers, audiences and forgetting, a benchmark follows past.dev's own weaker abilities, and SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate govern which agents may use the memory.",
+  "nodes": [
+    {
+      "id": "changed",
+      "label": "What changed in ten days",
+      "kind": "example",
+      "summary": "Free credits fell from 50,000 to 10,000; /answer retired."
+    },
+    {
+      "id": "ours",
+      "label": "The record and the rules",
+      "kind": "concept",
+      "summary": "SGit, ABPs, Licences to Operate and RiskMandate."
+    },
+    {
+      "id": "integration",
+      "label": "Seven integration points",
+      "kind": "method",
+      "summary": "Commit to ingest, read key to audience, delete to delete, licence to access."
+    },
+    {
+      "id": "tests",
+      "label": "Five test cases on vaults",
+      "kind": "method",
+      "summary": "Changed values, real corrections, two readers, forgetting, late facts."
+    },
+    {
+      "id": "benchmark",
+      "label": "Benchmark and bug hunt",
+      "kind": "method",
+      "summary": "Aimed at past.dev's weaker spots; findings go to past.dev first."
+    },
+    {
+      "id": "gtm",
+      "label": "Six joint use cases",
+      "kind": "claim",
+      "summary": "Memory an insurer can read, sovereign memory, a fact desk and more."
+    }
+  ],
+  "edges": [
+    {
+      "from": "ours",
+      "to": "integration",
+      "rel": "produces"
+    },
+    {
+      "from": "integration",
+      "to": "tests",
+      "rel": "produces"
+    },
+    {
+      "from": "tests",
+      "to": "benchmark",
+      "rel": "produces"
+    },
+    {
+      "from": "changed",
+      "to": "tests",
+      "rel": "extends"
+    },
+    {
+      "from": "benchmark",
+      "to": "gtm",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "memory-that-knows-what-changed",
+      "how-a-vault-works",
+      "a-payout-for-every-row",
+      "give-your-agents-a-licence",
+      "the-riskmandate-roadmap",
+      "every-agent-on-the-map-needs-a-licence"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Use the same id to correct a record. Use a new id for a new event.",
+      "why": "past.dev documentation on ids."
+    },
+    {
+      "text": "is not deleted with it",
+      "why": "past.dev privacy page on the request log."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pd-what.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-what.webp",
+      "caption": "past.dev in three steps: send what happened, it keeps what changed, ask as one reader.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-credits.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-credits.webp",
+      "caption": "The proof of concept fits in the free tier; a benchmark on our whole history no longer does.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-api.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-api.webp",
+      "caption": "Every route in past.dev's public schema, grouped by what an integration needs.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-ours.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-ours.webp",
+      "caption": "SGit, Agent Behaviour Policies, the Licence to Operate and RiskMandate: the record and the rules around it.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-integration.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-integration.webp",
+      "caption": "Seven integration points: the index is built from the record, and the agents that use it are licensed.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-hf-index.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-hf-index.webp",
+      "caption": "The index remembers what changed; the vault keeps the proof. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-modes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-modes.webp",
+      "caption": "Replace or append: a fact that changed is a new id; a typo fix keeps the id.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-tests.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-tests.webp",
+      "caption": "Five test cases, each a vault, each with answers known now and known then.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-bench.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-bench.webp",
+      "caption": "The benchmark follows past.dev's own weaker spots; the bug hunt follows its docs.",
+      "kind": "figure"
+    },
+    {
+      "file": "pd-gtm.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pd-gtm.webp",
+      "caption": "Six joint use cases, where a vault record, a licensed agent and a memory that knows what changed work together.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,320 | first published | this release | [current](../pay-the-project.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,320 | first published | [`af878e7e4`](https://github.com/SGit-AI/SGit-AI__Website/commit/af878e7e48e828fcc44940a6849f3b9681b67707) | [current](../pay-the-project.md) |
 
 [← Back to the article](../pay-the-project.md) · [All articles](../index.md)
 
