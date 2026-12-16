@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: The story reached me as: Google will only let LLMs reach Gmail data through an API, and only keep it for a month. Google's text, the Workspace AI Tools Addendum of 24 November 2026, enforced from 1 February 2027, is more specific. AI agents, harnesses and models must reach Gmail, Drive and the rest of Workspace through Google's own MCP servers or command line tool, not the REST APIs. Anything they derive, embeddings, memory indexes, profiles, findings, may be kept for 30 days, but that limit "does not include any user data": the emails themselves may be processed only for "active, user-authorized tasks", under Google's existing policies, and must be deleted when the agent is disconnected. Training on any of it is banned. The text has no exception for a person using their own agent on their own mail, which matters for the digital twin I am building. I want to be objective here, so this sets the text beside the law, beside Google's own Gemini terms, and beside Google's record: fines and settlements over people's data, and the times it has used its position with publishers. Is it legal? Probably, as a contract term for using an API, though the data-portability questions are open. Does it go both ways? That is the test I set out in a companion article, and the answer here is no.
-version: v999.0.0
+version: v0.14.352
 license: https://creativecommons.org/licenses/by/4.0/
 tags: google, gmail, workspace, ai-agents, mcp, terms, data-portability, gdpr, publishers, digital-twin, article
 status: published

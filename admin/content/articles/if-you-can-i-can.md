@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: A good sign that a contract is fair is that its terms go both ways. If you can do A, I can do A too; if you can use A, I can use A too. When they do not, it is a good way to detect that one party had far more power than the other when the terms were written. Terms pushed on someone with the threat of losing a service they need are not a free choice, and their effects are often not understood when they are accepted. The law already contains versions of this test. The EU's 1993 directive on unfair terms lists terms where the trader has a right the consumer is not given, and the UK regulator's guidance names rights "not being equivalent" as a sign of significant imbalance, while warning that equivalence on paper is not enough if in practice it benefits one side. Two examples from my own experience and from music: a consulting agreement where my liability was unlimited and the client's was capped at the fees, and record deals where the label could decide not to release an album and the artist could not release it either. What is new is scale. With Claude and ChatGPT reading every clause, and then what actually happened under the contract, this kind of analysis can be done for everyone, after the fact.
-version: v999.0.0
+version: v0.14.352
 license: https://creativecommons.org/licenses/by/4.0/
 tags: contracts, fairness, bargaining-power, unfair-terms, consumer-law, data-act, music, liability, ai-analysis, article
 status: published

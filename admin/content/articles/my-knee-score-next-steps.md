@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: My Knee Score is live at mykneescore.health.sovereignweb.site, a collaboration between OmKneeHealth, RiskMandate and Sovereign Website, and the first of several sites OmKneeHealth plans. It is a good example of how going to market is a long journey of learning. The first version ran on SGit vaults, which are a good fit for many things, but here they meant deploying and maintaining vaults in OmKneeHealth's own environment. The version live today uses Google sign-in, the hidden app data folder for the site's settings and key, and the person's own Google Drive for their answers, encrypted in the browser. That removes a server, a central database and the place to attack; what is left to protect is the source code and the CI pipeline. Removing that layer moves us to the next one: the experience of putting data in, seeing it over time, getting guidance and challenging the questions. That work is now in the hands of OmKneeHealth's team, with Claude. The go-to-market is getting people to use it, measuring traction and attrition, and making small changes every day.
-version: v999.0.0
+version: v0.14.352
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, omkneehealth, go-to-market, google-drive, oauth, health, sovereign-website, open-source, user-experience, article
 status: published
