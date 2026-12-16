@@ -1,0 +1,137 @@
+{
+  "slug": "building-tools-is-the-rule",
+  "teaser": "Technology is a flow of small problems solved, never a one-off. Publishing my Black Hat interviews needed a chain of small tools, and the bar keeps rising.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Technology is a continuous loop of solving small problems and raising the bar, so professionals need engineering teams and access to development all the time; a Black Hat interview pipeline built from small tools in days shows it, and what we sell is sovereign mini solutions with Claude as the interface, delivered as a flow.",
+  "nodes": [
+    {
+      "id": "loop",
+      "label": "Problem, solve, use, raise the bar",
+      "kind": "concept",
+      "summary": "Technology is this loop, every day."
+    },
+    {
+      "id": "spreadsheet",
+      "label": "Spreadsheets never ran out",
+      "kind": "example",
+      "summary": "VisiCalc, 1979: people bought the Apple II to run it."
+    },
+    {
+      "id": "flow",
+      "label": "A flow, not a one-off",
+      "kind": "claim",
+      "summary": "Professionals need engineering teams all the time."
+    },
+    {
+      "id": "pipeline",
+      "label": "The Black Hat interview pipeline",
+      "kind": "example",
+      "summary": "Send, clean, cut, CRM, shorts, articles."
+    },
+    {
+      "id": "bar",
+      "label": "The bar goes up",
+      "kind": "method",
+      "summary": "Package the workflow; days, then the same day, then a dropped file."
+    },
+    {
+      "id": "sell",
+      "label": "Sovereign mini solutions",
+      "kind": "claim",
+      "summary": "Clients own the tools; Claude is the interface."
+    }
+  ],
+  "edges": [
+    {
+      "from": "loop",
+      "to": "flow",
+      "rel": "produces"
+    },
+    {
+      "from": "spreadsheet",
+      "to": "flow",
+      "rel": "extends"
+    },
+    {
+      "from": "pipeline",
+      "to": "bar",
+      "rel": "produces"
+    },
+    {
+      "from": "flow",
+      "to": "sell",
+      "rel": "produces"
+    },
+    {
+      "from": "bar",
+      "to": "sell",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "sending-three-gigabytes",
+      "a-crm-in-nine-views",
+      "ask-for-another-one",
+      "pay-the-project",
+      "blender-without-a-gpu",
+      "promptugal-strategy",
+      "testing-past-dev-on-our-vaults"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "VisiCalc accessory",
+      "why": "InfoWorld, 1982, via Wikipedia."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tr-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-loop.webp",
+      "caption": "Technology is a loop: a problem, a small tool, using it, and then raising the bar.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-flow.webp",
+      "caption": "A one-off project stops at hand-over; the continuous flow keeps solving the next problem.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-pipeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-pipeline.webp",
+      "caption": "From a noisy recording to videos and articles: seven steps, each needing a small tool.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-bar.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-bar.webp",
+      "caption": "From days to the same day to a dropped file: the bar goes up each time round.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-hf-workshop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-hf-workshop.webp",
+      "caption": "A small tool for each step, and Claude in front of them. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-evolve.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-evolve.webp",
+      "caption": "One workflow on Wardley's evolution axis: some pieces are commodities, some are still being built.",
+      "kind": "figure"
+    },
+    {
+      "file": "tr-sell.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tr-sell.webp",
+      "caption": "Mini solutions, sovereign, with Claude as the interface, delivered as a flow.",
+      "kind": "figure"
+    }
+  ]
+}

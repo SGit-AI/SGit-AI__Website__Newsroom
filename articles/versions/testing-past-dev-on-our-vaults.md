@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 3,385 | first published | this release | [current](../testing-past-dev-on-our-vaults.md) |
+| **v1.0.0** | 2026-12-16 | published | 3,385 | first published | [`8cd89dfb7`](https://github.com/SGit-AI/SGit-AI__Website/commit/8cd89dfb7e76eadf19a79bad4edf2809ef7b8778) | [current](../testing-past-dev-on-our-vaults.md) |
 
 [← Back to the article](../testing-past-dev-on-our-vaults.md) · [All articles](../index.md)
 

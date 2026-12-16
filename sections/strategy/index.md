@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-257 articles, newest first.
+258 articles, newest first.
 
 ## December 2026
 
+- [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](../../articles/building-tools-is-the-rule.md), 2026-12-16, 8 min.
 - [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](../../articles/testing-past-dev-on-our-vaults.md), 2026-12-16, 14 min.
 - [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](../../articles/pay-the-project.md), 2026-12-16, 10 min.
 - [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](../../articles/every-agent-on-the-map-needs-a-licence.md), 2026-12-16, 9 min.
