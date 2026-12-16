@@ -55,6 +55,170 @@
   ],
   "articles": [
     {
+      "slug": "pay-the-project",
+      "title": "Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/pay-the-project.html",
+      "markdown": "https://newsroom.sgit.ai/articles/pay-the-project.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/pay-the-project.webp",
+      "teaser": "Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "open-source",
+        "business-models",
+        "maintainers",
+        "sovereignty",
+        "customisation",
+        "town-planners",
+        "villagers",
+        "creative-commons",
+        "books",
+        "music",
+        "article"
+      ],
+      "links_out": [
+        "selling-less-code",
+        "the-code-you-do-not-ship",
+        "software-vendors-as-villagers",
+        "villager-services-for-explorer-coders",
+        "a-thousand-versions-of-a-song",
+        "i-just-want-to-buy-the-article"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "os-money.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-money.webp",
+          "caption": "Open source is worth trillions to its users; the money that reaches it is largely staff time, not the project.",
+          "kind": "figure"
+        },
+        {
+          "file": "os-build.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-build.webp",
+          "caption": "From the whole project to a build for one audience: smaller, signed, hashed and maintained, paid for.",
+          "kind": "figure"
+        },
+        {
+          "file": "os-routes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-routes.webp",
+          "caption": "Two routes: the project sells the builds, or a company sells them and part of the revenue goes to the project.",
+          "kind": "figure"
+        },
+        {
+          "file": "os-beyond.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-beyond.webp",
+          "caption": "The same model beyond code: a version for you, made by the creator or someone working with them.",
+          "kind": "figure"
+        },
+        {
+          "file": "os-hf-direct.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-hf-direct.webp",
+          "caption": "A direct line from the creator to the user: a build, a book or a song made for one person.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "pay-the-project",
+        "teaser": "Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Open source projects with many users should sell customised builds that are smaller, safer, signed, hashed and maintained for one audience, with revenue going straight to the project, directly or through villager and town planner companies; the same direct line from creator to user applies to skills, standards, books and songs.",
+        "nodes": [
+          {
+            "id": "money",
+            "label": "Where the money goes",
+            "kind": "example",
+            "summary": "$7.7bn a year, 86% staff time; 60% of maintainers unpaid."
+          },
+          {
+            "id": "build",
+            "label": "A build for one audience",
+            "kind": "method",
+            "summary": "Smaller, safer, signed, hashed, maintained."
+          },
+          {
+            "id": "routes",
+            "label": "Two routes to market",
+            "kind": "method",
+            "summary": "The project sells it, or a company does and pays the project."
+          },
+          {
+            "id": "sovereignty",
+            "label": "No sovereignty without open source",
+            "kind": "claim",
+            "summary": "You must be able to read, change and rebuild what you run."
+          },
+          {
+            "id": "beyond",
+            "label": "Beyond code",
+            "kind": "concept",
+            "summary": "Skills, standards, books and songs, in a version for you."
+          },
+          {
+            "id": "direct",
+            "label": "Creator to user",
+            "kind": "concept",
+            "summary": "A direct connection, as in the newsroom."
+          }
+        ],
+        "edges": [
+          {
+            "from": "money",
+            "to": "build",
+            "rel": "produces"
+          },
+          {
+            "from": "build",
+            "to": "routes",
+            "rel": "produces"
+          },
+          {
+            "from": "routes",
+            "to": "direct",
+            "rel": "produces"
+          },
+          {
+            "from": "beyond",
+            "to": "direct",
+            "rel": "extends"
+          },
+          {
+            "from": "sovereignty",
+            "to": "build",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "selling-less-code",
+            "the-code-you-do-not-ship",
+            "software-vendors-as-villagers",
+            "villager-services-for-explorer-coders",
+            "a-thousand-versions-of-a-song",
+            "i-just-want-to-buy-the-article"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Companies pay some money to have their own people work on an open source project, on their own priorities, instead of paying the project itself.",
+            "why": "On funding."
+          },
+          {
+            "text": "You cannot have sovereignty if you do not have open source.",
+            "why": "On sovereignty."
+          }
+        ]
+      }
+    },
+    {
       "slug": "every-agent-on-the-map-needs-a-licence",
       "title": "Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance",
       "date": "2026-12-16",
@@ -798,6 +962,7 @@
         "every-hour-is-twenty-years"
       ],
       "links_in": [
+        "pay-the-project",
         "the-room-is-part-of-the-show",
         "before-there-were-computer-people"
       ],
@@ -55653,6 +55818,7 @@
         "vibathon-algarve-2026"
       ],
       "links_in": [
+        "pay-the-project",
         "liability-or-asset-on-the-map",
         "selling-mini-agentic-teams",
         "decide-then-buy",
@@ -58053,6 +58219,7 @@
         "the-eyeballs-get-cheap"
       ],
       "links_in": [
+        "pay-the-project",
         "the-part-we-use",
         "our-work-and-ycs-requests",
         "the-debt-has-come-due",
@@ -87375,6 +87542,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "pay-the-project",
         "a-container-per-user",
         "the-part-we-use",
         "liability-or-asset-on-the-map",
@@ -90649,6 +90817,7 @@
         "the-agent-is-the-reader"
       ],
       "links_in": [
+        "pay-the-project",
         "promptugal-strategy",
         "where-journalists-start",
         "paid-by-the-read",
@@ -94917,6 +95086,7 @@
         "dark-mode-and-four-more"
       ],
       "links_in": [
+        "pay-the-project",
         "keep-exploring-while-we-rebuild",
         "sell-to-the-companies-that-already-have-the-problem",
         "villager-services-for-explorer-coders",

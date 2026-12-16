@@ -46,9 +46,9 @@ Edition of **2026-10-08**. Third edition. A day of articles on how agents decide
 
 Computed at every build from the files: placements that point at nothing, articles published since the edition, open pitches, articles without a graph or a card. The same list is what `python3 admin/build/desk.py` prints for the Editor.
 
-- Fix`front.json` the lead is 69 days older than the newest article and 625 newer article(s) are unplaced
-- To do`front.json` 625 article(s) published since the 2026-10-08 edition: every-agent-on-the-map-needs-a-licence, who-is-missing-from-the-ai-conversation, the-room-is-part-of-the-show, before-there-were-computer-people, a-thousand-versions-of-a-song, a-crm-in-nine-views
-- To do`newsletter/` a newsletter issue is due: 470 articles since issue 9 (2026-10-18)
+- Fix`front.json` the lead is 69 days older than the newest article and 626 newer article(s) are unplaced
+- To do`front.json` 626 article(s) published since the 2026-10-08 edition: pay-the-project, every-agent-on-the-map-needs-a-licence, who-is-missing-from-the-ai-conversation, the-room-is-part-of-the-show, before-there-were-computer-people, a-thousand-versions-of-a-song
+- To do`newsletter/` a newsletter issue is due: 471 articles since issue 9 (2026-10-18)
 - To do`newsroom/pitches/2026-10-11__where-the-platform-draws-the-line.md` open pitch from contributor: highlight for where-the-platform-draws-the-line
 - To do`newsroom/pitches/2026-10-11__the-same-argument-in-our-words.md` open pitch from contributor: lead for the-same-argument-in-our-words
 - To do`newsroom/pitches/2026-10-11__the-agent-is-the-reader.md` open pitch from contributor: lead for the-agent-is-the-reader

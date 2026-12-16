@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,280 | first published | this release | [current](../every-agent-on-the-map-needs-a-licence.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,280 | first published | [`b1190d8df`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1190d8df2f6eb8a8c73ce60bf991002f20eb8c2) | [current](../every-agent-on-the-map-needs-a-licence.md) |
 
 [← Back to the article](../every-agent-on-the-map-needs-a-licence.md) · [All articles](../index.md)
 

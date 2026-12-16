@@ -1,0 +1,128 @@
+{
+  "slug": "pay-the-project",
+  "teaser": "Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Open source projects with many users should sell customised builds that are smaller, safer, signed, hashed and maintained for one audience, with revenue going straight to the project, directly or through villager and town planner companies; the same direct line from creator to user applies to skills, standards, books and songs.",
+  "nodes": [
+    {
+      "id": "money",
+      "label": "Where the money goes",
+      "kind": "example",
+      "summary": "$7.7bn a year, 86% staff time; 60% of maintainers unpaid."
+    },
+    {
+      "id": "build",
+      "label": "A build for one audience",
+      "kind": "method",
+      "summary": "Smaller, safer, signed, hashed, maintained."
+    },
+    {
+      "id": "routes",
+      "label": "Two routes to market",
+      "kind": "method",
+      "summary": "The project sells it, or a company does and pays the project."
+    },
+    {
+      "id": "sovereignty",
+      "label": "No sovereignty without open source",
+      "kind": "claim",
+      "summary": "You must be able to read, change and rebuild what you run."
+    },
+    {
+      "id": "beyond",
+      "label": "Beyond code",
+      "kind": "concept",
+      "summary": "Skills, standards, books and songs, in a version for you."
+    },
+    {
+      "id": "direct",
+      "label": "Creator to user",
+      "kind": "concept",
+      "summary": "A direct connection, as in the newsroom."
+    }
+  ],
+  "edges": [
+    {
+      "from": "money",
+      "to": "build",
+      "rel": "produces"
+    },
+    {
+      "from": "build",
+      "to": "routes",
+      "rel": "produces"
+    },
+    {
+      "from": "routes",
+      "to": "direct",
+      "rel": "produces"
+    },
+    {
+      "from": "beyond",
+      "to": "direct",
+      "rel": "extends"
+    },
+    {
+      "from": "sovereignty",
+      "to": "build",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "selling-less-code",
+      "the-code-you-do-not-ship",
+      "software-vendors-as-villagers",
+      "villager-services-for-explorer-coders",
+      "a-thousand-versions-of-a-song",
+      "i-just-want-to-buy-the-article"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Companies pay some money to have their own people work on an open source project, on their own priorities, instead of paying the project itself.",
+      "why": "On funding."
+    },
+    {
+      "text": "You cannot have sovereignty if you do not have open source.",
+      "why": "On sovereignty."
+    }
+  ],
+  "figures": [
+    {
+      "file": "os-money.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-money.webp",
+      "caption": "Open source is worth trillions to its users; the money that reaches it is largely staff time, not the project.",
+      "kind": "figure"
+    },
+    {
+      "file": "os-build.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-build.webp",
+      "caption": "From the whole project to a build for one audience: smaller, signed, hashed and maintained, paid for.",
+      "kind": "figure"
+    },
+    {
+      "file": "os-routes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-routes.webp",
+      "caption": "Two routes: the project sells the builds, or a company sells them and part of the revenue goes to the project.",
+      "kind": "figure"
+    },
+    {
+      "file": "os-beyond.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-beyond.webp",
+      "caption": "The same model beyond code: a version for you, made by the creator or someone working with them.",
+      "kind": "figure"
+    },
+    {
+      "file": "os-hf-direct.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-hf-direct.webp",
+      "caption": "A direct line from the creator to the user: a build, a book or a song made for one person.",
+      "kind": "concept"
+    }
+  ]
+}
