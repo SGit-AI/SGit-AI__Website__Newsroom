@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,892 | first published | this release | [current](../a-crm-in-nine-views.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,892 | first published | [`52f7cfb24`](https://github.com/SGit-AI/SGit-AI__Website/commit/52f7cfb24c498e18169bd8c930c9159305f23c6f) | [current](../a-crm-in-nine-views.md) |
 
 [← Back to the article](../a-crm-in-nine-views.md) · [All articles](../index.md)
 

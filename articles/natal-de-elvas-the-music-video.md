@@ -103,6 +103,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#natal-d
 
 ### Continued by
 
+- [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](a-thousand-versions-of-a-song.md) The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](a-library-of-songs-voices-and-accents.md) Making songs from Portuguese traditions showed me what is being lost. A project: record, license and teach each region's songs, voices and accents.
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](it-was-not-ai-that-took-the-musicians-money.md) Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.
 

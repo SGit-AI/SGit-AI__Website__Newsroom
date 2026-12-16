@@ -110,6 +110,10 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#a-libr
 - [It was not AI that took the musicians' money: drum machines replaced players in the 1980s, payola and three record labels decided who got paid, and why I think Suno can put more musicians on stage, not fewer](it-was-not-ai-that-took-the-musicians-money.md) Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.
 - [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](yes-you-can-copy-it.md) Can I share what you publish? Yes: copy, sell, remix and modify it. Everything is Apache 2.0 or CC BY 4.0; just say where it came from.
 
+### Continued by
+
+- [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](a-thousand-versions-of-a-song.md) The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 658 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=658)

@@ -55,6 +55,167 @@
   ],
   "articles": [
     {
+      "slug": "a-thousand-versions-of-a-song",
+      "title": "A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-thousand-versions-of-a-song.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-thousand-versions-of-a-song.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-thousand-versions-of-a-song.webp",
+      "teaser": "The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "music",
+        "musicians",
+        "suno",
+        "ai-music",
+        "producers",
+        "royalties",
+        "re-recording",
+        "creative-control",
+        "heritage",
+        "portugal",
+        "article"
+      ],
+      "links_out": [
+        "it-was-not-ai-that-took-the-musicians-money",
+        "natal-de-elvas-the-music-video",
+        "a-library-of-songs-voices-and-accents",
+        "every-hour-is-twenty-years"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "av-versions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-versions.webp",
+          "caption": "The song you love is one of a thousand versions: written, demoed, rehearsed, recorded, mixed and played live.",
+          "kind": "figure"
+        },
+        {
+          "file": "av-hf-versions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-hf-versions.webp",
+          "caption": "A thousand versions, one song: the writer, the band, the producer, the engineer, the singer, and the fans.",
+          "kind": "concept"
+        },
+        {
+          "file": "av-credits.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-credits.webp",
+          "caption": "Many shape a song; few are paid by right: writers and the recording's owner by law, others by contract or a fee.",
+          "kind": "figure"
+        },
+        {
+          "file": "av-control.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-control.webp",
+          "caption": "When artists took control: Marvin Gaye, Stevie Wonder, Clare Torry, Taylor Swift and RAYE.",
+          "kind": "figure"
+        },
+        {
+          "file": "av-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-loop.webp",
+          "caption": "Explore with AI, choose, then record it with people: the drafts get cheap, the version people love does not.",
+          "kind": "figure"
+        },
+        {
+          "file": "av-hf-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/av-hf-loop.webp",
+          "caption": "Research a tradition, make many versions, choose one, then record it and play it live.",
+          "kind": "concept"
+        }
+      ],
+      "graph": {
+        "slug": "a-thousand-versions-of-a-song",
+        "teaser": "The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Songs were always one of many versions shaped by many people, few paid by right; AI makes drafts a commodity, so the value moves to the version an artist chooses, re-records or plays live, and AI can also keep traditions alive.",
+        "nodes": [
+          {
+            "id": "versions",
+            "label": "One of many versions",
+            "kind": "claim",
+            "summary": "The song we love is one of many drafts, takes and mixes."
+          },
+          {
+            "id": "shaped",
+            "label": "Unpaid shapers",
+            "kind": "example",
+            "summary": "Clare Torry, the Funk Brothers, producers and engineers."
+          },
+          {
+            "id": "control",
+            "label": "Artists taking control",
+            "kind": "example",
+            "summary": "Marvin Gaye, Stevie Wonder, RAYE."
+          },
+          {
+            "id": "commodity",
+            "label": "Drafts as a commodity",
+            "kind": "claim",
+            "summary": "AI makes each draft worth little."
+          },
+          {
+            "id": "rerecord",
+            "label": "Re-record and play live",
+            "kind": "method",
+            "summary": "Explore with AI, choose, record with people."
+          },
+          {
+            "id": "tradition",
+            "label": "Keeping traditions alive",
+            "kind": "example",
+            "summary": "Agents research Portuguese songs and stories."
+          }
+        ],
+        "edges": [
+          {
+            "from": "versions",
+            "to": "shaped",
+            "rel": "extends"
+          },
+          {
+            "from": "commodity",
+            "to": "rerecord",
+            "rel": "produces"
+          },
+          {
+            "from": "control",
+            "to": "rerecord",
+            "rel": "extends"
+          },
+          {
+            "from": "tradition",
+            "to": "rerecord",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "it-was-not-ai-that-took-the-musicians-money",
+            "natal-de-elvas-the-music-video",
+            "a-library-of-songs-voices-and-accents",
+            "every-hour-is-twenty-years"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Anything that expands the pool of people who can create music is a good thing.",
+            "why": "The key point."
+          },
+          {
+            "text": "The voice was always theirs. What changed was who chose the songs, the sound and the versions.",
+            "why": "On creative control."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-crm-in-nine-views",
       "title": "A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files",
       "date": "2026-12-16",
@@ -1882,7 +2043,9 @@
         "it-was-not-ai-that-took-the-musicians-money",
         "yes-you-can-copy-it"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-thousand-versions-of-a-song"
+      ],
       "figures": [
         {
           "file": "hl-library.webp",
@@ -2479,6 +2642,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
         "from-capital-to-talent"
       ],
@@ -8406,6 +8570,7 @@
         "hire-people-to-lead-the-agents"
       ],
       "links_in": [
+        "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
         "it-was-not-ai-that-took-the-musicians-money"
       ],
@@ -44456,6 +44621,7 @@
         "a-film-studio-on-a-laptop"
       ],
       "links_in": [
+        "a-thousand-versions-of-a-song",
         "it-was-not-ai-that-took-the-musicians-money",
         "a-portfolio-with-a-film-first",
         "always-on-agents-at-team-scale",
