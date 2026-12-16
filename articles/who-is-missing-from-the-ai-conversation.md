@@ -10,7 +10,7 @@
 
 # Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/who-is-missing-from-the-ai-conversation.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · aisocietyparticipationgenerationscultureseducationteachersagencyjobswardley-mapsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/who-is-missing-from-the-ai-conversation.md) · [newsroom v0.14.346](https://newsroom.sgit.ai/admin/versions.html) · aisocietyparticipationgenerationscultureseducationteachersagencyjobswardley-mapsarticle
 
 ***Abstract:** Following Bret Victor, I want to expand on who is not involved in the AI debate. It is not only generations; it is cultures, countries, professions and individuals. I think slowing AI down and regulating it are the wrong conversation, because society knows how to control dangerous technology, and the complexity stops the real one: who uses AI, for what, and who gets the value. In 2024 the UN found 118 countries were party to none of the sampled AI governance initiatives; about 45% of Common Crawl is English; in 2026 only 22% of young Americans said AI made them excited. Yet 900 million people used ChatGPT each week by February 2026, and about six in ten US jobs today did not exist in 1940. Work is not zero-sum. The models we have are already good enough to start: to put teachers at the heart of education, to scale the local, and to give people agency instead of taking it.*
 

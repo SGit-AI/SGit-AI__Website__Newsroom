@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Following Bret Victor, I want to expand on who is not involved in the AI debate. It is not only generations; it is cultures, countries, professions and individuals. I think slowing AI down and regulating it are the wrong conversation, because society knows how to control dangerous technology, and the complexity stops the real one: who uses AI, for what, and who gets the value. In 2024 the UN found 118 countries were party to none of the sampled AI governance initiatives; about 45% of Common Crawl is English; in 2026 only 22% of young Americans said AI made them excited. Yet 900 million people used ChatGPT each week by February 2026, and about six in ten US jobs today did not exist in 1940. Work is not zero-sum. The models we have are already good enough to start: to put teachers at the heart of education, to scale the local, and to give people agency instead of taking it.
-version: v999.0.0
+version: v0.14.346
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai, society, participation, generations, cultures, education, teachers, agency, jobs, wardley-maps, article
 status: published
