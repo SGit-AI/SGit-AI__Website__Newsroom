@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Dinis Cruz
 author_url: about/index.html
 summary: Technology is about solving little problems: a curveball arrives, you solve it, you use the solution, and then you want more. That loop never stops, which is why the idea that a professional, a team or a company needs technology once, as a project with an end date, makes no sense. It is continuous deployment, a continuous flow of work, and professionals need engineering teams and access to development for as long as they keep working. Spreadsheets showed this: you never ran out, nobody said you could not do any more. My example is from last week. I recorded interviews at Black Hat Europe in London and want to publish them on PrompTugal, and getting there needed a chain of small tools: a way to send a 3 GB file to Claude, a way to clean up the sound, a first cut of the video, a CRM of the people I met, and then shorts, subtitles and articles. Each tool took days, not months, and each time round the workflow gets better and the bar goes up, from days to the same day to dropping an audio file and reviewing what comes back. That is what we sell: mini solutions that clients own, sovereign, with Claude as the interface, as a flow rather than a project. All of it is in beta.
-version: v999.0.0
+version: v0.14.351
 license: https://creativecommons.org/licenses/by/4.0/
 tags: engineering-teams, continuous-delivery, tools, workflows, sovereignty, spreadsheets, wardley-maps, video, black-hat, promptugal, services, article
 status: published
