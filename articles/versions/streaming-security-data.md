@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-15 | minor | 2,226 | +123 / −0 words; 0 changed, 5 added, 0 removed paragraphs | this release | [what changed](streaming-security-data/v1.1.0.md) · [current](../streaming-security-data.md) |
+| **v1.1.0** | 2026-12-15 | minor | 2,226 | +123 / −0 words; 0 changed, 5 added, 0 removed paragraphs | [`a99b298fe`](https://github.com/SGit-AI/SGit-AI__Website/commit/a99b298fe6a7129aefec7981427854d5f62ad28e) | [what changed](streaming-security-data/v1.1.0.md) · [current](../streaming-security-data.md) |
 | **v1.0.0** | 2026-12-15 | published | 2,103 | first published | [`740d46efe`](https://github.com/SGit-AI/SGit-AI__Website/commit/740d46efe45ef2991e5f151cbf65653a5ee484fe) |  |
 
 [← Back to the article](../streaming-security-data.md) · [All articles](../index.md)

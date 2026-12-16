@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom</title>
+<meta name="description" content="We are building our own CRM, and my Black Hat Europe follow-ups are its test case. I met many people, an agent captured a lot of notes and material, and now I need to follow them all up and see everything I know about each person. I asked the newsroom, which is not building the CRM, to draw what it could look like. These are mockups with fictional people and companies. The idea behind them is that the CRM is the data, not the screens. People, organisations, events, issues and emails are files in one sgit vault, encrypted and versioned, in the shapes of Issues-FS and Email-FS. That is why the CRM web page can open it, and each screen is a view over the same files. Nine views, each inspired by a tool people already know: a daily list of what needs me, a list of issues like GitHub's, a ticket with fields and a workflow like Jira's, a board of stages like Trello's, a record of everything about a person like Salesforce's, a canvas of sticky notes like Miro's, a graph that connects the dots, an inbox of drafts, and the file tree itself. Agents capture, enrich and draft. Every view is friendly to a language model, and the CRM has three ways in: the views on the web, an agent in Claude or ChatGPT that opens the vault directly, and the vault app. Sending needs my yes, and that rule lives in code the drafting agent cannot reach. I think custom CRMs built this way are something we will sell a lot, because the views are cheap to make for each client once the data is in files.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/a-crm-in-nine-views.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/a-crm-in-nine-views.html">
+<meta property="og:title" content="A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom">
+<meta property="og:description" content="We are building our own CRM, and my Black Hat Europe follow-ups are its test case. I met many people, an agent captured a lot of notes and material, and now I need to follow them all up and see everything I know about each person. I asked the newsroom, which is not building the CRM, to draw what it could look like. These are mockups with fictional people and companies. The idea behind them is that the CRM is the data, not the screens. People, organisations, events, issues and emails are files in one sgit vault, encrypted and versioned, in the shapes of Issues-FS and Email-FS. That is why the CRM web page can open it, and each screen is a view over the same files. Nine views, each inspired by a tool people already know: a daily list of what needs me, a list of issues like GitHub's, a ticket with fields and a workflow like Jira's, a board of stages like Trello's, a record of everything about a person like Salesforce's, a canvas of sticky notes like Miro's, a graph that connects the dots, an inbox of drafts, and the file tree itself. Agents capture, enrich and draft. Every view is friendly to a language model, and the CRM has three ways in: the views on the web, an agent in Claude or ChatGPT that opens the vault directly, and the vault app. Sending needs my yes, and that rule lives in code the drafting agent cannot reach. I think custom CRMs built this way are something we will sell a lot, because the views are cheap to make for each client once the data is in files.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/a-crm-in-nine-views.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/a-crm-in-nine-views.jpg">
+<link rel="alternate" type="text/markdown" href="a-crm-in-nine-views.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom", "headline": "A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom", "description": "We are building our own CRM, and my Black Hat Europe follow-ups are its test case. I met many people, an agent captured a lot of notes and material, and now I need to follow them all up and see everything I know about each person. I asked the newsroom, which is not building the CRM, to draw what it could look like. These are mockups with fictional people and companies. The idea behind them is that the CRM is the data, not the screens. People, organisations, events, issues and emails are files in one sgit vault, encrypted and versioned, in the shapes of Issues-FS and Email-FS. That is why the CRM web page can open it, and each screen is a view over the same files. Nine views, each inspired by a tool people already know: a daily list of what needs me, a list of issues like GitHub's, a ticket with fields and a workflow like Jira's, a board of stages like Trello's, a record of everything about a person like Salesforce's, a canvas of sticky notes like Miro's, a graph that connects the dots, an inbox of drafts, and the file tree itself. Agents capture, enrich and draft. Every view is friendly to a language model, and the CRM has three ways in: the views on the web, an agent in Claude or ChatGPT that opens the vault directly, and the vault app. Sending needs my yes, and that rule lives in code the drafting agent cannot reach. I think custom CRMs built this way are something we will sell a lot, because the views are cheap to make for each client once the data is in files.", "url": "https://newsroom.sgit.ai/articles/a-crm-in-nine-views.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files</p>
+ <h1>A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-16 &middot; <a href="versions/a-crm-in-nine-views.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">crm</span><span class="chip">mockups</span><span class="chip">issues-fs</span><span class="chip">email-fs</span><span class="chip">vaults</span><span class="chip">agents</span><span class="chip">follow-ups</span><span class="chip">black-hat-europe</span><span class="chip">user-interface</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">254 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> We are building our own CRM, and my Black Hat Europe follow-ups are its test case. I met many people, an agent captured a lot of notes and material, and now I need to follow them all up and see everything I know about each person. I asked the newsroom, which is not building the CRM, to draw what it could look like. These are mockups with fictional people and companies. The idea behind them is that the CRM is the data, not the screens. People, organisations, events, issues and emails are files in one sgit vault, encrypted and versioned, in the shapes of Issues-FS and Email-FS. That is why the CRM web page can open it, and each screen is a view over the same files. Nine views, each inspired by a tool people already know: a daily list of what needs me, a list of issues like GitHub's, a ticket with fields and a workflow like Jira's, a board of stages like Trello's, a record of everything about a person like Salesforce's, a canvas of sticky notes like Miro's, a graph that connects the dots, an inbox of drafts, and the file tree itself. Agents capture, enrich and draft. Every view is friendly to a language model, and the CRM has three ways in: the views on the web, an agent in Claude or ChatGPT that opens the vault directly, and the vault app. Sending needs my yes, and that rule lives in code the drafting agent cannot reach. I think custom CRMs built this way are something we will sell a lot, because the views are cheap to make for each client once the data is in files.</em></p>
+<figure class="shot" data-shot="crm-model.webp" data-dir="images/" data-alt="One encrypted vault of files at the centre, and nine views around it, each reading and writing the same files." data-kind="figure"><figcaption>One encrypted vault of files at the centre, and nine views around it, each reading and writing the same files.</figcaption></figure>
+<figure class="shot" data-shot="crm-hf-model.webp" data-dir="images/" data-alt="A vault of drawers at the centre, agents inside, nine screens around it. Made with Nano Banana 3." data-kind="concept"><figcaption>A vault of drawers at the centre, agents inside, nine screens around it. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The ask.</b> Draw what our CRM could look like, from a team that is not building it, so the ideas are free to go further.</li>
+<li><b>The test case.</b> My Black Hat Europe follow-ups: many people, a lot of captured material, and every one needs a reply.</li>
+<li><b>The CRM is the data, in an sgit vault.</b> People, organisations, events, issues and emails are files in one encrypted, versioned sgit vault, which is why the CRM web page can open it.</li>
+<li><b>Issues-FS and Email-FS.</b> An issue is a folder, an email is a file, and their history is the vault's history.</li>
+<li><b>Nine views, one set of files.</b> Today, Issues, Ticket, Board, Record, Canvas, Graph, Inbox and Files.</li>
+<li><b>Each view answers one question.</b> What needs me now? What is open? Where is each person? What do I know about her?</li>
+<li><b>Agents do the legwork.</b> They capture, enrich and draft. Every fact carries its source.</li>
+<li><b>Three ways in.</b> The views on the web, an agent in Claude or ChatGPT opening the vault directly, and the vault app. All of it friendly to a language model.</li>
+<li><b>One step is mine.</b> Nothing is sent without my yes, and that rule is in code the drafting agent cannot reach.</li>
+<li><b>Something to sell.</b> Once the data is in files, a custom set of views for each client is cheap to build.</li>
+<li><b>Mockups only.</b> Fictional people and companies. Nothing here is built yet.</li>
+</ul>
+<h2 id="ask">What I asked for</h2>
+<p>At <a href="the-crm-we-use-ourselves.html">Black Hat Europe</a> I met a lot of people. An agent captured talks, notes, photos and the people I met into a vault. Now I need to follow them all up, and before each reply I need to know everything I know about that person: where we met, what we talked about, who introduced us, what I promised.</p>
+<p>That is the job of a CRM, and we are building <a href="a-crm-for-us-and-our-agents.html">our own</a>. So I asked the newsroom, which is not building it, to draw what it could look like. A team that does not have to implement a screen is free to propose it.</p>
+<p>The brief was to go wide. A list like GitHub's issues, a ticket like Jira's, a board like Trello's, a canvas like Miro's, a record like Salesforce's. Many ways into the same data, each the right one for a different moment. And all of it on top of the work we have already done, where the <a href="workflows-locked-in-code.html">issues are a file system</a> and so are the emails.</p>
+<p>All the people and companies in the mockups are invented. None of them is someone I met.</p>
+<h2 id="data">The idea: the CRM is the data</h2>
+<p>In a classic CRM, the product is the screens and the data sits in their database. Here it is the other way round. The core is an sgit vault. sgit stores the data as files, encrypted on the device before anything leaves it, and versioned like git (<a href="how-a-vault-works.html">how a vault works</a>). That is why the CRM web page can open it: the page fetches the vault, decrypts it in the browser with the vault key, and shows the views. The server only ever holds encrypted objects.</p>
+<p>The files, as drawn in the mockups:</p>
+<ul>
+<li><b>people/</b> and <b>orgs/</b>: one folder per person, with a person file, a list of facts and their materials;</li>
+<li><b>events/</b>: talks, notes and photos from each event;</li>
+<li><b>issues/</b>: Issues-FS, one folder per follow-up, with its comments;</li>
+<li><b>email/</b>: Email-FS, with inbox, drafts, sent and done folders, one file per message;</li>
+<li><b>canvas/</b> and <b>graph/</b>: positions of sticky notes and the links between things;</li>
+<li><b>workflows/</b> and <b>abp/</b>: the steps a follow-up goes through, and which agent may do what, in its <a href="workflows-locked-in-code.html">behaviour policy</a>.</li>
+</ul>
+<p>Every change is a version. An agent works on the files the way it works on code, with commits. I work in the views. Both see the same thing.</p>
+<p>One caution from our own record: the <a href="the-crm-we-use-ourselves.html">CRM article of 9 December</a> was corrected to say that the CRM does not use Email-FS lite yet, and that Issues-FS use could not be confirmed. The mockups show where they would fit.</p>
+<h2 id="today">Today: what needs me now</h2>
+<figure class="shot" data-shot="crm-today.webp" data-dir="images/" data-alt="Today: six drafts waiting on my yes, four people going cold, the week by stage, and what the agents did overnight." data-kind="figure"><figcaption>Today: six drafts waiting on my yes, four people going cold, the week by stage, and what the agents did overnight.</figcaption></figure>
+<p>The first screen answers one question: what needs me now? Drafts waiting on my yes, with approve and edit on the same line. People going cold, because I met them days ago and nothing has happened. The week by stage, from captured to meeting booked. And a short log of what each agent did overnight, including the facts it was unsure about.</p>
+<h2 id="issues">Issues: every follow-up as an issue</h2>
+<figure class="shot" data-shot="crm-issues.webp" data-dir="images/" data-alt="A GitHub-style list: every follow-up is an issue with labels and an owner, and a folder in the vault." data-kind="figure"><figcaption>A GitHub-style list: every follow-up is an issue with labels and an owner, and a folder in the vault.</figcaption></figure>
+<p>A follow-up is an issue. The list works like the issues of a code repository: open and closed, labels such as bank, investor or cold, an owner that can be me or an agent, and a search line. Each issue is a folder in Issues-FS, so its history is the vault's history.</p>
+<p>This is the view for working through a backlog, and the one agents read and write.</p>
+<h2 id="ticket">Ticket: one follow-up, its fields and its workflow</h2>
+<figure class="shot" data-shot="crm-ticket.webp" data-dir="images/" data-alt="A Jira-style ticket: the stages, the draft held for my yes, the activity of each agent, and the lock on sending." data-kind="figure"><figcaption>A Jira-style ticket: the stages, the draft held for my yes, the activity of each agent, and the lock on sending.</figcaption></figure>
+<p>Open one issue and it becomes a ticket. Fields down the side: the person, the organisation, the event, priority, due date, the workflow it follows. The stages across the top. The draft the agent wrote, held for my yes. And the activity: who captured it, who enriched it, who drafted it, and when.</p>
+<p>The box in orange is the part that matters. The send step runs only with a signed yes from me that matches this draft. The drafting agent has no path to send. That is the <a href="workflows-locked-in-code.html">lock in code</a> we wrote about, made visible.</p>
+<h2 id="board">Board: where everyone is</h2>
+<figure class="shot" data-shot="crm-board.webp" data-dir="images/" data-alt="A Trello-style board of stages, from captured to meeting; only an approved yes moves a card to Sent." data-kind="figure"><figcaption>A Trello-style board of stages, from captured to meeting; only an approved yes moves a card to Sent.</figcaption></figure>
+<p>The board shows every person met by the stage they are at: captured, enriched, draft ready, awaiting my yes, sent, replied, meeting. Cards can be dragged, with one exception: nothing moves to Sent by dragging. Only an approved yes moves it.</p>
+<p>This is the view for seeing the whole week at a glance, and for a team to see each other's work.</p>
+<h2 id="record">Record: everything I know about someone</h2>
+<figure class="shot" data-shot="crm-record.webp" data-dir="images/" data-alt="A Salesforce-style record: what we know, with a source for each fact, a timeline, connections, materials and questions." data-kind="figure"><figcaption>A Salesforce-style record: what we know, with a source for each fact, a timeline, connections, materials and questions.</figcaption></figure>
+<p>This is the view I need before each reply. Everything about one person on one page:</p>
+<ul>
+<li><b>What we know</b>, and where each fact came from: her own words at the dinner, a public profile, or an agent's guess marked as unsure;</li>
+<li><b>a timeline</b>: the talk she attended, the question she asked, the dinner, the card, the draft;</li>
+<li><b>connections</b>: who introduced us, who sat at the same table, and other records that mention her organisation;</li>
+<li><b>open follow-ups and materials</b>: the deck, the notes, a photo of her card, the recording of her question;</li>
+<li><b>a box to ask about her</b>, answered from those files, with citations.</li>
+</ul>
+<p>The source on each fact is the difference from a classic CRM. An agent can fill in a lot. It must also say how it knows.</p>
+<h2 id="canvas">Canvas: thinking with sticky notes</h2>
+<figure class="shot" data-shot="crm-canvas.webp" data-dir="images/" data-alt="A Miro-style canvas: people clustered by group, a theme in the middle, and ideas to build that came from them." data-kind="figure"><figcaption>A Miro-style canvas: people clustered by group, a theme in the middle, and ideas to build that came from them.</figcaption></figure>
+<p>Some of the work is not a list. After an event I want to see what I heard, and from whom. The canvas puts people as sticky notes in groups, banks, startups and investors, links them to themes, such as licences for agents, and collects ideas to build. An agent can add a note too: three notes say the same thing, make it a theme?</p>
+<p>Each sticky note is a file, and moving it writes its position back. The links are edges in the graph.</p>
+<h2 id="graph">Graph: connecting the dots</h2>
+<figure class="shot" data-shot="crm-graph.webp" data-dir="images/" data-alt="The graph: people, organisations, the event, themes, a follow-up and our articles, and the path between them." data-kind="figure"><figcaption>The graph: people, organisations, the event, themes, a follow-up and our articles, and the path between them.</figcaption></figure>
+<p>The graph shows how everything connects: me, the event, the dinner, the people at it, their organisations, the themes they raised, the follow-ups and the articles of ours that answer them. Ask for a path and it shows one: from me to a bank, through the dinner and the person I met there, and a second path through the person who introduced us.</p>
+<p>This is where an event turns into a map of relationships, and where the next introduction comes from.</p>
+<h2 id="inbox">Inbox: drafts held for a yes</h2>
+<figure class="shot" data-shot="crm-inbox.webp" data-dir="images/" data-alt="The inbox over Email-FS: folders are folders, drafts come from agents, and each says why it was written that way." data-kind="figure"><figcaption>The inbox over Email-FS: folders are folders, drafts come from agents, and each says why it was written that way.</figcaption></figure>
+<p>The inbox is Email-FS with a face: inbox, drafts, waiting for my yes, sent, replied and done are folders, and each message is a file. The drafts come from agents. Each one says why it was written that way: which follow-up, which template, which facts it used, and that no unsure fact was used. Then three buttons: approve and send, edit, or ask for a shorter one.</p>
+<h2 id="files">Files: the vault itself</h2>
+<figure class="shot" data-shot="crm-files.webp" data-dir="images/" data-alt="The vault as files: people, issues, email, canvas, graph, workflows and policies; every view reads these." data-kind="figure"><figcaption>The vault as files: people, issues, email, canvas, graph, workflows and policies; every view reads these.</figcaption></figure>
+<p>The last view is no view at all: the file tree. It is where agents work, and it is what makes the rest possible. A person is a file that points to her organisation, the event, who introduced her, her follow-ups and her emails. Every other screen is a way of reading these files.</p>
+<h2 id="llm">Built for language models, three ways in</h2>
+<figure class="shot" data-shot="crm-access.webp" data-dir="images/" data-alt="Three ways into one vault: the views in a browser, an agent in Claude or ChatGPT, and the vault app." data-kind="figure"><figcaption>Three ways into one vault: the views in a browser, an agent in Claude or ChatGPT, and the vault app.</figcaption></figure>
+<p>Every one of these views has to be friendly to a language model, not only to a person. The CRM has three ways in, and all three are first class:</p>
+<ol>
+<li><b>The web.</b> The CRM web page opens the sgit vault in the browser and shows the nine views, for people: click, drag, approve.</li>
+<li><b>Claude or ChatGPT.</b> An agent clones the same sgit vault and works on the files, then commits and pushes its changes. I can ask it "who did I meet from banks, and what did I promise each of them?" or "draft the follow-ups for everyone at the dinner", and it answers and acts from the same data the views show.</li>
+<li><b>The vault app.</b> The same vault on my phone: read a person's record before a meeting, approve a draft with one tap.</li>
+</ol>
+<p>What makes it friendly to a model:</p>
+<ul>
+<li><b>Files a model can read.</b> Plain JSON and Markdown, each with a written schema, and a README and an index at the top of the vault that say what is where.</li>
+<li><b>No screen-only data.</b> Anything a view shows exists in a file. A view never holds something an agent cannot see.</li>
+<li><b>Actions as files.</b> Approving, moving a card or adding a note writes a file, so an agent can do the same thing a button does, and the history shows who did it.</li>
+<li><b>Sources on everything.</b> A model can cite where each fact came from, and say when it is unsure.</li>
+<li><b>The same rules on every door.</b> The behaviour policies, the versions and the lock on sending apply whether the request comes from a browser, an agent or the app. A yes from me is a yes, wherever I give it.</li>
+</ul>
+<h2 id="flow">From a conversation to a meeting</h2>
+<figure class="shot" data-shot="crm-flow.webp" data-dir="images/" data-alt="The follow-up flow: capture, enrich, draft, my yes, send, reply, meeting, with a lock before anything goes out." data-kind="figure"><figcaption>The follow-up flow: capture, enrich, draft, my yes, send, reply, meeting, with a lock before anything goes out.</figcaption></figure>
+<figure class="shot" data-shot="crm-hf-flow.webp" data-dir="images/" data-alt="From the conference hall to a meeting room, past a padlock where a person stamps YES. Made with Nano Banana 3." data-kind="concept"><figcaption>From the conference hall to a meeting room, past a padlock where a person stamps YES. Made with Nano Banana 3.</figcaption></figure>
+<p>Across all nine views runs one flow:</p>
+<ol>
+<li><b>Captured.</b> An event aide files voice notes, cards, photos and talks.</li>
+<li><b>Enriched.</b> An agent adds public facts, each with its source.</li>
+<li><b>Draft ready.</b> An agent drafts from a template and cites the facts it used.</li>
+<li><b>My yes.</b> I approve, edit, or say not now.</li>
+<li><b>Sent.</b> The send step runs only with a signed yes that matches the draft.</li>
+<li><b>Replied.</b> The reply is filed and the record updated.</li>
+<li><b>Meeting.</b> Booked, and the next issue opens.</li>
+</ol>
+<p>Each step writes files: a person, an organisation, an event, an issue, an email. That is how the dots connect without anyone drawing them.</p>
+<h2 id="sell">Why this is something to sell</h2>
+<p>Every organisation runs its own version of this, and many bend their work to fit a CRM they bought. With the data in files, the views are the cheap part. An agent can write a new view for a team in a day, the same way agents now <a href="the-part-we-use.html">write the part of a suite we use</a>. One client wants the board and the record. Another wants the canvas and the graph for its partners. The files, the policies and the lock on sending stay the same.</p>
+<p>So I think custom CRMs, built for each client on their own vault, will be one of the things we sell a lot.</p>
+<h2 id="start">Where I would start</h2>
+<p>Three views first, on the Black Hat vault that already exists:</p>
+<ul>
+<li><b>Today</b>, because it is where I start the day;</li>
+<li><b>Record</b>, because it is what I need before each reply;</li>
+<li><b>Inbox</b>, because it is where the yes happens.</li>
+</ul>
+<p>Then the Board and the Issues list for the team, and the Canvas and the Graph once there is enough data for them to show something.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Mockups.</b> None of these screens is built. They show a direction, drawn by the newsroom.</li>
+<li><b>Fictional data.</b> Every person, company and number in the mockups is invented.</li>
+<li><b>Inspired by.</b> The views borrow the shape of well-known tools; they are not those tools, and we have no link to their makers.</li>
+<li><b>Issues-FS and Email-FS</b> are specified; whether the CRM uses them today is still open, as the 9 December correction says.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li><b>The ask.</b> My voice memos of 16 December 2026.</li>
+<li><b>Our CRM so far.</b> <a href="a-crm-for-us-and-our-agents.html">A CRM for us and for our agents</a>, <a href="a-crm-to-run-agile-cells.html">a CRM to run Agile Cells</a>, <a href="workflows-locked-in-code.html">lock the workflow in code</a>, <a href="the-crm-we-use-ourselves.html">the CRM we use ourselves</a> and <a href="the-part-we-use.html">the part we actually use</a>.</li>
+<li><b>Mockups.</b> Drawn as web pages by the newsroom and captured as images; the two diagrams are drawn from code; two illustrations made with Nano Banana 3 through OpenRouter.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-16" topics="agents-and-policy vaults-and-method startups-and-strategy" title="A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Vaults &amp; method</span><span class="tchip">Startups &amp; strategy</span> <a href="graphs.html#a-crm-in-nine-views">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="the-crm-we-use-ourselves.html">The CRM we use ourselves: why our CRM is now built against one real case, the follow-ups from my week at Black Hat Europe, how a key on each new device gets the vault key back as a QR code, and how two agent sessions in one cell share the work while the private notes stay in vaults</a> <span class="dim">Our CRM is now built against one real case, my Black Hat Europe follow-ups: a key per device, the vault key back as a QR, and private notes kept in vaults.</span></li><li><a href="a-crm-for-us-and-our-agents.html">A CRM for us and for our agents: why the next stage is a CRM of our own, built on vaults with an iOS app, why we will build it by using it first for our own team and our own fleet of agents, how the open-source and agentic CRMs compare, and the two teams it needs, one that builds it and one that uses it</a> <span class="dim">Our next stage is a CRM of our own, on vaults with an iOS app, for us and our agents. Twenty leads the field; agents propose, people send.</span></li><li><a href="workflows-locked-in-code.html">Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow</a> <span class="dim">A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.</span></li><li><a href="how-a-vault-works.html">How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox</a> <span class="dim">How an sgit vault acts like a database on a server that cannot read: one key-derived mutable file, everything else immutable.</span></li><li><a href="the-part-we-use.html">The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code</a> <span class="dim">Build with AI only the small share of the big work suites a team needs, on the vendors' APIs, then let it shrink until it is just code.</span></li><li><a href="a-crm-to-run-agile-cells.html">A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them</a> <span class="dim">Six pieces, in use or designed, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with workflows in code.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 671 &middot; <a href="../for/make.html#r=671">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="digital-me-in-3d.html">Digital Me in 3D</a> <span class="dim">15 Dec &middot; 7 min</span></li><li><a href="streaming-security-data.html">Streaming security data</a> <span class="dim">15 Dec &middot; 9 min</span></li><li><a href="the-top-up-came-after-the-value.html">The top-up came after the value</a> <span class="dim">14 Dec &middot; 7 min</span></li><li><a href="how-wikipedia-could-pay-its-way.html">How Wikipedia could pay its way</a> <span class="dim">14 Dec &middot; 7 min</span></li><li><a href="from-capital-to-talent.html">From capital to talent</a> <span class="dim">14 Dec &middot; 8 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="digital-me-in-3d.html" rel="prev"><span class="dim">&larr; Older in this section</span>Digital Me in 3D</a><span></span></p><p class="small dim"><a href="../sections/strategy/index.html">All 254 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/a-crm-in-nine-views.jpg" download>a-crm-in-nine-views.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (126 of 150 characters): <span style="user-select:all">A CRM in nine views: mockups of a CRM whose data is a vault of files, from issues and boards to a record, a canvas and a graph</span></span><a href="banners/a-crm-in-nine-views.jpg" download><img class="lkit-cover" src="banners/a-crm-in-nine-views.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="a-crm-in-nine-views.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>
