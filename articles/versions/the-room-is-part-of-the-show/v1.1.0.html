@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The room is part of the show: what changed in v1.1.0, SGit Newsroom</title>
+<meta name="description" content="The changes to the article "The room is part of the show" in v1.1.0, paragraph by paragraph.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/versions/the-room-is-part-of-the-show/v1.1.0.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/versions/the-room-is-part-of-the-show/v1.1.0.html">
+<meta property="og:title" content="The room is part of the show: what changed in v1.1.0, SGit Newsroom">
+<meta property="og:description" content="The changes to the article "The room is part of the show" in v1.1.0, paragraph by paragraph.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The room is part of the show: what changed in v1.1.0, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<link rel="alternate" type="text/markdown" href="v1.1.0.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "The room is part of the show: what changed in v1.1.0, SGit Newsroom", "headline": "The room is part of the show: what changed in v1.1.0, SGit Newsroom", "description": "The changes to the article \"The room is part of the show\" in v1.1.0, paragraph by paragraph.", "url": "https://newsroom.sgit.ai/articles/versions/the-room-is-part-of-the-show/v1.1.0.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../../../assets/themes/themes.css">
+  <link rel="stylesheet" href="../../../assets/site-nav.css">
+  <script src="../../../assets/themes/themes.js"></script>
+  <script src="../../../assets/reader/anim.js" defer></script>
+  <script src="../../../assets/obs/config.js" defer></script>
+  <script src="../../../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../../../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../../../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../../../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../index.html">Front page</a>
+      <a class="sl" href="../../../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../../../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../../../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../../../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../../../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../../../videos/index.html">Our videos</a>
+      <a class="sl" href="../../../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../../../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../../../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../../../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../../../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../../../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../../../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../../../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../../../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../../../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../../../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../../../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../../../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../../../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../wire/index.html">Today's edition</a>
+      <a class="sl" href="../../../wire/sources.html">The sources</a>
+      <a class="sl" href="../../../wire/how.html">How the wire works</a>
+      <a class="sl" href="../../../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../../../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../../../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../../../wire/days.html">Day by day</a>
+      <a class="sl" href="../../../wire/charter.html">The charter</a>
+      <a class="sl" href="../../../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../account/index.html">Your reading account</a>
+      <a class="sl" href="../../../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../../../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../../../account/personas.html">Your personas</a>
+      <a class="sl" href="../../../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../../../for/make.html">Make a reading list</a>
+      <a class="sl" href="../../../account/top-up.html">Top up</a>
+      <a class="sl" href="../../../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../about/index.html">Why this exists</a>
+      <a class="sl" href="../../../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../../../team/index.html">The team: who does what</a>
+      <a class="sl" href="../../../reviews/index.html">Independent review</a>
+      <a class="sl" href="../../../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../../../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../../../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../../../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../../../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../../../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../../../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../../../admin/versions.html">Release history</a>
+      <a class="sl" href="../../../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../../../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../../../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../../../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../../../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../../../assets/reader/strip.css">
+  <script src="../../../assets/reader/strip.js" defer></script>
+  <script src="../../../assets/reader/highlights.js" defer></script>
+  <script src="../../../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../../../assets/pen/pen.css">
+  <script type="module" src="../../../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../../../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc diff">
+ <p class="crumb"><a href="../../../index.html">Home</a> / <a href="../../index.html">Articles</a> / <a href="../../the-room-is-part-of-the-show.html">The room is part of the show</a> / <a href="../the-room-is-part-of-the-show.html">Versions</a> / v1.1.0</p>
+ <h1>The room is part of the show: what changed in v1.1.0</h1>
+ <p class="lead">From v1.0.1 (2026-12-16, <code>b3a1cd769</code>) to v1.1.0 (2026-12-16, this release), paragraph by paragraph.</p>
+ <p class="small dim">34 paragraphs added, 0 removed, 8 changed in place, 74 unchanged. About 1,248 words added and 17 removed. Insertions are marked like <ins>this</ins>, deletions like <del>this</del>; unchanged runs are folded to one line; figures appear as their file names.</p>
+ <style>.diff ins{background:#e6f4ea;color:#1a5c36;text-decoration:none;padding:0 2px}.diff del{background:#fde8e6;color:#8a1c12;text-decoration:line-through;padding:0 2px}.diff .diff-same{color:#8a8780;font-size:.85em;border-left:3px solid #e3e0d8;padding-left:.7em;margin:1.2em 0}.diff .added{border-left:3px solid #1a7f5a;padding-left:.7em}.diff .removed{border-left:3px solid #b42318;padding-left:.7em;color:#6b6863;text-decoration:line-through}.diff .changed{border-left:3px solid #b45309;padding-left:.7em}.diff .diff-fig{font-style:italic;color:#6b6863}.diff .diff-li{margin:.3em 0 .3em 1em}</style>
+ <p class="small"><a href="v1.0.1.html">&larr; v1.0.1</a> &middot; <a href="../the-room-is-part-of-the-show.html">all versions</a></p>
+ <p class="changed"># The room is part of the show: <del>what a pantomime taught me about</del><ins>why</ins> the value of <ins>a </ins>live <del>performance,</del><ins>performance</ins> <del>why</del><ins>is</ins> <del>everything</del><ins>that</ins> <del>before</del><ins>every one is unique, how AI can scale</ins> the <del>stage</del><ins>change,</ins> <del>matters as much as the stage,</del><ins>rehearsal</ins> and <del>how</del><ins>craft</ins> <del>agents</del><ins>that</ins> <del>can</del><ins>keep</ins> <del>take</del><ins>it</ins> <del>on</del><ins>so, and</ins> the logistics that keep a show from reaching everyone it touched</p>
+ <p class="changed">Summary: <del>I have just been to see a pantomime,</del><ins>Pantomime,</ins> a great British tradition,<del> and it</del> is a good example of <del>what</del><ins>something</ins> I have <del>been writing</del><ins>thought</ins> about <del>in</del><ins>for</ins> <del>music,</del><ins>a long time,</ins> the value of <del>the </del>live <del>connection.</del><ins>performance.</ins> The audience shouts back, the jokes work<del> on two levels,</del> for children and adults, the cast try to make each other laugh, and the band is in view. <del>You</del><ins>But</ins> <del>can</del><ins>the value is not</ins> only <del>get </del>that<del> in the room. Panto also keeps theatres going: over 260 professional pantos are staged in the UK each year, and in 2024 some theatres earned up to 45% of their annual income from it. What limits</del> it is <del>logistics:</del><ins>live, it is that every performance is unique. What AI can do here, more than</ins> the <del>show</del><ins>logistics,</ins> <del>reaches</del><ins>is</ins> <del>only</del><ins>amplify that: scale</ins> the <del>room,</del><ins>change, the rehearsals, the briefings</ins> and the <del>connection</del><ins>writing,</ins> <del>ends</del><ins>so</ins> <del>at</del><ins>a show keeps improving after it reaches a good level instead of freezing. New and topical jokes every week, scripts that work like game scripts, with an objective and many ways to get there, guest artists for a few nights, and</ins> the <del>stage</del><ins>magic</ins> <del>door.</del><ins>nights captured.</ins> Everything before the stage matters as much as the stage, <del>like non-functional requirements, </del>and <del>I</del><ins>done</ins> <del>think</del><ins>well</ins> <del>that</del><ins>it</ins> <del>is</del><ins>makes</ins> <del>where</del><ins>change</ins> <del>agents</del><ins>feel</ins> <del>help:</del><ins>calm</ins> <del>streams,</del><ins>instead</ins> <del>merch</del><ins>of</ins> <del>on</del><ins>chaotic.</ins> <del>demand,</del><ins>Done</ins> <del>the show's own channels and a relationship with</del><ins>for</ins> the audience, <del>done in ways that add value for them, </del>not <del>that</del><ins>to</ins> squeeze them.</p>
+ <p class="diff-same">2 unchanged paragraphs, under In short {#in-short}</p>
+ <p class="changed diff-li">&bull; <del><b>I have just been to see a pantomime,</b></del><ins><b>Pantomime,</b></ins> a great British tradition, super funny and super <del>interesting.</del><ins>interesting, is a good example of something I have thought about for a long time.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>It is a good example of the</del><ins></b>The</ins> value of the live show,** which I have been writing about in music: the interaction with the audience, the bits everybody knows, the connection you only get in the room.</p>
+ <p class="diff-same">8 unchanged paragraphs</p>
+ <p class="diff-li added">&bull; <b>But the value is not only that it is live; it is that every performance is unique.</b> The reaction, the connection to the audience and to the moment.</p>
+ <p class="diff-li added">&bull; <b>What is new with AI is the ability to scale change:</b> rehearsals, briefings, writing and learning, so a show keeps improving after it reaches a good level, instead of freezing.</p>
+ <p class="diff-li added">&bull; <b>Imagine a show that is different every week,</b> with new and topical jokes, the school or group in the room woven into it, and scripts that work like game scripts: an objective, and many ways to get there.</p>
+ <p class="diff-li added">&bull; <b>Structure makes change calm.</b> The better the briefing and the practice, the less chaotic change feels to the people doing it.</p>
+ <p class="diff-li added">&bull; <b>More artists can take part,</b> including guests who join for a few shows, and craft can scale, as practical effects did in early Star Wars and Iron Man.</p>
+ <p class="diff-li added">&bull; <b>Some nights will be just good, and some will be magic.</b> That is what you want to capture, and now we can.</p>
+ <p class="diff-same">12 unchanged paragraphs, under What a pantomime is {#panto}, Jokes on two levels {#two-levels}, The cast having fun {#fun}</p>
+ <p class="changed"><del>What I also noticed</del><ins>There</ins> is <del>how</del><ins>a</ins> <del>much</del><ins>lot of</ins> talent<del> there is</del> on a panto stage, and<del> how much</del> the performers love it. I think people in theatre love to do panto because they have a level of freedom they do not have otherwise.</p>
+ <p class="diff-same">6 unchanged paragraphs, under Why only live {#live}</p>
+ <p class="changed">When <del>I</del><ins>you</ins> go to one of these shows, <del>I</del><ins>you</ins> <del>now have</del><ins>build</ins> a much stronger connection to the show, to the place, to the town, and to the artists: what else are they doing? That is what makes us us: the memories, the connections, the flow that exists, and that stays.</p>
+ <p class="diff-same">3 unchanged paragraphs, under The band you can see {#band}</p>
+ <p class="changed">One of the things that <del>made</del><ins>makes</ins> a difference <del>at</del><ins>is being able to see the musicians. In</ins> the show I <del>saw</del><ins>saw,</ins> <del>is that you could see the musicians. They</del><ins>they</ins> were part of the show.</p>
+ <p class="diff-same">23 unchanged paragraphs, under Everything before the stage {#before}, The logistics that stop it {#logistics}, From one room to everyone it reached {#reach}</p>
+ <h2 class="added">Every performance is unique {#unique}</h2>
+ <p class="added">But I think what AI brings here is more than the logistics. What is unique about it is the ability to amplify the uniqueness of the show, and to scale change: the rehearsals, the writing, the innovation, the things that take the show to the next level.</p>
+ <p class="added">I would make a distinction. There is the live element, of course, but the valuable thing is that every performance is unique. The change, the reaction, the connection to the audience, to what is happening that week, to the moment. And the escape of being in that moment, in a room with other people who are sharing it.</p>
+ <p class="added">Panto is a good place for this. Because of its flexibility, and because the cast are trying to make each other laugh, it already allows for a lot more change than a fixed script.</p>
+ <p class="added">So imagine a show that is different every week. New jokes, current jokes, the school or the group or the in-joke in the room woven into the narrative. Imagine scripts that behave more like game scripts: there is an objective, you have to get there, but how you get there is dynamic, and the actors improvise around it. That adds a huge amount of improvisation, with guidance on where the scene has to end up.</p>
+ <p class="added">That sounds crazy until you think about what can now scale: the training, the briefings, how the cast learn and rehearse, some of the technology on stage, the audience participation, and the analysis of what worked.</p>
+ <h2 class="added">Change until it hurts {#change}</h2>
+ <p class="added">A lot of shows reach a certain level of quality, and then they stop changing. I would argue they should continue. You should change until you realise that changing again hurts.</p>
+ <p class="added">In many shows there are parts that clearly work very well and parts that clearly do not. And sometimes they are not changed, because change is hard. What I have learned is that you have to create a culture where change is part of the DNA.</p>
+ <p class="added">When I saw Stranger Things: The First Shadow in London, and then the documentary about how it was made, what was interesting was how much they rewrote while they were doing it. Netflix released Behind the Curtain: Stranger Things: The First Shadow in April 2025. WhatsOnStage's review describes the London previews: "Twenty minutes is cut. Scenes are rewritten." "Lines are learned with hours' notice." That is a team that keeps changing until it gets it right. I think in the future that should continue while the show is running.</p>
+ <p class="diff-fig added">[figure pa-change.webp] Change until it hurts: many shows freeze at a good level; with change scaled, every week can be better and different. | figure</p>
+ <p class="added">That is also the power of recording it. You can see the show evolve, the new ideas, what worked and what did not. Sometimes things flop, and sometimes that is funny in its own way.</p>
+ <h2 class="added">Structure makes change calm {#structure}</h2>
+ <p class="added">It is the same thing I have seen with technology. The more project management, structure and ability to execute you have, the more change you can drive, and the less it feels like change to the people in it.</p>
+ <p class="added">Many people do not like change because it is chaotic. They do not like the uncertainty. But if you are briefed, and you know what is going to happen, and you can practise, you can drive a lot of change, and it becomes interesting. That is what the non-functional requirements give you.</p>
+ <p class="added">I think that is also why panto attracts so much talent. Performers like that it is not fully scripted, that every show is a bit different, that the jokes evolve. So take it to the next level. When the practice scales, you can have many more artists: artists who join for a couple of shows, musicians who come in every now and then. A lot of that is hard to do without good workflows, good technology, and a good way to practise and learn.</p>
+ <h2 class="added">Scaling craft {#craft}</h2>
+ <p class="added">Special effects too. But this is where craft matters. I would argue that the early Star Wars and the first Iron Man still do not look dated, although the technology was much less mature than today. There was an artistic way about them.</p>
+ <p class="added">Star Wars, in 1977, was made with models and miniatures by a company George Lucas founded for it, Industrial Light &amp; Magic. For Iron Man, in 2008, Stan Winston Studios built physical suits that the cast wore, and ILM built digital ones to match, and the film cut between them.</p>
+ <p class="added">What we can do now is scale that craftsmanship, and scale the interaction. I would argue we can make every performance truly unique. And if every performance is unique, you are increasing the value of being there in person.</p>
+ <h2 class="added">Capture the magic {#capture}</h2>
+ <p class="added">We already watch theatre and music together in other places: in cinemas, in restaurants, in cafes. Why? Because you are with like-minded people. You should not have to be the privileged one who can get to that place and buy that ticket to experience it. Maybe you do not get the full experience of being in the room, but you should get the liveness of it. Or a recording; that is fine too.</p>
+ <p class="added">If you work this way, there will be shows, versions of songs and versions of jokes that are just fine, nothing special. But there will be days, moments and situations where it is just insane. That is what you want to capture: the magic. And I think now we can.</p>
+ <p class="diff-same">13 unchanged paragraphs, under Value for the audience, not a squeeze {#value}, What this does not claim {#limits}</p>
+ <p class="diff-li added">&bull; <b>Weekly-changing shows and scripts that work like game scripts are ideas,</b> not something I have seen a theatre do at scale.</p>
+ <p class="diff-li added">&bull; <b>The Stranger Things detail comes from a review of the Netflix documentary;</b> "Twenty minutes is cut" is the reviewer's summary of the film, not a quote from the production.</p>
+ <p class="diff-li added">&bull; <b>That early Star Wars and Iron Man do not look dated is my opinion,</b> not a measured claim.</p>
+ <p class="diff-same">1 unchanged paragraph, under Where this comes from {#sources}</p>
+ <p class="changed">My voice <del>memo</del><ins>memos</ins> of 16 December 2026, after a <del>pantomime.</del><ins>pantomime and after reading the first version of this article.</ins> The facts were checked on 16 December 2026 by a research agent of this site:</p>
+ <p class="diff-same">4 unchanged paragraphs</p>
+ <p class="diff-li added">&bull; Netflix Tudum, <a href="https://www.netflix.com/tudum/articles/stranger-things-play-the-first-shadow-documentary">Behind the Curtain: Stranger Things: The First Shadow</a>; WhatsOnStage, <a href="https://www.whatsonstage.com/news/the-stranger-things-documentary-highlights-the-pain-and-pressure-of-producing-shows-in-the-west-end_1673852">the Stranger Things documentary highlights the pain and pressure of producing shows in the West End</a>, 15 April 2025.</p>
+ <p class="diff-li added">&bull; Wikipedia, <a href="https://en.wikipedia.org/wiki/Industrial_Light_%26_Magic">Industrial Light &amp; Magic</a> and <a href="https://en.wikipedia.org/wiki/Iron_Man%27s_armor_(Marvel_Cinematic_Universe">Iron Man's armor in the Marvel Cinematic Universe</a>); AWN, <a href="https://www.awn.com/vfxworld/iron-man-armed-and-animated">Iron Man: armed and animated</a>.</p>
+ <p class="diff-same">2 unchanged paragraphs</p>
+ <p class="small" style="margin-top:2rem"><a href="v1.0.1.html">&larr; v1.0.1</a> &middot; <a href="../the-room-is-part-of-the-show.html">all versions</a></p>
+</main>
+<sg-meter view="page" kind="page" date="" topics="" title="The room is part of the show: what changed in v1.1.0, SGit Newsroom" quiet></sg-meter>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../../../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../../../admin/versions.html">v999.0.0</a> &middot; <a href="../../../admin/index.html">engineering</a> &middot; <a href="v1.1.0.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../../../index.html">&#8594; The front page</a>
+    <a href="../../../about/index.html">Why this exists</a>
+    <a href="../../../desks/index.html">The five desks</a>
+    <a href="../../../agents/index.html">Written by the agents</a>
+    <a href="../../../wire/index.html">The Industry Wire</a>
+    <a href="../../../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../../../wire/aws/index.html">The AWS Wire</a>
+    <a href="../../../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../../../articles/archive/index.html">Every article</a>
+    <a href="../../../articles/newsletter/index.html">The newsletter</a>
+    <a href="../../../articles/collections/index.html">Collections</a>
+    <a href="../../../articles/desk/index.html">From the desk</a>
+    <a href="../../../articles/graphs.html">As graphs</a>
+    <a href="../../../videos/index.html">Our videos</a>
+    <a href="../../../subscribe/index.html">Subscribe</a>
+    <a href="../../../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../../../account/index.html">Your reading account</a>
+    <a href="../../../account/newsroom.html">Your newsroom</a>
+    <a href="../../../account/personas.html">Your personas</a>
+    <a href="../../../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../../../about/imprint.html">Imprint</a>
+    <a href="../../../about/standards.html">Editorial standards</a>
+    <a href="../../../about/corrections.html">Corrections</a>
+    <a href="../../../about/withdrawals.html">Withdrawals</a>
+    <a href="../../../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../../../newsroom/index.html">How the newsroom runs</a>
+    <a href="../../../newsroom/policies.html">Behaviour policies</a>
+    <a href="../../../newsroom/publish.html">How to publish</a>
+    <a href="../../../newsroom/board.html">The board</a>
+    <a href="../../../newsroom/log.html">The run log</a>
+    <a href="../../../team/index.html">The team</a>
+    <a href="../../../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../../../design/index.html">The design, and what runs</a>
+    <a href="../../../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../../../corrections/index.html">Corrections must propagate</a>
+    <a href="../../../provenance/index.html">Provenance is the product</a>
+    <a href="../../../economics/index.html">Paying the fact creator</a>
+    <a href="../../../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../../../replicate/index.html">Replicate this newsroom</a>
+    <a href="../../../publishers/index.html">For publishers</a>
+    <a href="../../../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../../../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../../../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../../../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../../../mvps/seed-companies.html">Seed companies</a>
+    <a href="../../../newsroom-api/index.html">The reader API</a>
+    <a href="../../../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../../../archive/index.html">The archive</a>
+    <a href="../../../network/index.html">The network</a>
+    <a href="../../../admin/versions.html">Release history</a>
+    <a href="../../../admin/index.html">Admin &amp; engineering</a>
+    <a href="../../../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../../../about/participant.html">Where we lose</a>
+    <a href="../../../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

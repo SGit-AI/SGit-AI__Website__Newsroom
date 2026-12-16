@@ -1,25 +1,25 @@
-# The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched, sgit.ai
+# The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched, sgit.ai
 
-> I have just been to see a pantomime, a great British tradition, and it is a good example of what I have been writing about in music, the value of the live connection. The audience shouts back, the jokes work on two levels, for children and adults, the cast try to make each other laugh, and the band is in view. You can only get that in the room. Panto also keeps theatres going: over 260 professional pantos are staged in the UK each year, and in 2024 some theatres earned up to 45% of their annual income from it. What limits it is logistics: the show reaches only the room, and the connection ends at the stage door. Everything before the stage matters as much as the stage, like non-functional requirements, and I think that is where agents help: streams, merch on demand, the show's own channels and a relationship with the audience, done in ways that add value for them, not that squeeze them.
+> Pantomime, a great British tradition, is a good example of something I have thought about for a long time, the value of live performance. The audience shouts back, the jokes work for children and adults, the cast try to make each other laugh, and the band is in view. But the value is not only that it is live, it is that every performance is unique. What AI can do here, more than the logistics, is amplify that: scale the change, the rehearsals, the briefings and the writing, so a show keeps improving after it reaches a good level instead of freezing. New and topical jokes every week, scripts that work like game scripts, with an objective and many ways to get there, guest artists for a few nights, and the magic nights captured. Everything before the stage matters as much as the stage, and done well it makes change feel calm instead of chaotic. Done for the audience, not to squeeze them.
 
 *Source: <https://newsroom.sgit.ai/articles/the-room-is-part-of-the-show.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched
+[Home](../index.md) / [Articles](index.md) / The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched
 
-# The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched
+# The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.0.0](versions/the-room-is-part-of-the-show.md) · [newsroom v0.14.345](https://newsroom.sgit.ai/admin/versions.html) · pantomimetheatrelive-performancemusiciansaudiencesstreaminglogisticsnon-functional-requirementsagentsukarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-16 · [article v1.1.0, 3 versions](versions/the-room-is-part-of-the-show.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · pantomimetheatrelive-performancemusiciansaudiencesstreaminglogisticsnon-functional-requirementsagentsukarticle
 
-***Abstract:** I have just been to see a pantomime, a great British tradition, and it is a good example of what I have been writing about in music, the value of the live connection. The audience shouts back, the jokes work on two levels, for children and adults, the cast try to make each other laugh, and the band is in view. You can only get that in the room. Panto also keeps theatres going: over 260 professional pantos are staged in the UK each year, and in 2024 some theatres earned up to 45% of their annual income from it. What limits it is logistics: the show reaches only the room, and the connection ends at the stage door. Everything before the stage matters as much as the stage, like non-functional requirements, and I think that is where agents help: streams, merch on demand, the show's own channels and a relationship with the audience, done in ways that add value for them, not that squeeze them.*
+***Abstract:** Pantomime, a great British tradition, is a good example of something I have thought about for a long time, the value of live performance. The audience shouts back, the jokes work for children and adults, the cast try to make each other laugh, and the band is in view. But the value is not only that it is live, it is that every performance is unique. What AI can do here, more than the logistics, is amplify that: scale the change, the rehearsals, the briefings and the writing, so a show keeps improving after it reaches a good level instead of freezing. New and topical jokes every week, scripts that work like game scripts, with an objective and many ways to get there, guest artists for a few nights, and the magic nights captured. Everything before the stage matters as much as the stage, and done well it makes change feel calm instead of chaotic. Done for the audience, not to squeeze them.*
 
 What a panto is: the Dame, "Oh no it isn't!", jokes on two levels, and a cast trying to make each other laugh.
 
 ## In short
 
-- **I have just been to see a pantomime,** a great British tradition, super funny and super interesting.
-- **It is a good example of the value of the live show,** which I have been writing about in music: the interaction with the audience, the bits everybody knows, the connection you only get in the room.
+- **Pantomime,** a great British tradition, super funny and super interesting, is a good example of something I have thought about for a long time.
+- **The value of the live show,** which I have been writing about in music: the interaction with the audience, the bits everybody knows, the connection you only get in the room.
 - **The jokes work on two levels,** for children and for adults, as good family animation does, so both are entertained.
 - **The performers have a freedom they do not have elsewhere.** You can see them having fun, ad-libbing and trying to make each other laugh, and the audience loves it.
 - **A show is not about a flawless performance.** The fun the cast are having is the emotion, and you cannot manufacture it.
@@ -28,6 +28,12 @@ What a panto is: the Dame, "Oh no it isn't!", jokes on two levels, and a cast tr
 - **Everything before the stage matters as much as the stage,** like the non-functional requirements of software: costumes, stage management, sound, the band, the scripts, the box office, the back office, and the cast's state of mind.
 - **What limits it is logistics.** The show reaches only the room, and the connection ends at the stage door.
 - **Agents can take on that logistics:** a stream, merch on demand, the show's own channels, and a relationship with the people who came.
+- **But the value is not only that it is live; it is that every performance is unique.** The reaction, the connection to the audience and to the moment.
+- **What is new with AI is the ability to scale change:** rehearsals, briefings, writing and learning, so a show keeps improving after it reaches a good level, instead of freezing.
+- **Imagine a show that is different every week,** with new and topical jokes, the school or group in the room woven into it, and scripts that work like game scripts: an objective, and many ways to get there.
+- **Structure makes change calm.** The better the briefing and the practice, the less chaotic change feels to the people doing it.
+- **More artists can take part,** including guests who join for a few shows, and craft can scale, as practical effects did in early Star Wars and Iron Man.
+- **Some nights will be just good, and some will be magic.** That is what you want to capture, and now we can.
 - **Done to add value for the audience,** not to squeeze them. Many things that were not economically viable now can be.
 
 ## What a pantomime is
@@ -49,7 +55,7 @@ Official London Theatre's guide has a section on it, headed "Double entendre": t
 
 ## The cast having fun
 
-What I also noticed is how much talent there is on a panto stage, and how much the performers love it. I think people in theatre love to do panto because they have a level of freedom they do not have otherwise.
+There is a lot of talent on a panto stage, and the performers love it. I think people in theatre love to do panto because they have a level of freedom they do not have otherwise.
 
 You can see them having fun. You can see them ad-libbing. The fourth wall is broken as part of the show. The artists keep trying to make each other laugh, to break each other, which theatre calls corpsing, and in panto it is part of the fun.
 
@@ -63,7 +69,7 @@ The audience is part of that. Sophie Scott, who studies laughter at UCL, cites R
 
 This is what I was writing about in [a thousand versions of a song](a-thousand-versions-of-a-song.md): the value of the live connection. Why do we care about a particular song? Because we have an emotional connection to it: to the artist, to where we were, to the moment.
 
-When I go to one of these shows, I now have a much stronger connection to the show, to the place, to the town, and to the artists: what else are they doing? That is what makes us us: the memories, the connections, the flow that exists, and that stays.
+When you go to one of these shows, you build a much stronger connection to the show, to the place, to the town, and to the artists: what else are they doing? That is what makes us us: the memories, the connections, the flow that exists, and that stays.
 
 And panto is a big part of how theatres survive. A BBC analysis in December 2025 found that theatres in Yorkshire and Lincolnshire earned from 9% to 45% of their annual income from panto in 2024, and quoted Darren Henley of Arts Council England calling it the "absolute bedrock" of regional theatre. Simon Sladen, chair of the UK Pantomime Association, said over 260 professional pantos are staged each year, at over 80% of capacity. At the top end, the London Palladium's Sleeping Beauty drew over 137,000 people in a five-week run in 2025 and 2026, a record for the venue.
 
@@ -71,7 +77,7 @@ Panto pays many theatres' bills, and the evidence says a stream of a show brings
 
 ## The band you can see
 
-One of the things that made a difference at the show I saw is that you could see the musicians. They were part of the show.
+One of the things that makes a difference is being able to see the musicians. In the show I saw, they were part of the show.
 
 You can say musicians are at risk in theatre, when a production replaces them with recordings, or does not see their value. The Musicians' Union has fought this for a long time: in 2001 it campaigned against pre-recorded music in Christmas pantos, estimating that 400 to 500 musicians were employed in panto every Christmas. Its campaign today is called Keep Music Live.
 
@@ -114,6 +120,52 @@ I think there are many creative things that were not economically viable before 
 
 That is where agents make a massive difference: in the creation, the mapping and the definition of all the work behind the scenes. A lot of this is the kind of work that [never scaled](jobs-that-never-scaled.md), and now can.
 
+## Every performance is unique
+
+But I think what AI brings here is more than the logistics. What is unique about it is the ability to amplify the uniqueness of the show, and to scale change: the rehearsals, the writing, the innovation, the things that take the show to the next level.
+
+I would make a distinction. There is the live element, of course, but the valuable thing is that every performance is unique. The change, the reaction, the connection to the audience, to what is happening that week, to the moment. And the escape of being in that moment, in a room with other people who are sharing it.
+
+Panto is a good place for this. Because of its flexibility, and because the cast are trying to make each other laugh, it already allows for a lot more change than a fixed script.
+
+So imagine a show that is different every week. New jokes, current jokes, the school or the group or the in-joke in the room woven into the narrative. Imagine scripts that behave more like game scripts: there is an objective, you have to get there, but how you get there is dynamic, and the actors improvise around it. That adds a huge amount of improvisation, with guidance on where the scene has to end up.
+
+That sounds crazy until you think about what can now scale: the training, the briefings, how the cast learn and rehearse, some of the technology on stage, the audience participation, and the analysis of what worked.
+
+## Change until it hurts
+
+A lot of shows reach a certain level of quality, and then they stop changing. I would argue they should continue. You should change until you realise that changing again hurts.
+
+In many shows there are parts that clearly work very well and parts that clearly do not. And sometimes they are not changed, because change is hard. What I have learned is that you have to create a culture where change is part of the DNA.
+
+When I saw Stranger Things: The First Shadow in London, and then the documentary about how it was made, what was interesting was how much they rewrote while they were doing it. Netflix released Behind the Curtain: Stranger Things: The First Shadow in April 2025. WhatsOnStage's review describes the London previews: "Twenty minutes is cut. Scenes are rewritten." "Lines are learned with hours' notice." That is a team that keeps changing until it gets it right. I think in the future that should continue while the show is running.
+
+Change until it hurts: many shows freeze at a good level; with change scaled, every week can be better and different.
+
+That is also the power of recording it. You can see the show evolve, the new ideas, what worked and what did not. Sometimes things flop, and sometimes that is funny in its own way.
+
+## Structure makes change calm
+
+It is the same thing I have seen with technology. The more project management, structure and ability to execute you have, the more change you can drive, and the less it feels like change to the people in it.
+
+Many people do not like change because it is chaotic. They do not like the uncertainty. But if you are briefed, and you know what is going to happen, and you can practise, you can drive a lot of change, and it becomes interesting. That is what the non-functional requirements give you.
+
+I think that is also why panto attracts so much talent. Performers like that it is not fully scripted, that every show is a bit different, that the jokes evolve. So take it to the next level. When the practice scales, you can have many more artists: artists who join for a couple of shows, musicians who come in every now and then. A lot of that is hard to do without good workflows, good technology, and a good way to practise and learn.
+
+## Scaling craft
+
+Special effects too. But this is where craft matters. I would argue that the early Star Wars and the first Iron Man still do not look dated, although the technology was much less mature than today. There was an artistic way about them.
+
+Star Wars, in 1977, was made with models and miniatures by a company George Lucas founded for it, Industrial Light & Magic. For Iron Man, in 2008, Stan Winston Studios built physical suits that the cast wore, and ILM built digital ones to match, and the film cut between them.
+
+What we can do now is scale that craftsmanship, and scale the interaction. I would argue we can make every performance truly unique. And if every performance is unique, you are increasing the value of being there in person.
+
+## Capture the magic
+
+We already watch theatre and music together in other places: in cinemas, in restaurants, in cafes. Why? Because you are with like-minded people. You should not have to be the privileged one who can get to that place and buy that ticket to experience it. Maybe you do not get the full experience of being in the room, but you should get the liveness of it. Or a recording; that is fine too.
+
+If you work this way, there will be shows, versions of songs and versions of jokes that are just fine, nothing special. But there will be days, moments and situations where it is just insane. That is what you want to capture: the magic. And I think now we can.
+
 ## Value for the audience, not a squeeze
 
 Pantomime is a British institution and part of the culture. It should be preserved and invested in, but in ways that make commercial sense.
@@ -133,15 +185,20 @@ I think there are a lot of startup ideas here: the logistics, the organisation a
 - **The Musicians' Union's 400 to 500 is a 2001 estimate;** I found no recent panto figure.
 - **Not every production can stream, or wants to;** rights, consent and cost differ for each show.
 - **The ideas for streams, merch and audience relationships are possibilities,** not a description of any theatre.
+- **Weekly-changing shows and scripts that work like game scripts are ideas,** not something I have seen a theatre do at scale.
+- **The Stranger Things detail comes from a review of the Netflix documentary;** "Twenty minutes is cut" is the reviewer's summary of the film, not a quote from the production.
+- **That early Star Wars and Iron Man do not look dated is my opinion,** not a measured claim.
 
 ## Where this comes from
 
-My voice memo of 16 December 2026, after a pantomime. The facts were checked on 16 December 2026 by a research agent of this site:
+My voice memos of 16 December 2026, after a pantomime and after reading the first version of this article. The facts were checked on 16 December 2026 by a research agent of this site:
 
 - V&A, [the story of pantomime](https://www.vam.ac.uk/articles/the-story-of-pantomime); London Museum, [how pantomime began in London](https://www.londonmuseum.org.uk/collections/london-stories/how-pantomime-began-london/); Official London Theatre, [a beginner's guide to pantomime](https://officiallondontheatre.com/news/beginners-guide-pantomime/), 20 December 2018; NPR, [British pantomime and the joy of breaking theatre rules](https://www.npr.org/2025/12/27/nx-s1-5645845/british-pantomime-and-the-joy-of-breaking-theater-rules), 27 December 2025.
 - Sheffield Wire, [panto and regional theatre](https://sheffieldwire.co.uk/?p=76288), 12 December 2025, citing the BBC; WhatsOnStage, [the Palladium panto breaks box office records](https://www.whatsonstage.com/news/palladium-pantomime-breaks-box-office-records-as-it-confirms-2026-dates_1708697), 14 January 2026.
 - Nesta, [NT Live has no negative impact on regional theatre-going](https://www.nesta.org.uk/news/research-finds-that-national-theatre-live-has-no-negative-impact-on-regional-theatre-going), 24 June 2014, and [the working paper](https://pec.ac.uk/wp-content/uploads/2024/07/1404_estimating_the_impact_of_live_simulcast_on_theatre_attendance.pdf); National Theatre and Indigo, [filmed theatre and UK audiences](https://images.nationaltheatre.org.uk/uploads/2026/04/National-Theatre-Filmed-Theatre-and-UK-audiences-Exec-Summary.pdf), 2026; Disney+, [Hamilton streaming from 3 July](https://press.disneyplus.com/news/hamilton-streaming-july-3); BBFC, [CBeebies panto 2025](https://www.bbfc.co.uk/release/cbeebies-panto-2025-cinderella-q29sbgvjdglvbjpwwc0xmdmznjc0).
 - Sophie Scott, [why we laugh](https://www.ted.com/talks/sophie_scott_why_we_laugh/transcript), TED, 2015; Spahn, Krampe and Nusseck, [flow and performance anxiety in orchestral musicians](https://doi.org/10.3389/fpsyg.2021.725569), Frontiers in Psychology, 2021.
+- Netflix Tudum, [Behind the Curtain: Stranger Things: The First Shadow](https://www.netflix.com/tudum/articles/stranger-things-play-the-first-shadow-documentary); WhatsOnStage, [the Stranger Things documentary highlights the pain and pressure of producing shows in the West End](https://www.whatsonstage.com/news/the-stranger-things-documentary-highlights-the-pain-and-pressure-of-producing-shows-in-the-west-end_1673852), 15 April 2025.
+- Wikipedia, [Industrial Light & Magic](https://en.wikipedia.org/wiki/Industrial_Light_%26_Magic) and [Iron Man's armor in the Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Iron_Man%27s_armor_(Marvel_Cinematic_Universe)); AWN, [Iron Man: armed and animated](https://www.awn.com/vfxworld/iron-man-armed-and-animated).
 - Cory Doctorow, [TikTok's enshittification](https://pluralistic.net/2023/01/21/potemkin-ai/), 21 January 2023; Macquarie Dictionary, [word of the year 2024](https://www.macquariedictionary.com.au/woty-2024/).
 
 On this site: [a thousand versions of a song](a-thousand-versions-of-a-song.md), [it was not AI that took the musicians' money](it-was-not-ai-that-took-the-musicians-money.md), [a CRM in nine views](a-crm-in-nine-views.md), [the jobs that never scaled](jobs-that-never-scaled.md) and [when the customer becomes the commodity](when-the-customer-becomes-the-commodity.md).
@@ -164,7 +221,7 @@ Article No. 674 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-room-is-part-of-the-show.jpg](banners/the-room-is-part-of-the-show.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
-**LinkedIn title** (131 of 150 characters): The room is part of the show: what a pantomime taught me about live performance, and how agents can take on the logistics behind it
+**LinkedIn title** (128 of 150 characters): The room is part of the show: every live performance is unique, and AI can scale the change, rehearsal and craft that keep it so
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

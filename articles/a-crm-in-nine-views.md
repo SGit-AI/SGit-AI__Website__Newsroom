@@ -207,7 +207,7 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 
 ### Continued by
 
-- [The room is part of the show: what a pantomime taught me about the value of live performance, why everything before the stage matters as much as the stage, and how agents can take on the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.
+- [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) The value of a live show is that every performance is unique. AI can scale the change, rehearsal and craft that keep it so, and the logistics behind it.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

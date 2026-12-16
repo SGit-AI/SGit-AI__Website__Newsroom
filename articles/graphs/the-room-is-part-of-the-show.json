@@ -1,11 +1,11 @@
 {
   "slug": "the-room-is-part-of-the-show",
-  "teaser": "A pantomime shows what only live can do. Everything before the stage matters as much as the stage, and agents can take on the logistics that limit its reach.",
+  "teaser": "The value of a live show is that every performance is unique. AI can scale the change, rehearsal and craft that keep it so, and the logistics behind it.",
   "topics": [
     "startups-and-strategy",
     "news-and-evidence"
   ],
-  "core_idea": "Live shows such as pantomime create a connection that cannot be manufactured; what limits their reach is logistics and the non-functional work behind the stage, which agents can now take on in ways that add value for the audience.",
+  "core_idea": "The value of live shows such as pantomime is that every performance is unique; AI can amplify that by scaling change, rehearsal, briefing and craft, and by taking on the logistics that limit a show's reach, in ways that add value for the audience.",
   "nodes": [
     {
       "id": "panto",
@@ -42,6 +42,18 @@
       "label": "Agents extend the reach",
       "kind": "method",
       "summary": "Streams, merch on demand, own channels, audience relationships."
+    },
+    {
+      "id": "unique",
+      "label": "Every performance unique",
+      "kind": "claim",
+      "summary": "The value is the uniqueness: the reaction and the moment."
+    },
+    {
+      "id": "change",
+      "label": "Scaling change",
+      "kind": "method",
+      "summary": "Rehearsals, briefings and writing that keep a show improving."
     }
   ],
   "edges": [
@@ -64,6 +76,16 @@
       "from": "logistics",
       "to": "reach",
       "rel": "produces"
+    },
+    {
+      "from": "change",
+      "to": "unique",
+      "rel": "produces"
+    },
+    {
+      "from": "before",
+      "to": "change",
+      "rel": "produces"
     }
   ],
   "links": {
@@ -85,6 +107,10 @@
     {
       "text": "Everything that happens before you get to the stage is as important as what happens on it.",
       "why": "The non-functional requirements of a show."
+    },
+    {
+      "text": "You should change until you realise that changing again hurts.",
+      "why": "On change."
     }
   ],
   "figures": [
@@ -122,6 +148,12 @@
       "file": "pa-reach.webp",
       "url": "https://newsroom.sgit.ai/articles/images/pa-reach.webp",
       "caption": "From one room to everyone it reached: a stream, merch on demand, the show's own channels, and next year's show.",
+      "kind": "figure"
+    },
+    {
+      "file": "pa-change.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-change.webp",
+      "caption": "Change until it hurts: many shows freeze at a good level; with change scaled, every week can be better and different.",
       "kind": "figure"
     }
   ]
