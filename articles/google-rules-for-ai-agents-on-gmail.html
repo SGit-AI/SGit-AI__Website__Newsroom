@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom</title>
+<meta name="description" content="The story reached me as: Google will only let LLMs reach Gmail data through an API, and only keep it for a month. Google's text, the Workspace AI Tools Addendum of 24 November 2026, enforced from 1 February 2027, is more specific. AI agents, harnesses and models must reach Gmail, Drive and the rest of Workspace through Google's own MCP servers or command line tool, not the REST APIs. Anything they derive, embeddings, memory indexes, profiles, findings, may be kept for 30 days, but that limit "does not include any user data": the emails themselves may be processed only for "active, user-authorized tasks", under Google's existing policies, and must be deleted when the agent is disconnected. Training on any of it is banned. The text has no exception for a person using their own agent on their own mail, which matters for the digital twin I am building. I want to be objective here, so this sets the text beside the law, beside Google's own Gemini terms, and beside Google's record: fines and settlements over people's data, and the times it has used its position with publishers. Is it legal? Probably, as a contract term for using an API, though the data-portability questions are open. Does it go both ways? That is the test I set out in a companion article, and the answer here is no.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/google-rules-for-ai-agents-on-gmail.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/google-rules-for-ai-agents-on-gmail.html">
+<meta property="og:title" content="Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom">
+<meta property="og:description" content="The story reached me as: Google will only let LLMs reach Gmail data through an API, and only keep it for a month. Google's text, the Workspace AI Tools Addendum of 24 November 2026, enforced from 1 February 2027, is more specific. AI agents, harnesses and models must reach Gmail, Drive and the rest of Workspace through Google's own MCP servers or command line tool, not the REST APIs. Anything they derive, embeddings, memory indexes, profiles, findings, may be kept for 30 days, but that limit "does not include any user data": the emails themselves may be processed only for "active, user-authorized tasks", under Google's existing policies, and must be deleted when the agent is disconnected. Training on any of it is banned. The text has no exception for a person using their own agent on their own mail, which matters for the digital twin I am building. I want to be objective here, so this sets the text beside the law, beside Google's own Gemini terms, and beside Google's record: fines and settlements over people's data, and the times it has used its position with publishers. Is it legal? Probably, as a contract term for using an API, though the data-portability questions are open. Does it go both ways? That is the test I set out in a companion article, and the answer here is no.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/google-rules-for-ai-agents-on-gmail.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/google-rules-for-ai-agents-on-gmail.jpg">
+<link rel="alternate" type="text/markdown" href="google-rules-for-ai-agents-on-gmail.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom", "headline": "Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom", "description": "The story reached me as: Google will only let LLMs reach Gmail data through an API, and only keep it for a month. Google's text, the Workspace AI Tools Addendum of 24 November 2026, enforced from 1 February 2027, is more specific. AI agents, harnesses and models must reach Gmail, Drive and the rest of Workspace through Google's own MCP servers or command line tool, not the REST APIs. Anything they derive, embeddings, memory indexes, profiles, findings, may be kept for 30 days, but that limit \"does not include any user data\": the emails themselves may be processed only for \"active, user-authorized tasks\", under Google's existing policies, and must be deleted when the agent is disconnected. Training on any of it is banned. The text has no exception for a person using their own agent on their own mail, which matters for the digital twin I am building. I want to be objective here, so this sets the text beside the law, beside Google's own Gemini terms, and beside Google's record: fines and settlements over people's data, and the times it has used its position with publishers. Is it legal? Probably, as a contract term for using an API, though the data-portability questions are open. Does it go both ways? That is the test I set out in a companion article, and the answer here is no.", "url": "https://newsroom.sgit.ai/articles/google-rules-for-ai-agents-on-gmail.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/news/index.html">The future of news</a> / Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways</p>
+ <h1>Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-16 &middot; <a href="versions/google-rules-for-ai-agents-on-gmail.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">google</span><span class="chip">gmail</span><span class="chip">workspace</span><span class="chip">ai-agents</span><span class="chip">mcp</span><span class="chip">terms</span><span class="chip">data-portability</span><span class="chip">gdpr</span><span class="chip">publishers</span><span class="chip">digital-twin</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/news/index.html" style="--sc:#7C3AED">The future of news</a> <span class="dim">99 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> The story reached me as: Google will only let LLMs reach Gmail data through an API, and only keep it for a month. Google's text, the Workspace AI Tools Addendum of 24 November 2026, enforced from 1 February 2027, is more specific. AI agents, harnesses and models must reach Gmail, Drive and the rest of Workspace through Google's own MCP servers or command line tool, not the REST APIs. Anything they derive, embeddings, memory indexes, profiles, findings, may be kept for 30 days, but that limit "does not include any user data": the emails themselves may be processed only for "active, user-authorized tasks", under Google's existing policies, and must be deleted when the agent is disconnected. Training on any of it is banned. The text has no exception for a person using their own agent on their own mail, which matters for the digital twin I am building. I want to be objective here, so this sets the text beside the law, beside Google's own Gemini terms, and beside Google's record: fines and settlements over people's data, and the times it has used its position with publishers. Is it legal? Probably, as a contract term for using an API, though the data-portability questions are open. Does it go both ways? That is the test I set out in a companion article, and the answer here is no.</em></p>
+<figure class="shot" data-shot="gt-what.webp" data-dir="images/" data-alt="Google&#x27;s Addendum in four rules: Google MCP, 30 days for derived data, active tasks only, no training." data-kind="figure"><figcaption>Google's Addendum in four rules: Google MCP, 30 days for derived data, active tasks only, no training.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The text is the Workspace AI Tools Addendum,</b> last modified 24 November 2026. Google says technical enforcement begins on 1 February 2027.</li>
+<li><b>AI agents must use Google's MCP servers</b> or its Workspace command line tool to reach Gmail, Drive and Calendar, not the REST APIs. Internal agents in a Workspace organisation are exempt.</li>
+<li><b>The 30-day limit is on what agents derive:</b> embeddings, memory indexes, user profiles, organisational graphs and findings. Google's definition says it "does not include any user data".</li>
+<li><b>The emails themselves</b> may be processed only "to fulfill active, user-authorized tasks", and must be deleted when the agent is disconnected.</li>
+<li><b>No training, fine-tuning, evaluation sets or distillation</b> on any of it, and no product "similar to a GWS Service".</li>
+<li><b>There is no personal-use exception.</b> A digital twin of my own mailbox, run by my own agent, appears to be covered.</li>
+<li><b>Is it legal?</b> As terms for using Google's APIs, probably. Data portability under GDPR is a separate right, and Gmail is not a designated service under the EU's Digital Markets Act.</li>
+<li><b>Google's own Gemini works under different terms,</b> which allow longer retention and, for consumers who leave a setting on, training.</li>
+<li><b>Google's record</b> includes large fines and settlements over people's data, and several episodes where it used its position with publishers.</li>
+<li><b>The terms do not go both ways,</b> by the test in <a href="if-you-can-i-can.html">If you can, I can</a>.</li>
+</ul>
+<h2 id="heard">What I heard, and what the text says</h2>
+<p>The story reached me as: Google is changing its terms so that Gmail data can only be accessed through an API, and only by LLMs, and can only be stored by them for a month. Before passing any judgement, I wanted to read Google's own text.</p>
+<figure class="shot" data-shot="gt-heard.webp" data-dir="images/" data-alt="The story as it reached me, checked against Google&#x27;s text: partly right, and the 30-day part is not quite." data-kind="figure"><figcaption>The story as it reached me, checked against Google's text: partly right, and the 30-day part is not quite.</figcaption></figure>
+<p>Much of it holds up. The part that does not is the month. The 30-day limit is real, but it applies to what an agent derives, not to the emails. The emails fall under Google's existing API policies, which already say developers may not create "permanent copies of Google User data", and a new condition that they are processed only for active tasks a user authorised.</p>
+<h2 id="text">What the Addendum says</h2>
+<p>The Addendum "supplements the Google APIs Terms of Service" and, where the two conflict, "this Addendum governs". It applies to any "GWS Access Tool": "any AI Agent, AI Harness, software, application, AI model, service employing an AI model, or other tool that can be used to obtain or access user data via a GWS Access Point". An access point is "a GWS API, connector, proxy, command line interface, or third-party service".</p>
+<p><b>The route.</b> "The GWS Access Tool must use a Google MCP where the GWS Access Tool is or is driven by an AI Agent, an AI Harness or an AI model". The developer pages add: "Internal agentic use cases aren't required to use MCP." That exemption needs a Workspace super administrator, so a personal Gmail account has no way to use it.</p>
+<p><b>What is derived.</b> You may not "Store any Google Technical Information for more than 30 days". That is information "obtained or derived from access to or interaction with the GWS Access Point(s) (including vector embeddings, memory indexes, user profiles, organizational graphs, and findings)". And: "Google Technical Information does not include any user data."</p>
+<p><b>The data itself.</b> You may not "otherwise process user data for any purpose other than to fulfill active, user-authorized tasks", nor keep it "after you have disconnected the GWS Access Tool or revoked its access".</p>
+<p><b>Training and competition.</b> You may not use any of it "for model training, fine-tuning, evaluation dataset building, or model distillation", nor "to develop a product or service that is similar to a GWS Service".</p>
+<p><b>Enforcement.</b> Google "may immediately" restrict or remove a tool's access, or suspend or end yours.</p>
+<p><b>The dates and the price.</b> Enforcement starts on 1 February 2027. The free Standard tier allows up to 5,000 requests a day per project and per product, and Google says it "never produces a charge". From 1 April 2027 a paid Scaled tier bills Gmail, Calendar and Drive MCP use from the first request, at $0.10 to $0.50 per 1,000 requests. Google says over 99% of active developers work within the Standard tier.</p>
+<h2 id="twin">My own data, my own agent</h2>
+<p>I am building a digital twin: an agent that knows my mail, my CRM and my work, and that I can talk to. In November we designed <a href="the-email-agentic-cell.html">an email agentic cell</a> around a twin of the mailbox in a vault. So the first question for me is: how does this work when it is my data, and my agent?</p>
+<figure class="shot" data-shot="gt-twin.webp" data-dir="images/" data-alt="A personal digital twin against the routes Google describes; IMAP and Takeout are not mentioned." data-kind="figure"><figcaption>A personal digital twin against the routes Google describes; IMAP and Takeout are not mentioned.</figcaption></figure>
+<p>As far as I can read it:</p>
+<ul>
+<li><b>The route.</b> A personal agent must use Google's MCP servers or command line tool. Google's setup guide has a "Personal use" path, with OAuth clients that work only for your own account and need no app verification.</li>
+<li><b>What the twin learns.</b> Embeddings, a memory index and a profile of me are "Google Technical Information". They may be kept for 30 days, then must be deleted, and deleted at once if I disconnect.</li>
+<li><b>The mail itself.</b> Processed only for active tasks I authorised, and not kept after I disconnect.</li>
+<li><b>Learning from it.</b> Fine-tuning a model on my own mail is banned. Google's earlier policy allowed training on a user's data for "that specific user's personalized model"; the Addendum has no such exception.</li>
+<li><b>The routes not mentioned.</b> IMAP, and exporting my whole mailbox with Google Takeout, are not mentioned in the Addendum. Developers have asked Google about IMAP on its forum, with no answer from Google visible yet.</li>
+</ul>
+<p>So the flow I care about, my data, into my vault, used by my agent, depends on routes the text does not address, and on a reading of "user data" that Google has not yet clarified for personal use.</p>
+<h2 id="law">The law</h2>
+<p>I do not want to pass judgement, so here is what the law says, as far as I can find it.</p>
+<ul>
+<li><b>Contract.</b> The Addendum is a set of terms for using Google's APIs. Google can set terms for its own APIs, and developers accept them by using them. Whether particular terms are fair is a separate question, which the companion article looks at.</li>
+<li><b>GDPR.</b> Article 15 gives me the right to a copy of my personal data, and Article 20 the right to receive it "in a structured, commonly used and machine-readable format" and "to transmit those data to another controller without hindrance". These are rights against Google as controller. Takeout is how Google meets them for Gmail. The Addendum does not mention them.</li>
+<li><b>Digital Markets Act.</b> In September 2023 the European Commission decided not to designate Gmail as a core platform service. The DMA's portability duties, including "continuous and real-time access", therefore do not apply to Gmail or Drive.</li>
+<li><b>Data Act.</b> Its switching rules, which ban switching charges from 12 January 2027, are about customers moving between cloud providers. I found no source applying them to AI agent access.</li>
+<li><b>UK.</b> The CMA has designated Google with strategic market status in search and in mobile platforms, not in Workspace or Gmail.</li>
+<li><b>Regulators and AI companies.</b> I found no public statement on the Addendum from the European Commission, the CMA, the FTC, OpenAI, Anthropic or Microsoft.</li>
+</ul>
+<p>So, is it legal? As a contract term for API access, probably. Whether it can limit what a person does with a copy of their own data, obtained another way, is a different question that the text does not answer.</p>
+<h2 id="mirror">Google's own AI, under its own terms</h2>
+<p>A fair question is how the rules for other people's agents compare with the rules for Google's own. They are not in the same document: the Addendum binds developers who use Google's APIs, and Gemini runs under Google's own privacy terms. Side by side:</p>
+<figure class="shot" data-shot="gt-mirror.webp" data-dir="images/" data-alt="The same data under two sets of rules: the Addendum for third-party agents, Gemini&#x27;s terms for Google." data-kind="figure"><figcaption>The same data under two sets of rules: the Addendum for third-party agents, Gemini's terms for Google.</figcaption></figure>
+<ul>
+<li><b>Training.</b> Third-party agents may not train on Workspace data. For Workspace customers, Google says it "does not use customer data for training models without customer's prior permission or instruction". For consumer Gemini, if the training setting is on, Google uses chats to train its models, including "Data from apps you connect to Gemini".</li>
+<li><b>Retention.</b> Third-party agents may keep what they derive for 30 days. Workspace Gemini prompts and responses are kept for "90 days to indefinite, as determined by admins"; consumer chats reviewed by people are kept for up to three years.</li>
+<li><b>Competition.</b> Third-party agents may not be used to build something "similar to a GWS Service". Google builds Gemini into Gmail, Drive and the other Workspace apps.</li>
+</ul>
+<h2 id="record">Google's record on people's data</h2>
+<p>The second question was whether Google itself has used people's data in ways that were challenged. It has, and courts and regulators have ruled on several.</p>
+<figure class="shot" data-shot="gt-record.webp" data-dir="images/" data-alt="The record beside the new terms: cases on people&#x27;s data, and on publishers, from 2014 to 2026." data-kind="figure"><figcaption>The record beside the new terms: cases on people's data, and on publishers, from 2014 to 2026.</figcaption></figure>
+<ul>
+<li><b>Gmail scanning.</b> Google scanned Gmail content for ads for years; a class action failed at certification in 2014. In June 2017 it said consumer Gmail content would no longer be used to personalise ads.</li>
+<li><b>Children's data.</b> In 2019 YouTube paid $170m to the FTC and New York over children's privacy.</li>
+<li><b>Location.</b> In 2022 Google settled with 40 US states for $391.5m over location tracking, and in 2025 with Texas for $1.375bn over location, Incognito and biometric claims. Google said they were "a raft of old claims" about policies it had long since changed.</li>
+<li><b>Web and app activity.</b> In September 2025 a US jury awarded $425.7m to about 98 million users; Google has appealed.</li>
+<li><b>Gmail ads in France.</b> In September 2025 the French regulator CNIL fined Google €325m over ads shown between emails in Gmail without consent, and cookies.</li>
+<li><b>AI training.</b> In July 2023 Google's privacy policy said it may use "publicly available information" to train AI models. A US class action over Gemini features turned on in Gmail by default is still being argued; the first complaint was dismissed in July 2026 for lack of standing and has been refiled.</li>
+</ul>
+<h2 id="publishers">Google and publishers</h2>
+<p>The third question was whether Google has used its position to get publishers to accept terms. On the public record, it has, more than once.</p>
+<ul>
+<li><b>Spain, 2014:</b> Google closed Google News rather than pay a snippet fee. <b>Germany, 2014:</b> Axel Springer withdrew snippets, saw its Google News traffic fall by about 80% by its own figures, and gave Google a free licence again.</li>
+<li><b>Australia, 2021:</b> Google told a Senate committee the draft news code "would give us no real choice but to stop making Google Search available in Australia."</li>
+<li><b>France:</b> fined €500m in 2021 over neighbouring rights orders, and €250m in 2024, when the competition authority found Bard had been trained on press content without telling publishers.</li>
+<li><b>Canada, 2023:</b> Google said it would remove Canadian news from Search, then agreed to pay C$100m a year.</li>
+<li><b>California, 2024:</b> Google removed news links for some users as a test while a state bill was debated; the bill was shelved for a funding deal.</li>
+<li><b>AI Overviews:</b> until June 2026, publishers could not leave AI Overviews without losing their ordinary snippets. A Search Console opt-out now exists, first for some UK sites, after the CMA required it. The European Commission opened a formal investigation in December 2025.</li>
+</ul>
+<p>For comparison, Meta blocked news in Australia in 2021 and in Canada from August 2023, and has kept the Canadian block. I wrote about <a href="meta-terms-and-the-news.html">Meta's terms and the news</a> in October.</p>
+<h2 id="symmetry">Do the terms go both ways?</h2>
+<p>This is the test I set out in <a href="if-you-can-i-can.html">If you can, I can</a>: a fair deal tends to have symmetric terms. If you can do A, I can do A too.</p>
+<p>By that test, these terms are not symmetric:</p>
+<ul>
+<li>Google's own AI may keep and, for consumers who leave a setting on, train on data from connected apps; a third party's agent may not train at all, and may keep what it derives for 30 days.</li>
+<li>Google may remove a tool's access "immediately"; Google accepts no liability for third-party tools.</li>
+<li>A third party may not build anything "similar to a GWS Service"; Google builds Gemini into Gmail, Drive and other Workspace apps.</li>
+</ul>
+<p>There may be good reasons for parts of this, and security is the one Google gives. But the party writing the terms is the one with the lawyers, the market share and the services people need, and the other party's choice is to accept or to stop. That is the kind of asymmetry worth naming, calmly, with the text in front of us.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li>This is not legal advice, and I have not had a legal opinion on the Addendum.</li>
+<li>My reading of how the terms apply to a personal agent is mine; Google has not published guidance on it.</li>
+<li>Settlements are not admissions of wrongdoing, and several of the cases above are under appeal or still being argued.</li>
+<li>The Gemini and Addendum terms are compared side by side; they are different contracts, for different parties.</li>
+</ul>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li>My voice memo of 16 December 2026.</li>
+<li>Google: the Workspace AI Tools Addendum (workspace.google.com/terms/ai-tools, last modified 24 November 2026); the Workspace Updates post and the Workspace blog of 24 and 25 November 2026; developer guides on usage tiers, pricing, MCP setup, MCP tools and the quota dashboard; the Workspace user data policy; the Gemini Apps and Workspace Gemini privacy hubs, all read on 16 December 2026.</li>
+<li>GDPR, Articles 15 and 20; European Commission press release IP/23/4328 on DMA designations; Regulation (EU) 2023/2854; CMA designation decisions of October 2025.</li>
+<li>Public reporting and rulings on the cases listed: FTC, CNIL, the Texas Attorney General, the Autorité de la concurrence, the CMA, NPR, CBC, CNBC, Bloomberg Law, Press Gazette and TechCrunch.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-16" topics="agents-and-policy news-and-evidence" title="Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">News &amp; evidence</span> <a href="graphs.html#google-rules-for-ai-agents-on-gmail">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="if-you-can-i-can.html">If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract</a> <span class="dim">A good sign a contract is fair is that its terms go both ways. The law already looks for asymmetry, and agents can now check what really happened.</span></li><li><a href="the-email-agentic-cell.html">The email agentic cell: why connecting Gmail to agents the usual way is a security mess, and the architecture we will build instead, with one gateway agent that alone touches Gmail, a digital twin of the mailbox in a vault that people and agents work on together, signed proposals, approvals and even reads on append lanes, and behaviour policies at five altitudes</a> <span class="dim">Our own email connector: one gateway agent touches Gmail, everyone else works on a signed twin of the mailbox in a vault, with policies at five altitudes.</span></li><li><a href="meta-terms-and-the-news.html">Meta's new terms and the news: what the crawling clause says, what has happened since mid-October, and why publishers should answer with their own machine-readable terms, not only with letters</a> <span class="dim">Meta's crawling clause, publisher pushback since mid-October, and why newsrooms should answer with machine-readable terms of their own.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 680 &middot; <a href="../for/make.html#r=680">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in The future of news" style="--sc:#7C3AED"><h2 class="asec-h">More in <a href="../sections/news/index.html">The future of news</a></h2><ol><li><a href="who-is-missing-from-the-ai-conversation.html">Who is missing from the AI conversation</a> <span class="dim">16 Dec &middot; 11 min</span></li><li><a href="the-room-is-part-of-the-show.html">The room is part of the show</a> <span class="dim">16 Dec &middot; 17 min</span></li><li><a href="before-there-were-computer-people.html">Before there were computer people</a> <span class="dim">16 Dec &middot; 10 min</span></li><li><a href="a-thousand-versions-of-a-song.html">A thousand versions of a song</a> <span class="dim">16 Dec &middot; 13 min</span></li><li><a href="skydive-and-real-time-licences.html">Skydive and real-time licences</a> <span class="dim">15 Dec &middot; 14 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="who-is-missing-from-the-ai-conversation.html" rel="prev"><span class="dim">&larr; Older in this section</span>Who is missing from the AI conversation</a><span></span></p><p class="small dim"><a href="../sections/news/index.html">All 99 articles in The future of news</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/google-rules-for-ai-agents-on-gmail.jpg" download>google-rules-for-ai-agents-on-gmail.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (148 of 150 characters): <span style="user-select:all">Google's new rules for AI agents on Gmail: what the Addendum says, my own digital twin, the law, Google's record, and whether the terms go both ways</span></span><a href="banners/google-rules-for-ai-agents-on-gmail.jpg" download><img class="lkit-cover" src="banners/google-rules-for-ai-agents-on-gmail.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="google-rules-for-ai-agents-on-gmail.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

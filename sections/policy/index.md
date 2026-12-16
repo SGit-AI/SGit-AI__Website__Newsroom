@@ -2,10 +2,11 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-104 articles, newest first.
+105 articles, newest first.
 
 ## December 2026
 
+- [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](../../articles/if-you-can-i-can.md), 2026-12-16, 9 min.
 - [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](../../articles/crowsnest-and-the-control-layer.md), 2026-12-15, 11 min.
 - [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](../../articles/yes-you-can-copy-it.md), 2026-12-14, 9 min.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](../../articles/insuring-agents-from-the-record-up.md), 2026-12-14, 12 min.

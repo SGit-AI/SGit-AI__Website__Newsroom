@@ -55,6 +55,523 @@
   ],
   "articles": [
     {
+      "slug": "my-knee-score-next-steps",
+      "title": "My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/my-knee-score-next-steps.html",
+      "markdown": "https://newsroom.sgit.ai/articles/my-knee-score-next-steps.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/my-knee-score-next-steps.webp",
+      "teaser": "My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "my-knee-score",
+        "omkneehealth",
+        "go-to-market",
+        "google-drive",
+        "oauth",
+        "health",
+        "sovereign-website",
+        "open-source",
+        "user-experience",
+        "article"
+      ],
+      "links_out": [
+        "omkneehealth-go-to-market",
+        "my-knee-score-online",
+        "promptugal-strategy",
+        "the-knee-club"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "ks-what.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-what.webp",
+          "caption": "My Knee Score: three partners, four Google and GitHub pieces, and a site whose last 50 changes span three days.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-site-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-site-home.webp",
+          "caption": "The home page of My Knee Score, version 0.1.41, on 16 December 2026.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "ks-swap.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-swap.webp",
+          "caption": "The first version needed vaults in OmKneeHealth's environment; the second uses the person's own Google account.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-site-myarea.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-site-myarea.webp",
+          "caption": "My area: results kept in a spreadsheet in your own Google Drive, read in your browser.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "ks-surface.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-surface.webp",
+          "caption": "A typical health app has a database to attack; here data stays in each person's Drive and the pipeline is the target.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-layers.webp",
+          "caption": "Storage, sign-in, scale and sharing are handled by the platform; the experience is the next work.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-ideas.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-ideas.webp",
+          "caption": "Eight ideas for the next releases: input, trend, guidance and feedback; proposals, not built.",
+          "kind": "figure"
+        },
+        {
+          "file": "ks-gtm.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ks-gtm.webp",
+          "caption": "Use, measure, listen, change a little every day, and spread by recommendation, with pay per use built in.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "my-knee-score-next-steps",
+        "teaser": "My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "My Knee Score moved from SGit vaults to Google sign-in, app data and the person's own Drive, which removes the server, the central data and the place to attack, leaving the CI pipeline as the target; removing that layer makes the user experience the next problem, now driven by OmKneeHealth's team with Claude, and the go-to-market is people using it with small daily changes.",
+        "nodes": [
+          {
+            "id": "mks",
+            "label": "My Knee Score live",
+            "kind": "example",
+            "summary": "v0.1.41, OmKneeHealth, RiskMandate and Sovereign Website."
+          },
+          {
+            "id": "vaults",
+            "label": "First version on SGit vaults",
+            "kind": "example",
+            "summary": "They had to run and be maintained in the client environment."
+          },
+          {
+            "id": "google",
+            "label": "Google sign-in, app data and Drive",
+            "kind": "method",
+            "summary": "Encrypted answers in the person's own Drive; static pages."
+          },
+          {
+            "id": "surface",
+            "label": "No central place to hack",
+            "kind": "claim",
+            "summary": "The pipeline becomes the target."
+          },
+          {
+            "id": "layer",
+            "label": "Remove a layer, meet the next",
+            "kind": "concept",
+            "summary": "Storage, sign-in and scale commoditised; the experience is next."
+          },
+          {
+            "id": "theirs",
+            "label": "Driven by the customer",
+            "kind": "claim",
+            "summary": "OmKneeHealth's team changes the site with Claude."
+          },
+          {
+            "id": "gtm",
+            "label": "Go-to-market is people using it",
+            "kind": "method",
+            "summary": "Measure traction and attrition; change a little every day."
+          }
+        ],
+        "edges": [
+          {
+            "from": "vaults",
+            "to": "google",
+            "rel": "produces"
+          },
+          {
+            "from": "google",
+            "to": "surface",
+            "rel": "produces"
+          },
+          {
+            "from": "google",
+            "to": "layer",
+            "rel": "produces"
+          },
+          {
+            "from": "layer",
+            "to": "theirs",
+            "rel": "extends"
+          },
+          {
+            "from": "theirs",
+            "to": "gtm",
+            "rel": "produces"
+          },
+          {
+            "from": "mks",
+            "to": "gtm",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "my-knee-score-online",
+            "omkneehealth-go-to-market",
+            "the-knee-club",
+            "promptugal-strategy"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "no server of its own for your answers",
+            "why": "My Knee Score privacy page."
+          },
+          {
+            "text": "encrypted in your browser before it is saved",
+            "why": "My Knee Score privacy page."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "if-you-can-i-can",
+      "title": "If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/if-you-can-i-can.html",
+      "markdown": "https://newsroom.sgit.ai/articles/if-you-can-i-can.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/if-you-can-i-can.webp",
+      "teaser": "A good sign a contract is fair is that its terms go both ways. The law already looks for asymmetry, and agents can now check what really happened.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "contracts",
+        "fairness",
+        "bargaining-power",
+        "unfair-terms",
+        "consumer-law",
+        "data-act",
+        "music",
+        "liability",
+        "ai-analysis",
+        "article"
+      ],
+      "links_out": [],
+      "links_in": [
+        "google-rules-for-ai-agents-on-gmail"
+      ],
+      "figures": [
+        {
+          "file": "sy-test.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sy-test.webp",
+          "caption": "If you can, I can: four examples where one side may do something the other may not.",
+          "kind": "figure"
+        },
+        {
+          "file": "sy-power.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sy-power.webp",
+          "caption": "Standard terms are accepted, not negotiated: people skip them, and few ever open them.",
+          "kind": "figure"
+        },
+        {
+          "file": "sy-law.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sy-law.webp",
+          "caption": "Consumer, business, data and creator law each contain a version of the symmetry test.",
+          "kind": "figure"
+        },
+        {
+          "file": "sy-practice.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sy-practice.webp",
+          "caption": "On paper A, B and C; in practice only A happens, so the deal is A.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "if-you-can-i-can",
+        "teaser": "A good sign a contract is fair is that its terms go both ways. The law already looks for asymmetry, and agents can now check what really happened.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Symmetric terms are a good test of a fair deal: when a right only goes one way it signals unequal bargaining power, the law already looks for this asymmetry in several places, and agents now make it possible to check both the clauses and what actually happened under them, for everyone.",
+        "nodes": [
+          {
+            "id": "symmetry",
+            "label": "If you can, I can",
+            "kind": "concept",
+            "summary": "Every right, duty and remedy goes both ways."
+          },
+          {
+            "id": "power",
+            "label": "Bargaining power",
+            "kind": "concept",
+            "summary": "Terms pushed on people who need the service are not a free choice."
+          },
+          {
+            "id": "law",
+            "label": "The law looks for asymmetry",
+            "kind": "claim",
+            "summary": "Unfair terms directive, CRA 2015, CMA37, Data Act Art 13."
+          },
+          {
+            "id": "consulting",
+            "label": "Unlimited versus capped liability",
+            "kind": "example",
+            "summary": "My liability unlimited, the client capped at the fees."
+          },
+          {
+            "id": "records",
+            "label": "The unreleased album",
+            "kind": "example",
+            "summary": "The label can shelve it and the artist cannot release it."
+          },
+          {
+            "id": "practice",
+            "label": "What actually happened",
+            "kind": "method",
+            "summary": "If B never happens and C is too costly, everything is A."
+          },
+          {
+            "id": "scale",
+            "label": "Analysis at scale",
+            "kind": "claim",
+            "summary": "Agents read the clauses and the record, for everyone."
+          }
+        ],
+        "edges": [
+          {
+            "from": "power",
+            "to": "symmetry",
+            "rel": "produces"
+          },
+          {
+            "from": "law",
+            "to": "symmetry",
+            "rel": "extends"
+          },
+          {
+            "from": "consulting",
+            "to": "symmetry",
+            "rel": "extends"
+          },
+          {
+            "from": "records",
+            "to": "symmetry",
+            "rel": "extends"
+          },
+          {
+            "from": "practice",
+            "to": "scale",
+            "rel": "produces"
+          },
+          {
+            "from": "symmetry",
+            "to": "scale",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "google-rules-for-ai-agents-on-gmail",
+            "meta-terms-and-the-news",
+            "the-legal-ai-services-map"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "cannot be avoided just by ensuring a merely mechanical or formal equivalence",
+            "why": "CMA37, July 2026."
+          },
+          {
+            "text": "are typically used by enterprises with strong bargaining power",
+            "why": "Kessler, 1943."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "google-rules-for-ai-agents-on-gmail",
+      "title": "Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways",
+      "date": "2026-12-16",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/google-rules-for-ai-agents-on-gmail.html",
+      "markdown": "https://newsroom.sgit.ai/articles/google-rules-for-ai-agents-on-gmail.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/google-rules-for-ai-agents-on-gmail.webp",
+      "teaser": "Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "google",
+        "gmail",
+        "workspace",
+        "ai-agents",
+        "mcp",
+        "terms",
+        "data-portability",
+        "gdpr",
+        "publishers",
+        "digital-twin",
+        "article"
+      ],
+      "links_out": [
+        "if-you-can-i-can",
+        "the-email-agentic-cell",
+        "meta-terms-and-the-news"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gt-what.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gt-what.webp",
+          "caption": "Google's Addendum in four rules: Google MCP, 30 days for derived data, active tasks only, no training.",
+          "kind": "figure"
+        },
+        {
+          "file": "gt-heard.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gt-heard.webp",
+          "caption": "The story as it reached me, checked against Google's text: partly right, and the 30-day part is not quite.",
+          "kind": "figure"
+        },
+        {
+          "file": "gt-twin.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gt-twin.webp",
+          "caption": "A personal digital twin against the routes Google describes; IMAP and Takeout are not mentioned.",
+          "kind": "figure"
+        },
+        {
+          "file": "gt-mirror.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gt-mirror.webp",
+          "caption": "The same data under two sets of rules: the Addendum for third-party agents, Gemini's terms for Google.",
+          "kind": "figure"
+        },
+        {
+          "file": "gt-record.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gt-record.webp",
+          "caption": "The record beside the new terms: cases on people's data, and on publishers, from 2014 to 2026.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "google-rules-for-ai-agents-on-gmail",
+        "teaser": "Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Google's Workspace AI Tools Addendum routes AI agents through its own MCP servers, caps derived data at 30 days, limits user data to active tasks and bans training, with no exception for a person's own agent; set beside the law, Google's Gemini terms and Google's record, it is probably legal but the terms do not go both ways.",
+        "nodes": [
+          {
+            "id": "addendum",
+            "label": "Workspace AI Tools Addendum",
+            "kind": "example",
+            "summary": "24 Nov 2026, enforced from 1 Feb 2027."
+          },
+          {
+            "id": "route",
+            "label": "MCP servers only",
+            "kind": "claim",
+            "summary": "Agents must use Google MCP or its command line tool, not REST."
+          },
+          {
+            "id": "retention",
+            "label": "30 days for derived data",
+            "kind": "claim",
+            "summary": "User data only for active, user-authorized tasks; no training."
+          },
+          {
+            "id": "twin",
+            "label": "My own digital twin",
+            "kind": "example",
+            "summary": "No exception for my own agent on my own mail."
+          },
+          {
+            "id": "law",
+            "label": "The law",
+            "kind": "concept",
+            "summary": "GDPR access and portability; Gmail not a DMA core service."
+          },
+          {
+            "id": "record",
+            "label": "Google's record",
+            "kind": "example",
+            "summary": "Fines and settlements on data; pressure on publishers."
+          },
+          {
+            "id": "symmetry",
+            "label": "Do the terms go both ways?",
+            "kind": "method",
+            "summary": "The companion test, applied: no."
+          }
+        ],
+        "edges": [
+          {
+            "from": "addendum",
+            "to": "route",
+            "rel": "produces"
+          },
+          {
+            "from": "addendum",
+            "to": "retention",
+            "rel": "produces"
+          },
+          {
+            "from": "retention",
+            "to": "twin",
+            "rel": "extends"
+          },
+          {
+            "from": "law",
+            "to": "symmetry",
+            "rel": "extends"
+          },
+          {
+            "from": "record",
+            "to": "symmetry",
+            "rel": "extends"
+          },
+          {
+            "from": "addendum",
+            "to": "symmetry",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "if-you-can-i-can",
+            "the-email-agentic-cell",
+            "meta-terms-and-the-news"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "does not include any user data",
+            "why": "Workspace AI Tools Addendum."
+          },
+          {
+            "text": "active, user-authorized tasks",
+            "why": "Workspace AI Tools Addendum."
+          }
+        ]
+      }
+    },
+    {
       "slug": "building-tools-is-the-rule",
       "title": "Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools",
       "date": "2026-12-16",
@@ -6130,6 +6647,7 @@
         "knee-vr-in-a-day"
       ],
       "links_in": [
+        "my-knee-score-next-steps",
         "the-economics-of-a-health-cell",
         "outreach-for-the-health-cell",
         "omkneehealth-go-to-market"
@@ -6481,6 +6999,7 @@
         "the-studio-for-creatives"
       ],
       "links_in": [
+        "my-knee-score-next-steps",
         "the-studio-for-creatives",
         "google-as-the-data-store",
         "digital-me-free-and-open"
@@ -6646,6 +7165,7 @@
         "the-economics-of-a-health-cell"
       ],
       "links_in": [
+        "my-knee-score-next-steps",
         "the-knee-club",
         "the-economics-of-a-health-cell",
         "outreach-for-the-health-cell",
@@ -9199,6 +9719,7 @@
         "inside-the-predictions-2027-vault"
       ],
       "links_in": [
+        "my-knee-score-next-steps",
         "building-tools-is-the-rule",
         "five-predictions-on-a-wardley-map",
         "why-pay-for-news",
@@ -40055,6 +40576,7 @@
         "the-inbox-team-as-a-recipe"
       ],
       "links_in": [
+        "google-rules-for-ai-agents-on-gmail",
         "workflows-locked-in-code",
         "a-crm-to-run-agile-cells",
         "sovereign-agentic-website",
@@ -64278,6 +64800,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "google-rules-for-ai-agents-on-gmail",
         "agentic-readers"
       ],
       "figures": [

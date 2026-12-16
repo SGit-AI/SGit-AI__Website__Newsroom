@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 2,217 | first published | this release | [current](../building-tools-is-the-rule.md) |
+| **v1.0.0** | 2026-12-16 | published | 2,217 | first published | [`e2ae6c0c5`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2ae6c0c5058929012db93b50db6d27ca1135af0) | [current](../building-tools-is-the-rule.md) |
 
 [← Back to the article](../building-tools-is-the-rule.md) · [All articles](../index.md)
 

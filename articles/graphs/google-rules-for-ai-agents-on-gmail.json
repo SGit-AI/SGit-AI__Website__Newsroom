@@ -1,0 +1,136 @@
+{
+  "slug": "google-rules-for-ai-agents-on-gmail",
+  "teaser": "Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Google's Workspace AI Tools Addendum routes AI agents through its own MCP servers, caps derived data at 30 days, limits user data to active tasks and bans training, with no exception for a person's own agent; set beside the law, Google's Gemini terms and Google's record, it is probably legal but the terms do not go both ways.",
+  "nodes": [
+    {
+      "id": "addendum",
+      "label": "Workspace AI Tools Addendum",
+      "kind": "example",
+      "summary": "24 Nov 2026, enforced from 1 Feb 2027."
+    },
+    {
+      "id": "route",
+      "label": "MCP servers only",
+      "kind": "claim",
+      "summary": "Agents must use Google MCP or its command line tool, not REST."
+    },
+    {
+      "id": "retention",
+      "label": "30 days for derived data",
+      "kind": "claim",
+      "summary": "User data only for active, user-authorized tasks; no training."
+    },
+    {
+      "id": "twin",
+      "label": "My own digital twin",
+      "kind": "example",
+      "summary": "No exception for my own agent on my own mail."
+    },
+    {
+      "id": "law",
+      "label": "The law",
+      "kind": "concept",
+      "summary": "GDPR access and portability; Gmail not a DMA core service."
+    },
+    {
+      "id": "record",
+      "label": "Google's record",
+      "kind": "example",
+      "summary": "Fines and settlements on data; pressure on publishers."
+    },
+    {
+      "id": "symmetry",
+      "label": "Do the terms go both ways?",
+      "kind": "method",
+      "summary": "The companion test, applied: no."
+    }
+  ],
+  "edges": [
+    {
+      "from": "addendum",
+      "to": "route",
+      "rel": "produces"
+    },
+    {
+      "from": "addendum",
+      "to": "retention",
+      "rel": "produces"
+    },
+    {
+      "from": "retention",
+      "to": "twin",
+      "rel": "extends"
+    },
+    {
+      "from": "law",
+      "to": "symmetry",
+      "rel": "extends"
+    },
+    {
+      "from": "record",
+      "to": "symmetry",
+      "rel": "extends"
+    },
+    {
+      "from": "addendum",
+      "to": "symmetry",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "if-you-can-i-can",
+      "the-email-agentic-cell",
+      "meta-terms-and-the-news"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "does not include any user data",
+      "why": "Workspace AI Tools Addendum."
+    },
+    {
+      "text": "active, user-authorized tasks",
+      "why": "Workspace AI Tools Addendum."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gt-what.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gt-what.webp",
+      "caption": "Google's Addendum in four rules: Google MCP, 30 days for derived data, active tasks only, no training.",
+      "kind": "figure"
+    },
+    {
+      "file": "gt-heard.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gt-heard.webp",
+      "caption": "The story as it reached me, checked against Google's text: partly right, and the 30-day part is not quite.",
+      "kind": "figure"
+    },
+    {
+      "file": "gt-twin.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gt-twin.webp",
+      "caption": "A personal digital twin against the routes Google describes; IMAP and Takeout are not mentioned.",
+      "kind": "figure"
+    },
+    {
+      "file": "gt-mirror.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gt-mirror.webp",
+      "caption": "The same data under two sets of rules: the Addendum for third-party agents, Gemini's terms for Google.",
+      "kind": "figure"
+    },
+    {
+      "file": "gt-record.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gt-record.webp",
+      "caption": "The record beside the new terms: cases on people's data, and on publishers, from 2014 to 2026.",
+      "kind": "figure"
+    }
+  ]
+}

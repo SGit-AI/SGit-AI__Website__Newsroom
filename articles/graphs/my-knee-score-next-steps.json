@@ -1,0 +1,155 @@
+{
+  "slug": "my-knee-score-next-steps",
+  "teaser": "My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "My Knee Score moved from SGit vaults to Google sign-in, app data and the person's own Drive, which removes the server, the central data and the place to attack, leaving the CI pipeline as the target; removing that layer makes the user experience the next problem, now driven by OmKneeHealth's team with Claude, and the go-to-market is people using it with small daily changes.",
+  "nodes": [
+    {
+      "id": "mks",
+      "label": "My Knee Score live",
+      "kind": "example",
+      "summary": "v0.1.41, OmKneeHealth, RiskMandate and Sovereign Website."
+    },
+    {
+      "id": "vaults",
+      "label": "First version on SGit vaults",
+      "kind": "example",
+      "summary": "They had to run and be maintained in the client environment."
+    },
+    {
+      "id": "google",
+      "label": "Google sign-in, app data and Drive",
+      "kind": "method",
+      "summary": "Encrypted answers in the person's own Drive; static pages."
+    },
+    {
+      "id": "surface",
+      "label": "No central place to hack",
+      "kind": "claim",
+      "summary": "The pipeline becomes the target."
+    },
+    {
+      "id": "layer",
+      "label": "Remove a layer, meet the next",
+      "kind": "concept",
+      "summary": "Storage, sign-in and scale commoditised; the experience is next."
+    },
+    {
+      "id": "theirs",
+      "label": "Driven by the customer",
+      "kind": "claim",
+      "summary": "OmKneeHealth's team changes the site with Claude."
+    },
+    {
+      "id": "gtm",
+      "label": "Go-to-market is people using it",
+      "kind": "method",
+      "summary": "Measure traction and attrition; change a little every day."
+    }
+  ],
+  "edges": [
+    {
+      "from": "vaults",
+      "to": "google",
+      "rel": "produces"
+    },
+    {
+      "from": "google",
+      "to": "surface",
+      "rel": "produces"
+    },
+    {
+      "from": "google",
+      "to": "layer",
+      "rel": "produces"
+    },
+    {
+      "from": "layer",
+      "to": "theirs",
+      "rel": "extends"
+    },
+    {
+      "from": "theirs",
+      "to": "gtm",
+      "rel": "produces"
+    },
+    {
+      "from": "mks",
+      "to": "gtm",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "my-knee-score-online",
+      "omkneehealth-go-to-market",
+      "the-knee-club",
+      "promptugal-strategy"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "no server of its own for your answers",
+      "why": "My Knee Score privacy page."
+    },
+    {
+      "text": "encrypted in your browser before it is saved",
+      "why": "My Knee Score privacy page."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ks-what.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-what.webp",
+      "caption": "My Knee Score: three partners, four Google and GitHub pieces, and a site whose last 50 changes span three days.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-site-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-site-home.webp",
+      "caption": "The home page of My Knee Score, version 0.1.41, on 16 December 2026.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ks-swap.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-swap.webp",
+      "caption": "The first version needed vaults in OmKneeHealth's environment; the second uses the person's own Google account.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-site-myarea.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-site-myarea.webp",
+      "caption": "My area: results kept in a spreadsheet in your own Google Drive, read in your browser.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ks-surface.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-surface.webp",
+      "caption": "A typical health app has a database to attack; here data stays in each person's Drive and the pipeline is the target.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-layers.webp",
+      "caption": "Storage, sign-in, scale and sharing are handled by the platform; the experience is the next work.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-ideas.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-ideas.webp",
+      "caption": "Eight ideas for the next releases: input, trend, guidance and feedback; proposals, not built.",
+      "kind": "figure"
+    },
+    {
+      "file": "ks-gtm.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ks-gtm.webp",
+      "caption": "Use, measure, listen, change a little every day, and spread by recommendation, with pay per use built in.",
+      "kind": "figure"
+    }
+  ]
+}
