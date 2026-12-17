@@ -158,6 +158,10 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#a-b
 - [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](my-knee-score-online.md) My Knee Score goes online: the questionnaire, the 3D knee from Knee VR and a daily record in the patient's own Google account.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](what-my-knee-score-can-see-in-your-google-account.md) Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.
 
+### Continued by
+
+- [A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault](a-knowledge-graph-of-three-back-and-health-standards.md) Turn three back and health standards into a knowledge graph in a vault. Pain is coded, Oswestry and SF-36 partly, Bournemouth not at all; the overlap is new.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 691 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=691)

@@ -1,0 +1,66 @@
+{
+ "slug": "four-environments-for-my-knee-score",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Make My Knee Score's three copies four environments: dev, QA, pre-prod and prod.",
+   "para": "Production runs in the owner's organisation; releases reach it only as pull requests.",
+   "hash": "4649c414b2f9"
+  },
+  "today": {
+   "line": "Dinis's fork, our repository deploying to the sovereignweb address, and the owner's organisation.",
+   "para": "What is missing is the rule that connects them.",
+   "hash": "adfafc4b0c60"
+  },
+  "environments": {
+   "line": "Dev in personal forks, QA in our repository as today, pre-prod and prod in the owner's fork.",
+   "para": "Our current address stays and becomes the QA site.",
+   "hash": "a4c41a55e06f"
+  },
+  "flow": {
+   "line": "Merge to our dev, a workflow opens a PR to the owner's dev, their tests, a person merges to main.",
+   "para": "Our organisation never deploys their site; each deploys only its own copy.",
+   "hash": "e7c0fa39ed75"
+  },
+  "why": {
+   "line": "Sovereignty, security by pull request across two organisations, and resilience.",
+   "para": "The same pattern fits every custom site for a clinic, a community or a doctor.",
+   "hash": "6acd2444d6a0"
+  },
+  "hosts": {
+   "line": "The static site should also run on Cloudflare, Google Cloud and Lovable.",
+   "para": "Each new address needs a sign-in origin, policy check, counter entry and tests.",
+   "hash": "1ed024f5d0e4"
+  },
+  "owner": {
+   "line": "The owner forks, protects main, sets Pages, domain and DNS, and makes their own Google client.",
+   "para": "Keys, observability hosts and absolute links also need changing, per the hand-over notes.",
+   "hash": "1ad1da6cb9e0"
+  },
+  "data": {
+   "line": "Results saved under one Google client may not be visible to another.",
+   "para": "Test with a test account before any switch, and write a migration step if needed.",
+   "hash": "4ae984fa51c2"
+  },
+  "acceptance": {
+   "line": "Done: a setup guide, the PR workflow, owner-side pre-prod and prod, two or more hosts.",
+   "para": "Plus a tested answer on the Google client, and no way for us to deploy their production.",
+   "hash": "f6935d3e9240"
+  },
+  "questions": {
+   "line": "Open: the pre-prod address, shared or separate keys, who merges to main.",
+   "para": "Also which hosts to try first.",
+   "hash": "2fa58fe9a1b6"
+  },
+  "limits": {
+   "line": "Nothing is set up; the owner is not named; the Google client question is untested.",
+   "para": "Every service is in beta.",
+   "hash": "9c2912c1f4aa"
+  },
+  "sources": {
+   "line": "Dinis's voice memo and the repository's hand-over notes, README and pages workflow.",
+   "para": "Google's app data guide.",
+   "hash": "f947c8f7fe93"
+  }
+ }
+}

@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-17 | minor | 2,261 | +140 / −0 words; 0 changed, 5 added, 0 removed paragraphs | this release | [what changed](what-my-knee-score-can-see-in-your-google-account/v1.1.0.md) · [current](../what-my-knee-score-can-see-in-your-google-account.md) |
-| **v1.0.1** | 2026-12-17 | patch | 2,121 | front matter only (the text is unchanged) | [`13e55bfdd`](https://github.com/SGit-AI/SGit-AI__Website/commit/13e55bfdd9ef6201a90dbcb3c0945dab5f486b63) | [what changed](what-my-knee-score-can-see-in-your-google-account/v1.0.1.md) |
-| **v1.0.0** | 2026-12-17 | published | 2,121 | first published | [`a1bd0fd27`](https://github.com/SGit-AI/SGit-AI__Website/commit/a1bd0fd27a6d0cc18be6632d1bc5c81543f6fc9d) |  |
+| **v1.1.0** | 2026-12-17 | minor | 2,261 | +140 / −0 words; 0 changed, 5 added, 0 removed paragraphs | [`2473eb9f3`](https://github.com/SGit-AI/SGit-AI__Website/commit/2473eb9f3ff7accc5e2d06422d1e878621c3480c) | [what changed](what-my-knee-score-can-see-in-your-google-account/v1.1.0.md) · [current](../what-my-knee-score-can-see-in-your-google-account.md) |
+| **v1.0.1** | 2026-12-17 | patch | 2,121 | front matter only (the text is unchanged) | [`8f1335fce`](https://github.com/SGit-AI/SGit-AI__Website/commit/8f1335fced9eb0ae77b8f174084c1299b46ec4eb) | [what changed](what-my-knee-score-can-see-in-your-google-account/v1.0.1.md) |
+| **v1.0.0** | 2026-12-17 | published | 2,121 | first published | [`3831fc339`](https://github.com/SGit-AI/SGit-AI__Website/commit/3831fc3390d4c78db378d1910e10d02097ca6fe9) |  |
 
 [← Back to the article](../what-my-knee-score-can-see-in-your-google-account.md) · [All articles](../index.md)
 

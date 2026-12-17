@@ -1,0 +1,120 @@
+{
+  "slug": "a-knowledge-graph-of-three-back-and-health-standards",
+  "teaser": "Turn three back and health standards into a knowledge graph in a vault. Pain is coded, Oswestry and SF-36 partly, Bournemouth not at all; the overlap is new.",
+  "topics": [
+    "vaults-and-method",
+    "graphs-and-knowledge"
+  ],
+  "core_idea": "Before building on Oswestry, RAND-36 and the Bournemouth Questionnaire, debrief what codes and forms exist, then model all three as a JSON knowledge graph in a vault with a browser database; the less that exists (Bournemouth, the cross-instrument overlap), the more value the work adds, within what each licence allows.",
+  "nodes": [
+    {
+      "id": "standards",
+      "label": "Three standards",
+      "kind": "artefact",
+      "summary": "Oswestry, RAND-36, Bournemouth."
+    },
+    {
+      "id": "exists",
+      "label": "What already exists",
+      "kind": "example",
+      "summary": "LOINC, SNOMED, FHIR, CDISC, ICF studies."
+    },
+    {
+      "id": "gap",
+      "label": "The gap",
+      "kind": "claim",
+      "summary": "Bournemouth and the overlap are uncoded."
+    },
+    {
+      "id": "graph",
+      "label": "A graph in a vault",
+      "kind": "method",
+      "summary": "JSON ontology, browser database."
+    },
+    {
+      "id": "sites",
+      "label": "The health sites",
+      "kind": "artefact",
+      "summary": "Render and score from the graph."
+    }
+  ],
+  "edges": [
+    {
+      "from": "standards",
+      "to": "exists",
+      "rel": "compared-with"
+    },
+    {
+      "from": "exists",
+      "to": "gap",
+      "rel": "produces"
+    },
+    {
+      "from": "gap",
+      "to": "graph",
+      "rel": "answers"
+    },
+    {
+      "from": "graph",
+      "to": "sites",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-brief-for-standard-scores-on-the-health-sites",
+      "relate-debriefed",
+      "memory-is-a-lifecycle"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "ODI © Jeremy Fairbank, 1980. All Rights Reserved.",
+      "why": "LOINC form 97908-8, via NLM."
+    },
+    {
+      "text": "Pain severity 0-10 Scre Reported",
+      "why": "LOINC 72514-3, via NLM."
+    }
+  ],
+  "figures": [
+    {
+      "file": "kg-n-paper.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-n-paper.webp",
+      "caption": "From paper forms to a knowledge graph: each question becomes a node, linked across forms. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "kg-exists.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-exists.webp",
+      "caption": "What already exists for each standard: pain is coded, Oswestry and SF-36 partly, Bournemouth not at all.",
+      "kind": "figure"
+    },
+    {
+      "file": "kg-overlap.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-overlap.webp",
+      "caption": "An early map of where the three instruments ask about the same thing; to be verified.",
+      "kind": "figure"
+    },
+    {
+      "file": "kg-n-venn.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-n-venn.webp",
+      "caption": "Where the three overlap, as a picture; the diagram above holds the exact reading. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "kg-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-phases.webp",
+      "caption": "The delivery in seven phases, debrief first, from the model to a vault the health sites read.",
+      "kind": "figure"
+    },
+    {
+      "file": "kg-n-vault.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/kg-n-vault.webp",
+      "caption": "A vault anyone can open: the graph and its database, published for clinicians and developers. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

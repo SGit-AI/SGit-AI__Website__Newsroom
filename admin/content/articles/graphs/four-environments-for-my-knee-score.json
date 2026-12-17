@@ -1,0 +1,25 @@
+{
+ "slug": "four-environments-for-my-knee-score",
+ "teaser": "Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.",
+ "topics": ["site-and-engineering", "vaults-and-method"],
+ "core_idea": "My Knee Score's copies become four environments across three GitHub organisations, with production in the owner's own organisation and releases that reach it only as pull requests tested and merged there, giving sovereignty, a second security review and resilience, and a pattern for every custom health site.",
+ "nodes": [
+  {"id": "copies", "label": "Three copies", "kind": "example", "summary": "Personal fork, our repository, the owner’s."},
+  {"id": "envs", "label": "Four environments", "kind": "method", "summary": "Dev, QA, pre-prod, prod."},
+  {"id": "pr", "label": "Release by pull request", "kind": "method", "summary": "Tested and merged on the owner’s side."},
+  {"id": "why", "label": "Sovereignty and security", "kind": "claim", "summary": "Two reviews, two organisations."},
+  {"id": "client", "label": "Google client question", "kind": "question", "summary": "Do results follow a new client?"}
+ ],
+ "edges": [
+  {"from": "copies", "to": "envs", "rel": "produces"},
+  {"from": "envs", "to": "pr", "rel": "depends-on"},
+  {"from": "pr", "to": "why", "rel": "produces"},
+  {"from": "envs", "to": "client", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["fork-my-knee-score", "what-my-knee-score-can-see-in-your-google-account"]
+ },
+ "quotes": [
+  {"text": "only accessible by your app", "why": "Google Drive API guide, Store application-specific data."}
+ ]
+}

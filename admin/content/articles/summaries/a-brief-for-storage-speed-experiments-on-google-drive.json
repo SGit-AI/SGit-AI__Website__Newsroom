@@ -1,0 +1,66 @@
+{
+ "slug": "a-brief-for-storage-speed-experiments-on-google-drive",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "The health sites store answers in a Google Sheet; opening data takes 8 serial requests, saving 10.",
+   "para": "A brief to measure Sheets, JSON files, an append lane, SQLite and a browser copy, and pick.",
+   "hash": "dd8dc89e42eb"
+  },
+  "today": {
+   "line": "A Sheet per person, cells encrypted in the browser, config and key files in Drive's hidden app folder.",
+   "para": "The code searches for files by name, twice for the config, then reads every row, on every open and save.",
+   "hash": "477424e50672"
+  },
+  "why": {
+   "line": "Hypotheses: serial round trips, searching not fetching, reading everything, one-cell-at-a-time decryption.",
+   "para": "Also the Sheets API itself; only measurement can separate them.",
+   "hash": "d3feb018325c"
+  },
+  "limits": {
+   "line": "Sheets allows 60 reads and 60 writes per user per minute; Drive counts quota units.",
+   "para": "Drive cannot batch file downloads; exports cap at 10 MB; Range reads work on plain files.",
+   "hash": "67fc985bae7f"
+  },
+  "designs": {
+   "line": "Seven designs, from the Sheet as today and a tuned Sheet to JSON, an append lane, SQLite and a browser copy.",
+   "para": "D2 first as the smallest change; D4, the append lane merged upwards, tested hardest.",
+   "hash": "be5685c05b56"
+  },
+  "history": {
+   "line": "Sheets has version history; plain files get Drive revisions; the append lane is history by design.",
+   "para": "Only Keep Forever revisions can be downloaded; a vault can hold merged files as commits.",
+   "hash": "f137140e86cc"
+  },
+  "experiments": {
+   "line": "Ten experiments: baseline, tuned Sheet, decryption, JSON, append lane, SQLite, range reads, cache, bursts, Docs and Slides.",
+   "para": "Synthetic data, a test account Dinis chooses, 20 runs each, broadband and phone profiles.",
+   "hash": "ca350762de2b"
+  },
+  "who": {
+   "line": "The agent that keeps Sovereign Drive builds the harness and publishes results.",
+   "para": "The health sites change only afterwards; Dinis sets targets and picks the design.",
+   "hash": "dcadc0f7bce7"
+  },
+  "acceptance": {
+   "line": "Done: every design run and published as JSON with charts, a history line each, a recommendation.",
+   "para": "No real health data used and nothing changed on the live sites.",
+   "hash": "7869b4cda690"
+  },
+  "questions": {
+   "line": "Open: target times, whether a readable Sheet matters, the test account, vaults from the start.",
+   "para": "Proposed targets: under 1 second warm, under 3 seconds cold on a phone.",
+   "hash": "d796b8ffaec4"
+  },
+  "limits-of-this-brief": {
+   "line": "Nothing measured yet; counts from one version of the code, for one kind of account.",
+   "para": "Google's limits can change; range reads on Drive are untested.",
+   "hash": "186c54d0e72a"
+  },
+  "sources": {
+   "line": "Dinis's memo, the health sites' and Sovereign Drive's code, Google's API guides and limits.",
+   "para": "SQLite's WebAssembly docs, the 2021 range-request post, the LSM-tree paper, local-first software.",
+   "hash": "6f46ad3b7d44"
+  }
+ }
+}

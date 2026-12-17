@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-267 articles, newest first.
+270 articles, newest first.
 
 ## December 2026
 
+- [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](../../articles/four-environments-for-my-knee-score.md), 2026-12-17, 6 min.
+- [A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault](../../articles/a-knowledge-graph-of-three-back-and-health-standards.md), 2026-12-17, 7 min.
+- [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](../../articles/a-brief-for-storage-speed-experiments-on-google-drive.md), 2026-12-17, 12 min.
 - [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](../../articles/a-brief-for-standard-scores-on-the-health-sites.md), 2026-12-17, 9 min.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](../../articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17, 9 min.
 - ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](../../articles/be-there-to-catch-the-fall.md), 2026-12-17, 6 min.

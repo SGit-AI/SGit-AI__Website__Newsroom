@@ -126,6 +126,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#for
 
 ### Continued by
 
+- [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](four-environments-for-my-knee-score.md) Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](what-my-knee-score-can-see-in-your-google-account.md) Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -167,6 +167,8 @@ Site & engineeringNews & evidence[This article as a graph →](graphs.md#what-my
 
 ### Continued by
 
+- [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](four-environments-for-my-knee-score.md) Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.
+- [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](a-brief-for-storage-speed-experiments-on-google-drive.md) Opening your health data makes eight requests to Google in series. A brief to measure Sheets, JSON, an append lane, SQLite and a browser copy.
 - [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](a-brief-for-standard-scores-on-the-health-sites.md) An MVP brief: a 0 to 10 pain scale and the free RAND-36 first, Oswestry and Bournemouth once licensed, every score shown on the body and kept in your Drive.
 
 [All articles](index.md) · [All graphs](graphs.md)

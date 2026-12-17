@@ -55,6 +55,474 @@
   ],
   "articles": [
     {
+      "slug": "four-environments-for-my-knee-score",
+      "title": "Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/four-environments-for-my-knee-score.html",
+      "markdown": "https://newsroom.sgit.ai/articles/four-environments-for-my-knee-score.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/four-environments-for-my-knee-score.webp",
+      "teaser": "Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.",
+      "topics": [
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "my-knee-score",
+        "environments",
+        "devops",
+        "github",
+        "forks",
+        "pull-requests",
+        "security",
+        "sovereignty",
+        "cloudflare",
+        "google-cloud",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "fork-my-knee-score",
+        "what-my-knee-score-can-see-in-your-google-account"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "me-n-islands.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-n-islands.webp",
+          "caption": "From workshop to shop window: dev, QA and prod on three islands joined by bridges. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "me-lanes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-lanes.webp",
+          "caption": "Four environments in three organisations: personal forks, our QA, and the owner's pre-prod and prod.",
+          "kind": "figure"
+        },
+        {
+          "file": "me-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-flow.webp",
+          "caption": "A release crosses organisations as a pull request, tested and merged on the owner's side.",
+          "kind": "figure"
+        },
+        {
+          "file": "me-n-propose.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-n-propose.webp",
+          "caption": "We propose, they decide: the change crosses as a pull request, tested and stamped there. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "me-hosts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-hosts.webp",
+          "caption": "One static site, several hosts, and what each new address needs before it works.",
+          "kind": "figure"
+        },
+        {
+          "file": "me-n-homes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/me-n-homes.webp",
+          "caption": "One site, many homes: the same files on GitHub Pages, Cloudflare, Google Cloud and Lovable. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "four-environments-for-my-knee-score",
+        "teaser": "Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.",
+        "topics": [
+          "site-and-engineering",
+          "vaults-and-method"
+        ],
+        "core_idea": "My Knee Score's copies become four environments across three GitHub organisations, with production in the owner's own organisation and releases that reach it only as pull requests tested and merged there, giving sovereignty, a second security review and resilience, and a pattern for every custom health site.",
+        "nodes": [
+          {
+            "id": "copies",
+            "label": "Three copies",
+            "kind": "example",
+            "summary": "Personal fork, our repository, the owner’s."
+          },
+          {
+            "id": "envs",
+            "label": "Four environments",
+            "kind": "method",
+            "summary": "Dev, QA, pre-prod, prod."
+          },
+          {
+            "id": "pr",
+            "label": "Release by pull request",
+            "kind": "method",
+            "summary": "Tested and merged on the owner’s side."
+          },
+          {
+            "id": "why",
+            "label": "Sovereignty and security",
+            "kind": "claim",
+            "summary": "Two reviews, two organisations."
+          },
+          {
+            "id": "client",
+            "label": "Google client question",
+            "kind": "question",
+            "summary": "Do results follow a new client?"
+          }
+        ],
+        "edges": [
+          {
+            "from": "copies",
+            "to": "envs",
+            "rel": "produces"
+          },
+          {
+            "from": "envs",
+            "to": "pr",
+            "rel": "depends-on"
+          },
+          {
+            "from": "pr",
+            "to": "why",
+            "rel": "produces"
+          },
+          {
+            "from": "envs",
+            "to": "client",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "fork-my-knee-score",
+            "what-my-knee-score-can-see-in-your-google-account"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "only accessible by your app",
+            "why": "Google Drive API guide, Store application-specific data."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-knowledge-graph-of-three-back-and-health-standards",
+      "title": "A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-knowledge-graph-of-three-back-and-health-standards.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-knowledge-graph-of-three-back-and-health-standards.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-knowledge-graph-of-three-back-and-health-standards.webp",
+      "teaser": "Turn three back and health standards into a knowledge graph in a vault. Pain is coded, Oswestry and SF-36 partly, Bournemouth not at all; the overlap is new.",
+      "topics": [
+        "vaults-and-method",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "health",
+        "knowledge-graph",
+        "ontology",
+        "oswestry",
+        "rand-36",
+        "sf-36",
+        "bournemouth-questionnaire",
+        "icf",
+        "loinc",
+        "vaults",
+        "agile-cells",
+        "delivery",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "a-brief-for-standard-scores-on-the-health-sites",
+        "relate-debriefed",
+        "memory-is-a-lifecycle"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "kg-n-paper.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-n-paper.webp",
+          "caption": "From paper forms to a knowledge graph: each question becomes a node, linked across forms. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "kg-exists.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-exists.webp",
+          "caption": "What already exists for each standard: pain is coded, Oswestry and SF-36 partly, Bournemouth not at all.",
+          "kind": "figure"
+        },
+        {
+          "file": "kg-overlap.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-overlap.webp",
+          "caption": "An early map of where the three instruments ask about the same thing; to be verified.",
+          "kind": "figure"
+        },
+        {
+          "file": "kg-n-venn.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-n-venn.webp",
+          "caption": "Where the three overlap, as a picture; the diagram above holds the exact reading. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "kg-phases.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-phases.webp",
+          "caption": "The delivery in seven phases, debrief first, from the model to a vault the health sites read.",
+          "kind": "figure"
+        },
+        {
+          "file": "kg-n-vault.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kg-n-vault.webp",
+          "caption": "A vault anyone can open: the graph and its database, published for clinicians and developers. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-knowledge-graph-of-three-back-and-health-standards",
+        "teaser": "Turn three back and health standards into a knowledge graph in a vault. Pain is coded, Oswestry and SF-36 partly, Bournemouth not at all; the overlap is new.",
+        "topics": [
+          "vaults-and-method",
+          "graphs-and-knowledge"
+        ],
+        "core_idea": "Before building on Oswestry, RAND-36 and the Bournemouth Questionnaire, debrief what codes and forms exist, then model all three as a JSON knowledge graph in a vault with a browser database; the less that exists (Bournemouth, the cross-instrument overlap), the more value the work adds, within what each licence allows.",
+        "nodes": [
+          {
+            "id": "standards",
+            "label": "Three standards",
+            "kind": "artefact",
+            "summary": "Oswestry, RAND-36, Bournemouth."
+          },
+          {
+            "id": "exists",
+            "label": "What already exists",
+            "kind": "example",
+            "summary": "LOINC, SNOMED, FHIR, CDISC, ICF studies."
+          },
+          {
+            "id": "gap",
+            "label": "The gap",
+            "kind": "claim",
+            "summary": "Bournemouth and the overlap are uncoded."
+          },
+          {
+            "id": "graph",
+            "label": "A graph in a vault",
+            "kind": "method",
+            "summary": "JSON ontology, browser database."
+          },
+          {
+            "id": "sites",
+            "label": "The health sites",
+            "kind": "artefact",
+            "summary": "Render and score from the graph."
+          }
+        ],
+        "edges": [
+          {
+            "from": "standards",
+            "to": "exists",
+            "rel": "compared-with"
+          },
+          {
+            "from": "exists",
+            "to": "gap",
+            "rel": "produces"
+          },
+          {
+            "from": "gap",
+            "to": "graph",
+            "rel": "answers"
+          },
+          {
+            "from": "graph",
+            "to": "sites",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-brief-for-standard-scores-on-the-health-sites",
+            "relate-debriefed",
+            "memory-is-a-lifecycle"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "ODI © Jeremy Fairbank, 1980. All Rights Reserved.",
+            "why": "LOINC form 97908-8, via NLM."
+          },
+          {
+            "text": "Pain severity 0-10 Scre Reported",
+            "why": "LOINC 72514-3, via NLM."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-brief-for-storage-speed-experiments-on-google-drive",
+      "title": "Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-brief-for-storage-speed-experiments-on-google-drive.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-brief-for-storage-speed-experiments-on-google-drive.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-brief-for-storage-speed-experiments-on-google-drive.webp",
+      "teaser": "Opening your health data makes eight requests to Google in series. A brief to measure Sheets, JSON, an append lane, SQLite and a browser copy.",
+      "topics": [
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "google-drive",
+        "google-sheets",
+        "performance",
+        "experiments",
+        "sqlite",
+        "json",
+        "append-lane",
+        "local-first",
+        "version-control",
+        "health",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "what-my-knee-score-can-see-in-your-google-account",
+        "an-inbox-only-your-agents-can-write-to"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "dx-n-courier.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-n-courier.webp",
+          "caption": "One envelope per trip: many small round trips can cost more than one big delivery. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "dx-today.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-today.webp",
+          "caption": "Opening your data: eight requests in series. Saving one answer: ten. Counted from the code, not timed.",
+          "kind": "1600"
+        },
+        {
+          "file": "dx-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-layers.webp",
+          "caption": "Many tiny writes at the top, a few large reads at the bottom: the shape of a log-structured merge tree.",
+          "kind": "1600"
+        },
+        {
+          "file": "dx-n-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-n-layers.webp",
+          "caption": "Slips at the top, binders in the middle, volumes below: small writes become large reads. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "dx-harness.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-harness.webp",
+          "caption": "One harness, many designs, the same measurements, repeated and published.",
+          "kind": "1600"
+        },
+        {
+          "file": "dx-n-lab.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/dx-n-lab.webp",
+          "caption": "Five carts, five designs, one finish line: the same parcel timed on every track. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-brief-for-storage-speed-experiments-on-google-drive",
+        "teaser": "Opening your health data makes eight requests to Google in series. A brief to measure Sheets, JSON, an append lane, SQLite and a browser copy.",
+        "topics": [
+          "site-and-engineering",
+          "vaults-and-method"
+        ],
+        "core_idea": "The health sites' Google Sheet storage makes many serial requests per open and save; before changing it, the Drive tool's agent should measure the same synthetic data across seven storage designs, including an append lane merged upwards and SQLite, scoring speed, requests, bytes, backups and version history.",
+        "nodes": [
+          {
+            "id": "today",
+            "label": "Sheet storage today",
+            "kind": "example",
+            "summary": "Eight serial requests to open, ten to save."
+          },
+          {
+            "id": "hyp",
+            "label": "Round trips in series",
+            "kind": "claim",
+            "summary": "A hypothesis to test, not a finding."
+          },
+          {
+            "id": "designs",
+            "label": "Seven designs",
+            "kind": "method",
+            "summary": "Sheet, tuned Sheet, JSON, append lane, SQLite, range reads, browser copy."
+          },
+          {
+            "id": "lane",
+            "label": "Append lane merged upwards",
+            "kind": "method",
+            "summary": "Tiny writes, large reads."
+          },
+          {
+            "id": "history",
+            "label": "Backups and history",
+            "kind": "concept",
+            "summary": "Revisions, events, vault commits."
+          },
+          {
+            "id": "target",
+            "label": "Targets",
+            "kind": "question",
+            "summary": "How fast is fast enough?"
+          }
+        ],
+        "edges": [
+          {
+            "from": "today",
+            "to": "hyp",
+            "rel": "leads-to"
+          },
+          {
+            "from": "hyp",
+            "to": "designs",
+            "rel": "leads-to"
+          },
+          {
+            "from": "designs",
+            "to": "lane",
+            "rel": "extends"
+          },
+          {
+            "from": "lane",
+            "to": "history",
+            "rel": "produces"
+          },
+          {
+            "from": "designs",
+            "to": "target",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "what-my-knee-score-can-see-in-your-google-account",
+            "an-inbox-only-your-agents-can-write-to",
+            "four-environments-for-my-knee-score"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Google Drive doesn't support batch operations for media, either for upload or download, or for exporting files.",
+            "why": "Google Drive API, Improve performance."
+          },
+          {
+            "text": "This folder is only accessible by your app and its contents are hidden from the user and from other Google Drive apps.",
+            "why": "Google Drive API, Store application-specific data."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-brief-for-standard-scores-on-the-health-sites",
       "title": "A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me",
       "date": "2026-12-17",
@@ -84,7 +552,9 @@
         "my-knee-score-online",
         "what-my-knee-score-can-see-in-your-google-account"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-knowledge-graph-of-three-back-and-health-standards"
+      ],
       "figures": [
         {
           "file": "hb-mvp.webp",
@@ -265,6 +735,8 @@
         "my-knee-score-next-steps"
       ],
       "links_in": [
+        "four-environments-for-my-knee-score",
+        "a-brief-for-storage-speed-experiments-on-google-drive",
         "a-brief-for-standard-scores-on-the-health-sites"
       ],
       "figures": [
@@ -1147,6 +1619,7 @@
         "my-knee-score-next-steps"
       ],
       "links_in": [
+        "four-environments-for-my-knee-score",
         "what-my-knee-score-can-see-in-your-google-account"
       ],
       "figures": [
@@ -40010,6 +40483,7 @@
         "the-new-data-lake"
       ],
       "links_in": [
+        "a-knowledge-graph-of-three-back-and-health-standards",
         "any-data-with-any-data",
         "memory-is-a-lifecycle"
       ],
@@ -40161,6 +40635,7 @@
         "knowledge-that-maintains-itself"
       ],
       "links_in": [
+        "a-knowledge-graph-of-three-back-and-health-standards",
         "memory-that-knows-what-changed",
         "open-ontologies-reviewed",
         "relate-debriefed"
@@ -50973,6 +51448,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "a-brief-for-storage-speed-experiments-on-google-drive",
         "a-film-brief-for-blender",
         "chatgpt-sessions-sharing-one-vault",
         "what-sealed-opens-up",

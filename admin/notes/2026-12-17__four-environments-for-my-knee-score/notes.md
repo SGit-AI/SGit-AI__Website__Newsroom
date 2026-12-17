@@ -1,0 +1,3 @@
+# four-environments-for-my-knee-score
+
+Source: Dinis's voice memo of 17 Dec 2026 (part 3): dev, QA, pre-prod and prod for My Knee Score, prod in the owner's GitHub organisation, releases by PR across forks, multiple hosts (Cloudflare, Google Cloud, Lovable). Owner and their account not named (hand-over notes: the owner is a private person). Dinis's agent GitHub account not named. Domain in hand-over not repeated; 'the site's own domain'. Hand-over section 9 used for the checklist. The drive.appdata/drive.file per-client question raised as untested. Three Nano Banana 3 images on Higgsfield (0.75 credits each).

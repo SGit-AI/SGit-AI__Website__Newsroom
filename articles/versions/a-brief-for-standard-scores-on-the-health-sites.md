@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 2,210 | first published | this release | [current](../a-brief-for-standard-scores-on-the-health-sites.md) |
+| **v1.0.0** | 2026-12-17 | published | 2,210 | first published | [`2473eb9f3`](https://github.com/SGit-AI/SGit-AI__Website/commit/2473eb9f3ff7accc5e2d06422d1e878621c3480c) | [current](../a-brief-for-standard-scores-on-the-health-sites.md) |
 
 [← Back to the article](../a-brief-for-standard-scores-on-the-health-sites.md) · [All articles](../index.md)
 

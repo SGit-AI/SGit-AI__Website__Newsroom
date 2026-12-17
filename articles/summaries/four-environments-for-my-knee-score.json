@@ -1,0 +1,110 @@
+{
+ "slug": "four-environments-for-my-knee-score",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 113,
+   "line": "My Knee Score now runs in three places: my…",
+   "para": "My Knee Score now runs in three places: my personal fork, where I experiment; our repository, which deploys to mykneescore.health.sovereignweb.site; and, next, the owner's own GitHub organisation, which should hold production and the real domain.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 137,
+   "line": "Make My Knee Score's three copies four environments: dev, QA, pre-prod and prod.",
+   "para": "Production runs in the owner's organisation; releases reach it only as pull requests.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "today",
+   "label": "Where it stands",
+   "words": 125,
+   "line": "Dinis's fork, our repository deploying to the sovereignweb address, and the owner's organisation.",
+   "para": "What is missing is the rule that connects them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "environments",
+   "label": "Four environments",
+   "words": 101,
+   "line": "Dev in personal forks, QA in our repository as today, pre-prod and prod in the owner's fork.",
+   "para": "Our current address stays and becomes the QA site.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "flow",
+   "label": "How a release travels",
+   "words": 115,
+   "line": "Merge to our dev, a workflow opens a PR to the owner's dev, their tests, a person merges to main.",
+   "para": "Our organisation never deploys their site; each deploys only its own copy.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why this is worth doing",
+   "words": 119,
+   "line": "Sovereignty, security by pull request across two organisations, and resilience.",
+   "para": "The same pattern fits every custom site for a clinic, a community or a doctor.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "hosts",
+   "label": "One site, several hosts",
+   "words": 87,
+   "line": "The static site should also run on Cloudflare, Google Cloud and Lovable.",
+   "para": "Each new address needs a sign-in origin, policy check, counter entry and tests.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "owner",
+   "label": "What the owner's side sets up",
+   "words": 150,
+   "line": "The owner forks, protects main, sets Pages, domain and DNS, and makes their own Google client.",
+   "para": "Keys, observability hosts and absolute links also need changing, per the hand-over notes.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "data",
+   "label": "The one question to test first",
+   "words": 106,
+   "line": "Results saved under one Google client may not be visible to another.",
+   "para": "Test with a test account before any switch, and write a migration step if needed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "acceptance",
+   "label": "What done looks like",
+   "words": 85,
+   "line": "Done: a setup guide, the PR workflow, owner-side pre-prod and prod, two or more hosts.",
+   "para": "Plus a tested answer on the Google client, and no way for us to deploy their production.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "questions",
+   "label": "Open questions",
+   "words": 54,
+   "line": "Open: the pre-prod address, shared or separate keys, who merges to main.",
+   "para": "Also which hosts to try first.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 42,
+   "line": "Nothing is set up; the owner is not named; the Google client question is untested.",
+   "para": "Every service is in beta.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 54,
+   "line": "Dinis's voice memo and the repository's hand-over notes, README and pages workflow.",
+   "para": "Google's app data guide.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

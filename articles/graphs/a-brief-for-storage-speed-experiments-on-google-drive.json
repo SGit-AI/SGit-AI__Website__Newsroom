@@ -1,0 +1,131 @@
+{
+  "slug": "a-brief-for-storage-speed-experiments-on-google-drive",
+  "teaser": "Opening your health data makes eight requests to Google in series. A brief to measure Sheets, JSON, an append lane, SQLite and a browser copy.",
+  "topics": [
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "The health sites' Google Sheet storage makes many serial requests per open and save; before changing it, the Drive tool's agent should measure the same synthetic data across seven storage designs, including an append lane merged upwards and SQLite, scoring speed, requests, bytes, backups and version history.",
+  "nodes": [
+    {
+      "id": "today",
+      "label": "Sheet storage today",
+      "kind": "example",
+      "summary": "Eight serial requests to open, ten to save."
+    },
+    {
+      "id": "hyp",
+      "label": "Round trips in series",
+      "kind": "claim",
+      "summary": "A hypothesis to test, not a finding."
+    },
+    {
+      "id": "designs",
+      "label": "Seven designs",
+      "kind": "method",
+      "summary": "Sheet, tuned Sheet, JSON, append lane, SQLite, range reads, browser copy."
+    },
+    {
+      "id": "lane",
+      "label": "Append lane merged upwards",
+      "kind": "method",
+      "summary": "Tiny writes, large reads."
+    },
+    {
+      "id": "history",
+      "label": "Backups and history",
+      "kind": "concept",
+      "summary": "Revisions, events, vault commits."
+    },
+    {
+      "id": "target",
+      "label": "Targets",
+      "kind": "question",
+      "summary": "How fast is fast enough?"
+    }
+  ],
+  "edges": [
+    {
+      "from": "today",
+      "to": "hyp",
+      "rel": "leads-to"
+    },
+    {
+      "from": "hyp",
+      "to": "designs",
+      "rel": "leads-to"
+    },
+    {
+      "from": "designs",
+      "to": "lane",
+      "rel": "extends"
+    },
+    {
+      "from": "lane",
+      "to": "history",
+      "rel": "produces"
+    },
+    {
+      "from": "designs",
+      "to": "target",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "what-my-knee-score-can-see-in-your-google-account",
+      "an-inbox-only-your-agents-can-write-to",
+      "four-environments-for-my-knee-score"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Google Drive doesn't support batch operations for media, either for upload or download, or for exporting files.",
+      "why": "Google Drive API, Improve performance."
+    },
+    {
+      "text": "This folder is only accessible by your app and its contents are hidden from the user and from other Google Drive apps.",
+      "why": "Google Drive API, Store application-specific data."
+    }
+  ],
+  "figures": [
+    {
+      "file": "dx-n-courier.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-n-courier.webp",
+      "caption": "One envelope per trip: many small round trips can cost more than one big delivery. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "dx-today.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-today.webp",
+      "caption": "Opening your data: eight requests in series. Saving one answer: ten. Counted from the code, not timed.",
+      "kind": "1600"
+    },
+    {
+      "file": "dx-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-layers.webp",
+      "caption": "Many tiny writes at the top, a few large reads at the bottom: the shape of a log-structured merge tree.",
+      "kind": "1600"
+    },
+    {
+      "file": "dx-n-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-n-layers.webp",
+      "caption": "Slips at the top, binders in the middle, volumes below: small writes become large reads. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "dx-harness.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-harness.webp",
+      "caption": "One harness, many designs, the same measurements, repeated and published.",
+      "kind": "1600"
+    },
+    {
+      "file": "dx-n-lab.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dx-n-lab.webp",
+      "caption": "Five carts, five designs, one finish line: the same parcel timed on every track. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

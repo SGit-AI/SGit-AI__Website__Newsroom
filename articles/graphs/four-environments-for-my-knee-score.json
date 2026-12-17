@@ -1,0 +1,115 @@
+{
+  "slug": "four-environments-for-my-knee-score",
+  "teaser": "Dev in personal forks, QA in ours, pre-prod and prod in the owner's organisation. Releases cross as pull requests, tested and merged on their side.",
+  "topics": [
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "My Knee Score's copies become four environments across three GitHub organisations, with production in the owner's own organisation and releases that reach it only as pull requests tested and merged there, giving sovereignty, a second security review and resilience, and a pattern for every custom health site.",
+  "nodes": [
+    {
+      "id": "copies",
+      "label": "Three copies",
+      "kind": "example",
+      "summary": "Personal fork, our repository, the owner’s."
+    },
+    {
+      "id": "envs",
+      "label": "Four environments",
+      "kind": "method",
+      "summary": "Dev, QA, pre-prod, prod."
+    },
+    {
+      "id": "pr",
+      "label": "Release by pull request",
+      "kind": "method",
+      "summary": "Tested and merged on the owner’s side."
+    },
+    {
+      "id": "why",
+      "label": "Sovereignty and security",
+      "kind": "claim",
+      "summary": "Two reviews, two organisations."
+    },
+    {
+      "id": "client",
+      "label": "Google client question",
+      "kind": "question",
+      "summary": "Do results follow a new client?"
+    }
+  ],
+  "edges": [
+    {
+      "from": "copies",
+      "to": "envs",
+      "rel": "produces"
+    },
+    {
+      "from": "envs",
+      "to": "pr",
+      "rel": "depends-on"
+    },
+    {
+      "from": "pr",
+      "to": "why",
+      "rel": "produces"
+    },
+    {
+      "from": "envs",
+      "to": "client",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "fork-my-knee-score",
+      "what-my-knee-score-can-see-in-your-google-account"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "only accessible by your app",
+      "why": "Google Drive API guide, Store application-specific data."
+    }
+  ],
+  "figures": [
+    {
+      "file": "me-n-islands.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-n-islands.webp",
+      "caption": "From workshop to shop window: dev, QA and prod on three islands joined by bridges. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "me-lanes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-lanes.webp",
+      "caption": "Four environments in three organisations: personal forks, our QA, and the owner's pre-prod and prod.",
+      "kind": "figure"
+    },
+    {
+      "file": "me-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-flow.webp",
+      "caption": "A release crosses organisations as a pull request, tested and merged on the owner's side.",
+      "kind": "figure"
+    },
+    {
+      "file": "me-n-propose.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-n-propose.webp",
+      "caption": "We propose, they decide: the change crosses as a pull request, tested and stamped there. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "me-hosts.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-hosts.webp",
+      "caption": "One static site, several hosts, and what each new address needs before it works.",
+      "kind": "figure"
+    },
+    {
+      "file": "me-n-homes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/me-n-homes.webp",
+      "caption": "One site, many homes: the same files on GitHub Pages, Cloudflare, Google Cloud and Lovable. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

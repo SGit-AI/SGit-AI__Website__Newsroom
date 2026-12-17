@@ -1,0 +1,165 @@
+---
+title: A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault
+date: 2026-12-17
+author: Dinis Cruz
+author_url: /about/index.html
+summary: A clinician I am working with pointed me to three standard questionnaires for the back and for general health. Before building anything on them, I want a delivery that does one thing first: a debrief of what already exists for each, and then a semantic knowledge graph of all three, as JSON files in a vault, with a client-side database and the overlap between the three mapped out. Research for this brief shows the work is uneven. The pain scale is well coded, the Oswestry and SF-36 families are partly coded, and the Bournemouth Questionnaire has no machine-readable form at all. The cross-instrument layer, where the three meet, does not exist anywhere we looked. That gap is the value.
+version: v999.0.0
+license: https://creativecommons.org/licenses/by/4.0/
+tags: health, knowledge-graph, ontology, oswestry, rand-36, sf-36, bournemouth-questionnaire, icf, loinc, vaults, agile-cells, delivery, brief, article
+status: published
+---
+
+## In short {#in-short}
+
+- **The ask:** a delivery, run by our Agile Cells, that turns three health standards into a semantic knowledge graph and publishes it as a vault.
+- **The three standards:** the Oswestry Disability Index, the RAND 36-Item Health Survey (the free form of the SF-36), and the Bournemouth Questionnaire, with the 0 to 10 pain scale as the thread through them.
+- **Phase one is a debrief,** not a build: what codes, forms and ontologies already exist for each.
+- **That research has started,** and the answer is uneven: well coded for pain, partly for Oswestry and SF-36, nothing for Bournemouth.
+- **The overlap is the prize.** No source we found maps where the three ask about the same thing: pain, sleep, walking, social life, work, mood.
+- **The output:** JSON graph files in a vault, a database built from them in the browser, infographics, and a published read-only vault.
+- **Licences shape what is published:** structure and codes, yes; copyrighted question wording, only with permission.
+
+!shot kg-n-paper.webp | images/ | From paper forms to a knowledge graph: each question becomes a node, linked across forms. Made with Nano Banana 3. | figure
+
+## Why these three {#why}
+
+In the [brief for standard scores on the health sites](/articles/a-brief-for-standard-scores-on-the-health-sites.html) I set out how four instruments could join Digital Me, the skeleton and My Knee Score. A clinician I work with pointed me to three of them as the ones that matter to them in practice. That is the right signal to follow: if the people who use these scores every day find our version of them useful, the health sites become something professionals want to be involved in.
+
+So before any of it goes into a website, I want the standards themselves understood, structured and connected, in the same way we already treat everything else: as a graph.
+
+## What already exists {#exists}
+
+The research for this brief looked at the clinical code systems (LOINC for observations, SNOMED CT for clinical concepts), HL7 FHIR questionnaire forms, the CDISC terms used in clinical trials (held in the NCI Thesaurus), and studies that link questionnaire items to the WHO's International Classification of Functioning, Disability and Health (ICF).
+
+**Pain, 0 to 10: well represented.**
+
+- LOINC 72514-3, "Pain severity 0-10 Scre Reported" in the US National Library of Medicine's copy of LOINC.
+- SNOMED CT concepts for the numeric pain rating scale and its score.
+
+**Oswestry Disability Index: partly.**
+
+- LOINC panel 97908-8 "Oswestry Disability Index", with one member, the score; no codes for its ten sections or their answers.
+- CDISC codes for every section, in the codelist "CDISC Questionnaire ODI v2.1a Test Code Terminology" (C103479).
+- SNOMED CT concepts for the index and its score.
+- No full public FHIR form.
+
+**SF-36 and RAND-36: partly, through neighbouring versions.**
+
+- A full LOINC panel and FHIR form exist for the VR-36, a version developed from the RAND SF-36, with 73 member codes.
+- CDISC has "CDISC Questionnaire RAND 36-Item Health Survey 1.0 Test Code Terminology" (C113862), with 36 codes.
+- No LOINC panel or FHIR form for RAND-36 1.0 itself.
+
+**Bournemouth Questionnaire: none.**
+
+- No LOINC, no SNOMED CT (international edition), no FHIR form, no CDISC codes.
+- A few studies link its neck version to ICF categories.
+
+!shot kg-exists.webp | images/ | What already exists for each standard: pain is coded, Oswestry and SF-36 partly, Bournemouth not at all. | figure
+
+**Across the three: nothing.** No source we found links the items of these three instruments to each other. Published ICF linkage studies treat them one or two at a time.
+
+The less that exists, the more our work adds. Bournemouth and the cross-instrument layer are where the value is.
+
+## Where the three overlap {#overlap}
+
+An early reading of the items, to be checked against the published ICF linkage studies in the delivery:
+
+- **Pain intensity** is in all three, and is the 0 to 10 scale itself.
+- **Social life** is in Oswestry, in the SF-36's social functioning and in Bournemouth.
+- **Walking and lifting** are in Oswestry and the SF-36.
+- **Personal care** (washing, dressing) is in Oswestry and the SF-36.
+- **Work** is in the SF-36's role items and in Bournemouth.
+- **Mood and anxiety** are in the SF-36 and Bournemouth, not in Oswestry.
+- **Sleep** is in Oswestry.
+- **Control over the pain** is in Bournemouth only.
+
+!shot kg-overlap.webp | images/ | An early map of where the three instruments ask about the same thing; to be verified. | figure
+
+!shot kg-n-venn.webp | images/ | Where the three overlap, as a picture; the diagram above holds the exact reading. Made with Nano Banana 3. | figure
+
+That is the conversation a clinician wants: if a person answers all three, which answers agree, which disagree, and what each adds that the others miss.
+
+## The delivery {#delivery}
+
+**Phase 0. Debrief and the art of the possible.**
+
+- Confirm and extend the research above, with every code and claim sourced.
+- Read the ICF linkage studies for each instrument and record which item links to which category.
+- Write up what exists, what is missing, and what each licence allows.
+
+**Phase 1. The model.**
+
+- A JSON ontology with a small set of node types: instrument, version, item, answer option, domain, scoring rule, score, ICF category, external code, licence and source.
+- Edges such as: has item, measures, scored by, coded as, links to ICF, overlaps with, licensed under.
+- Every node carries its source.
+
+**Phase 2. The graphs.**
+
+- One graph per instrument, built from the published forms and scoring rules.
+- A cross-instrument graph through the shared ICF categories, with each link marked as published (from a study) or proposed (ours, awaiting review).
+
+**Phase 3. The database.**
+
+- The graphs stay plain JSON files in an encrypted, versioned vault, as in our approach to [graphs and their engines](/articles/relate-debriefed.html).
+- The browser loads them into a database (SQLite in WebAssembly today), answers questions, and throws the engine away.
+- Example questions: which items across the three ask about sleep? Which ICF categories does only Bournemouth reach?
+
+**Phase 4. The materials.**
+
+- Programmatic infographics drawn from the graph, and story illustrations, as for this brief.
+- A one-page view per instrument and one for the overlap.
+
+**Phase 5. Publish.**
+
+- A read-only vault with a published read key, and pages that render it.
+- What is in it depends on the licences (next section).
+
+**Phase 6. Operationalise.**
+
+- The health sites read the graph to render each questionnaire and score it, instead of hand-coding each one.
+- Digital Me and the skeleton use the ICF and body-region links to place each score on the body.
+
+!shot kg-phases.webp | images/ | The delivery in seven phases, debrief first, from the model to a vault the health sites read. | figure
+
+!shot kg-n-vault.webp | images/ | A vault anyone can open: the graph and its database, published for clinicians and developers. Made with Nano Banana 3. | figure
+
+## What the licences allow {#licences}
+
+- **RAND-36:** RAND does not charge for non-commercial use and asks for credit. Whether a public vault from a company is non-commercial is a question for RAND, asked by a person.
+- **Oswestry:** licensed through the Mapi Research Trust; its form definition in LOINC carries "ODI © Jeremy Fairbank, 1980. All Rights Reserved."
+- **Bournemouth:** no open licence found; published copies say they are used with the authors' permission.
+
+So the published graph starts with structure, not wording: items described by their topic, codes, scoring rules, ICF links and sources. Full item wording goes in only for instruments whose holders allow it.
+
+## What done looks like {#acceptance}
+
+- A debrief document with every code and claim sourced, and the licence position of each instrument.
+- Three instrument graphs and one cross-instrument graph, in JSON, in a vault.
+- A browser page that loads them into a database and answers five or more overlap questions.
+- Every proposed overlap link marked as ours until a clinician or a published study confirms it.
+- A published read-only vault, with no copyrighted wording that its holder has not allowed.
+- A review by the clinician who pointed us to these three, before anything is called finished.
+
+## Open questions {#questions}
+
+- Does a free, public vault from a company count as non-commercial for RAND and for Mapi?
+- Who grants permission for the Bournemouth Questionnaire today?
+- Should the graph also carry the VR-36's LOINC codes, as the nearest coded neighbour of RAND-36?
+- Which ICF linkage rules to follow, and who reviews the links we propose?
+
+## What this does not claim {#limits}
+
+- Nothing in this delivery is built yet.
+- The overlap map above is an early reading, not a published result.
+- The code counts come from the National Library of Medicine's copy of LOINC and from the NCI Thesaurus, read on 17 December 2026; loinc.org itself refused automated access. The UK edition of SNOMED CT was not checked.
+- No licence holder has been contacted.
+
+## Where this comes from {#sources}
+
+- Dinis's voice memo of 17 December 2026.
+- US National Library of Medicine, Clinical Table Search Service: LOINC form 97908-8 and item 72514-3, read 17 December 2026.
+- NCI Thesaurus (EVS REST API): CDISC codelists C103479 (ODI v2.1a) and C113862 (RAND 36-Item Health Survey 1.0), read 17 December 2026.
+- RAND Health Care, 36-Item Short Form Survey, terms of use; Mapi Research Trust, [ODI on ePROVIDE](https://eprovide.mapi-trust.org/odi-oswestry-disability-index).
+- Cieza and Stucki, content comparison of health-related quality of life instruments using the ICF, Quality of Life Research, 2005; Lauridsen and colleagues, BMJ Open, 2020.
+- Earlier pieces: [a brief for standard scores](/articles/a-brief-for-standard-scores-on-the-health-sites.html), [Relate, debriefed](/articles/relate-debriefed.html), [memory is a lifecycle](/articles/memory-is-a-lifecycle.html).
