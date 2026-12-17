@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: RiskMandate can handle locked-down environments, but that is not the main market. The main market is letting agents be productive in a safe environment, where we know they will make mistakes and hallucinate. And many of those "mistakes" are valid actions, just not in this session, at this moment. A model knows a vast amount, some of it contradictory; giving it direction is constraining it. The Agent Behaviour Policy maps those paths, the Licence to Operate records who allowed them, and the visuals are what make it click.
-version: v999.0.0
+version: v0.14.355
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, licence-to-operate, grant, mandate, containment, positioning, infographics, agents, article
 status: published

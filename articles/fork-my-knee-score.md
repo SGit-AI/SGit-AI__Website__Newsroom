@@ -10,7 +10,7 @@
 
 # Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/fork-my-knee-score.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreforksopen-sourcegitgithubbusiness-modelmaintenancepersonalisationhealtharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/fork-my-knee-score.md) · [newsroom v0.14.355](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreforksopen-sourcegitgithubbusiness-modelmaintenancepersonalisationhealtharticle
 
 ***Abstract:** Now that My Knee Score is live, the next step is a fork: a copy of it in my own GitHub account, where I can change it, give it my UX, keep my data, and run it through Claude or ChatGPT. Forks are how open source scales: the person who forks has full control without any overhead for the original, and the maintainer is only on the receiving end of changes, on its own terms. The catch is that a fork has to be maintained. That cost, the open source tax, is where a business model sits: I make the change, and I pay someone to keep it current.*
 
