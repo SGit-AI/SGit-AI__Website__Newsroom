@@ -1,0 +1,91 @@
+{
+  "slug": "be-there-to-catch-the-fall",
+  "teaser": "Suno blocked two public-domain Mozart melodies as copyrighted recordings. ACE Music made both from the score. Careful companies leave room for the ready.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Companies that grow up pick up lawsuits and investors and become careful, as Suno's audio matching blocking public-domain Mozart shows; the composition is free but recordings and newer works on it are not; ACE Music took the score instead, which shows that whoever keeps executing is ready to catch the fall.",
+  "nodes": [
+    {
+      "id": "suno",
+      "label": "Suno blocks Mozart uploads",
+      "kind": "example",
+      "summary": "Matched as copyrighted recordings."
+    },
+    {
+      "id": "layers",
+      "label": "Layers of copyright in music",
+      "kind": "concept",
+      "summary": "Composition, edition, arrangement, recording."
+    },
+    {
+      "id": "ace",
+      "label": "ACE Music takes the score",
+      "kind": "example",
+      "summary": "Score-to-song, cheaper, quick."
+    },
+    {
+      "id": "fall",
+      "label": "Be there to catch the fall",
+      "kind": "claim",
+      "summary": "Careful incumbents leave room for the ready."
+    }
+  ],
+  "edges": [
+    {
+      "from": "suno",
+      "to": "layers",
+      "rel": "extends"
+    },
+    {
+      "from": "suno",
+      "to": "fall",
+      "rel": "produces"
+    },
+    {
+      "from": "ace",
+      "to": "fall",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-library-of-songs-voices-and-accents",
+      "it-was-not-ai-that-took-the-musicians-money",
+      "a-thousand-versions-of-a-song"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "recordings of these songs may still be copyrighted",
+      "why": "Suno help centre."
+    },
+    {
+      "text": "covers only the additions, changes, or other new material appearing for the first time",
+      "why": "US Copyright Office Circular 14."
+    }
+  ],
+  "figures": [
+    {
+      "file": "cf-path.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cf-path.webp",
+      "caption": "Two Mozart melodies, five attempts: blocked twice on Suno, then made on ACE Music from the score.",
+      "kind": "figure"
+    },
+    {
+      "file": "cf-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cf-layers.webp",
+      "caption": "Five layers of one Mozart piece: the melody is free; editions, arrangements and recordings may not be.",
+      "kind": "figure"
+    },
+    {
+      "file": "cf-arc.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cf-arc.webp",
+      "caption": "Suno's lawsuits, deals and funding from 2024 to 2026, and ACE Music's arrival late in 2026.",
+      "kind": "figure"
+    }
+  ]
+}

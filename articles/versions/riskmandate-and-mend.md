@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | this release | [current](../riskmandate-and-mend.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | [`9eef38919`](https://github.com/SGit-AI/SGit-AI__Website/commit/9eef389192be9f9c2ce08036f000c0b24e093c05) | [current](../riskmandate-and-mend.md) |
 
 [← Back to the article](../riskmandate-and-mend.md) · [All articles](../index.md)
 
