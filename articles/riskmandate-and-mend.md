@@ -10,7 +10,7 @@
 
 # RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/riskmandate-and-mend.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandatemendappsecagentic-securitypartnershipproof-of-conceptlicence-to-operatesgitvaultsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/riskmandate-and-mend.md) · [newsroom v0.14.356](https://newsroom.sgit.ai/admin/versions.html) · riskmandatemendappsecagentic-securitypartnershipproof-of-conceptlicence-to-operatesgitvaultsarticle
 
 ***Abstract:** Mend.io is an application security company, formerly WhiteSource, with SCA, SAST, containers and Renovate, which has built a strong set of AI and agentic security features: agent discovery with their tools and MCP servers, an AI inventory, agent configuration risk, red teaming and runtime guardrails. It can see and test what agents can reach. RiskMandate adds the question Mend can ask its customers: what do you want this agent to do? This brief maps the two, proposes eight ideas and a loop, makes the case for it inside Mend, and plans a proof of concept that we build.*
 
