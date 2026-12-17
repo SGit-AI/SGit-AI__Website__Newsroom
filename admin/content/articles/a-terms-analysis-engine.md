@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: I have no problem with the many laws and terms we all sign up to. My problem is with asymmetry, of understanding and of power: people accepting things they do not understand, from a party that wrote them and knows exactly what they mean. Agents can now change that. This article proposes a terms analysis engine, a standard way of reading service level agreements, NDAs, software licences and API terms, mapping who can do what, and checking whether the terms go both ways. To show what it looks like, we built a worked example: 18 public documents, from MIT and the GPL to the Business Source License, the Llama licence, a mutual NDA, two cloud SLAs and Google's new Workspace AI Tools Addendum, each read against the same nine questions, with every verdict backed by a quote that a script checks against the text. It is in a public vault anyone can clone. The mutual NDA comes out symmetric on every term it has; the SLAs and the Addendum come out one-way on every term they have. The service would run in a CI pipeline, use local or in-browser models, keep dated snapshots of the terms, catch the outliers, and cost less the more it is used.
-version: v999.0.0
+version: v0.14.354
 license: https://creativecommons.org/licenses/by/4.0/
 tags: terms, licences, open-source, sla, nda, contracts, symmetry, semantic-graphs, vaults, service-idea, article
 status: published

@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: This is the demo of RiskMandate I give, step by step, using the two public sites anyone can follow along on. It starts with one line pasted into Claude or ChatGPT that stops the assistant from saying hello, and climbs through six examples to a bank's refund rule. Then it names the four words of an Agent Behaviour Policy, the ABP: the grant, everything the agent can do; the mandate, what you asked it to do; the delta, what it can do that nobody asked for; and the barrier on each row, from nothing, through a line of text and a setting, to a boundary the agent cannot reach. It shows a policy enforced by the Linux kernel, booted in a browser tab. And it ends with a Licence to Operate, the LtO: a short record that a named person authorised that policy, for an interval, with each condition next to whatever enforces it. Our own agents run under licences issued by a licence agent after four reviewer agents sign off. The ABP is what we sell today; the licence ships as a template; the insurable record is a design.
-version: v999.0.0
+version: v0.14.354
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, abp, licence-to-operate, lto, demo, sharness, agents, governance, article
 status: published
