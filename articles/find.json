@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 104,
+   "count": 105,
    "secondary_count": 138,
    "series": [
     "agent-team",
@@ -179,7 +179,7 @@
     }
    ],
    "count": 156,
-   "secondary_count": 106,
+   "secondary_count": 107,
    "series": [
     "startup-loop"
    ]
@@ -189,9 +189,9 @@
   "agents-and-policy": 419,
   "vaults-and-method": 150,
   "news-and-evidence": 116,
-  "startups-and-strategy": 289,
+  "startups-and-strategy": 290,
   "graphs-and-knowledge": 55,
-  "site-and-engineering": 188
+  "site-and-engineering": 189
  },
  "vocabulary": [
   {
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   680,
+   681,
    "format"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   44,
+   45,
    "format"
   ],
   [
@@ -2505,6 +2505,10 @@
   ],
   [
    "botnets",
+   1
+  ],
+  [
+   "bournemouth-questionnaire",
    1
   ],
   [
@@ -3233,7 +3237,7 @@
   ],
   [
    "digital-me",
-   4
+   5
   ],
   [
    "digital-twin",
@@ -3785,7 +3789,7 @@
   ],
   [
    "health",
-   10
+   11
   ],
   [
    "health-check",
@@ -4401,7 +4405,7 @@
   ],
   [
    "mvp",
-   3
+   4
   ],
   [
    "my-knee-score",
@@ -4620,6 +4624,14 @@
    1
   ],
   [
+   "oswestry",
+   1
+  ],
+  [
+   "outcome-measures",
+   1
+  ],
+  [
    "outreach",
    6
   ],
@@ -4654,6 +4666,10 @@
   [
    "padel",
    3
+  ],
+  [
+   "pain-scale",
+   1
   ],
   [
    "pantomime",
@@ -4993,6 +5009,10 @@
   ],
   [
    "r2",
+   1
+  ],
+  [
+   "rand-36",
    1
   ],
   [
@@ -5389,6 +5409,10 @@
   ],
   [
    "severity",
+   1
+  ],
+  [
+   "sf-36",
    1
   ],
   [
@@ -6515,7 +6539,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 596,
+   "analysis": 597,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6525,11 +6549,38 @@
   }
  },
  "raw_tags": {
-  "distinct": 1384,
-  "uses": 6169,
-  "singletons": 747
+  "distinct": 1390,
+  "uses": 6180,
+  "singletons": 753
  },
  "articles": {
+  "a-brief-for-standard-scores-on-the-health-sites": {
+   "desk": "building",
+   "desk2": "strategy",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 1, next Strategy & startups 1",
+   "tags": [],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2024,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "What already exists",
+    "The four instruments",
+    "Where they meet",
+    "One change before anything new: separate kind from severity",
+    "The MVP",
+    "What done looks like",
+    "Open questions",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "what-my-knee-score-can-see-in-your-google-account": {
    "desk": "vaults",
    "desk2": "security",
@@ -6545,7 +6596,7 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 1971,
+   "words": 2076,
    "minutes": 9,
    "headings": [
     "In short",

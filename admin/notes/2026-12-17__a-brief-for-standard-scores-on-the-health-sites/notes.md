@@ -1,0 +1,3 @@
+# a-brief-for-standard-scores-on-the-health-sites
+
+Source: Dinis's message of 17 Dec 2026 (SF36, pain, 'Bournemouth Disability Index' read as the Bournemouth Questionnaire, 'Ostestry' as Oswestry, VAS 0-10), asking for an MVP brief. Health repos cloned read-only on 17 Dec. Instrument facts from a research agent (WebFetch of RAND, ePROVIDE, chiro.org, healthmeasures); Farrar, Hays, Fairbank, Newell citations checked via Europe PMC; ePROVIDE ODI scoring quotes checked by curl. RAND pages and Mapi news return 403 to curl; quotes from the agent's fetch. Bournemouth licence and ODI 10-point MCID unverified, so not stated. No contact with any licence holder. Five Nano Banana 3 scenes made on Higgsfield (0.75 credits each) at Dinis's request.

@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-266 articles, newest first.
+267 articles, newest first.
 
 ## December 2026
 
+- [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](../../articles/a-brief-for-standard-scores-on-the-health-sites.md), 2026-12-17, 9 min.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](../../articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17, 9 min.
 - ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](../../articles/be-there-to-catch-the-fall.md), 2026-12-17, 6 min.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../../articles/riskmandate-and-mend.md), 2026-12-17, 12 min.

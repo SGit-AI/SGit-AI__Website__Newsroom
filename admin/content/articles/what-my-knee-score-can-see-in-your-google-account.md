@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more. Your answers are encrypted in your browser and stored in a spreadsheet you own; the site has no server for them. This piece explains, for people who are not technical, what each permission allows, what it cannot reach, what it does not protect against, and how to take it all back.
-version: v0.14.359
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, google, oauth, google-drive, privacy, permissions, security, health, explainer, article
 status: published
@@ -22,6 +22,8 @@ status: published
 
 !shot gs-reach.webp | images/ | What My Knee Score can reach in your Google account, and the larger part it cannot. | figure
 
+!shot gs-n-house.webp | images/ | Two doors, not the whole house: only the hidden folder and your results open. Made with Nano Banana 3. | figure
+
 ## Why this matters {#why}
 
 [My Knee Score](/articles/my-knee-score-online.html) is a free knee test: ten questions, a score out of 100, and a chart of how that score changes over time. The test runs in your browser and works without signing in. Signing in with Google is only there for one job: saving your results so you can see them again next month.
@@ -38,6 +40,8 @@ When you first save a result, Google opens its own window. The app is listed und
 - "See, edit, create and delete only the specific Google Drive files that you use with this app."
 
 !shot gs-consent.webp | images/ | Google's own consent window: two Drive permissions, each with its own tick box. Email address removed. | medium | figure
+
+!shot gs-n-consent.webp | images/ | You decide at the door: two items on the card, and the gate to all your Drive stays shut. Made with Nano Banana 3. | figure
 
 That is the whole request. Before it, signing in asked only who you are (the "already has some access" note in the window refers to that). The site's code asks for identity first, and Drive only when you choose to save, and it refuses and cancels any token from Google that grants more or less than it asked for.
 
@@ -82,11 +86,15 @@ This is a deliberate outcome, not an accident of paperwork. Asking for less is w
 
 My area reads the results back from your spreadsheet, in your browser, and shows them. It keeps nothing.
 
+!shot gs-n-direct.webp | images/ | Straight to your own Drive: answers locked in the browser, past no server of ours. Made with Nano Banana 3. | figure
+
 ## A year of my own knee {#journey}
 
 The chart below is my own data, which I am choosing to share. I first started tracking my knee with Chim Gupte, a consultant knee surgeon in London who was initially my doctor, and who is now building OmKneeHealth. My score went from 48 on 1 February 2026 to 84 on 17 December 2026.
 
 !shot gs-chart.webp | images/ | My own Short Knee Score over 2026: 48 in February, 84 in December. Shared with my consent. | figure
+
+!shot gs-n-journey.webp | images/ | A year of my knee, drawn as a climb from 48 to 84; the middle flags are illustrative. Made with Nano Banana 3. | figure
 
 Each point on that chart is a row in a spreadsheet in my Drive. The site draws the chart in my browser, from rows only my Google account can open.
 
@@ -121,6 +129,8 @@ You are in control of all three pieces, and the privacy page lists each step.
 3. **The access.** In your Google Account, open Security, then your connections to third-party apps, and remove this site's access.
 
 Google also withdraws the access it gave when each one-hour sign-in ends.
+
+!shot gs-n-revoke.webp | images/ | Take it back any time: remove access, delete the hidden data, keep your results. Made with Nano Banana 3. | figure
 
 ## For the My Knee Score team {#faq}
 

@@ -10,7 +10,7 @@
 
 # What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v0.14.359](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
 
 ***Abstract:** When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more. Your answers are encrypted in your browser and stored in a spreadsheet you own; the site has no server for them. This piece explains, for people who are not technical, what each permission allows, what it cannot reach, what it does not protect against, and how to take it all back.*
 
@@ -23,7 +23,7 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0
 - **Your answers are encrypted in your browser** and kept in a spreadsheet in your own Drive. The site has no server and no database for them.
 - **The limit, stated plainly:** the key for those answers sits in the same Google account, so this protects against people who see the spreadsheet, not against Google.
 - **You can take it all back** in three places, listed below.
-What My Knee Score can reach in your Google account, and the larger part it cannot.
+What My Knee Score can reach in your Google account, and the larger part it cannot.Two doors, not the whole house: only the hidden folder and your results open. Made with Nano Banana 3.
 
 ## Why this matters
 
@@ -39,7 +39,7 @@ When you first save a result, Google opens its own window. The app is listed und
 
 - "See, create and delete its own configuration data in your Google Drive."
 - "See, edit, create and delete only the specific Google Drive files that you use with this app."
-Google's own consent window: two Drive permissions, each with its own tick box. Email address removed.
+Google's own consent window: two Drive permissions, each with its own tick box. Email address removed.You decide at the door: two items on the card, and the gate to all your Drive stays shut. Made with Nano Banana 3.
 
 That is the whole request. Before it, signing in asked only who you are (the "already has some access" note in the window refers to that). The site's code asks for identity first, and Drive only when you choose to save, and it refuses and cancels any token from Google that grants more or less than it asked for.
 
@@ -84,11 +84,13 @@ This is a deliberate outcome, not an accident of paperwork. Asking for less is w
 
 My area reads the results back from your spreadsheet, in your browser, and shows them. It keeps nothing.
 
+Straight to your own Drive: answers locked in the browser, past no server of ours. Made with Nano Banana 3.
+
 ## A year of my own knee
 
 The chart below is my own data, which I am choosing to share. I first started tracking my knee with Chim Gupte, a consultant knee surgeon in London who was initially my doctor, and who is now building OmKneeHealth. My score went from 48 on 1 February 2026 to 84 on 17 December 2026.
 
-My own Short Knee Score over 2026: 48 in February, 84 in December. Shared with my consent.
+My own Short Knee Score over 2026: 48 in February, 84 in December. Shared with my consent.A year of my knee, drawn as a climb from 48 to 84; the middle flags are illustrative. Made with Nano Banana 3.
 
 Each point on that chart is a row in a spreadsheet in my Drive. The site draws the chart in my browser, from rows only my Google account can open.
 
@@ -123,6 +125,8 @@ You are in control of all three pieces, and the privacy page lists each step.
 3. **The access.** In your Google Account, open Security, then your connections to third-party apps, and remove this site's access.
 
 Google also withdraws the access it gave when each one-hour sign-in ends.
+
+Take it back any time: remove access, delete the hidden data, keep your results. Made with Nano Banana 3.
 
 ## For the My Knee Score team
 
@@ -160,6 +164,10 @@ Site & engineeringNews & evidence[This article as a graph →](graphs.md#what-my
 - [My Knee Score comes online: OmKneeHealth's questionnaire, the 3D knee from Knee VR and a daily record in the patient's own account, the first product of our go-to-market, with follow-ups such as MRIs paid for along the way](my-knee-score-online.md) My Knee Score goes online: the questionnaire, the 3D knee from Knee VR and a daily record in the patient's own Google account.
 - [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](fork-my-knee-score.md) A fork gives full control at no cost to the original. The catch is maintaining it: the open source tax. Pay someone to keep your version current.
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](my-knee-score-next-steps.md) My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.
+
+### Continued by
+
+- [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](a-brief-for-standard-scores-on-the-health-sites.md) An MVP brief: a 0 to 10 pain scale and the free RAND-36 first, Oswestry and Bournemouth once licensed, every score shown on the body and kept in your Drive.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -1,0 +1,148 @@
+{
+  "slug": "a-brief-for-standard-scores-on-the-health-sites",
+  "teaser": "An MVP brief: a 0 to 10 pain scale and the free RAND-36 first, Oswestry and Bournemouth once licensed, every score shown on the body and kept in your Drive.",
+  "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+  ],
+  "core_idea": "The health sites already have a body map, a wellness diary, knee questionnaires and 3D anatomy; joining them through standard patient-reported measures (a 0 to 10 pain scale, RAND-36, Oswestry and Bournemouth) gives clinicians numbers they can read, starting with the free instruments, gating the licensed ones, and keeping every answer encrypted in the person's own Drive.",
+  "nodes": [
+    {
+      "id": "sites",
+      "label": "The health family",
+      "kind": "artefact",
+      "summary": "Check-up, wellness, records, knee scores, 3D anatomy."
+    },
+    {
+      "id": "proms",
+      "label": "Standard outcome measures",
+      "kind": "concept",
+      "summary": "SF-36, Oswestry, Bournemouth, 0 to 10 pain."
+    },
+    {
+      "id": "pain",
+      "label": "Kind apart from severity",
+      "kind": "method",
+      "summary": "Tick the kind, rate pain 0 to 10."
+    },
+    {
+      "id": "gate",
+      "label": "Licence gate",
+      "kind": "method",
+      "summary": "Free first; licensed only once granted."
+    },
+    {
+      "id": "mvp",
+      "label": "The MVP",
+      "kind": "claim",
+      "summary": "Scores on the body, kept in your Drive."
+    }
+  ],
+  "edges": [
+    {
+      "from": "sites",
+      "to": "proms",
+      "rel": "depends-on"
+    },
+    {
+      "from": "proms",
+      "to": "pain",
+      "rel": "produces"
+    },
+    {
+      "from": "proms",
+      "to": "gate",
+      "rel": "depends-on"
+    },
+    {
+      "from": "pain",
+      "to": "mvp",
+      "rel": "leads-to"
+    },
+    {
+      "from": "gate",
+      "to": "mvp",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "my-knee-score-online",
+      "what-my-knee-score-can-see-in-your-google-account"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "a reduction of approximately two points or a reduction of approximately 30%",
+      "why": "Farrar et al., Pain, 2001."
+    },
+    {
+      "text": "Each question is scored on a scale of 0-5",
+      "why": "Mapi Research Trust, ePROVIDE ODI page."
+    }
+  ],
+  "figures": [
+    {
+      "file": "hb-mvp.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-mvp.webp",
+      "caption": "The MVP in five steps: free instruments first, licensed ones behind a gate, on the existing storage.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-family.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-family.webp",
+      "caption": "The health family today: records, knee instruments, and anatomy and movement.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-n-family.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-n-family.webp",
+      "caption": "Many small sites, one shared language: standard scores carried between them. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-instruments.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-instruments.webp",
+      "caption": "The four instruments side by side: items, scoring, direction, recall and licence.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-intersect.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-intersect.webp",
+      "caption": "Where the instruments meet the sites: each questionnaire has a body region, and each region a site.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-pain.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-pain.webp",
+      "caption": "Today one number carries kind and severity; the MVP asks what kind, then how bad on 0 to 10.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-n-pain.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-n-pain.webp",
+      "caption": "First what kind, then how bad: touch the body, tick the kind, rate it 0 to 10. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-n-gate.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-n-gate.webp",
+      "caption": "Free first, licensed behind a gate: pain and RAND-36 go in, Oswestry and Bournemouth wait. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-n-body.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-n-body.webp",
+      "caption": "Scores on the body: a back score lights the lower spine, and a timeline shows the trend. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "hb-n-clinic.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hb-n-clinic.webp",
+      "caption": "Take it to your clinician: a one-page summary, made at home from your own Drive. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

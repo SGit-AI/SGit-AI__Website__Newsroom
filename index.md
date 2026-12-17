@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.359 · 688 articles since 2026-08-17; the newest is 2026-12-17. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 689 articles since 2026-08-17; the newest is 2026-12-17. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17, 9 min. Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.
+- [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](articles/a-brief-for-standard-scores-on-the-health-sites.md), 2026-12-17, 9 min. An MVP brief: a 0 to 10 pain scale and the free RAND-36 first, Oswestry and Bournemouth once licensed, every score shown on the body and kept in your Drive.
 
 ## Five more
 
+- ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](articles/be-there-to-catch-the-fall.md), Startups & strategy, 2026-12-17, 6 min.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](articles/riskmandate-and-mend.md), Startups & strategy, 2026-12-17, 12 min.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](articles/to-focus-an-agent-contain-it.md), Startups & strategy, 2026-12-17, 7 min.
 - [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](articles/fork-my-knee-score.md), Startups & strategy, 2026-12-17, 6 min.
 - [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), Startups & strategy, 2026-12-17, 8 min.
-- [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](articles/a-riskmandate-demo.md), Startups & strategy, 2026-12-17, 8 min.
 
 ## The last five days
 
-### Thursday 17 December 2026 (7 articles)
+### Thursday 17 December 2026 (8 articles)
 
+- Startups & strategy: [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](articles/a-brief-for-standard-scores-on-the-health-sites.md), 9 min.
 - Startups & strategy: [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](articles/what-my-knee-score-can-see-in-your-google-account.md), 9 min.
 - Startups & strategy: ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](articles/be-there-to-catch-the-fall.md), 6 min.
 - Startups & strategy: [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](articles/riskmandate-and-mend.md), 12 min.
@@ -128,13 +129,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (266)
+### [Startups & strategy](sections/strategy/index.md) (267)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](articles/a-brief-for-standard-scores-on-the-health-sites.md), 2026-12-17.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17.
 - ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](articles/be-there-to-catch-the-fall.md), 2026-12-17.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](articles/riskmandate-and-mend.md), 2026-12-17.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](articles/to-focus-an-agent-contain-it.md), 2026-12-17.
-- [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](articles/fork-my-knee-score.md), 2026-12-17.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
