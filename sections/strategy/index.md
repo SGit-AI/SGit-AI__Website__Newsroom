@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-263 articles, newest first.
+264 articles, newest first.
 
 ## December 2026
 
+- [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../../articles/riskmandate-and-mend.md), 2026-12-17, 8 min.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](../../articles/to-focus-an-agent-contain-it.md), 2026-12-17, 6 min.
 - [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](../../articles/fork-my-knee-score.md), 2026-12-17, 6 min.
 - [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](../../articles/a-terms-analysis-engine.md), 2026-12-17, 8 min.

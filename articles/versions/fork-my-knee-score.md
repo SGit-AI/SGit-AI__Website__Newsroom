@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 1,362 | first published | this release | [current](../fork-my-knee-score.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,362 | first published | [`654a54c9d`](https://github.com/SGit-AI/SGit-AI__Website/commit/654a54c9dfd412d894a3546c909a851b5302cfed) | [current](../fork-my-knee-score.md) |
 
 [← Back to the article](../fork-my-knee-score.md) · [All articles](../index.md)
 

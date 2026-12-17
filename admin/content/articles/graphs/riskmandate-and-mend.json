@@ -1,0 +1,28 @@
+{
+ "slug": "riskmandate-and-mend",
+ "teaser": "Mend.io sees and tests what agents can reach. RiskMandate adds what they are for. Eight ideas, the case inside Mend, and a proof of concept.",
+ "topics": ["agents-and-policy", "startups-and-strategy", "vaults-and-method"],
+ "core_idea": "Mend.io's agent discovery, configuration risk, red teaming and guardrails measure and test what agents can reach; adding the customer's mandate turns the gap into a delta that red teaming can confirm and an owner can decide, recorded in a Licence to Operate and delivered in SGit vaults, proved through a four-phase proof of concept we build.",
+ "nodes": [
+  {"id": "mend", "label": "Mend.io AI security", "kind": "example", "summary": "Discovery, config risk, red teaming, guardrails."},
+  {"id": "mandate", "label": "The mandate question", "kind": "concept", "summary": "What do you want this agent to do?"},
+  {"id": "delta", "label": "Delta confirmed by red teaming", "kind": "method", "summary": "Reach minus mandate, tested."},
+  {"id": "lto", "label": "Countersigned licence", "kind": "claim", "summary": "Mend as an independent reviewer."},
+  {"id": "vault", "label": "Vault delivery", "kind": "method", "summary": "Findings, policies and licences in SGit."},
+  {"id": "poc", "label": "Four-phase proof of concept", "kind": "method", "summary": "Twin, API, red team, licence."}
+ ],
+ "edges": [
+  {"from": "mend", "to": "delta", "rel": "produces"},
+  {"from": "mandate", "to": "delta", "rel": "produces"},
+  {"from": "delta", "to": "lto", "rel": "produces"},
+  {"from": "lto", "to": "vault", "rel": "extends"},
+  {"from": "delta", "to": "poc", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["what-can-your-agent-reach", "to-focus-an-agent-contain-it", "give-your-agents-a-licence", "a-riskmandate-demo", "riskmandate-and-kosmoy"]
+ },
+ "quotes": [
+  {"text": "over 1,000 customers including more than 25% of the Fortune 100", "why": "Mend press release, May 2022."},
+  {"text": "an in-app guardrails solution that enforces security and safety for AI inputs and outputs", "why": "Mend AI release notes."}
+ ]
+}

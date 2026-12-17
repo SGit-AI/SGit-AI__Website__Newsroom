@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 1,544 | first published | this release | [current](../to-focus-an-agent-contain-it.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,544 | first published | [`654a54c9d`](https://github.com/SGit-AI/SGit-AI__Website/commit/654a54c9dfd412d894a3546c909a851b5302cfed) | [current](../to-focus-an-agent-contain-it.md) |
 
 [← Back to the article](../to-focus-an-agent-contain-it.md) · [All articles](../index.md)
 
