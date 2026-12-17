@@ -55,6 +55,303 @@
   ],
   "articles": [
     {
+      "slug": "to-focus-an-agent-contain-it",
+      "title": "To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many \"mistakes\" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/to-focus-an-agent-contain-it.html",
+      "markdown": "https://newsroom.sgit.ai/articles/to-focus-an-agent-contain-it.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/to-focus-an-agent-contain-it.webp",
+      "teaser": "To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "grant",
+        "mandate",
+        "containment",
+        "positioning",
+        "infographics",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "a-riskmandate-demo",
+        "introducing-sharness",
+        "the-first-licences-to-operate",
+        "what-can-your-agent-reach",
+        "drift-is-the-mandate-moving",
+        "the-licence-agent",
+        "give-your-agents-a-licence"
+      ],
+      "links_in": [
+        "a-riskmandate-demo"
+      ],
+      "figures": [
+        {
+          "file": "fc-funnel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-funnel.webp",
+          "caption": "From all a model knows to what one agent may do today: our social agent, as its licence recorded it.",
+          "kind": "figure"
+        },
+        {
+          "file": "fc-mistakes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-mistakes.webp",
+          "caption": "Four kinds of \"mistake\", all real, from our own agents between 6 and 17 December 2026.",
+          "kind": "figure"
+        },
+        {
+          "file": "fc-roles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-roles.webp",
+          "caption": "A role names the job; the behaviour policy names the lane, the guidelines and who signs off.",
+          "kind": "figure"
+        },
+        {
+          "file": "fc-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-flow.webp",
+          "caption": "Before an agent works: its key, four signed reviews, a licence, a ledger row; it expires with the session.",
+          "kind": "figure"
+        },
+        {
+          "file": "fc-lto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-lto.webp",
+          "caption": "A Licence to Operate on one card: RiskMandate's five rows, and how our agents' licences fill them.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "to-focus-an-agent-contain-it",
+        "teaser": "To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "RiskMandate's larger market is agents that are productive in a safe environment where mistakes are expected, many of which are valid actions in the wrong session or moment; because models know a vast and contradictory amount, direction is constraint, and the Agent Behaviour Policy maps the paths while the Licence to Operate records who allowed them; pictures make it understood.",
+        "nodes": [
+          {
+            "id": "markets",
+            "label": "Two markets",
+            "kind": "claim",
+            "summary": "Locked-down, and productive in a safe place."
+          },
+          {
+            "id": "mistakes",
+            "label": "Four kinds of mistake",
+            "kind": "example",
+            "summary": "Wrong, not now, not here, not to be done."
+          },
+          {
+            "id": "design",
+            "label": "Direction is constraint",
+            "kind": "concept",
+            "summary": "Models know a vast, contradictory amount."
+          },
+          {
+            "id": "roles",
+            "label": "A role is not enough",
+            "kind": "concept",
+            "summary": "Lane, guidelines and who signs off."
+          },
+          {
+            "id": "flow",
+            "label": "Licence workflow",
+            "kind": "method",
+            "summary": "Four reviews, a licence, a ledger."
+          },
+          {
+            "id": "card",
+            "label": "Licence on one card",
+            "kind": "example",
+            "summary": "Five rows filled by our licences."
+          }
+        ],
+        "edges": [
+          {
+            "from": "markets",
+            "to": "mistakes",
+            "rel": "produces"
+          },
+          {
+            "from": "mistakes",
+            "to": "design",
+            "rel": "extends"
+          },
+          {
+            "from": "design",
+            "to": "roles",
+            "rel": "produces"
+          },
+          {
+            "from": "roles",
+            "to": "flow",
+            "rel": "extends"
+          },
+          {
+            "from": "flow",
+            "to": "card",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-riskmandate-demo",
+            "the-first-licences-to-operate",
+            "the-licence-agent",
+            "give-your-agents-a-licence",
+            "what-can-your-agent-reach",
+            "drift-is-the-mandate-moving",
+            "introducing-sharness"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A licence with no expiry is not a decision",
+            "why": "riskmandate.ai, Licence to Operate page."
+          },
+          {
+            "text": "drafting and queueing only",
+            "why": "The social agent's licence, 6 December 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fork-my-knee-score",
+      "title": "Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/fork-my-knee-score.html",
+      "markdown": "https://newsroom.sgit.ai/articles/fork-my-knee-score.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/fork-my-knee-score.webp",
+      "teaser": "A fork gives full control at no cost to the original. The catch is maintaining it: the open source tax. Pay someone to keep your version current.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "my-knee-score",
+        "forks",
+        "open-source",
+        "git",
+        "github",
+        "business-model",
+        "maintenance",
+        "personalisation",
+        "health",
+        "article"
+      ],
+      "links_out": [
+        "my-knee-score-next-steps"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "fk-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-layers.webp",
+          "caption": "From the original knee score to a version of my own: each layer starts from the one above.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-rules.webp",
+          "caption": "Who carries what in a fork: full control on one side, the standard for changes on the other.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-tax.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-tax.webp",
+          "caption": "Three ways to keep a personal fork current: maintain it, send it back, or pay for it.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "fork-my-knee-score",
+        "teaser": "A fork gives full control at no cost to the original. The catch is maintaining it: the open source tax. Pay someone to keep your version current.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Forking My Knee Score into a personal account lets one person change, personalise and run it through an agent, at no cost to the original's maintainer, who receives changes only on its own terms; the cost is maintaining the fork through every upstream release, the open source tax, and paying someone to carry that maintenance is a business model for personal versions.",
+        "nodes": [
+          {
+            "id": "fork",
+            "label": "A personal fork",
+            "kind": "example",
+            "summary": "My Knee Score in my own GitHub account."
+          },
+          {
+            "id": "control",
+            "label": "Full control, no overhead",
+            "kind": "concept",
+            "summary": "The forker changes; the original pays nothing."
+          },
+          {
+            "id": "quality",
+            "label": "Maintainer enforces quality",
+            "kind": "concept",
+            "summary": "Signed commits, checks, unchanged scoring."
+          },
+          {
+            "id": "tax",
+            "label": "The open source tax",
+            "kind": "concept",
+            "summary": "Every upstream release is mine to merge."
+          },
+          {
+            "id": "model",
+            "label": "Paid maintenance",
+            "kind": "claim",
+            "summary": "I make the change, someone keeps it current."
+          }
+        ],
+        "edges": [
+          {
+            "from": "fork",
+            "to": "control",
+            "rel": "produces"
+          },
+          {
+            "from": "control",
+            "to": "quality",
+            "rel": "extends"
+          },
+          {
+            "from": "control",
+            "to": "tax",
+            "rel": "produces"
+          },
+          {
+            "from": "tax",
+            "to": "model",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "my-knee-score-next-steps"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Do not change the arithmetic",
+            "why": "My Knee Score README."
+          },
+          {
+            "text": "Red Hat has a longstanding practice of doing work upstream first",
+            "why": "Red Hat blog, 2020."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-terms-analysis-engine",
       "title": "A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used",
       "date": "2026-12-17",
@@ -230,9 +527,12 @@
         "introducing-sharness",
         "the-first-licences-to-operate",
         "the-licence-agent",
-        "give-your-agents-a-licence"
+        "give-your-agents-a-licence",
+        "to-focus-an-agent-contain-it"
       ],
-      "links_in": [],
+      "links_in": [
+        "to-focus-an-agent-contain-it"
+      ],
       "figures": [
         {
           "file": "rm-demo.webp",
@@ -281,6 +581,12 @@
           "url": "https://newsroom.sgit.ai/articles/images/rm-site-lto.webp",
           "caption": "A file in the pack, not a certificate: the licence ships in every published vault, as a template.",
           "kind": "screenshot"
+        },
+        {
+          "file": "fc-lto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-lto.webp",
+          "caption": "The punchline: a Licence to Operate on one card, RiskMandate's five rows filled by our own.",
+          "kind": "figure"
         }
       ],
       "graph": {
@@ -361,7 +667,8 @@
             "the-first-licences-to-operate",
             "the-licence-agent",
             "give-your-agents-a-licence",
-            "introducing-sharness"
+            "introducing-sharness",
+            "to-focus-an-agent-contain-it"
           ],
           "pages": [],
           "sites": []
@@ -537,7 +844,9 @@
         "promptugal-strategy",
         "the-knee-club"
       ],
-      "links_in": [],
+      "links_in": [
+        "fork-my-knee-score"
+      ],
       "figures": [
         {
           "file": "ks-what.webp",
@@ -11903,6 +12212,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "testing-past-dev-on-our-vaults",
         "every-agent-on-the-map-needs-a-licence",
@@ -14267,6 +14577,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
         "skydive-and-real-time-licences",
@@ -14740,6 +15051,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "which-person-answers-for-it",
         "a-pa-for-my-attention",
@@ -60596,6 +60908,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
         "a-container-per-user",
@@ -74832,6 +75145,7 @@
         "behaviour-policies-from-the-checks"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "who-owns-the-record",
@@ -89578,6 +89892,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "to-focus-an-agent-contain-it",
         "newsroom-for-decisions",
         "gpt-6-3-astra",
         "skills-with-teams",

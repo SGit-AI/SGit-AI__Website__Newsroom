@@ -10,7 +10,7 @@
 
 # A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-riskmandate-demo.md) · [newsroom v0.14.354](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policyabplicence-to-operateltodemosharnessagentsgovernancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/a-riskmandate-demo.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policyabplicence-to-operateltodemosharnessagentsgovernancearticle
 
 ***Abstract:** This is the demo of RiskMandate I give, step by step, using the two public sites anyone can follow along on. It starts with one line pasted into Claude or ChatGPT that stops the assistant from saying hello, and climbs through six examples to a bank's refund rule. Then it names the four words of an Agent Behaviour Policy, the ABP: the grant, everything the agent can do; the mandate, what you asked it to do; the delta, what it can do that nobody asked for; and the barrier on each row, from nothing, through a line of text and a setting, to a boundary the agent cannot reach. It shows a policy enforced by the Linux kernel, booted in a browser tab. And it ends with a Licence to Operate, the LtO: a short record that a named person authorised that policy, for an interval, with each condition next to whatever enforces it. Our own agents run under licences issued by a licence agent after four reviewer agents sign off. The ABP is what we sell today; the licence ships as a template; the insurable record is a design.*
 
@@ -107,6 +107,10 @@ Before a new agent session may work, four reviewer agents check it: joiners and 
 
 That is the third of the four phases I described in [Give your agents a licence](give-your-agents-a-licence.md): other agents review it, and a licence agent issues it. The fourth, an independent party that issues or countersigns, is still ahead.
 
+The punchline of the demo is two pictures: a licence on one card, and the workflow that issues it. They answer many of the questions people bring, and they are in [To focus an agent, contain it](to-focus-an-agent-contain-it.md), with why the larger market is agents that are productive in a safe place.
+
+The punchline: a Licence to Operate on one card, RiskMandate's five rows filled by our own.
+
 ## How people start
 
 Every way in starts with a behaviour policy, because a licence needs one underneath it. The site lists four, from a behaviour policy at £500, through worked through with you at £1,500 and your agents mapped at £5,000, to an engagement at £20,000. Payment is not built yet, and the site says so: today every way in starts with a conversation.
@@ -134,6 +138,11 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-risk
 - [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](the-first-licences-to-operate.md) Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.
 - [The licence agent: the second generation of our Licences to Operate, with an agent whose only job is to issue them, four reviewers that put requirements on each other, a ledger per account that is a register of every active agent and one place to stop them, and a badge that shows what an agent may not do](the-licence-agent.md) Our Licences to Operate, second generation: a licence agent, four reviewers, a ledger per account with one halt line, a badge.
 - [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](give-your-agents-a-licence.md) Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.
+- [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](to-focus-an-agent-contain-it.md) To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.
+
+### Continued by
+
+- [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](to-focus-an-agent-contain-it.md) To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 219,
+   "count": 220,
    "secondary_count": 174,
    "series": [
     "nadella-answer",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 92,
-   "secondary_count": 63,
+   "secondary_count": 64,
    "series": [
     "reading-meter",
     "local-news",
@@ -178,20 +178,20 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 154,
-   "secondary_count": 105,
+   "count": 155,
+   "secondary_count": 106,
    "series": [
     "startup-loop"
    ]
   }
  ],
  "topics_today": {
-  "agents-and-policy": 417,
+  "agents-and-policy": 418,
   "vaults-and-method": 149,
   "news-and-evidence": 114,
-  "startups-and-strategy": 285,
+  "startups-and-strategy": 287,
   "graphs-and-knowledge": 55,
-  "site-and-engineering": 186
+  "site-and-engineering": 187
  },
  "vocabulary": [
   {
@@ -202,7 +202,7 @@
    "absorbs": [
     [
      "agent-behaviour-policy",
-     81
+     82
     ],
     [
      "agent-behaviour-policies",
@@ -210,11 +210,11 @@
     ],
     [
      "mandate",
-     6
+     7
     ],
     [
      "grant",
-     2
+     3
     ],
     [
      "delta",
@@ -257,7 +257,7 @@
      1
     ]
    ],
-   "count": 87
+   "count": 88
   },
   {
    "id": "blast-radius",
@@ -275,7 +275,7 @@
     ],
     [
      "containment",
-     2
+     3
     ],
     [
      "observability",
@@ -286,7 +286,7 @@
      2
     ]
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "prompt-injection",
@@ -391,7 +391,7 @@
     ],
     [
      "licence-to-operate",
-     23
+     24
     ],
     [
      "insurance",
@@ -402,7 +402,7 @@
      9
     ]
    ],
-   "count": 56
+   "count": 57
   },
   {
    "id": "threat-modelling",
@@ -1388,7 +1388,7 @@
     ],
     [
      "personalisation",
-     10
+     11
     ],
     [
      "focus",
@@ -1399,7 +1399,7 @@
      12
     ]
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "story-vault",
@@ -1532,7 +1532,7 @@
     ],
     [
      "infographics",
-     5
+     6
     ],
     [
      "gpt-image",
@@ -1547,7 +1547,7 @@
      5
     ]
    ],
-   "count": 82
+   "count": 83
   },
   {
    "id": "agent-readable-web",
@@ -1681,7 +1681,7 @@
    "absorbs": [
     [
      "open-source",
-     81
+     82
     ],
     [
      "long-tail",
@@ -1720,7 +1720,7 @@
      1
     ]
    ],
-   "count": 99
+   "count": 100
   },
   {
    "id": "strategy",
@@ -1742,10 +1742,10 @@
     ],
     [
      "positioning",
-     15
+     16
     ]
    ],
-   "count": 52
+   "count": 53
   },
   {
    "id": "supply-chains",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   676,
+   678,
    "format"
   ],
   [
    "agents",
-   309,
+   310,
    "too broad to choose from"
   ],
   [
@@ -1787,7 +1787,7 @@
   ],
   [
    "riskmandate",
-   99,
+   100,
    "product"
   ],
   [
@@ -1812,7 +1812,7 @@
   ],
   [
    "github",
-   16,
+   17,
    "third-party name with no subject of its own"
   ],
   [
@@ -2569,7 +2569,7 @@
   ],
   [
    "business-model",
-   15
+   16
   ],
   [
    "business-models",
@@ -3553,7 +3553,7 @@
   ],
   [
    "forks",
-   2
+   3
   ],
   [
    "formal-verification",
@@ -3653,7 +3653,7 @@
   ],
   [
    "git",
-   4
+   5
   ],
   [
    "github-actions",
@@ -3773,7 +3773,7 @@
   ],
   [
    "health",
-   8
+   9
   ],
   [
    "health-check",
@@ -4169,7 +4169,7 @@
   ],
   [
    "maintenance",
-   4
+   5
   ],
   [
    "malleable-software",
@@ -4389,7 +4389,7 @@
   ],
   [
    "my-knee-score",
-   3
+   4
   ],
   [
    "myfeeds",
@@ -6487,7 +6487,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 592,
+   "analysis": 594,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6498,10 +6498,75 @@
  },
  "raw_tags": {
   "distinct": 1377,
-  "uses": 6122,
+  "uses": 6142,
   "singletons": 742
  },
  "articles": {
+  "to-focus-an-agent-contain-it": {
+   "desk": "security",
+   "desk2": "strategy",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 8, next Strategy & startups 2",
+   "tags": [
+    "behaviour-policy",
+    "risk-acceptance",
+    "blast-radius",
+    "strategy",
+    "the-newsroom"
+   ],
+   "products": [
+    "riskmandate"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1429,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "Two markets",
+    "\"Mistakes\", in quotes",
+    "By design",
+    "Map the grant, then calibrate",
+    "A role is not enough",
+    "Before an agent comes online",
+    "The licence, on one card",
+    "How we should demo this",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
+  "fork-my-knee-score": {
+   "desk": "strategy",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 5, next The future of news 2",
+   "tags": [
+    "open-source",
+    "personas"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1281,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "From the baseline to my version",
+    "What a fork is",
+    "Why forks are how open source scales",
+    "The catch: the open source tax",
+    "Pay to have it maintained",
+    "What my fork has to change",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "a-terms-analysis-engine": {
    "desk": "vaults",
    "desk2": "strategy",
@@ -6550,7 +6615,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1730,
+   "words": 1799,
    "minutes": 8,
    "headings": [
     "In short",

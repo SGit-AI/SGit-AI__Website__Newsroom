@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 2,143 | first published | this release | [current](../a-terms-analysis-engine.md) |
+| **v1.0.0** | 2026-12-17 | published | 2,143 | first published | [`a6b61f968`](https://github.com/SGit-AI/SGit-AI__Website/commit/a6b61f96844f06deb014dab05eb7d7fd351885ff) | [current](../a-terms-analysis-engine.md) |
 
 [← Back to the article](../a-terms-analysis-engine.md) · [All articles](../index.md)
 

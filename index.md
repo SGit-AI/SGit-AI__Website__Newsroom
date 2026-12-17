@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.354 · 683 articles since 2026-08-17; the newest is 2026-12-17. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 685 articles since 2026-08-17; the newest is 2026-12-17. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), 2026-12-17, 8 min. A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.
+- [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](articles/to-focus-an-agent-contain-it.md), 2026-12-17, 6 min. To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.
 
 ## Five more
 
+- [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), Startups & strategy, 2026-12-17, 8 min.
+- [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](articles/a-riskmandate-demo.md), Startups & strategy, 2026-12-17, 8 min.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), Agent security & behaviour policies, 2026-12-16, 5 min.
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](articles/my-knee-score-next-steps.md), Startups & strategy, 2026-12-16, 9 min.
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), Agent security & behaviour policies, 2026-12-16, 9 min.
-- [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), The future of news, 2026-12-16, 10 min.
-- [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](articles/building-tools-is-the-rule.md), Startups & strategy, 2026-12-16, 8 min.
 
 ## The last five days
 
-### Thursday 17 December 2026 (2 articles)
+### Thursday 17 December 2026 (4 articles)
 
+- Startups & strategy: [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](articles/to-focus-an-agent-contain-it.md), 6 min.
+- Startups & strategy: [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](articles/fork-my-knee-score.md), 6 min.
 - Startups & strategy: [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), 8 min.
 - Startups & strategy: [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](articles/a-riskmandate-demo.md), 8 min.
 
@@ -123,13 +125,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (261)
+### [Startups & strategy](sections/strategy/index.md) (263)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](articles/to-focus-an-agent-contain-it.md), 2026-12-17.
+- [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](articles/fork-my-knee-score.md), 2026-12-17.
 - [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), 2026-12-17.
 - [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](articles/a-riskmandate-demo.md), 2026-12-17.
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](articles/my-knee-score-next-steps.md), 2026-12-16.
-- [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](articles/building-tools-is-the-rule.md), 2026-12-16.
-- [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), 2026-12-16.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

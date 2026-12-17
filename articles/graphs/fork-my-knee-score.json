@@ -1,0 +1,100 @@
+{
+  "slug": "fork-my-knee-score",
+  "teaser": "A fork gives full control at no cost to the original. The catch is maintaining it: the open source tax. Pay someone to keep your version current.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Forking My Knee Score into a personal account lets one person change, personalise and run it through an agent, at no cost to the original's maintainer, who receives changes only on its own terms; the cost is maintaining the fork through every upstream release, the open source tax, and paying someone to carry that maintenance is a business model for personal versions.",
+  "nodes": [
+    {
+      "id": "fork",
+      "label": "A personal fork",
+      "kind": "example",
+      "summary": "My Knee Score in my own GitHub account."
+    },
+    {
+      "id": "control",
+      "label": "Full control, no overhead",
+      "kind": "concept",
+      "summary": "The forker changes; the original pays nothing."
+    },
+    {
+      "id": "quality",
+      "label": "Maintainer enforces quality",
+      "kind": "concept",
+      "summary": "Signed commits, checks, unchanged scoring."
+    },
+    {
+      "id": "tax",
+      "label": "The open source tax",
+      "kind": "concept",
+      "summary": "Every upstream release is mine to merge."
+    },
+    {
+      "id": "model",
+      "label": "Paid maintenance",
+      "kind": "claim",
+      "summary": "I make the change, someone keeps it current."
+    }
+  ],
+  "edges": [
+    {
+      "from": "fork",
+      "to": "control",
+      "rel": "produces"
+    },
+    {
+      "from": "control",
+      "to": "quality",
+      "rel": "extends"
+    },
+    {
+      "from": "control",
+      "to": "tax",
+      "rel": "produces"
+    },
+    {
+      "from": "tax",
+      "to": "model",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "my-knee-score-next-steps"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Do not change the arithmetic",
+      "why": "My Knee Score README."
+    },
+    {
+      "text": "Red Hat has a longstanding practice of doing work upstream first",
+      "why": "Red Hat blog, 2020."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fk-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fk-layers.webp",
+      "caption": "From the original knee score to a version of my own: each layer starts from the one above.",
+      "kind": "figure"
+    },
+    {
+      "file": "fk-rules.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fk-rules.webp",
+      "caption": "Who carries what in a fork: full control on one side, the standard for changes on the other.",
+      "kind": "figure"
+    },
+    {
+      "file": "fk-tax.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fk-tax.webp",
+      "caption": "Three ways to keep a personal fork current: maintain it, send it back, or pay for it.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "to-focus-an-agent-contain-it",
+  "teaser": "To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "RiskMandate's larger market is agents that are productive in a safe environment where mistakes are expected, many of which are valid actions in the wrong session or moment; because models know a vast and contradictory amount, direction is constraint, and the Agent Behaviour Policy maps the paths while the Licence to Operate records who allowed them; pictures make it understood.",
+  "nodes": [
+    {
+      "id": "markets",
+      "label": "Two markets",
+      "kind": "claim",
+      "summary": "Locked-down, and productive in a safe place."
+    },
+    {
+      "id": "mistakes",
+      "label": "Four kinds of mistake",
+      "kind": "example",
+      "summary": "Wrong, not now, not here, not to be done."
+    },
+    {
+      "id": "design",
+      "label": "Direction is constraint",
+      "kind": "concept",
+      "summary": "Models know a vast, contradictory amount."
+    },
+    {
+      "id": "roles",
+      "label": "A role is not enough",
+      "kind": "concept",
+      "summary": "Lane, guidelines and who signs off."
+    },
+    {
+      "id": "flow",
+      "label": "Licence workflow",
+      "kind": "method",
+      "summary": "Four reviews, a licence, a ledger."
+    },
+    {
+      "id": "card",
+      "label": "Licence on one card",
+      "kind": "example",
+      "summary": "Five rows filled by our licences."
+    }
+  ],
+  "edges": [
+    {
+      "from": "markets",
+      "to": "mistakes",
+      "rel": "produces"
+    },
+    {
+      "from": "mistakes",
+      "to": "design",
+      "rel": "extends"
+    },
+    {
+      "from": "design",
+      "to": "roles",
+      "rel": "produces"
+    },
+    {
+      "from": "roles",
+      "to": "flow",
+      "rel": "extends"
+    },
+    {
+      "from": "flow",
+      "to": "card",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-riskmandate-demo",
+      "the-first-licences-to-operate",
+      "the-licence-agent",
+      "give-your-agents-a-licence",
+      "what-can-your-agent-reach",
+      "drift-is-the-mandate-moving",
+      "introducing-sharness"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A licence with no expiry is not a decision",
+      "why": "riskmandate.ai, Licence to Operate page."
+    },
+    {
+      "text": "drafting and queueing only",
+      "why": "The social agent's licence, 6 December 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fc-funnel.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-funnel.webp",
+      "caption": "From all a model knows to what one agent may do today: our social agent, as its licence recorded it.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-mistakes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-mistakes.webp",
+      "caption": "Four kinds of \"mistake\", all real, from our own agents between 6 and 17 December 2026.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-roles.webp",
+      "caption": "A role names the job; the behaviour policy names the lane, the guidelines and who signs off.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-flow.webp",
+      "caption": "Before an agent works: its key, four signed reviews, a licence, a ledger row; it expires with the session.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-lto.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-lto.webp",
+      "caption": "A Licence to Operate on one card: RiskMandate's five rows, and how our agents' licences fill them.",
+      "kind": "figure"
+    }
+  ]
+}

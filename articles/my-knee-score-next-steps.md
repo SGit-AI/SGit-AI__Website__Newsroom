@@ -148,6 +148,10 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#my-
 - [The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example](promptugal-strategy.md) PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.
 - [The knee club: Chim Gupte's idea of a package of discounted scans and blood tests, a personalised knee passport, KneeSchool and My Knee Score, for patients and for the people who refer them](the-knee-club.md) The knee club: discounted scans and blood tests, a knee passport, KneeSchool and My Knee Score, for patients and referrers.
 
+### Continued by
+
+- [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](fork-my-knee-score.md) A fork gives full control at no cost to the original. The catch is maintaining it: the open source tax. Pay someone to keep your version current.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 682 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=682)

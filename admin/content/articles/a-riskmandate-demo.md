@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: This is the demo of RiskMandate I give, step by step, using the two public sites anyone can follow along on. It starts with one line pasted into Claude or ChatGPT that stops the assistant from saying hello, and climbs through six examples to a bank's refund rule. Then it names the four words of an Agent Behaviour Policy, the ABP: the grant, everything the agent can do; the mandate, what you asked it to do; the delta, what it can do that nobody asked for; and the barrier on each row, from nothing, through a line of text and a setting, to a boundary the agent cannot reach. It shows a policy enforced by the Linux kernel, booted in a browser tab. And it ends with a Licence to Operate, the LtO: a short record that a named person authorised that policy, for an interval, with each condition next to whatever enforces it. Our own agents run under licences issued by a licence agent after four reviewer agents sign off. The ABP is what we sell today; the licence ships as a template; the insurable record is a design.
-version: v0.14.354
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, abp, licence-to-operate, lto, demo, sharness, agents, governance, article
 status: published
@@ -104,6 +104,10 @@ The end of the demo is our own estate, because we run on this. On 6 December our
 Before a new agent session may work, four reviewer agents check it: joiners and leavers, behaviour policy, security, and the accountant. Each review is a JSON file in a commit signed with the reviewer's own key. The licence agent's tool refuses to issue unless all four pass. Every licence goes into a ledger, which is a register of which agents are active, who said so, and until when.
 
 That is the third of the four phases I described in [Give your agents a licence](/articles/give-your-agents-a-licence.html): other agents review it, and a licence agent issues it. The fourth, an independent party that issues or countersigns, is still ahead.
+
+The punchline of the demo is two pictures: a licence on one card, and the workflow that issues it. They answer many of the questions people bring, and they are in [To focus an agent, contain it](/articles/to-focus-an-agent-contain-it.html), with why the larger market is agents that are productive in a safe place.
+
+!shot fc-lto.webp | images/ | The punchline: a Licence to Operate on one card, RiskMandate's five rows filled by our own. | figure
 
 ## How people start {#start}
 
