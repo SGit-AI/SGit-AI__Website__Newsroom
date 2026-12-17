@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A clinician I am working with pointed me to three standard questionnaires for the back and for general health. Before building anything on them, I want a delivery that does one thing first: a debrief of what already exists for each, and then a semantic knowledge graph of all three, as JSON files in a vault, with a client-side database and the overlap between the three mapped out. Research for this brief shows the work is uneven. The pain scale is well coded, the Oswestry and SF-36 families are partly coded, and the Bournemouth Questionnaire has no machine-readable form at all. The cross-instrument layer, where the three meet, does not exist anywhere we looked. That gap is the value.
-version: v999.0.0
+version: v0.14.361
 license: https://creativecommons.org/licenses/by/4.0/
 tags: health, knowledge-graph, ontology, oswestry, rand-36, sf-36, bournemouth-questionnaire, icf, loinc, vaults, agile-cells, delivery, brief, article
 status: published

@@ -10,7 +10,7 @@
 
 # Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-brief-for-storage-speed-experiments-on-google-drive.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · google-drivegoogle-sheetsperformanceexperimentssqlitejsonappend-lanelocal-firstversion-controlhealthbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-brief-for-storage-speed-experiments-on-google-drive.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · google-drivegoogle-sheetsperformanceexperimentssqlitejsonappend-lanelocal-firstversion-controlhealthbriefarticle
 
 ***Abstract:** The health sites keep each person's answers in a Google Sheet they own, with small settings files in Drive's hidden app folder. It works, but loading feels slow. Reading the code shows why it might be: opening your data makes eight requests to Google one after another, and saving one answer makes ten. This brief asks the agent that keeps Sovereign Drive to measure, not guess: the same synthetic data stored as a Sheet, as JSON files, as an append lane of tiny files merged into larger ones, as a SQLite database, and behind a copy in the browser. It also covers reading Docs and Slides, what each design gives for backups and version history, and Google's published limits.*
 

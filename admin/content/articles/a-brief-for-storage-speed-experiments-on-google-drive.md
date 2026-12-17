@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The health sites keep each person's answers in a Google Sheet they own, with small settings files in Drive's hidden app folder. It works, but loading feels slow. Reading the code shows why it might be: opening your data makes eight requests to Google one after another, and saving one answer makes ten. This brief asks the agent that keeps Sovereign Drive to measure, not guess: the same synthetic data stored as a Sheet, as JSON files, as an append lane of tiny files merged into larger ones, as a SQLite database, and behind a copy in the browser. It also covers reading Docs and Slides, what each design gives for backups and version history, and Google's published limits.
-version: v999.0.0
+version: v0.14.361
 license: https://creativecommons.org/licenses/by/4.0/
 tags: google-drive, google-sheets, performance, experiments, sqlite, json, append-lane, local-first, version-control, health, brief, article
 status: published

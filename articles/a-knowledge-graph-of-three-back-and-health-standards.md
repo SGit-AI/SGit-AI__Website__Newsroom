@@ -10,7 +10,7 @@
 
 # A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-knowledge-graph-of-three-back-and-health-standards.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · healthknowledge-graphontologyoswestryrand-36sf-36bournemouth-questionnaireicfloincvaultsagile-cellsdeliverybriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-knowledge-graph-of-three-back-and-health-standards.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · healthknowledge-graphontologyoswestryrand-36sf-36bournemouth-questionnaireicfloincvaultsagile-cellsdeliverybriefarticle
 
 ***Abstract:** A clinician I am working with pointed me to three standard questionnaires for the back and for general health. Before building anything on them, I want a delivery that does one thing first: a debrief of what already exists for each, and then a semantic knowledge graph of all three, as JSON files in a vault, with a client-side database and the overlap between the three mapped out. Research for this brief shows the work is uneven. The pain scale is well coded, the Oswestry and SF-36 families are partly coded, and the Bournemouth Questionnaire has no machine-readable form at all. The cross-instrument layer, where the three meet, does not exist anywhere we looked. That gap is the value.*
 

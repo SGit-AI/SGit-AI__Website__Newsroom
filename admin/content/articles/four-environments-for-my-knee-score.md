@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: My Knee Score now runs in three places: my personal fork, where I experiment; our repository, which deploys to mykneescore.health.sovereignweb.site; and, next, the owner's own GitHub organisation, which should hold production and the real domain. This brief turns that into four environments, dev, QA, pre-prod and prod, with one rule: a release reaches production only as a pull request into the owner's repository, tested there and merged by them. It is sovereignty made practical, a second line of security review, and resilience if any one organisation goes away. It also asks for the same site on Cloudflare, Google Cloud and Lovable, and lists what the owner needs to set up.
-version: v999.0.0
+version: v0.14.361
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, environments, devops, github, forks, pull-requests, security, sovereignty, cloudflare, google-cloud, brief, article
 status: published
