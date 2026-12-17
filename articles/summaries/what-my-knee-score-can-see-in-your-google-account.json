@@ -1,0 +1,110 @@
+{
+ "slug": "what-my-knee-score-can-see-in-your-google-account",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 103,
+   "line": "When you save a result on My Knee Score…",
+   "para": "When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 136,
+   "line": "Saving on My Knee Score asks Google for identity plus two narrow Drive permissions, and nothing else.",
+   "para": "Google rates both non-sensitive; answers are encrypted in the browser and kept in the person's own Drive.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why this matters",
+   "words": 161,
+   "line": "Signing in is only for saving results; the test works without it.",
+   "para": "OAuth lets a site ask for specific permissions; the choice of which ones is what matters.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "consent",
+   "label": "What you see when you sign in",
+   "words": 125,
+   "line": "Google's consent window lists two Drive permissions, each with its own tick box.",
+   "para": "Identity is asked first; Drive only on saving, and a token granting more or less is refused.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "permissions",
+   "label": "The two permissions in plain words",
+   "words": 184,
+   "line": "drive.appdata is a hidden folder only the app can see; drive.file covers only files the app creates.",
+   "para": "The full drive scope, all your Drive files, is not asked for.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "google",
+   "label": "Why Google rates this non-sensitive",
+   "words": 227,
+   "line": "Google sorts permissions into non-sensitive, sensitive and restricted, with more checks at each level.",
+   "para": "Both scopes are non-sensitive; Google's verification page says no further verification is required.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "where",
+   "label": "Where your results live",
+   "words": 152,
+   "line": "Each result is a row in a spreadsheet in the person's Drive, every answer encrypted in the browser.",
+   "para": "The key sits in the hidden folder; there is no server or database of the site's own.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "journey",
+   "label": "A year of my own knee",
+   "words": 131,
+   "line": "Dinis shares his own scores, 48 in February to 84 in December 2026, first tracked with Chim Gupte.",
+   "para": "A second account shows nothing, because each account sees only its own Drive.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits-of-protection",
+   "label": "What this protects, and what it does not",
+   "words": 189,
+   "line": "It protects answers from people who see the spreadsheet, the site's operators and other apps.",
+   "para": "It does not hide them from Google, whose account holds the key in clear.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "revoke",
+   "label": "How to take it back",
+   "words": 114,
+   "line": "Results, the hidden key and the access can each be removed by the person.",
+   "para": "Steps: delete in My area or Drive; Manage apps, Delete hidden app data; remove third-party access.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "faq",
+   "label": "For the My Knee Score team",
+   "words": 145,
+   "line": "Answers for the My Knee Score team: nothing comes to us, other files are out of reach.",
+   "para": "Google verified branding and needs no further review; that is not a certification.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 55,
+   "line": "Not hidden from Google, no security review cited, and Google's wording may change.",
+   "para": "The site is in beta.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 78,
+   "line": "Screenshots of 17 December 2026, Google's Drive scope and app data guides.",
+   "para": "The site's privacy page and public code, read the same day.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

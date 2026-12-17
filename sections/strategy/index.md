@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-265 articles, newest first.
+266 articles, newest first.
 
 ## December 2026
 
+- [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](../../articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17, 9 min.
 - ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](../../articles/be-there-to-catch-the-fall.md), 2026-12-17, 6 min.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../../articles/riskmandate-and-mend.md), 2026-12-17, 12 min.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](../../articles/to-focus-an-agent-contain-it.md), 2026-12-17, 7 min.

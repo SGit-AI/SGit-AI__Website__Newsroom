@@ -55,6 +55,176 @@
   ],
   "articles": [
     {
+      "slug": "what-my-knee-score-can-see-in-your-google-account",
+      "title": "What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-my-knee-score-can-see-in-your-google-account.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-my-knee-score-can-see-in-your-google-account.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-my-knee-score-can-see-in-your-google-account.webp",
+      "teaser": "Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.",
+      "topics": [
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "my-knee-score",
+        "google",
+        "oauth",
+        "google-drive",
+        "privacy",
+        "permissions",
+        "security",
+        "health",
+        "explainer",
+        "article"
+      ],
+      "links_out": [
+        "my-knee-score-online",
+        "fork-my-knee-score",
+        "my-knee-score-next-steps"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gs-reach.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-reach.webp",
+          "caption": "What My Knee Score can reach in your Google account, and the larger part it cannot.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-consent.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-consent.webp",
+          "caption": "Google's own consent window: two Drive permissions, each with its own tick box. Email address removed.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-flow.webp",
+          "caption": "Where a saved result goes: sign in, two permissions, encrypted in your browser, into your own Drive.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-ladder.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-ladder.webp",
+          "caption": "Google's three levels for Drive permissions; My Knee Score uses only the non-sensitive one.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-scopes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-scopes.webp",
+          "caption": "The app's Google Cloud data access page: two non-sensitive Drive scopes, nothing else. Project hidden.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-verified.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-verified.webp",
+          "caption": "Google's verification centre: branding verified, and no further verification required. Project hidden.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-chart.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-chart.webp",
+          "caption": "My own Short Knee Score over 2026: 48 in February, 84 in December. Shared with my consent.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-report.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-report.webp",
+          "caption": "One saved result: the score of 84 and its ten answers, read back from my Drive.",
+          "kind": "figure"
+        },
+        {
+          "file": "gs-empty.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gs-empty.webp",
+          "caption": "A second Google account: no results, because nothing was saved in that account's Drive.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "what-my-knee-score-can-see-in-your-google-account",
+        "teaser": "Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.",
+        "topics": [
+          "site-and-engineering",
+          "news-and-evidence"
+        ],
+        "core_idea": "My Knee Score asks Google only for identity and two non-sensitive Drive scopes, its own hidden folder and the files it creates, so it cannot reach email, photos or other files and needs no further Google verification; answers are encrypted in the browser into a spreadsheet the person owns, with the key in the same account, which protects against viewers of the file but not against Google.",
+        "nodes": [
+          {
+            "id": "scopes",
+            "label": "Two narrow Drive scopes",
+            "kind": "concept",
+            "summary": "drive.appdata and drive.file only."
+          },
+          {
+            "id": "tier",
+            "label": "Non-sensitive tier",
+            "kind": "example",
+            "summary": "Google needs no further verification."
+          },
+          {
+            "id": "own",
+            "label": "Data in your own Drive",
+            "kind": "concept",
+            "summary": "No server of ours; encrypted answers."
+          },
+          {
+            "id": "limit",
+            "label": "Not secret from Google",
+            "kind": "claim",
+            "summary": "The key sits in the same account."
+          },
+          {
+            "id": "revoke",
+            "label": "You can take it back",
+            "kind": "concept",
+            "summary": "Delete results, hidden data, access."
+          }
+        ],
+        "edges": [
+          {
+            "from": "scopes",
+            "to": "tier",
+            "rel": "produces"
+          },
+          {
+            "from": "scopes",
+            "to": "own",
+            "rel": "extends"
+          },
+          {
+            "from": "own",
+            "to": "limit",
+            "rel": "contrasts"
+          },
+          {
+            "from": "own",
+            "to": "revoke",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "my-knee-score-online",
+            "my-knee-score-next-steps",
+            "fork-my-knee-score"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Verification is not required since your app is not requesting any sensitive or restricted scopes.",
+            "why": "Google Cloud verification centre."
+          },
+          {
+            "text": "This folder is only accessible by your app and its contents are hidden from the user and from other Google Drive apps.",
+            "why": "Google Drive API guide."
+          }
+        ]
+      }
+    },
+    {
       "slug": "be-there-to-catch-the-fall",
       "title": "\"Be there to catch the fall: Suno blinks, ACE Music plays Mozart\"",
       "date": "2026-12-17",
@@ -764,7 +934,9 @@
       "links_out": [
         "my-knee-score-next-steps"
       ],
-      "links_in": [],
+      "links_in": [
+        "what-my-knee-score-can-see-in-your-google-account"
+      ],
       "figures": [
         {
           "file": "fk-layers.webp",
@@ -1403,6 +1575,7 @@
         "the-knee-club"
       ],
       "links_in": [
+        "what-my-knee-score-can-see-in-your-google-account",
         "fork-my-knee-score"
       ],
       "figures": [
@@ -8490,6 +8663,7 @@
         "the-economics-of-a-health-cell"
       ],
       "links_in": [
+        "what-my-knee-score-can-see-in-your-google-account",
         "my-knee-score-next-steps",
         "the-knee-club",
         "the-economics-of-a-health-cell",

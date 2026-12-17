@@ -124,6 +124,10 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#for
 
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](my-knee-score-next-steps.md) My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.
 
+### Continued by
+
+- [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](what-my-knee-score-can-see-in-your-google-account.md) Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 687 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=687)

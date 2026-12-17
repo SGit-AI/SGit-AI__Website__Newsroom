@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-17 | minor | 2,801 | +960 / −0 words; 1 changed, 33 added, 0 removed paragraphs | this release | [what changed](riskmandate-and-mend/v1.1.0.md) · [current](../riskmandate-and-mend.md) |
-| **v1.0.1** | 2026-12-17 | patch | 1,841 | front matter only (the text is unchanged) | [`15b78161c`](https://github.com/SGit-AI/SGit-AI__Website/commit/15b78161cd69f4fef37966ae0b384c43f4b1061b) | [what changed](riskmandate-and-mend/v1.0.1.md) |
-| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | [`e2ade16f6`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2ade16f6bd8aa6ec31df89bcb0a26a42efea04e) |  |
+| **v1.1.0** | 2026-12-17 | minor | 2,801 | +960 / −0 words; 1 changed, 33 added, 0 removed paragraphs | [`b202cbdbf`](https://github.com/SGit-AI/SGit-AI__Website/commit/b202cbdbf2b2a1372b8e518a527963716f2224db) | [what changed](riskmandate-and-mend/v1.1.0.md) · [current](../riskmandate-and-mend.md) |
+| **v1.0.1** | 2026-12-17 | patch | 1,841 | front matter only (the text is unchanged) | [`46a8f3407`](https://github.com/SGit-AI/SGit-AI__Website/commit/46a8f3407e41ed77eca3ded647a70913dd2d7da8) | [what changed](riskmandate-and-mend/v1.0.1.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | [`5a769e2cf`](https://github.com/SGit-AI/SGit-AI__Website/commit/5a769e2cf951b58813424badd72f2d8e51660deb) |  |
 
 [← Back to the article](../riskmandate-and-mend.md) · [All articles](../index.md)
 

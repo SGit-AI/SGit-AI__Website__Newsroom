@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-17 | minor | 2,010 | +74 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`08ccb1f61`](https://github.com/SGit-AI/SGit-AI__Website/commit/08ccb1f61da36aaa7ad91b2b8d5392050bac5c84) | [what changed](a-riskmandate-demo/v1.1.0.md) · [current](../a-riskmandate-demo.md) |
+| **v1.1.0** | 2026-12-17 | minor | 2,010 | +74 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`2b80ad5f9`](https://github.com/SGit-AI/SGit-AI__Website/commit/2b80ad5f949341f83fddf2d7cd47d08a9d0263bb) | [what changed](a-riskmandate-demo/v1.1.0.md) · [current](../a-riskmandate-demo.md) |
 | **v1.0.1** | 2026-12-17 | patch | 1,936 | front matter only (the text is unchanged) | [`c2c509467`](https://github.com/SGit-AI/SGit-AI__Website/commit/c2c50946756ac35ae9c4ff9f071a5d04c6c2fb7b) | [what changed](a-riskmandate-demo/v1.0.1.md) |
 | **v1.0.0** | 2026-12-17 | published | 1,936 | first published | [`c808df677`](https://github.com/SGit-AI/SGit-AI__Website/commit/c808df6777008bf334868b7a51ea41763f206991) |  |
 

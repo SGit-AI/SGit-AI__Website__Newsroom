@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-17 | minor | 1,806 | +262 / −0 words; 0 changed, 10 added, 0 removed paragraphs | this release | [what changed](to-focus-an-agent-contain-it/v1.1.0.md) · [current](../to-focus-an-agent-contain-it.md) |
-| **v1.0.1** | 2026-12-17 | patch | 1,544 | front matter only (the text is unchanged) | [`e518622e9`](https://github.com/SGit-AI/SGit-AI__Website/commit/e518622e9591862cfb86ef898dfb20686542536b) | [what changed](to-focus-an-agent-contain-it/v1.0.1.md) |
-| **v1.0.0** | 2026-12-17 | published | 1,544 | first published | [`08ccb1f61`](https://github.com/SGit-AI/SGit-AI__Website/commit/08ccb1f61da36aaa7ad91b2b8d5392050bac5c84) |  |
+| **v1.1.0** | 2026-12-17 | minor | 1,806 | +262 / −0 words; 0 changed, 10 added, 0 removed paragraphs | [`b202cbdbf`](https://github.com/SGit-AI/SGit-AI__Website/commit/b202cbdbf2b2a1372b8e518a527963716f2224db) | [what changed](to-focus-an-agent-contain-it/v1.1.0.md) · [current](../to-focus-an-agent-contain-it.md) |
+| **v1.0.1** | 2026-12-17 | patch | 1,544 | front matter only (the text is unchanged) | [`3724c7237`](https://github.com/SGit-AI/SGit-AI__Website/commit/3724c7237c3d21839956341e354be8c71959b616) | [what changed](to-focus-an-agent-contain-it/v1.0.1.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,544 | first published | [`2b80ad5f9`](https://github.com/SGit-AI/SGit-AI__Website/commit/2b80ad5f949341f83fddf2d7cd47d08a9d0263bb) |  |
 
 [← Back to the article](../to-focus-an-agent-contain-it.md) · [All articles](../index.md)
 
