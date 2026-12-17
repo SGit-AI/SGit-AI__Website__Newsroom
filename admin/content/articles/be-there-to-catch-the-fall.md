@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: "Two Mozart melodies, public domain for over two centuries, were blocked on Suno as copyrighted recordings. ACE Music took the score and made the songs. Suno has reasons to be careful; that care leaves room for whoever is ready."
-version: v999.0.0
+version: v0.14.357
 license: https://creativecommons.org/licenses/by/4.0/
 tags: [music, copyright, ai, suno, ace-music, startups, strategy]
 status: published

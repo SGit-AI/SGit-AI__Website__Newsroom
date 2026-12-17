@@ -10,7 +10,7 @@
 
 # "Be there to catch the fall: Suno blinks, ACE Music plays Mozart"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/be-there-to-catch-the-fall.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · [musiccopyrightaisunoace-musicstartupsstrategy]
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/be-there-to-catch-the-fall.md) · [newsroom v0.14.357](https://newsroom.sgit.ai/admin/versions.html) · [musiccopyrightaisunoace-musicstartupsstrategy]
 
 ***Abstract:** "Two Mozart melodies, public domain for over two centuries, were blocked on Suno as copyrighted recordings. ACE Music took the score and made the songs. Suno has reasons to be careful; that care leaves room for whoever is ready."*
 
