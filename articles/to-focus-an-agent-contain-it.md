@@ -10,7 +10,7 @@
 
 # To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/to-focus-an-agent-contain-it.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operategrantmandatecontainmentpositioninginfographicsagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/to-focus-an-agent-contain-it.md) · [newsroom v0.14.358](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operategrantmandatecontainmentpositioninginfographicsagentsarticle
 
 ***Abstract:** RiskMandate can handle locked-down environments, but that is not the main market. The main market is letting agents be productive in a safe environment, where we know they will make mistakes and hallucinate. And many of those "mistakes" are valid actions, just not in this session, at this moment. A model knows a vast amount, some of it contradictory; giving it direction is constraining it. The Agent Behaviour Policy maps those paths, the Licence to Operate records who allowed them, and the visuals are what make it click.*
 

@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: Mend.io is an application security company, formerly WhiteSource, with SCA, SAST, containers and Renovate, which has built a strong set of AI and agentic security features: agent discovery with their tools and MCP servers, an AI inventory, agent configuration risk, red teaming and runtime guardrails. It can see and test what agents can reach. RiskMandate adds the question Mend can ask its customers: what do you want this agent to do? This brief maps the two, proposes eight ideas and a loop, makes the case for it inside Mend, and plans a proof of concept that we build.
-version: v999.0.0
+version: v0.14.358
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, mend, appsec, agentic-security, partnership, proof-of-concept, licence-to-operate, sgit, vaults, article
 status: published

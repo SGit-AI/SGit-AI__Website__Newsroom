@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: Now that My Knee Score is live, the next step is a fork: a copy of it in my own GitHub account, where I can change it, give it my UX, keep my data, and run it through Claude or ChatGPT. Forks are how open source scales: the person who forks has full control without any overhead for the original, and the maintainer is only on the receiving end of changes, on its own terms. The catch is that a fork has to be maintained. That cost, the open source tax, is where a business model sits: I make the change, and I pay someone to keep it current.
-version: v999.0.0
+version: v0.14.358
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, forks, open-source, git, github, business-model, maintenance, personalisation, health, article
 status: published
