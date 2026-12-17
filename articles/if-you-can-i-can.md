@@ -113,6 +113,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#if-you
 
 ### Continued by
 
+- [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](a-terms-analysis-engine.md) A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](google-rules-for-ai-agents-on-gmail.md) Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.
 
 [All articles](index.md) · [All graphs](graphs.md)

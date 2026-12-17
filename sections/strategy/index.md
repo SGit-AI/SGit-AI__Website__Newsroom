@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-259 articles, newest first.
+261 articles, newest first.
 
 ## December 2026
 
+- [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](../../articles/a-terms-analysis-engine.md), 2026-12-17, 8 min.
+- [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](../../articles/a-riskmandate-demo.md), 2026-12-17, 8 min.
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](../../articles/my-knee-score-next-steps.md), 2026-12-16, 9 min.
 - [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](../../articles/building-tools-is-the-rule.md), 2026-12-16, 8 min.
 - [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](../../articles/testing-past-dev-on-our-vaults.md), 2026-12-16, 14 min.

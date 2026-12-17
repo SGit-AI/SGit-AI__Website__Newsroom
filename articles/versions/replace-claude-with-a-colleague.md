@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-16 | published | 1,339 | first published | this release | [current](../replace-claude-with-a-colleague.md) |
+| **v1.0.0** | 2026-12-16 | published | 1,339 | first published | [`c62331dcc`](https://github.com/SGit-AI/SGit-AI__Website/commit/c62331dcca0ff5945bdeb728aa295ea890cdb967) | [current](../replace-claude-with-a-colleague.md) |
 
 [← Back to the article](../replace-claude-with-a-colleague.md) · [All articles](../index.md)
 

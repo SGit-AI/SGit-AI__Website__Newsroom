@@ -1,0 +1,28 @@
+{
+ "slug": "a-terms-analysis-engine",
+ "teaser": "A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.",
+ "topics": ["vaults-and-method", "graphs-and-knowledge", "agents-and-policy"],
+ "core_idea": "An engine that snapshots terms, maps each clause to a fixed set of questions and checks every quote can show whether licences, NDAs, SLAs and API terms go both ways; a worked example of 18 documents in a public vault finds the mutual NDA symmetric and the SLAs and Google's AI addendum one-way, and the service would get cheaper with use.",
+ "nodes": [
+  {"id": "asym", "label": "Asymmetry of understanding", "kind": "concept", "summary": "People accept terms they do not understand."},
+  {"id": "engine", "label": "Terms analysis engine", "kind": "method", "summary": "Snapshot, clauses, map, check, compare, publish."},
+  {"id": "vault", "label": "The terms map vault", "kind": "example", "summary": "18 documents, 9 questions, checked quotes."},
+  {"id": "formal", "label": "Formal symmetry", "kind": "concept", "summary": "Same words for all, but only the writer benefits."},
+  {"id": "service", "label": "Per-use service", "kind": "claim", "summary": "A library that makes each reading cheaper."},
+  {"id": "value", "label": "A value tree", "kind": "concept", "summary": "Route reward back to who added the value."}
+ ],
+ "edges": [
+  {"from": "asym", "to": "engine", "rel": "produces"},
+  {"from": "engine", "to": "vault", "rel": "produces"},
+  {"from": "vault", "to": "formal", "rel": "produces"},
+  {"from": "engine", "to": "service", "rel": "extends"},
+  {"from": "vault", "to": "value", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["if-you-can-i-can", "google-rules-for-ai-agents-on-gmail", "the-legal-ai-services-map"]
+ },
+ "quotes": [
+  {"text": "signed by both parties", "why": "Common Paper Mutual NDA 1.1."},
+  {"text": "You may not provide the software to third parties as a hosted or managed service", "why": "Elastic License 2.0."}
+ ]
+}

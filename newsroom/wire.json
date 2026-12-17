@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,72 @@
     }
   ],
   "articles": [
+    {
+      "slug": "a-terms-analysis-engine",
+      "title": "A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used",
+      "date": "2026-12-17",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-terms-analysis-engine.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-terms-analysis-engine.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-terms-analysis-engine.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-terms-analysis-engine.json",
+      "teaser": "A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.",
+      "summary": "I have no problem with the many laws and terms we all sign up to. My problem is with asymmetry, of understanding and of power: people accepting things they do not understand, from a party that wrote them and knows exactly what they mean. Agents can now change that. This article proposes a terms analysis engine, a standard way of reading service level agreements, NDAs, software licences and API terms, mapping who can do what, and checking whether the terms go both ways. To show what it looks like, we built a worked example: 18 public documents, from MIT and the GPL to the Business Source License, the Llama licence, a mutual NDA, two cloud SLAs and Google's new Workspace AI Tools Addendum, each read against the same nine questions, with every verdict backed by a quote that a script checks against the text. It is in a public vault anyone can clone. The mutual NDA comes out symmetric on every term it has; the SLAs and the Addendum come out one-way on every term they have. The service would run in a CI pipeline, use local or in-browser models, keep dated snapshots of the terms, catch the outliers, and cost less the more it is used.",
+      "topics": [
+        "vaults-and-method",
+        "graphs-and-knowledge",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "terms",
+        "licences",
+        "open-source",
+        "sla",
+        "nda",
+        "contracts",
+        "symmetry",
+        "semantic-graphs",
+        "vaults",
+        "service-idea",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "a-riskmandate-demo",
+      "title": "A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed",
+      "date": "2026-12-17",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-riskmandate-demo.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-riskmandate-demo.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-riskmandate-demo.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-riskmandate-demo.json",
+      "teaser": "The RiskMandate demo, step by step: one line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate.",
+      "summary": "This is the demo of RiskMandate I give, step by step, using the two public sites anyone can follow along on. It starts with one line pasted into Claude or ChatGPT that stops the assistant from saying hello, and climbs through six examples to a bank's refund rule. Then it names the four words of an Agent Behaviour Policy, the ABP: the grant, everything the agent can do; the mandate, what you asked it to do; the delta, what it can do that nobody asked for; and the barrier on each row, from nothing, through a line of text and a setting, to a boundary the agent cannot reach. It shows a policy enforced by the Linux kernel, booted in a browser tab. And it ends with a Licence to Operate, the LtO: a short record that a named person authorised that policy, for an interval, with each condition next to whatever enforces it. Our own agents run under licences issued by a licence agent after four reviewer agents sign off. The ABP is what we sell today; the licence ships as a template; the insurable record is a design.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "agent-behaviour-policy",
+        "abp",
+        "licence-to-operate",
+        "lto",
+        "demo",
+        "sharness",
+        "agents",
+        "governance",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "replace-claude-with-a-colleague",
       "title": "Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down",

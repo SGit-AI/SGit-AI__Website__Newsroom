@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,330 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "a-terms-analysis-engine",
+      "title": "A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-terms-analysis-engine.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-terms-analysis-engine.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-terms-analysis-engine.webp",
+      "teaser": "A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.",
+      "topics": [
+        "vaults-and-method",
+        "graphs-and-knowledge",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "terms",
+        "licences",
+        "open-source",
+        "sla",
+        "nda",
+        "contracts",
+        "symmetry",
+        "semantic-graphs",
+        "vaults",
+        "service-idea",
+        "article"
+      ],
+      "links_out": [
+        "if-you-can-i-can",
+        "google-rules-for-ai-agents-on-gmail"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "la-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/la-matrix.webp",
+          "caption": "18 documents and 9 questions: mutual and reciprocal terms at the top, one-way terms at the bottom.",
+          "kind": "figure"
+        },
+        {
+          "file": "la-engine.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/la-engine.webp",
+          "caption": "From a dated snapshot to a checked, compared graph: six steps, run in a CI pipeline.",
+          "kind": "figure"
+        },
+        {
+          "file": "la-formal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/la-formal.webp",
+          "caption": "The GPL is reciprocal; the SSPL is formally symmetric; BSL and Elastic keep the market for the licensor.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-terms-analysis-engine",
+        "teaser": "A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.",
+        "topics": [
+          "vaults-and-method",
+          "graphs-and-knowledge",
+          "agents-and-policy"
+        ],
+        "core_idea": "An engine that snapshots terms, maps each clause to a fixed set of questions and checks every quote can show whether licences, NDAs, SLAs and API terms go both ways; a worked example of 18 documents in a public vault finds the mutual NDA symmetric and the SLAs and Google's AI addendum one-way, and the service would get cheaper with use.",
+        "nodes": [
+          {
+            "id": "asym",
+            "label": "Asymmetry of understanding",
+            "kind": "concept",
+            "summary": "People accept terms they do not understand."
+          },
+          {
+            "id": "engine",
+            "label": "Terms analysis engine",
+            "kind": "method",
+            "summary": "Snapshot, clauses, map, check, compare, publish."
+          },
+          {
+            "id": "vault",
+            "label": "The terms map vault",
+            "kind": "example",
+            "summary": "18 documents, 9 questions, checked quotes."
+          },
+          {
+            "id": "formal",
+            "label": "Formal symmetry",
+            "kind": "concept",
+            "summary": "Same words for all, but only the writer benefits."
+          },
+          {
+            "id": "service",
+            "label": "Per-use service",
+            "kind": "claim",
+            "summary": "A library that makes each reading cheaper."
+          },
+          {
+            "id": "value",
+            "label": "A value tree",
+            "kind": "concept",
+            "summary": "Route reward back to who added the value."
+          }
+        ],
+        "edges": [
+          {
+            "from": "asym",
+            "to": "engine",
+            "rel": "produces"
+          },
+          {
+            "from": "engine",
+            "to": "vault",
+            "rel": "produces"
+          },
+          {
+            "from": "vault",
+            "to": "formal",
+            "rel": "produces"
+          },
+          {
+            "from": "engine",
+            "to": "service",
+            "rel": "extends"
+          },
+          {
+            "from": "vault",
+            "to": "value",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "if-you-can-i-can",
+            "google-rules-for-ai-agents-on-gmail",
+            "the-legal-ai-services-map"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "signed by both parties",
+            "why": "Common Paper Mutual NDA 1.1."
+          },
+          {
+            "text": "You may not provide the software to third parties as a hosted or managed service",
+            "why": "Elastic License 2.0."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-riskmandate-demo",
+      "title": "A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed",
+      "date": "2026-12-17",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-riskmandate-demo.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-riskmandate-demo.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-riskmandate-demo.webp",
+      "teaser": "The RiskMandate demo, step by step: one line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "agent-behaviour-policy",
+        "abp",
+        "licence-to-operate",
+        "lto",
+        "demo",
+        "sharness",
+        "agents",
+        "governance",
+        "article"
+      ],
+      "links_out": [
+        "introducing-sharness",
+        "the-first-licences-to-operate",
+        "the-licence-agent",
+        "give-your-agents-a-licence"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "rm-demo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-demo.webp",
+          "caption": "The demo in seven steps, about 45 minutes, from one pasted line to a licence with a name and a date.",
+          "kind": "figure"
+        },
+        {
+          "file": "rm-site-customers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-site-customers.webp",
+          "caption": "customers.riskmandate.ai: six examples, simplest first, played in Claude or ChatGPT.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rm-abp.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-abp.webp",
+          "caption": "An ABP: the grant, the mandate, the delta derived from both, and the barrier on each row, weakest first.",
+          "kind": "figure"
+        },
+        {
+          "file": "rm-site-words.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-site-words.webp",
+          "caption": "What an ABP is, on the customers site: four words, how each is made, and where you meet it.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rm-site-tryit.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-site-tryit.webp",
+          "caption": "The try it page: start with one thing that worries you, one line, or the twenty-minute workflow.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rm-site-sharness.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-site-sharness.webp",
+          "caption": "SHarness: a real Linux kernel in a browser tab, enforcing a policy named by its hash.",
+          "kind": "screenshot"
+        },
+        {
+          "file": "rm-lto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-lto.webp",
+          "caption": "ABP, then LtO, then insurable; and how our own agents are licensed by reviewers and a licence agent.",
+          "kind": "figure"
+        },
+        {
+          "file": "rm-site-lto.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rm-site-lto.webp",
+          "caption": "A file in the pack, not a certificate: the licence ships in every published vault, as a template.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "a-riskmandate-demo",
+        "teaser": "The RiskMandate demo, step by step: one line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "The RiskMandate demo climbs from one pasted line to an Agent Behaviour Policy of grant, mandate, delta and barrier, shows a boundary enforced by the kernel, and ends with a Licence to Operate recording who authorised the policy and until when; our own agents run under licences issued by a licence agent after four reviews.",
+        "nodes": [
+          {
+            "id": "line",
+            "label": "One pasted line",
+            "kind": "example",
+            "summary": "Hello world: the assistant refuses."
+          },
+          {
+            "id": "abp",
+            "label": "Agent Behaviour Policy",
+            "kind": "concept",
+            "summary": "Grant, mandate, delta, barrier."
+          },
+          {
+            "id": "barrier",
+            "label": "Four barriers",
+            "kind": "concept",
+            "summary": "None, expectation, setting, boundary."
+          },
+          {
+            "id": "sharness",
+            "label": "Kernel enforcement",
+            "kind": "example",
+            "summary": "SHarness in a browser tab."
+          },
+          {
+            "id": "lto",
+            "label": "Licence to Operate",
+            "kind": "concept",
+            "summary": "Authority, licensee, instrument, valid until, scope."
+          },
+          {
+            "id": "ours",
+            "label": "Our licence agent",
+            "kind": "example",
+            "summary": "Four reviews, a signed licence, a ledger."
+          }
+        ],
+        "edges": [
+          {
+            "from": "line",
+            "to": "abp",
+            "rel": "extends"
+          },
+          {
+            "from": "abp",
+            "to": "barrier",
+            "rel": "produces"
+          },
+          {
+            "from": "barrier",
+            "to": "sharness",
+            "rel": "extends"
+          },
+          {
+            "from": "abp",
+            "to": "lto",
+            "rel": "produces"
+          },
+          {
+            "from": "lto",
+            "to": "ours",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-first-licences-to-operate",
+            "the-licence-agent",
+            "give-your-agents-a-licence",
+            "introducing-sharness"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A licence with no expiry is not a decision",
+            "why": "riskmandate.ai, Licence to Operate."
+          },
+          {
+            "text": "A prompt-injected agent cannot widen what it cannot rename.",
+            "why": "customers.riskmandate.ai, SHarness demo."
+          }
+        ]
+      }
+    },
     {
       "slug": "replace-claude-with-a-colleague",
       "title": "Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down",
@@ -397,6 +721,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "a-terms-analysis-engine",
         "google-rules-for-ai-agents-on-gmail"
       ],
       "figures": [
@@ -561,7 +886,9 @@
         "the-email-agentic-cell",
         "meta-terms-and-the-news"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-terms-analysis-engine"
+      ],
       "figures": [
         {
           "file": "gt-what.webp",
@@ -11576,6 +11903,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "a-riskmandate-demo",
         "testing-past-dev-on-our-vaults",
         "every-agent-on-the-map-needs-a-licence",
         "skydive-and-real-time-licences",
@@ -13939,6 +14267,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
         "skydive-and-real-time-licences",
         "a-film-brief-for-blender",
@@ -14411,6 +14740,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "a-riskmandate-demo",
         "which-person-answers-for-it",
         "a-pa-for-my-attention",
         "an-observatory-for-our-agents",
@@ -60266,6 +60596,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
         "a-container-per-user",
         "every-rule-needs-a-control",

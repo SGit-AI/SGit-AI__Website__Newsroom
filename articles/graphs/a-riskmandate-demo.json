@@ -1,0 +1,144 @@
+{
+  "slug": "a-riskmandate-demo",
+  "teaser": "The RiskMandate demo, step by step: one line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "The RiskMandate demo climbs from one pasted line to an Agent Behaviour Policy of grant, mandate, delta and barrier, shows a boundary enforced by the kernel, and ends with a Licence to Operate recording who authorised the policy and until when; our own agents run under licences issued by a licence agent after four reviews.",
+  "nodes": [
+    {
+      "id": "line",
+      "label": "One pasted line",
+      "kind": "example",
+      "summary": "Hello world: the assistant refuses."
+    },
+    {
+      "id": "abp",
+      "label": "Agent Behaviour Policy",
+      "kind": "concept",
+      "summary": "Grant, mandate, delta, barrier."
+    },
+    {
+      "id": "barrier",
+      "label": "Four barriers",
+      "kind": "concept",
+      "summary": "None, expectation, setting, boundary."
+    },
+    {
+      "id": "sharness",
+      "label": "Kernel enforcement",
+      "kind": "example",
+      "summary": "SHarness in a browser tab."
+    },
+    {
+      "id": "lto",
+      "label": "Licence to Operate",
+      "kind": "concept",
+      "summary": "Authority, licensee, instrument, valid until, scope."
+    },
+    {
+      "id": "ours",
+      "label": "Our licence agent",
+      "kind": "example",
+      "summary": "Four reviews, a signed licence, a ledger."
+    }
+  ],
+  "edges": [
+    {
+      "from": "line",
+      "to": "abp",
+      "rel": "extends"
+    },
+    {
+      "from": "abp",
+      "to": "barrier",
+      "rel": "produces"
+    },
+    {
+      "from": "barrier",
+      "to": "sharness",
+      "rel": "extends"
+    },
+    {
+      "from": "abp",
+      "to": "lto",
+      "rel": "produces"
+    },
+    {
+      "from": "lto",
+      "to": "ours",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-first-licences-to-operate",
+      "the-licence-agent",
+      "give-your-agents-a-licence",
+      "introducing-sharness"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A licence with no expiry is not a decision",
+      "why": "riskmandate.ai, Licence to Operate."
+    },
+    {
+      "text": "A prompt-injected agent cannot widen what it cannot rename.",
+      "why": "customers.riskmandate.ai, SHarness demo."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rm-demo.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-demo.webp",
+      "caption": "The demo in seven steps, about 45 minutes, from one pasted line to a licence with a name and a date.",
+      "kind": "figure"
+    },
+    {
+      "file": "rm-site-customers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-site-customers.webp",
+      "caption": "customers.riskmandate.ai: six examples, simplest first, played in Claude or ChatGPT.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rm-abp.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-abp.webp",
+      "caption": "An ABP: the grant, the mandate, the delta derived from both, and the barrier on each row, weakest first.",
+      "kind": "figure"
+    },
+    {
+      "file": "rm-site-words.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-site-words.webp",
+      "caption": "What an ABP is, on the customers site: four words, how each is made, and where you meet it.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rm-site-tryit.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-site-tryit.webp",
+      "caption": "The try it page: start with one thing that worries you, one line, or the twenty-minute workflow.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rm-site-sharness.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-site-sharness.webp",
+      "caption": "SHarness: a real Linux kernel in a browser tab, enforcing a policy named by its hash.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rm-lto.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-lto.webp",
+      "caption": "ABP, then LtO, then insurable; and how our own agents are licensed by reviewers and a licence agent.",
+      "kind": "figure"
+    },
+    {
+      "file": "rm-site-lto.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm-site-lto.webp",
+      "caption": "A file in the pack, not a certificate: the licence ships in every published vault, as a template.",
+      "kind": "screenshot"
+    }
+  ]
+}

@@ -154,6 +154,10 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#google-rul
 - [The email agentic cell: why connecting Gmail to agents the usual way is a security mess, and the architecture we will build instead, with one gateway agent that alone touches Gmail, a digital twin of the mailbox in a vault that people and agents work on together, signed proposals, approvals and even reads on append lanes, and behaviour policies at five altitudes](the-email-agentic-cell.md) Our own email connector: one gateway agent touches Gmail, everyone else works on a signed twin of the mailbox in a vault, with policies at five altitudes.
 - [Meta's new terms and the news: what the crawling clause says, what has happened since mid-October, and why publishers should answer with their own machine-readable terms, not only with letters](meta-terms-and-the-news.md) Meta's crawling clause, publisher pushback since mid-October, and why newsrooms should answer with machine-readable terms of their own.
 
+### Continued by
+
+- [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](a-terms-analysis-engine.md) A standard way to read licences, NDAs, SLAs and API terms for symmetry, with 18 public documents mapped and checked in a public vault, and a per-use service.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 680 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=680)
