@@ -277,6 +277,8 @@ def nav_html(rel, up, newsroom=False, meter=False):
                f'  <link rel="stylesheet" href="{up}assets/vault-pane/vault-pane.css">\n'
                f'  <script type="module" src="{up}assets/vault-pane/vault-pane.js"></script>\n'
                f'  <link rel="stylesheet" href="{up}assets/reader/strip.css">\n'
+               # side figures (17 Dec 2026): `!shot ... | side` floats a small infographic beside its paragraph
+               f'  <link rel="stylesheet" href="{up}assets/reader/side.css">\n'
                f'  <script src="{up}assets/reader/strip.js" defer></script>\n'
                f'  <script src="{up}assets/reader/highlights.js" defer></script>\n'
                f'  <script src="{up}assets/reader/folds.js" defer></script>\n'

@@ -10,13 +10,15 @@
 
 # Versions of: RiskMandate and Mend.io
 
-1 published version of [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../riskmandate-and-mend.md). The current one is **v1.0.0**.
+3 published versions of [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../riskmandate-and-mend.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | [`9eef38919`](https://github.com/SGit-AI/SGit-AI__Website/commit/9eef389192be9f9c2ce08036f000c0b24e093c05) | [current](../riskmandate-and-mend.md) |
+| **v1.1.0** | 2026-12-17 | minor | 2,801 | +960 / −0 words; 1 changed, 33 added, 0 removed paragraphs | this release | [what changed](riskmandate-and-mend/v1.1.0.md) · [current](../riskmandate-and-mend.md) |
+| **v1.0.1** | 2026-12-17 | patch | 1,841 | front matter only (the text is unchanged) | [`15b78161c`](https://github.com/SGit-AI/SGit-AI__Website/commit/15b78161cd69f4fef37966ae0b384c43f4b1061b) | [what changed](riskmandate-and-mend/v1.0.1.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,841 | first published | [`e2ade16f6`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2ade16f6bd8aa6ec31df89bcb0a26a42efea04e) |  |
 
 [← Back to the article](../riskmandate-and-mend.md) · [All articles](../index.md)
 

@@ -78,7 +78,12 @@
       "to-focus-an-agent-contain-it",
       "give-your-agents-a-licence",
       "a-riskmandate-demo",
-      "riskmandate-and-kosmoy"
+      "riskmandate-and-kosmoy",
+      "sgit-in-a-ci-pipeline",
+      "an-agent-that-may-only-chat",
+      "the-licence-agent",
+      "introducing-sharness",
+      "an-observatory-for-our-agents"
     ],
     "pages": [],
     "sites": []
@@ -101,9 +106,43 @@
       "kind": "figure"
     },
     {
+      "file": "md-s-history.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-s-history.webp",
+      "caption": "From WhiteSource in 2011 to Mend AI: an AppSec company now working on agents.",
+      "kind": "side"
+    },
+    {
+      "file": "md-what.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-what.webp",
+      "caption": "What Mend does: the software you write and the AI you build; frame 2 is illustrated, made with Nano Banana 3.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/md-what.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-mend-what.webp"
+      ]
+    },
+    {
+      "file": "md-s-config.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-s-config.webp",
+      "caption": "The files that set an agent up, which Mend reads; the mandate is the question we add.",
+      "kind": "side"
+    },
+    {
       "file": "md-loop.webp",
       "url": "https://newsroom.sgit.ai/articles/images/md-loop.webp",
       "caption": "Eight steps from a customer's answer to an agent that is licensed, enforced and watched.",
+      "kind": "figure"
+    },
+    {
+      "file": "md-s-delta.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-s-delta.webp",
+      "caption": "Reach minus mandate is the delta; red teaming confirms it.",
+      "kind": "side"
+    },
+    {
+      "file": "nb-mend-delta.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nb-mend-delta.webp",
+      "caption": "The gap is the risk: reach, mandate and the delta between them. Made with Nano Banana 3.",
       "kind": "figure"
     },
     {
@@ -115,7 +154,58 @@
     {
       "file": "md-spectrum.webp",
       "url": "https://newsroom.sgit.ai/articles/images/md-spectrum.webp",
-      "caption": "One set of policies and evidence, read by the board, the CISO, AppSec, developers and the agent.",
+      "caption": "One set of policies and evidence, from the board to the agent; frame 2 made with Nano Banana 3.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/md-spectrum.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-mend-spectrum.webp"
+      ]
+    },
+    {
+      "file": "md-vaults.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-vaults.webp",
+      "caption": "One vault per engagement, a key per team; frame 2 is illustrated, made with Nano Banana 3.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/md-vaults.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-mend-vault.webp"
+      ]
+    },
+    {
+      "file": "md-round-1.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-round-1.webp",
+      "caption": "One round of the vault in five steps: scan, mandate, delta, red team, licence. Press play, or step through.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/md-round-1.webp",
+        "https://newsroom.sgit.ai/articles/images/md-round-2.webp",
+        "https://newsroom.sgit.ai/articles/images/md-round-3.webp",
+        "https://newsroom.sgit.ai/articles/images/md-round-4.webp",
+        "https://newsroom.sgit.ai/articles/images/md-round-5.webp"
+      ]
+    },
+    {
+      "file": "md-c-redteam.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-c-redteam.webp",
+      "caption": "Red teaming and security reviews by agents: chat-only agent tests, a 96-run matrix, risk graphs and reviews.",
+      "kind": "figure"
+    },
+    {
+      "file": "md-c-licence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-c-licence.webp",
+      "caption": "Behaviour policies, licences, the licence simulation, SHarness and the X-ray we have built.",
+      "kind": "figure"
+    },
+    {
+      "file": "md-c-vaults.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-c-vaults.webp",
+      "caption": "SGit vaults: a vault opened read-only, one hash away, CI through a vault, secrets and patches in vaults.",
+      "kind": "figure"
+    },
+    {
+      "file": "md-c-teams.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-c-teams.webp",
+      "caption": "Agent teams that sign, review and hand over: the tree, mission control, repos and signed runs.",
       "kind": "figure"
     },
     {
@@ -125,10 +215,46 @@
       "kind": "figure"
     },
     {
+      "file": "md-s-owner.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-s-owner.webp",
+      "caption": "An illustrative delta row: a finding with an owner and a date becomes a decision.",
+      "kind": "side"
+    },
+    {
       "file": "md-poc.webp",
       "url": "https://newsroom.sgit.ai/articles/images/md-poc.webp",
       "caption": "A proof of concept in four phases; we build the MVP, and phase 0 needs no access.",
       "kind": "figure"
+    },
+    {
+      "file": "md-phase-0.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-phase-0.webp",
+      "caption": "The proof of concept phase by phase; press play, or step through. Each phase ends at a stop point.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/md-phase-0.webp",
+        "https://newsroom.sgit.ai/articles/images/md-phase-1.webp",
+        "https://newsroom.sgit.ai/articles/images/md-phase-2.webp",
+        "https://newsroom.sgit.ai/articles/images/md-phase-3.webp"
+      ]
+    },
+    {
+      "file": "nb-mend-redteam.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nb-mend-redteam.webp",
+      "caption": "Red teaming confirms the delta, and a person marks each row fix, fund or accept. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "nb-mend-licence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nb-mend-licence.webp",
+      "caption": "Licensed to work: the signed licence, the ledger and the vault. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "md-s-ask.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/md-s-ask.webp",
+      "caption": "What we would ask Mend for: sandbox accounts, API access, one engineer and a yes.",
+      "kind": "side"
     }
   ]
 }

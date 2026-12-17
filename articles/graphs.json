@@ -203,6 +203,18 @@
         "what-can-your-agent-reach",
         "to-focus-an-agent-contain-it",
         "give-your-agents-a-licence",
+        "sgit-in-a-ci-pipeline",
+        "handing-secrets-to-agents",
+        "patches-in-a-vault",
+        "an-agent-that-may-only-chat",
+        "application-behaviour-policies",
+        "the-licence-agent",
+        "introducing-sharness",
+        "the-riskmandate-x-ray",
+        "the-vault-opened",
+        "sgit-is-a-standard",
+        "agent-teams-and-ours",
+        "an-observatory-for-our-agents",
         "a-riskmandate-demo",
         "riskmandate-and-kosmoy"
       ],
@@ -215,9 +227,43 @@
           "kind": "figure"
         },
         {
+          "file": "md-s-history.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-s-history.webp",
+          "caption": "From WhiteSource in 2011 to Mend AI: an AppSec company now working on agents.",
+          "kind": "side"
+        },
+        {
+          "file": "md-what.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-what.webp",
+          "caption": "What Mend does: the software you write and the AI you build; frame 2 is illustrated, made with Nano Banana 3.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/md-what.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-mend-what.webp"
+          ]
+        },
+        {
+          "file": "md-s-config.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-s-config.webp",
+          "caption": "The files that set an agent up, which Mend reads; the mandate is the question we add.",
+          "kind": "side"
+        },
+        {
           "file": "md-loop.webp",
           "url": "https://newsroom.sgit.ai/articles/images/md-loop.webp",
           "caption": "Eight steps from a customer's answer to an agent that is licensed, enforced and watched.",
+          "kind": "figure"
+        },
+        {
+          "file": "md-s-delta.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-s-delta.webp",
+          "caption": "Reach minus mandate is the delta; red teaming confirms it.",
+          "kind": "side"
+        },
+        {
+          "file": "nb-mend-delta.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nb-mend-delta.webp",
+          "caption": "The gap is the risk: reach, mandate and the delta between them. Made with Nano Banana 3.",
           "kind": "figure"
         },
         {
@@ -229,7 +275,58 @@
         {
           "file": "md-spectrum.webp",
           "url": "https://newsroom.sgit.ai/articles/images/md-spectrum.webp",
-          "caption": "One set of policies and evidence, read by the board, the CISO, AppSec, developers and the agent.",
+          "caption": "One set of policies and evidence, from the board to the agent; frame 2 made with Nano Banana 3.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/md-spectrum.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-mend-spectrum.webp"
+          ]
+        },
+        {
+          "file": "md-vaults.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-vaults.webp",
+          "caption": "One vault per engagement, a key per team; frame 2 is illustrated, made with Nano Banana 3.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/md-vaults.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-mend-vault.webp"
+          ]
+        },
+        {
+          "file": "md-round-1.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-round-1.webp",
+          "caption": "One round of the vault in five steps: scan, mandate, delta, red team, licence. Press play, or step through.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/md-round-1.webp",
+            "https://newsroom.sgit.ai/articles/images/md-round-2.webp",
+            "https://newsroom.sgit.ai/articles/images/md-round-3.webp",
+            "https://newsroom.sgit.ai/articles/images/md-round-4.webp",
+            "https://newsroom.sgit.ai/articles/images/md-round-5.webp"
+          ]
+        },
+        {
+          "file": "md-c-redteam.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-c-redteam.webp",
+          "caption": "Red teaming and security reviews by agents: chat-only agent tests, a 96-run matrix, risk graphs and reviews.",
+          "kind": "figure"
+        },
+        {
+          "file": "md-c-licence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-c-licence.webp",
+          "caption": "Behaviour policies, licences, the licence simulation, SHarness and the X-ray we have built.",
+          "kind": "figure"
+        },
+        {
+          "file": "md-c-vaults.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-c-vaults.webp",
+          "caption": "SGit vaults: a vault opened read-only, one hash away, CI through a vault, secrets and patches in vaults.",
+          "kind": "figure"
+        },
+        {
+          "file": "md-c-teams.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-c-teams.webp",
+          "caption": "Agent teams that sign, review and hand over: the tree, mission control, repos and signed runs.",
           "kind": "figure"
         },
         {
@@ -239,10 +336,46 @@
           "kind": "figure"
         },
         {
+          "file": "md-s-owner.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-s-owner.webp",
+          "caption": "An illustrative delta row: a finding with an owner and a date becomes a decision.",
+          "kind": "side"
+        },
+        {
           "file": "md-poc.webp",
           "url": "https://newsroom.sgit.ai/articles/images/md-poc.webp",
           "caption": "A proof of concept in four phases; we build the MVP, and phase 0 needs no access.",
           "kind": "figure"
+        },
+        {
+          "file": "md-phase-0.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-phase-0.webp",
+          "caption": "The proof of concept phase by phase; press play, or step through. Each phase ends at a stop point.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/md-phase-0.webp",
+            "https://newsroom.sgit.ai/articles/images/md-phase-1.webp",
+            "https://newsroom.sgit.ai/articles/images/md-phase-2.webp",
+            "https://newsroom.sgit.ai/articles/images/md-phase-3.webp"
+          ]
+        },
+        {
+          "file": "nb-mend-redteam.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nb-mend-redteam.webp",
+          "caption": "Red teaming confirms the delta, and a person marks each row fix, fund or accept. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "nb-mend-licence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nb-mend-licence.webp",
+          "caption": "Licensed to work: the signed licence, the ledger and the vault. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "md-s-ask.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/md-s-ask.webp",
+          "caption": "What we would ask Mend for: sandbox accounts, API access, one engineer and a yes.",
+          "kind": "side"
         }
       ],
       "graph": {
@@ -325,7 +458,12 @@
             "to-focus-an-agent-contain-it",
             "give-your-agents-a-licence",
             "a-riskmandate-demo",
-            "riskmandate-and-kosmoy"
+            "riskmandate-and-kosmoy",
+            "sgit-in-a-ci-pipeline",
+            "an-agent-that-may-only-chat",
+            "the-licence-agent",
+            "introducing-sharness",
+            "an-observatory-for-our-agents"
           ],
           "pages": [],
           "sites": []
@@ -388,10 +526,72 @@
           "kind": "figure"
         },
         {
+          "file": "fc-s-markets.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-markets.webp",
+          "caption": "Two markets: locked down, or productive and safe. Frame 2 made with Nano Banana 3.",
+          "kind": "side",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-s-markets.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-fc-markets.webp"
+          ]
+        },
+        {
+          "file": "fc-s-ladder.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-ladder.webp",
+          "caption": "Four questions sort a “mistake”: valid, here, now, and a yes. Frame 2 made with Nano Banana 3.",
+          "kind": "side",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-s-ladder.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-fc-ladder.webp"
+          ]
+        },
+        {
           "file": "fc-mistakes.webp",
           "url": "https://newsroom.sgit.ai/articles/images/fc-mistakes.webp",
           "caption": "Four kinds of \"mistake\", all real, from our own agents between 6 and 17 December 2026.",
           "kind": "figure"
+        },
+        {
+          "file": "fc-s-knows.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-knows.webp",
+          "caption": "A model knows many right answers; direction picks one. Frame 2 made with Nano Banana 3.",
+          "kind": "side",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-s-knows.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-fc-knows.webp"
+          ]
+        },
+        {
+          "file": "fc-s-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-path.webp",
+          "caption": "Direction is a path through all the agent could do. Frame 2 made with Nano Banana 3.",
+          "kind": "side",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-s-path.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-fc-path.webp"
+          ]
+        },
+        {
+          "file": "fc-s-grant.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-grant.webp",
+          "caption": "Map the grant: what it can do, what it is for, and the delta between them (illustrative rows).",
+          "kind": "side"
+        },
+        {
+          "file": "fc-s-calibrate.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-calibrate.webp",
+          "caption": "Calibrate with use: run, see, decide, version. Frame 2 made with Nano Banana 3.",
+          "kind": "side",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-s-calibrate.webp",
+            "https://newsroom.sgit.ai/articles/images/nb-fc-calibrate.webp"
+          ]
+        },
+        {
+          "file": "fc-s-role.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-role.webp",
+          "caption": "A role made specific: where, the task, what it must not do, and who says yes (illustrative).",
+          "kind": "side"
         },
         {
           "file": "fc-roles.webp",
@@ -400,16 +600,42 @@
           "kind": "figure"
         },
         {
+          "file": "nb-fc-online.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nb-fc-online.webp",
+          "caption": "Before an agent comes online: key, four reviewers, licence, ledger. Made with Nano Banana 3.",
+          "kind": "side"
+        },
+        {
           "file": "fc-flow.webp",
           "url": "https://newsroom.sgit.ai/articles/images/fc-flow.webp",
           "caption": "Before an agent works: its key, four signed reviews, a licence, a ledger row; it expires with the session.",
           "kind": "figure"
         },
         {
+          "file": "fc-online-1.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-online-1.webp",
+          "caption": "Before an agent comes online, in six steps: key, reviews, licence, ledger, work, expiry. Press play.",
+          "kind": "figure",
+          "frames": [
+            "https://newsroom.sgit.ai/articles/images/fc-online-1.webp",
+            "https://newsroom.sgit.ai/articles/images/fc-online-2.webp",
+            "https://newsroom.sgit.ai/articles/images/fc-online-3.webp",
+            "https://newsroom.sgit.ai/articles/images/fc-online-4.webp",
+            "https://newsroom.sgit.ai/articles/images/fc-online-5.webp",
+            "https://newsroom.sgit.ai/articles/images/fc-online-6.webp"
+          ]
+        },
+        {
           "file": "fc-lto.webp",
           "url": "https://newsroom.sgit.ai/articles/images/fc-lto.webp",
           "caption": "A Licence to Operate on one card: RiskMandate's five rows, and how our agents' licences fill them.",
           "kind": "figure"
+        },
+        {
+          "file": "fc-s-demo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fc-s-demo.webp",
+          "caption": "Show it as it happens: the agent is held, the policy row says why, the yes arrives (illustrative).",
+          "kind": "side"
         }
       ],
       "graph": {
@@ -547,15 +773,57 @@
           "kind": "figure"
         },
         {
+          "file": "fk-n-baseline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-baseline.webp",
+          "caption": "From the original to my own: a branch grows from My Knee Score, my data stays mine. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-n-fork.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-fork.webp",
+          "caption": "A fork is my copy, still connected: changes can cross the bridge either way. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-n-scale.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-scale.webp",
+          "caption": "How open source scales: one original, many forks, and some changes sent back. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
           "file": "fk-rules.webp",
           "url": "https://newsroom.sgit.ai/articles/images/fk-rules.webp",
           "caption": "Who carries what in a fork: full control on one side, the standard for changes on the other.",
           "kind": "figure"
         },
         {
+          "file": "fk-n-maintainer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-maintainer.webp",
+          "caption": "The maintainer sets the rules: signed commits, checks pass, the arithmetic unchanged. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-n-tax.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-tax.webp",
+          "caption": "The open source tax: every upstream release is mine to carry, unless I send it back or pay. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
           "file": "fk-tax.webp",
           "url": "https://newsroom.sgit.ai/articles/images/fk-tax.webp",
           "caption": "Three ways to keep a personal fork current: maintain it, send it back, or pay for it.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-n-paid.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-paid.webp",
+          "caption": "Pay to have it maintained: a crew merges each release while I use my version. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fk-n-changes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fk-n-changes.webp",
+          "caption": "What my fork must change: its address, Google sign-in, deploy and notices. Made with Nano Banana 3.",
           "kind": "figure"
         }
       ],
@@ -7006,6 +7274,7 @@
         "the-first-licences-to-operate"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "more-on-coffee-than-on-ai",
         "a-home-a-cell-and-a-workplace",
         "root-causes-not-another-ciso-role",
@@ -14090,6 +14359,7 @@
         "the-licence-agent"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "how-our-agents-trust-each-other",
         "we-already-live-there"
       ],
@@ -14870,6 +15140,7 @@
         "governs-enforces-attests"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
@@ -24002,6 +24273,7 @@
         "who-hands-out-the-work"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "meet-the-a-team",
         "one-person-many-accounts"
       ],
@@ -29420,6 +29692,7 @@
         "a-galaxy-of-agents"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "governing-autonomous-agents",
         "bigid-tech-debrief",
         "can-you-find-me",
@@ -61203,6 +61476,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "crowsnest-and-the-control-layer",
@@ -73295,6 +73569,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "riskmandate-and-mend",
         "skydive-and-real-time-licences",
         "a-credit-score-for-agents",
         "a-payout-for-every-row"
@@ -73517,6 +73792,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "riskmandate-and-mend",
         "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
         "the-first-licences-to-operate",
@@ -95261,6 +95537,7 @@
         "the-value-of-constraints"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "production-ai-experience",
         "designing-sovereignwebsite-ai",
         "would-you-pay-to-plug-this-newsroom-in",
@@ -98451,6 +98728,7 @@
         "the-agents-write-too"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "the-reading-account-as-built",
         "a-directory-of-people-and-keys",
         "who-is-speaking",
@@ -100463,6 +100741,7 @@
         "the-tokens-hook"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "how-our-agents-trust-each-other",
         "sealed-on-send",
         "assume-they-get-in",
@@ -106410,6 +106689,7 @@
         "two-agents-one-vault"
       ],
       "links_in": [
+        "riskmandate-and-mend",
         "pki-everywhere",
         "three-linkedin-pages",
         "the-value-of-constraints",

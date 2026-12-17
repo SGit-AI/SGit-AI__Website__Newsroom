@@ -1,0 +1,12 @@
+/* Side figures (17 December 2026): `!shot x.webp | images/ | caption | side` puts a small, focused infographic
+   to the right of the paragraphs that follow it, on screens wide enough for two columns. On a phone it sits in
+   the flow like any figure. Headings clear it, and lists beside it keep their bullets inside their own box. */
+@media (min-width:900px){
+  figure.shot[data-kind="side"]{float:right;width:40%;max-width:40%;margin:.35rem 0 1.1rem 1.8rem;clear:right}
+  figure.shot[data-kind="side"] ~ h2{clear:both}
+  figure.shot[data-kind="side"] ~ ul,figure.shot[data-kind="side"] ~ ol,
+  figure.shot[data-kind="side"] ~ .tablewrap,figure.shot[data-kind="side"] ~ blockquote{display:flow-root}
+  figure.shot[data-kind="side"] ~ figure.shot:not([data-kind="side"]){clear:both}
+}
+@media (max-width:899px){figure.shot[data-kind="side"]{max-width:78%;margin:1rem auto}}
+@media print{figure.shot[data-kind="side"]{float:none;width:auto;max-width:60%;margin:1rem auto}}

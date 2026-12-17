@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: about/index.html
 summary: RiskMandate can handle locked-down environments, but that is not the main market. The main market is letting agents be productive in a safe environment, where we know they will make mistakes and hallucinate. And many of those "mistakes" are valid actions, just not in this session, at this moment. A model knows a vast amount, some of it contradictory; giving it direction is constraining it. The Agent Behaviour Policy maps those paths, the Licence to Operate records who allowed them, and the visuals are what make it click.
-version: v0.14.355
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, licence-to-operate, grant, mandate, containment, positioning, infographics, agents, article
 status: published
@@ -23,11 +23,15 @@ status: published
 
 ## Two markets {#markets}
 
+!frames fc-s-markets.webp, nb-fc-markets.webp | images/ | Two markets: locked down, or productive and safe. Frame 2 made with Nano Banana 3. | narrow | side
+
 The [RiskMandate demo](/articles/a-riskmandate-demo.html) ends in an extreme case: [SHarness](/articles/introducing-sharness.html), a Linux kernel in a browser tab, enforcing a deny-all policy named by its hash. That matters. It shows we can handle quite locked-down environments, where the answer to an agent is no unless a boundary says yes.
 
 But that is not the main market. The market we are going for is the one where an organisation wants agents to be productive, in an environment that is safe. Safe does not mean the agents will be right. It means we know they are going to make mistakes, and hallucinate, and the environment is set up so that this is fine.
 
 ## "Mistakes", in quotes {#mistakes}
+
+!frames fc-s-ladder.webp, nb-fc-ladder.webp | images/ | Four questions sort a “mistake”: valid, here, now, and a yes. Frame 2 made with Nano Banana 3. | narrow | side
 
 The word needs quotes, because many of the mistakes are valid things to do. They are things we do not want done in that session, at that moment in time.
 
@@ -44,17 +48,27 @@ Only the last is a mistake in the plain sense. The middle two are the common cas
 
 ## By design {#design}
 
+!frames fc-s-knows.webp, nb-fc-knows.webp | images/ | A model knows many right answers; direction picks one. Frame 2 made with Nano Banana 3. | narrow | side
+
 This is not about one model or one vendor. It is how every large model is made. Training gives it a massive domain of knowledge, and that knowledge is contradictory in places, which is fine, because there are many ways to do a thing.
+
+!frames fc-s-path.webp, nb-fc-path.webp | images/ | Direction is a path through all the agent could do. Frame 2 made with Nano Banana 3. | narrow | side
 
 So when you give an agent direction, you are constraining it: you are choosing a path through everything it could do. If we want agents to focus, we have to contain them. The Agent Behaviour Policy is how we map those paths, and write them down, so that a person can read them and a tool can enforce them.
 
 ## Map the grant, then calibrate {#map}
 
+!shot fc-s-grant.webp | images/ | Map the grant: what it can do, what it is for, and the delta between them (illustrative rows). | narrow | side
+
 When you set up an agent now, it arrives with a large set of capabilities. That is why mapping [the grant and the reach](/articles/what-can-your-agent-reach.html) matters: it tells us what the agent can do, so we can say what it is supposed to do and what it is not.
+
+!frames fc-s-calibrate.webp, nb-fc-calibrate.webp | images/ | Calibrate with use: run, see, decide, version. Frame 2 made with Nano Banana 3. | narrow | side
 
 That first map will be wrong in places. So the next step is to calibrate with use. Every yes that widens or narrows the mandate is a recorded change, and a versioned policy is what [drift is measured against](/articles/drift-is-the-mandate-moving.html).
 
 ## A role is not enough {#roles}
+
+!shot fc-s-role.webp | images/ | A role made specific: where, the task, what it must not do, and who says yes (illustrative). | narrow | side
 
 The more specific the role, the more the behaviour matters. It is not enough to say "you are a developer, you should only program". It is "you are a developer, you program in this place, in this situation".
 
@@ -69,9 +83,13 @@ Those workflows are where the power is.
 
 ## Before an agent comes online {#online}
 
+!shot nb-fc-online.webp | images/ | Before an agent comes online: key, four reviewers, licence, ledger. Made with Nano Banana 3. | narrow | side
+
 The other powerful part is the set-up before an agent starts work. That is the workflow our agents already run, with several agents reviewing each new one.
 
 !shot fc-flow.webp | images/ | Before an agent works: its key, four signed reviews, a licence, a ledger row; it expires with the session. | figure
+
+!frames fc-online-1.webp, fc-online-2.webp, fc-online-3.webp, fc-online-4.webp, fc-online-5.webp, fc-online-6.webp | images/ | Before an agent comes online, in six steps: key, reviews, licence, ledger, work, expiry. Press play. | figure
 
 A new session makes its own key and says who it is. Four reviewer agents check it at once: joiners and leavers, behaviour policy, security, and the accountant. The [licence agent](/articles/the-licence-agent.html) refuses to issue unless all four pass. The licence goes into a ledger, which has one halt line at the top. A yes can move the mandate, on record. When the session ends, the licence expires, and the next generation goes through again. For the social agent, start to licence took five minutes.
 
@@ -84,6 +102,8 @@ This is the picture that answers many of the questions people bring: who allowed
 RiskMandate defines five rows: the authority, the licensee, the instrument, valid until, and the scope. On its site, "A licence with no expiry is not a decision". In our estate, the scope carries conditions and denials, such as one CRM agent's "drafts only, Dinis sends".
 
 ## How we should demo this {#demo}
+
+!shot fc-s-demo.webp | images/ | Show it as it happens: the agent is held, the policy row says why, the yes arrives (illustrative). | narrow | side
 
 When we demo RiskMandate, we should show these real cases as they happen, and show what the policies look like:
 
