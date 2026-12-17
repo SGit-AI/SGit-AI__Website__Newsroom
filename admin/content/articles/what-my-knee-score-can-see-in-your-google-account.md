@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more. Your answers are encrypted in your browser and stored in a spreadsheet you own; the site has no server for them. This piece explains, for people who are not technical, what each permission allows, what it cannot reach, what it does not protect against, and how to take it all back.
-version: v999.0.0
+version: v0.14.359
 license: https://creativecommons.org/licenses/by/4.0/
 tags: my-knee-score, google, oauth, google-drive, privacy, permissions, security, health, explainer, article
 status: published
