@@ -4,7 +4,7 @@ date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The health family now has a check-up, a wellness diary, a records store, My Knee Score with 22 published knee questionnaires, and 3D sites for the skeleton, the spine, the ankle, the shoulder and the elbow. The next step is to join them through standard scores clinicians already use, starting with an MVP: a 0 to 10 pain scale per body area, the free RAND version of the SF-36, and the Oswestry Disability Index for the back once its licence is in place, shown on Digital Me and the skeleton, and kept in the person's own Drive. The Bournemouth Questionnaire waits for its authors' permission. This piece is the brief.
-version: v999.0.0
+version: v0.14.360
 license: https://creativecommons.org/licenses/by/4.0/
 tags: health, digital-me, sf-36, rand-36, oswestry, bournemouth-questionnaire, pain-scale, outcome-measures, mvp, brief, article
 status: published

@@ -10,7 +10,7 @@
 
 # What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v0.14.360](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
 
 ***Abstract:** When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more. Your answers are encrypted in your browser and stored in a spreadsheet you own; the site has no server for them. This piece explains, for people who are not technical, what each permission allows, what it cannot reach, what it does not protect against, and how to take it all back.*
 
