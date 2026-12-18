@@ -4,7 +4,7 @@ date: 2026-12-18
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.
-version: v999.0.0
+version: v0.14.362
 license: https://creativecommons.org/licenses/by/4.0/
 tags: identity, provenance, pki, c2pa, content-credentials, media, studio, policy-harness, behaviour-policies, licence-to-operate, sgit, wardley-maps, graphs, series, brief, article
 status: published
