@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,237 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "five-identities-for-media-provenance",
+      "title": "A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html",
+      "markdown": "https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/five-identities-for-media-provenance.webp",
+      "teaser": "Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.",
+      "topics": [
+        "agents-and-policy",
+        "graphs-and-knowledge",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "identity",
+        "provenance",
+        "pki",
+        "c2pa",
+        "content-credentials",
+        "media",
+        "studio",
+        "policy-harness",
+        "behaviour-policies",
+        "licence-to-operate",
+        "sgit",
+        "wardley-maps",
+        "graphs",
+        "series",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "give-your-agents-a-licence",
+        "application-behaviour-policies",
+        "a-grant-is-not-an-identity",
+        "we-use-ai-to-write-the-film",
+        "ci-behaviour-policies",
+        "a-film-about-refreshing-a-session"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "fi-n-set.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-n-set.webp",
+          "caption": "Every person, device, agent and model on set has a key; every thread leads to the reel. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fi-harness.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-harness.webp",
+          "caption": "Four layers that control what an entity does and prove what it did: licence, policy, grant, signature.",
+          "kind": "1600"
+        },
+        {
+          "file": "fi-five.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-five.webp",
+          "caption": "Five identities around every asset. Each is an entity with a key, so every link can be signed.",
+          "kind": "1600"
+        },
+        {
+          "file": "fi-n-worlds.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-n-worlds.webp",
+          "caption": "A real street, a virtual set, a generated scene: each carries a seal for its world. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fi-grant.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-grant.webp",
+          "caption": "A person's access adds up over years; an agent's should be a grant for one task, in one context.",
+          "kind": "1600"
+        },
+        {
+          "file": "fi-n-harness.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-n-harness.webp",
+          "caption": "Each agent clipped to a rail that reaches only the rooms its task needs; no master key. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fi-n-river.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-n-river.webp",
+          "caption": "A production as a supply chain: workshops pass sealed canisters downstream. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fi-film.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-film.webp",
+          "caption": "One of our films as a graph: dashed boxes are steps with no identity or signature of their own today.",
+          "kind": "1600"
+        },
+        {
+          "file": "fi-scale.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-scale.webp",
+          "caption": "Simulated: one live production as a graph of 216,000 contributors, with one shot traced back in red.",
+          "kind": "figure"
+        },
+        {
+          "file": "fi-wardley.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-wardley.webp",
+          "caption": "My reading of the map: signing is a commodity; the graph of a whole production and per-context grants are new.",
+          "kind": "1600"
+        },
+        {
+          "file": "fi-series.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fi-series.webp",
+          "caption": "Fourteen articles in three tracks: the harness, the five identities, practice and scale.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "five-identities-for-media-provenance",
+        "teaser": "Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.",
+        "topics": [
+          "agents-and-policy",
+          "graphs-and-knowledge",
+          "vaults-and-method"
+        ],
+        "core_idea": "Media provenance should give entity identities, backed by keys, to the world, the actors, the devices, the processors and the time of every asset, sign them into one graph per production, beyond C2PA's manifest per file, held in sgit vaults with scoped clones and per-context grants, starting with our own studio.",
+        "nodes": [
+          {
+            "id": "harness",
+            "label": "Policy harness",
+            "kind": "concept",
+            "summary": "Licence, policy, grant, signature."
+          },
+          {
+            "id": "five",
+            "label": "Five identities",
+            "kind": "concept",
+            "summary": "World, actors, devices, processors, time."
+          },
+          {
+            "id": "c2pa",
+            "label": "C2PA and CAWG",
+            "kind": "artefact",
+            "summary": "Signed manifests and identity assertions."
+          },
+          {
+            "id": "graph",
+            "label": "Provenance graph per production",
+            "kind": "method",
+            "summary": "Every hop signed."
+          },
+          {
+            "id": "grants",
+            "label": "Per-context grants",
+            "kind": "claim",
+            "summary": "Agents are not people."
+          },
+          {
+            "id": "studio",
+            "label": "Our studio",
+            "kind": "example",
+            "summary": "One film as a graph."
+          },
+          {
+            "id": "scale",
+            "label": "216,000 contributors",
+            "kind": "example",
+            "summary": "Simulated live production."
+          },
+          {
+            "id": "first",
+            "label": "Which article first?",
+            "kind": "question",
+            "summary": "Open for Dinis and his friend."
+          }
+        ],
+        "edges": [
+          {
+            "from": "harness",
+            "to": "grants",
+            "rel": "produces"
+          },
+          {
+            "from": "five",
+            "to": "graph",
+            "rel": "produces"
+          },
+          {
+            "from": "c2pa",
+            "to": "graph",
+            "rel": "compared-with"
+          },
+          {
+            "from": "graph",
+            "to": "studio",
+            "rel": "example-of"
+          },
+          {
+            "from": "graph",
+            "to": "scale",
+            "rel": "leads-to"
+          },
+          {
+            "from": "grants",
+            "to": "five",
+            "rel": "depends-on"
+          },
+          {
+            "from": "graph",
+            "to": "first",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-grant-is-not-an-identity",
+            "give-your-agents-a-licence",
+            "application-behaviour-policies",
+            "ci-behaviour-policies",
+            "we-use-ai-to-write-the-film",
+            "a-film-about-refreshing-a-session",
+            "who-steered-this",
+            "sgit-is-a-standard"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A human or non-human (hardware or software) that is participating in the C2PA ecosystem.",
+            "why": "C2PA Technical Specification 2.5, glossary."
+          },
+          {
+            "text": "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity.",
+            "why": "W3C PROV-DM, 2013."
+          }
+        ]
+      }
+    },
     {
       "slug": "four-environments-for-my-knee-score",
       "title": "Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts",
@@ -5870,7 +6101,9 @@
         "the-licence-agent",
         "secrets-on-public-keys"
       ],
-      "links_in": [],
+      "links_in": [
+        "five-identities-for-media-provenance"
+      ],
       "figures": [
         {
           "file": "wg-flow.webp",
@@ -13633,6 +13866,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "five-identities-for-media-provenance",
         "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
@@ -26216,6 +26450,7 @@
         "a-film-about-refreshing-a-session"
       ],
       "links_in": [
+        "five-identities-for-media-provenance",
         "the-part-we-use",
         "humans-in-control-of-ai",
         "llms-write-software-not-be-software"
@@ -26410,6 +26645,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "five-identities-for-media-provenance",
         "a-home-a-cell-and-a-workplace",
         "markdown-is-compression-you-control",
         "route-the-reads",
@@ -44421,6 +44657,7 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "five-identities-for-media-provenance",
         "how-our-agents-trust-each-other",
         "route-the-reads",
         "governing-autonomous-agents",
@@ -74655,6 +74892,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "five-identities-for-media-provenance",
         "riskmandate-and-mend",
         "newsroom-for-decisions",
         "how-our-agents-trust-each-other",

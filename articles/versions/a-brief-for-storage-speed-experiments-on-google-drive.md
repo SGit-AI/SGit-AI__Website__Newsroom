@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 2,769 | first published | this release | [current](../a-brief-for-storage-speed-experiments-on-google-drive.md) |
+| **v1.0.0** | 2026-12-17 | published | 2,769 | first published | [`47eadf74f`](https://github.com/SGit-AI/SGit-AI__Website/commit/47eadf74fa6d8d253aed72ffde9fca0300ece0a7) | [current](../a-brief-for-storage-speed-experiments-on-google-drive.md) |
 
 [← Back to the article](../a-brief-for-storage-speed-experiments-on-google-drive.md) · [All articles](../index.md)
 

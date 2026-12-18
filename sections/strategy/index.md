@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-270 articles, newest first.
+271 articles, newest first.
 
 ## December 2026
 
+- [A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio](../../articles/five-identities-for-media-provenance.md), 2026-12-18, 13 min.
 - [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](../../articles/four-environments-for-my-knee-score.md), 2026-12-17, 6 min.
 - [A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault](../../articles/a-knowledge-graph-of-three-back-and-health-standards.md), 2026-12-17, 7 min.
 - [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](../../articles/a-brief-for-storage-speed-experiments-on-google-drive.md), 2026-12-17, 12 min.

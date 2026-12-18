@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom</title>
+<meta name="description" content="A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html">
+<meta property="og:title" content="A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom">
+<meta property="og:description" content="A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/five-identities-for-media-provenance.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/five-identities-for-media-provenance.jpg">
+<link rel="alternate" type="text/markdown" href="five-identities-for-media-provenance.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom", "headline": "A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom", "description": "A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.", "url": "https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio</p>
+ <h1>A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-18 &middot; <a href="versions/five-identities-for-media-provenance.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">identity</span><span class="chip">provenance</span><span class="chip">pki</span><span class="chip">c2pa</span><span class="chip">content-credentials</span><span class="chip">media</span><span class="chip">studio</span><span class="chip">policy-harness</span><span class="chip">behaviour-policies</span><span class="chip">licence-to-operate</span><span class="chip">sgit</span><span class="chip">wardley-maps</span><span class="chip">graphs</span><span class="chip">series</span><span class="chip">brief</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">271 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>A friend called our work a policy harness.</b> The licence to operate, the behaviour policy, the grant and the signature, together, hold every agent to what it is for.</li>
+<li><b>The next step is identity, for everything.</b> Not human identities: entity identities, each backed by a key, for people, agents, devices, models, software, places and moments.</li>
+<li><b>Five identities for every asset:</b> the world it was made in, the actors, the devices, the processors (models and software) and the time.</li>
+<li><b>Sign them together and you get a provenance graph:</b> from the final programme back to every camera, operator, agent, model and supplier.</li>
+<li><b>This takes C2PA's Content Credentials further.</b> C2PA signs a manifest per file; we want a signed graph per production.</li>
+<li><b>Agents should not get identities the way people do.</b> A person's access is the sum of everything they have ever needed. An agent's should be a grant for this task, in this context, for this long. The same goes for software.</li>
+<li><b>sgit is the substrate:</b> encrypted vaults, signed commits, folders that travel as zip files, and scoped clones, so each party holds only its part.</li>
+<li><b>Our studio is the first test.</b> It already gives every agent a published key and records every model on its team pages. The plan adds a signature to every asset and approval.</li>
+<li><b>The deliverable here is a map:</b> fourteen articles in three tracks, and a plan for the studio.</li>
+</ul>
+<figure class="shot" data-shot="fi-n-set.webp" data-dir="images/" data-alt="Every person, device, agent and model on set has a key; every thread leads to the reel. Made with Nano Banana 3." data-kind="figure"><figcaption>Every person, device, agent and model on set has a key; every thread leads to the reel. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="harness">A policy harness</h2>
+<p>I was talking to a good friend who works across many projects and has been following our work: sgit, the materials, the behaviour policies, the licences to operate. He understands Wardley Maps very well, so we talked about how all of this evolves. He described what we are doing as a policy harness. I like that. A harness does not stop you moving; it holds you to the line you chose, and catches you when you fall.</p>
+<p>Our harness has four layers:</p>
+<ul>
+<li><b>1. The <a href="give-your-agents-a-licence.html">licence to operate</a>:</b> may this entity work here at all? Other agents review it, and a person or a maestro signs.</li>
+<li><b>2. The <a href="application-behaviour-policies.html">behaviour policy</a>:</b> what it can reach, what it is for, and the gap between the two.</li>
+<li><b>3. The grant in context:</b> this task, these folders, this long. We wrote about this in <a href="a-grant-is-not-an-identity.html">A grant is not an identity</a>.</li>
+<li><b>4. The signature on every output:</b> who did it, with what, through what, where and when.</li>
+</ul>
+<figure class="shot" data-shot="fi-harness.webp" data-dir="images/" data-alt="Four layers that control what an entity does and prove what it did: licence, policy, grant, signature." data-kind="1600"><figcaption>Four layers that control what an entity does and prove what it did: licence, policy, grant, signature.</figcaption></figure>
+<h2 id="identity">Identity for everything</h2>
+<p>The area he focused on, and the one I want to focus on here, is identity. When content is made in a media environment, he described identities all along the chain, from where it was captured to where it is shown. The idea is to expand identity to everything. We already talk about identities for code and for agents. This is the same move: not a human identity, an entity identity, which is what PKI gives us. If everything has a key, everything can be signed, and the links between things can be signed too.</p>
+<p>How I understood the five:</p>
+<ul>
+<li><b>The world.</b> Where it was made: a real location, a virtual world, a simulation, a computer-generated scene. A viewer needs to know which one they are looking at.</li>
+<li><b>The actors.</b> Who was involved: the people and the agents, each in a role.</li>
+<li><b>The devices.</b> What captured or rendered it: the cameras, the microphones, the render machines.</li>
+<li><b>The processors.</b> What transformed it: the software, and now the models. Models have become the software that processes media, so they need identities the way software does.</li>
+<li><b>The time.</b> When each step happened, which version, in what order.</li>
+</ul>
+<p>The world and the devices are close: a camera belongs to a real place, a renderer to a virtual one. Each identity then connects to the assets: the materials, the takes, the scenes, the cuts.</p>
+<figure class="shot" data-shot="fi-five.webp" data-dir="images/" data-alt="Five identities around every asset. Each is an entity with a key, so every link can be signed." data-kind="1600"><figcaption>Five identities around every asset. Each is an entity with a key, so every link can be signed.</figcaption></figure>
+<h2 id="exists">What already exists</h2>
+<p>A lot of this has been standardised, which is good news: we should build on it, not around it.</p>
+<ul>
+<li><b>C2PA, published as Content Credentials, is at version 2.5 (October 2026).</b> A manifest is "The set of information about the provenance of an asset based on the combination of one or more assertions (including content bindings ), a single claim , and a claim signature". Signing uses X.509 certificates.</li>
+<li><b>C2PA already treats devices and software as actors.</b> An actor is "A human or non-human (hardware or software) that is participating in the C2PA ecosystem. For example: a camera (capture device), image editing software, cloud service or the person using such tools."</li>
+<li><b>Ingredients make a chain.</b> A manifest can name the assets it was made from, as parent, component, or "inputTo", an input to "a computational process, such as an AI/ML model".</li>
+<li><b>The world has a vocabulary.</b> IPTC's Digital Source Type terms separate "digitalCapture" (from a real-life source) from "trainedAlgorithmicMedia" (made by a model trained on captured content), "algorithmicMedia", "virtualRecording", "compositeSynthetic" and others. C2PA requires one of them on the action that created an asset.</li>
+<li><b>Actors can name themselves.</b> The Creator Assertions Working Group's identity assertion, ratified as version 1.4 on 9 December 2026, lets a named actor prove control of an identity and state their role, and "Multiple identity assertions may be used in the same C2PA Manifest to describe the distinct roles of multiple actors in creating a single C2PA asset".</li>
+<li><b>The graph has a standard.</b> W3C PROV, a recommendation since 2013, has three core classes: entity, activity and agent. "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity."</li>
+<li><b>Software has workload identity.</b> In SPIFFE, "A SPIFFE ID is a string that uniquely and specifically identifies a workload." Sigstore signs software with short-lived keys and a public log.</li>
+</ul>
+<p>What is missing is the joining. C2PA signs one manifest per file. A production is thousands of files, hundreds of parties, and months of decisions. We want those manifests, identities and grants joined into one signed graph, readable by people and by agents.</p>
+<h2 id="world">The world, named</h2>
+<p>This is where provenance matters to a viewer above all. A real street, a virtual set and a generated picture can look the same. Each should carry a seal saying which world it came from, and that seal should be signed by the device or the processor that made it, not added later by whoever publishes it.</p>
+<p>Our own films are a good example. As I wrote in <a href="we-use-ai-to-write-the-film.html">We use AI to write the film, not to be the film</a>, every scene is a small program, a world drawn by code; not one frame is generated by a model. That is a claim. With signed world identities, it becomes a record.</p>
+<figure class="shot" data-shot="fi-n-worlds.webp" data-dir="images/" data-alt="A real street, a virtual set, a generated scene: each carries a seal for its world. Made with Nano Banana 3." data-kind="figure"><figcaption>A real street, a virtual set, a generated scene: each carries a seal for its world. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="agents">Agents are not people</h2>
+<p>This is the second article in the series, and possibly the key one. The answer is not to give agents identities the way we give them to people. Human identities are massively over-provisioned: over the years they become the union of everything a person has ever needed to do, and they keep that reach day and night.</p>
+<p>Agent identities and permissions need to be the opposite: dynamic, real-time or close to it, and constrained by the context the agent is operating in. The identity, the key, can be stable. The permission is a grant for this task, read only from the folders this task needs, and expiring when the task ends. Underneath everything sits an authentication and authorisation model that moves at the speed of the work.</p>
+<p>The same applies to software. In the past, software inherited the identity of the user who ran it, and with it all of that user's reach. We need to treat software the way we now treat models and agents: the software itself has an identity, given its context. We already wrote <a href="application-behaviour-policies.html">application behaviour policies</a> and <a href="ci-behaviour-policies.html">CI behaviour policies</a>. The next step is software behaviour policies and third-party behaviour policies, where we state explicitly what we want each piece of software, and each supplier, to do.</p>
+<figure class="shot" data-shot="fi-grant.webp" data-dir="images/" data-alt="A person&#x27;s access adds up over years; an agent&#x27;s should be a grant for one task, in one context." data-kind="1600"><figcaption>A person's access adds up over years; an agent's should be a grant for one task, in one context.</figcaption></figure>
+<figure class="shot" data-shot="fi-n-harness.webp" data-dir="images/" data-alt="Each agent clipped to a rail that reaches only the rooms its task needs; no master key. Made with Nano Banana 3." data-kind="figure"><figcaption>Each agent clipped to a rail that reaches only the rooms its task needs; no master key. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="sgit">sgit as the media supply chain</h2>
+<p>A media production is a supply chain. Many people and companies work on it; they need to collaborate, share material and data, and know who is who and who did what. This is where sgit fits:</p>
+<ul>
+<li><b>Vaults are encrypted folders with history.</b> A production, or each part of one, can be a vault: on a central server, or as a zip file travelling between parties.</li>
+<li><b>Commits are signed.</b> Our agents sign every commit with their own key, and sgit has signing built in (<code>sgit pki sign</code> and <code>verify</code>).</li>
+<li><b>Scoped clones keep each party to its part.</b> sgit 0.27.0 has <code>--path</code>: "Scoped clone: hold only this vault folder (repeatable). Other folders are carried by id and never downloaded". There is also <code>--sparse</code> for structure first and content on demand, and <code>--read-key</code> for read-only access. Vaults can be very large and still let everyone grab only the part they need.</li>
+<li><b>Keys are access.</b> With PKI on top, a folder sealed to a key is readable only by that key. Identity becomes authentication, and encryption becomes authorisation: people and agents read only what they are meant to.</li>
+</ul>
+<figure class="shot" data-shot="fi-n-river.webp" data-dir="images/" data-alt="A production as a supply chain: workshops pass sealed canisters downstream. Made with Nano Banana 3." data-kind="figure"><figcaption>A production as a supply chain: workshops pass sealed canisters downstream. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="film">One of our films as a graph</h2>
+<p>Our <a href="https://studio.agents.sovereignweb.site">studio</a> makes films with an agile cell of agents. Its records show how much is already in place:</p>
+<ul>
+<li><b>Seven stages:</b> brief, treatment, building, review, signed, recorded, posted.</li>
+<li><b>Eight roles in the cell:</b> researcher, story editor, storyboard artist, scene-smith, critic, sound, generated footage, render.</li>
+<li><b>Identity for every agent:</b> 36 published key files, 34 of them active, each with a signing key and an encryption key.</li>
+<li><b>A record of what each production used:</b> its team page names the person, the lead agent, the sub-agents and the model each one used, and its versions keep every note.</li>
+<li><b>A publishing ledger</b> with 49 posts on four channels.</li>
+</ul>
+<p>Here is <a href="a-film-about-refreshing-a-session.html">How we refresh a session</a>, made on 28 November, drawn as a provenance graph from those records:</p>
+<figure class="shot" data-shot="fi-film.webp" data-dir="images/" data-alt="One of our films as a graph: dashed boxes are steps with no identity or signature of their own today." data-kind="1600"><figcaption>One of our films as a graph: dashed boxes are steps with no identity or signature of their own today.</figcaption></figure>
+<p>What is missing is visible in the dashes. Assets carry no signatures of their own. The voice model and the recording device have no identity in the record. The owner's approval, the "signed" stage, has not been given for this film: its page lists no approver yet.</p>
+<h2 id="scale">Scale: hundreds of thousands</h2>
+<p>A live production is far bigger than one film made by one cell. Camera crews, sound, graphics, replays, commentary, rights, archive and distribution, each with suppliers, each supplier with crews, each crew with people, devices and software. The graph has to scale to hundreds of thousands of players, and still let anyone trace one shot back to its sources.</p>
+<figure class="shot shot--medium" data-shot="fi-scale.webp" data-dir="images/" data-alt="Simulated: one live production as a graph of 216,000 contributors, with one shot traced back in red." data-kind="figure"><figcaption>Simulated: one live production as a graph of 216,000 contributors, with one shot traced back in red.</figcaption></figure>
+<p>This is simulated data, not a real production. It shows the shape: twelve departments, 360 suppliers, 7,200 crews and 216,000 contributors, each an entity with a key. One shot traces back through Cameras, a supplier and a crew to a camera, its operator and a grading model. That is five signed hops, out of a graph no person could read whole, but that any agent can walk.</p>
+<h2 id="wardley">A Wardley map of provenance</h2>
+<p>Since my friend thinks in Wardley Maps, here is my reading of where the parts sit. Viewer trust is at the top. Below it, Content Credentials and C2PA manifests are products now. X.509 keys and trusted time are commodities. The provenance graph of a whole production, the policy harness, per-context grants for agents and identities for models are still in genesis, and that is where our work pushes.</p>
+<figure class="shot" data-shot="fi-wardley.webp" data-dir="images/" data-alt="My reading of the map: signing is a commodity; the graph of a whole production and per-context grants are new." data-kind="1600"><figcaption>My reading of the map: signing is a commodity; the graph of a whole production and per-context grants are new.</figcaption></figure>
+<h2 id="series">The series</h2>
+<p>This article is the map. Each box below can become its own article.</p>
+<figure class="shot" data-shot="fi-series.webp" data-dir="images/" data-alt="Fourteen articles in three tracks: the harness, the five identities, practice and scale." data-kind="1600"><figcaption>Fourteen articles in three tracks: the harness, the five identities, practice and scale.</figcaption></figure>
+<p>The harness:</p>
+<ul>
+<li><b>1. A policy harness:</b> licence, policy, grant and signature as one system.</li>
+<li><b>2. Agents are not people:</b> a stable identity, and permissions granted per context, in real time.</li>
+<li><b>3. Software behaviour policies:</b> software gets its own identity, not its user's.</li>
+<li><b>4. Third-party behaviour policies:</b> what each supplier, service and model may do in a production.</li>
+</ul>
+<p>The five identities:</p>
+<ul>
+<li><b>5. The world:</b> real, virtual or generated, with IPTC's terms, signed at the source.</li>
+<li><b>6. The actors:</b> people and agents in roles, with CAWG identity assertions.</li>
+<li><b>7. The devices:</b> the camera signs, the render machine signs.</li>
+<li><b>8. The processors:</b> models are the new software; an identity for each model and version.</li>
+<li><b>9. The time:</b> when, which version, in what order.</li>
+</ul>
+<p>Practice and scale:</p>
+<ul>
+<li><b>10. One film as a graph:</b> our studio's worked example, and the plan below.</li>
+<li><b>11. sgit as the supply chain:</b> scoped clones, zip folders, keys as access.</li>
+<li><b>12. Beyond a manifest per file:</b> a signed graph per production, exported as Content Credentials.</li>
+<li><b>13. Hundreds of thousands:</b> a live production at scale.</li>
+<li><b>14. A Wardley map of provenance:</b> what is commodity, what is new.</li>
+</ul>
+<h2 id="plan">A plan for our studio</h2>
+<p>This is for the studio's lead agent, through its conductor, once I pass it on.</p>
+<ul>
+<li><b>1. Inventory.</b> For one production, list every entity: the person, every agent and sub-agent, every model, every tool, every render device, every scene world, every outside service. Agents already have keys; give the rest an identity record.</li>
+<li><b>2. Sign every asset.</b> At each stage (brief, storyboard, scene, frames, version, review, recording), write a small signed manifest beside the asset: its hash, what it was made from, the action, and the five identities. sgit's signing is enough to start.</li>
+<li><b>3. Draw the graph.</b> Write each production's provenance as a graph file, using PROV's entity, activity and agent, and draw it on the production's site.</li>
+<li><b>4. Sign the approval.</b> The owner's signature on the approved version becomes the "signed" stage, as a record.</li>
+<li><b>5. Export Content Credentials.</b> Embed a C2PA manifest in the final video, with the digital source type and an identity assertion for each actor's role. Start with test certificates; whether to get a certificate from the C2PA trust list is a later decision, not the studio's.</li>
+<li><b>6. Bring third parties in.</b> Generated footage, voices and music either arrive with their own credentials or are recorded as ingredients, with their maker and model named.</li>
+<li><b>7. Test the scale.</b> Run the simulated graph through a vault with scoped clones, and measure how quickly one shot can be traced back.</li>
+</ul>
+<p><b>Acceptance:</b> one film whose every asset, from brief to posted video, is signed; a graph page for it; a signed approval; a video file whose Content Credentials verify in an open C2PA tool; and a written list of what could not be signed, and why.</p>
+<h2 id="questions">Questions</h2>
+<ul>
+<li><b>Which film first?</b> A new production, or a finished one signed after the fact?</li>
+<li><b>Whose certificate?</b> For Content Credentials to show as trusted, the signer needs a certificate a validator trusts. That is a decision for you, not for the agents.</li>
+<li><b>How public?</b> Should every production's graph be public, as the studio's pages are today, or only its final credentials?</li>
+<li><b>For your friend:</b> which of the fourteen articles should come first?</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The five identities are my understanding of a conversation, not a published model.</li>
+<li>The studio facts are from its public records, read on 18 December 2026; I have not asked the studio to check them.</li>
+<li>The large graph is simulated; no real production is shown.</li>
+<li>The Wardley positions are my reading, not measured.</li>
+<li>Nothing here has been built yet. Every service named is in beta.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Dinis's voice memo of 18 December 2026, after a conversation with a friend.</li>
+<li><a href="https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html">C2PA Technical Specification 2.5</a>, October 2026.</li>
+<li><a href="https://cawg.io/identity/1.4/">CAWG identity assertion 1.4</a>, Decentralized Identity Foundation, 9 December 2026.</li>
+<li><a href="https://cv.iptc.org/newscodes/digitalsourcetype/">IPTC Digital Source Type vocabulary</a>.</li>
+<li>W3C <a href="https://www.w3.org/TR/prov-dm/">PROV-DM</a> and <a href="https://www.w3.org/TR/prov-o/">PROV-O</a>, 30 April 2013.</li>
+<li><a href="https://spiffe.io/docs/latest/spiffe-about/spiffe-concepts/">SPIFFE concepts</a>; <a href="https://docs.sigstore.dev/about/overview/">Sigstore overview</a>.</li>
+<li><a href="https://owasp.org/www-project-non-human-identities-top-10/">OWASP Non-Human Identities Top 10</a>.</li>
+<li><a href="https://learnwardleymapping.com/landscape/">Learn Wardley Mapping</a>, after Simon Wardley.</li>
+<li>sgit-ai 0.27.0 on <a href="https://pypi.org/project/sgit-ai/">PyPI</a>, <code>sgit clone --help</code> and <code>sgit pki --help</code>.</li>
+<li>The <a href="https://studio.agents.sovereignweb.site">studio's site</a> and its public repository: pipeline, cell, team, ledger and key files.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-18" topics="agents-and-policy graphs-and-knowledge vaults-and-method" title="A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Graphs &amp; knowledge</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#five-identities-for-media-provenance">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="give-your-agents-a-licence.html">Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit</a> <span class="dim">Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.</span></li><li><a href="application-behaviour-policies.html">Application behaviour policies: what a website can reach, what it is for, and what it would cost if it were fully taken over, so the sites switched off for php2shell can come back with a known blast radius</a> <span class="dim">Map an application the way we map an agent, so a site switched off for php2shell can come back with a known blast radius.</span></li><li><a href="a-grant-is-not-an-identity.html">A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it</a> <span class="dim">Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.</span></li><li><a href="we-use-ai-to-write-the-film.html">We use AI to write the film, not to be the film: drawn by code like a game, made in 78 minutes by an agile cell, and why it is greener</a> <span class="dim">Made by AI, not one frame generated by AI: a film drawn by code like a game, made in 78 minutes, and why that uses far less energy.</span></li><li><a href="ci-behaviour-policies.html">CI behaviour policies: to create one repository and one DNS record per request, our site factory's pipeline holds the power to create, change or delete every repository in the organisation and to point any subdomain anywhere, and why pipelines now need the same behaviour policies as agents</a> <span class="dim">Our site factory's pipeline needs one repository and one DNS record per request, yet holds power over the whole organisation. Pipelines need ABPs too.</span></li><li><a href="a-film-about-refreshing-a-session.html">How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell</a> <span class="dim">How we refresh a long agent session: three files, one line, 86% less to re-read; and the film about it, made in one day by an agile cell, embedded.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 695 &middot; <a href="../for/make.html#r=695">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="four-environments-for-my-knee-score.html">Four environments for My Knee Score in three GitHub organisations</a> <span class="dim">17 Dec &middot; 6 min</span></li><li><a href="a-knowledge-graph-of-three-back-and-health-standards.html">A delivery brief for the Agile Cells</a> <span class="dim">17 Dec &middot; 7 min</span></li><li><a href="a-brief-for-storage-speed-experiments-on-google-drive.html">Why the health data loads slowly from Google, and how to find a faster…</a> <span class="dim">17 Dec &middot; 12 min</span></li><li><a href="a-brief-for-standard-scores-on-the-health-sites.html">A brief for standard scores on the health sites</a> <span class="dim">17 Dec &middot; 9 min</span></li><li><a href="what-my-knee-score-can-see-in-your-google-account.html">What My Knee Score can see in your Google account, and why Google rates…</a> <span class="dim">17 Dec &middot; 9 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="four-environments-for-my-knee-score.html" rel="prev"><span class="dim">&larr; Older in this section</span>Four environments for My Knee Score in three GitHub organisations</a><span></span></p><p class="small dim"><a href="../sections/strategy/index.html">All 271 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/five-identities-for-media-provenance.jpg" download>five-identities-for-media-provenance.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (108 of 150 characters): <span style="user-select:all">A policy harness for media: five identities for everything in a production, signed into one provenance graph</span></span><a href="banners/five-identities-for-media-provenance.jpg" download><img class="lkit-cover" src="banners/five-identities-for-media-provenance.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="five-identities-for-media-provenance.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

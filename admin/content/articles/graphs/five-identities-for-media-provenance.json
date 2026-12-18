@@ -1,0 +1,32 @@
+{
+ "slug": "five-identities-for-media-provenance",
+ "teaser": "Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.",
+ "topics": ["agents-and-policy", "graphs-and-knowledge", "vaults-and-method"],
+ "core_idea": "Media provenance should give entity identities, backed by keys, to the world, the actors, the devices, the processors and the time of every asset, sign them into one graph per production, beyond C2PA's manifest per file, held in sgit vaults with scoped clones and per-context grants, starting with our own studio.",
+ "nodes": [
+  {"id": "harness", "label": "Policy harness", "kind": "concept", "summary": "Licence, policy, grant, signature."},
+  {"id": "five", "label": "Five identities", "kind": "concept", "summary": "World, actors, devices, processors, time."},
+  {"id": "c2pa", "label": "C2PA and CAWG", "kind": "artefact", "summary": "Signed manifests and identity assertions."},
+  {"id": "graph", "label": "Provenance graph per production", "kind": "method", "summary": "Every hop signed."},
+  {"id": "grants", "label": "Per-context grants", "kind": "claim", "summary": "Agents are not people."},
+  {"id": "studio", "label": "Our studio", "kind": "example", "summary": "One film as a graph."},
+  {"id": "scale", "label": "216,000 contributors", "kind": "example", "summary": "Simulated live production."},
+  {"id": "first", "label": "Which article first?", "kind": "question", "summary": "Open for Dinis and his friend."}
+ ],
+ "edges": [
+  {"from": "harness", "to": "grants", "rel": "produces"},
+  {"from": "five", "to": "graph", "rel": "produces"},
+  {"from": "c2pa", "to": "graph", "rel": "compared-with"},
+  {"from": "graph", "to": "studio", "rel": "example-of"},
+  {"from": "graph", "to": "scale", "rel": "leads-to"},
+  {"from": "grants", "to": "five", "rel": "depends-on"},
+  {"from": "graph", "to": "first", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-grant-is-not-an-identity", "give-your-agents-a-licence", "application-behaviour-policies", "ci-behaviour-policies", "we-use-ai-to-write-the-film", "a-film-about-refreshing-a-session", "who-steered-this", "sgit-is-a-standard"]
+ },
+ "quotes": [
+  {"text": "A human or non-human (hardware or software) that is participating in the C2PA ecosystem.", "why": "C2PA Technical Specification 2.5, glossary."},
+  {"text": "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity.", "why": "W3C PROV-DM, 2013."}
+ ]
+}
