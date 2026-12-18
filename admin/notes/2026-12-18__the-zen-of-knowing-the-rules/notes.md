@@ -1,0 +1,3 @@
+# the-zen-of-knowing-the-rules
+
+Source: Dinis's voice memo of 18 Dec 2026 (part 2 of 2): zen from understanding the system, friends' frustrations (anonymous), why ideas not followed up/copied, Wardley evolution (Dinis said explorer/villager; correct terms pioneers/settlers/town planners), world model + simulation replay, Federer (Dinis remembered ~50.6%; speech says 54%), study on top players' attitude to misses (not verified; Harris et al. 2021 used instead), padel vs football, people behave consistently, decisions change when real, risk acceptance workflow. Kept out at Dinis's request: the 'silo' spoiler. Images: Nano Banana 3 x3.

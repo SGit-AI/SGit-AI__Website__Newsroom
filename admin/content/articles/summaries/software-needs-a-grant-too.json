@@ -1,0 +1,56 @@
+{
+ "slug": "software-needs-a-grant-too",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Reach and grant map one-to-one onto ordinary software: its own identities, grants per command, identity carried to the server.",
+   "para": "The ideas date from 1975 and 1988; agents now force them.",
+   "hash": "ff5a105b7035"
+  },
+  "reach-grant": {
+   "line": "Software should run each command inside the behaviour wanted at that moment, not the sum of its privileges.",
+   "para": "Saltzer and Schroeder set out the principle in 1975.",
+   "hash": "97499ae7572c"
+  },
+  "identities": {
+   "line": "Give software several narrow identities by role; OWASP lists overprivileged NHI as a 2025 top risk.",
+   "para": "Hardy's confused deputy shows what happens when one program holds two kinds of authority.",
+   "hash": "8ae561c15aab"
+  },
+  "propagation": {
+   "line": "When an app calls a server for a person, both identities should travel: delegation, not impersonation.",
+   "para": "RFC 8693's act claim and SPIFFE workload identities already exist.",
+   "hash": "53899c8b6949"
+  },
+  "github": {
+   "line": "The GitHub push bug ran with the reach of a whole storage node; a container per user limits it to the grant.",
+   "para": "The person's identity was dropped at the gate.",
+   "hash": "886b1bea7430"
+  },
+  "desktop": {
+   "line": "On the desktop every program is the user; phones, sandboxes, Flatpak, Qubes, Capsicum and WebAssembly offer grants.",
+   "para": "None is the default for typical laptop programs.",
+   "hash": "6901ef6a33c5"
+  },
+  "docker": {
+   "line": "Docker in 2013 promised an OS under control; LinuxKit, CoreOS and RancherOS built parts of it.",
+   "para": "Containers won on servers; the container desktop did not arrive, partly for lack of a business model.",
+   "hash": "f7f32988bbfa"
+  },
+  "now": {
+   "line": "Overprivileged software was everyone's background risk; agents running locally make containment urgent.",
+   "para": "What we build for agents is what software always needed.",
+   "hash": "44774b0d1b50"
+  },
+  "next": {
+   "line": "Map reach against need, split identities by role, delegate, log both identities, sandbox, write the policy first.",
+   "para": "Six steps that apply to software as to agents.",
+   "hash": "2cd7ab819a46"
+  },
+  "sources": {
+   "line": "Saltzer and Schroeder, Hardy, RFC 8693, SPIFFE, OWASP NHI, xkcd 1200, platform sandbox docs, Docker history.",
+   "para": "All fetched and checked on 18 December 2026.",
+   "hash": "799df41d1f18"
+  }
+ }
+}

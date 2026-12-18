@@ -55,6 +55,573 @@
   ],
   "articles": [
     {
+      "slug": "the-zen-of-knowing-the-rules",
+      "title": "The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-zen-of-knowing-the-rules.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-zen-of-knowing-the-rules.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-zen-of-knowing-the-rules.webp",
+      "teaser": "Federer won 54% of points. Errors carry over even for winners. People repeat themselves. Model the system, replay it, and stop being surprised.",
+      "topics": [
+        "startups-and-strategy",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "systems-thinking",
+        "wardley-maps",
+        "simulation",
+        "sport",
+        "padel",
+        "tennis",
+        "behaviour",
+        "decisions",
+        "risk-acceptance",
+        "calm",
+        "article"
+      ],
+      "links_out": [
+        "five-predictions-on-a-wardley-map",
+        "accountable-all-the-way-up"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "zn-n-hill.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-n-hill.webp",
+          "caption": "Calm from above: when you can see the map, the paths people take stop being a surprise. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "zn-odds.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-odds.webp",
+          "caption": "Federer won close to 80% of matches and 54% of points; padel points run to ten or more shots.",
+          "kind": "1600"
+        },
+        {
+          "file": "zn-n-padel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-n-padel.webp",
+          "caption": "Many good shots, then one miss ends the point: in padel the odds are on show. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "zn-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-map.webp",
+          "caption": "Pioneers, settlers and town planners: each stage of evolution has its own people and its own timing.",
+          "kind": "1600"
+        },
+        {
+          "file": "zn-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-loop.webp",
+          "caption": "Observe, write the rules, replay many times, compare: if the outcome holds, the system did what it was built to do.",
+          "kind": "1600"
+        },
+        {
+          "file": "zn-n-replays.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zn-n-replays.webp",
+          "caption": "Many replays of the same small world: when they all end the same way, the rules decided it. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-zen-of-knowing-the-rules",
+        "teaser": "Federer won 54% of points. Errors carry over even for winners. People repeat themselves. Model the system, replay it, and stop being surprised.",
+        "topics": [
+          "startups-and-strategy",
+          "graphs-and-knowledge"
+        ],
+        "core_idea": "Frustration often comes from treating outcomes as surprises; understanding the rules of the game (the odds in sport, consistent human behaviour, Wardley evolution, and simulated replays of a modelled world) shows when a system did what it was built to do, and risk acceptance forces decisions before stakes become real.",
+        "nodes": [
+          {
+            "id": "system",
+            "label": "The episode and the system",
+            "kind": "concept",
+            "summary": "Ask whether the game produced the outcome."
+          },
+          {
+            "id": "odds",
+            "label": "Odds in sport",
+            "kind": "example",
+            "summary": "Federer 54% of points; padel ten shots a point."
+          },
+          {
+            "id": "carry",
+            "label": "Errors carry over",
+            "kind": "claim",
+            "summary": "Winners as susceptible as losers."
+          },
+          {
+            "id": "habits",
+            "label": "People behave like themselves",
+            "kind": "claim",
+            "summary": "Past behaviour predicts future behaviour."
+          },
+          {
+            "id": "wardley",
+            "label": "Wardley evolution",
+            "kind": "method",
+            "summary": "Pioneers, settlers, town planners."
+          },
+          {
+            "id": "replay",
+            "label": "Model and replay the world",
+            "kind": "method",
+            "summary": "Simulate many times; compare."
+          },
+          {
+            "id": "risk",
+            "label": "Risk acceptance",
+            "kind": "method",
+            "summary": "Brings consequences forward."
+          }
+        ],
+        "edges": [
+          {
+            "from": "odds",
+            "to": "system",
+            "rel": "example-of"
+          },
+          {
+            "from": "carry",
+            "to": "odds",
+            "rel": "extends"
+          },
+          {
+            "from": "habits",
+            "to": "system",
+            "rel": "example-of"
+          },
+          {
+            "from": "wardley",
+            "to": "system",
+            "rel": "example-of"
+          },
+          {
+            "from": "system",
+            "to": "replay",
+            "rel": "leads-to"
+          },
+          {
+            "from": "replay",
+            "to": "risk",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "five-predictions-on-a-wardley-map",
+            "accountable-all-the-way-up"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "When you lose every second point, on average, you learn not to dwell on every shot.",
+            "why": "Roger Federer, Dartmouth, 2024."
+          },
+          {
+            "text": "winning players were as susceptible to pressure and prior errors as losing players.",
+            "why": "Harris et al., 2021."
+          },
+          {
+            "text": "Inferences about individual motives can usually not be drawn from aggregate patterns.",
+            "why": "Thomas Schelling, 1971."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "software-needs-a-grant-too",
+      "title": "Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html",
+      "markdown": "https://newsroom.sgit.ai/articles/software-needs-a-grant-too.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/software-needs-a-grant-too.webp",
+      "teaser": "Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "identity",
+        "minimum-privilege",
+        "reach-and-grant",
+        "licence-to-operate",
+        "behaviour-policies",
+        "containers",
+        "docker",
+        "desktop-security",
+        "delegation",
+        "oauth",
+        "spiffe",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "what-can-your-agent-reach",
+        "a-grant-is-not-an-identity",
+        "give-your-agents-a-licence",
+        "application-behaviour-policies",
+        "the-identity-lost-at-the-gate",
+        "a-container-per-user",
+        "to-focus-an-agent-contain-it"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "si-n-desktop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-n-desktop.webp",
+          "caption": "Every program in its own room, with its own badge, and only one door open at a time. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "si-reach.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-reach.webp",
+          "caption": "The same command run two ways: with everything the account can touch, or with the grant for the job.",
+          "kind": "1600"
+        },
+        {
+          "file": "si-prop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-prop.webp",
+          "caption": "Impersonation hides the software; delegation keeps both identities on every hop.",
+          "kind": "1600"
+        },
+        {
+          "file": "si-n-courier.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-n-courier.webp",
+          "caption": "The courier carries the person's badge sealed; the gate lets it into one room only. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "si-time.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-time.webp",
+          "caption": "Minimum privilege in 1975, the confused deputy in 1988, Docker in 2013: the ideas are old, the pressure is new.",
+          "kind": "1600"
+        },
+        {
+          "file": "si-n-container.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/si-n-container.webp",
+          "caption": "The operating system in a container: built in parts, never the default on the desktop. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "software-needs-a-grant-too",
+        "teaser": "Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Software, like agents, should have its own identities by role, run each command with a grant for that moment rather than the sum of its privileges, and carry the caller's identity through every hop by delegation, not impersonation; the principles date from 1975 and 1988, containers nearly delivered them, and agents now make containment urgent on servers and desktops alike.",
+        "nodes": [
+          {
+            "id": "reachgrant",
+            "label": "Reach and grant for software",
+            "kind": "concept",
+            "summary": "The same split we use for agents."
+          },
+          {
+            "id": "identities",
+            "label": "Several identities by role",
+            "kind": "method",
+            "summary": "Narrow identities instead of one powerful one."
+          },
+          {
+            "id": "deputy",
+            "label": "The confused deputy",
+            "kind": "example",
+            "summary": "Hardy, 1988: two authorities, no way to keep them apart."
+          },
+          {
+            "id": "delegation",
+            "label": "Delegation, not impersonation",
+            "kind": "method",
+            "summary": "RFC 8693 act claim; SPIFFE workload IDs."
+          },
+          {
+            "id": "desktop",
+            "label": "The uncontained desktop",
+            "kind": "claim",
+            "summary": "Every program is the user."
+          },
+          {
+            "id": "docker",
+            "label": "The container OS that did not arrive",
+            "kind": "example",
+            "summary": "LinuxKit, CoreOS, RancherOS."
+          },
+          {
+            "id": "agents",
+            "label": "Agents force containment",
+            "kind": "claim",
+            "summary": "What we build for agents fits all software."
+          }
+        ],
+        "edges": [
+          {
+            "from": "reachgrant",
+            "to": "identities",
+            "rel": "produces"
+          },
+          {
+            "from": "deputy",
+            "to": "identities",
+            "rel": "example-of"
+          },
+          {
+            "from": "identities",
+            "to": "delegation",
+            "rel": "leads-to"
+          },
+          {
+            "from": "desktop",
+            "to": "reachgrant",
+            "rel": "example-of"
+          },
+          {
+            "from": "docker",
+            "to": "desktop",
+            "rel": "contrasts"
+          },
+          {
+            "from": "agents",
+            "to": "reachgrant",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "what-can-your-agent-reach",
+            "a-grant-is-not-an-identity",
+            "give-your-agents-a-licence",
+            "application-behaviour-policies",
+            "the-identity-lost-at-the-gate",
+            "a-container-per-user",
+            "to-focus-an-agent-contain-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The compiler serves two masters and carries some authority from each to perform its respective duties. It has no way to keep them apart.",
+            "why": "Norm Hardy, The Confused Deputy, 1988."
+          },
+          {
+            "text": "Every access to every object must be checked for authority.",
+            "why": "Saltzer and Schroeder, The Protection of Information in Computer Systems, 1975."
+          },
+          {
+            "text": "any actions taken are being taken by A representing B",
+            "why": "RFC 8693, section 1.1."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "an-agentic-cell-for-leaving-a-land-project",
+      "title": "Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/an-agentic-cell-for-leaving-a-land-project.html",
+      "markdown": "https://newsroom.sgit.ai/articles/an-agentic-cell-for-leaving-a-land-project.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/an-agentic-cell-for-leaving-a-land-project.webp",
+      "teaser": "A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "agents",
+        "agile-cells",
+        "law",
+        "portugal",
+        "co-ownership",
+        "land",
+        "legal-research",
+        "prompts",
+        "meeting-packs",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-to-run-agile-cells",
+        "agent-teams-and-ours",
+        "lawyers-in-the-loop",
+        "legal-on-demand-for-startups",
+        "a-knowledge-graph-of-three-back-and-health-standards"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "lc-n-plot.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-n-plot.webp",
+          "caption": "One plot, twelve shares: leaving it is a legal question with several answers. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "lc-cell.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-cell.webp",
+          "caption": "Six agents around one person and their papers, producing three meeting packs.",
+          "kind": "1600"
+        },
+        {
+          "file": "lc-n-team.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-n-team.webp",
+          "caption": "The cell at work: each agent with its own pile of papers, one person deciding. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "lc-n-meeting.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-n-meeting.webp",
+          "caption": "The point of the cell: a shorter, better meeting with a real lawyer, papers in order. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "lc-options.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-options.webp",
+          "caption": "Eight routes out of a co-owned plot, with the articles that govern each and where the catch is.",
+          "kind": "1600"
+        },
+        {
+          "file": "lc-costs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-costs.webp",
+          "caption": "Taxes and paperwork by route: the buyer pays IMT on a sale; the receivers pay stamp duty on a gift.",
+          "kind": "1600"
+        },
+        {
+          "file": "lc-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lc-flow.webp",
+          "caption": "Six steps from a box of papers to a good meeting, much of it done before anyone pays for an hour.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "an-agentic-cell-for-leaving-a-land-project",
+        "teaser": "A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "An agile cell of agents (lead journalist, lawyer, registry and tax, contract reader, players mapper, the other side) can research Portuguese co-ownership law and the documents so a co-owner who wants to leave arrives well prepared at meetings with a real lawyer, the registry and the other owners; the law gives owner-level duties regardless of role, a right to demand division, and several exit routes, with a secured contingent-price sale doing more to protect the money.",
+        "nodes": [
+          {
+            "id": "cell",
+            "label": "The six-agent cell",
+            "kind": "method",
+            "summary": "Agents around one person and their documents."
+          },
+          {
+            "id": "exposure",
+            "label": "Owner-level exposure",
+            "kind": "claim",
+            "summary": "Duties attach to owners as owners."
+          },
+          {
+            "id": "routes",
+            "label": "Eight routes out",
+            "kind": "concept",
+            "summary": "From doing nothing to a reversion clause."
+          },
+          {
+            "id": "division",
+            "label": "Right to ask for division",
+            "kind": "claim",
+            "summary": "CC 1412; indivisible land is bought out or sold."
+          },
+          {
+            "id": "contingent",
+            "label": "Sale with a contingent price",
+            "kind": "method",
+            "summary": "Cancellation clause plus registered mortgage."
+          },
+          {
+            "id": "prompts",
+            "label": "Seven prompts",
+            "kind": "artefact",
+            "summary": "For a fresh private session with the real documents."
+          },
+          {
+            "id": "packs",
+            "label": "Three meeting packs",
+            "kind": "artefact",
+            "summary": "Lawyer, registry, other owners."
+          },
+          {
+            "id": "advice",
+            "label": "Who advises?",
+            "kind": "question",
+            "summary": "The lawyer advises; the cell prepares."
+          }
+        ],
+        "edges": [
+          {
+            "from": "cell",
+            "to": "routes",
+            "rel": "produces"
+          },
+          {
+            "from": "exposure",
+            "to": "routes",
+            "rel": "leads-to"
+          },
+          {
+            "from": "division",
+            "to": "contingent",
+            "rel": "leads-to"
+          },
+          {
+            "from": "routes",
+            "to": "contingent",
+            "rel": "extends"
+          },
+          {
+            "from": "prompts",
+            "to": "cell",
+            "rel": "depends-on"
+          },
+          {
+            "from": "cell",
+            "to": "packs",
+            "rel": "produces"
+          },
+          {
+            "from": "packs",
+            "to": "advice",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-crm-to-run-agile-cells",
+            "agent-teams-and-ours",
+            "lawyers-in-the-loop",
+            "legal-on-demand-for-startups",
+            "a-knowledge-graph-of-three-back-and-health-standards"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Nenhum dos comproprietários é obrigado a permanecer na indivisão",
+            "why": "Código Civil, art. 1412(1)."
+          },
+          {
+            "text": "o vendedor não pode, salvo convenção em contrário, resolver o contrato por falta de pagamento do preço",
+            "why": "Código Civil, art. 886."
+          },
+          {
+            "text": "Se forem várias as pessoas responsáveis pelos danos, é solidária a sua responsabilidade",
+            "why": "Código Civil, art. 497(1)."
+          }
+        ]
+      }
+    },
+    {
       "slug": "five-identities-for-media-provenance",
       "title": "A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio",
       "date": "2026-12-18",
@@ -467,7 +1034,9 @@
         "relate-debriefed",
         "memory-is-a-lifecycle"
       ],
-      "links_in": [],
+      "links_in": [
+        "an-agentic-cell-for-leaving-a-land-project"
+      ],
       "figures": [
         {
           "file": "kg-n-paper.webp",
@@ -1600,6 +2169,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "riskmandate-and-mend",
         "a-riskmandate-demo"
       ],
@@ -6102,6 +6672,7 @@
         "secrets-on-public-keys"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "five-identities-for-media-provenance"
       ],
       "figures": [
@@ -8800,6 +9371,7 @@
         "predictions-2027-mapped"
       ],
       "links_in": [
+        "the-zen-of-knowing-the-rules",
         "insuring-agents-from-the-record-up",
         "which-person-answers-for-it",
         "an-observatory-for-our-agents"
@@ -13866,6 +14438,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "five-identities-for-media-provenance",
         "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
@@ -14649,6 +15222,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "the-technical-engine"
       ],
       "figures": [
@@ -14777,6 +15351,7 @@
         "the-debt-has-come-due"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "markdown-is-compression-you-control",
         "the-economics-of-a-zero-day",
         "a-container-per-user"
@@ -21503,6 +22078,7 @@
         "approved-business-mandates"
       ],
       "links_in": [
+        "the-zen-of-knowing-the-rules",
         "root-causes-not-another-ciso-role",
         "which-person-answers-for-it",
         "glucose-in-the-air",
@@ -25367,6 +25943,7 @@
         "who-hands-out-the-work"
       ],
       "links_in": [
+        "an-agentic-cell-for-leaving-a-land-project",
         "riskmandate-and-mend",
         "meet-the-a-team",
         "one-person-many-accounts"
@@ -26120,6 +26697,7 @@
         "llms-write-software-not-be-software"
       ],
       "links_in": [
+        "an-agentic-cell-for-leaving-a-land-project",
         "a-crm-in-nine-views",
         "the-crm-we-use-ourselves",
         "the-board-without-a-server",
@@ -27289,6 +27867,7 @@
         "the-primitives-of-trust"
       ],
       "links_in": [
+        "an-agentic-cell-for-leaving-a-land-project",
         "crowsnest-and-the-control-layer",
         "hire-people-to-lead-the-agents",
         "five-questions-the-evening-before",
@@ -66515,6 +67094,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "an-agentic-cell-for-leaving-a-land-project",
         "investor-sgit-ai",
         "the-legal-ai-services-map"
       ],
@@ -74892,6 +75472,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "software-needs-a-grant-too",
         "five-identities-for-media-provenance",
         "riskmandate-and-mend",
         "newsroom-for-decisions",
@@ -91564,6 +92145,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "software-needs-a-grant-too",
         "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
         "newsroom-for-decisions",

@@ -1,0 +1,94 @@
+{
+ "slug": "software-needs-a-grant-too",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 138,
+   "line": "Everything we now say about agents applies one-to-one to…",
+   "para": "Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 170,
+   "line": "Reach and grant map one-to-one onto ordinary software: its own identities, grants per command, identity carried to the server.",
+   "para": "The ideas date from 1975 and 1988; agents now force them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "reach-grant",
+   "label": "Reach and grant, for software",
+   "words": 179,
+   "line": "Software should run each command inside the behaviour wanted at that moment, not the sum of its privileges.",
+   "para": "Saltzer and Schroeder set out the principle in 1975.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "identities",
+   "label": "Several identities, not one",
+   "words": 251,
+   "line": "Give software several narrow identities by role; OWASP lists overprivileged NHI as a 2025 top risk.",
+   "para": "Hardy's confused deputy shows what happens when one program holds two kinds of authority.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "propagation",
+   "label": "Carry the identity all the way down",
+   "words": 246,
+   "line": "When an app calls a server for a person, both identities should travel: delegation, not impersonation.",
+   "para": "RFC 8693's act claim and SPIFFE workload identities already exist.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "github",
+   "label": "The GitHub example",
+   "words": 133,
+   "line": "The GitHub push bug ran with the reach of a whole storage node; a container per user limits it to the grant.",
+   "para": "The person's identity was dropped at the gate.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "desktop",
+   "label": "And on the desktop",
+   "words": 267,
+   "line": "On the desktop every program is the user; phones, sandboxes, Flatpak, Qubes, Capsicum and WebAssembly offer grants.",
+   "para": "None is the default for typical laptop programs.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "docker",
+   "label": "Why I thought Docker would fix it",
+   "words": 208,
+   "line": "Docker in 2013 promised an OS under control; LinuxKit, CoreOS and RancherOS built parts of it.",
+   "para": "Containers won on servers; the container desktop did not arrive, partly for lack of a business model.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "now",
+   "label": "Why now",
+   "words": 165,
+   "line": "Overprivileged software was everyone's background risk; agents running locally make containment urgent.",
+   "para": "What we build for agents is what software always needed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What to do now",
+   "words": 99,
+   "line": "Map reach against need, split identities by role, delegate, log both identities, sandbox, write the policy first.",
+   "para": "Six steps that apply to software as to agents.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 133,
+   "line": "Saltzer and Schroeder, Hardy, RFC 8693, SPIFFE, OWASP NHI, xkcd 1200, platform sandbox docs, Docker history.",
+   "para": "All fetched and checked on 18 December 2026.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

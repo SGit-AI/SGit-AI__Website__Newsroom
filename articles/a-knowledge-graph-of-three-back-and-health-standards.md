@@ -170,6 +170,10 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#a-knowl
 - [Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not, how it compares with the way we keep graphs, as plain JSON files in encrypted, versioned sgit vaults, and why the two could work together, with Relate as the throwaway engine inside our Load, Extract, Transform, Save cycle](relate-debriefed.md) A debrief of Neo4j's Relate, and how it compares with keeping graphs as JSON in encrypted, versioned sgit vaults, and why they fit together.
 - [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](memory-is-a-lifecycle.md) A reply to Francois Vanderseypen: agent memory is a lifecycle, written, trusted, merged, forgotten, and how we answer each without a graph database.
 
+### Continued by
+
+- [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](an-agentic-cell-for-leaving-a-land-project.md) A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 692 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=692)

@@ -134,6 +134,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#legal-
 
 ### Continued by
 
+- [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](an-agentic-cell-for-leaving-a-land-project.md) A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.
 - [investor.sgit.ai: a brief for a website where investors and founders use our tools, not read about them, with the news, contracts as graphs, deal rooms as vaults and sgit as the case study](investor-sgit-ai.md) A brief for investor.sgit.ai: investors and founders using our tools, with news, contracts as graphs, deal rooms as vaults and sgit as the case study.
 - [The legal AI services map: 44 companies scored on who does the work, who stands behind it, and whether an agent can hire them, with the evidence in a public vault](the-legal-ai-services-map.md) 44 legal companies scored on who does the work, who stands behind it, and whether an agent can hire them.
 

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom</title>
+<meta name="description" content="Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html">
+<meta property="og:title" content="Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom">
+<meta property="og:description" content="Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/software-needs-a-grant-too.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/software-needs-a-grant-too.jpg">
+<link rel="alternate" type="text/markdown" href="software-needs-a-grant-too.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom", "headline": "Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom", "description": "Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.", "url": "https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop</p>
+ <h1>Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-18 &middot; <a href="versions/software-needs-a-grant-too.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">identity</span><span class="chip">minimum-privilege</span><span class="chip">reach-and-grant</span><span class="chip">licence-to-operate</span><span class="chip">behaviour-policies</span><span class="chip">containers</span><span class="chip">docker</span><span class="chip">desktop-security</span><span class="chip">delegation</span><span class="chip">oauth</span><span class="chip">spiffe</span><span class="chip">agents</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">274 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The same model, one-to-one.</b> For agents we separate <b>reach</b> (everything it could touch) from the <b>grant</b> (what it may do now, here, for this person). Software works the same way, and has always needed the same split.</li>
+<li><b>Software should have its own identities,</b> more than one, by role, so that it never runs with the sum of its privileges.</li>
+<li><b>Identity should travel.</b> When an app calls a server on my behalf, the server should know both who I am and which software is acting. Today my identity is often dropped at the first hop, or the app becomes me.</li>
+<li><b>The desktop shows the gap plainly:</b> every program I run can read what I can read and use what the machine has.</li>
+<li><b>The ideas are old:</b> minimum privilege (1975), the confused deputy (1988). We got away with ignoring them because the damage was diffuse and nobody looked closely.</li>
+<li><b>Agents change the stakes.</b> If an agent runs in your environment, you want it contained, and the same tools contain every other program.</li>
+</ul>
+<figure class="shot" data-shot="si-n-desktop.webp" data-dir="images/" data-alt="Every program in its own room, with its own badge, and only one door open at a time. Made with Nano Banana 3." data-kind="figure"><figcaption>Every program in its own room, with its own badge, and only one door open at a time. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="reach-grant">Reach and grant, for software</h2>
+<figure class="shot" data-shot="si-reach.webp" data-dir="images/" data-alt="The same command run two ways: with everything the account can touch, or with the grant for the job." data-kind="1600"><figcaption>The same command run two ways: with everything the account can touch, or with the grant for the job.</figcaption></figure>
+<p>In <a href="what-can-your-agent-reach.html">what can your agent reach</a> and <a href="a-grant-is-not-an-identity.html">a grant is not an identity</a> we argued that an agent should not act with every permission its identity has accumulated. It should act with a grant: scoped to the task, the context and the moment, and recorded. Its <a href="give-your-agents-a-licence.html">licence to operate</a> says who allowed what.</p>
+<p>Take "agent" out of those sentences and put "software" in. Nothing breaks. A command issued by a program should run inside the behaviour that is accepted and wanted at that moment, not inside everything the program could do. That is what <a href="application-behaviour-policies.html">behaviour policies for applications</a> describe.</p>
+<p>This is not a new principle. In 1975 Jerome Saltzer and Michael Schroeder listed it among the design principles for protection: every program and every user should run with only the privileges needed to complete the job. They gave the reason in the next sentence: "Primarily, this principle limits the damage that can result from an accident or error." Another of their principles is the check that grants depend on: "Every access to every object must be checked for authority."</p>
+<h2 id="identities">Several identities, not one</h2>
+<p>A great deal of software today has one identity, or none of its own. A service account holds every permission any feature has ever needed. A desktop app is the user. A web app's database connection is an administrator.</p>
+<p>The better model gives software several identities, by role: the part that reads, the part that writes, the part that talks to billing. Each is narrow, and each command picks up only the one it needs. OWASP now lists the result of not doing this as a risk in its own right: "Overprivileged NHI" is number five in the <a href="https://owasp.org/www-project-non-human-identities-top-10/2025/">Non-Human Identities Top 10</a> for 2025, next to "Long-Lived Secrets", "Environment Isolation" and "NHI Reuse".</p>
+<p>The classic account of what goes wrong is Norm Hardy's "The Confused Deputy (or why capabilities might have been invented)", published in ACM SIGOPS Operating Systems Review in 1988. A compiler at Tymshare had permission to write its own statistics file. A user asked it to write debug output to a file name that happened to be the billing file, and the compiler, holding both kinds of authority, did. "The billing information was lost." Hardy's diagnosis: "The compiler serves two masters and carries some authority from each to perform its respective duties. It has no way to keep them apart." And: "The compiler had no way of expressing these intents!" His conclusion was that "capabilities must be the foundation of the system."</p>
+<p>That is the problem of running with the sum of your privileges, described thirty-eight years ago.</p>
+<h2 id="propagation">Carry the identity all the way down</h2>
+<figure class="shot" data-shot="si-prop.webp" data-dir="images/" data-alt="Impersonation hides the software; delegation keeps both identities on every hop." data-kind="1600"><figcaption>Impersonation hides the software; delegation keeps both identities on every hop.</figcaption></figure>
+<p>The second half is propagation. When I send a command to a server, two identities matter: mine, and the software acting for me. Too often one of them disappears:</p>
+<ul>
+<li><b>The app becomes me.</b> The server sees my identity and nothing else, so every call carries all my rights and the logs cannot say which program did what.</li>
+<li><b>I disappear.</b> The app calls the backend with its own powerful service account, and the backend no longer knows which person asked.</li>
+</ul>
+<p>The standards to fix this exist. OAuth 2.0 Token Exchange, <a href="https://www.rfc-editor.org/rfc/rfc8693">RFC 8693</a> (January 2020), names both cases. Impersonation: "When principal A impersonates principal B, A is given all the rights that B has within some defined rights context and is indistinguishable from B in that context." Delegation: "principal A still has its own identity separate from B, and it is explicitly understood that while B may have delegated some of its rights to A, any actions taken are being taken by A representing B." Its "act" claim records the acting party in the token itself.</p>
+<p>For the software's own identity, <a href="https://spiffe.io/docs/latest/spiffe-about/spiffe-concepts/">SPIFFE</a> defines a workload as "a single piece of software, deployed with a particular configuration for a single purpose", and an SVID as "the document with which a workload proves its identity to a resource or caller."</p>
+<p>Put together: the token that reaches the storage says "this app, acting for this person, for this task", and each hop can narrow the grant but never widen it.</p>
+<figure class="shot" data-shot="si-n-courier.webp" data-dir="images/" data-alt="The courier carries the person&#x27;s badge sealed; the gate lets it into one room only. Made with Nano Banana 3." data-kind="figure"><figcaption>The courier carries the person's badge sealed; the gate lets it into one room only. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="github">The GitHub example</h2>
+<p>At Black Hat Europe this month, a talk showed how one git push gave remote code execution on GitHub.com, on storage nodes that each held repositories from many other users and organisations. We covered it in <a href="the-identity-lost-at-the-gate.html">the identity lost at the gate</a>. GitHub fixed it quickly.</p>
+<p>My question is the one in this article: why did the process handling my push have access to anyone else's repositories at all? The person's identity was dropped at the gate, and the code behind it ran with the reach of the whole node. In <a href="a-container-per-user.html">a container per user</a> I described the alternative I want for a server-side sgit: a container per signed-in user, holding only the keys that user needs at that moment. A bug in that container can only reach what the grant allowed.</p>
+<h2 id="desktop">And on the desktop</h2>
+<p>On my laptop, everything I run is me. A note-taking app can read my SSH keys. A browser extension can read every page. Any program can use as much memory and CPU as it likes.</p>
+<p>Randall Munroe drew it in xkcd 1200, "Authorization" (2013): someone who steals a laptop while its owner is logged in can read their email, take their money and impersonate them to their friends, but cannot install drivers without permission. The admin account is locked; everything that matters is in the user account.</p>
+<p>The pieces to contain programs exist, but they arrived late and unevenly:</p>
+<ul>
+<li><b>Phones</b> went first. Android 6.0 introduced a model where "users can now directly manage app permissions at runtime."</li>
+<li><b>macOS</b> has the App Sandbox, which limits "your app's access to resources requested through entitlements". It is required for the Mac App Store, not for everything else.</li>
+<li><b>Linux</b> has Flatpak, whose stated aim is "to increase the security of desktop systems by isolating applications from one another", with portals that ask the user before granting access.</li>
+<li><b>Qubes OS</b> builds the whole desktop from "isolated compartments called qubes". Its documentation says many of us are "initially surprised to learn that our devices do not support the kind of secure compartmentalization that our lives demand".</li>
+<li><b>FreeBSD's Capsicum</b> has a capability mode where "only explicitly delegated rights" may be used.</li>
+<li><b>WebAssembly</b> runtimes follow "a capability-based security model", so that "applications can only access files and directories they've been given access to."</li>
+</ul>
+<p>Each of these is a grant model. None is the default for the programs a typical person runs on a laptop.</p>
+<h2 id="docker">Why I thought Docker would fix it</h2>
+<figure class="shot" data-shot="si-time.webp" data-dir="images/" data-alt="Minimum privilege in 1975, the confused deputy in 1988, Docker in 2013: the ideas are old, the pressure is new." data-kind="1600"><figcaption>Minimum privilege in 1975, the confused deputy in 1988, Docker in 2013: the ideas are old, the pressure is new.</figcaption></figure>
+<p>When I first saw Docker, I thought: finally, we can get operating systems under control. Solomon Hykes showed it in a lightning talk, "The future of Linux Containers", at PyCon US on 15 March 2013. I imagined an operating system built entirely from containers, where every program had its own box and its own grant.</p>
+<p>Parts of that were built. Docker open-sourced LinuxKit in April 2017, saying "we built it from containers, for containers." CoreOS Container Linux took the idea to servers, and reached end of life on 26 May 2020; Fedora CoreOS continues as "the container optimized OS". RancherOS ran its system services as containers; its repository was archived in October 2023 and says "RancherOS 1.x is no longer being actively maintained."</p>
+<p>Containers won on servers, as a way to ship and run software. The desktop built from containers did not arrive. My reading, which is opinion and not a finding: visions, execution and interests drifted apart, and other innovators did not pick the idea up. One reason is money. It is hard to build a sustainable business on open source infrastructure, and a secure desktop is something people expect to be free. Innovation that has no business model tends to stall, however good the idea.</p>
+<figure class="shot" data-shot="si-n-container.webp" data-dir="images/" data-alt="The operating system in a container: built in parts, never the default on the desktop. Made with Nano Banana 3." data-kind="figure"><figcaption>The operating system in a container: built in parts, never the default on the desktop. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="now">Why now</h2>
+<p>For decades it always caused problems, but the problems were spread out and the focus was never high. Overprivileged software was everyone's background risk and nobody's incident.</p>
+<p>Agents change that. When you let an agent run in your environment, you want to contain it severely: what it can read, what it can run, what it can spend, and for how long. We wrote about this in <a href="to-focus-an-agent-contain-it.html">to focus an agent, contain it</a>. The containment we build for agents (identities, grants, licences to operate, behaviour policies, logs that name both the person and the software) is the containment software always needed. Once it exists for agents, there is no reason to leave ordinary programs outside it.</p>
+<p>The future I would like: on the server, each command runs under a delegated token that names the person and the software, scoped to the task. On the desktop, no program can reach my email, my keys or all my memory unless a grant says so, for this task, now.</p>
+<h2 id="next">What to do now</h2>
+<ul>
+<li><b>For each service account, ask what it can reach and what it needs.</b> The gap is the risk.</li>
+<li><b>Split identities by role</b> inside your own software: read, write, billing, admin.</li>
+<li><b>Use delegation, not impersonation,</b> when one service calls another for a user (RFC 8693's "act" claim), and give workloads their own identities (SPIFFE or similar).</li>
+<li><b>Log both identities</b> on every action: who asked, and what ran it.</li>
+<li><b>On desktops, prefer sandboxed packages</b> and say no to broad permissions.</li>
+<li><b>Write the behaviour policy first,</b> for software as for agents: what this program is for, and what it should never do.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>J. H. Saltzer and M. D. Schroeder, "The Protection of Information in Computer Systems" (1975): <a href="https://web.mit.edu/Saltzer/www/publications/protection/">web.mit.edu</a></li>
+<li>N. Hardy, "The Confused Deputy (or why capabilities might have been invented)", ACM SIGOPS Operating Systems Review 22(4), October 1988; text: <a href="https://css.csail.mit.edu/6.566/2011/readings/confused-deputy.html">css.csail.mit.edu</a></li>
+<li>RFC 8693, OAuth 2.0 Token Exchange: <a href="https://www.rfc-editor.org/rfc/rfc8693">rfc-editor.org</a></li>
+<li>SPIFFE concepts: <a href="https://spiffe.io/docs/latest/spiffe-about/spiffe-concepts/">spiffe.io</a></li>
+<li>OWASP Non-Human Identities Top 10, 2025: <a href="https://owasp.org/www-project-non-human-identities-top-10/2025/">owasp.org</a></li>
+<li>xkcd 1200, "Authorization": <a href="https://xkcd.com/1200/">xkcd.com</a></li>
+<li>Android 6.0 changes: <a href="https://developer.android.com/about/versions/marshmallow/android-6.0-changes">developer.android.com</a></li>
+<li>Apple App Sandbox: <a href="https://developer.apple.com/documentation/security/app-sandbox">developer.apple.com</a></li>
+<li>Flatpak sandbox permissions: <a href="https://docs.flatpak.org/en/latest/sandbox-permissions.html">docs.flatpak.org</a></li>
+<li>Qubes OS introduction: <a href="https://doc.qubes-os.org/en/latest/introduction/intro.html">doc.qubes-os.org</a></li>
+<li>FreeBSD capsicum(4): <a href="https://man.freebsd.org/cgi/man.cgi?query=capsicum&amp;amp;sektion=4">man.freebsd.org</a></li>
+<li>Wasmtime security: <a href="https://docs.wasmtime.dev/security.html">docs.wasmtime.dev</a></li>
+<li>PyCon US 2013 lightning talk: <a href="https://pyvideo.org/pycon-us-2013/the-future-of-linux-containers.html">pyvideo.org</a></li>
+<li>LinuxKit announcement: <a href="https://www.docker.com/blog/introducing-linuxkit-container-os-toolkit/">docker.com</a></li>
+<li>CoreOS Container Linux end of life: <a href="https://coreos.com/os/eol/">coreos.com</a></li>
+<li>Fedora CoreOS: <a href="https://fedoraproject.org/coreos/">fedoraproject.org</a></li>
+<li>RancherOS repository: <a href="https://github.com/rancher/os">github.com</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-18" topics="agents-and-policy site-and-engineering" title="Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Site &amp; engineering</span> <a href="graphs.html#software-needs-a-grant-too">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="what-can-your-agent-reach.html">What can your agent reach? RiskMandate and the Agent Behaviour Policy, explained for the person who has to decide</a> <span class="dim">RiskMandate and the Agent Behaviour Policy in plain words: what it does, why it is not real time, which agents it covers, and how it gets into the room.</span></li><li><a href="a-grant-is-not-an-identity.html">A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it</a> <span class="dim">Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.</span></li><li><a href="give-your-agents-a-licence.html">Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit</a> <span class="dim">Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.</span></li><li><a href="application-behaviour-policies.html">Application behaviour policies: what a website can reach, what it is for, and what it would cost if it were fully taken over, so the sites switched off for php2shell can come back with a known blast radius</a> <span class="dim">Map an application the way we map an agent, so a site switched off for php2shell can come back with a known blast radius.</span></li><li><a href="the-identity-lost-at-the-gate.html">The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told</a> <span class="dim">One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.</span></li><li><a href="a-container-per-user.html">A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data</a> <span class="dim">A container per user, holding only that user's keys: shared storage, but nothing a tricked process can decrypt. The design I would use for a server-side sgit.</span></li><li><a href="to-focus-an-agent-contain-it.html">To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths</a> <span class="dim">To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 697 &middot; <a href="../for/make.html#r=697">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="the-zen-of-knowing-the-rules.html">The calm of knowing the rules</a> <span class="dim">18 Dec &middot; 9 min</span></li><li><a href="an-agentic-cell-for-leaving-a-land-project.html">Leaving a shared plot of land in Portugal</a> <span class="dim">18 Dec &middot; 15 min</span></li><li><a href="five-identities-for-media-provenance.html">A policy harness for media, five identities for everything in a…</a> <span class="dim">18 Dec &middot; 13 min</span></li><li><a href="four-environments-for-my-knee-score.html">Four environments for My Knee Score in three GitHub organisations</a> <span class="dim">17 Dec &middot; 6 min</span></li><li><a href="a-knowledge-graph-of-three-back-and-health-standards.html">A delivery brief for the Agile Cells</a> <span class="dim">17 Dec &middot; 7 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="an-agentic-cell-for-leaving-a-land-project.html" rel="prev"><span class="dim">&larr; Older in this section</span>Leaving a shared plot of land in Portugal</a><a class="asec-newer" href="the-zen-of-knowing-the-rules.html" rel="next"><span class="dim">Newer in this section &rarr;</span>The calm of knowing the rules</a></p><p class="small dim"><a href="../sections/strategy/index.html">All 274 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/software-needs-a-grant-too.jpg" download>software-needs-a-grant-too.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (115 of 150 characters): <span style="user-select:all">Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop</span></span><a href="banners/software-needs-a-grant-too.jpg" download><img class="lkit-cover" src="banners/software-needs-a-grant-too.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="software-needs-a-grant-too.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

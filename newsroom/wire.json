@@ -73,6 +73,107 @@
   ],
   "articles": [
     {
+      "slug": "the-zen-of-knowing-the-rules",
+      "title": "The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do",
+      "date": "2026-12-18",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-zen-of-knowing-the-rules.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-zen-of-knowing-the-rules.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-zen-of-knowing-the-rules.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-zen-of-knowing-the-rules.json",
+      "teaser": "Federer won 54% of points. Errors carry over even for winners. People repeat themselves. Model the system, replay it, and stop being surprised.",
+      "summary": "A lot of frustration comes from treating each episode as if it were a surprise. Something happens, and we complain about it, without stepping back to ask whether the system was always going to produce it. I try to do the opposite, and it is where much of my calm comes from. Understand the name of the game, what you can and cannot influence, and how things evolve over time. Federer won close to 80% of his singles matches but only 54% of the points. A study of 650,000 Grand Slam points found that winners are as prone to carrying an error into the next point as losers. Padel gives you ten or so shots a point, so if you hit three great ones and miss the fourth, that was always the odds. People behave the way they have behaved before. Wardley maps predict which ideas get picked up and when. And with agents we can now do what I suggest here: model the world, write the rules, replay it many times, and see whether it would have turned out any differently.",
+      "topics": [
+        "startups-and-strategy",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "systems-thinking",
+        "wardley-maps",
+        "simulation",
+        "sport",
+        "padel",
+        "tennis",
+        "behaviour",
+        "decisions",
+        "risk-acceptance",
+        "calm",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "software-needs-a-grant-too",
+      "title": "Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop",
+      "date": "2026-12-18",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html",
+      "markdown": "https://newsroom.sgit.ai/articles/software-needs-a-grant-too.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/software-needs-a-grant-too.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/software-needs-a-grant-too.json",
+      "teaser": "Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.",
+      "summary": "Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "identity",
+        "minimum-privilege",
+        "reach-and-grant",
+        "licence-to-operate",
+        "behaviour-policies",
+        "containers",
+        "docker",
+        "desktop-security",
+        "delegation",
+        "oauth",
+        "spiffe",
+        "agents",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "an-agentic-cell-for-leaving-a-land-project",
+      "title": "Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners",
+      "date": "2026-12-18",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/an-agentic-cell-for-leaving-a-land-project.html",
+      "markdown": "https://newsroom.sgit.ai/articles/an-agentic-cell-for-leaving-a-land-project.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/an-agentic-cell-for-leaving-a-land-project.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/an-agentic-cell-for-leaving-a-land-project.json",
+      "teaser": "A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.",
+      "summary": "A friend co-owns a share of a plot in Portugal, bought by a community group for a building project. They no longer share the group's vision and want out. They have two worries. What are they responsible for if they stay but take no part in decisions? And can they get back some of the money they paid in? This article shows how a small team of agents can work on that: a lawyer agent reading the Portuguese Civil Code, a registry and tax agent, a contract reader, a players mapper and an agent that argues the other owners' side. It sets out eight routes out, with the articles that govern each, the taxes and paperwork, and seven prompts the friend can give a fresh ChatGPT or Claude session with the real documents. None of it is legal advice. The aim is to walk into the meetings with a real lawyer, the registry and the other owners already well prepared.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "agents",
+        "agile-cells",
+        "law",
+        "portugal",
+        "co-ownership",
+        "land",
+        "legal-research",
+        "prompts",
+        "meeting-packs",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "five-identities-for-media-provenance",
       "title": "A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio",
       "date": "2026-12-18",

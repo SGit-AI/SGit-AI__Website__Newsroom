@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-271 articles, newest first.
+274 articles, newest first.
 
 ## December 2026
 
+- [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](../../articles/the-zen-of-knowing-the-rules.md), 2026-12-18, 9 min.
+- [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](../../articles/software-needs-a-grant-too.md), 2026-12-18, 10 min.
+- [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](../../articles/an-agentic-cell-for-leaving-a-land-project.md), 2026-12-18, 15 min.
 - [A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio](../../articles/five-identities-for-media-provenance.md), 2026-12-18, 13 min.
 - [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](../../articles/four-environments-for-my-knee-score.md), 2026-12-17, 6 min.
 - [A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault](../../articles/a-knowledge-graph-of-three-back-and-health-standards.md), 2026-12-17, 7 min.

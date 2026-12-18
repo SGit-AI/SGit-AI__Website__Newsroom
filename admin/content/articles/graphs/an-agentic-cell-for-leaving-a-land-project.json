@@ -1,0 +1,33 @@
+{
+ "slug": "an-agentic-cell-for-leaving-a-land-project",
+ "teaser": "A co-owner wants out of a shared plot in Portugal. Six agents read the law and the papers first: eight routes out, taxes, prompts. Not legal advice.",
+ "topics": ["agents-and-policy", "startups-and-strategy", "news-and-evidence"],
+ "core_idea": "An agile cell of agents (lead journalist, lawyer, registry and tax, contract reader, players mapper, the other side) can research Portuguese co-ownership law and the documents so a co-owner who wants to leave arrives well prepared at meetings with a real lawyer, the registry and the other owners; the law gives owner-level duties regardless of role, a right to demand division, and several exit routes, with a secured contingent-price sale doing more to protect the money.",
+ "nodes": [
+  {"id": "cell", "label": "The six-agent cell", "kind": "method", "summary": "Agents around one person and their documents."},
+  {"id": "exposure", "label": "Owner-level exposure", "kind": "claim", "summary": "Duties attach to owners as owners."},
+  {"id": "routes", "label": "Eight routes out", "kind": "concept", "summary": "From doing nothing to a reversion clause."},
+  {"id": "division", "label": "Right to ask for division", "kind": "claim", "summary": "CC 1412; indivisible land is bought out or sold."},
+  {"id": "contingent", "label": "Sale with a contingent price", "kind": "method", "summary": "Cancellation clause plus registered mortgage."},
+  {"id": "prompts", "label": "Seven prompts", "kind": "artefact", "summary": "For a fresh private session with the real documents."},
+  {"id": "packs", "label": "Three meeting packs", "kind": "artefact", "summary": "Lawyer, registry, other owners."},
+  {"id": "advice", "label": "Who advises?", "kind": "question", "summary": "The lawyer advises; the cell prepares."}
+ ],
+ "edges": [
+  {"from": "cell", "to": "routes", "rel": "produces"},
+  {"from": "exposure", "to": "routes", "rel": "leads-to"},
+  {"from": "division", "to": "contingent", "rel": "leads-to"},
+  {"from": "routes", "to": "contingent", "rel": "extends"},
+  {"from": "prompts", "to": "cell", "rel": "depends-on"},
+  {"from": "cell", "to": "packs", "rel": "produces"},
+  {"from": "packs", "to": "advice", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["a-crm-to-run-agile-cells", "agent-teams-and-ours", "lawyers-in-the-loop", "legal-on-demand-for-startups", "a-knowledge-graph-of-three-back-and-health-standards"]
+ },
+ "quotes": [
+  {"text": "Nenhum dos comproprietários é obrigado a permanecer na indivisão", "why": "Código Civil, art. 1412(1)."},
+  {"text": "o vendedor não pode, salvo convenção em contrário, resolver o contrato por falta de pagamento do preço", "why": "Código Civil, art. 886."},
+  {"text": "Se forem várias as pessoas responsáveis pelos danos, é solidária a sua responsabilidade", "why": "Código Civil, art. 497(1)."}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "the-zen-of-knowing-the-rules",
+ "teaser": "Federer won 54% of points. Errors carry over even for winners. People repeat themselves. Model the system, replay it, and stop being surprised.",
+ "topics": ["startups-and-strategy", "graphs-and-knowledge"],
+ "core_idea": "Frustration often comes from treating outcomes as surprises; understanding the rules of the game (the odds in sport, consistent human behaviour, Wardley evolution, and simulated replays of a modelled world) shows when a system did what it was built to do, and risk acceptance forces decisions before stakes become real.",
+ "nodes": [
+  {"id": "system", "label": "The episode and the system", "kind": "concept", "summary": "Ask whether the game produced the outcome."},
+  {"id": "odds", "label": "Odds in sport", "kind": "example", "summary": "Federer 54% of points; padel ten shots a point."},
+  {"id": "carry", "label": "Errors carry over", "kind": "claim", "summary": "Winners as susceptible as losers."},
+  {"id": "habits", "label": "People behave like themselves", "kind": "claim", "summary": "Past behaviour predicts future behaviour."},
+  {"id": "wardley", "label": "Wardley evolution", "kind": "method", "summary": "Pioneers, settlers, town planners."},
+  {"id": "replay", "label": "Model and replay the world", "kind": "method", "summary": "Simulate many times; compare."},
+  {"id": "risk", "label": "Risk acceptance", "kind": "method", "summary": "Brings consequences forward."}
+ ],
+ "edges": [
+  {"from": "odds", "to": "system", "rel": "example-of"},
+  {"from": "carry", "to": "odds", "rel": "extends"},
+  {"from": "habits", "to": "system", "rel": "example-of"},
+  {"from": "wardley", "to": "system", "rel": "example-of"},
+  {"from": "system", "to": "replay", "rel": "leads-to"},
+  {"from": "replay", "to": "risk", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["five-predictions-on-a-wardley-map", "accountable-all-the-way-up"]
+ },
+ "quotes": [
+  {"text": "When you lose every second point, on average, you learn not to dwell on every shot.", "why": "Roger Federer, Dartmouth, 2024."},
+  {"text": "winning players were as susceptible to pressure and prior errors as losing players.", "why": "Harris et al., 2021."},
+  {"text": "Inferences about individual motives can usually not be drawn from aggregate patterns.", "why": "Thomas Schelling, 1971."}
+ ]
+}
