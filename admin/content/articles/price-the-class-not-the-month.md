@@ -4,7 +4,7 @@ date: 2026-12-18
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Two London studio chains have collapsed in the last three months, and it made me ask why studios still price the way they do. A reformer class costs the same to run with three people or twelve: the room, the machines and the teacher are paid either way. Yet we price per attendee and sell monthly plans that leave people either paying for classes they never take or wanting more than the plan allows. So I modelled it. A simulated studio with 12 beds and 41 classes a week, priced six ways, over three years. Monthly plans did earn more than a flat price per class, partly because 64% of member-months paid for classes that were not used, which is what researchers found in real gyms. Pricing each class by how busy it is evened the fill and beat a flat price. Last-minute discounts and a loyalty discount that grows with every visit you have ever made, and never resets, added little money on their own but kept more customers. Letting a friend you bring inherit your price was the step that moved the result, and it rests on an assumption about referrals that a studio would have to test. These are simulated numbers, not a studio's accounts, and the article says which assumption each result rests on.
-version: v999.0.0
+version: v0.14.364
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pricing, subscriptions, pilates, fitness, dynamic-pricing, loyalty, referrals, yield-management, simulation, data-analysis, article
 status: published

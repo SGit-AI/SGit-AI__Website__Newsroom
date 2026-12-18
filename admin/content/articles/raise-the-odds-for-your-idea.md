@@ -4,7 +4,7 @@ date: 2026-12-18
 author: Dinis Cruz
 author_url: /about/index.html
 summary: If you have an idea, are you giving it every chance? Four things have to happen. The idea has to find its audience. It has to find the right people to work on it. You have to learn whether the problem is you or the idea. And then it has to be executed. Think of a group of ten people who came together, more or less by chance, to explore a project. When it moves from exploring to executing and things become real, people wobble, principles are quoted but not followed, and nobody captured the decisions. Then look at the overlap between the people who could have helped and the people you happened to meet: it is small, and luck drew it. Openness is how I widen it. Publishing the idea, the code and the reasoning reaches people weak ties would never reach, puts my cards on the table, and lets the right group select itself. It loses people at every step, and that is the point. A decision ledger then shows who was right, so their voice can grow.
-version: v999.0.0
+version: v0.14.364
 license: https://creativecommons.org/licenses/by/4.0/
 tags: open-source, openness, teams, wardley-maps, decisions, accountability, investors, luck, weak-ties, collaboration, article
 status: published

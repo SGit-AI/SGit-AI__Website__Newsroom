@@ -10,7 +10,7 @@
 
 # Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/raise-the-odds-for-your-idea.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · open-sourceopennessteamswardley-mapsdecisionsaccountabilityinvestorsluckweak-tiescollaborationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/raise-the-odds-for-your-idea.md) · [newsroom v0.14.364](https://newsroom.sgit.ai/admin/versions.html) · open-sourceopennessteamswardley-mapsdecisionsaccountabilityinvestorsluckweak-tiescollaborationarticle
 
 ***Abstract:** If you have an idea, are you giving it every chance? Four things have to happen. The idea has to find its audience. It has to find the right people to work on it. You have to learn whether the problem is you or the idea. And then it has to be executed. Think of a group of ten people who came together, more or less by chance, to explore a project. When it moves from exploring to executing and things become real, people wobble, principles are quoted but not followed, and nobody captured the decisions. Then look at the overlap between the people who could have helped and the people you happened to meet: it is small, and luck drew it. Openness is how I widen it. Publishing the idea, the code and the reasoning reaches people weak ties would never reach, puts my cards on the table, and lets the right group select itself. It loses people at every step, and that is the point. A decision ledger then shows who was right, so their voice can grow.*
 

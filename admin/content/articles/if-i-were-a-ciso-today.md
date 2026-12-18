@@ -4,7 +4,7 @@ date: 2026-12-18
 author: Dinis Cruz
 author_url: /about/index.html
 summary: If I were a CISO today, I would use this moment to rethink and remap how the business handles technology, governance, identity, information flows and incidents, and I would argue that security should lead it. Many departments should drive this, but security has some useful properties. It has a vested interest in the business working better, because it is the first responder: the one woken in the middle of the night. It can talk to everyone, from the board to the end of the org chart, and it has to break silos to do its job. Its interests line up with the business wanting to be effective. And right now there is energy and appetite to invest, with more attacks coming, much of the risk in internal and vibe-coded applications, and new data to answer old questions. Security findings are a side effect; the root causes are how the business builds, grants and decides. Never fight the weather: ride it, with agentic teams.
-version: v999.0.0
+version: v0.14.364
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ciso, cybersecurity, governance, identity, incident-response, appsec, non-functional-requirements, vibe-coding, agents, risk, article
 status: published

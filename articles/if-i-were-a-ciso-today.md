@@ -10,7 +10,7 @@
 
 # If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/if-i-were-a-ciso-today.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · cisocybersecuritygovernanceidentityincident-responseappsecnon-functional-requirementsvibe-codingagentsriskarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/if-i-were-a-ciso-today.md) · [newsroom v0.14.364](https://newsroom.sgit.ai/admin/versions.html) · cisocybersecuritygovernanceidentityincident-responseappsecnon-functional-requirementsvibe-codingagentsriskarticle
 
 ***Abstract:** If I were a CISO today, I would use this moment to rethink and remap how the business handles technology, governance, identity, information flows and incidents, and I would argue that security should lead it. Many departments should drive this, but security has some useful properties. It has a vested interest in the business working better, because it is the first responder: the one woken in the middle of the night. It can talk to everyone, from the board to the end of the org chart, and it has to break silos to do its job. Its interests line up with the business wanting to be effective. And right now there is energy and appetite to invest, with more attacks coming, much of the risk in internal and vibe-coded applications, and new data to answer old questions. Security findings are a side effect; the root causes are how the business builds, grants and decides. Never fight the weather: ride it, with agentic teams.*
 
