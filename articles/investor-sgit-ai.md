@@ -104,6 +104,10 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#invest
 - [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](agents-have-an-identity-now.md) A key pair made in every agent session, published with its role in a repository, so any agent can seal a secret to it; what the clouds could add.
 - [CI owns the version: the release scheme I wrote for OSBot-Utils in 2023, now on every site we run, and the technical debt that showed us why](ci-owns-the-version.md) The pipeline, not whoever pushes, picks the release number: a 2023 scheme now on every site we run.
 
+### Continued by
+
+- [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](raise-the-odds-for-your-idea.md) The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 322 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=322)

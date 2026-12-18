@@ -2,10 +2,13 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-274 articles, newest first.
+277 articles, newest first.
 
 ## December 2026
 
+- [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](../../articles/raise-the-odds-for-your-idea.md), 2026-12-18, 10 min.
+- [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](../../articles/price-the-class-not-the-month.md), 2026-12-18, 12 min.
+- [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](../../articles/if-i-were-a-ciso-today.md), 2026-12-18, 8 min.
 - [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](../../articles/the-zen-of-knowing-the-rules.md), 2026-12-18, 9 min.
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](../../articles/software-needs-a-grant-too.md), 2026-12-18, 10 min.
 - [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](../../articles/an-agentic-cell-for-leaving-a-land-project.md), 2026-12-18, 15 min.

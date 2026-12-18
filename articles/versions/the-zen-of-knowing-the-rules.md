@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-18 | published | 2,157 | first published | this release | [current](../the-zen-of-knowing-the-rules.md) |
+| **v1.0.0** | 2026-12-18 | published | 2,157 | first published | [`a1b4edd86`](https://github.com/SGit-AI/SGit-AI__Website/commit/a1b4edd869be1374876966fb1360bbc578011a73) | [current](../the-zen-of-knowing-the-rules.md) |
 
 [← Back to the article](../the-zen-of-knowing-the-rules.md) · [All articles](../index.md)
 

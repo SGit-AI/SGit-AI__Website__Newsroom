@@ -1,0 +1,148 @@
+{
+  "slug": "raise-the-odds-for-your-idea",
+  "teaser": "The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "An idea needs an audience, the right people, a way to tell whether failure is the person or the idea, and execution; the people found by happenstance are a small overlap of those who could help, openness widens it and lets the right group self-select, and a ledger of decisions and opinions shows whose judgement held up through the move from explorer to villager.",
+  "nodes": [
+    {
+      "id": "overlap",
+      "label": "The overlap you found by luck",
+      "kind": "concept",
+      "summary": "Who could help against who you met."
+    },
+    {
+      "id": "weak",
+      "label": "Weak ties",
+      "kind": "claim",
+      "summary": "Bridges to other circles."
+    },
+    {
+      "id": "open",
+      "label": "Openness",
+      "kind": "method",
+      "summary": "Publish the idea, code and reasoning."
+    },
+    {
+      "id": "self",
+      "label": "Self-selection",
+      "kind": "claim",
+      "summary": "Pull, not push; people drop out, the right ones stay."
+    },
+    {
+      "id": "wobble",
+      "label": "The explorer-to-villager wobble",
+      "kind": "example",
+      "summary": "Things get real; groups storm."
+    },
+    {
+      "id": "ledger",
+      "label": "Decision ledger",
+      "kind": "method",
+      "summary": "Record opinions, follow up, weight those proven right."
+    },
+    {
+      "id": "luck",
+      "label": "Do not rely on luck",
+      "kind": "claim",
+      "summary": "Plan for the next phase."
+    }
+  ],
+  "edges": [
+    {
+      "from": "weak",
+      "to": "overlap",
+      "rel": "extends"
+    },
+    {
+      "from": "open",
+      "to": "overlap",
+      "rel": "answers"
+    },
+    {
+      "from": "open",
+      "to": "self",
+      "rel": "produces"
+    },
+    {
+      "from": "wobble",
+      "to": "ledger",
+      "rel": "leads-to"
+    },
+    {
+      "from": "ledger",
+      "to": "luck",
+      "rel": "produces"
+    },
+    {
+      "from": "self",
+      "to": "luck",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "open-source-so-you-keep-it",
+      "investor-sgit-ai",
+      "the-zen-of-knowing-the-rules",
+      "a-crm-to-run-agile-cells",
+      "accountable-all-the-way-up"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "those to whom we are weakly tied are more likely to move in circles different from our own and will thus have access to information different from that which we receive.",
+      "why": "Mark Granovetter, The Strength of Weak Ties, 1973."
+    },
+    {
+      "text": "When you do something you're excited about you will naturally pull others into your orbit.",
+      "why": "Jason Roberts, 2010."
+    },
+    {
+      "text": "training, teaming, and tracking.",
+      "why": "Mellers et al., 2014."
+    }
+  ],
+  "figures": [
+    {
+      "file": "mx-n-town.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-n-town.webp",
+      "caption": "Lit rooms all over town, people drawing the same idea, a few around one table. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "mx-venn.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-venn.webp",
+      "caption": "Your group is the overlap of people who could help and people luck put in your path.",
+      "kind": "1600"
+    },
+    {
+      "file": "mx-pull.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-pull.webp",
+      "caption": "Push picks from who you know; pull publishes and lets the people who agree step forward.",
+      "kind": "1600"
+    },
+    {
+      "file": "mx-n-door.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-n-door.webp",
+      "caption": "Plans pinned outside the workshop: some stop, read and come in; others walk on. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "mx-ledger.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-ledger.webp",
+      "caption": "When the project becomes real, a ledger of opinions and outcomes shows whose judgement held up.",
+      "kind": "1600"
+    },
+    {
+      "file": "mx-n-crossing.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mx-n-crossing.webp",
+      "caption": "Crossing from the camp to the village: some hesitate, and the decision book records the path. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

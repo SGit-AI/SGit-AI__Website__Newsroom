@@ -1,0 +1,156 @@
+{
+  "slug": "if-i-were-a-ciso-today",
+  "teaser": "First responder, access to everyone, aligned with the business, and the weather has changed: why a CISO should lead the remapping of how a business works.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "A CISO today should use the current energy and budget to remap technology, governance, identity, information flows and incidents across the business, because security is the first responder, can talk to everyone and break silos, is aligned with the business working well, and sees that security findings are side effects of how the business builds, grants and decides; agentic teams make the mapping and fixing feasible.",
+  "nodes": [
+    {
+      "id": "intersection",
+      "label": "Security at the intersection",
+      "kind": "concept",
+      "summary": "Talks to everyone, sees every flow."
+    },
+    {
+      "id": "responder",
+      "label": "First responder",
+      "kind": "claim",
+      "summary": "Vested interest in resilience."
+    },
+    {
+      "id": "weather",
+      "label": "The weather has changed",
+      "kind": "claim",
+      "summary": "More attacks, more AI, appetite to invest."
+    },
+    {
+      "id": "sideeffect",
+      "label": "Security is a side effect",
+      "kind": "claim",
+      "summary": "Root causes are how the business works."
+    },
+    {
+      "id": "nfr",
+      "label": "Non-functional work through security",
+      "kind": "method",
+      "summary": "Easier to fund."
+    },
+    {
+      "id": "map",
+      "label": "Map how the business works",
+      "kind": "method",
+      "summary": "With AI and agents."
+    },
+    {
+      "id": "agents",
+      "label": "Agentic teams",
+      "kind": "method",
+      "summary": "Agents map and check; people decide."
+    }
+  ],
+  "edges": [
+    {
+      "from": "responder",
+      "to": "intersection",
+      "rel": "extends"
+    },
+    {
+      "from": "intersection",
+      "to": "map",
+      "rel": "leads-to"
+    },
+    {
+      "from": "weather",
+      "to": "map",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sideeffect",
+      "to": "nfr",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agents",
+      "to": "map",
+      "rel": "produces"
+    },
+    {
+      "from": "sideeffect",
+      "to": "map",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "root-causes-not-another-ciso-role",
+      "the-attack-surface-you-do-not-have",
+      "the-citizen-developer",
+      "who-will-fix-your-mess",
+      "software-needs-a-grant-too",
+      "accountable-all-the-way-up"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "AI governance, data protection, and human risk cannot be owned by security alone.",
+      "why": "Proofpoint, Voice of the CISO 2026."
+    },
+    {
+      "text": "While the models got better at writing functional or syntactically correct code, they were no better at writing secure code.",
+      "why": "Veracode, 2025."
+    },
+    {
+      "text": "This is the first time in 19 years that it has surpassed stolen credentials",
+      "why": "Verizon DBIR 2026 release."
+    }
+  ],
+  "figures": [
+    {
+      "file": "cs-n-stairs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-n-stairs.webp",
+      "caption": "One staircase through every floor, boardroom to warehouse: security's view of the business. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "cs-centre.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-centre.webp",
+      "caption": "Security sits at the intersection: board, executives, divisions, suppliers and the front line.",
+      "kind": "1600"
+    },
+    {
+      "file": "cs-n-night.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-n-night.webp",
+      "caption": "Three in the morning: the first responders want a resilient business. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "cs-numbers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-numbers.webp",
+      "caption": "Record breach costs, AI-enabled attacks, third parties, shadow AI and appetite to invest, in nine numbers.",
+      "kind": "1600"
+    },
+    {
+      "file": "cs-n-wave.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-n-wave.webp",
+      "caption": "Ride the wave, with a team of agents alongside, and keep the lighthouse in view. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "cs-roots.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-roots.webp",
+      "caption": "Vulnerabilities, incidents and findings on one side; the business decisions that cause them on the other.",
+      "kind": "1600"
+    },
+    {
+      "file": "cs-plan.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cs-plan.webp",
+      "caption": "Map the business, identity and grants, information flows, risk decisions, non-functional work, peacetime readiness.",
+      "kind": "1600"
+    }
+  ]
+}

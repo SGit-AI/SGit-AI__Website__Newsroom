@@ -4,24 +4,27 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.363 · 696 articles since 2026-08-17; the newest is 2026-12-18. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 699 articles since 2026-08-17; the newest is 2026-12-18. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](articles/the-zen-of-knowing-the-rules.md), 2026-12-18, 9 min. Federer won 54% of points. Errors carry over even for winners. People repeat themselves. Model the system, replay it, and stop being surprised.
+- [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](articles/raise-the-odds-for-your-idea.md), 2026-12-18, 10 min. The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.
 
 ## Five more
 
+- [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](articles/if-i-were-a-ciso-today.md), Startups & strategy, 2026-12-18, 8 min.
+- [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](articles/the-zen-of-knowing-the-rules.md), Startups & strategy, 2026-12-18, 9 min.
+- [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](articles/software-needs-a-grant-too.md), Startups & strategy, 2026-12-18, 10 min.
 - [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](articles/an-agentic-cell-for-leaving-a-land-project.md), Startups & strategy, 2026-12-18, 15 min.
 - [A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio](articles/five-identities-for-media-provenance.md), Startups & strategy, 2026-12-18, 13 min.
-- [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](articles/four-environments-for-my-knee-score.md), Startups & strategy, 2026-12-17, 6 min.
-- [A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault](articles/a-knowledge-graph-of-three-back-and-health-standards.md), Startups & strategy, 2026-12-17, 7 min.
-- [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](articles/a-brief-for-storage-speed-experiments-on-google-drive.md), Startups & strategy, 2026-12-17, 12 min.
 
 ## The last five days
 
-### Friday 18 December 2026 (4 articles)
+### Friday 18 December 2026 (7 articles)
 
+- Startups & strategy: [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](articles/raise-the-odds-for-your-idea.md), 10 min.
+- Startups & strategy: [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](articles/price-the-class-not-the-month.md), 12 min.
+- Startups & strategy: [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](articles/if-i-were-a-ciso-today.md), 8 min.
 - Startups & strategy: [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](articles/the-zen-of-knowing-the-rules.md), 9 min.
 - Startups & strategy: [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](articles/software-needs-a-grant-too.md), 10 min.
 - Startups & strategy: [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](articles/an-agentic-cell-for-leaving-a-land-project.md), 15 min.
@@ -123,13 +126,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (274)
+### [Startups & strategy](sections/strategy/index.md) (277)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](articles/raise-the-odds-for-your-idea.md), 2026-12-18.
+- [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](articles/price-the-class-not-the-month.md), 2026-12-18.
+- [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](articles/if-i-were-a-ciso-today.md), 2026-12-18.
 - [The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do](articles/the-zen-of-knowing-the-rules.md), 2026-12-18.
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](articles/software-needs-a-grant-too.md), 2026-12-18.
-- [Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners](articles/an-agentic-cell-for-leaving-a-land-project.md), 2026-12-18.
-- [A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio](articles/five-identities-for-media-provenance.md), 2026-12-18.
-- [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](articles/four-environments-for-my-knee-score.md), 2026-12-17.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

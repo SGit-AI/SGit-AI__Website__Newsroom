@@ -1,0 +1,3 @@
+# price-the-class-not-the-month
+
+Source: Dinis's voice memo of 18 Dec 2026 on Pilates studio pricing: fixed costs and variable attendance; a big studio chain went bust (researched: Common Bond liquidation, Ten administration; which one he meant is not stated); monthly subscriptions lock in and leave people overpaying or wanting more; earlier volume pricing; price sessions by busyness; last-minute cheaper; cumulative lifetime loyalty, not monthly; reward existing customers; friends inherit your pricing, referrals accumulate; dynamic engines now feasible. Simulation in scratchpad sp/sim.py, all numbers simulated and labelled. Research in pages9.

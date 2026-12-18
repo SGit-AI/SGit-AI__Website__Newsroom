@@ -1,0 +1,150 @@
+{
+  "slug": "price-the-class-not-the-month",
+  "teaser": "A class costs the same with three people or twelve. A simulated studio, priced six ways: monthly plans, busyness pricing, lifetime loyalty and friends.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Studios have fixed costs per class but price per person and by the month; a simulation shows monthly plans earn partly from unused classes, pricing by busyness evens the fill and beats a flat price, lifetime loyalty and last-minute spots mainly retain customers, and letting friends inherit your price moves the result if referrals really rise.",
+  "nodes": [
+    {
+      "id": "fixed",
+      "label": "Fixed costs per class",
+      "kind": "concept",
+      "summary": "Rent, machines and teacher are paid either way."
+    },
+    {
+      "id": "monthly",
+      "label": "Monthly plans",
+      "kind": "claim",
+      "summary": "Earn partly from classes nobody takes."
+    },
+    {
+      "id": "busy",
+      "label": "Price by busyness",
+      "kind": "method",
+      "summary": "Busy slots cost more, quiet ones less."
+    },
+    {
+      "id": "lifetime",
+      "label": "Lifetime loyalty",
+      "kind": "method",
+      "summary": "Discount grows with every visit, never resets."
+    },
+    {
+      "id": "friends",
+      "label": "Friends inherit your price",
+      "kind": "method",
+      "summary": "Referrals accumulate and cost less than adverts."
+    },
+    {
+      "id": "sim",
+      "label": "Simulated studio",
+      "kind": "artefact",
+      "summary": "12 beds, 41 classes, six pricing models."
+    },
+    {
+      "id": "collapse",
+      "label": "Two chains collapsed",
+      "kind": "example",
+      "summary": "Common Bond and Ten, 2026."
+    }
+  ],
+  "edges": [
+    {
+      "from": "fixed",
+      "to": "busy",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sim",
+      "to": "monthly",
+      "rel": "compared-with"
+    },
+    {
+      "from": "busy",
+      "to": "lifetime",
+      "rel": "extends"
+    },
+    {
+      "from": "lifetime",
+      "to": "friends",
+      "rel": "extends"
+    },
+    {
+      "from": "collapse",
+      "to": "fixed",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sim",
+      "to": "busy",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-zen-of-knowing-the-rules"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "All Common Bond studios are closed until further notice.",
+      "why": "Common Bond email to customers, via Health Club Management."
+    },
+    {
+      "text": "even though they could pay $10 per visit using a 10-visit pass.",
+      "why": "DellaVigna and Malmendier, 2006."
+    },
+    {
+      "text": "the ability to dynamically price their classes, making peak classes more expensive than off-peak classes",
+      "why": "TechCrunch on ClassPass, 2018."
+    }
+  ],
+  "figures": [
+    {
+      "file": "sp-n-quiet.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-n-quiet.webp",
+      "caption": "Half past twelve on a weekday: rent, machines and teacher cost what they cost at seven. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "sp-model.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-model.webp",
+      "caption": "The price of one visit: how busy the class is, your lifetime visits, who brought you, and last-minute spare beds.",
+      "kind": "1600"
+    },
+    {
+      "file": "sp-contrib.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-contrib.webp",
+      "caption": "Year three, simulated: monthly plans £200k, flat £172k, the full package with friends £245k.",
+      "kind": "1600"
+    },
+    {
+      "file": "sp-slots.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-slots.webp",
+      "caption": "Flat price: 7am is 92% full, midday 53%. Priced by busyness, each class ends near 80%.",
+      "kind": "1600"
+    },
+    {
+      "file": "sp-n-busy.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-n-busy.webp",
+      "caption": "Half past six in the evening: every bed taken and a queue at the door. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "sp-sens.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-sens.webp",
+      "caption": "Change one assumption at a time: monthly plans fall behind when members stop over-predicting their visits.",
+      "kind": "1600"
+    },
+    {
+      "file": "sp-n-friends.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sp-n-friends.webp",
+      "caption": "Bring a friend and they start at your price; the visits you have both made carry forward. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

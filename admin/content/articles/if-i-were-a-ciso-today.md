@@ -1,0 +1,113 @@
+---
+title: If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works
+date: 2026-12-18
+author: Dinis Cruz
+author_url: /about/index.html
+summary: If I were a CISO today, I would use this moment to rethink and remap how the business handles technology, governance, identity, information flows and incidents, and I would argue that security should lead it. Many departments should drive this, but security has some useful properties. It has a vested interest in the business working better, because it is the first responder: the one woken in the middle of the night. It can talk to everyone, from the board to the end of the org chart, and it has to break silos to do its job. Its interests line up with the business wanting to be effective. And right now there is energy and appetite to invest, with more attacks coming, much of the risk in internal and vibe-coded applications, and new data to answer old questions. Security findings are a side effect; the root causes are how the business builds, grants and decides. Never fight the weather: ride it, with agentic teams.
+version: v999.0.0
+license: https://creativecommons.org/licenses/by/4.0/
+tags: ciso, cybersecurity, governance, identity, incident-response, appsec, non-functional-requirements, vibe-coding, agents, risk, article
+status: published
+---
+
+## In short {#in-short}
+
+- **There is a rare chance now** to rethink and remap how technology, governance, identity, information flows and incidents work in a business. If I were a CISO, that is what I would focus on.
+- **Security should lead it,** with others, because it sits at the intersection of everything.
+- **We are the first responders.** We wake up in the middle of the night and work the weekends when an incident hits. That gives us a vested interest in a resilient business focused on the right things.
+- **We can talk to everyone:** up to the board, down to the end of the org chart, across every division. In an incident, corporate politics stop; the trick is to break the silos in peacetime.
+- **Our interests line up with the business:** we need divisions that talk, collaborate and work efficiently, and so do they.
+- **The weather has changed:** more attacks, more AI, more appetite to invest. Never fight the weather; ride it.
+- **Security is a side effect.** The root causes are how applications are built, permissions granted and risk managed. Change those, and use the security budget to fund the non-functional work everyone needs.
+- **Use GenAI and agentic teams** to map how the business really works, and to do all of the above at a speed that was not possible before.
+
+!shot cs-n-stairs.webp | images/ | One staircase through every floor, boardroom to warehouse: security's view of the business. Made with Nano Banana 3. | figure
+
+## Why security, of all functions {#why}
+
+!shot cs-centre.webp | images/ | Security sits at the intersection: board, executives, divisions, suppliers and the front line. | 1600 | figure
+
+Yes, this should be driven by many departments. But cybersecurity has some properties that make it a good candidate to lead, and I learned them as a CISO at Photobox, Moonpig and Holland & Barrett.
+
+**A vested interest.** We want the company to work better and to be secure, not only because that is our job, but because we are the first responders. When there is an incident, we are the ones who wake up in the middle of the night, work through the weekend and handle the impact on the business. So we are motivated to make the business more resilient and focused on the right things.
+
+The pressure on the role is real. In Proofpoint's 2026 Voice of the CISO survey of more than 1,600 CISOs, 77% said excessive expectations are placed on them, and Proofpoint reported that "Burnout exposure has eased slightly down to 57%, but it remains high."
+
+**Access to everyone.** Security is one of the few functions that has access to everybody and to every piece of data and information, because it helps to secure all of it. We can talk from the board to the end of the org chart: left, right, horizontal, vertical. In fact we need to.
+
+**We break silos.** When there is an incident, corporate politics do not play; people share what they know because they have to. The key is to do this in peacetime, not to rely on an incident to force it.
+
+**Our interests line up with the business.** The same way we need the business to be secure, we need it to work together: divisions that talk, teams that collaborate, processes that are effective and efficient. That is what the business wants too. Proofpoint's own reading of its 2026 survey makes the same point: "AI governance, data protection, and human risk cannot be owned by security alone."
+
+!shot cs-n-night.webp | images/ | Three in the morning: the first responders want a resilient business. Made with Nano Banana 3. | figure
+
+## Why now: the weather has changed {#now}
+
+!shot cs-numbers.webp | images/ | Record breach costs, AI-enabled attacks, third parties, shadow AI and appetite to invest, in nine numbers. | 1600 | figure
+
+There is a lot of energy right now, a lot of appetite to invest, and data to answer questions we used to answer with guesses. It is also going to get worse: more attacks, more automation on both sides.
+
+- **Cost.** IBM's 2026 Cost of a Data Breach study put the global average cost at $4.99 million, "a 12% increase over last year and a record high". "One in four malicious breaches were AI-enabled", and those cost an average of $6 million.
+- **Entry points.** Verizon's 2026 Data Breach Investigations Report found that "Nearly a third (31%) of all breaches start with vulnerability exploitation", and that "This is the first time in 19 years that it has surpassed stolen credentials". Breaches with a third party now account for 48%, up 60%.
+- **Fixing is slow.** "Only 26% of critical vulnerabilities" in CISA's known-exploited catalogue were fully remediated in 2025, with a median of 43 days.
+- **Shadow AI.** Verizon found that employee use of unapproved AI tools "tripled to 45%".
+- **Appetite.** IBM found that "85% of organizations said they plan to increase security spending after becoming aware of advanced frontier AI cyber capabilities", compared with 64% after experiencing a breach.
+- **Boards are on the hook.** Since July 2023 the SEC requires US-listed companies to disclose a material cybersecurity incident on Form 8-K, "generally" within "four business days", and to describe "the board of directors' oversight of risks from cybersecurity threats". In the EU, NIS2 requires management bodies to approve cybersecurity risk-management measures, "oversee its implementation", and says they "can be held liable for infringements".
+
+I still think the real crisis will come from internal applications, which sit deep in the supply chain and are rarely tested like public ones; I wrote about this in [the attack surface you do not have](/articles/the-attack-surface-you-do-not-have.html). Now add vibe-coded tools. Veracode tested more than 100 models and found that "45% of code samples failed security tests and introduced OWASP Top 10 security vulnerabilities into the code." Its conclusion: "While the models got better at writing functional or syntactically correct code, they were no better at writing secure code." OWASP's [Top 10 for Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/), released in December 2025, lists "Identity and Privilege Abuse" third.
+
+I used to say: never fight the weather. If the business has energy to fix things, now is the time. Do not waste the opportunity.
+
+!shot cs-n-wave.webp | images/ | Ride the wave, with a team of agents alongside, and keep the lighthouse in view. Made with Nano Banana 3. | figure
+
+## Security is a side effect {#side-effect}
+
+!shot cs-roots.webp | images/ | Vulnerabilities, incidents and findings on one side; the business decisions that cause them on the other. | 1600 | figure
+
+This is the big lesson I learned. Cybersecurity is a side effect. AppSec is a side effect. The real root cause is the business: how applications are developed, how permissions are managed, how risk is managed. All of that drives what security ends up seeing. I made the same argument in [root causes, not another CISO role](/articles/root-causes-not-another-ciso-role.html).
+
+So you have to change the business, change development, change how applications are built and how access is granted. And now is the right time to do it, because security can drive it.
+
+## The non-functional trick {#nfr}
+
+When it works, something interesting happens: you form a collective across teams. I remember putting forward security requirements and having other teams ask: can cybersecurity go first? It was an easier sale. We pushed a lot of non-functional requirements (logging, testing, resilience, clean environments) through security budgets and security requests, because they were harder to push back against.
+
+We are now in a situation where we need to invest in non-functional requirements, because we need to protect all those vibe-coded applications. I think that is a good thing: the [citizen developer](/articles/the-citizen-developer.html) is a good thing for software, as long as someone [fixes the mess](/articles/who-will-fix-your-mess.html) around it. Security can be the route that funds it.
+
+## Map how the business really works {#map}
+
+!shot cs-plan.webp | images/ | Map the business, identity and grants, information flows, risk decisions, non-functional work, peacetime readiness. | 1600 | figure
+
+With cybersecurity and AI together, we can finally understand how the business works. We can capture the skills, the flows, the owners and the decisions: how the business actually operates, not how the org chart says it does. That is massive.
+
+If I were a CISO today, I would focus on six things:
+
+- **1. Map the business,** with agents doing the mapping and people checking it.
+- **2. Identity and grants** for people, software and agents: what each can reach against what it needs now (see [software needs identities and grants too](/articles/software-needs-a-grant-too.html)).
+- **3. Information flows:** where data goes, who sees it, what it feeds.
+- **4. Decisions and risk:** risk acceptance with named owners, linked [all the way up](/articles/accountable-all-the-way-up.html).
+- **5. Fund the non-functional work** through security.
+- **6. Peacetime readiness:** break the silos before the incident.
+
+## Ride the wave, with agents {#agents}
+
+Businesses do not want to be the ones not investing in cybersecurity right now, and that is the right instinct. Ride that wave.
+
+And use GenAI for all of it. Build agentic teams: agents that map, draft, check and record, with people who decide. IBM's 2026 study found that only 18% of organisations apply agents to vulnerability management, and IBM's Suja Viswesan put the priority as "building remediation into development workflows, securing identity at runtime, and fixing risks at the speed attackers are already moving." That is the gap, and the opportunity. Take it to the next level.
+
+## Limits {#limits}
+
+- **This is my view as a former CISO,** not a survey of CISOs.
+- **Survey figures come from vendors** (IBM with Ponemon, Verizon, Veracode, Proofpoint), each with its own sample and method.
+- **I left out Gartner's spending forecast,** because its pages could not be fetched to check the figures.
+- **The NIS2 text** was checked against a mirror of the directive, not EUR-Lex itself.
+
+## Sources {#sources}
+
+- IBM, Cost of a Data Breach Report 2026: [ibm.com](https://www.ibm.com/reports/data-breach); press release, 29 July 2026: [newsroom.ibm.com](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average)
+- Verizon, 2026 Data Breach Investigations Report: [verizon.com](https://www.verizon.com/about/news/breach-industry-wide-dbir-finds); executive summary: [verizon.com](https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf)
+- Veracode, 2025 GenAI Code Security Report: [veracode.com](https://www.veracode.com/blog/genai-code-security-report/)
+- Proofpoint, 2026 Voice of the CISO: [proofpoint.com](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-2026-voice-ciso-report-finds-cyber-resilience-improving-while-ai) and [proofpoint.com blog](https://www.proofpoint.com/us/blog/corporate-news/risk-has-moved-what-proofpoints-2026-voice-ciso-reveals)
+- US SEC, press release 2023-139, 26 July 2023: [sec.gov](https://www.sec.gov/newsroom/press-releases/2023-139)
+- NIS2 Directive (EU) 2022/2555, Article 20: [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
+- OWASP Top 10 for Agentic Applications 2026: [genai.owasp.org](https://genai.owasp.org/top-10-for-agentic-applications-2026/)

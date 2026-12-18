@@ -1,0 +1,3 @@
+# if-i-were-a-ciso-today
+
+Source: Dinis's voice memo of 18 Dec 2026: if I were a CISO today; security at the intersection; vested interest as first responders; access to everyone; break silos in peacetime; aligned with business; energy to invest; internal apps / supply chain (the 'vulnpocalypse' point, linked to the-attack-surface-you-do-not-have); never fight the weather; security is a side effect; NFRs pushed through security; vibe-coded apps; map how the business works with AI; use GenAI and agentic teams. Gartner figures excluded (403, unverified). IBM 247 days excluded (secondary only). Images: Nano Banana 3 x3.

@@ -120,6 +120,11 @@ Startups & strategyGraphs & knowledge[This article as a graph →](graphs.md#the
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](five-predictions-on-a-wardley-map.md) Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.
 - [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](accountable-all-the-way-up.md) A reply to Yair Millenbach: every agent needs a named human owner, and every risk a chain of acceptances from the operator to the board.
 
+### Continued by
+
+- [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](raise-the-odds-for-your-idea.md) The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.
+- [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](price-the-class-not-the-month.md) A class costs the same with three people or twelve. A simulated studio, priced six ways: monthly plans, busyness pricing, lifetime loyalty and friends.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 698 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=698)
