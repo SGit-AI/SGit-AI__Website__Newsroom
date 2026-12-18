@@ -10,7 +10,7 @@
 
 # The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/the-zen-of-knowing-the-rules.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · systems-thinkingwardley-mapssimulationsportpadeltennisbehaviourdecisionsrisk-acceptancecalmarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/the-zen-of-knowing-the-rules.md) · [newsroom v0.14.363](https://newsroom.sgit.ai/admin/versions.html) · systems-thinkingwardley-mapssimulationsportpadeltennisbehaviourdecisionsrisk-acceptancecalmarticle
 
 ***Abstract:** A lot of frustration comes from treating each episode as if it were a surprise. Something happens, and we complain about it, without stepping back to ask whether the system was always going to produce it. I try to do the opposite, and it is where much of my calm comes from. Understand the name of the game, what you can and cannot influence, and how things evolve over time. Federer won close to 80% of his singles matches but only 54% of the points. A study of 650,000 Grand Slam points found that winners are as prone to carrying an error into the next point as losers. Padel gives you ten or so shots a point, so if you hit three great ones and miss the fourth, that was always the odds. People behave the way they have behaved before. Wardley maps predict which ideas get picked up and when. And with agents we can now do what I suggest here: model the world, write the rules, replay it many times, and see whether it would have turned out any differently.*
 

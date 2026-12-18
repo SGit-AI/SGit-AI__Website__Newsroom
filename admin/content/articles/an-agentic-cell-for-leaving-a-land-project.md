@@ -4,7 +4,7 @@ date: 2026-12-18
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A friend co-owns a share of a plot in Portugal, bought by a community group for a building project. They no longer share the group's vision and want out. They have two worries. What are they responsible for if they stay but take no part in decisions? And can they get back some of the money they paid in? This article shows how a small team of agents can work on that: a lawyer agent reading the Portuguese Civil Code, a registry and tax agent, a contract reader, a players mapper and an agent that argues the other owners' side. It sets out eight routes out, with the articles that govern each, the taxes and paperwork, and seven prompts the friend can give a fresh ChatGPT or Claude session with the real documents. None of it is legal advice. The aim is to walk into the meetings with a real lawyer, the registry and the other owners already well prepared.
-version: v999.0.0
+version: v0.14.363
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, agile-cells, law, portugal, co-ownership, land, legal-research, prompts, meeting-packs, article
 status: published

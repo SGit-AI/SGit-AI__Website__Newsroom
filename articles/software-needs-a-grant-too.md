@@ -10,7 +10,7 @@
 
 # Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/software-needs-a-grant-too.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identityminimum-privilegereach-and-grantlicence-to-operatebehaviour-policiescontainersdockerdesktop-securitydelegationoauthspiffeagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/software-needs-a-grant-too.md) · [newsroom v0.14.363](https://newsroom.sgit.ai/admin/versions.html) · identityminimum-privilegereach-and-grantlicence-to-operatebehaviour-policiescontainersdockerdesktop-securitydelegationoauthspiffeagentsarticle
 
 ***Abstract:** Everything we now say about agents (an identity of their own, a licence to operate, a grant for the task in hand rather than the sum of everything they could reach) applies one-to-one to ordinary software. A web application should not run my request with the rights of an administrator, and the server should know both who asked and which software is acting. My laptop should not let every program read my email and use all my memory. None of this is new. Saltzer and Schroeder wrote down the principle of minimum privilege in 1975 and Norm Hardy described the confused deputy in 1988. When Docker appeared in 2013 I thought we would finally get operating systems under control. That did not happen. What changes now is that agents run on our machines, and they force the question.*
 
