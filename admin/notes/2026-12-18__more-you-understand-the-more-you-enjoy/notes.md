@@ -1,0 +1,3 @@
+# more-you-understand-the-more-you-enjoy
+
+Source: Dinis's voice memo of 18 Dec 2026 on padel: why padel is powerful (many shots, good moments in lost points, dopamine), playing at every level, rules well designed, Playtomic, back to basics (Dave Weckl Back to Basics VHS, first principles, programming languages), hitting slower and lower, beginner lessons, questions (videos, channels, coaches, racket, physios, elbow and ankle exercises recommended by someone, unnamed), brief for a padel journal in Google Drive, Playtomic data import, coach and physio sharing, LLM after-game debrief (companion memo three-doors-to-the-same-data). Research in pages10.

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-18 | published | 2,341 | first published | this release | [current](../raise-the-odds-for-your-idea.md) |
+| **v1.0.0** | 2026-12-18 | published | 2,341 | first published | [`465de3c4e`](https://github.com/SGit-AI/SGit-AI__Website/commit/465de3c4eaaf3a30460407f33f30386860621c30) | [current](../raise-the-odds-for-your-idea.md) |
 
 [← Back to the article](../raise-the-odds-for-your-idea.md) · [All articles](../index.md)
 

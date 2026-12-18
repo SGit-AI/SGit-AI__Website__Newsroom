@@ -74,8 +74,8 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 107,
-   "secondary_count": 141,
+   "count": 108,
+   "secondary_count": 142,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 116,
-   "secondary_count": 123,
+   "secondary_count": 124,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 159,
+   "count": 160,
    "secondary_count": 107,
    "series": [
     "startup-loop"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 424,
-  "vaults-and-method": 154,
-  "news-and-evidence": 119,
-  "startups-and-strategy": 295,
+  "agents-and-policy": 425,
+  "vaults-and-method": 155,
+  "news-and-evidence": 120,
+  "startups-and-strategy": 296,
   "graphs-and-knowledge": 58,
-  "site-and-engineering": 192
+  "site-and-engineering": 194
  },
  "vocabulary": [
   {
@@ -617,7 +617,7 @@
    "absorbs": [
     [
      "claude",
-     22
+     23
     ],
     [
      "claude-code",
@@ -629,7 +629,7 @@
     ],
     [
      "chatgpt",
-     10
+     11
     ],
     [
      "hooks",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 67
+   "count": 68
   },
   {
    "id": "multi-agent",
@@ -944,7 +944,7 @@
     ],
     [
      "ux",
-     4
+     5
     ],
     [
      "usability",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 25
+   "count": 26
   },
   {
    "id": "client-side",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     18
+     19
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 72
+   "count": 73
   },
   {
    "id": "provenance",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   691,
+   693,
    "format"
   ],
   [
    "agents",
-   313,
+   314,
    "too broad to choose from"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   49,
+   50,
    "format"
   ],
   [
@@ -2744,6 +2744,10 @@
    1
   ],
   [
+   "coaching",
+   1
+  ],
+  [
    "code-coverage",
    1
   ],
@@ -3134,6 +3138,10 @@
   [
    "data-minimisation",
    1
+  ],
+  [
+   "data-ownership",
+   2
   ],
   [
    "data-portability",
@@ -3580,6 +3588,10 @@
    3
   ],
   [
+   "first-principles",
+   1
+  ],
+  [
    "fitness",
    1
   ],
@@ -3745,7 +3757,7 @@
   ],
   [
    "google-drive",
-   5
+   7
   ],
   [
    "google-meet",
@@ -3841,7 +3853,7 @@
   ],
   [
    "health",
-   13
+   14
   ],
   [
    "health-check",
@@ -3933,6 +3945,10 @@
   ],
   [
    "information-asymmetry",
+   1
+  ],
+  [
+   "injuries",
    1
   ],
   [
@@ -4141,7 +4157,7 @@
   ],
   [
    "learning",
-   5
+   6
   ],
   [
    "least-privilege",
@@ -4757,7 +4773,7 @@
   ],
   [
    "padel",
-   4
+   6
   ],
   [
    "pain-scale",
@@ -4906,6 +4922,10 @@
   [
    "platforms",
    2
+  ],
+  [
+   "playtomic",
+   1
   ],
   [
    "policies",
@@ -5097,7 +5117,7 @@
   ],
   [
    "qr-codes",
-   9
+   10
   ],
   [
    "quality",
@@ -5664,6 +5684,10 @@
    41
   ],
   [
+   "sovereign-websites",
+   1
+  ],
+  [
    "sovereignwebsite",
    1
   ],
@@ -5697,7 +5721,7 @@
   ],
   [
    "sport",
-   1
+   2
   ],
   [
    "spotify-model",
@@ -6667,7 +6691,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 606,
+   "analysis": 608,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6677,11 +6701,66 @@
   }
  },
  "raw_tags": {
-  "distinct": 1422,
-  "uses": 6301,
-  "singletons": 775
+  "distinct": 1428,
+  "uses": 6324,
+  "singletons": 779
  },
  "articles": {
+  "three-doors-to-the-same-data": {
+   "desk": "building",
+   "desk2": "vaults",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 5, next Vaults & provenance 4",
+   "tags": [
+    "agent-tooling",
+    "encryption-and-keys",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1552,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "Different doors for different moments",
+    "What the handshake does",
+    "What is already built",
+    "Four gaps before the after-game workflow",
+    "The order I would build it in",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "more-you-understand-the-more-you-enjoy": {
+   "desk": "strategy",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 2, next Building with agents 1",
+   "tags": [],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2461,
+   "minutes": 11,
+   "headings": [
+    "In short",
+    "A lost point I was happy with",
+    "A good game at every level",
+    "Back to basics",
+    "Slower, lower, cleaner",
+    "Where I am, and what I don't have",
+    "The brief: a padel journal of my own",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "raise-the-odds-for-your-idea": {
    "desk": "strategy",
    "desk2": "security",

@@ -55,6 +55,348 @@
   ],
   "articles": [
     {
+      "slug": "three-doors-to-the-same-data",
+      "title": "Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/three-doors-to-the-same-data.html",
+      "markdown": "https://newsroom.sgit.ai/articles/three-doors-to-the-same-data.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/three-doors-to-the-same-data.webp",
+      "teaser": "A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "data-ownership",
+        "google-drive",
+        "agents",
+        "claude",
+        "chatgpt",
+        "encryption",
+        "qr-codes",
+        "sovereign-websites",
+        "health",
+        "padel",
+        "ux",
+        "article"
+      ],
+      "links_out": [
+        "a-crm-for-us-and-our-agents",
+        "a-secret-is-a-qr-code",
+        "more-you-understand-the-more-you-enjoy",
+        "an-inbox-only-your-agents-can-write-to",
+        "a-key-for-every-person"
+      ],
+      "links_in": [
+        "more-you-understand-the-more-you-enjoy"
+      ],
+      "figures": [
+        {
+          "file": "da-n-doors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/da-n-doors.webp",
+          "caption": "Three doors into one room: a browser, a chat and a phone, one record behind them. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "da-doors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/da-doors.webp",
+          "caption": "One record in your own Google Drive, three doors: the website, an LLM session and an app.",
+          "kind": "1600"
+        },
+        {
+          "file": "da-handshake.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/da-handshake.webp",
+          "caption": "The agent shows its key, the person checks the fingerprint, the browser wraps the data key and signs.",
+          "kind": "1600"
+        },
+        {
+          "file": "da-n-court.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/da-n-court.webp",
+          "caption": "After the game: talk it through, and it lands in the record the website shows. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "three-doors-to-the-same-data",
+        "teaser": "A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.",
+        "topics": [
+          "vaults-and-method",
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "Websites, LLM chats and apps are different doors to the same data, which stays encrypted in the person's own Google Drive; a QR key handshake wraps the data key to an agent, it is built and switched off, and four gaps remain before an after-game chat can write to the record the website shows.",
+        "nodes": [
+          {
+            "id": "doors",
+            "label": "Three doors",
+            "kind": "concept",
+            "summary": "Website, LLM session, app."
+          },
+          {
+            "id": "record",
+            "label": "One record in your Drive",
+            "kind": "artefact",
+            "summary": "Encrypted cells, key in the app folder."
+          },
+          {
+            "id": "handshake",
+            "label": "QR handshake",
+            "kind": "method",
+            "summary": "Data key wrapped to the agent and signed."
+          },
+          {
+            "id": "built",
+            "label": "Built and off",
+            "kind": "claim",
+            "summary": "Health check API v0.4, off on the live site."
+          },
+          {
+            "id": "gaps",
+            "label": "Four gaps",
+            "kind": "question",
+            "summary": "Turn on, per-app files, finding data, rotation."
+          },
+          {
+            "id": "debrief",
+            "label": "After-game debrief",
+            "kind": "example",
+            "summary": "Talk to Claude, see it on the website."
+          }
+        ],
+        "edges": [
+          {
+            "from": "doors",
+            "to": "record",
+            "rel": "depends-on"
+          },
+          {
+            "from": "handshake",
+            "to": "doors",
+            "rel": "produces"
+          },
+          {
+            "from": "built",
+            "to": "handshake",
+            "rel": "example-of"
+          },
+          {
+            "from": "gaps",
+            "to": "debrief",
+            "rel": "leads-to"
+          },
+          {
+            "from": "debrief",
+            "to": "doors",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-secret-is-a-qr-code",
+            "a-key-for-every-person",
+            "an-inbox-only-your-agents-can-write-to",
+            "a-crm-for-us-and-our-agents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "a special hidden folder that your app can use to store application-specific data",
+            "why": "Google Drive documentation."
+          },
+          {
+            "text": "does not take back a key already given: only rotating the data key does",
+            "why": "The health check API, agent-grants module."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "more-you-understand-the-more-you-enjoy",
+      "title": "The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own",
+      "date": "2026-12-18",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/more-you-understand-the-more-you-enjoy.html",
+      "markdown": "https://newsroom.sgit.ai/articles/more-you-understand-the-more-you-enjoy.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/more-you-understand-the-more-you-enjoy.webp",
+      "teaser": "Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "padel",
+        "sport",
+        "learning",
+        "first-principles",
+        "coaching",
+        "injuries",
+        "data-ownership",
+        "google-drive",
+        "playtomic",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "the-zen-of-knowing-the-rules",
+        "three-doors-to-the-same-data"
+      ],
+      "links_in": [
+        "three-doors-to-the-same-data"
+      ],
+      "figures": [
+        {
+          "file": "pa-n-volley.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-n-volley.webp",
+          "caption": "A soft, low volley over the net: in padel good shots come often, even in a lost point. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-rally.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-rally.webp",
+          "caption": "The same players: 92 rallies a match in padel against 67, and 81 strokes each against 46 in tennis doubles.",
+          "kind": "1600"
+        },
+        {
+          "file": "pa-growth.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-growth.webp",
+          "caption": "Padel players in Britain, from 15,000 in 2019 to 1.5 million in October 2026, by the LTA's figures.",
+          "kind": "1600"
+        },
+        {
+          "file": "pa-n-drums.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-n-drums.webp",
+          "caption": "Single strokes on a practice pad: the fundamentals are where the clever stuff comes from. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-hurts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-hurts.webp",
+          "caption": "Elbow first, then foot, ankle, shoulder, back and calf, and evidence for two home exercises.",
+          "kind": "1600"
+        },
+        {
+          "file": "pa-n-bench.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-n-bench.webp",
+          "caption": "After the game: racket, forearm band, and notes on what to work on next. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "pa-tracker.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pa-tracker.webp",
+          "caption": "The brief: games, how I played, what hurts and what I am learning, in one record that I own.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "more-you-understand-the-more-you-enjoy",
+        "teaser": "Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering",
+          "news-and-evidence"
+        ],
+        "core_idea": "Padel gives many more shots and good moments than tennis, works across levels, and rewards first principles (slower, lower, cleaner); a player needs a journal they own, in their own Google Drive, for games, thinking, pains and learning, that coaches and physios can help with and an LLM can write to after a game.",
+        "nodes": [
+          {
+            "id": "shots",
+            "label": "Many more shots",
+            "kind": "claim",
+            "summary": "81 strokes a player per match against 46."
+          },
+          {
+            "id": "levels",
+            "label": "Every level",
+            "kind": "claim",
+            "summary": "A good game with better, equal or weaker players."
+          },
+          {
+            "id": "basics",
+            "label": "Back to basics",
+            "kind": "concept",
+            "summary": "First principles, as in the drum video."
+          },
+          {
+            "id": "slower",
+            "label": "Slower and lower",
+            "kind": "method",
+            "summary": "A hard ball off the glass gives the defender time."
+          },
+          {
+            "id": "hurts",
+            "label": "What hurts",
+            "kind": "example",
+            "summary": "Elbow and ankle, with evidence for exercises."
+          },
+          {
+            "id": "journal",
+            "label": "Padel journal",
+            "kind": "artefact",
+            "summary": "Games, notes, pains, learning, in my own Drive."
+          },
+          {
+            "id": "playtomic",
+            "label": "Playtomic import",
+            "kind": "method",
+            "summary": "Ask for my data and bring it home."
+          }
+        ],
+        "edges": [
+          {
+            "from": "shots",
+            "to": "levels",
+            "rel": "extends"
+          },
+          {
+            "from": "basics",
+            "to": "slower",
+            "rel": "leads-to"
+          },
+          {
+            "from": "hurts",
+            "to": "journal",
+            "rel": "leads-to"
+          },
+          {
+            "from": "playtomic",
+            "to": "journal",
+            "rel": "produces"
+          },
+          {
+            "from": "levels",
+            "to": "journal",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-zen-of-knowing-the-rules",
+            "three-doors-to-the-same-data"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "a lot of pace and power because it won't give you the time to get back in position.",
+            "why": "LTA Padel on the bandeja."
+          },
+          {
+            "text": "slow, low ball",
+            "why": "PadelUSA on the chiquita."
+          },
+          {
+            "text": "in a structured, commonly used and machine-readable format",
+            "why": "GDPR Article 20."
+          }
+        ]
+      }
+    },
+    {
       "slug": "raise-the-odds-for-your-idea",
       "title": "Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager",
       "date": "2026-12-18",
@@ -642,6 +984,7 @@
         "accountable-all-the-way-up"
       ],
       "links_in": [
+        "more-you-understand-the-more-you-enjoy",
         "raise-the-odds-for-your-idea",
         "price-the-class-not-the-month"
       ],
@@ -44837,6 +45180,7 @@
         "specialist-agents-for-every-team"
       ],
       "links_in": [
+        "three-doors-to-the-same-data",
         "a-crm-in-nine-views",
         "the-crm-we-use-ourselves",
         "patches-in-a-vault",
@@ -52831,6 +53175,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "three-doors-to-the-same-data",
         "a-brief-for-storage-speed-experiments-on-google-drive",
         "a-film-brief-for-blender",
         "chatgpt-sessions-sharing-one-vault",
@@ -53422,6 +53767,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
         "sealed-on-send",
         "an-anonymous-profile-vouched-for",
@@ -79507,6 +79853,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
         "patches-in-a-vault",
         "what-sealed-opens-up",

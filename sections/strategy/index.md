@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-277 articles, newest first.
+279 articles, newest first.
 
 ## December 2026
 
+- [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](../../articles/three-doors-to-the-same-data.md), 2026-12-18, 7 min.
+- [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](../../articles/more-you-understand-the-more-you-enjoy.md), 2026-12-18, 11 min.
 - [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](../../articles/raise-the-odds-for-your-idea.md), 2026-12-18, 10 min.
 - [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](../../articles/price-the-class-not-the-month.md), 2026-12-18, 12 min.
 - [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](../../articles/if-i-were-a-ciso-today.md), 2026-12-18, 8 min.

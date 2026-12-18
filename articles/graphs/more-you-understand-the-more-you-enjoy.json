@@ -1,0 +1,147 @@
+{
+  "slug": "more-you-understand-the-more-you-enjoy",
+  "teaser": "Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering",
+    "news-and-evidence"
+  ],
+  "core_idea": "Padel gives many more shots and good moments than tennis, works across levels, and rewards first principles (slower, lower, cleaner); a player needs a journal they own, in their own Google Drive, for games, thinking, pains and learning, that coaches and physios can help with and an LLM can write to after a game.",
+  "nodes": [
+    {
+      "id": "shots",
+      "label": "Many more shots",
+      "kind": "claim",
+      "summary": "81 strokes a player per match against 46."
+    },
+    {
+      "id": "levels",
+      "label": "Every level",
+      "kind": "claim",
+      "summary": "A good game with better, equal or weaker players."
+    },
+    {
+      "id": "basics",
+      "label": "Back to basics",
+      "kind": "concept",
+      "summary": "First principles, as in the drum video."
+    },
+    {
+      "id": "slower",
+      "label": "Slower and lower",
+      "kind": "method",
+      "summary": "A hard ball off the glass gives the defender time."
+    },
+    {
+      "id": "hurts",
+      "label": "What hurts",
+      "kind": "example",
+      "summary": "Elbow and ankle, with evidence for exercises."
+    },
+    {
+      "id": "journal",
+      "label": "Padel journal",
+      "kind": "artefact",
+      "summary": "Games, notes, pains, learning, in my own Drive."
+    },
+    {
+      "id": "playtomic",
+      "label": "Playtomic import",
+      "kind": "method",
+      "summary": "Ask for my data and bring it home."
+    }
+  ],
+  "edges": [
+    {
+      "from": "shots",
+      "to": "levels",
+      "rel": "extends"
+    },
+    {
+      "from": "basics",
+      "to": "slower",
+      "rel": "leads-to"
+    },
+    {
+      "from": "hurts",
+      "to": "journal",
+      "rel": "leads-to"
+    },
+    {
+      "from": "playtomic",
+      "to": "journal",
+      "rel": "produces"
+    },
+    {
+      "from": "levels",
+      "to": "journal",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-zen-of-knowing-the-rules",
+      "three-doors-to-the-same-data"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "a lot of pace and power because it won't give you the time to get back in position.",
+      "why": "LTA Padel on the bandeja."
+    },
+    {
+      "text": "slow, low ball",
+      "why": "PadelUSA on the chiquita."
+    },
+    {
+      "text": "in a structured, commonly used and machine-readable format",
+      "why": "GDPR Article 20."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pa-n-volley.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-n-volley.webp",
+      "caption": "A soft, low volley over the net: in padel good shots come often, even in a lost point. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pa-rally.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-rally.webp",
+      "caption": "The same players: 92 rallies a match in padel against 67, and 81 strokes each against 46 in tennis doubles.",
+      "kind": "1600"
+    },
+    {
+      "file": "pa-growth.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-growth.webp",
+      "caption": "Padel players in Britain, from 15,000 in 2019 to 1.5 million in October 2026, by the LTA's figures.",
+      "kind": "1600"
+    },
+    {
+      "file": "pa-n-drums.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-n-drums.webp",
+      "caption": "Single strokes on a practice pad: the fundamentals are where the clever stuff comes from. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pa-hurts.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-hurts.webp",
+      "caption": "Elbow first, then foot, ankle, shoulder, back and calf, and evidence for two home exercises.",
+      "kind": "1600"
+    },
+    {
+      "file": "pa-n-bench.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-n-bench.webp",
+      "caption": "After the game: racket, forearm band, and notes on what to work on next. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pa-tracker.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pa-tracker.webp",
+      "caption": "The brief: games, how I played, what hurts and what I am learning, in one record that I own.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -122,6 +122,7 @@ Startups & strategyGraphs & knowledge[This article as a graph →](graphs.md#the
 
 ### Continued by
 
+- [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](more-you-understand-the-more-you-enjoy.md) Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.
 - [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](raise-the-odds-for-your-idea.md) The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.
 - [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](price-the-class-not-the-month.md) A class costs the same with three people or twelve. A simulated studio, priced six ways: monthly plans, busyness pricing, lifetime loyalty and friends.
 
