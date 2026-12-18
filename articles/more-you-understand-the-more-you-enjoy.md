@@ -10,7 +10,7 @@
 
 # The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/more-you-understand-the-more-you-enjoy.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · padelsportlearningfirst-principlescoachinginjuriesdata-ownershipgoogle-driveplaytomicbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/more-you-understand-the-more-you-enjoy.md) · [newsroom v0.14.365](https://newsroom.sgit.ai/admin/versions.html) · padelsportlearningfirst-principlescoachinginjuriesdata-ownershipgoogle-driveplaytomicbriefarticle
 
 ***Abstract:** I played padel today and lost a point I was delighted with, because on the way I made a shot I had never made before. That is what I love about the sport. You hit many more shots than in tennis, so even a lost point has good moments in it, and you can have a great game with players far better or weaker than you. The research backs some of this: in one study the same players hit 81 strokes a match in padel against 46 in tennis doubles. I am now at the stage where getting better means going back to first principles, as a drum video taught me years ago: hit cleaner, slower and lower, read the walls, think about position. I also have an elbow that still hurts a bit and an ankle to look after. And I have no place that tracks my games, how I am thinking, what hurts and what I am learning. This article is about why the game works, where I am in it, and a brief for a padel journal that I own, in my own Google Drive, that coaches and physios can help with.*
 

@@ -10,7 +10,7 @@
 
 # Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/three-doors-to-the-same-data.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · data-ownershipgoogle-driveagentsclaudechatgptencryptionqr-codessovereign-websiteshealthpadeluxarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/three-doors-to-the-same-data.md) · [newsroom v0.14.365](https://newsroom.sgit.ai/admin/versions.html) · data-ownershipgoogle-driveagentsclaudechatgptencryptionqr-codessovereign-websiteshealthpadeluxarticle
 
 ***Abstract:** A lot of people think chat will do everything and websites will go away. I don't find that. With the CRM I use three ways into the same data: the website, Claude, and an iOS app, all through the vault. I want the same for my health and padel data, which lives in my own Google Drive. After a game I should be able to tell Claude or ChatGPT how it went, have it write that into my Drive, and see it on the website. The handshake is already built. The agent shows its public key as a QR code, I scan it on the website, check the fingerprint, and the browser wraps my data key to the agent's key and signs the grant. It was reviewed and attested in the health check's API, and it is switched off on the live health site until I decide to turn it on. This memo describes the pattern, what exists, the four gaps between that and the after-game workflow, and the order I would close them in.*
 
