@@ -133,6 +133,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#meta-t
 
 ### Continued by
 
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](show-me-the-delta.md) My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](google-rules-for-ai-agents-on-gmail.md) Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.
 - [Agentic risk, or agentic readers? A reply to the publisher outlook Vincent Peyrègne shared, using its framework as a template and answering it with a newsroom that already does it](agentic-readers.md) Agentic risk, or agentic readers? A reply to DJB Strategies' publisher outlook, its framework answered by a newsroom already doing it.
 

@@ -148,7 +148,9 @@ The clause: Meta's [Commercial Terms preview](https://www.facebook.com/legal/com
 
 News & evidenceStartups & strategy[This article as a graph →](graphs.md#take-it-or-leave-it)
 
-No other article links here yet.
+### Continued by
+
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](show-me-the-delta.md) My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

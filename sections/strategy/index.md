@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-284 articles, newest first.
+285 articles, newest first.
 
 ## December 2026
 
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](../../articles/show-me-the-delta.md), 2026-12-19, 10 min.
 - [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](../../articles/post-quantum-in-practice.md), 2026-12-19, 14 min.
 - [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](../../articles/synthetic-users-are-qa.md), 2026-12-19, 11 min.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](../../articles/poppy-and-mizal.md), 2026-12-19, 10 min.

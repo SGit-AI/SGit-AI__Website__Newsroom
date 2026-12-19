@@ -123,6 +123,10 @@ Vaults & methodGraphs & knowledgeAgents & policy[This article as a graph →](gr
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](if-you-can-i-can.md) A good sign a contract is fair is that its terms go both ways. The law already looks for asymmetry, and agents can now check what really happened.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](google-rules-for-ai-agents-on-gmail.md) Google's Addendum makes AI agents reach Gmail through its MCP servers and keep derived data 30 days. The text, the law, the record, and the symmetry test.
 
+### Continued by
+
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](show-me-the-delta.md) My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 685 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=685)

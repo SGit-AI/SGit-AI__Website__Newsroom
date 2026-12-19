@@ -55,6 +55,204 @@
   ],
   "articles": [
     {
+      "slug": "show-me-the-delta",
+      "title": "Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/show-me-the-delta.html",
+      "markdown": "https://newsroom.sgit.ai/articles/show-me-the-delta.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/show-me-the-delta.webp",
+      "teaser": "My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "terms-of-use",
+        "privacy",
+        "consumer-rights",
+        "gdpr",
+        "connected-cars",
+        "transparency",
+        "ux",
+        "regulation",
+        "machine-readable-terms",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "a-terms-analysis-engine",
+        "meta-terms-and-the-news",
+        "take-it-or-leave-it"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "kt-n-scroll.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-n-scroll.webp",
+          "caption": "A driver at a red light as the dashboard spills an endless scroll of legal text. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "kt-popup.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-popup.webp",
+          "caption": "The pop-up over the map: \"We have changed our Terms of use and Privacy notice. Review the change(s)?\"",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-terms.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-terms.webp",
+          "caption": "The Terms of Use on the car screen, with Cancel, Disagree and Agree below the first paragraph.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-reset.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-reset.webp",
+          "caption": "Further down: the services need unrestricted internet, and a hard reset after seven days with the ignition off.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-privacy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-privacy.webp",
+          "caption": "The privacy notice, last updated November 2026, opening on its table of contents, with Cancel or Continue.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-activating.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-activating.webp",
+          "caption": "After Agree: \"System is not operational during this time.\"",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-wall.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-wall.webp",
+          "caption": "40,000 words of terms against a 27-word change list: about 2 hours 40 minutes against 7 seconds.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-delta.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-delta.webp",
+          "caption": "Kia's change list named three new features; our comparison found other changes it did not name.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-screen.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-screen.webp",
+          "caption": "Our mock-up of a delta screen: the changes in five lines, the surprising ones first, and what No costs.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-rules.webp",
+          "caption": "Six rules for changing terms: delta first, flag the unexpected, say what No costs, not while driving.",
+          "kind": "1600"
+        },
+        {
+          "file": "kt-n-lens.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kt-n-lens.webp",
+          "caption": "A magnifying glass picks out three highlighted lines in a long, faded legal document. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "show-me-the-delta",
+        "teaser": "My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "When terms change, companies should be required to show the delta first: what changed since the version the person accepted, with the changes they would not expect at the top and what refusing costs, in a machine-readable form an agent can read, instead of the full text and an Agree button; Kia Connect's November 2026 update is the worked example.",
+        "nodes": [
+          {
+            "id": "wall",
+            "label": "40,000 words on a car screen",
+            "kind": "example",
+            "summary": "Terms and privacy notice, Agree or Disagree."
+          },
+          {
+            "id": "list",
+            "label": "A three-item change list",
+            "kind": "claim",
+            "summary": "Pet Mode, Pet Mode Monitoring, Dash Cam."
+          },
+          {
+            "id": "delta",
+            "label": "The changes not listed",
+            "kind": "claim",
+            "summary": "Trips for a year, subscriptions at risk, new recipients."
+          },
+          {
+            "id": "rule",
+            "label": "Show the delta, by rule",
+            "kind": "method",
+            "summary": "Delta first, unexpected flagged, what No costs."
+          },
+          {
+            "id": "law",
+            "label": "Guidance already asks",
+            "kind": "concept",
+            "summary": "GDPR Article 12, WP260, ICO, Consumer Rights Act."
+          },
+          {
+            "id": "agent",
+            "label": "An agent reads the delta",
+            "kind": "method",
+            "summary": "Machine-readable, signed changes."
+          }
+        ],
+        "edges": [
+          {
+            "from": "wall",
+            "to": "delta",
+            "rel": "contrasts"
+          },
+          {
+            "from": "list",
+            "to": "delta",
+            "rel": "contrasts"
+          },
+          {
+            "from": "delta",
+            "to": "rule",
+            "rel": "leads-to"
+          },
+          {
+            "from": "law",
+            "to": "rule",
+            "rel": "extends"
+          },
+          {
+            "from": "rule",
+            "to": "agent",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-terms-analysis-engine",
+            "meta-terms-and-the-news",
+            "take-it-or-leave-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "permanently and irreversibly removed and cannot be reinstated",
+            "why": "Kia Connect Terms of Use, November 2026."
+          },
+          {
+            "text": "considered not only insufficient but also unfair",
+            "why": "WP260 transparency guidelines."
+          },
+          {
+            "text": "Do not be distracted by maps or screen-based information",
+            "why": "Highway Code, rule 150."
+          }
+        ]
+      }
+    },
+    {
       "slug": "post-quantum-in-practice",
       "title": "Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack",
       "date": "2026-12-19",
@@ -4409,7 +4607,9 @@
         "if-you-can-i-can",
         "google-rules-for-ai-agents-on-gmail"
       ],
-      "links_in": [],
+      "links_in": [
+        "show-me-the-delta"
+      ],
       "figures": [
         {
           "file": "la-matrix.webp",
@@ -69474,7 +69674,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "show-me-the-delta"
+      ],
       "figures": [
         {
           "file": "mt-terms.webp",
@@ -69662,6 +69864,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "show-me-the-delta",
         "google-rules-for-ai-agents-on-gmail",
         "agentic-readers"
       ],

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.368 · 706 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 707 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](articles/post-quantum-in-practice.md), 2026-12-19, 14 min. A quantum computer would not break an SG vault's AES-256 files; it would break the RSA sealing and signatures. What replaces RSA, and who could run it.
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), 2026-12-19, 10 min. My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.
 
 ## Five more
 
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), Startups & strategy, 2026-12-19, 11 min.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), Startups & strategy, 2026-12-19, 10 min.
 - [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](articles/the-economics-of-attack-and-defence.md), Startups & strategy, 2026-12-19, 11 min.
 - [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](articles/agents-are-not-people.md), Startups & strategy, 2026-12-19, 11 min.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](articles/three-doors-to-the-same-data.md), Startups & strategy, 2026-12-18, 7 min.
-- [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](articles/more-you-understand-the-more-you-enjoy.md), Startups & strategy, 2026-12-18, 11 min.
 
 ## The last five days
 
-### Saturday 19 December 2026 (5 articles)
+### Saturday 19 December 2026 (6 articles)
 
+- Startups & strategy: [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), 10 min.
 - Startups & strategy: [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](articles/post-quantum-in-practice.md), 14 min.
 - Startups & strategy: [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), 11 min.
 - Startups & strategy: [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 10 min.
@@ -116,13 +117,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (284)
+### [Startups & strategy](sections/strategy/index.md) (285)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), 2026-12-19.
 - [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](articles/post-quantum-in-practice.md), 2026-12-19.
 - [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), 2026-12-19.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 2026-12-19.
 - [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](articles/the-economics-of-attack-and-defence.md), 2026-12-19.
-- [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](articles/agents-are-not-people.md), 2026-12-19.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

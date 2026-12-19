@@ -14,13 +14,37 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-706 of 706 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+707 of 707 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-706 articles, 3923 links between them (6295 mentions in all). 637 articles cite an earlier one; 186 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (52 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 13 articles not yet linked either way.
+707 articles, 3926 links between them (6301 mentions in all). 638 articles cite an earlier one; 186 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (52 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+
+## [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](show-me-the-delta.md)
+
+2026-12-19 · Agents & policySite & engineering
+
+When terms change, companies should be required to show the delta first: what changed since the version the person accepted, with the changes they would not expect at the top and what refusing costs, in a machine-readable form an agent can read, instead of the full text and an Agree button; Kia Connect's November 2026 update is the worked example.
+
+*[diagram]*
+**concept**claim**method**example
+
+**6 nodes, 5 edges**
+
+- **40,000 words on a car screen** (example) Terms and privacy notice, Agree or Disagree.
+- **A three-item change list** (claim) Pet Mode, Pet Mode Monitoring, Dash Cam.
+- **The changes not listed** (claim) Trips for a year, subscriptions at risk, new recipients.
+- **Show the delta, by rule** (method) Delta first, unexpected flagged, what No costs.
+- **Guidance already asks** (concept) GDPR Article 12, WP260, ICO, Consumer Rights Act.
+- **An agent reads the delta** (method) Machine-readable, signed changes.
+
+> permanently and irreversibly removed and cannot be reinstated Kia Connect Terms of Use, November 2026.
+
+> considered not only insufficient but also unfair WP260 transparency guidelines.
+
+builds on [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](#a-terms-analysis-engine), [Meta's new terms and the news: what the crawling clause says, what has happened since mid-October, and why publishers should answer with their own machine-readable terms, not only with letters](#meta-terms-and-the-news), [Take it or leave it: is Meta's crawling clause legal? The law that could reach it, the precedents against Meta, and the asymmetry at its heart](#take-it-or-leave-it).
 
 ## [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](post-quantum-in-practice.md)
 
@@ -598,7 +622,7 @@ An engine that snapshots terms, maps each clause to a fixed set of questions and
 
 > You may not provide the software to third parties as a hosted or managed service Elastic License 2.0.
 
-builds on [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](#if-you-can-i-can), [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](#google-rules-for-ai-agents-on-gmail).
+builds on [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](#if-you-can-i-can), [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](#google-rules-for-ai-agents-on-gmail); continued by [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](#show-me-the-delta).
 
 ## [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](a-riskmandate-demo.md)
 
@@ -9971,6 +9995,8 @@ Meta's updated Commercial Terms make crawling, caching and test credentials on a
 
 > Fake accounts used to collect data from behind a login is close to a description of what "test credentials" would let Meta do on a news site. The asymmetry.
 
+continued by [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](#show-me-the-delta).
+
 ## [Meta's new terms and the news: what the crawling clause says, what has happened since mid-October, and why publishers should answer with their own machine-readable terms, not only with letters](meta-terms-and-the-news.md)
 
 2026-10-27 · News & evidenceStartups & strategy
@@ -9995,7 +10021,7 @@ Meta's updated Commercial Terms, effective 20 November 2026, let it crawl, cache
 
 > This postponement is a welcome step, but it does not address our concerns. Since mid-October.
 
-continued by [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](#google-rules-for-ai-agents-on-gmail), [Agentic risk, or agentic readers? A reply to the publisher outlook Vincent Peyrègne shared, using its framework as a template and answering it with a newsroom that already does it](#agentic-readers).
+continued by [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](#show-me-the-delta), [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](#google-rules-for-ai-agents-on-gmail), [Agentic risk, or agentic readers? A reply to the publisher outlook Vincent Peyrègne shared, using its framework as a template and answering it with a newsroom that already does it](#agentic-readers).
 
 ## [The evidence behind four days: Jeremiah Grossman's php2shell post, checked claim by claim against the data, with the provenance and the graphs, and the two things that changed since](the-evidence-behind-four-days.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 3,261 | first published | this release | [current](../post-quantum-in-practice.md) |
+| **v1.0.0** | 2026-12-19 | published | 3,261 | first published | [`2f961e3da`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f961e3dad0a37ef72364cc7d70919b3b933eb1d) | [current](../post-quantum-in-practice.md) |
 
 [← Back to the article](../post-quantum-in-practice.md) · [All articles](../index.md)
 
