@@ -73,6 +73,41 @@
   ],
   "articles": [
     {
+      "slug": "synthetic-users-are-qa",
+      "title": "Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours",
+      "date": "2026-12-19",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html",
+      "markdown": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/synthetic-users-are-qa.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/synthetic-users-are-qa.json",
+      "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+      "summary": "We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "synthetic-users",
+        "qa",
+        "personas",
+        "testing",
+        "documentation",
+        "pki",
+        "agent-identity",
+        "google-sign-in",
+        "google-drive",
+        "ux",
+        "brief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "poppy-and-mizal",
       "title": "Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits",
       "date": "2026-12-19",

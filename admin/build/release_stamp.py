@@ -99,7 +99,7 @@ def pending(line, by):
     # stamp: the pending note's page, the nav, the sitemap and llms-full. The search index names its release too, and
     # test_search fails when it is not version.txt's (run 410 on dev, 30 October 2026); it runs before chrome, which
     # puts back the search page's nav.
-    for step in ("front", "engineering", "search_index", "chrome", "gen_sitemap", "gen_llms_full"):
+    for step in ("front", "engineering", "search_index", "chrome", "gen_sitemap", "gen_llms_full", "gen_poppy"):
         subprocess.run([sys.executable, f"admin/build/{step}.py"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     print(f"release_stamp: version.txt is the pending version; note {note_path(PENDING).relative_to(ROOT)} and its row written; front page, engineering, search index, chrome, sitemap and llms-full rebuilt")
 
@@ -215,7 +215,7 @@ def release(new, since, branch):
     VERSION_FILE.write_text(new + "\n", encoding="utf-8")
     # The same pages as pending(): the front page and the search index name the release too, and a push that ran no
     # build left them on the previous number, failing test_front and test_search on the next five pushes (v0.14.299).
-    for step in ("front", "engineering", "search_index", "chrome", "gen_sitemap", "gen_llms_full"):
+    for step in ("front", "engineering", "search_index", "chrome", "gen_sitemap", "gen_llms_full", "gen_poppy"):
         subprocess.run([sys.executable, f"admin/build/{step}.py"], cwd=ROOT, check=True)
     print(f"release_stamp: {new} stamped")
 

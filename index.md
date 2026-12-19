@@ -4,25 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.366 · 704 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 705 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 2026-12-19, 9 min. Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), 2026-12-19, 11 min. Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.
 
 ## Five more
 
+- [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](articles/the-economics-of-attack-and-defence.md), Startups & strategy, 2026-12-19, 11 min.
 - [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](articles/agents-are-not-people.md), Startups & strategy, 2026-12-19, 11 min.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](articles/three-doors-to-the-same-data.md), Startups & strategy, 2026-12-18, 7 min.
 - [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](articles/more-you-understand-the-more-you-enjoy.md), Startups & strategy, 2026-12-18, 11 min.
 - [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](articles/raise-the-odds-for-your-idea.md), Startups & strategy, 2026-12-18, 10 min.
-- [Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent](articles/price-the-class-not-the-month.md), Startups & strategy, 2026-12-18, 12 min.
 
 ## The last five days
 
-### Saturday 19 December 2026 (3 articles)
+### Saturday 19 December 2026 (4 articles)
 
-- Startups & strategy: [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 9 min.
+- Startups & strategy: [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), 11 min.
+- Startups & strategy: [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 10 min.
 - Startups & strategy: [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](articles/the-economics-of-attack-and-defence.md), 11 min.
 - Startups & strategy: [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](articles/agents-are-not-people.md), 11 min.
 
@@ -114,13 +115,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (282)
+### [Startups & strategy](sections/strategy/index.md) (283)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), 2026-12-19.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](articles/poppy-and-mizal.md), 2026-12-19.
 - [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](articles/the-economics-of-attack-and-defence.md), 2026-12-19.
 - [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](articles/agents-are-not-people.md), 2026-12-19.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](articles/three-doors-to-the-same-data.md), 2026-12-18.
-- [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](articles/more-you-understand-the-more-you-enjoy.md), 2026-12-18.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

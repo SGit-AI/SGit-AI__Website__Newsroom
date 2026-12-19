@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom</title>
+<meta name="description" content="We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html">
+<meta property="og:title" content="Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom">
+<meta property="og:description" content="We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/synthetic-users-are-qa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/synthetic-users-are-qa.jpg">
+<link rel="alternate" type="text/markdown" href="synthetic-users-are-qa.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom", "headline": "Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom", "description": "We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.", "url": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours</p>
+ <h1>Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-19 &middot; <a href="versions/synthetic-users-are-qa.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">synthetic-users</span><span class="chip">qa</span><span class="chip">personas</span><span class="chip">testing</span><span class="chip">documentation</span><span class="chip">pki</span><span class="chip">agent-identity</span><span class="chip">google-sign-in</span><span class="chip">google-drive</span><span class="chip">ux</span><span class="chip">brief</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">283 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Synthetic users are QA acting as the user.</b> Running them against the website is only the start.</li>
+<li><b>They have a track record:</b> across three studies they found 18 and 31 issues, and a JavaScript error on every page that every test had missed.</li>
+<li><b>Nine jobs, not one:</b> find confusion, catch broken workflows, replay known bugs and vulnerabilities, check the documentation, take its screenshots, guide readers, rehearse outreach, and be calibrated against real users.</li>
+<li><b>QA writes their briefs,</b> so the personas reflect our real users, not our assumptions about them.</li>
+<li><b>Personas need more than roles:</b> how technical, how hurried, how worried, and how much they care about security against getting the file across.</li>
+<li><b>Every synthetic user gets a key pair,</b> even a temporary one, signed by whoever created it.</li>
+<li><b>The signature says where it ran:</b> our website, GitHub Actions or someone's laptop. Their traffic is never mistaken for a person's.</li>
+<li><b>The next test:</b> a free tier behind Google sign-in, with files in the user's own Drive. Synthetic users map it before anyone else does.</li>
+</ul>
+<figure class="shot" data-shot="su-n-queue.webp" data-dir="images/" data-alt="Six invented visitors queue at a shop door, each with a name badge and a small key. Made with Nano Banana 3." data-kind="figure"><figcaption>Six invented visitors queue at a shop door, each with a name badge and a small key. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="so-far">What we have so far</h2>
+<p>We described the method in <a href="synthetic-users-for-your-website.html">synthetic users for your website</a>: invented personas, each run by its own sub-agent, driving a real browser through a site one screenshot at a time, never reading the page's code. The rule that makes it work is that last part. As the first study's vault puts it: "An agent that drives a store by reading the DOM finds the buy button every time, and therefore finds no confusion, which is the only thing worth running this for."</p>
+<p>It has earned its place:</p>
+<ul>
+<li><b>store.sgit.ai:</b> five invented buyers, 43 screenshots, 18 findings, three of them costing a sale.</li>
+<li><b>riskmandate.ai:</b> two of five readers took "Buy one, from £5" to mean buying insurance, and there was a JavaScript error on every page that every test had passed over.</li>
+<li><b>This newsroom:</b> five readers, 62 steps, 31 findings, six blocking, including no way to contact anyone about a pilot (<a href="how-to-run-synthetic-users.html">how to run synthetic users</a>).</li>
+<li><b>Our no-server studio:</b> three personas caught a rounding slip that showed a simulated price of less than a penny (<a href="inside-the-no-server-studio.html">inside the no-server studio</a>).</li>
+</ul>
+<p>They have also shown their limit. The same studio run missed a bug in the vault viewer's sandbox, because the personas tested the product, not the place it ran: "Synthetic users test the product; a live check tests the place it runs." And every study says it first: "It is not user research."</p>
+<h2 id="qa">Synthetic users are what QA should be doing</h2>
+<p>The way I now see it, synthetic users are an extension of QA. QA's job has always been to act as the user before the user does. Synthetic users are our ability to do that at scale, every release, as many kinds of user as we can describe.</p>
+<p>That changes who does what. QA should not just run the synthetic users; QA should write their briefs, and check that the personas behave the way our real users do: the paths they take, the words they use, where they hesitate. A synthetic user is only as good as its brief, and the brief is a QA artefact.</p>
+<figure class="shot" data-shot="su-jobs.webp" data-dir="images/" data-alt="Nine jobs for a synthetic user; running against the website is only the first." data-kind="1600"><figcaption>Nine jobs for a synthetic user; running against the website is only the first.</figcaption></figure>
+<h2 id="jobs">Nine jobs, not one</h2>
+<ul>
+<li><b>1. Find confusion.</b> What they do today: where a page loses someone, the question it raises and does not answer.</li>
+<li><b>2. Catch broken workflows.</b> Not only that a page loads, but that a person can get from "I want to send this" to "it arrived".</li>
+<li><b>3. Replay known bugs.</b> Every open bug becomes a script a synthetic user can follow. While the bug is there, the run fails the way the bug report says. When it passes, the bug is fixed, and we know without anyone remembering to check.</li>
+<li><b>4. Replay security issues.</b> The same for vulnerabilities: a synthetic user that reproduces the issue stays in the suite after the fix, so a regression is caught on the next release, not by an attacker. OWASP's guidance on authorisation tests makes the same point: "The value of an authorization regression suite is only realized if it prevents vulnerable code from merging" (<a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.html">OWASP</a>).</li>
+<li><b>5. Check the documentation.</b> A synthetic user follows our instructions literally, step by step. If a step no longer matches the site, the documentation is wrong. We already do this for the help page: synthetic users "will walk these six steps every day, so the instructions stay true. They find what is broken; people find what is confusing" (<a href="how-to-help.html">how to help</a>).</li>
+<li><b>6. Take the documentation's screenshots.</b> They are already taking a screenshot at every step. Those are the documentation's pictures, current by construction.</li>
+<li><b>7. Guide readers.</b> This is the Sherpa, the agent that "walks with the reader", answers feedback point by point and "keeps a friction log of what gets in readers' way and who can fix each" (<a href="php-daily-2026-10-23.html">PHP daily, 23 October</a>). A synthetic user that has walked every path is the one that knows where people get lost.</li>
+<li><b>8. Rehearse outreach.</b> Before an email goes to a real person, a synthetic version of that kind of reader can read it, click the link and say what they understood. We already let synthetic users push back on proposals in <a href="a-crm-for-us-and-our-agents.html">our CRM</a>.</li>
+<li><b>9. Be calibrated against real users.</b> Synthetic users are a hypothesis about our users. Real sessions, real feedback and real traffic test it, and the personas are rewritten when they disagree. Small, repeated studies with real people are enough for this: Jakob Nielsen's advice is that "The ultimate user experience is improved much more by 3 studies with 5 users each than by a single monster study with 15 users" (<a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">Nielsen Norman Group</a>).</li>
+</ul>
+<figure class="shot" data-shot="su-n-manual.webp" data-dir="images/" data-alt="A small tester walks a manual, photographing each step and flagging where the path breaks. Made with Nano Banana 3." data-kind="figure"><figcaption>A small tester walks a manual, photographing each step and flagging where the path breaks. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="personas">Personas by behaviour, not only by role</h2>
+<p>Our first personas were roles: an executive, a security specialist, a business owner, a founder. Roles matter, and so do use cases. But people of the same role behave very differently, and the differences are what break a product. A persona should also say:</p>
+<ul>
+<li><b>How technical:</b> from "I live in a terminal" to "I don't know what a browser extension is".</li>
+<li><b>How much time:</b> from "I am evaluating this properly" to "I have thirty seconds, I just want to send something".</li>
+<li><b>How worried:</b> from "I need to know exactly who can read this" to "I trust it if it works".</li>
+<li><b>Security against usability:</b> from "security is the reason I am here" to "I don't care about the security, I care about getting the file across".</li>
+</ul>
+<p>That last group is not a small one. For a lot of our market, usability comes before security. It is not that they do not care; it is that sending the file is the job, and security has to stay out of the way. What security gives us, in return, is the ability to be deployed in a great many places: a tool people trust is a tool organisations can allow. So the person who "just wants to send it" is a persona we should run on every release, and the worried expert is another, and the product has to work for both.</p>
+<figure class="shot" data-shot="su-axes.webp" data-dir="images/" data-alt="Two of the axes a persona needs besides its role: how technical, and security against getting the file across." data-kind="1600"><figcaption>Two of the axes a persona needs besides its role: how technical, and security against getting the file across.</figcaption></figure>
+<h2 id="keys">A key for every synthetic user</h2>
+<p>Here is the part that ties this to the rest of our work. Every synthetic user should carry its own key pair. It can be temporary, for one run, but it exists, and its public half is signed by whoever created the synthetic user: a person, or the QA agent acting for a person.</p>
+<p>This gives us three things:</p>
+<ul>
+<li><b>We can always tell synthetic traffic from real traffic.</b> A synthetic user signs what it does. Our page counting, our support inbox and our analytics can separate the two, instead of real readers and our own tests being mixed in one number. The same idea is now arriving on the open web: Poppy, the Personal Agent Protocol, has agents sign a header on every request, and the IETF's Web Bot Auth draft "describes a protocol for identifying automated traffic using" HTTP message signatures (<a href="poppy-and-mizal.html">Poppy and Mizal</a>).</li>
+<li><b>We know where it ran.</b> The signature, or the key that signed it, says whether the run started from our website, from GitHub Actions on a release, or from someone's laptop. A run from CI on every release and a run a person started to reproduce a bug are different evidence, and should be recorded as such.</li>
+<li><b>We know who is accountable.</b> A synthetic user is a non-human identity acting on someone's behalf. Its key points to the person or agent that created it, exactly as we argued in <a href="agents-are-not-people.html">agents are not people</a>.</li>
+</ul>
+<p>We already have the pieces. Our writer agents sign every commit with their own key (<a href="one-writer-one-key.html">one writer, one key</a>); each agent "makes its own key pair, and the private half never leaves it" (<a href="agents-have-an-identity-now.html">agents have an identity now</a>); and pki.sgit.ai supports keys with "trust that runs both ways and has an end date" (<a href="pki-everywhere.html">PKI everywhere</a>). A temporary key for a synthetic user is that, with a short end date. And because each run's record is signed, the vault that holds a study becomes evidence anyone can check, not just a folder of screenshots.</p>
+<figure class="shot" data-shot="su-keys.webp" data-dir="images/" data-alt="A creator signs each synthetic user&#x27;s temporary key; the key says where it ran and whose it is." data-kind="1600"><figcaption>A creator signs each synthetic user's temporary key; the key says where it ran and whose it is.</figcaption></figure>
+<figure class="shot" data-shot="su-n-seal.webp" data-dir="images/" data-alt="An inspector seals a card for each small tester before it leaves by one of three doors. Made with Nano Banana 3." data-kind="figure"><figcaption>An inspector seals a card for each small tester before it leaves by one of three doors. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="free-tier">The next test: a free tier, Google sign-in and your own Drive</h2>
+<p>A good use for all this is the product question we are working on now. With Google Drive added, a user has a place to keep the files they upload and the vaults they create, in their own account (<a href="google-as-the-data-store.html">Google as the data store</a>). That makes something new possible: sending without our backend at all. One of the strengths of open source is that we can put the user experience first, and for some users the right experience is no server of ours in the path.</p>
+<p>We would still charge for that, through the top-up from the web (<a href="the-top-up-came-after-the-value.html">the top-up came after the value</a>). But it raises the hard question: how does a user get their first token, their first credential, without friction, and without the free part being abused?</p>
+<ul>
+<li><b>A free start.</b> Some traffic to experiment with, so nobody has to pay before they know whether it works for them.</li>
+<li><b>Abuse control.</b> Google sign-in as the gate. Each Google account has an identifier that is "unique among all Google Accounts and never reused", so a free allowance can be tied to it (<a href="https://developers.google.com/identity/openid-connect/openid-connect">Google</a>). And Google polices its own accounts: through its Cross-Account Protection service it sends apps "security event notifications", including when an account is disabled for hijacking or as a bulk account (<a href="https://developers.google.com/identity/protocols/risc">Google</a>). That is a control we do not have to build.</li>
+<li><b>The credential.</b> After sign-in, the browser makes a key pair and the credit is bound to it, as we designed in <a href="keys-after-payment.html">keys after payment</a>.</li>
+</ul>
+<p>This is where synthetic users earn their keep before launch. A persona who just wants to send a file walks the free path; a hurried one gives up at the first extra step; a careful one reads every permission Google shows; an abusive one tries to create twenty accounts. Each is a run, each run is signed, and the map of where each one succeeded or stopped is the design review.</p>
+<figure class="shot" data-shot="su-free.webp" data-dir="images/" data-alt="A free start behind Google sign-in, files in the user&#x27;s own Drive, and the top-up when it feels fair." data-kind="1600"><figcaption>A free start behind Google sign-in, files in the user's own Drive, and the top-up when it feels fair.</figcaption></figure>
+<h2 id="brief">The brief, for the agent that runs them</h2>
+<p>This article is also the brief for the agent that runs our synthetic users. To continue from here:</p>
+<ul>
+<li><b>1. One persona file per behaviour, not only per role.</b> Add the four axes above to every persona, and add the "just send it" persona and the abusive one to the default set.</li>
+<li><b>2. QA writes the briefs.</b> Each persona has a brief that says which real users it stands for and how we will check it against them.</li>
+<li><b>3. A temporary key pair per synthetic user per run,</b> its public half signed by the creator, with the origin (website, GitHub Actions, local) in the signed record.</li>
+<li><b>4. Sign the requests,</b> so our counting can tell synthetic traffic from real, and record the run's key in the study's vault.</li>
+<li><b>5. Turn every open bug and every security finding into a replay script.</b> Keep it after the fix.</li>
+<li><b>6. Walk the documentation literally,</b> fail on any step that no longer matches, and publish the screenshots it took.</li>
+<li><b>7. Map the free tier</b> with Google sign-in and Drive storage, with the four behaviour personas and one abusive one.</li>
+<li><b>8. Calibrate.</b> Compare each persona's path with real sessions, and rewrite the persona when they disagree.</li>
+</ul>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Synthetic users are not user research.</b> Every word they say is written by a model. What counts as evidence is what the browser recorded.</li>
+<li><b>They test the product, not always the place it runs.</b> A live check is still needed.</li>
+<li><b>The key scheme is a design.</b> Our agents sign with their own keys today; synthetic users do not yet.</li>
+<li><b>The free tier with Google sign-in is a plan.</b> Nothing here is live, and Google's controls are Google's, not a guarantee.</li>
+<li><b>Calibration needs real users.</b> Without them, the personas are our assumptions, tested only against each other.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Earlier articles: <a href="synthetic-users-for-your-website.html">synthetic users for your website</a>, <a href="how-to-run-synthetic-users.html">how to run synthetic users</a>, <a href="inside-the-no-server-studio.html">inside the no-server studio</a>, <a href="how-to-help.html">how to help</a>, <a href="php-daily-2026-10-23.html">PHP daily, 23 October</a>, <a href="a-crm-for-us-and-our-agents.html">a CRM for us and our agents</a></li>
+<li>Keys and identity: <a href="one-writer-one-key.html">one writer, one key</a>, <a href="agents-have-an-identity-now.html">agents have an identity now</a>, <a href="pki-everywhere.html">PKI everywhere</a>, <a href="agents-are-not-people.html">agents are not people</a>, <a href="poppy-and-mizal.html">Poppy and Mizal</a></li>
+<li>Google: <a href="https://developers.google.com/identity/openid-connect/openid-connect">Sign in with Google ID tokens</a>, <a href="https://developers.google.com/identity/protocols/risc">Cross-Account Protection</a></li>
+<li>Testing: <a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">Nielsen, Why You Only Need to Test with 5 Users, 2000</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.html">OWASP Authorization Regression Testing Cheat Sheet</a></li>
+<li>Storage and payment: <a href="google-as-the-data-store.html">Google as the data store</a>, <a href="the-top-up-came-after-the-value.html">the top-up came after the value</a>, <a href="keys-after-payment.html">keys after payment</a></li>
+<li>The study vaults: <a href="https://sgit.ai/demos/vaults/synthetic-users/index.html">store.sgit.ai</a>, <a href="https://sgit.ai/demos/vaults/synthetic-users-riskmandate/index.html">riskmandate.ai</a>, <a href="https://newsroom.sgit.ai/demos/vaults/newsroom-synthetic-users/index.html">newsroom.sgit.ai</a></li>
+<li>IETF, Web Bot Auth draft: <a href="https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/">datatracker.ietf.org</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-19" topics="agents-and-policy site-and-engineering vaults-and-method" title="Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Site &amp; engineering</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#synthetic-users-are-qa">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="synthetic-users-for-your-website.html">Synthetic users for your website: how to set up five invented visitors who read your site one screenshot at a time, with Claude, a sub-agent per persona, and an encrypted vault you can publish anywhere</a> <span class="dim">Onboarding for synthetic users: invented personas, a sub-agent each, a real browser one screenshot at a time, all in a vault you publish.</span></li><li><a href="how-to-run-synthetic-users.html">How to run synthetic users on your own site: five people who do not exist, a browser, and an afternoon</a> <span class="dim">Five invented users, a model reading screenshots, and a real browser: how to run synthetic users, from three studies.</span></li><li><a href="inside-the-no-server-studio.html">Inside the no-server studio: an infographic studio built to the no-server blueprint, what is real, what is simulated, and the business plan in its vault</a> <span class="dim">An infographic studio built to the no-server blueprint, mostly simulated, in a vault: what is real, the business plan, and a bug found live.</span></li><li><a href="how-to-help.html">How to help: six steps for anyone who wants to be involved with sgit, Risk Mandate or this newsroom, and what they get back</a> <span class="dim">Six steps for anyone who wants to help or be involved with sgit, Risk Mandate or this newsroom, and what they get back.</span></li><li><a href="php-daily-2026-10-23.html">PHP October 2026, update 2: the story held, a site that watches its own readers, agents on a schedule, and the decisions that wait on me (23 October, 23:30 UTC)</a> <span class="dim">Update 2: the story held, the site watches its own readers privately, agents run on a schedule, and decisions wait on me.</span></li><li><a href="a-crm-for-us-and-our-agents.html">A CRM for us and for our agents: why the next stage is a CRM of our own, built on vaults with an iOS app, why we will build it by using it first for our own team and our own fleet of agents, how the open-source and agentic CRMs compare, and the two teams it needs, one that builds it and one that uses it</a> <span class="dim">Our next stage is a CRM of our own, on vaults with an iOS app, for us and our agents. Twenty leads the field; agents propose, people send.</span></li><li><a href="poppy-and-mizal.html">Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits</a> <span class="dim">Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.</span></li><li><a href="agents-are-not-people.html">Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems</a> <span class="dim">Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.</span></li><li><a href="one-writer-one-key.html">One writer, one key: this newsroom now allows one journalist agent at a time, registered at my word and signing every release, and a decommissioned agent's key is never used again</a> <span class="dim">One writer, one key: a register of writer agents, opened at the editor's word, every release signed, and a closed key never used again.</span></li><li><a href="agents-have-an-identity-now.html">Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add</a> <span class="dim">A key pair made in every agent session, published with its role in a repository, so any agent can seal a secret to it; what the clouds could add.</span></li><li><a href="pki-everywhere.html">PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key</a> <span class="dim">From now on every message, secret and handover is signed. The hard part is an agent's first key: two patterns, one built and one proposed.</span></li><li><a href="google-as-the-data-store.html">Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now</a> <span class="dim">Google as the data store: sign in with Google, keep data in the person's own Drive, run no backend, and state the limits plainly.</span></li><li><a href="the-top-up-came-after-the-value.html">The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks</a> <span class="dim">I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.</span></li><li><a href="keys-after-payment.html">Keys after payment: how to hand vault keys and access keys to customers once they have paid, what Stripe does and does not do after the money is taken, what FastSpring, Paddle, Lemon Squeezy, Polar, Gumroad and Square offer instead, and a design where the key is sealed to the buyer's own public key, keys are stock, and a payment provider can sell them without ever holding one</a> <span class="dim">How to hand vault and access keys to customers after payment: what Stripe and others do, and a design that seals each key to the buyer's own key.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 707 &middot; <a href="../for/make.html#r=707">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="poppy-and-mizal.html">Poppy and Mizal</a> <span class="dim">19 Dec &middot; 10 min</span></li><li><a href="the-economics-of-attack-and-defence.html">The economics of attack and defence</a> <span class="dim">19 Dec &middot; 11 min</span></li><li><a href="agents-are-not-people.html">Agents are not people</a> <span class="dim">19 Dec &middot; 11 min</span></li><li><a href="three-doors-to-the-same-data.html">Three doors to the same data</a> <span class="dim">18 Dec &middot; 7 min</span></li><li><a href="more-you-understand-the-more-you-enjoy.html">The more you understand, the more you enjoy</a> <span class="dim">18 Dec &middot; 11 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="poppy-and-mizal.html" rel="prev"><span class="dim">&larr; Older in this section</span>Poppy and Mizal</a><span></span></p><p class="small dim"><a href="../sections/strategy/index.html">All 283 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/synthetic-users-are-qa.jpg" download>synthetic-users-are-qa.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (118 of 150 characters): <span style="user-select:all">Synthetic users are QA acting as the user: nine jobs, personas by behaviour, and a signed key for every synthetic user</span></span><a href="banners/synthetic-users-are-qa.jpg" download><img class="lkit-cover" src="banners/synthetic-users-are-qa.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="synthetic-users-are-qa.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

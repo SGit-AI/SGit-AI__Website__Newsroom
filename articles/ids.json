@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 704,
- "next": 707,
+ "count": 705,
+ "next": 708,
  "personas": [
   {
    "id": "founder",
@@ -9872,7 +9872,7 @@
    "slug": "poppy-and-mizal",
    "title": "Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits",
    "date": "2026-12-19",
-   "minutes": 10,
+   "minutes": 11,
    "teaser": "Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.",
    "topics": [
     "agents-and-policy",
@@ -9881,6 +9881,21 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/poppy-and-mizal.html"
+  },
+  {
+   "n": 707,
+   "slug": "synthetic-users-are-qa",
+   "title": "Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours",
+   "date": "2026-12-19",
+   "minutes": 13,
+   "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+   "topics": [
+    "agents-and-policy",
+    "site-and-engineering",
+    "vaults-and-method"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html"
   }
  ]
 }

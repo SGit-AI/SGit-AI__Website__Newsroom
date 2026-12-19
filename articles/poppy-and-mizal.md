@@ -10,7 +10,7 @@
 
 # Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.0.0](versions/poppy-and-mizal.md) · [newsroom v0.14.366](https://newsroom.sgit.ai/admin/versions.html) · agentspoppypersonal-agent-protocolmcppublishingjournalismidentitygrantsoauthmizaldebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.1.0, 2 versions](versions/poppy-and-mizal.md) · [newsroom v0.14.366](https://newsroom.sgit.ai/admin/versions.html) · agentspoppypersonal-agent-protocolmcppublishingjournalismidentitygrantsoauthmizaldebriefarticle
 
 ***Abstract:** Florent Daudens, co-founder of Mizal, posted that after MCP there is a second protocol to watch, Poppy, the Personal Agent Protocol, and that it could make connecting personal agents to journalism much easier. I asked for a debrief. Poppy is an open standard from Sierra and Meta, version 1.0 published on 14 November 2026 under the Apache License 2.0, with more than 100 partners. A company publishes one file at /.well-known/poppy.json; a person's agent reads it, learns what APIs, web pages and company agent are on offer, and the person signs in on the company's own page and chooses what access to grant. One signed session then covers API calls, web pages and conversations, with a different user ID at each company. Meta's Muse looks for it on every site, according to Sierra. Mizal helps publishers let subscribers connect their content to their own agents, and has benchmarked how personal agents handle sign-in on news sites. This fits our work closely: grants not standing access, agents as non-human identities acting on behalf of a person, three doors to the same data, and signed provenance. This debrief sets out what Poppy and Mizal are, where they meet our work, and six ways we could work together, for me to decide on.*
 
@@ -22,7 +22,8 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.0.0
 - **One session across three interfaces:** APIs (including MCP), web pages and the company's own agent, signed with a short-lived key.
 - **Mizal works with publishers** so subscribers can connect their content to their own agents, and benchmarks how agents handle news sites.
 - **It fits our work:** grants for a task, agents acting on behalf of a person, three doors to the same data, signed provenance.
-- **Six ways to work together** are listed below. Nothing has been sent; the decision is mine.
+- **Six ways to work together** are listed below. Nothing has been sent to anyone.
+- **Update, 19 December: the first one is done.** The newsroom now publishes its own poppy.json, rebuilt and tested with every release.
 At a publisher's door, a person hands a small agent a key cut for one room. Made with Nano Banana 3.
 
 ## The post
@@ -88,7 +89,7 @@ Where Poppy and our work meet: the same ideas, one from the company's side and o
 
 These are proposals for me to decide on. Nothing has been sent to anyone.
 
-- **1. Publish a poppy.json on newsroom.sgit.ai.** The site is open, with no sign-in, which the spec allows. The file could point agents to what we already publish for machines: the full-text file for language models, the search index and the knowledge graph. We would be a small, honest test case of a publisher in the protocol.
+- **1. Publish a poppy.json on newsroom.sgit.ai.** The site is open, with no sign-in, which the spec allows. We would be a small, honest test case of a publisher in the protocol. Done: see below.
 - **2. Be a test site for Mizal's benchmark.** A newsroom written with agents, open to agents, with signed provenance, is a useful contrast to sites that block them.
 - **3. Provenance in the session.** Propose, through the protocol's extension mechanism, a way for a publisher to hand an agent a signature or provenance graph with each article, so the reader's agent can check it. This links Poppy to our provenance series.
 - **4. The person's own data as the company.** Try Poppy the other way round: a sovereign website, such as the health or padel journal, publishes a poppy.json, and the person's own agent signs in to their own data. This is the after-game debrief from three doors, using a standard instead of our own handshake.
@@ -96,9 +97,18 @@ These are proposals for me to decide on. Nothing has been sent to anyone.
 - **6. Write about it together.** A joint piece on what publishers need from agent identity: Mizal from the publisher side, us from the agent and provenance side.
 A newsroom and a reader's agent on two banks, joined by a bridge of signed planks. Made with Nano Banana 3.
 
-## What I would do first
+## What we did first
 
-- **1.** Publish the poppy.json on the newsroom, with no sign-in, once I approve the file. It is a small change and it makes us a working example.
+**Update, 19 December 2026.** We published it. The newsroom now serves [/.well-known/poppy.json](https://sgit.ai/.well-known/poppy.json). It costs nothing: it is a static file on the same host as every other page. It says three things, because that is all that is true today:
+
+- **Who we are:** protocol version 1.0, and the organisation, with its domain, newsroom.sgit.ai.
+- **No sign-in:** there is no auth block, because this site has no accounts and no OAuth issuer. The spec allows exactly this.
+- **A website:** an empty web entry, which tells an agent to read the site as any signed-out visitor does.
+
+One correction to the first version of this debrief: I had planned to point agents to our full-text file for language models, the search index and the knowledge graph. Poppy 1.0 defines two kinds of API, OpenAPI and MCP, and those files are neither. Listing them under a made-up type would be noise, so the file leaves them out. An OpenAPI description of the search index, or an MCP server over the graph, would let us list them properly; that is the next step.
+
+The file is maintained, not written once. A build step writes it from the site's own domain on every release, and a test fails the release if the file on disk differs from what the generator writes, has any URL that is not https on this host, or gains an auth block. Then:
+
 - **2.** Test it with an agent that supports the protocol, and write up what happened.
 - **3.** Then contact Mizal with that result, and with options 2 to 6. That contact is mine to make.
 
@@ -132,6 +142,10 @@ Agents & policyNews & evidenceStartups & strategy[This article as a graph →](g
 - [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](agents-are-not-people.md) Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](three-doors-to-the-same-data.md) A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.
 - [A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio](five-identities-for-media-provenance.md) Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.
+
+### Continued by
+
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](synthetic-users-are-qa.md) Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

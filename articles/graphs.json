@@ -55,6 +55,197 @@
   ],
   "articles": [
     {
+      "slug": "synthetic-users-are-qa",
+      "title": "Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.html",
+      "markdown": "https://newsroom.sgit.ai/articles/synthetic-users-are-qa.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/synthetic-users-are-qa.webp",
+      "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "synthetic-users",
+        "qa",
+        "personas",
+        "testing",
+        "documentation",
+        "pki",
+        "agent-identity",
+        "google-sign-in",
+        "google-drive",
+        "ux",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "synthetic-users-for-your-website",
+        "how-to-run-synthetic-users",
+        "inside-the-no-server-studio",
+        "how-to-help",
+        "php-daily-2026-10-23",
+        "a-crm-for-us-and-our-agents",
+        "poppy-and-mizal",
+        "agents-are-not-people",
+        "one-writer-one-key",
+        "agents-have-an-identity-now",
+        "pki-everywhere",
+        "google-as-the-data-store",
+        "the-top-up-came-after-the-value",
+        "keys-after-payment"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "su-n-queue.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-n-queue.webp",
+          "caption": "Six invented visitors queue at a shop door, each with a name badge and a small key. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "su-jobs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-jobs.webp",
+          "caption": "Nine jobs for a synthetic user; running against the website is only the first.",
+          "kind": "1600"
+        },
+        {
+          "file": "su-n-manual.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-n-manual.webp",
+          "caption": "A small tester walks a manual, photographing each step and flagging where the path breaks. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "su-axes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-axes.webp",
+          "caption": "Two of the axes a persona needs besides its role: how technical, and security against getting the file across.",
+          "kind": "1600"
+        },
+        {
+          "file": "su-keys.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-keys.webp",
+          "caption": "A creator signs each synthetic user's temporary key; the key says where it ran and whose it is.",
+          "kind": "1600"
+        },
+        {
+          "file": "su-n-seal.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-n-seal.webp",
+          "caption": "An inspector seals a card for each small tester before it leaves by one of three doors. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "su-free.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/su-free.webp",
+          "caption": "A free start behind Google sign-in, files in the user's own Drive, and the top-up when it feels fair.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "synthetic-users-are-qa",
+        "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering",
+          "vaults-and-method"
+        ],
+        "core_idea": "Synthetic users are QA acting as the user: beyond running against a website they replay known bugs and vulnerabilities, check and illustrate documentation, guide readers and rehearse outreach, with personas defined by behaviour as well as role, each carrying a temporary key pair signed by its creator so synthetic traffic is identified and its origin known.",
+        "nodes": [
+          {
+            "id": "su",
+            "label": "Synthetic users",
+            "kind": "concept",
+            "summary": "Invented visitors driving a real browser."
+          },
+          {
+            "id": "qa",
+            "label": "QA writes the briefs",
+            "kind": "method",
+            "summary": "Personas checked against real users."
+          },
+          {
+            "id": "jobs",
+            "label": "Nine jobs",
+            "kind": "claim",
+            "summary": "From confusion to calibration."
+          },
+          {
+            "id": "axes",
+            "label": "Behaviour axes",
+            "kind": "concept",
+            "summary": "Technical, hurried, worried, usability first."
+          },
+          {
+            "id": "key",
+            "label": "A key per synthetic user",
+            "kind": "method",
+            "summary": "Temporary, signed by its creator."
+          },
+          {
+            "id": "free",
+            "label": "Free tier with Google sign-in",
+            "kind": "question",
+            "summary": "Mapped by synthetic users first."
+          }
+        ],
+        "edges": [
+          {
+            "from": "qa",
+            "to": "su",
+            "rel": "produces"
+          },
+          {
+            "from": "su",
+            "to": "jobs",
+            "rel": "leads-to"
+          },
+          {
+            "from": "axes",
+            "to": "su",
+            "rel": "extends"
+          },
+          {
+            "from": "key",
+            "to": "su",
+            "rel": "depends-on"
+          },
+          {
+            "from": "su",
+            "to": "free",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "synthetic-users-for-your-website",
+            "agents-are-not-people",
+            "poppy-and-mizal",
+            "pki-everywhere",
+            "google-as-the-data-store",
+            "keys-after-payment"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Synthetic users test the product; a live check tests the place it runs.",
+            "why": "Inside the no-server studio."
+          },
+          {
+            "text": "They find what is broken; people find what is confusing",
+            "why": "How to help."
+          },
+          {
+            "text": "unique among all Google Accounts and never reused",
+            "why": "Google Identity documentation."
+          }
+        ]
+      }
+    },
+    {
       "slug": "poppy-and-mizal",
       "title": "Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits",
       "date": "2026-12-19",
@@ -89,7 +280,9 @@
         "three-doors-to-the-same-data",
         "five-identities-for-media-provenance"
       ],
-      "links_in": [],
+      "links_in": [
+        "synthetic-users-are-qa"
+      ],
       "figures": [
         {
           "file": "pp-n-door.webp",
@@ -423,6 +616,7 @@
         "software-needs-a-grant-too"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "poppy-and-mizal",
         "the-economics-of-attack-and-defence",
         "five-identities-for-media-provenance"
@@ -7823,6 +8017,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "how-wikipedia-could-pay-its-way"
       ],
       "figures": [
@@ -11980,6 +12175,7 @@
         "omkneehealth-go-to-market"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "the-economics-of-a-health-cell",
         "outreach-for-the-health-cell",
         "omkneehealth-go-to-market",
@@ -41699,6 +41895,7 @@
         "patient-vaults-answered"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "what-sealed-opens-up",
         "sealed-on-send",
         "the-website-cell"
@@ -45711,6 +45908,7 @@
         "specialist-agents-for-every-team"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "three-doors-to-the-same-data",
         "a-crm-in-nine-views",
         "the-crm-we-use-ourselves",
@@ -53909,6 +54107,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "synthetic-users-are-qa",
         "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "show-me-the-evidence",
@@ -61923,6 +62122,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "crowsnest-and-the-control-layer",
         "how-our-agents-trust-each-other",
         "humans-in-control-of-ai",
@@ -65075,6 +65275,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "patches-in-a-vault",
@@ -75591,7 +75792,9 @@
         "article"
       ],
       "links_out": [],
-      "links_in": [],
+      "links_in": [
+        "synthetic-users-are-qa"
+      ],
       "figures": [
         {
           "file": "dy-telemetry-filters.webp",
@@ -79426,6 +79629,7 @@
         "answering-a-draft"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "an-analysts-blueprint-for-riskmandate"
       ],
       "figures": [
@@ -84140,6 +84344,7 @@
         "the-editors-channel"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
         "our-work-and-ycs-requests",
@@ -85033,6 +85238,7 @@
         "free-models-your-own-key"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "the-attack-surface-you-do-not-have",
         "a-leak-without-breaking-the-policy",
         "the-no-server-startup"
@@ -120205,6 +120411,7 @@
         "a-link-to-a-persona"
       ],
       "links_in": [
+        "synthetic-users-are-qa",
         "short-punchy-and-co-written",
         "the-homepage-is-a-vault",
         "four-frameworks-one-agent",
