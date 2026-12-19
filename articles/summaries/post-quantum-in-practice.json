@@ -1,0 +1,110 @@
+{
+ "slug": "post-quantum-in-practice",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 260,
+   "line": "Everyone is talking about post-quantum cryptography, so I asked…",
+   "para": "Everyone is talking about post-quantum cryptography, so I asked for a research briefing on the threat and on how practical it is. I had four questions.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 227,
+   "line": "Vault files and generated keys hold up; RSA sealing and signatures are what a quantum computer would break.",
+   "para": "Stacking is how the web already does it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "questions",
+   "label": "The questions",
+   "words": 173,
+   "line": "Five questions: make it harder, what it costs, are vaults at risk, who can run it, does it matter.",
+   "para": "It builds on nobody needs to break the maths.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "shor-grover",
+   "label": "Two algorithms, two different threats",
+   "words": 180,
+   "line": "Shor breaks public keys; Grover only halves symmetric key strength, and AES stays secure.",
+   "para": "The question is which parts use public keys.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "vaults",
+   "label": "What would break in an SG vault",
+   "words": 326,
+   "line": "In sgit 0.27.0, AES-256 files and the 124-bit generated key are safe; RSA-4096 sealing and signatures are exposed.",
+   "para": "A chosen passphrase is the classical weak point.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "harvest",
+   "label": "Harvest now, decrypt later",
+   "words": 148,
+   "line": "Harvest now, decrypt later: sealed data recorded today could be opened once a machine exists.",
+   "para": "Mosca's test: secrecy time plus migration time.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "stacking",
+   "label": "Can we stack algorithms? We already do",
+   "words": 410,
+   "line": "Hybrid key exchange already stacks X25519 and ML-KEM on 73% of human HTTPS; cipher cascades are a hedge.",
+   "para": "Terabyte RSA keys are not the answer.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "replace",
+   "label": "What replaces RSA",
+   "words": 315,
+   "line": "RSA is not broken today; ML-KEM, ML-DSA and SLH-DSA replace it, with FN-DSA and HQC coming.",
+   "para": "For sgit, hybrids first.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "cost",
+   "label": "The cost is bandwidth, not CPU",
+   "words": 156,
+   "line": "Encrypting 3 GiB takes about 2 seconds; uploading it at 100 Mbit/s takes over 4 minutes.",
+   "para": "Post-quantum keys add about a kilobyte.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "who",
+   "label": "Who will be able to run it",
+   "words": 354,
+   "line": "Estimates fell to under 100,000 qubits; chips have about a hundred; experts give 28 to 49% within ten years.",
+   "para": "The first owners already have other ways in.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sgit",
+   "label": "What we could do in sgit",
+   "words": 168,
+   "line": "Six proposals: ML-KEM beside RSA, post-quantum signatures, keep AES-256, generated keys, versioned payloads, an inventory.",
+   "para": "Proposals only; nothing changed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 92,
+   "line": "No quantum break of RSA-2048 exists; timings are ours; the analysis covers sgit-ai 0.27.0 only.",
+   "para": "The sgit changes are proposals.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 135,
+   "line": "NIST, NCSC, BSI, EU, resource-estimate papers, Google, IBM, Cloudflare, Signal, Apple, and the sgit source.",
+   "para": "Checked on 19 December 2026.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

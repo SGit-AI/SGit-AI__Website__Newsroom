@@ -98,6 +98,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#sending
 
 ### Continued by
 
+- [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](post-quantum-in-practice.md) A quantum computer would not break an SG vault's AES-256 files; it would break the RSA sealing and signatures. What replaces RSA, and who could run it.
 - [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](building-tools-is-the-rule.md) Technology is a flow of small problems solved, never a one-off. Publishing my Black Hat interviews needed a chain of small tools, and the bar keeps rising.
 
 [All articles](index.md) · [All graphs](graphs.md)

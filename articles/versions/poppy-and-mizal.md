@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-19 | minor | 2,344 | +277 / −74 words; 1 changed, 9 added, 3 removed paragraphs | this release | [what changed](poppy-and-mizal/v1.1.0.md) · [current](../poppy-and-mizal.md) |
+| **v1.1.0** | 2026-12-19 | minor | 2,344 | +277 / −74 words; 1 changed, 9 added, 3 removed paragraphs | [`140847579`](https://github.com/SGit-AI/SGit-AI__Website/commit/140847579aa69ec59233747b24aa5d5b76f6d611) | [what changed](poppy-and-mizal/v1.1.0.md) · [current](../poppy-and-mizal.md) |
 | **v1.0.0** | 2026-12-19 | published | 2,141 | first published | [`fb9d6e5fd`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb9d6e5fd5d7237e787c66064051d26b3be71a50) |  |
 
 [← Back to the article](../poppy-and-mizal.md) · [All articles](../index.md)

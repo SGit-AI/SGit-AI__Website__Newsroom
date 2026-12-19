@@ -1,0 +1,3 @@
+# post-quantum-in-practice
+
+Source: Dinis's voice memo of 19 Dec 2026 asking for a research briefing on post-quantum threats and their practicality: why not more entropy, bigger keys, or two or three stacked algorithms, given that encrypting 3 GB on SG/Send is fast and bandwidth is the cost; his understanding that current SG vaults would not be easy to break; who will be able to run an attack ('not because some lab is able to do it... doesn't mean the threats attacking you will do it'). Follow-up message the same day: RSA is broken, so which other public/private key technologies should we use or look at? Answered in #replace. Crypto facts read from the installed sgit-ai 0.27.0 source; timings measured in the newsroom container.

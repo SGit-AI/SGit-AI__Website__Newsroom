@@ -1,0 +1,66 @@
+{
+ "slug": "post-quantum-in-practice",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Vault files and generated keys hold up; RSA sealing and signatures are what a quantum computer would break.",
+   "para": "Stacking is how the web already does it.",
+   "hash": "cf467274f361"
+  },
+  "questions": {
+   "line": "Five questions: make it harder, what it costs, are vaults at risk, who can run it, does it matter.",
+   "para": "It builds on nobody needs to break the maths.",
+   "hash": "8fb8c2db9e03"
+  },
+  "shor-grover": {
+   "line": "Shor breaks public keys; Grover only halves symmetric key strength, and AES stays secure.",
+   "para": "The question is which parts use public keys.",
+   "hash": "0fc5bf58e5e8"
+  },
+  "vaults": {
+   "line": "In sgit 0.27.0, AES-256 files and the 124-bit generated key are safe; RSA-4096 sealing and signatures are exposed.",
+   "para": "A chosen passphrase is the classical weak point.",
+   "hash": "9a58f5daa45a"
+  },
+  "harvest": {
+   "line": "Harvest now, decrypt later: sealed data recorded today could be opened once a machine exists.",
+   "para": "Mosca's test: secrecy time plus migration time.",
+   "hash": "81f7560ffd4b"
+  },
+  "stacking": {
+   "line": "Hybrid key exchange already stacks X25519 and ML-KEM on 73% of human HTTPS; cipher cascades are a hedge.",
+   "para": "Terabyte RSA keys are not the answer.",
+   "hash": "1f906ba680f3"
+  },
+  "replace": {
+   "line": "RSA is not broken today; ML-KEM, ML-DSA and SLH-DSA replace it, with FN-DSA and HQC coming.",
+   "para": "For sgit, hybrids first.",
+   "hash": "0fb45246d561"
+  },
+  "cost": {
+   "line": "Encrypting 3 GiB takes about 2 seconds; uploading it at 100 Mbit/s takes over 4 minutes.",
+   "para": "Post-quantum keys add about a kilobyte.",
+   "hash": "7e90ce114d48"
+  },
+  "who": {
+   "line": "Estimates fell to under 100,000 qubits; chips have about a hundred; experts give 28 to 49% within ten years.",
+   "para": "The first owners already have other ways in.",
+   "hash": "dd224a1345b4"
+  },
+  "sgit": {
+   "line": "Six proposals: ML-KEM beside RSA, post-quantum signatures, keep AES-256, generated keys, versioned payloads, an inventory.",
+   "para": "Proposals only; nothing changed.",
+   "hash": "d411fdd8769f"
+  },
+  "limits": {
+   "line": "No quantum break of RSA-2048 exists; timings are ours; the analysis covers sgit-ai 0.27.0 only.",
+   "para": "The sgit changes are proposals.",
+   "hash": "58d2f48ab194"
+  },
+  "sources": {
+   "line": "NIST, NCSC, BSI, EU, resource-estimate papers, Google, IBM, Cloudflare, Signal, Apple, and the sgit source.",
+   "para": "Checked on 19 December 2026.",
+   "hash": "26cb5a88a505"
+  }
+ }
+}

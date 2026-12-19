@@ -1,0 +1,29 @@
+{
+ "slug": "post-quantum-in-practice",
+ "teaser": "A quantum computer would not break an SG vault's AES-256 files; it would break the RSA sealing and signatures. What replaces RSA, and who could run it.",
+ "topics": ["vaults-and-method", "agents-and-policy"],
+ "core_idea": "Against quantum computers, symmetric encryption such as the AES-256 protecting SG vault files stays secure, while public-key sealing and signatures fall to Shor's algorithm; stacking classical and post-quantum algorithms is already standard for key exchange, NIST's ML-KEM, ML-DSA and SLH-DSA replace RSA, the cost is bandwidth not CPU, and the first machines able to run the attack will belong to a few actors who already have other ways in.",
+ "nodes": [
+  {"id": "aes", "label": "AES-256 vault files", "kind": "claim", "summary": "Grover only halves the strength."},
+  {"id": "rsa", "label": "RSA sealing and signatures", "kind": "claim", "summary": "Shor breaks them."},
+  {"id": "harvest", "label": "Harvest now, decrypt later", "kind": "concept", "summary": "Sealed data recorded today."},
+  {"id": "hybrid", "label": "Hybrid key exchange", "kind": "method", "summary": "Break both to break it."},
+  {"id": "pqc", "label": "ML-KEM, ML-DSA, SLH-DSA", "kind": "method", "summary": "NIST replacements for RSA."},
+  {"id": "who", "label": "Who can run it", "kind": "question", "summary": "A few actors, who already have other ways in."}
+ ],
+ "edges": [
+  {"from": "rsa", "to": "harvest", "rel": "leads-to"},
+  {"from": "hybrid", "to": "rsa", "rel": "answers"},
+  {"from": "pqc", "to": "rsa", "rel": "answers"},
+  {"from": "who", "to": "harvest", "rel": "extends"},
+  {"from": "aes", "to": "rsa", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["nobody-needs-to-break-the-maths", "pki-everywhere", "how-a-vault-works", "sealed-on-send", "sending-three-gigabytes", "agents-have-an-identity-now"]
+ },
+ "quotes": [
+  {"text": "stays secure as long as either holds", "why": "Cloudflare Radar 2026 year in review."},
+  {"text": "AES 128 will remain secure for decades to come", "why": "NIST PQC FAQ."},
+  {"text": "is only likely to be worthwhile for very high-value information", "why": "NCSC."}
+ ]
+}

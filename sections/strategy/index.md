@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-283 articles, newest first.
+284 articles, newest first.
 
 ## December 2026
 
+- [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](../../articles/post-quantum-in-practice.md), 2026-12-19, 14 min.
 - [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](../../articles/synthetic-users-are-qa.md), 2026-12-19, 11 min.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](../../articles/poppy-and-mizal.md), 2026-12-19, 10 min.
 - [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](../../articles/the-economics-of-attack-and-defence.md), 2026-12-19, 11 min.

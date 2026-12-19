@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 228,
+   "count": 229,
    "secondary_count": 178,
    "series": [
     "nadella-answer",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 116,
-   "secondary_count": 125,
+   "secondary_count": 126,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,8 +186,8 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 429,
-  "vaults-and-method": 157,
+  "agents-and-policy": 430,
+  "vaults-and-method": 158,
   "news-and-evidence": 122,
   "startups-and-strategy": 298,
   "graphs-and-knowledge": 58,
@@ -420,7 +420,7 @@
     ],
     [
      "threat-model",
-     1
+     2
     ],
     [
      "threat-models",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 66
+   "count": 67
   },
   {
    "id": "ai-governance",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   697,
+   698,
    "format"
   ],
   [
@@ -1782,7 +1782,7 @@
   ],
   [
    "vaults",
-   144,
+   145,
    "too broad to choose from"
   ],
   [
@@ -1792,7 +1792,7 @@
   ],
   [
    "sgit",
-   92,
+   93,
    "product"
   ],
   [
@@ -1817,7 +1817,7 @@
   ],
   [
    "briefing",
-   7,
+   8,
    "format"
   ],
   [
@@ -2026,6 +2026,10 @@
   [
    "advice",
    2
+  ],
+  [
+   "aes",
+   1
   ],
   [
    "agencies",
@@ -3024,8 +3028,12 @@
    1
   ],
   [
+   "crypto-agility",
+   1
+  ],
+  [
    "cryptography",
-   2
+   3
   ],
   [
    "csp",
@@ -3924,6 +3932,10 @@
    1
   ],
   [
+   "hybrid",
+   1
+  ],
+  [
    "hyperscalers",
    1
   ],
@@ -4464,6 +4476,10 @@
    1
   ],
   [
+   "ml-kem",
+   1
+  ],
+  [
    "moats",
    1
   ],
@@ -4997,7 +5013,7 @@
   ],
   [
    "post-quantum",
-   1
+   2
   ],
   [
    "power-of-attorney",
@@ -5166,6 +5182,10 @@
   [
    "quality",
    5
+  ],
+  [
+   "quantum-computing",
+   1
   ],
   [
    "quotes",
@@ -5422,6 +5442,10 @@
   [
    "royalties",
    2
+  ],
+  [
+   "rsa",
+   1
   ],
   [
    "ruflo",
@@ -6735,7 +6759,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 612,
+   "analysis": 613,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6745,11 +6769,44 @@
   }
  },
  "raw_tags": {
-  "distinct": 1439,
-  "uses": 6369,
-  "singletons": 785
+  "distinct": 1445,
+  "uses": 6382,
+  "singletons": 789
  },
  "articles": {
+  "post-quantum-in-practice": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Vaults & provenance 2",
+   "tags": [
+    "threat-modelling"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 3167,
+   "minutes": 14,
+   "headings": [
+    "In short",
+    "The questions",
+    "Two algorithms, two different threats",
+    "What would break in an SG vault",
+    "Harvest now, decrypt later",
+    "Can we stack algorithms? We already do",
+    "What replaces RSA",
+    "The cost is bandwidth, not CPU",
+    "Who will be able to run it",
+    "What we could do in sgit",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "synthetic-users-are-qa": {
    "desk": "building",
    "desk2": "security",

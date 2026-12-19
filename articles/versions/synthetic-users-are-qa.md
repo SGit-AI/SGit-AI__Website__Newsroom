@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 2,734 | first published | this release | [current](../synthetic-users-are-qa.md) |
+| **v1.0.0** | 2026-12-19 | published | 2,734 | first published | [`140847579`](https://github.com/SGit-AI/SGit-AI__Website/commit/140847579aa69ec59233747b24aa5d5b76f6d611) | [current](../synthetic-users-are-qa.md) |
 
 [← Back to the article](../synthetic-users-are-qa.md) · [All articles](../index.md)
 

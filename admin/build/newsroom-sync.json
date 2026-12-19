@@ -549,6 +549,7 @@
    "admin/content/articles/graphs/portugal-2016-hacking-portugal.json": "40cdd8dffaea331b7c297f31c87a22504347ab97fd1720bd0cfe22e4942f0973",
    "admin/content/articles/graphs/portugal-2024-genai-in-portuguese.json": "e1469a7d2288578e86b5d3c1fe97ecc7982b6f13331ad56f29f164773ce4cc19",
    "admin/content/articles/graphs/portugal-and-europe-2025.json": "b43f85ba1d9bbb444890bd21dd216b9bd5f8cf23e478ee2e40598329c4729c62",
+   "admin/content/articles/graphs/post-quantum-in-practice.json": "3830f63ba0965c435c9eb435ca69b4bec9d7e09f4530b9274724d569d5232cb5",
    "admin/content/articles/graphs/predictions-2027-mapped.json": "7b243a8ceb06706b159fcb26896f6fa0636aeb355b34496a2ddcb603c9058835",
    "admin/content/articles/graphs/price-the-class-not-the-month.json": "620c9e273f097dcaf2d15ba29efa2656c9b34904abb536f422cda24c04697ba7",
    "admin/content/articles/graphs/process-behaviour-policies.json": "2abbcb4f40c66d146650a02d15bd1106c6dae7d4b02467e7b60bda8ed3685128",
@@ -2192,8 +2193,16 @@
    "admin/content/articles/images/pp-payments.webp": "7309484acde4122078269d3c096e91bf2568c4aa971c4f8273f880f32a00aa7a",
    "admin/content/articles/images/pp-split.webp": "0811de024f7ff349aed3b857d5fb88faaaf1afbed3ba397834af24d81d9130ac",
    "admin/content/articles/images/pq-altitudes.webp": "2d0e1f00e8d51a98ac8382f26b92ef0274fb96b321ee5380baa756c74cd149a0",
+   "admin/content/articles/images/pq-cost.webp": "76ffea9c230baa9f6a1ff9afee6ff8344c51a9e58cf42435b59ec11bf8b289a0",
+   "admin/content/articles/images/pq-gap.webp": "d31b3dd4674d341f92fd88fe0a72b2d5468861772423677651c5ea89ecfc31ba",
+   "admin/content/articles/images/pq-layers.webp": "03a6f4152ef4b48a84d3130a7507937db39c6f7fadbfa6984959a95c4081ddf7",
+   "admin/content/articles/images/pq-n-archive.webp": "1269222d7f200c576d8a1f90b6e1313c1eb32744bd449ee861672da3224be269",
+   "admin/content/articles/images/pq-n-lab.webp": "3cd81bdb8482dd68fee9335aa6c3480663a98ff300ffadc0222a0888a299687e",
+   "admin/content/articles/images/pq-n-locks.webp": "069550a4683b090bd7e674c4dbb79d5f74d8a64bfedac1f65e4b50d79f28373a",
+   "admin/content/articles/images/pq-replace.webp": "2837d6afbb776b086475c5a204dc68f1e7d0d0107cc81dc4f3ddb93a925bd069",
    "admin/content/articles/images/pq-roundtrip.webp": "b89cd55610260441dfa7562e738e0ba370f412cf767a87f3ebbc82e791d5d578",
    "admin/content/articles/images/pq-session.webp": "5cd907e05c026529e24aed02185fa4dfd0a491f9e899cfd7cfe911877f009046",
+   "admin/content/articles/images/pq-stack.webp": "d603eb72bce86a80aba029cdb1040ca27de27a50aadd938381097752cf1043c3",
    "admin/content/articles/images/pr-house.webp": "537da7d4c93cedf955aa1bd4b02564c48178338beb811f173514ea0a833b9a00",
    "admin/content/articles/images/pr-rows.webp": "b94719019189df68ee756ebf5cc4fe536099b157e7bd3eb35fb41a44b931876a",
    "admin/content/articles/images/pr-walk.webp": "0d2f26ed2c66209c7e864e22dee8ebef8f7aa2ae388d6927b8f6f2c8e986dd00",
@@ -3051,6 +3060,7 @@
    "admin/content/articles/portugal-2016-hacking-portugal.md": "6580611601aa2c7ef55f1809b99e5c711f701f27cedd67d2fa203d337ddb077d",
    "admin/content/articles/portugal-2024-genai-in-portuguese.md": "8de8dbecf4123040acae923e7dd397b3f612ccf519de1caec84c1b23e3befcac",
    "admin/content/articles/portugal-and-europe-2025.md": "f0800c4942ce51fbb0e6636a39ededf4b9fc35e549c1c5e5e3d31fb7591001a2",
+   "admin/content/articles/post-quantum-in-practice.md": "fc2a52f09ccb10ca5f6868864a9cbfb2c250060b871d33e04c80e005c4c0d24d",
    "admin/content/articles/predictions-2027-mapped.md": "0ee04c7bbc2ed9efe3af2de35622786151dcbc720772d6d1983e6c604dbe2d98",
    "admin/content/articles/price-the-class-not-the-month.md": "2eb935725cba27685298af3a50e9b1fec94845d2177148897c1f903b8fc7cd19",
    "admin/content/articles/process-behaviour-policies.md": "a14a505ee615a19c1dce8365e073bc076d8624bd5bdf09d44646226a35ff378b",
@@ -3532,11 +3542,12 @@
    "admin/content/articles/summaries/plural-for-the-family-singular-for-the-site.json": "261e24d0fb71d88365d787a5585198fe7a724ef570ad0c6f0ee525eb2ca2d4a5",
    "admin/content/articles/summaries/policies-in-practice.json": "e75985b58cd2763a482d6da6507e1f14a778dcadf2f81260e6262d022c32b29c",
    "admin/content/articles/summaries/policy-as-code-needs-a-policy-first.json": "02982fca36f79bf3b51c4fd31b2596b863c60f9f09c7963375c2367ad9cfc15a",
-   "admin/content/articles/summaries/poppy-and-mizal.json": "a9859fd4f000edcd4b9529ca81b9f5a3d62e7c872fda4cbf1021368471483805",
+   "admin/content/articles/summaries/poppy-and-mizal.json": "49af4e8fb85013a2d910d0b1bd3d03d0dc8a7676fc4ea390fd1ebfc5c7d868f1",
    "admin/content/articles/summaries/portugal-2010-a-challenge.json": "1ff365e2d78bc8ba107246b7bbdd36fff2b9bcfa53c627a502bca386d1572c7f",
    "admin/content/articles/summaries/portugal-2016-hacking-portugal.json": "454fe58566eaed53c3552311dfeba0415d68221b591d7871439370a94b1bbbdb",
    "admin/content/articles/summaries/portugal-2024-genai-in-portuguese.json": "4ddba3553fe4187b6db695bb300695f0b0695c57eff9c2fff8c1fb5427ca0802",
    "admin/content/articles/summaries/portugal-and-europe-2025.json": "1df7af12a6dca2bff12e064c960d4f74268b531f3507488a2034dee4106f90f2",
+   "admin/content/articles/summaries/post-quantum-in-practice.json": "81a7be06e0411ba51217436830d40c79617dd3b34f13b0813274e89e986508c6",
    "admin/content/articles/summaries/predictions-2027-mapped.json": "7262bac03cec38c780ee306688cc160082ab4b54f7a765a8766ae730bc35ec9d",
    "admin/content/articles/summaries/price-it-then-give-it-away.json": "a200f2d8570bf90baaa9ad1b640efa4da45d5a9c83066492815f1a49bf0fff65",
    "admin/content/articles/summaries/price-the-class-not-the-month.json": "50613a99bec8ccdc191fee8d3761a96426fb5b4aa6caabaaa1a0a4746c71a65f",
@@ -3638,7 +3649,7 @@
    "admin/content/articles/summaries/story-vault-meets-reader-skills.json": "563091d07c19440c851a7eeced69a02ee5936127bac27d1a4835745bcdd3c29c",
    "admin/content/articles/summaries/streaming-security-data.json": "0f84609bb79d0ae07d744959555e5b282ef850bab186e48a3ffe283e029cd5bb",
    "admin/content/articles/summaries/supply-chain-of-vaults.json": "b94eaa77d28164ed026512968879ca80e03eb885e848a18146e5e8e6b89b6863",
-   "admin/content/articles/summaries/synthetic-users-are-qa.json": "c5901a265a49ba50b7d69a35ef8a60795c374bd169ec100f822d8e01c0348ebb",
+   "admin/content/articles/summaries/synthetic-users-are-qa.json": "65af1a633c439d216dc6cf71244a84c08a0c2c8b70d839b9daa467e2bc2ffcc6",
    "admin/content/articles/summaries/synthetic-users-for-your-website.json": "c746edbabb71f810ad4fd7413904fcc5d6167cdd3360db10d93d807a067a5d24",
    "admin/content/articles/summaries/system-prompts-as-behaviour-policies.json": "c9487ed3c05b9728ef9ca3a063f29e068a89fc3d596e96e79a826e0ff5c2d036",
    "admin/content/articles/summaries/take-it-or-leave-it.json": "ae4ac64b08194c2fd4ea7265abe7482766c930a94abd87dd04ce27a6b72cd865",
@@ -3864,7 +3875,7 @@
    "admin/content/articles/summaries/your-own-registrar.json": "35e6f78a1f7a1ca790d2476ac22c2acfc00c353293ec440ff33c4f25ddae7f2b",
    "admin/content/articles/summaries/your-reading-your-controls.json": "191236735986bab5c2999a8929201d50df96f27c248ac4492b636e9099927bbb",
    "admin/content/articles/summaries/your-website-from-a-vault.json": "da7d07917020bf2c49e77f0ffcea06500a2f0521a1192826f74402671fabaf09",
-   "admin/content/articles/synthetic-users-are-qa.md": "1c46cd8d5e6bbdf5b3a06ef710654368eb23aabfdd9008c87895a41dab67343a",
+   "admin/content/articles/synthetic-users-are-qa.md": "e0de1427c15a0899eccdfe170f35a14f3ce455efda75e73ad10404f126557064",
    "admin/content/articles/synthetic-users-for-your-website.md": "71084d499d024a8638100c34d914ec223fc0e0482d4407c5a334bb3c0a4dafac",
    "admin/content/articles/system-prompts-as-behaviour-policies.md": "c5f314a512ef853799110874ea44acd5e1499f51b533998cdc397972d4b34c12",
    "admin/content/articles/take-it-or-leave-it.md": "f36c220683ee194edf3a131ab5215420951768be7d922aabd71c0b9bae6268fd",
@@ -4156,10 +4167,10 @@
   }
  ],
  "counts": {
-  "files": 9822,
-  "pages": 2161,
-  "articles": 705,
-  "verbatim": 4794,
+  "files": 9838,
+  "pages": 2163,
+  "articles": 706,
+  "verbatim": 4805,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -5112,13 +5123,13 @@
   },
   "articles/agents-have-an-identity-now.html": {
    "from": "articles/agents-have-an-identity-now.html",
-   "sha256_source": "7af4b292559ce80abd143f23132d5e2e0abf8894c9f02b503707980fe47a3058",
-   "sha256": "af9d3cdd4e072bc9a11f9e800aa53c38457cc1d4f1b54851a629c6e9a5b1c064"
+   "sha256_source": "1ee9f787b7c3f377742d8fdc3ee595e60149cdfbcd4ad42ff6b8c8c58363cc5f",
+   "sha256": "f333056e2107e8ce9932ea3a4300073813fdd08aa3d37bb3c68acae22aba4eb3"
   },
   "articles/agents-have-an-identity-now.md": {
    "from": "articles/agents-have-an-identity-now.md",
-   "sha256_source": "69cf6232ac6a8a97af651e1962d88b329dfb00e16f89760f13590756f5bb9385",
-   "sha256": "55c7b6978c34e43732b3bfdcaaac25b2a99c8135d52f94cb361c1e6cff33d20d"
+   "sha256_source": "9781a961c9a3dffff992c08f7dccb4b15cd117974375b84a117d934cae51e6bd",
+   "sha256": "0457696343adbb60cf28b2f23914d2ae50cc49bb594634e63f9e1940661ec092"
   },
   "articles/agents-need-direction.html": {
    "from": "articles/agents-need-direction.html",
@@ -5452,8 +5463,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "3c68ff32a0badab36cb631b6192b501147741bea19e302e6edaf09c4854eb8c8",
-   "sha256": "3c68ff32a0badab36cb631b6192b501147741bea19e302e6edaf09c4854eb8c8"
+   "sha256_source": "64cd815d92746366e6290767c3d680056e0066859bcb6aa4534a3011e9fc613f",
+   "sha256": "64cd815d92746366e6290767c3d680056e0066859bcb6aa4534a3011e9fc613f"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -7057,8 +7068,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "8d1fe82e6696d68a71b24a3d7cf3cfc1c5bbf641f57df3963d6290b2d3a673bd",
-   "sha256": "8d1fe82e6696d68a71b24a3d7cf3cfc1c5bbf641f57df3963d6290b2d3a673bd"
+   "sha256_source": "d2a4682fdb01b2da866e609fc3393fb9b4e3435f45a145906ff83eef69fa8809",
+   "sha256": "d2a4682fdb01b2da866e609fc3393fb9b4e3435f45a145906ff83eef69fa8809"
   },
   "articles/banners/markdown-is-compression-you-control.jpg": {
    "from": "articles/banners/markdown-is-compression-you-control.jpg",
@@ -7459,6 +7470,11 @@
    "from": "articles/banners/portugal-and-europe-2025.jpg",
    "sha256_source": "8939425cead8581e9604db64c286a106ee2fc1fc3c5aa1152ad76404c8b2e421",
    "sha256": "8939425cead8581e9604db64c286a106ee2fc1fc3c5aa1152ad76404c8b2e421"
+  },
+  "articles/banners/post-quantum-in-practice.jpg": {
+   "from": "articles/banners/post-quantum-in-practice.jpg",
+   "sha256_source": "5c2009c53b79619d4e0803801e72476e86945ff660c401bff7f80e4cfecd33df",
+   "sha256": "5c2009c53b79619d4e0803801e72476e86945ff660c401bff7f80e4cfecd33df"
   },
   "articles/banners/predictions-2027-mapped.jpg": {
    "from": "articles/banners/predictions-2027-mapped.jpg",
@@ -7962,8 +7978,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "d003e6b0b82f0b10cbc8f872a8d9d53cc402960dac3f302c11abe6de7d2c6a62",
-   "sha256": "d003e6b0b82f0b10cbc8f872a8d9d53cc402960dac3f302c11abe6de7d2c6a62"
+   "sha256_source": "5efda3a72a2747a113e6e4352cc0593984257fa869e1d739824c0676e40f2131",
+   "sha256": "5efda3a72a2747a113e6e4352cc0593984257fa869e1d739824c0676e40f2131"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -11170,6 +11186,11 @@
    "sha256_source": "471bb6281e607146818f3aa052ca143f3da609e46b053686bc4d232029573c79",
    "sha256": "471bb6281e607146818f3aa052ca143f3da609e46b053686bc4d232029573c79"
   },
+  "articles/cards/post-quantum-in-practice.webp": {
+   "from": "articles/cards/post-quantum-in-practice.webp",
+   "sha256_source": "081f756f1c88e20573f60bd9735c9e13f634cd4377ed301dc0cd412546eb7b45",
+   "sha256": "081f756f1c88e20573f60bd9735c9e13f634cd4377ed301dc0cd412546eb7b45"
+  },
   "articles/cards/predictions-2027-mapped.webp": {
    "from": "articles/cards/predictions-2027-mapped.webp",
    "sha256_source": "8ea1c6cb28fc3feb8ebd91f020df917a89b657d3c5985325807369ab9e235550",
@@ -12962,13 +12983,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "bfdcc93c516f3e1c4d8ecfc72246837085056ad3aefe885243eb20217f3ec986",
-   "sha256": "8fa4aa7c34274380e879b9674f626e413c84e729af869e86ba363915c0e105bb"
+   "sha256_source": "f5a8c342f9733128e2b5962259e4082f6d26b072a7808be459814f05df48c7df",
+   "sha256": "4251a449d1dfcf51d27c7ccfd6e2c40c7863e223f05f0f8a605c55934d02ef26"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "974e1a751bbef96a9ab4b6b10991e10b298d02a69baa3e6848e65797ce6986b8",
-   "sha256": "0263646c7785fa59bd441927877ca049d3a2f080b50749463ad29bd62b3d1b09"
+   "sha256_source": "443af84cc8290bf195dc58172f8ccbf6e95ac73006652633729b731e8011e616",
+   "sha256": "c11b3a165353a46c960cf52327283abe9864868b33979ab58b1f4132f4b71c90"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -13232,13 +13253,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "7a781028399c76664fab6aaae4dde0e967c6af3e89623114c554d23abc42dde8",
-   "sha256": "4130718fc1e2c297c083f6e723ea2d673401cc4abafed8edb388e30eb729cf5b"
+   "sha256_source": "86a6b98dd769317bb1255644467879523a486435954ea90fb74b617d8d86a817",
+   "sha256": "9ad43bc74454c7da19ab275578a3dd577d00fe355c5c85425cbe82ec30c5b87e"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "b3201bdd3462b8cc06d005cb6b241f505d94b0845a5fa8f9170b01ab0dacfdc9",
-   "sha256": "586fd194654c2ef6b60074b19c9748d65848488ab34a1d025cc381617c2f600b"
+   "sha256_source": "9c5dc3be4d46fddc6cdf20d8e514fa296b772eb70408ee32afae5b7ae204ca2d",
+   "sha256": "67842f32c1fc597a9f4a527fef7815a14b69a0bd383ab556699bbc7d48fecb2d"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -13482,8 +13503,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "70fd234b149ff8aee29d50c9efc8536f46cb9a40259a3283c0934aa3323d5e6c",
-   "sha256": "738081b3f83ba19d22d36728ec26dc9b93a36244548ff856d2c34928973207b1"
+   "sha256_source": "6b790d29de43dbc6272f9e6d33f515cbdcb9e7a5f5869c8c650a4a0c6c19e388",
+   "sha256": "6981d718190bb4a30a1be005cee8d4746e0676aac8bd81776a08ab802fa9f991"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -13917,18 +13938,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "7368e10262c49fcc91c713d8c623c6a483e2487ab1f9bb76fd77ae52f9bcaae5",
-   "sha256": "13f6bf3f4fb1f132277875b07221077756f0b9dabab270c777ab26562d88c854"
+   "sha256_source": "0017f44abe40109f23319041b8c2213b115902ca4ca10df1ecdca9e5ae3d362f",
+   "sha256": "73b6af368de5a4df7b393997fa34312e3b50b39ebaf485f4082a0f51103a1abb"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "a8131ff0c3cc80628a71b41229e51e81d6cefc7e1ad89e05cda744e8e0da4356",
-   "sha256": "86585e4ff04ee9097f034b89459ffdb8dcfdb4dee6f27d0c581f4108f2964760"
+   "sha256_source": "e31c3a15dfaf2f8bd84862a6cb4643cd28887be1733930e5f100ca42081b9d8b",
+   "sha256": "8024dbeb4ddbcd2418f1638ca26b0a4634c70f03451ed922a7df03c580411277"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "749c262d8613b7b6556f80e2fdd9620036961cd27d235474f3728cac9b03a6ad",
-   "sha256": "fad867e330189a343ad9b020c7a7bb7199247c54cfdd39810235adaac2826142"
+   "sha256_source": "3d0dcd7cc04979484ff1c9fcaf6c8d26bbe57abe3fd4296e37d565a0bdf190c3",
+   "sha256": "aef4b6c54aacb709aaf6d42190da6b3e75266d46ae931d662c1dae202084cf96"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -15820,6 +15841,11 @@
    "sha256_source": "92f1f361d26fb2b5362813f384d91a790bb42b6f701c4b526551c6f7c709a3d4",
    "sha256": "6cadc91e8a15fbbf2acb5e9de09b1f2de2e47b172b37f3ab9ccda878ae67a8d8"
   },
+  "articles/graphs/post-quantum-in-practice.json": {
+   "from": "articles/graphs/post-quantum-in-practice.json",
+   "sha256_source": "196402f4c8331c1dd9ace9bca465fd0cca079bb6c6a096d10def545ca385de84",
+   "sha256": "ec146bc5577b9ae4be58c183c042d34974021d4d42104d4e586008c01c0c1bf9"
+  },
   "articles/graphs/predictions-2027-mapped.json": {
    "from": "articles/graphs/predictions-2027-mapped.json",
    "sha256_source": "2b4b5d3176443fe36a8679a73f55589bd6681607d4e2c225f3af8c04ce1385ca",
@@ -17567,13 +17593,13 @@
   },
   "articles/how-a-vault-works.html": {
    "from": "articles/how-a-vault-works.html",
-   "sha256_source": "bfc3fc47dd38458bd7934fc27ef989207dbd47ee5ed68dda48fc9dbf749f3e89",
-   "sha256": "1d4243637f89d613a05fde08dfe8d3d9e3d5468b4e6fdad923a105f99584e7a3"
+   "sha256_source": "bf89706ffc399b931f15d7b816d970ec2278d763a950082455a89c2f0f591363",
+   "sha256": "a0fbbfacb10f7f6031b16d5a5f6c8edbe9935f0fc7fc09180192caf1a138766a"
   },
   "articles/how-a-vault-works.md": {
    "from": "articles/how-a-vault-works.md",
-   "sha256_source": "94d0fb162d822d638d764022181adaec6a29a68d2813ca241ac9f3311b0289bf",
-   "sha256": "54b9f31c2dfa344296dab7de3c0f7feb37999914c056fc95b98bb4b1cee8b78e"
+   "sha256_source": "477edfe33b9022f24af1527fe6ec4f7feba1e163b64aeba1be3e876aa7fa801f",
+   "sha256": "9c08801bc80dbdfefb187e47cc468a9f388cb428528fdc6b90acbdac31b5212a"
   },
   "articles/how-an-agent-team-briefs-its-people.html": {
    "from": "articles/how-an-agent-team-briefs-its-people.html",
@@ -25915,6 +25941,41 @@
    "sha256_source": "2d0e1f00e8d51a98ac8382f26b92ef0274fb96b321ee5380baa756c74cd149a0",
    "sha256": "2d0e1f00e8d51a98ac8382f26b92ef0274fb96b321ee5380baa756c74cd149a0"
   },
+  "articles/images/pq-cost.webp": {
+   "from": "articles/images/pq-cost.webp",
+   "sha256_source": "76ffea9c230baa9f6a1ff9afee6ff8344c51a9e58cf42435b59ec11bf8b289a0",
+   "sha256": "76ffea9c230baa9f6a1ff9afee6ff8344c51a9e58cf42435b59ec11bf8b289a0"
+  },
+  "articles/images/pq-gap.webp": {
+   "from": "articles/images/pq-gap.webp",
+   "sha256_source": "d31b3dd4674d341f92fd88fe0a72b2d5468861772423677651c5ea89ecfc31ba",
+   "sha256": "d31b3dd4674d341f92fd88fe0a72b2d5468861772423677651c5ea89ecfc31ba"
+  },
+  "articles/images/pq-layers.webp": {
+   "from": "articles/images/pq-layers.webp",
+   "sha256_source": "03a6f4152ef4b48a84d3130a7507937db39c6f7fadbfa6984959a95c4081ddf7",
+   "sha256": "03a6f4152ef4b48a84d3130a7507937db39c6f7fadbfa6984959a95c4081ddf7"
+  },
+  "articles/images/pq-n-archive.webp": {
+   "from": "articles/images/pq-n-archive.webp",
+   "sha256_source": "1269222d7f200c576d8a1f90b6e1313c1eb32744bd449ee861672da3224be269",
+   "sha256": "1269222d7f200c576d8a1f90b6e1313c1eb32744bd449ee861672da3224be269"
+  },
+  "articles/images/pq-n-lab.webp": {
+   "from": "articles/images/pq-n-lab.webp",
+   "sha256_source": "3cd81bdb8482dd68fee9335aa6c3480663a98ff300ffadc0222a0888a299687e",
+   "sha256": "3cd81bdb8482dd68fee9335aa6c3480663a98ff300ffadc0222a0888a299687e"
+  },
+  "articles/images/pq-n-locks.webp": {
+   "from": "articles/images/pq-n-locks.webp",
+   "sha256_source": "069550a4683b090bd7e674c4dbb79d5f74d8a64bfedac1f65e4b50d79f28373a",
+   "sha256": "069550a4683b090bd7e674c4dbb79d5f74d8a64bfedac1f65e4b50d79f28373a"
+  },
+  "articles/images/pq-replace.webp": {
+   "from": "articles/images/pq-replace.webp",
+   "sha256_source": "2837d6afbb776b086475c5a204dc68f1e7d0d0107cc81dc4f3ddb93a925bd069",
+   "sha256": "2837d6afbb776b086475c5a204dc68f1e7d0d0107cc81dc4f3ddb93a925bd069"
+  },
   "articles/images/pq-roundtrip.webp": {
    "from": "articles/images/pq-roundtrip.webp",
    "sha256_source": "b89cd55610260441dfa7562e738e0ba370f412cf767a87f3ebbc82e791d5d578",
@@ -25924,6 +25985,11 @@
    "from": "articles/images/pq-session.webp",
    "sha256_source": "5cd907e05c026529e24aed02185fa4dfd0a491f9e899cfd7cfe911877f009046",
    "sha256": "5cd907e05c026529e24aed02185fa4dfd0a491f9e899cfd7cfe911877f009046"
+  },
+  "articles/images/pq-stack.webp": {
+   "from": "articles/images/pq-stack.webp",
+   "sha256_source": "d603eb72bce86a80aba029cdb1040ca27de27a50aadd938381097752cf1043c3",
+   "sha256": "d603eb72bce86a80aba029cdb1040ca27de27a50aadd938381097752cf1043c3"
   },
   "articles/images/pr-house.webp": {
    "from": "articles/images/pr-house.webp",
@@ -30222,13 +30288,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "644dc7b1c0f4f39abfe46e6ac680e95c871af3f915acce1743d7beb5886c530c",
-   "sha256": "df83f8d80523eae81dbc5dabfbfd2fcc1c52c49c7ee8128e3a3fdc89a6a9e254"
+   "sha256_source": "d66f2f98254acd9209bb5d7b38f5492109da29c8e38ac7adb11deb9317bcbe15",
+   "sha256": "574d61c27e48e59fc03b9d46617ada48b7c6f26824c1872ae9c37226034779af"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "c3a774933097e825abef670a8d0c55d36ab2b068f808e676e40c9b2ade03a75c",
-   "sha256": "03666eec00e2fffd923de5accec9fbfd4b977e8ab425392457d60e2f5be6f979"
+   "sha256_source": "1ce97614c25a87fbd4901d66cf887e18980445091e9e180288916fea47e4c64d",
+   "sha256": "897ba1bad723934789cc6476f5bca41eb2e4e1258f8bbbda32dbe8fc64d0d5a4"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -30912,13 +30978,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "72f54432d92bdb1b6e85245cc4f147b317f7e006fd5b0e97072187998c1b9768",
-   "sha256": "349769fdead68e198b03c5c6f4198ae5b0b819c30e6bbfa95b78908d527db231"
+   "sha256_source": "283a1fd962575f15377c11c7ed379284c44f7f606123ad403984168505a35b09",
+   "sha256": "147d78983976bd13c1f21c6de0fab37ba1bddd4e6de5cbddd8d0c23c0f3c4f5c"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "9f93c69504671e2f6a5480c7a0aa98bcb46a83ee8da41b6a502edb883b2c4d15",
-   "sha256": "22f01bdcdfa053e219e8418015c1b872f03adb8870aa6c15a7d1b9ee2d71d621"
+   "sha256_source": "1f09701b7c2956a0f35c28f44bfe03cf82d15b054c50ed5fc5966b9f93cee45b",
+   "sha256": "d58de85fda5d7b94f02c38ddba1c5dee320f37a849d8407b157005303bb553e8"
   },
   "articles/newsroom-for-decisions.html": {
    "from": "articles/newsroom-for-decisions.html",
@@ -30982,13 +31048,13 @@
   },
   "articles/nobody-needs-to-break-the-maths.html": {
    "from": "articles/nobody-needs-to-break-the-maths.html",
-   "sha256_source": "b7db1fe5ccf38d283f022a35d4aca7eb0295d445424d898450895e0b4fd18d56",
-   "sha256": "cd4fd01895763e22be74219cf05f5b76172f60e88cc9cdae3a7d3ef18e53fa72"
+   "sha256_source": "fe102de92e390f77bdfa9e9cc19ea85cd061e2ad88b6568e7c1843f20f9471bd",
+   "sha256": "8d599c5aa054c8eed4a5091b20d469fa903fdc46ca7919643fd75db2cb2e1a24"
   },
   "articles/nobody-needs-to-break-the-maths.md": {
    "from": "articles/nobody-needs-to-break-the-maths.md",
-   "sha256_source": "e0088c94adafce6f86f9c1dc0936ef338dcf43097482b840dba29e04dd3abdf6",
-   "sha256": "fed446b8810f46f542f434db271eea444fdfd699771ce9bd6bd7398dd556a01e"
+   "sha256_source": "a769270b1bb518d2974547e5b67a54775fa6a5c9f5709bf9e7366cc915794670",
+   "sha256": "b76c3c2a7ac1f69b6b26af696d2434d0e3b81e5eac43c818c16b046b6ebf273b"
   },
   "articles/not-a-straight-line.html": {
    "from": "articles/not-a-straight-line.html",
@@ -31422,13 +31488,13 @@
   },
   "articles/pki-everywhere.html": {
    "from": "articles/pki-everywhere.html",
-   "sha256_source": "d0930d1d9153f719ccebf094ef0e1446942eef9f581c201b672b81cde01bcf02",
-   "sha256": "cf164b6b274a8473624361f894e7bef6a94411bbc15f95bd636acd7be1540913"
+   "sha256_source": "20bce72ee06fcb944fa962fcec9614d6dbfd0d84724f0a84969fb6c2caf9b4e1",
+   "sha256": "aff64be44741042dd9c49a6b65f54c1f38a535dd4d60f77e525d307db4051dbe"
   },
   "articles/pki-everywhere.md": {
    "from": "articles/pki-everywhere.md",
-   "sha256_source": "9348fcc9326ee97ce28fda768c23df6c6353ad2a4b9f86aba0aa916597a53b1c",
-   "sha256": "2667a8a9c2e09fa3a49cefe05c531428f5dc01427a7ec713d60f29b494b3363c"
+   "sha256_source": "beb32c1840411314bd413f3ab49078e56cd04056cfff7e3caee409d0e08105d6",
+   "sha256": "2b9585fa264d0315a63aca9274a0416bcfeea476f757521f8bdeeb09caaeb2f6"
   },
   "articles/places-of-highest-leverage.html": {
    "from": "articles/places-of-highest-leverage.html",
@@ -31519,6 +31585,16 @@
    "from": "articles/portugal-and-europe-2025.md",
    "sha256_source": "c5f2e4aeb9828d0e439e26ab603d8b1f78d9bd121d50cda85b81b8ba0f665cbe",
    "sha256": "2769d6fe81f2e0456cea776354815000917a914537c51e31a50950c325a41939"
+  },
+  "articles/post-quantum-in-practice.html": {
+   "from": "articles/post-quantum-in-practice.html",
+   "sha256_source": "ab86325aa8b94b26237295051797716ecf621ca4070d4186f74f194ea2af9d3b",
+   "sha256": "2e0164c05acd312b2dd9e6a53344d77ee96c8479e44b0d99fb3fcbe1dbea6538"
+  },
+  "articles/post-quantum-in-practice.md": {
+   "from": "articles/post-quantum-in-practice.md",
+   "sha256_source": "34a139edfb97a19d736011c8ae18c4e8ca991d2a704233e3c7a273e7d2345005",
+   "sha256": "389d54c0df208d6e4d8d8a2d54a93df747a3c7cc5c319344364693aa24314931"
   },
   "articles/predictions-2027-mapped.html": {
    "from": "articles/predictions-2027-mapped.html",
@@ -31802,13 +31878,13 @@
   },
   "articles/rfc-0001-public-key-cryptography-for-sgit.html": {
    "from": "articles/rfc-0001-public-key-cryptography-for-sgit.html",
-   "sha256_source": "a56c332e68dd197e18b58745503851332a249c1eaed7878f371590173491f0fb",
-   "sha256": "a6faebb9006a95681f90321b7c6d008b401949633c3a9ea5353c7cae6ba83380"
+   "sha256_source": "c80c9f39f2b1a10524264d64b9bcdc0dde47765f8045f7117e5245ed3f246b5b",
+   "sha256": "c7a68c874c8d619d412aeb7d107bc0cdc00b7ef359c239d0dbeee8f6aa5dbf3b"
   },
   "articles/rfc-0001-public-key-cryptography-for-sgit.md": {
    "from": "articles/rfc-0001-public-key-cryptography-for-sgit.md",
-   "sha256_source": "4fe108c73d31b2596cb84cdef2e51ba98d853311497c2c1b5c67afbb831b5db6",
-   "sha256": "4033025e94974be24c92e9bd7fbb690ad968cd00ea38264452882e4e2e118533"
+   "sha256_source": "233a88b009730cd09581344ec5dd1477d0cb54c82b5d2d400fb56a53947bbdeb",
+   "sha256": "15f28ee91a4d70e2dae492e4e3c7440f84c314c61f90444d89b98a7a97778c26"
   },
   "articles/riskmandate-and-cloudflare.html": {
    "from": "articles/riskmandate-and-cloudflare.html",
@@ -31942,13 +32018,13 @@
   },
   "articles/sealed-on-send.html": {
    "from": "articles/sealed-on-send.html",
-   "sha256_source": "3a2149393b4e6b2c42747aeac6727a8e650189ab3eefa3050c31718424779eed",
-   "sha256": "6122f3a2673d41546e2a64e41c1c148baf6b8232594707f41a9b75c1dc6cfb4b"
+   "sha256_source": "d7dcd33340bbac6dc4fe1a829b1029bc2372a3a4b6f5c183ec17e61eb1734b08",
+   "sha256": "02fd00f87f6becf0be06fa073a59fb44142c5ed365587209dd9dde7de937797b"
   },
   "articles/sealed-on-send.md": {
    "from": "articles/sealed-on-send.md",
-   "sha256_source": "3c2b2ef2f049e0aeeae0db6cb16038b4c4fb3452ebf2bab196cff5853349a5f4",
-   "sha256": "491dbba6eea51534285033783cc5b40e617a4646e91f50fc9437f9f1e1dcb54d"
+   "sha256_source": "9bcb692fa71c7eab55c8fc141d7d6bae6064e6bffb06cfc65562c8bacbb94883",
+   "sha256": "5c0506fd5a3d4c1682b5d4d7662af4a7c23429df35e8d12019fb9538cab518c6"
   },
   "articles/search-as-navigation.html": {
    "from": "articles/search-as-navigation.html",
@@ -32072,13 +32148,13 @@
   },
   "articles/sending-three-gigabytes.html": {
    "from": "articles/sending-three-gigabytes.html",
-   "sha256_source": "98647182df4dc2f329bff442e7d4f09f1b48f9a7ee08df221414102a6e111b1a",
-   "sha256": "326e984082d580d9c6f6c8323324d9055b392ed89555811b0064c15be9cce270"
+   "sha256_source": "ca38d3a07835dc7f67b08d56b3a0be1562237322a918b49c838ea918a2054205",
+   "sha256": "f9456d307fbfd5114c1a436ebbe4a98a058513292311a61b19e2135170aa09ba"
   },
   "articles/sending-three-gigabytes.md": {
    "from": "articles/sending-three-gigabytes.md",
-   "sha256_source": "484184c6ca9ba6b1300b4965a5d2959f3c9ab87babf2b21429f544d3d786c5ae",
-   "sha256": "6566cd2ec8d34c824ff2255aa476bbc5256e04a68ff40f2464c631ed9e29e272"
+   "sha256_source": "ef62274cc685990aaa28fe0bbe66e9a571b96e0ed23bf04fb67fcd3bd9bcf8cc",
+   "sha256": "ca0696e2747d62a9755ee5b9076c4374fac47d5098ef7c44f250a21585535c85"
   },
   "articles/separate-ways-explained.html": {
    "from": "articles/separate-ways-explained.html",
@@ -32532,12 +32608,12 @@
   },
   "articles/synthetic-users-are-qa.html": {
    "from": "articles/synthetic-users-are-qa.html",
-   "sha256_source": "af3bf9e2a0cbde0b07ee83d5db7558d4fc8e3b801e4c6a474c1407b262cb8f93",
+   "sha256_source": "c6d33cfc4a8d407a48b6b7e3a32da825d1ffa7f29009ca9db46c496544f549a9",
    "sha256": "8b2d3667e69c1271e35ef6b7332cd53684d79f1c86306d837069d64c524c9a85"
   },
   "articles/synthetic-users-are-qa.md": {
    "from": "articles/synthetic-users-are-qa.md",
-   "sha256_source": "0b2318573690583007e9c351b54e0606fe5c4e4087d5004eb25d0365dc57d690",
+   "sha256_source": "06d0b2a737875d9b9fbd5cfe917c1c60b0691313e325efc62b90ec3016c39126",
    "sha256": "1b65345a5561c6e18fcfc0c6718ba06a7138df1388d24eec85ebe40d7e979254"
   },
   "articles/synthetic-users-for-your-website.html": {
@@ -41332,23 +41408,23 @@
   },
   "articles/versions/poppy-and-mizal.html": {
    "from": "articles/versions/poppy-and-mizal.html",
-   "sha256_source": "9a68899b65423771c5b71c81ce8ce4d6f3f5457888548499b3953f3e16392632",
-   "sha256": "8dcf1780ee4df896db1b4a6bda0b3e395626dfd47edf8e2637a8c4ea17b4e421"
+   "sha256_source": "7ecb5264c497b0c2d3bcbea10b6a00b652aa0023b19113f9e03ca276f23bb1b1",
+   "sha256": "01ac247a17a78e92f1acc8e5e5ad40567e0719ec642513105e034b05f8e82163"
   },
   "articles/versions/poppy-and-mizal.md": {
    "from": "articles/versions/poppy-and-mizal.md",
-   "sha256_source": "929bb2bce301ca2e870a39324cd135d9d42d7f82b1ad7216dd9e89e8a6e17da8",
-   "sha256": "ed3ba602bc93d114d312e269f67b0e9e0b12a83ec52c5d87d6172db6564ea793"
+   "sha256_source": "5034bb994d4ec6132adc1839488471ad6b6f3c2e60c28198f2263fd35c66faf5",
+   "sha256": "f20a9d54eda22ad779d85bd7cc953bcfcfe477686541f71b68b620579856f376"
   },
   "articles/versions/poppy-and-mizal/v1.1.0.html": {
    "from": "articles/versions/poppy-and-mizal/v1.1.0.html",
-   "sha256_source": "ec63c90e8b1fa5bfb011bead0431509f62b4843efbdfbb1cb1a2950fde7eb472",
-   "sha256": "9a1a259ea49b97fd0198bfcb744146d9a03b4bead3c2b329964de42ee0357d4a"
+   "sha256_source": "6beabeb1255d3ca5b5e29dd03e8b768957135cf4b314571a9d4a7246b90aaf9c",
+   "sha256": "1088f469b700ca3b387cbb6cbdc2b016577e6d2df81dc464ec8faea27c9cdeec"
   },
   "articles/versions/poppy-and-mizal/v1.1.0.md": {
    "from": "articles/versions/poppy-and-mizal/v1.1.0.md",
-   "sha256_source": "6a47ad22a74361863cf193bd6722b3dc342ea62faa4af6547627d900edb4281d",
-   "sha256": "00130266e425ae9b6cd295d5164f4c1d2cc1df1a104b7c3dc5aa9b46be3348f3"
+   "sha256_source": "331b6525d30218f04f9ffd542b1eb7dd3723c23ba45a253f4f51e46dd98f33df",
+   "sha256": "cd48aa7aebf29f4ea9f160e7aae79363f2f7d253e9b6a5c48ff077e9bc1d5488"
   },
   "articles/versions/portugal-2010-a-challenge.html": {
    "from": "articles/versions/portugal-2010-a-challenge.html",
@@ -41429,6 +41505,16 @@
    "from": "articles/versions/portugal-and-europe-2025/v1.1.0.md",
    "sha256_source": "6e4609b7b56d33f668bd0b93648e89500d66adb7e86afb34e5405b34efb4487b",
    "sha256": "a5c9bedf1c5b50f8e69fe2f1d7ec021a9e3494e2be3c37d3e52068c07b4d0762"
+  },
+  "articles/versions/post-quantum-in-practice.html": {
+   "from": "articles/versions/post-quantum-in-practice.html",
+   "sha256_source": "3dea82c7b49cdb3fcacbe5fa801efe6ac2c0aad599d9d3e314f4b963609d0256",
+   "sha256": "66ab837ac72f1e4119b92dcc42e574895deeb15e73be75cd0e86e709b8a34756"
+  },
+  "articles/versions/post-quantum-in-practice.md": {
+   "from": "articles/versions/post-quantum-in-practice.md",
+   "sha256_source": "d85d7aa946c461db3353f77ac1fdf890c21c81d15825bec0edc56b92e38f1156",
+   "sha256": "d0f477de2354a60f2220266e5f05e3051d2cd9422c0e63387a8374288912f0f6"
   },
   "articles/versions/predictions-2027-mapped.html": {
    "from": "articles/versions/predictions-2027-mapped.html",
@@ -43502,13 +43588,13 @@
   },
   "articles/versions/synthetic-users-are-qa.html": {
    "from": "articles/versions/synthetic-users-are-qa.html",
-   "sha256_source": "4e057adc0362796426fcfcf892d3bee4dea1e2b1a39b24a10bf4c28f6118c303",
-   "sha256": "f5da44d452951b73f6a083bbbdda3145f46e96b2b6e7ae5adfbfc75c2c4a8ca6"
+   "sha256_source": "0de3d02dedc96037eab2ce8f175930217d393db715839c4f8b8c186d1278fb98",
+   "sha256": "1d2ce77f0fddb34a9db6a9dac61504fcd1ac205a377e3cc9e3322a95d6b7206c"
   },
   "articles/versions/synthetic-users-are-qa.md": {
    "from": "articles/versions/synthetic-users-are-qa.md",
-   "sha256_source": "e27e4ba9890c0803949c611b33124ab69ee0b40cf76b0aae44e87ab52e013009",
-   "sha256": "beed624bfab9c8402e911856fc54a90c890afabd0f93720d21bb7c3201d8ff2f"
+   "sha256_source": "43c1300c11a8a43428c98669ee8b1ee4192cf94a6cc45bf0e4991e93697f3e6d",
+   "sha256": "f53722a5b0bf773c40cbb648cf4b564880200c926ffcce1bad4f84225a41c947"
   },
   "articles/versions/synthetic-users-for-your-website.html": {
    "from": "articles/versions/synthetic-users-for-your-website.html",
@@ -49785,13 +49871,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "67307a4ce172c34c878ce964b98b9e4b545ef5bb294da1412a03c0971a1b9147",
-   "sha256": "8d3f80c7bbefb5e4e3b6917b4d8c821c756a1eb757f367b41c875293f1e68856"
+   "sha256_source": "5b565792b7b28177662688be78a66c9f268f12b93744bdb5af9e9655622c6a5e",
+   "sha256": "1779529212df781a378182ce3e0d02ec690ec9b2d7eb6b458f82b98f355d9006"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "6eeb6b66a9226bc54739af21233ee68ae66ddaa0a497c783e2cae205e5f09356",
-   "sha256": "fe9d0c46e67b1c557e08d33fde05d9dcc30cd2dd346fe93ffd70c707f0c0ce07"
+   "sha256_source": "75c5ebcbf4d678ab02a70af14eda6d9a147d83d0ac29c37ff908552bcb001340",
+   "sha256": "b3009e48563ae4a0d2882ca7f30971def1bf71dca94d1d3186e5335ed0957c29"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -49885,8 +49971,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "dcb60901489400452b8eb815dc3eb32af82c1cbebd6009ffd95910232f959a12",
-   "sha256": "e6cb75bf4a0af97ff2658ead5517e388223826671fe8e674b041815369277c83"
+   "sha256_source": "a13b94353d85f6a6caa15022b1847bd2ffe56b42ff26c45133499a07d9c0f6d9",
+   "sha256": "358bf3b2b2f489988e18dd2bcd7d467bceeb0487dc7539075fb7d8635dda5c61"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -51782,6 +51868,11 @@
    "from": "og/portugal-and-europe-2025.jpg",
    "sha256_source": "947c1e1125dcb2b573ccced6d2c25aa4e3741ee0fc45ca8f66d185449d3313c0",
    "sha256": "947c1e1125dcb2b573ccced6d2c25aa4e3741ee0fc45ca8f66d185449d3313c0"
+  },
+  "og/post-quantum-in-practice.jpg": {
+   "from": "og/post-quantum-in-practice.jpg",
+   "sha256_source": "64643b3ad925e37e7947009e03ae0b701166650a746eed40d0d8bc78e0fa0ecf",
+   "sha256": "64643b3ad925e37e7947009e03ae0b701166650a746eed40d0d8bc78e0fa0ecf"
   },
   "og/predictions-2027-mapped.jpg": {
    "from": "og/predictions-2027-mapped.jpg",
