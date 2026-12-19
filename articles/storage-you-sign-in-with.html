@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom</title>
+<meta name="description" content="send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/storage-you-sign-in-with.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/storage-you-sign-in-with.html">
+<meta property="og:title" content="Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom">
+<meta property="og:description" content="send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/storage-you-sign-in-with.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/storage-you-sign-in-with.jpg">
+<link rel="alternate" type="text/markdown" href="storage-you-sign-in-with.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom", "headline": "Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom", "description": "send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.", "url": "https://newsroom.sgit.ai/articles/storage-you-sign-in-with.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</p>
+ <h1>Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-19 &middot; <a href="versions/storage-you-sign-in-with.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">send</span><span class="chip">oauth</span><span class="chip">pkce</span><span class="chip">cors</span><span class="chip">google-drive</span><span class="chip">onedrive</span><span class="chip">dropbox</span><span class="chip">yandex-disk</span><span class="chip">box</span><span class="chip">nextcloud</span><span class="chip">s3</span><span class="chip">client-side</span><span class="chip">sovereign-web</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">289 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>The question.</b> Which providers let a page sign the user in, store an encrypted file in their account and share it, with no server of ours?</li>
+<li><b>Four tests.</b> Sign-in without a secret, CORS for a browser, a narrow permission, and a share link with limits.</li>
+<li><b>Three that pass.</b> Google Drive, Microsoft OneDrive and Dropbox, each with a catch.</li>
+<li><b>Two with gaps.</b> Yandex Disk (public links only) and Zoho WorkDrive (older flow, no narrow permission).</li>
+<li><b>Four with one blocker each.</b> Box and GitHub need a secret; pCloud blocks links from web apps; Nextcloud blocks cross-site calls by default.</li>
+<li><b>Not open today.</b> iCloud, Proton Drive and MEGA.</li>
+<li><b>A different model.</b> Amazon S3, for a company's own bucket.</li>
+<li><b>The user grants it.</b> We do what each platform allows, in the user's own account.</li>
+</ul>
+<figure class="shot" data-shot="ss-n-buildings.webp" data-dir="images/" data-alt="A courier passes storage houses, each with its own key; the user picks one for the file. Made with Nano Banana 3." data-kind="figure"><figcaption>A courier passes storage houses, each with its own key; the user picks one for the file. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="why">Why the provider matters</h2>
+<p><a href="send-with-no-server-of-ours.html">Send, with no server of ours</a> describes the relaunch of send.sgit.ai. The browser encrypts, the user's own cloud account stores the encrypted file, and the provider's own sharing creates the link. The key travels after the # in that link, so the provider stores bytes it cannot read.</p>
+<p>That design works only where the provider lets a web page do three things by itself: sign the user in, upload, and create a link. Google Drive does, which is why it comes first. Dinis asked for the list of others: "web applications that have storage available through OAuth, login and storage", with "the ability to share a file, share a link". His framing of the risk was that "we will do whatever the platforms provide", and that because "it's the user that is providing access", it is "much more benign".</p>
+<h2 id="tests">The four tests</h2>
+<figure class="shot" data-shot="ss-flow.webp" data-dir="images/" data-alt="The browser flow: sign in with PKCE, encrypt, upload, ask the provider for a link, add the key after the #." data-kind="1600"><figcaption>The browser flow: sign in with PKCE, encrypt, upload, ask the provider for a link, add the key after the #.</figcaption></figure>
+<ul>
+<li><b>1. Sign-in without a secret.</b> A web page cannot keep a secret; anyone can read its code. The current guidance for browser apps, RFC 10017, published as BCP 212 in August 2026, is the authorisation code flow with PKCE, a one-time proof made in the browser. A provider that insists on a client secret needs a server to hold it.</li>
+<li><b>2. CORS.</b> A page on send.sgit.ai calling the provider's API is a cross-site request. The browser allows it only if the provider's server says so. We sent a preflight request to each API from a test origin and recorded the answer. A passing preflight is a strong signal, not proof that every real call carries the right headers.</li>
+<li><b>3. A narrow permission.</b> A folder only the app can see, or access only to files the app created. Without it, the user must hand over their whole drive, which is a bigger ask and often a stricter review.</li>
+<li><b>4. A share link.</b> Anyone with the link, or one named person, and ideally an expiry or a password.</li>
+</ul>
+<h2 id="pass">Three that pass</h2>
+<p><b>Google Drive.</b> Google's browser sign-in, the token model, says it is "based upon the OAuth 2.0 implicit grant flow" and lets a page call Google's APIs directly; our preflights to the upload and token endpoints passed. Both narrow scopes, <code>drive.appdata</code> and <code>drive.file</code>, are listed as non-sensitive, and Google says that "it is not mandatory for your app to complete the app verification process" for apps that use only those. Sharing is with anyone or a named person. Expiry has a limit: Google allows it on user and group permissions, not on "anyone" links, and the time must be in the future, "up to a maximum of one year". There is no password. Files can be "Up to 5 TB" and free storage is "up to 15 GB". The catch is the implicit flow, which the <a href="a-threat-model-for-send.html">threat model</a> takes up.</p>
+<p><b>Microsoft OneDrive.</b> Microsoft recommends the "auth code flow paired with Proof Key for Code Exchange (PKCE)" for single-page apps, and our preflights to Graph and the token endpoint passed. There is an app folder permission, <code>Files.ReadWrite.AppFolder</code>; Microsoft's reference labels it preview and lists it for personal accounts. Links can be anonymous, organisation-only or for named users, with an expiry; a password is "Optional and OneDrive Personal only". Files go up to 250 GB, uploaded in pieces, and free storage is 5 GB. Two catches: for a single-page app "the refresh token expires after 24 hours", so the user signs in again each day they use it; and Microsoft's reference lists the full <code>Files.ReadWrite</code> permission, not the app folder one, for creating links, which we have not tested.</p>
+<p><b>Dropbox.</b> Dropbox's JavaScript SDK says not to embed the app secret in browser code and to use the authorisation code flow with PKCE, and its blog says PKCE works "even without a back end for your app". Our preflights passed. An app can ask for App folder access, which Dropbox describes as "scoped access only to your app’s dedicated folder", and the shared link call has a flag for App folder apps, with expiry and password settings. The catch is the account type: the API notes that basic users can set public visibility only, not an expiry. Upload sessions take files up to 350 GB; free storage is 2 GB. Dropbox reviews apps for production: once an app "links 50 Dropbox users, you will have two weeks to apply".</p>
+<figure class="shot" data-shot="ss-matrix.webp" data-dir="images/" data-alt="Eleven providers against the four tests, from their own documentation and a preflight we sent on 19 December 2026." data-kind="1600"><figcaption>Eleven providers against the four tests, from their own documentation and a preflight we sent on 19 December 2026.</figcaption></figure>
+<h2 id="gaps">Two with gaps</h2>
+<p><b>Yandex Disk.</b> Yandex supports PKCE, and its docs say that if PKCE is used "you don't need to pass the secret key". Preflights passed. There is an "Access to app folder in Yandex Disk" permission. Publishing creates a public link; we found no expiry or password option. Files are capped at 1 GB, or 50 GB with a Yandex 360 subscription.</p>
+<p><b>Zoho WorkDrive.</b> Zoho treats browser apps as public clients and gives them the implicit flow, with no refresh tokens. Preflights passed. External links can carry a password and an expiry. We found no app folder or per-file permission, so the user would grant access to their WorkDrive as a whole.</p>
+<h2 id="blocked">One blocker each</h2>
+<ul>
+<li><b>Box.</b> The app "exchanges that code, along with its client secret". An open request on Box's own feedback forum says this "requires standing up and maintaining a backend". CORS works, once each origin is listed in the developer console.</li>
+<li><b>GitHub.</b> GitHub added PKCE in July 2025 but "does not distinguish between public and confidential clients", and the token endpoint requires the secret. Gists are also a poor fit: "Secret gists aren't private".</li>
+<li><b>pCloud.</b> Sign-in works from the browser, but the call that creates a public link says: "This method can't be used from web applications."</li>
+<li><b>Nextcloud.</b> It is self-hosted, so each server is different. Out of the box, "PKCE is not supported", and Nextcloud "forbids cross domain requests". Its sharing API is good, with links, named users, passwords and expiry, so a company that runs Nextcloud and enables cross-site access could still use it.</li>
+</ul>
+<h2 id="others">Not open today, and a different model</h2>
+<ul>
+<li><b>Apple iCloud.</b> CloudKit JS reaches an app's own CloudKit database, not the user's iCloud Drive, and Apple says "You must have an existing CloudKit app".</li>
+<li><b>Proton Drive.</b> Its SDK is "not yet ready for third-party production use" and does not include login.</li>
+<li><b>MEGA.</b> We found SDKs but no OAuth sign-in for third-party web apps.</li>
+<li><b>Amazon S3.</b> Here the bucket belongs to whoever owns the AWS account. A company can let its staff sign in with Google or its own identity provider and receive short-lived AWS credentials through Cognito; a pre-signed link lasts up to seven days. That suits company-to-company sending, where each company brings its own bucket. It does not suit a person with no AWS account.</li>
+</ul>
+<h2 id="plan">What this means for send.sgit.ai</h2>
+<figure class="shot" data-shot="ss-tiers.webp" data-dir="images/" data-alt="A proposed order: Google Drive now, OneDrive and Dropbox next, then Yandex and S3; the rest when a provider changes." data-kind="1600"><figcaption>A proposed order: Google Drive now, OneDrive and Dropbox next, then Yandex and S3; the rest when a provider changes.</figcaption></figure>
+<ul>
+<li><b>1. Google Drive first.</b> It is already working on My Knee Score, with non-sensitive scopes and no verification needed.</li>
+<li><b>2. OneDrive and Dropbox next.</b> Together with Google they cover the drives many people already have. Each needs its own app registration, and Dropbox a production review.</li>
+<li><b>3. Yandex Disk and S3 as options.</b> Yandex for public links; S3 for companies that bring their own bucket.</li>
+<li><b>4. A connector is a small adapter.</b> Sign in, upload, create link, delete. The encryption, the key in the fragment and the pages stay the same across all of them.</li>
+<li><b>5. Say what each one allows.</b> Expiry, passwords and named-person sharing differ by provider and by account type. The send page should show the user what their provider offers, not promise the same everywhere.</li>
+<li><b>6. Test with real tokens.</b> Our CORS checks were preflights. Each connector needs an end-to-end run before it is offered.</li>
+</ul>
+<p>The user chooses the provider and grants the access. We take what the platform offers, in the user's own account, and add the encryption.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Docs and preflights, not integrations.</b> We have built Google Drive only. The rest is read from each provider's documentation and a preflight request, on 19 December 2026.</li>
+<li><b>Terms change.</b> Permissions, limits and reviews are each provider's to change.</li>
+<li><b>Not legal advice.</b> Each provider's terms, and each user's own employer, may restrict this use.</li>
+<li><b>Unverified items.</b> Whether OneDrive creates links with the app folder permission alone; whether Dropbox App folder apps can share with a named person; Box's free storage.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Standards: <a href="https://www.rfc-editor.org/rfc/rfc10017.html">RFC 10017, OAuth for browser apps</a></li>
+<li>Google: <a href="https://developers.google.com/identity/oauth2/web/guides/use-token-model">token model</a>, <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth">Drive scopes</a>, <a href="https://developers.google.com/workspace/drive/api/guides/manage-sharing">sharing</a>, <a href="https://support.google.com/cloud/answer/13463073">verification</a>, <a href="https://support.google.com/drive/answer/37603?hl=en">file limits</a></li>
+<li>Microsoft: <a href="https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow">auth code flow</a>, <a href="https://learn.microsoft.com/en-us/graph/api/driveitem-createlink?view=graph-rest-1.0">createLink</a>, <a href="https://learn.microsoft.com/en-us/onedrive/developer/rest-api/concepts/special-folders-appfolder">app folder</a>, <a href="https://learn.microsoft.com/en-us/graph/permissions-reference">permissions</a>, <a href="https://support.microsoft.com/en-us/office/restrictions-and-limitations-in-onedrive-and-sharepoint-64883a5d-228e-48f5-b3d2-eb39e07630fa">limits</a>, <a href="https://learn.microsoft.com/en-us/graph/api/driveitem-createuploadsession?view=graph-rest-1.0">upload sessions</a></li>
+<li>Dropbox: <a href="https://github.com/dropbox/dropbox-sdk-js">JS SDK</a>, <a href="https://dropbox.tech/developers/pkce--what-and-why-">PKCE</a>, <a href="https://www.dropbox.com/developers/reference/developer-guide">developer guide</a>, <a href="https://github.com/dropbox/dropbox-api-spec/blob/master/shared_links.stone">shared links spec</a>, <a href="https://github.com/dropbox/dropbox-api-spec/blob/master/files.stone">files spec</a></li>
+<li>Yandex: <a href="https://yandex.com/dev/id/doc/en/codes/code-url">token</a>, <a href="https://yandex.ru/dev/yandex-360/disk/rest/en/concepts/app-folders.md">app folders</a>, <a href="https://yandex.ru/dev/yandex-360/disk/rest/en/reference/upload.md">upload</a>, <a href="https://yandex.ru/dev/yandex-360/disk/rest/en/reference/publish.md">publish</a></li>
+<li>Zoho: <a href="https://www.zoho.com/accounts/protocol/oauth/javascript-applications.html">JavaScript apps</a>, <a href="https://www.zoho.com/workdrive/developer/docs/api/v1/create-external-share-custom-link.html">WorkDrive links</a></li>
+<li>Box: <a href="https://developer.box.com/guides/authentication/oauth2/">OAuth</a>, <a href="https://pulse.box.com/forums/909778-help-shape-the-future-of-box/suggestions/50572956-add-pkce-support-for-oauth2-applications">PKCE request</a>, <a href="https://developer.box.com/reference/put-files-id--add-shared-link.md">shared links</a></li>
+<li>GitHub: <a href="https://github.blog/changelog/2025-07-14-pkce-support-for-oauth-and-github-app-authentication/">PKCE changelog</a>, <a href="https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps">OAuth apps</a>, <a href="https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists">gists</a></li>
+<li>pCloud: <a href="https://docs.pcloud.com/methods/oauth_2.0/authorize.html">OAuth</a>, <a href="https://docs.pcloud.com/methods/public_links/getfilepublink.html">getfilepublink</a></li>
+<li>Nextcloud: <a href="https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/oauth2.html">OAuth2</a>, <a href="https://docs.nextcloud.com/server/latest/developer_manual/basics/controllers.html">controllers</a>, <a href="https://docs.nextcloud.com/server/latest/developer_manual/client_apis/OCS/ocs-share-api.html">share API</a></li>
+<li>Others: <a href="https://github.com/ProtonDriveApps/sdk">Proton Drive SDK</a>, <a href="https://mega.io/developers">MEGA</a>, <a href="https://developer.apple.com/documentation/cloudkitjs">CloudKit JS</a>, <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html">Cognito</a>, <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">S3 pre-signed URLs</a></li>
+<li>CORS preflights: our own OPTIONS requests to each API, 19 December 2026</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-19" topics="site-and-engineering startups-and-strategy" title="Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span><span class="tchip">Startups &amp; strategy</span> <a href="graphs.html#storage-you-sign-in-with">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend</a> <span class="dim">The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.</span></li><li><a href="a-threat-model-for-send.html">A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics</a> <span class="dim">With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend</a> <span class="dim">The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.</span></li><li><a href="a-threat-model-for-send.html">A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics</a> <span class="dim">With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 712 &middot; <a href="../for/make.html#r=712">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="where-send-fits.html">Where Send fits</a> <span class="dim">19 Dec &middot; 8 min</span></li><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours</a> <span class="dim">19 Dec &middot; 8 min</span></li><li><a href="a-threat-model-for-send.html">A threat model for Send</a> <span class="dim">19 Dec &middot; 10 min</span></li><li><a href="show-me-the-delta.html">Show me the delta</a> <span class="dim">19 Dec &middot; 10 min</span></li><li><a href="post-quantum-in-practice.html">Post-quantum in practice</a> <span class="dim">19 Dec &middot; 14 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="send-with-no-server-of-ours.html" rel="prev"><span class="dim">&larr; Older in this section</span>Send, with no server of ours</a><a class="asec-newer" href="where-send-fits.html" rel="next"><span class="dim">Newer in this section &rarr;</span>Where Send fits</a></p><p class="small dim"><a href="../sections/strategy/index.html">All 289 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/storage-you-sign-in-with.jpg" download>storage-you-sign-in-with.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (131 of 150 characters): <span style="user-select:all">Which cloud drives let a browser app sign in, store an encrypted file and share it, with no server of ours: eleven providers tested</span></span><a href="banners/storage-you-sign-in-with.jpg" download><img class="lkit-cover" src="banners/storage-you-sign-in-with.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="storage-you-sign-in-with.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

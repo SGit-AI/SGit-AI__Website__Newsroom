@@ -1,0 +1,94 @@
+{
+ "slug": "storage-you-sign-in-with",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 221,
+   "line": "send.sgit.ai is moving to a design with no server…",
+   "para": "send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 130,
+   "line": "Which cloud providers let a page sign in, store an encrypted file in the user's account and share it, with no server of ours.",
+   "para": "Google, Microsoft and Dropbox pass; others have gaps or blockers.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why the provider matters",
+   "words": 140,
+   "line": "The new Send works only where a provider lets a web page sign in, upload and create a link by itself.",
+   "para": "The user grants the access; we use what each platform allows.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "tests",
+   "label": "The four tests",
+   "words": 178,
+   "line": "Four tests: sign-in without a secret, CORS for a browser, a narrow permission, and a share link with limits.",
+   "para": "Our CORS checks were preflight requests, a strong signal, not proof.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pass",
+   "label": "Three that pass",
+   "words": 401,
+   "line": "Google Drive, OneDrive and Dropbox pass all four tests, each with its own catch.",
+   "para": "Google uses the implicit flow; OneDrive refresh lasts 24 hours; Dropbox expiry needs a paid account.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "gaps",
+   "label": "Two with gaps",
+   "words": 111,
+   "line": "Yandex Disk passes with public links only; Zoho WorkDrive has the implicit flow and no narrow permission.",
+   "para": "Both work from a browser.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "blocked",
+   "label": "One blocker each",
+   "words": 144,
+   "line": "Box and GitHub need a client secret; pCloud blocks link creation from web apps; Nextcloud blocks cross-site calls by default.",
+   "para": "A company running Nextcloud could still enable it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "others",
+   "label": "Not open today, and a different model",
+   "words": 117,
+   "line": "iCloud, Proton Drive and MEGA are not open to this today; Amazon S3 suits a company's own bucket.",
+   "para": "Cognito exchanges a login for short-lived AWS credentials.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "plan",
+   "label": "What this means for send.sgit.ai",
+   "words": 173,
+   "line": "A proposed order: Google now, OneDrive and Dropbox next, Yandex and S3 as options.",
+   "para": "Each connector is a small adapter, tested end to end before it is offered.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 79,
+   "line": "Read from documentation and preflight requests on 19 December 2026; only Google is built.",
+   "para": "Terms change; some items are unverified.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 92,
+   "line": "RFC 10017 and each provider's developer documentation, plus our own preflight requests.",
+   "para": "Checked on 19 December 2026.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

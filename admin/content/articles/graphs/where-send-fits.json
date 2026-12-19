@@ -1,0 +1,29 @@
+{
+ "slug": "where-send-fits",
+ "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+ "topics": ["startups-and-strategy", "news-and-evidence"],
+ "core_idea": "Across file transfer, one-time secret and agent secret tools, encryption splits the market but storage does not: every service keeps files on its own servers, so end-to-end encryption plus storage in the user's own account, with no server of ours, is an empty corner the new send.sgit.ai can take.",
+ "nodes": [
+  {"id": "sizes", "label": "Free limits", "kind": "claim", "summary": "2 GB to 50 GB; links last up to 30 days."},
+  {"id": "keys", "label": "Who holds the keys", "kind": "concept", "summary": "Big services hold them; a smaller group is end-to-end."},
+  {"id": "storage", "label": "Who stores the file", "kind": "concept", "summary": "Every service, on its own servers."},
+  {"id": "agents", "label": "Agent secret tools", "kind": "example", "summary": "MCP servers for secrets."},
+  {"id": "gap", "label": "The empty corner", "kind": "claim", "summary": "End-to-end and in your own account."},
+  {"id": "lessons", "label": "Two lessons", "kind": "example", "summary": "Firefox Send abuse; WeTransfer terms."}
+ ],
+ "edges": [
+  {"from": "keys", "to": "gap", "rel": "leads-to"},
+  {"from": "storage", "to": "gap", "rel": "leads-to"},
+  {"from": "agents", "to": "gap", "rel": "compared-with"},
+  {"from": "lessons", "to": "gap", "rel": "extends"},
+  {"from": "sizes", "to": "storage", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["sealed-on-send", "paying-after-the-value", "storage-you-sign-in-with"]
+ },
+ "quotes": [
+  {"text": "some abusive users were beginning to use Send to ship malware", "why": "Mozilla, September 2020."},
+  {"text": "In retrospect, we would have excluded the mention of machine learning entirely", "why": "WeTransfer, quoted by The Register."},
+  {"text": "Il ne s'agit pas d'un chiffrement de bout en bout", "why": "SwissTransfer."}
+ ]
+}

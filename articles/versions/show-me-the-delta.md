@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 2,375 | first published | this release | [current](../show-me-the-delta.md) |
+| **v1.0.0** | 2026-12-19 | published | 2,375 | first published | [`3713fa719`](https://github.com/SGit-AI/SGit-AI__Website/commit/3713fa7191f29ec250f3329d7be0e4d0df01d709) | [current](../show-me-the-delta.md) |
 
 [← Back to the article](../show-me-the-delta.md) · [All articles](../index.md)
 

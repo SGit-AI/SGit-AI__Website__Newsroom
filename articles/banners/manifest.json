@@ -6,6 +6,74 @@
  "generated_by": "admin/build/build_pages.py",
  "entries": [
   {
+   "slug": "where-send-fits",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-19",
+   "author": "Dinis Cruz",
+   "title": "Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools",
+   "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+   "ideas": [
+    "Free limits",
+    "The empty corner",
+    "Who holds the keys"
+   ],
+   "hero": "articles/images/ws-n-harbour.webp",
+   "url": "sgit.ai/articles/where-send-fits.html",
+   "out": "articles/banners/where-send-fits.jpg"
+  },
+  {
+   "slug": "storage-you-sign-in-with",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-19",
+   "author": "Dinis Cruz",
+   "title": "Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows",
+   "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+   "ideas": [
+    "Google, OneDrive, Dropbox",
+    "Yandex and Zoho",
+    "Box, GitHub, pCloud, Nextcloud"
+   ],
+   "hero": "articles/images/ss-n-buildings.webp",
+   "url": "sgit.ai/articles/storage-you-sign-in-with.html",
+   "out": "articles/banners/storage-you-sign-in-with.jpg"
+  },
+  {
+   "slug": "send-with-no-server-of-ours",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-19",
+   "author": "Dinis Cruz",
+   "title": "Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend",
+   "teaser": "The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.",
+   "ideas": [
+    "Six services",
+    "The user's own Drive",
+    "Public keys"
+   ],
+   "hero": "articles/images/sn-n-cabinet.webp",
+   "url": "sgit.ai/articles/send-with-no-server-of-ours.html",
+   "out": "articles/banners/send-with-no-server-of-ours.jpg"
+  },
+  {
+   "slug": "a-threat-model-for-send",
+   "kind": "article",
+   "kicker": "SGit Newsroom",
+   "date": "2026-12-19",
+   "author": "Dinis Cruz",
+   "title": "A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics",
+   "teaser": "With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.",
+   "ideas": [
+    "Known controls",
+    "The served code",
+    "The token in the page"
+   ],
+   "hero": "articles/images/tm-n-press.webp",
+   "url": "sgit.ai/articles/a-threat-model-for-send.html",
+   "out": "articles/banners/a-threat-model-for-send.jpg"
+  },
+  {
    "slug": "show-me-the-delta",
    "kind": "article",
    "kicker": "SGit Newsroom",
@@ -12221,10 +12289,10 @@
     "Next: an issue picked for what you care about"
    ],
    "mosaic": [
-    "articles/cards/show-me-the-delta.webp",
-    "articles/cards/post-quantum-in-practice.webp",
-    "articles/cards/synthetic-users-are-qa.webp",
-    "articles/cards/poppy-and-mizal.webp"
+    "articles/cards/where-send-fits.webp",
+    "articles/cards/storage-you-sign-in-with.webp",
+    "articles/cards/send-with-no-server-of-ours.webp",
+    "articles/cards/a-threat-model-for-send.webp"
    ],
    "url": "sgit.ai/subscribe/",
    "out": "articles/banners/subscribe.jpg"

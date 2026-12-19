@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom</title>
+<meta name="description" content="The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/a-threat-model-for-send.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/a-threat-model-for-send.html">
+<meta property="og:title" content="A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom">
+<meta property="og:description" content="The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/a-threat-model-for-send.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/a-threat-model-for-send.jpg">
+<link rel="alternate" type="text/markdown" href="a-threat-model-for-send.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom", "headline": "A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom", "description": "The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.", "url": "https://newsroom.sgit.ai/articles/a-threat-model-for-send.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics</p>
+ <h1>A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-19 &middot; <a href="versions/a-threat-model-for-send.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">send</span><span class="chip">threat-model</span><span class="chip">security-review</span><span class="chip">privacy</span><span class="chip">javascript-crypto</span><span class="chip">subresource-integrity</span><span class="chip">csp</span><span class="chip">oauth</span><span class="chip">pkce</span><span class="chip">supply-chain</span><span class="chip">web-crypto</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">289 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>No server, no data.</b> Nothing of the user's reaches us, so there is no database to breach.</li>
+<li><b>The code is the target.</b> Change the JavaScript and you can read every file. This is the main risk.</li>
+<li><b>The token is next.</b> A script in the page can use the Google token the page holds.</li>
+<li><b>The link carries the key.</b> It must not leak through previews, logs or screenshots.</li>
+<li><b>Abuse closed Firefox Send.</b> Sign-in to send and a report link are the answer.</li>
+<li><b>Known controls.</b> No third-party scripts, SRI, CSP, signed reproducible releases, tokens in memory, narrow scopes.</li>
+<li><b>Privacy.</b> No cookies, no tracking; one encrypted statistic, with a way to object.</li>
+<li><b>A known gap.</b> Google's browser sign-in uses the implicit flow, which the IETF advises against.</li>
+</ul>
+<figure class="shot" data-shot="tm-n-press.webp" data-dir="images/" data-alt="An empty shop with a guarded printing press: with no stock to steal, the press is the asset. Made with Nano Banana 3." data-kind="figure"><figcaption>An empty shop with a guarded printing press: with no stock to steal, the press is the asset. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="scope">What changes when there is no server</h2>
+<p>Dinis set the scope: a review "even from a privacy point of view", with "no tracking, any cookies, we're not selling the user", "a little bit of stats" that "goes encrypted to our service", and the observation that "it's just literally the code that needs to be protected". Because the pages can be served from a CDN, a Docker container or someone's own AWS account, he called it a "quite distributed security point of view".</p>
+<p>The design is in <a href="send-with-no-server-of-ours.html">Send, with no server of ours</a>. This article asks what can still go wrong.</p>
+<figure class="shot" data-shot="tm-assets.webp" data-dir="images/" data-alt="What each party holds: the browser has the key and the token, Drive has ciphertext, we have the code and one stat." data-kind="1600"><figcaption>What each party holds: the browser has the key and the token, Drive has ciphertext, we have the code and one stat.</figcaption></figure>
+<h2 id="assets">The assets</h2>
+<ul>
+<li><b>The code.</b> The HTML and JavaScript that every user's browser runs. It decides where keys go.</li>
+<li><b>The file key.</b> Made in the browser, placed after the # in the link.</li>
+<li><b>The private keys.</b> For messages and agent exchanges, kept in the app's own Drive folder, encrypted.</li>
+<li><b>The Google token.</b> Lets the page reach the app's folder and files, for a short time.</li>
+<li><b>The ciphertext.</b> In the user's Drive. Google can see that a file exists and its size, not its contents.</li>
+<li><b>The statistic.</b> A country and a page, encrypted to us.</li>
+</ul>
+<p>What is missing from that list is the point: no user files, no user keys, no passwords and no accounts sit with us.</p>
+<h2 id="code">Threat 1: the code is changed</h2>
+<p>This is the old objection to cryptography in the browser. Thomas Ptacek put it in 2011: "Secure delivery of Javascript to browsers is a chicken-egg problem", and "There is no reliable way for any piece of Javascript code to verify its execution environment". Meta made the same point when it built Code Verify for WhatsApp Web: a web app "is usually served directly to users, without a third party reviewing and auditing the code".</p>
+<p>For send.sgit.ai, whoever can change the files on the static host, or inject into them in transit, can make the page send keys elsewhere. That includes us, a compromised GitHub account, a compromised CDN, and the host of any third-party script the page loads.</p>
+<p>The controls, in order of what they cost:</p>
+<ul>
+<li><b>1. No third-party scripts.</b> Every script served from our origin, or pinned with Subresource Integrity. The W3C's reason for SRI is that "Compromise of a third-party service should not automatically mean compromise" of every site that uses it. SRI does not protect the first HTML page itself.</li>
+<li><b>2. A strict Content Security Policy.</b> It limits where scripts load from and where the page may send data, which turns a quiet leak into a blocked request.</li>
+<li><b>3. Trusted Types.</b> They make the browser refuse raw strings in the places where cross-site scripting usually happens.</li>
+<li><b>4. Signed, reproducible releases.</b> A build is reproducible when any party can recreate it "bit-by-bit" from the same source. Each release publishes its hash and is signed.</li>
+<li><b>5. A hash held by someone else.</b> Code Verify works because "Cloudflare holds a hash of the code that WhatsApp users should be running", and a browser extension compares. The same pattern, with the hash in the release notes and in a second place, lets a user or an agent check what they ran.</li>
+<li><b>6. Run your own copy.</b> The pages are static. A company can serve the same signed release from its own container or AWS account, so a change on our host does not reach it.</li>
+</ul>
+<p>Chrome's Isolated Web Apps go further, with the whole app shipped as a Signed Web Bundle, but Google limits them to managed enterprise devices today, so they are not an option for the public.</p>
+<h2 id="token">Threat 2: the token is taken</h2>
+<p>The page holds a Google access token. The IETF's guidance for browser apps, RFC 10017, states the problem plainly: "malicious JavaScript code has the same privileges as the legitimate application code". It adds that "localStorage does not protect against unauthorized access from malicious JavaScript".</p>
+<ul>
+<li><b>Narrow scopes.</b> <code>drive.appdata</code> and <code>drive.file</code> limit a stolen token to the app's own folder and the files the app created, not the user's whole Drive.</li>
+<li><b>In memory only.</b> The token is never written to localStorage; a reload asks Google again.</li>
+<li><b>PKCE where offered.</b> RFC 10017 says browser apps "MUST implement the PKCE" extension. Microsoft and Dropbox support it from the browser; see <a href="storage-you-sign-in-with.html">storage you sign in with</a>.</li>
+<li><b>The gap.</b> Google's browser library, the token model, is "based upon the OAuth 2.0 implicit grant flow". RFC 9700, the IETF's current security advice, says "clients SHOULD NOT use the implicit grant" unless token injection is prevented. We use Google's library as Google documents it, and we name this as a known gap rather than hide it. The narrow scopes and the short token life limit what a stolen token can do.</li>
+</ul>
+<h2 id="link">Threat 3: the link leaks</h2>
+<p>The key travels after the #. MDN: "The fragment is not sent to the server when the URI is requested", and the Referer header does not carry it either. That keeps the key away from Google and from us. It does not keep it away from everything:</p>
+<ul>
+<li><b>Link previews.</b> Slack's documentation says: "When a link is spotted, Slack crawls it". A crawler sees the page, and the key, if it reads the fragment.</li>
+<li><b>History and screenshots.</b> A link in a browser history, a chat log or a photo of a screen is the key.</li>
+<li><b>The control.</b> For secrets and messages, seal to the recipient's public key, so the link alone opens nothing. For files, offer the link and the key as two separate messages, and expiry from the app.</li>
+</ul>
+<h2 id="crypto">Threat 4: the crypto is misused</h2>
+<p>The Web Crypto API is sound and easy to get wrong. MDN warns: "It's very easy to misuse them". It runs only in secure contexts, over HTTPS. For AES-GCM it says to "never reuse an IV with the same key", and NIST's guide limits random IVs to 2^32 uses per key.</p>
+<ul>
+<li><b>A fresh key per file.</b> No key reuse across files, so the IV limit is far away.</li>
+<li><b>Non-extractable keys.</b> A private key made with <code>extractable</code> set to false cannot be exported by script. An attacker's script in the page can still ask the browser to use such a key, so this narrows the damage rather than removing it. RFC 10017 adds that the setting is about browser code only: "a non-exportable key cannot be relied on" against theft from the device's own storage.</li>
+<li><b>Tested formats.</b> The envelope format is the one send.sgit.ai already ships, with its tests.</li>
+</ul>
+<h2 id="abuse">Threat 5: abuse</h2>
+<p>Firefox Send was closed in 2020. Mozilla wrote that "some abusive users were beginning to use Send to ship malware", and Wikipedia's account points to "the absence of any form of authentication and the lack of abuse reporting mechanisms". Encryption makes this harder, because nobody can scan the file.</p>
+<ul>
+<li><b>Sign-in to send.</b> Opening stays free and anonymous; sending needs a Google sign-in.</li>
+<li><b>The file is in the sender's Drive.</b> Google's own policy applies: "Do not transmit malware". A report goes to Google, which can act on the sender's account.</li>
+<li><b>A report link on every opened page.</b> It flags the link to us and to Google without revealing the key.</li>
+<li><b>Rate limits on the meter.</b> Each send costs a little, which makes mass sending costly.</li>
+</ul>
+<h2 id="supply">Supply chain</h2>
+<p>Recent history shows why "no third-party scripts" comes first. In 2024, Sansec reported that the new owner of the polyfill.io project "injects malware into more than 100 thousand sites". In 2018, event-stream on npm took on a malicious dependency aimed at a bitcoin wallet app. In October 2021, CISA warned of malware in ua-parser-js. In September 2025, debug and chalk were compromised, packages Aikido described as having "more than 2 billion downloads per week".</p>
+<ul>
+<li><b>Few dependencies, pinned and vendored.</b> Built into the release, not fetched live.</li>
+<li><b>Reviewable output.</b> The release is plain files, so the diff between releases is readable.</li>
+<li><b>Agents in the review.</b> We propose that each release diff is reviewed, by a person and an agent, before it is signed.</li>
+</ul>
+<h2 id="privacy">Privacy</h2>
+<figure class="shot" data-shot="tm-controls.webp" data-dir="images/" data-alt="Each threat and the controls that answer it, with the residual risk we accept and say out loud." data-kind="1600"><figcaption>Each threat and the controls that answer it, with the residual risk we accept and say out loud.</figcaption></figure>
+<ul>
+<li><b>No cookies, no tracking, no third-party analytics.</b> Nothing is sold, because nothing about the user is kept.</li>
+<li><b>One statistic.</b> The country and the page, encrypted in the browser to a key of ours.</li>
+<li><b>The legal basis.</b> The UK's Data (Use and Access) Act 2025 adds an exception to the cookie rule for storage or access used "to collect information for statistical purposes about how the service is used", if the user gets clear and comprehensive information and an easy way to object. Section 112 has been in force since February 2026, and the ICO published final guidance in April 2026. We store nothing on the device for this, and we will offer the objection anyway.</li>
+<li><b>IP addresses.</b> The EU's Court of Justice held in Breyer that "The dynamic internet protocol address of a visitor constitutes personal data" where the site can identify the person with other information. We drop the IP when we derive the country.</li>
+<li><b>Google sees use.</b> Google knows that the account signed in to the app and that files exist. It cannot read them.</li>
+</ul>
+<h2 id="distributed">A distributed system to secure</h2>
+<p>Dinis's point holds: with static pages, security is spread across whoever serves them. That cuts both ways.</p>
+<ul>
+<li><b>Good.</b> A company running its own copy controls its own host, its own CSP and its own release pin. A breach of one host is not a breach of all.</li>
+<li><b>Hard.</b> Every host is a place the code can be changed. The published hash is how a user tells our release from a changed one, wherever it is served.</li>
+</ul>
+<h2 id="residual">What remains</h2>
+<ul>
+<li><b>A user who trusts a changed page.</b> Without an extension or an agent that checks the hash, a user cannot see a change. This is the risk we live with, as every web crypto service does.</li>
+<li><b>Google's implicit flow.</b> Until Google offers PKCE for its browser library, or we add a token exchange, this stays.</li>
+<li><b>Metadata.</b> Google sees that a file exists, its size and when it was shared.</li>
+<li><b>The person.</b> A recipient can forward the decrypted file. Encryption stops at the screen.</li>
+</ul>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>A design review, not a test.</b> The new send.sgit.ai is beta and in progress; nothing here is a penetration test or an audit.</li>
+<li><b>No guarantee.</b> These controls reduce risk; none removes it.</li>
+<li><b>Not legal advice.</b> The UK statistical exception has conditions; we describe them as we read them.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Browser crypto: <a href="https://gist.github.com/atoponce/e90089cb5a13ef38a7a07f8e64370dab">Ptacek 2011, copy</a>, <a href="https://paragonie.com/blog/2019/10/improving-cryptography-javascript-ecosystem">Paragon 2019</a>, <a href="https://engineering.fb.com/2022/03/10/security/code-verify/">Meta Code Verify</a>, <a href="https://blog.cloudflare.com/cloudflare-verifies-code-whatsapp-web-serves-users/">Cloudflare</a>, <a href="https://reproducible-builds.org/docs/definition/">reproducible builds</a>, <a href="https://chromeos.dev/en/web/isolated-web-apps">Isolated Web Apps</a></li>
+<li>Web platform: <a href="https://www.w3.org/TR/SRI/">SRI, W3C</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity">SRI, MDN</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP">CSP</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API">Trusted Types</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment">fragment</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referer">Referer</a>, <a href="https://api.slack.com/reference/messaging/link-unfurling">Slack unfurling</a></li>
+<li>Web Crypto: <a href="https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto">SubtleCrypto</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/API/CryptoKey/extractable">extractable</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/API/AesGcmParams">AesGcmParams</a>, <a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a></li>
+<li>OAuth: <a href="https://www.rfc-editor.org/rfc/rfc10017.html">RFC 10017</a>, <a href="https://www.rfc-editor.org/rfc/rfc9700.html">RFC 9700</a>, <a href="https://developers.google.com/identity/oauth2/web/guides/use-token-model">Google token model</a>, <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth">Drive scopes</a></li>
+<li>Supply chain: <a href="https://sansec.io/research/polyfill-supply-chain-attack">Sansec, polyfill.io</a>, <a href="https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident">npm, event-stream</a>, <a href="https://www.cisa.gov/news-events/alerts/2021/10/22/malware-discovered-popular-npm-package-ua-parser-js">CISA, ua-parser-js</a>, <a href="https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised">Aikido</a>, <a href="https://www.wiz.io/blog/widespread-npm-supply-chain-attack-breaking-down-impact-scope-across-debug-chalk">Wiz</a></li>
+<li>Abuse: <a href="https://blog.mozilla.org/blog/2020/09/17/update-on-firefox-send-and-firefox-notes/">Mozilla, 2020</a>, <a href="https://en.wikipedia.org/wiki/Firefox_Send">Wikipedia</a>, <a href="https://support.google.com/docs/answer/148505">Google Drive policy</a></li>
+<li>Privacy: <a href="https://www.legislation.gov.uk/ukpga/2025/18/schedule/12">DUAA Schedule 12</a>, <a href="https://www.legislation.gov.uk/ukpga/2025/18/section/112">section 112</a>, <a href="https://marketinglaw.osborneclarke.com/advertising-regulation/new-exceptions-explained-in-ico-final-guidance-on-storage-and-access">Osborne Clarke on the ICO guidance</a>, <a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2016-10/cp160112en.pdf">CJEU press release, Breyer</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-19" topics="site-and-engineering agents-and-policy" title="A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#a-threat-model-for-send">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend</a> <span class="dim">The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</a> <span class="dim">Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="where-send-fits.html">Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools</a> <span class="dim">Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</a> <span class="dim">Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.</span></li><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend</a> <span class="dim">The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 710 &middot; <a href="../for/make.html#r=710">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="where-send-fits.html">Where Send fits</a> <span class="dim">19 Dec &middot; 8 min</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with</a> <span class="dim">19 Dec &middot; 9 min</span></li><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours</a> <span class="dim">19 Dec &middot; 8 min</span></li><li><a href="show-me-the-delta.html">Show me the delta</a> <span class="dim">19 Dec &middot; 10 min</span></li><li><a href="post-quantum-in-practice.html">Post-quantum in practice</a> <span class="dim">19 Dec &middot; 14 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="show-me-the-delta.html" rel="prev"><span class="dim">&larr; Older in this section</span>Show me the delta</a><a class="asec-newer" href="send-with-no-server-of-ours.html" rel="next"><span class="dim">Newer in this section &rarr;</span>Send, with no server of ours</a></p><p class="small dim"><a href="../sections/strategy/index.html">All 289 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/a-threat-model-for-send.jpg" download>a-threat-model-for-send.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (110 of 150 characters): <span style="user-select:all">A threat model for Send: with no server and no data of ours, the code the browser runs is the thing to protect</span></span><a href="banners/a-threat-model-for-send.jpg" download><img class="lkit-cover" src="banners/a-threat-model-for-send.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="a-threat-model-for-send.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

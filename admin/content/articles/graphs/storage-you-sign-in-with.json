@@ -1,0 +1,29 @@
+{
+ "slug": "storage-you-sign-in-with",
+ "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "A no-server file service needs providers that let a browser sign in without a secret, accept cross-site calls, offer a narrow permission and create share links; Google Drive, OneDrive and Dropbox pass, Yandex and Zoho have gaps, Box, GitHub, pCloud and Nextcloud have one blocker each, and S3 suits companies bringing their own bucket.",
+ "nodes": [
+  {"id": "tests", "label": "Four tests", "kind": "method", "summary": "No secret, CORS, narrow scope, share link."},
+  {"id": "pass", "label": "Google, OneDrive, Dropbox", "kind": "claim", "summary": "Pass all four, each with a catch."},
+  {"id": "gaps", "label": "Yandex and Zoho", "kind": "claim", "summary": "Public links only; no narrow scope."},
+  {"id": "blocked", "label": "Box, GitHub, pCloud, Nextcloud", "kind": "claim", "summary": "One blocker each."},
+  {"id": "s3", "label": "S3 with Cognito", "kind": "concept", "summary": "A company brings its own bucket."},
+  {"id": "adapter", "label": "A connector is an adapter", "kind": "method", "summary": "Sign in, upload, link, delete."}
+ ],
+ "edges": [
+  {"from": "tests", "to": "pass", "rel": "produces"},
+  {"from": "tests", "to": "gaps", "rel": "produces"},
+  {"from": "tests", "to": "blocked", "rel": "produces"},
+  {"from": "pass", "to": "adapter", "rel": "leads-to"},
+  {"from": "s3", "to": "adapter", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["google-as-the-data-store", "what-my-knee-score-can-see-in-your-google-account"]
+ },
+ "quotes": [
+  {"text": "we will do whatever the platforms provide", "why": "Dinis, memo of 19 December 2026."},
+  {"text": "the refresh token expires after 24 hours", "why": "Microsoft identity platform documentation."},
+  {"text": "This method can't be used from web applications.", "why": "pCloud API documentation."}
+ ]
+}

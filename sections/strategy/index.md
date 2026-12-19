@@ -2,10 +2,14 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-285 articles, newest first.
+289 articles, newest first.
 
 ## December 2026
 
+- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../../articles/where-send-fits.md), 2026-12-19, 8 min.
+- [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](../../articles/storage-you-sign-in-with.md), 2026-12-19, 9 min.
+- [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](../../articles/send-with-no-server-of-ours.md), 2026-12-19, 8 min.
+- [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](../../articles/a-threat-model-for-send.md), 2026-12-19, 10 min.
 - [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](../../articles/show-me-the-delta.md), 2026-12-19, 10 min.
 - [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](../../articles/post-quantum-in-practice.md), 2026-12-19, 14 min.
 - [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](../../articles/synthetic-users-are-qa.md), 2026-12-19, 11 min.

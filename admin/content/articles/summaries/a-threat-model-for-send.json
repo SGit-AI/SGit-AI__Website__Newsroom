@@ -1,0 +1,76 @@
+{
+ "slug": "a-threat-model-for-send",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "With no server and no data of ours, the risks are the code, the token, the link and abuse.",
+   "para": "The controls are known; Google's implicit flow is a named gap.",
+   "hash": "594b0af7e7f9"
+  },
+  "scope": {
+   "line": "Dinis's scope: privacy, no tracking or cookies, one encrypted stat, and the code as the thing to protect.",
+   "para": "Distributed hosting spreads the security.",
+   "hash": "8f75c7a3d379"
+  },
+  "assets": {
+   "line": "The assets are the code, the file key, sealed private keys, the Google token, ciphertext in Drive and one statistic.",
+   "para": "No user files, keys or accounts sit with us.",
+   "hash": "a8f8aa0c187d"
+  },
+  "code": {
+   "line": "Whoever changes the JavaScript can read every file, the old chicken-and-egg problem of browser crypto.",
+   "para": "No third-party scripts, SRI, CSP, Trusted Types, signed reproducible releases, a hash held elsewhere, self-hosting.",
+   "hash": "ccbef12c5c97"
+  },
+  "token": {
+   "line": "A script in the page has the token's power; narrow Drive scopes and in-memory tokens limit it.",
+   "para": "Google's token model uses the implicit flow RFC 9700 advises against.",
+   "hash": "ca40f0cc33ac"
+  },
+  "link": {
+   "line": "The key after the # is not sent to servers, but previews, history and screenshots can leak it.",
+   "para": "Seal to a public key, or send link and key apart.",
+   "hash": "97a854084274"
+  },
+  "crypto": {
+   "line": "Web Crypto is easy to misuse: fresh key per file, never reuse an IV, non-extractable keys.",
+   "para": "A script can still use a key it cannot export.",
+   "hash": "a04b007b227b"
+  },
+  "abuse": {
+   "line": "Firefox Send closed after malware abuse; sign-in to send, a report link and a cost per send answer it.",
+   "para": "Google's own policy applies to the sender's Drive.",
+   "hash": "a41cabe56eba"
+  },
+  "supply": {
+   "line": "polyfill.io, event-stream, ua-parser-js and chalk show why no third-party scripts comes first.",
+   "para": "Few dependencies, pinned and built into the release.",
+   "hash": "650147b4b0c8"
+  },
+  "privacy": {
+   "line": "No cookies or tracking; one encrypted stat under the UK statistical exception; IP dropped after the country.",
+   "para": "Google still sees metadata.",
+   "hash": "9fd6c10216cf"
+  },
+  "distributed": {
+   "line": "Static pages spread security across every host; the published hash tells releases apart.",
+   "para": "A company can run its own copy.",
+   "hash": "46cdcd08e701"
+  },
+  "residual": {
+   "line": "What remains: a user with no checker, Google's implicit flow, metadata, and a forwarded file.",
+   "para": "Encryption stops at the screen.",
+   "hash": "eb33695b5bb9"
+  },
+  "limits": {
+   "line": "A design review, not a test or an audit; Send is beta.",
+   "para": "Not legal advice.",
+   "hash": "0a47c1558ae9"
+  },
+  "sources": {
+   "line": "Ptacek 2011, Meta Code Verify, W3C and MDN, RFC 10017 and 9700, supply-chain reports, the DUAA and Breyer.",
+   "para": "Checked on 19 December 2026.",
+   "hash": "a27380e79735"
+  }
+ }
+}

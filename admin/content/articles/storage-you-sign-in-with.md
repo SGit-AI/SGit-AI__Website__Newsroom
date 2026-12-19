@@ -1,0 +1,104 @@
+---
+title: Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows
+date: 2026-12-19
+author: Dinis Cruz
+author_url: /about/index.html
+summary: send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.
+version: v999.0.0
+license: https://creativecommons.org/licenses/by/4.0/
+tags: send, oauth, pkce, cors, google-drive, onedrive, dropbox, yandex-disk, box, nextcloud, s3, client-side, sovereign-web, article
+status: published
+---
+
+## In short {#in-short}
+
+- **The question.** Which providers let a page sign the user in, store an encrypted file in their account and share it, with no server of ours?
+- **Four tests.** Sign-in without a secret, CORS for a browser, a narrow permission, and a share link with limits.
+- **Three that pass.** Google Drive, Microsoft OneDrive and Dropbox, each with a catch.
+- **Two with gaps.** Yandex Disk (public links only) and Zoho WorkDrive (older flow, no narrow permission).
+- **Four with one blocker each.** Box and GitHub need a secret; pCloud blocks links from web apps; Nextcloud blocks cross-site calls by default.
+- **Not open today.** iCloud, Proton Drive and MEGA.
+- **A different model.** Amazon S3, for a company's own bucket.
+- **The user grants it.** We do what each platform allows, in the user's own account.
+
+!shot ss-n-buildings.webp | images/ | A courier passes storage houses, each with its own key; the user picks one for the file. Made with Nano Banana 3. | figure
+
+## Why the provider matters {#why}
+
+[Send, with no server of ours](/articles/send-with-no-server-of-ours.html) describes the relaunch of send.sgit.ai. The browser encrypts, the user's own cloud account stores the encrypted file, and the provider's own sharing creates the link. The key travels after the # in that link, so the provider stores bytes it cannot read.
+
+That design works only where the provider lets a web page do three things by itself: sign the user in, upload, and create a link. Google Drive does, which is why it comes first. Dinis asked for the list of others: "web applications that have storage available through OAuth, login and storage", with "the ability to share a file, share a link". His framing of the risk was that "we will do whatever the platforms provide", and that because "it's the user that is providing access", it is "much more benign".
+
+## The four tests {#tests}
+
+!shot ss-flow.webp | images/ | The browser flow: sign in with PKCE, encrypt, upload, ask the provider for a link, add the key after the #. | 1600 | figure
+
+- **1. Sign-in without a secret.** A web page cannot keep a secret; anyone can read its code. The current guidance for browser apps, RFC 10017, published as BCP 212 in August 2026, is the authorisation code flow with PKCE, a one-time proof made in the browser. A provider that insists on a client secret needs a server to hold it.
+- **2. CORS.** A page on send.sgit.ai calling the provider's API is a cross-site request. The browser allows it only if the provider's server says so. We sent a preflight request to each API from a test origin and recorded the answer. A passing preflight is a strong signal, not proof that every real call carries the right headers.
+- **3. A narrow permission.** A folder only the app can see, or access only to files the app created. Without it, the user must hand over their whole drive, which is a bigger ask and often a stricter review.
+- **4. A share link.** Anyone with the link, or one named person, and ideally an expiry or a password.
+
+## Three that pass {#pass}
+
+**Google Drive.** Google's browser sign-in, the token model, says it is "based upon the OAuth 2.0 implicit grant flow" and lets a page call Google's APIs directly; our preflights to the upload and token endpoints passed. Both narrow scopes, `drive.appdata` and `drive.file`, are listed as non-sensitive, and Google says that "it is not mandatory for your app to complete the app verification process" for apps that use only those. Sharing is with anyone or a named person. Expiry has a limit: Google allows it on user and group permissions, not on "anyone" links, and the time must be in the future, "up to a maximum of one year". There is no password. Files can be "Up to 5 TB" and free storage is "up to 15 GB". The catch is the implicit flow, which the [threat model](/articles/a-threat-model-for-send.html) takes up.
+
+**Microsoft OneDrive.** Microsoft recommends the "auth code flow paired with Proof Key for Code Exchange (PKCE)" for single-page apps, and our preflights to Graph and the token endpoint passed. There is an app folder permission, `Files.ReadWrite.AppFolder`; Microsoft's reference labels it preview and lists it for personal accounts. Links can be anonymous, organisation-only or for named users, with an expiry; a password is "Optional and OneDrive Personal only". Files go up to 250 GB, uploaded in pieces, and free storage is 5 GB. Two catches: for a single-page app "the refresh token expires after 24 hours", so the user signs in again each day they use it; and Microsoft's reference lists the full `Files.ReadWrite` permission, not the app folder one, for creating links, which we have not tested.
+
+**Dropbox.** Dropbox's JavaScript SDK says not to embed the app secret in browser code and to use the authorisation code flow with PKCE, and its blog says PKCE works "even without a back end for your app". Our preflights passed. An app can ask for App folder access, which Dropbox describes as "scoped access only to your app’s dedicated folder", and the shared link call has a flag for App folder apps, with expiry and password settings. The catch is the account type: the API notes that basic users can set public visibility only, not an expiry. Upload sessions take files up to 350 GB; free storage is 2 GB. Dropbox reviews apps for production: once an app "links 50 Dropbox users, you will have two weeks to apply".
+
+!shot ss-matrix.webp | images/ | Eleven providers against the four tests, from their own documentation and a preflight we sent on 19 December 2026. | 1600 | figure
+
+## Two with gaps {#gaps}
+
+**Yandex Disk.** Yandex supports PKCE, and its docs say that if PKCE is used "you don't need to pass the secret key". Preflights passed. There is an "Access to app folder in Yandex Disk" permission. Publishing creates a public link; we found no expiry or password option. Files are capped at 1 GB, or 50 GB with a Yandex 360 subscription.
+
+**Zoho WorkDrive.** Zoho treats browser apps as public clients and gives them the implicit flow, with no refresh tokens. Preflights passed. External links can carry a password and an expiry. We found no app folder or per-file permission, so the user would grant access to their WorkDrive as a whole.
+
+## One blocker each {#blocked}
+
+- **Box.** The app "exchanges that code, along with its client secret". An open request on Box's own feedback forum says this "requires standing up and maintaining a backend". CORS works, once each origin is listed in the developer console.
+- **GitHub.** GitHub added PKCE in July 2025 but "does not distinguish between public and confidential clients", and the token endpoint requires the secret. Gists are also a poor fit: "Secret gists aren't private".
+- **pCloud.** Sign-in works from the browser, but the call that creates a public link says: "This method can't be used from web applications."
+- **Nextcloud.** It is self-hosted, so each server is different. Out of the box, "PKCE is not supported", and Nextcloud "forbids cross domain requests". Its sharing API is good, with links, named users, passwords and expiry, so a company that runs Nextcloud and enables cross-site access could still use it.
+
+## Not open today, and a different model {#others}
+
+- **Apple iCloud.** CloudKit JS reaches an app's own CloudKit database, not the user's iCloud Drive, and Apple says "You must have an existing CloudKit app".
+- **Proton Drive.** Its SDK is "not yet ready for third-party production use" and does not include login.
+- **MEGA.** We found SDKs but no OAuth sign-in for third-party web apps.
+- **Amazon S3.** Here the bucket belongs to whoever owns the AWS account. A company can let its staff sign in with Google or its own identity provider and receive short-lived AWS credentials through Cognito; a pre-signed link lasts up to seven days. That suits company-to-company sending, where each company brings its own bucket. It does not suit a person with no AWS account.
+
+## What this means for send.sgit.ai {#plan}
+
+!shot ss-tiers.webp | images/ | A proposed order: Google Drive now, OneDrive and Dropbox next, then Yandex and S3; the rest when a provider changes. | 1600 | figure
+
+- **1. Google Drive first.** It is already working on My Knee Score, with non-sensitive scopes and no verification needed.
+- **2. OneDrive and Dropbox next.** Together with Google they cover the drives many people already have. Each needs its own app registration, and Dropbox a production review.
+- **3. Yandex Disk and S3 as options.** Yandex for public links; S3 for companies that bring their own bucket.
+- **4. A connector is a small adapter.** Sign in, upload, create link, delete. The encryption, the key in the fragment and the pages stay the same across all of them.
+- **5. Say what each one allows.** Expiry, passwords and named-person sharing differ by provider and by account type. The send page should show the user what their provider offers, not promise the same everywhere.
+- **6. Test with real tokens.** Our CORS checks were preflights. Each connector needs an end-to-end run before it is offered.
+
+The user chooses the provider and grants the access. We take what the platform offers, in the user's own account, and add the encryption.
+
+## What this does not claim {#limits}
+
+- **Docs and preflights, not integrations.** We have built Google Drive only. The rest is read from each provider's documentation and a preflight request, on 19 December 2026.
+- **Terms change.** Permissions, limits and reviews are each provider's to change.
+- **Not legal advice.** Each provider's terms, and each user's own employer, may restrict this use.
+- **Unverified items.** Whether OneDrive creates links with the app folder permission alone; whether Dropbox App folder apps can share with a named person; Box's free storage.
+
+## Sources {#sources}
+
+- Standards: [RFC 10017, OAuth for browser apps](https://www.rfc-editor.org/rfc/rfc10017.html)
+- Google: [token model](https://developers.google.com/identity/oauth2/web/guides/use-token-model), [Drive scopes](https://developers.google.com/workspace/drive/api/guides/api-specific-auth), [sharing](https://developers.google.com/workspace/drive/api/guides/manage-sharing), [verification](https://support.google.com/cloud/answer/13463073), [file limits](https://support.google.com/drive/answer/37603?hl=en)
+- Microsoft: [auth code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow), [createLink](https://learn.microsoft.com/en-us/graph/api/driveitem-createlink?view=graph-rest-1.0), [app folder](https://learn.microsoft.com/en-us/onedrive/developer/rest-api/concepts/special-folders-appfolder), [permissions](https://learn.microsoft.com/en-us/graph/permissions-reference), [limits](https://support.microsoft.com/en-us/office/restrictions-and-limitations-in-onedrive-and-sharepoint-64883a5d-228e-48f5-b3d2-eb39e07630fa), [upload sessions](https://learn.microsoft.com/en-us/graph/api/driveitem-createuploadsession?view=graph-rest-1.0)
+- Dropbox: [JS SDK](https://github.com/dropbox/dropbox-sdk-js), [PKCE](https://dropbox.tech/developers/pkce--what-and-why-), [developer guide](https://www.dropbox.com/developers/reference/developer-guide), [shared links spec](https://github.com/dropbox/dropbox-api-spec/blob/master/shared_links.stone), [files spec](https://github.com/dropbox/dropbox-api-spec/blob/master/files.stone)
+- Yandex: [token](https://yandex.com/dev/id/doc/en/codes/code-url), [app folders](https://yandex.ru/dev/yandex-360/disk/rest/en/concepts/app-folders.md), [upload](https://yandex.ru/dev/yandex-360/disk/rest/en/reference/upload.md), [publish](https://yandex.ru/dev/yandex-360/disk/rest/en/reference/publish.md)
+- Zoho: [JavaScript apps](https://www.zoho.com/accounts/protocol/oauth/javascript-applications.html), [WorkDrive links](https://www.zoho.com/workdrive/developer/docs/api/v1/create-external-share-custom-link.html)
+- Box: [OAuth](https://developer.box.com/guides/authentication/oauth2/), [PKCE request](https://pulse.box.com/forums/909778-help-shape-the-future-of-box/suggestions/50572956-add-pkce-support-for-oauth2-applications), [shared links](https://developer.box.com/reference/put-files-id--add-shared-link.md)
+- GitHub: [PKCE changelog](https://github.blog/changelog/2025-07-14-pkce-support-for-oauth-and-github-app-authentication/), [OAuth apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps), [gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)
+- pCloud: [OAuth](https://docs.pcloud.com/methods/oauth_2.0/authorize.html), [getfilepublink](https://docs.pcloud.com/methods/public_links/getfilepublink.html)
+- Nextcloud: [OAuth2](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/oauth2.html), [controllers](https://docs.nextcloud.com/server/latest/developer_manual/basics/controllers.html), [share API](https://docs.nextcloud.com/server/latest/developer_manual/client_apis/OCS/ocs-share-api.html)
+- Others: [Proton Drive SDK](https://github.com/ProtonDriveApps/sdk), [MEGA](https://mega.io/developers), [CloudKit JS](https://developer.apple.com/documentation/cloudkitjs), [Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html), [S3 pre-signed URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html)
+- CORS preflights: our own OPTIONS requests to each API, 19 December 2026

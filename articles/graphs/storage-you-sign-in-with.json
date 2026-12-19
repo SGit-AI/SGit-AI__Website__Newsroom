@@ -1,0 +1,122 @@
+{
+  "slug": "storage-you-sign-in-with",
+  "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+  "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+  ],
+  "core_idea": "A no-server file service needs providers that let a browser sign in without a secret, accept cross-site calls, offer a narrow permission and create share links; Google Drive, OneDrive and Dropbox pass, Yandex and Zoho have gaps, Box, GitHub, pCloud and Nextcloud have one blocker each, and S3 suits companies bringing their own bucket.",
+  "nodes": [
+    {
+      "id": "tests",
+      "label": "Four tests",
+      "kind": "method",
+      "summary": "No secret, CORS, narrow scope, share link."
+    },
+    {
+      "id": "pass",
+      "label": "Google, OneDrive, Dropbox",
+      "kind": "claim",
+      "summary": "Pass all four, each with a catch."
+    },
+    {
+      "id": "gaps",
+      "label": "Yandex and Zoho",
+      "kind": "claim",
+      "summary": "Public links only; no narrow scope."
+    },
+    {
+      "id": "blocked",
+      "label": "Box, GitHub, pCloud, Nextcloud",
+      "kind": "claim",
+      "summary": "One blocker each."
+    },
+    {
+      "id": "s3",
+      "label": "S3 with Cognito",
+      "kind": "concept",
+      "summary": "A company brings its own bucket."
+    },
+    {
+      "id": "adapter",
+      "label": "A connector is an adapter",
+      "kind": "method",
+      "summary": "Sign in, upload, link, delete."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tests",
+      "to": "pass",
+      "rel": "produces"
+    },
+    {
+      "from": "tests",
+      "to": "gaps",
+      "rel": "produces"
+    },
+    {
+      "from": "tests",
+      "to": "blocked",
+      "rel": "produces"
+    },
+    {
+      "from": "pass",
+      "to": "adapter",
+      "rel": "leads-to"
+    },
+    {
+      "from": "s3",
+      "to": "adapter",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "google-as-the-data-store",
+      "what-my-knee-score-can-see-in-your-google-account"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "we will do whatever the platforms provide",
+      "why": "Dinis, memo of 19 December 2026."
+    },
+    {
+      "text": "the refresh token expires after 24 hours",
+      "why": "Microsoft identity platform documentation."
+    },
+    {
+      "text": "This method can't be used from web applications.",
+      "why": "pCloud API documentation."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ss-n-buildings.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ss-n-buildings.webp",
+      "caption": "A courier passes storage houses, each with its own key; the user picks one for the file. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "ss-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ss-flow.webp",
+      "caption": "The browser flow: sign in with PKCE, encrypt, upload, ask the provider for a link, add the key after the #.",
+      "kind": "1600"
+    },
+    {
+      "file": "ss-matrix.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ss-matrix.webp",
+      "caption": "Eleven providers against the four tests, from their own documentation and a preflight we sent on 19 December 2026.",
+      "kind": "1600"
+    },
+    {
+      "file": "ss-tiers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ss-tiers.webp",
+      "caption": "A proposed order: Google Drive now, OneDrive and Dropbox next, then Yandex and S3; the rest when a provider changes.",
+      "kind": "1600"
+    }
+  ]
+}

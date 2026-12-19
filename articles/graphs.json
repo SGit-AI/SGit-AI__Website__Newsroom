@@ -55,6 +55,661 @@
   ],
   "articles": [
     {
+      "slug": "where-send-fits",
+      "title": "Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/where-send-fits.html",
+      "markdown": "https://newsroom.sgit.ai/articles/where-send-fits.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/where-send-fits.webp",
+      "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "send",
+        "file-sharing",
+        "secret-sharing",
+        "competitive-analysis",
+        "wetransfer",
+        "swisstransfer",
+        "wormhole",
+        "proton",
+        "bitwarden",
+        "end-to-end-encryption",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "send-with-no-server-of-ours",
+        "a-threat-model-for-send"
+      ],
+      "links_in": [
+        "send-with-no-server-of-ours"
+      ],
+      "figures": [
+        {
+          "file": "ws-n-harbour.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ws-n-harbour.webp",
+          "caption": "A small boat with one crate leaves the user's own jetty while container ships queue. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ws-sizes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ws-sizes.webp",
+          "caption": "Free per-transfer limits from each service's own page; Wormhole goes peer-to-peer above 5 GB.",
+          "kind": "1600"
+        },
+        {
+          "file": "ws-quad.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ws-quad.webp",
+          "caption": "Who stores the file, and who can read it: every service here keeps files on its own servers.",
+          "kind": "1600"
+        },
+        {
+          "file": "ws-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ws-agents.webp",
+          "caption": "Tools that pass secrets to or from AI agents, and what send.sgit.ai would add: storage in the user's account.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "where-send-fits",
+        "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Across file transfer, one-time secret and agent secret tools, encryption splits the market but storage does not: every service keeps files on its own servers, so end-to-end encryption plus storage in the user's own account, with no server of ours, is an empty corner the new send.sgit.ai can take.",
+        "nodes": [
+          {
+            "id": "sizes",
+            "label": "Free limits",
+            "kind": "claim",
+            "summary": "2 GB to 50 GB; links last up to 30 days."
+          },
+          {
+            "id": "keys",
+            "label": "Who holds the keys",
+            "kind": "concept",
+            "summary": "Big services hold them; a smaller group is end-to-end."
+          },
+          {
+            "id": "storage",
+            "label": "Who stores the file",
+            "kind": "concept",
+            "summary": "Every service, on its own servers."
+          },
+          {
+            "id": "agents",
+            "label": "Agent secret tools",
+            "kind": "example",
+            "summary": "MCP servers for secrets."
+          },
+          {
+            "id": "gap",
+            "label": "The empty corner",
+            "kind": "claim",
+            "summary": "End-to-end and in your own account."
+          },
+          {
+            "id": "lessons",
+            "label": "Two lessons",
+            "kind": "example",
+            "summary": "Firefox Send abuse; WeTransfer terms."
+          }
+        ],
+        "edges": [
+          {
+            "from": "keys",
+            "to": "gap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "storage",
+            "to": "gap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agents",
+            "to": "gap",
+            "rel": "compared-with"
+          },
+          {
+            "from": "lessons",
+            "to": "gap",
+            "rel": "extends"
+          },
+          {
+            "from": "sizes",
+            "to": "storage",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sealed-on-send",
+            "paying-after-the-value",
+            "storage-you-sign-in-with"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "some abusive users were beginning to use Send to ship malware",
+            "why": "Mozilla, September 2020."
+          },
+          {
+            "text": "In retrospect, we would have excluded the mention of machine learning entirely",
+            "why": "WeTransfer, quoted by The Register."
+          },
+          {
+            "text": "Il ne s'agit pas d'un chiffrement de bout en bout",
+            "why": "SwissTransfer."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "storage-you-sign-in-with",
+      "title": "Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/storage-you-sign-in-with.html",
+      "markdown": "https://newsroom.sgit.ai/articles/storage-you-sign-in-with.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/storage-you-sign-in-with.webp",
+      "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "send",
+        "oauth",
+        "pkce",
+        "cors",
+        "google-drive",
+        "onedrive",
+        "dropbox",
+        "yandex-disk",
+        "box",
+        "nextcloud",
+        "s3",
+        "client-side",
+        "sovereign-web",
+        "article"
+      ],
+      "links_out": [
+        "send-with-no-server-of-ours",
+        "a-threat-model-for-send"
+      ],
+      "links_in": [
+        "send-with-no-server-of-ours",
+        "a-threat-model-for-send"
+      ],
+      "figures": [
+        {
+          "file": "ss-n-buildings.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ss-n-buildings.webp",
+          "caption": "A courier passes storage houses, each with its own key; the user picks one for the file. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ss-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ss-flow.webp",
+          "caption": "The browser flow: sign in with PKCE, encrypt, upload, ask the provider for a link, add the key after the #.",
+          "kind": "1600"
+        },
+        {
+          "file": "ss-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ss-matrix.webp",
+          "caption": "Eleven providers against the four tests, from their own documentation and a preflight we sent on 19 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "ss-tiers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ss-tiers.webp",
+          "caption": "A proposed order: Google Drive now, OneDrive and Dropbox next, then Yandex and S3; the rest when a provider changes.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "storage-you-sign-in-with",
+        "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A no-server file service needs providers that let a browser sign in without a secret, accept cross-site calls, offer a narrow permission and create share links; Google Drive, OneDrive and Dropbox pass, Yandex and Zoho have gaps, Box, GitHub, pCloud and Nextcloud have one blocker each, and S3 suits companies bringing their own bucket.",
+        "nodes": [
+          {
+            "id": "tests",
+            "label": "Four tests",
+            "kind": "method",
+            "summary": "No secret, CORS, narrow scope, share link."
+          },
+          {
+            "id": "pass",
+            "label": "Google, OneDrive, Dropbox",
+            "kind": "claim",
+            "summary": "Pass all four, each with a catch."
+          },
+          {
+            "id": "gaps",
+            "label": "Yandex and Zoho",
+            "kind": "claim",
+            "summary": "Public links only; no narrow scope."
+          },
+          {
+            "id": "blocked",
+            "label": "Box, GitHub, pCloud, Nextcloud",
+            "kind": "claim",
+            "summary": "One blocker each."
+          },
+          {
+            "id": "s3",
+            "label": "S3 with Cognito",
+            "kind": "concept",
+            "summary": "A company brings its own bucket."
+          },
+          {
+            "id": "adapter",
+            "label": "A connector is an adapter",
+            "kind": "method",
+            "summary": "Sign in, upload, link, delete."
+          }
+        ],
+        "edges": [
+          {
+            "from": "tests",
+            "to": "pass",
+            "rel": "produces"
+          },
+          {
+            "from": "tests",
+            "to": "gaps",
+            "rel": "produces"
+          },
+          {
+            "from": "tests",
+            "to": "blocked",
+            "rel": "produces"
+          },
+          {
+            "from": "pass",
+            "to": "adapter",
+            "rel": "leads-to"
+          },
+          {
+            "from": "s3",
+            "to": "adapter",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "google-as-the-data-store",
+            "what-my-knee-score-can-see-in-your-google-account"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "we will do whatever the platforms provide",
+            "why": "Dinis, memo of 19 December 2026."
+          },
+          {
+            "text": "the refresh token expires after 24 hours",
+            "why": "Microsoft identity platform documentation."
+          },
+          {
+            "text": "This method can't be used from web applications.",
+            "why": "pCloud API documentation."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "send-with-no-server-of-ours",
+      "title": "Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/send-with-no-server-of-ours.html",
+      "markdown": "https://newsroom.sgit.ai/articles/send-with-no-server-of-ours.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/send-with-no-server-of-ours.webp",
+      "teaser": "The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "send",
+        "file-sharing",
+        "secret-sharing",
+        "pki",
+        "static-sites",
+        "sovereign-web",
+        "google-drive",
+        "oauth",
+        "business-model",
+        "usage-based-pricing",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "google-as-the-data-store",
+        "what-my-knee-score-can-see-in-your-google-account",
+        "sealed-on-send",
+        "synthetic-users-are-qa",
+        "paying-after-the-value",
+        "the-top-up-came-after-the-value",
+        "storage-you-sign-in-with",
+        "where-send-fits",
+        "a-threat-model-for-send",
+        "sending-three-gigabytes"
+      ],
+      "links_in": [
+        "where-send-fits",
+        "storage-you-sign-in-with",
+        "a-threat-model-for-send"
+      ],
+      "figures": [
+        {
+          "file": "sn-n-cabinet.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-n-cabinet.webp",
+          "caption": "A sealed envelope leaves the sender's own cloud cabinet; the shop hands out instructions. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "sn-arch.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-arch.webp",
+          "caption": "Your browser encrypts, your Google account stores and shares, a static host serves pages; we see one encrypted stat.",
+          "kind": "1600"
+        },
+        {
+          "file": "sn-services.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-services.webp",
+          "caption": "Six services on one pattern: encrypt in the browser, store in the user's account, share a link.",
+          "kind": "1600"
+        },
+        {
+          "file": "sn-n-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-n-agents.webp",
+          "caption": "Two small robots hand over a locked box, with a public padlock pinned on the board behind. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "sn-meter.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-meter.webp",
+          "caption": "Sign in, start with credit, pay a few pence a use, opening always free, top up when it feels fair.",
+          "kind": "1600"
+        },
+        {
+          "file": "sn-sgit.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sn-sgit.webp",
+          "caption": "The new Send is one plain flow for usage; sgit stays for many files, versions and teams.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "send-with-no-server-of-ours",
+        "teaser": "The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A file and secret service with no infrastructure of ours: static pages, Google sign-in, encryption in the browser, storage and sharing in the user's own Drive, six services on one pattern, public keys where they help, per-use charging after the value, and instructions written for agents, with sgit left out so the priority is usage.",
+        "nodes": [
+          {
+            "id": "nosrv",
+            "label": "No server of ours",
+            "kind": "concept",
+            "summary": "Static pages; the data never touches us."
+          },
+          {
+            "id": "drive",
+            "label": "The user's own Drive",
+            "kind": "method",
+            "summary": "Two non-sensitive scopes, as on My Knee Score."
+          },
+          {
+            "id": "six",
+            "label": "Six services",
+            "kind": "claim",
+            "summary": "File, secret, message, agent, drop box, company."
+          },
+          {
+            "id": "pki",
+            "label": "Public keys",
+            "kind": "method",
+            "summary": "Seal to a person or an agent."
+          },
+          {
+            "id": "meter",
+            "label": "A meter per use",
+            "kind": "method",
+            "summary": "Opening free; top up when fair."
+          },
+          {
+            "id": "agents",
+            "label": "Pages for agents",
+            "kind": "method",
+            "summary": "So assistants can recommend Send."
+          }
+        ],
+        "edges": [
+          {
+            "from": "drive",
+            "to": "nosrv",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nosrv",
+            "to": "six",
+            "rel": "produces"
+          },
+          {
+            "from": "pki",
+            "to": "six",
+            "rel": "extends"
+          },
+          {
+            "from": "meter",
+            "to": "nosrv",
+            "rel": "depends-on"
+          },
+          {
+            "from": "agents",
+            "to": "six",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "google-as-the-data-store",
+            "what-my-knee-score-can-see-in-your-google-account",
+            "sealed-on-send",
+            "paying-after-the-value",
+            "synthetic-users-are-qa",
+            "storage-you-sign-in-with",
+            "where-send-fits",
+            "a-threat-model-for-send"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The file is encrypted here, in your browser, with its name inside the ciphertext. The server gets bytes it cannot read.",
+            "why": "send.sgit.ai home page."
+          },
+          {
+            "text": "we have no backend, we have no data",
+            "why": "Dinis, memo of 19 December 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-threat-model-for-send",
+      "title": "A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-threat-model-for-send.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-threat-model-for-send.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-threat-model-for-send.webp",
+      "teaser": "With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "send",
+        "threat-model",
+        "security-review",
+        "privacy",
+        "javascript-crypto",
+        "subresource-integrity",
+        "csp",
+        "oauth",
+        "pkce",
+        "supply-chain",
+        "web-crypto",
+        "article"
+      ],
+      "links_out": [
+        "send-with-no-server-of-ours",
+        "storage-you-sign-in-with"
+      ],
+      "links_in": [
+        "where-send-fits",
+        "storage-you-sign-in-with",
+        "send-with-no-server-of-ours"
+      ],
+      "figures": [
+        {
+          "file": "tm-n-press.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-n-press.webp",
+          "caption": "An empty shop with a guarded printing press: with no stock to steal, the press is the asset. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "tm-assets.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-assets.webp",
+          "caption": "What each party holds: the browser has the key and the token, Drive has ciphertext, we have the code and one stat.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-controls.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-controls.webp",
+          "caption": "Each threat and the controls that answer it, with the residual risk we accept and say out loud.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-threat-model-for-send",
+        "teaser": "With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A browser-only file service removes the database and the stored files as targets and moves the risk to the served code, the in-page token, the key in the link and abuse; the controls are no third-party scripts, SRI, CSP, Trusted Types, signed reproducible releases with an external hash, narrow scopes, in-memory tokens and sign-in to send, with Google's implicit flow named as a gap.",
+        "nodes": [
+          {
+            "id": "code",
+            "label": "The served code",
+            "kind": "concept",
+            "summary": "Whoever changes it reads every file."
+          },
+          {
+            "id": "token",
+            "label": "The token in the page",
+            "kind": "concept",
+            "summary": "Narrow scopes limit it."
+          },
+          {
+            "id": "link",
+            "label": "The key in the link",
+            "kind": "concept",
+            "summary": "Not sent to servers; can leak elsewhere."
+          },
+          {
+            "id": "abuse",
+            "label": "Abuse",
+            "kind": "example",
+            "summary": "Closed Firefox Send."
+          },
+          {
+            "id": "controls",
+            "label": "Known controls",
+            "kind": "method",
+            "summary": "SRI, CSP, Trusted Types, signed releases."
+          },
+          {
+            "id": "gap",
+            "label": "Implicit flow",
+            "kind": "question",
+            "summary": "Google's token model, advised against."
+          }
+        ],
+        "edges": [
+          {
+            "from": "controls",
+            "to": "code",
+            "rel": "answers"
+          },
+          {
+            "from": "controls",
+            "to": "token",
+            "rel": "answers"
+          },
+          {
+            "from": "gap",
+            "to": "token",
+            "rel": "depends-on"
+          },
+          {
+            "from": "abuse",
+            "to": "controls",
+            "rel": "leads-to"
+          },
+          {
+            "from": "link",
+            "to": "controls",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "google-as-the-data-store",
+            "storage-you-sign-in-with",
+            "where-send-fits"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Secure delivery of Javascript to browsers is a chicken-egg problem",
+            "why": "Thomas Ptacek, 2011."
+          },
+          {
+            "text": "malicious JavaScript code has the same privileges as the legitimate application code",
+            "why": "RFC 10017."
+          },
+          {
+            "text": "clients SHOULD NOT use the implicit grant",
+            "why": "RFC 9700."
+          }
+        ]
+      }
+    },
+    {
       "slug": "show-me-the-delta",
       "title": "Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it",
       "date": "2026-12-19",
@@ -485,7 +1140,9 @@
         "the-top-up-came-after-the-value",
         "keys-after-payment"
       ],
-      "links_in": [],
+      "links_in": [
+        "send-with-no-server-of-ours"
+      ],
       "figures": [
         {
           "file": "su-n-queue.webp",
@@ -3545,6 +4202,7 @@
         "my-knee-score-next-steps"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "four-environments-for-my-knee-score",
         "a-brief-for-storage-speed-experiments-on-google-drive",
         "a-brief-for-standard-scores-on-the-health-sites"
@@ -8406,6 +9064,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "synthetic-users-are-qa",
         "how-wikipedia-could-pay-its-way"
       ],
@@ -12564,6 +13223,7 @@
         "omkneehealth-go-to-market"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "synthetic-users-are-qa",
         "the-economics-of-a-health-cell",
         "outreach-for-the-health-cell",
@@ -18187,6 +18847,7 @@
         "sealed-on-send"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "post-quantum-in-practice",
         "building-tools-is-the-rule"
       ],
@@ -20013,6 +20674,7 @@
         "what-sealed-opens-up"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "post-quantum-in-practice",
         "how-our-agents-trust-each-other",
         "sending-three-gigabytes",
@@ -106143,6 +106805,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "send-with-no-server-of-ours",
         "the-top-up-came-after-the-value",
         "how-wikipedia-could-pay-its-way",
         "sealed-on-send",

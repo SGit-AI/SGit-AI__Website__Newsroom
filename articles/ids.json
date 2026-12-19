@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 707,
- "next": 710,
+ "count": 711,
+ "next": 714,
  "personas": [
   {
    "id": "founder",
@@ -9924,6 +9924,63 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/show-me-the-delta.html"
+  },
+  {
+   "n": 710,
+   "slug": "a-threat-model-for-send",
+   "title": "A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics",
+   "date": "2026-12-19",
+   "minutes": 11,
+   "teaser": "With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.",
+   "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/a-threat-model-for-send.html"
+  },
+  {
+   "n": 711,
+   "slug": "send-with-no-server-of-ours",
+   "title": "Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend",
+   "date": "2026-12-19",
+   "minutes": 9,
+   "teaser": "The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.",
+   "topics": [
+    "startups-and-strategy",
+    "site-and-engineering",
+    "agents-and-policy"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/send-with-no-server-of-ours.html"
+  },
+  {
+   "n": 712,
+   "slug": "storage-you-sign-in-with",
+   "title": "Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows",
+   "date": "2026-12-19",
+   "minutes": 10,
+   "teaser": "Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.",
+   "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/storage-you-sign-in-with.html"
+  },
+  {
+   "n": 713,
+   "slug": "where-send-fits",
+   "title": "Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools",
+   "date": "2026-12-19",
+   "minutes": 9,
+   "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+   "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/where-send-fits.html"
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "slug": "send-with-no-server-of-ours",
+ "teaser": "The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.",
+ "topics": ["startups-and-strategy", "site-and-engineering", "agents-and-policy"],
+ "core_idea": "A file and secret service with no infrastructure of ours: static pages, Google sign-in, encryption in the browser, storage and sharing in the user's own Drive, six services on one pattern, public keys where they help, per-use charging after the value, and instructions written for agents, with sgit left out so the priority is usage.",
+ "nodes": [
+  {"id": "nosrv", "label": "No server of ours", "kind": "concept", "summary": "Static pages; the data never touches us."},
+  {"id": "drive", "label": "The user's own Drive", "kind": "method", "summary": "Two non-sensitive scopes, as on My Knee Score."},
+  {"id": "six", "label": "Six services", "kind": "claim", "summary": "File, secret, message, agent, drop box, company."},
+  {"id": "pki", "label": "Public keys", "kind": "method", "summary": "Seal to a person or an agent."},
+  {"id": "meter", "label": "A meter per use", "kind": "method", "summary": "Opening free; top up when fair."},
+  {"id": "agents", "label": "Pages for agents", "kind": "method", "summary": "So assistants can recommend Send."}
+ ],
+ "edges": [
+  {"from": "drive", "to": "nosrv", "rel": "depends-on"},
+  {"from": "nosrv", "to": "six", "rel": "produces"},
+  {"from": "pki", "to": "six", "rel": "extends"},
+  {"from": "meter", "to": "nosrv", "rel": "depends-on"},
+  {"from": "agents", "to": "six", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["google-as-the-data-store", "what-my-knee-score-can-see-in-your-google-account", "sealed-on-send", "paying-after-the-value", "synthetic-users-are-qa", "storage-you-sign-in-with", "where-send-fits", "a-threat-model-for-send"]
+ },
+ "quotes": [
+  {"text": "The file is encrypted here, in your browser, with its name inside the ciphertext. The server gets bytes it cannot read.", "why": "send.sgit.ai home page."},
+  {"text": "we have no backend, we have no data", "why": "Dinis, memo of 19 December 2026."}
+ ]
+}
