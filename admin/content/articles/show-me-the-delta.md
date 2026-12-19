@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: On 19 December my car's screen told me that Kia had changed its Terms of Use and Privacy Notice, and asked me to review them. Review meant scrolling, on the car's screen, through documents that together run to about 40,000 words, roughly two hours and forty minutes of reading. Then Agree or Disagree. Kia did publish a short "What's new?" list: Pet Mode, Pet Mode Monitoring and Dash Cam. When we compared the published versions, we found other changes that list does not mention. Trip summaries are now kept for one year instead of 90 days. A new feature builds highlights from a year of driving data. Paid subscriptions are now permanently removed if the connected services are switched off. The privacy notice has no change list at all. My opinion is that presenting changes this way should be illegal. Companies should be required to show the delta, what changed since the version I accepted, in a few lines, with the changes I would not expect at the top, and what saying No would cost me. European regulators already ask for much of this in guidance. It should be a rule, and it should be checkable by machines, so that my own agent can read the changes for me.
-version: v999.0.0
+version: v0.14.369
 license: https://creativecommons.org/licenses/by/4.0/
 tags: terms-of-use, privacy, consumer-rights, gdpr, connected-cars, transparency, ux, regulation, machine-readable-terms, opinion, article
 status: published
