@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-279 articles, newest first.
+281 articles, newest first.
 
 ## December 2026
 
+- [The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it](../../articles/the-economics-of-attack-and-defence.md), 2026-12-19, 11 min.
+- [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](../../articles/agents-are-not-people.md), 2026-12-19, 11 min.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](../../articles/three-doors-to-the-same-data.md), 2026-12-18, 7 min.
 - [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](../../articles/more-you-understand-the-more-you-enjoy.md), 2026-12-18, 11 min.
 - [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](../../articles/raise-the-odds-for-your-idea.md), 2026-12-18, 10 min.

@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,364 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "the-economics-of-attack-and-defence",
+      "title": "The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-economics-of-attack-and-defence.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-economics-of-attack-and-defence.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-economics-of-attack-and-defence.webp",
+      "teaser": "AI cut the cost of attacking, the bill lands on legacy code nobody paid to fix, and the same AI can read that code and fix it.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "security",
+        "economics",
+        "ai",
+        "artex",
+        "legacy-code",
+        "technical-debt",
+        "vulnerabilities",
+        "patching",
+        "modernisation",
+        "article"
+      ],
+      "links_out": [
+        "agents-are-not-people",
+        "the-next-generation-of-tools",
+        "who-will-fix-your-mess",
+        "patch-for-breakfast",
+        "maintaining-the-core-platforms",
+        "assume-they-get-in"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "ae-n-fortress.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-n-fortress.webp",
+          "caption": "An old fortress patched for decades, and small drones testing every crack at once. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ae-wave.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-wave.webp",
+          "caption": "One flaw in classic ASP.NET: patched Tuesday, attacked within hours, 3,374 servers by Friday.",
+          "kind": "1600"
+        },
+        {
+          "file": "ae-tte.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-tte.webp",
+          "caption": "Average days from disclosure to exploitation, as measured by Mandiant; the last figure is an estimate.",
+          "kind": "1600"
+        },
+        {
+          "file": "ae-n-scale.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-n-scale.webp",
+          "caption": "One coin against a stack of old files, disks and servers: the scale tips toward the stack. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ae-model.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-model.webp",
+          "caption": "Both sides got cheaper; the gap that remains is the time and budget to fix what is found.",
+          "kind": "1600"
+        },
+        {
+          "file": "ae-n-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ae-n-map.webp",
+          "caption": "People and small robots reading an old tangled machine and drawing a clean map of it. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "the-economics-of-attack-and-defence",
+        "teaser": "AI cut the cost of attacking, the bill lands on legacy code nobody paid to fix, and the same AI can read that code and fix it.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "AI tools like ARTEX cut the attacker's cost per attempt without new techniques, so years of technical debt in legacy code become worth exploiting; the same models make finding, mapping and fixing old code cheap, so the remaining constraint is the decision and budget to fix.",
+        "nodes": [
+          {
+            "id": "artex",
+            "label": "ARTEX",
+            "kind": "example",
+            "summary": "Open source AI intrusion tool, no new techniques."
+          },
+          {
+            "id": "cheap",
+            "label": "Cheaper attacks",
+            "kind": "claim",
+            "summary": "Dozens of intrusions per operator."
+          },
+          {
+            "id": "debt",
+            "label": "Legacy and technical debt",
+            "kind": "concept",
+            "summary": "Weaknesses nobody paid to fix."
+          },
+          {
+            "id": "wave",
+            "label": "The December wave",
+            "kind": "example",
+            "summary": "Patched Tuesday, 3,374 servers by Friday."
+          },
+          {
+            "id": "defence",
+            "label": "Cheaper defence",
+            "kind": "claim",
+            "summary": "AI finds, maps, patches and migrates."
+          },
+          {
+            "id": "pay",
+            "label": "Who pays",
+            "kind": "question",
+            "summary": "Fixing is a budget decision."
+          }
+        ],
+        "edges": [
+          {
+            "from": "artex",
+            "to": "cheap",
+            "rel": "example-of"
+          },
+          {
+            "from": "cheap",
+            "to": "debt",
+            "rel": "depends-on"
+          },
+          {
+            "from": "wave",
+            "to": "debt",
+            "rel": "example-of"
+          },
+          {
+            "from": "defence",
+            "to": "debt",
+            "rel": "answers"
+          },
+          {
+            "from": "debt",
+            "to": "pay",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-next-generation-of-tools",
+            "agents-are-not-people",
+            "who-will-fix-your-mess",
+            "patch-for-breakfast",
+            "maintaining-the-core-platforms",
+            "assume-they-get-in"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "unmitigated weaknesses that are often the result of years of technical debt",
+            "why": "NCSC, 24 November 2026."
+          },
+          {
+            "text": "the cost of unfound vulnerabilities was largely externalised onto users",
+            "why": "CERT-EU."
+          },
+          {
+            "text": "patching within a day or less",
+            "why": "CERT-EU, close the doors before the break."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "agents-are-not-people",
+      "title": "Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/agents-are-not-people.html",
+      "markdown": "https://newsroom.sgit.ai/articles/agents-are-not-people.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/agents-are-not-people.webp",
+      "teaser": "Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "agents",
+        "identity",
+        "non-human-identities",
+        "policy-harness",
+        "guardrails",
+        "abliteration",
+        "interpretability",
+        "prov",
+        "accountability",
+        "security",
+        "article"
+      ],
+      "links_out": [
+        "five-identities-for-media-provenance",
+        "what-can-your-agent-reach",
+        "give-your-agents-a-licence",
+        "assume-they-get-in",
+        "a-grant-is-not-an-identity",
+        "software-needs-a-grant-too"
+      ],
+      "links_in": [
+        "the-economics-of-attack-and-defence",
+        "five-identities-for-media-provenance"
+      ],
+      "figures": [
+        {
+          "file": "ap-n-drawer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-n-drawer.webp",
+          "caption": "The agent goes in the drawer with the cameras and laptops, not the one with the people. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ap-n-box.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-n-box.webp",
+          "caption": "A sealed box: you cannot see inside, but you choose what goes in and what comes out. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ap-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-layers.webp",
+          "caption": "Inside the model the guardrails can be removed; outside it, context in and action out are yours to control.",
+          "kind": "1600"
+        },
+        {
+          "file": "ap-class.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-class.webp",
+          "caption": "Two classes: people, and everything else with a key. Every non-human identity links to someone accountable.",
+          "kind": "1600"
+        },
+        {
+          "file": "ap-log.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-log.webp",
+          "caption": "The same change, logged two ways: merged into the person, or as the agent acting on the person's behalf.",
+          "kind": "1600"
+        },
+        {
+          "file": "ap-n-thread.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ap-n-thread.webp",
+          "caption": "The agent goes where its task needs; the thread back to the person never breaks. Made with Nano Banana 3.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "agents-are-not-people",
+        "teaser": "Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "An agent is unobservable software whose trained guardrails can be removed, so the controls belong at the edge (context in, action out, grants and signed records), and its identity belongs in the non-human class with devices and software licences, always linked to the accountable person or organisation, with oversight and activity logged as separate events.",
+        "nodes": [
+          {
+            "id": "black-box",
+            "label": "A black box",
+            "kind": "concept",
+            "summary": "Nobody yet reads how a model decides."
+          },
+          {
+            "id": "guardrails",
+            "label": "Removable guardrails",
+            "kind": "claim",
+            "summary": "One direction, or ten examples, undo them."
+          },
+          {
+            "id": "harness",
+            "label": "Controls at the edge",
+            "kind": "method",
+            "summary": "Context in, action out, grants, signatures."
+          },
+          {
+            "id": "class",
+            "label": "Non-human identity class",
+            "kind": "concept",
+            "summary": "With devices, software and licences."
+          },
+          {
+            "id": "behalf",
+            "label": "Acted on behalf of",
+            "kind": "artefact",
+            "summary": "The W3C PROV link to the accountable party."
+          },
+          {
+            "id": "logs",
+            "label": "Separate events",
+            "kind": "method",
+            "summary": "Approval and action, two identities."
+          },
+          {
+            "id": "semi",
+            "label": "Digital employees",
+            "kind": "example",
+            "summary": "Lattice dropped it after three days."
+          }
+        ],
+        "edges": [
+          {
+            "from": "black-box",
+            "to": "harness",
+            "rel": "leads-to"
+          },
+          {
+            "from": "guardrails",
+            "to": "harness",
+            "rel": "leads-to"
+          },
+          {
+            "from": "class",
+            "to": "behalf",
+            "rel": "depends-on"
+          },
+          {
+            "from": "behalf",
+            "to": "logs",
+            "rel": "produces"
+          },
+          {
+            "from": "semi",
+            "to": "class",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "five-identities-for-media-provenance",
+            "a-grant-is-not-an-identity",
+            "software-needs-a-grant-too",
+            "what-can-your-agent-reach",
+            "give-your-agents-a-licence",
+            "assume-they-get-in"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "we do not understand how our own AI creations work",
+            "why": "Dario Amodei, The Urgency of Interpretability."
+          },
+          {
+            "text": "Our findings underscore the brittleness of current safety fine-tuning methods",
+            "why": "Arditi et al., NeurIPS 2024."
+          },
+          {
+            "text": "creating a black hole for accountability and forensics",
+            "why": "OpenID Foundation, Identity Management for Agentic AI."
+          }
+        ]
+      }
+    },
     {
       "slug": "three-doors-to-the-same-data",
       "title": "Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in",
@@ -1172,6 +1530,7 @@
         "to-focus-an-agent-contain-it"
       ],
       "links_in": [
+        "agents-are-not-people",
         "if-i-were-a-ciso-today"
       ],
       "figures": [
@@ -1563,10 +1922,13 @@
         "application-behaviour-policies",
         "a-grant-is-not-an-identity",
         "we-use-ai-to-write-the-film",
+        "agents-are-not-people",
         "ci-behaviour-policies",
         "a-film-about-refreshing-a-session"
       ],
-      "links_in": [],
+      "links_in": [
+        "agents-are-not-people"
+      ],
       "figures": [
         {
           "file": "fi-n-set.webp",
@@ -7577,6 +7939,7 @@
         "secrets-on-public-keys"
       ],
       "links_in": [
+        "agents-are-not-people",
         "software-needs-a-grant-too",
         "five-identities-for-media-provenance"
       ],
@@ -15345,6 +15708,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "agents-are-not-people",
         "software-needs-a-grant-too",
         "five-identities-for-media-provenance",
         "riskmandate-and-mend",
@@ -24504,6 +24868,8 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "the-economics-of-attack-and-defence",
+        "agents-are-not-people",
         "five-questions-the-evening-before",
         "redberry-debriefed",
         "see-the-storm-coming",
@@ -26097,6 +26463,7 @@
         "maintaining-the-core-platforms"
       ],
       "links_in": [
+        "the-economics-of-attack-and-defence",
         "five-questions-the-evening-before",
         "assume-they-get-in",
         "humans-in-control-of-ai",
@@ -29342,6 +29709,7 @@
         "the-maintenance-deficit-with-evidence"
       ],
       "links_in": [
+        "the-economics-of-attack-and-defence",
         "the-next-generation-of-tools",
         "the-debt-has-come-due"
       ],
@@ -73733,6 +74101,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-economics-of-attack-and-defence",
         "the-part-we-use",
         "the-next-generation-of-tools",
         "the-debt-has-come-due",
@@ -93063,6 +93432,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "agents-are-not-people",
         "software-needs-a-grant-too",
         "riskmandate-and-mend",
         "to-focus-an-agent-contain-it",
@@ -95934,6 +96304,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "the-economics-of-attack-and-defence",
         "if-i-were-a-ciso-today",
         "five-predictions-on-a-wardley-map",
         "the-payment-desk",

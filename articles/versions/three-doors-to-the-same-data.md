@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-18 | published | 1,727 | first published | this release | [current](../three-doors-to-the-same-data.md) |
+| **v1.0.0** | 2026-12-18 | published | 1,727 | first published | [`850fbfd04`](https://github.com/SGit-AI/SGit-AI__Website/commit/850fbfd04aae16d29b4f9629fbfe963034ab21ff) | [current](../three-doors-to-the-same-data.md) |
 
 [← Back to the article](../three-doors-to-the-same-data.md) · [All articles](../index.md)
 

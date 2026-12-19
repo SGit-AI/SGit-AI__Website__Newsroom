@@ -77,6 +77,8 @@ Our own films are a good example. As I wrote in [We use AI to write the film, no
 
 ## Agents are not people {#agents}
 
+**Update, 19 December 2026.** After this was published, the friend who named the policy harness pointed out that agents should not sit with people at all. An agent is unobservable software, so its identity belongs in the non-human class with devices and software licences, each linked to the person or organisation accountable for it. In the five identities, the actors are the people and organisations; agents move with the devices and the processors. The full argument is in [agents are not people](/articles/agents-are-not-people.html).
+
 This is the second article in the series, and possibly the key one. The answer is not to give agents identities the way we give them to people. Human identities are massively over-provisioned: over the years they become the union of everything a person has ever needed to do, and they keep that reach day and night.
 
 Agent identities and permissions need to be the opposite: dynamic, real-time or close to it, and constrained by the context the agent is operating in. The identity, the key, can be stable. The permission is a grant for this task, read only from the folders this task needs, and expiring when the task ends. Underneath everything sits an authentication and authorisation model that moves at the speed of the work.

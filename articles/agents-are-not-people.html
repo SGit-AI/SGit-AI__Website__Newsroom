@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom</title>
+<meta name="description" content="After I published five identities for media provenance, the friend who called our work a policy harness sent feedback on WhatsApp. Major on the harness, he said. Talk about the black box, and about controlling context and action. Keep human oversight apart from agent activity. Guardrails can be stripped from a model's weights, so do not rely on them. And an agent is a piece of unobservable software, not something sentient, so its identity class belongs with devices and software licences, not with people. This is the second article in the series, built on his points and on the sources. Dario Amodei, who leads Anthropic, the company that makes Claude, writes that "we do not understand how our own AI creations work". Arditi and colleagues found one direction that carries refusal across 13 open models, and removing it removes the refusals. Qi and colleagues undid GPT-3.5 Turbo's guardrails with 10 examples for less than $0.20. OWASP, the NIST NCCoE, the OpenID Foundation and an IETF draft all treat agents as workloads or non-human identities, linked to the person or organisation that authorised them. W3C PROV already has the word for that link: actedOnBehalfOf. Every agent identity is non-human, and every one points to someone accountable.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/agents-are-not-people.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/agents-are-not-people.html">
+<meta property="og:title" content="Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom">
+<meta property="og:description" content="After I published five identities for media provenance, the friend who called our work a policy harness sent feedback on WhatsApp. Major on the harness, he said. Talk about the black box, and about controlling context and action. Keep human oversight apart from agent activity. Guardrails can be stripped from a model's weights, so do not rely on them. And an agent is a piece of unobservable software, not something sentient, so its identity class belongs with devices and software licences, not with people. This is the second article in the series, built on his points and on the sources. Dario Amodei, who leads Anthropic, the company that makes Claude, writes that "we do not understand how our own AI creations work". Arditi and colleagues found one direction that carries refusal across 13 open models, and removing it removes the refusals. Qi and colleagues undid GPT-3.5 Turbo's guardrails with 10 examples for less than $0.20. OWASP, the NIST NCCoE, the OpenID Foundation and an IETF draft all treat agents as workloads or non-human identities, linked to the person or organisation that authorised them. W3C PROV already has the word for that link: actedOnBehalfOf. Every agent identity is non-human, and every one points to someone accountable.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/agents-are-not-people.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/agents-are-not-people.jpg">
+<link rel="alternate" type="text/markdown" href="agents-are-not-people.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom", "headline": "Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom", "description": "After I published five identities for media provenance, the friend who called our work a policy harness sent feedback on WhatsApp. Major on the harness, he said. Talk about the black box, and about controlling context and action. Keep human oversight apart from agent activity. Guardrails can be stripped from a model's weights, so do not rely on them. And an agent is a piece of unobservable software, not something sentient, so its identity class belongs with devices and software licences, not with people. This is the second article in the series, built on his points and on the sources. Dario Amodei, who leads Anthropic, the company that makes Claude, writes that \"we do not understand how our own AI creations work\". Arditi and colleagues found one direction that carries refusal across 13 open models, and removing it removes the refusals. Qi and colleagues undid GPT-3.5 Turbo's guardrails with 10 examples for less than $0.20. OWASP, the NIST NCCoE, the OpenID Foundation and an IETF draft all treat agents as workloads or non-human identities, linked to the person or organisation that authorised them. W3C PROV already has the word for that link: actedOnBehalfOf. Every agent identity is non-human, and every one points to someone accountable.", "url": "https://newsroom.sgit.ai/articles/agents-are-not-people.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems</p>
+ <h1>Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-19 &middot; <a href="versions/agents-are-not-people.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">agents</span><span class="chip">identity</span><span class="chip">non-human-identities</span><span class="chip">policy-harness</span><span class="chip">guardrails</span><span class="chip">abliteration</span><span class="chip">interpretability</span><span class="chip">prov</span><span class="chip">accountability</span><span class="chip">security</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">281 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> After I published five identities for media provenance, the friend who called our work a policy harness sent feedback on WhatsApp. Major on the harness, he said. Talk about the black box, and about controlling context and action. Keep human oversight apart from agent activity. Guardrails can be stripped from a model's weights, so do not rely on them. And an agent is a piece of unobservable software, not something sentient, so its identity class belongs with devices and software licences, not with people. This is the second article in the series, built on his points and on the sources. Dario Amodei, who leads Anthropic, the company that makes Claude, writes that "we do not understand how our own AI creations work". Arditi and colleagues found one direction that carries refusal across 13 open models, and removing it removes the refusals. Qi and colleagues undid GPT-3.5 Turbo's guardrails with 10 examples for less than $0.20. OWASP, the NIST NCCoE, the OpenID Foundation and an IETF draft all treat agents as workloads or non-human identities, linked to the person or organisation that authorised them. W3C PROV already has the word for that link: actedOnBehalfOf. Every agent identity is non-human, and every one points to someone accountable.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>A friend sent five points</b> after the provenance article. This article is built on them, and he stays anonymous.</li>
+<li><b>An agent is a black box.</b> The company that makes Claude says it does not understand how its own models work.</li>
+<li><b>Guardrails in the weights can be removed.</b> One direction carries refusal across 13 open models; 10 fine-tuning examples undid GPT-3.5 Turbo's.</li>
+<li><b>So the controls sit outside the model:</b> what goes in (context) and what comes out (action), with roles and permissions.</li>
+<li><b>Agent identities are non-human.</b> They belong in the class with devices and software licences, not with people.</li>
+<li><b>Every agent identity points to someone accountable:</b> a person or an organisation, recorded as "acted on behalf of".</li>
+<li><b>Keep the logs apart.</b> A person's approval and an agent's action are different events, and should be recorded as such.</li>
+<li><b>Calling agents "digital employees" blurs both lines.</b> The standards bodies are moving the other way.</li>
+</ul>
+<figure class="shot" data-shot="ap-n-drawer.webp" data-dir="images/" data-alt="The agent goes in the drawer with the cameras and laptops, not the one with the people. Made with Nano Banana 3." data-kind="figure"><figcaption>The agent goes in the drawer with the cameras and laptops, not the one with the people. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="feedback">The feedback</h2>
+<p>After I published <a href="five-identities-for-media-provenance.html">five identities for media provenance</a>, the same friend who had called our work a policy harness sent me his thoughts on WhatsApp. In my own words, his points were:</p>
+<ul>
+<li><b>Major on the policy harness.</b> It is the part that holds everything else together.</li>
+<li><b>Talk about the black box,</b> and Dario Amodei's line on it, and about controlling context and action.</li>
+<li><b>Distinguish human oversight from agent activity.</b> They are different things and should be recorded as different things.</li>
+<li><b>Guardrails can be abliterated.</b> The weights can be tuned to remove them, so the controls that matter are the limits on context and on action: roles and permissions.</li>
+<li><b>An agent is unobservable software, not sentient.</b> Its identity class should be grouped with devices (think of a MAC address) and with software licences, not with people. A lot of people are confused and treat agents as semi-human.</li>
+</ul>
+<p>I agree with all five, with one adjustment on guardrails, below. This is the second article in the series that the provenance piece mapped out.</p>
+<h2 id="black-box">A black box</h2>
+<p>Start with the people who build the models. Dario Amodei leads Anthropic, the company that makes Claude, the model I use to research and write these articles. In April 2025 he wrote: "People outside the field are often surprised and alarmed to learn that we do not understand how our own AI creations work." He explains why this is different from other software: "generative AI systems are grown more than they are built", and when you look inside, "what we see are vast matrices of billions of numbers" (<a href="https://www.darioamodei.com/post/the-urgency-of-interpretability">Amodei, The Urgency of Interpretability</a>).</p>
+<p>That is the point my friend was making. A program written by a person does what it was written to do, and you can read it. A model does what its training produced, and nobody can yet read that. Interpretability research is working on it; until it succeeds, an agent built on a model is software whose reasons you cannot observe. You can observe what it is given and what it does.</p>
+<figure class="shot" data-shot="ap-n-box.webp" data-dir="images/" data-alt="A sealed box: you cannot see inside, but you choose what goes in and what comes out. Made with Nano Banana 3." data-kind="figure"><figcaption>A sealed box: you cannot see inside, but you choose what goes in and what comes out. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="guardrails">Guardrails are a layer you cannot rely on</h2>
+<p>The guardrails trained into a model are real, and they help. But they live in the weights, and the weights can be changed.</p>
+<ul>
+<li><b>One direction.</b> Arditi and colleagues found that "refusal is mediated by a one-dimensional subspace, across 13 popular open-source chat models up to 72B parameters in size". Erasing that direction "prevents it from refusing harmful instructions". Their conclusion: "Our findings underscore the brittleness of current safety fine-tuning methods" (<a href="https://arxiv.org/abs/2406.11717">arXiv 2406.11717</a>, NeurIPS 2024).</li>
+<li><b>A name and a recipe.</b> In June 2024 a Hugging Face blog called the technique "abliteration" and published an implementation (<a href="https://huggingface.co/blog/mlabonne/abliteration">Labonne</a>). A search for "abliterated" on Hugging Face returned 10,621 models on 19 December 2026.</li>
+<li><b>Ten examples.</b> Qi and colleagues undid GPT-3.5 Turbo's safety guardrails "by fine-tuning it on only 10 such examples at a cost of less than $0.20 via OpenAI's APIs" (<a href="https://arxiv.org/abs/2310.03693">arXiv 2310.03693</a>). Benign datasets can do some of the same damage by accident.</li>
+<li><b>A few steps.</b> The authors of a defence paper put it plainly: "refusal and unlearning safeguards can be trivially removed with a few steps of fine-tuning" (<a href="https://arxiv.org/abs/2408.00761">arXiv 2408.00761</a>).</li>
+<li><b>An evil twin.</b> A 2025 study concludes that "companies and policymakers should view the release of any fine-tunable model as simultaneously releasing its evil twin" (<a href="https://arxiv.org/abs/2507.11630">arXiv 2507.11630</a>).</li>
+</ul>
+<p>My friend called guardrails an illusion. I would put it this way: they are a layer you cannot rely on. On a model you host from a provider that does not let you change the weights, they do real work. On any model whose weights someone else can tune, you have to assume they are gone. Either way, a security design that depends on the model refusing is a design that depends on a black box.</p>
+<figure class="shot" data-shot="ap-layers.webp" data-dir="images/" data-alt="Inside the model the guardrails can be removed; outside it, context in and action out are yours to control." data-kind="1600"><figcaption>Inside the model the guardrails can be removed; outside it, context in and action out are yours to control.</figcaption></figure>
+<h2 id="controls">The controls moved to the edge</h2>
+<p>So the controls have not gone away. They have moved to where the agent meets your systems, and they are the ones security has always used:</p>
+<ul>
+<li><b>Context: what goes in.</b> Which files, which records, which conversation the agent can read. An agent cannot leak what it was never given. This is <a href="what-can-your-agent-reach.html">what can your agent reach</a>.</li>
+<li><b>Action: what comes out.</b> Which tools it can call, which folders it can write to, which messages it can send, and what needs a person's approval first.</li>
+<li><b>Roles and permissions</b> for each: a grant for this task, in this context, for this long, not a standing account.</li>
+<li><b>A record</b> of every input and every action, signed by the agent's own key.</li>
+</ul>
+<p>This is the policy harness: a <a href="give-your-agents-a-licence.html">licence to operate</a>, a behaviour policy, a grant and a signature, together. None of it requires seeing inside the model. It treats the model the way we have learnt to treat any component we cannot inspect: <a href="assume-they-get-in.html">assume it can be wrong or turned</a>, and limit what it can touch.</p>
+<h2 id="class">The identity class</h2>
+<p>This is the part of the series I care about. Identity systems sort identities into classes, and each class carries assumptions. The human class assumes a person who can be trained, held to a contract, interviewed, and who builds up access over years. None of that fits an agent.</p>
+<p>The class an agent belongs to is the one that already holds devices, workloads and software licences: things that are issued, scoped, rotated and revoked. The standards bodies are arriving at the same place:</p>
+<ul>
+<li><b>OWASP</b> defines non-human identities as those that "identify, authenticate, and authorize different software entities", and notes: "Unlike human identities, NHIs are not controlled and often not intrinsically tied to a human" (<a href="https://owasp.org/www-project-non-human-identities-top-10/2025/">OWASP NHI Top 10</a>).</li>
+<li><b>An IETF draft</b> on AI agent identity has a section titled "Agents are workloads": "An Agent is a workload that iteratively interacts with a Large Language Model (LLM) and a set of Tools, Services and Resources" (<a href="https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/">draft-ietf-wimse-aims</a>). It is a draft, not a standard.</li>
+<li><b>The NIST NCCoE</b> concept paper on agent identity sets out to identify agents "such that access management systems can distinguish between agent and human identities" (<a href="https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf">NIST NCCoE</a>).</li>
+<li><b>Microsoft</b> describes its Entra Agent ID as identity for "nonhuman identities" (<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id">Microsoft Learn</a>).</li>
+</ul>
+<p>The numbers make the case for treating them as a class of their own. CyberArk's 2025 survey of 2,600 security decision makers counted "82 machine identities for every human"; its 2026 report puts it at 109 to 1, and now counts AI agents among them (<a href="https://www.cyberark.com/threat-landscape/">CyberArk</a>). A class that large cannot be managed the way we manage people.</p>
+<figure class="shot" data-shot="ap-class.webp" data-dir="images/" data-alt="Two classes: people, and everything else with a key. Every non-human identity links to someone accountable." data-kind="1600"><figcaption>Two classes: people, and everything else with a key. Every non-human identity links to someone accountable.</figcaption></figure>
+<h2 id="accountable">Every agent points to someone accountable</h2>
+<p>Putting agents in the non-human class does not cut them loose. Every agent identity has to point to the person or organisation that is accountable for it. The standards say this too:</p>
+<ul>
+<li><b>W3C PROV</b> has said it since 2013. An agent "bears some form of responsibility" for an activity; "A software agent is running software"; and when one agent acts for another, the one it "acts on behalf of retains some responsibility for the outcome of the delegated work" (<a href="https://www.w3.org/TR/prov-o/">W3C PROV-O</a>). The relation is called actedOnBehalfOf.</li>
+<li><b>The NIST NCCoE</b> paper's scope includes: "Link specific user identities to AI agents or software systems to support effective delegation controls and maintain accountability for the actions of automated systems." It received over 600 responses; NIST's summary reports wide agreement that agents need "distinct, verifiable non-human identities".</li>
+<li><b>Microsoft</b> requires every agent identity to have a sponsor: a business representative accountable for its purpose and its lifecycle (<a href="https://learn.microsoft.com/en-us/entra/agent-id/agent-owners-sponsors-managers">Microsoft Learn</a>).</li>
+<li><b>Anthropic's Workload Authorization Grant</b> names one agent in one organisation in every token (<a href="a-grant-is-not-an-identity.html">a grant is not an identity</a>).</li>
+</ul>
+<h2 id="oversight">Oversight and activity are different events</h2>
+<p>The third of my friend's points follows from that link. If an agent acts on my behalf, the record should say so: the agent did it, I authorised it. Two events, two identities.</p>
+<p>Today they are often merged. The OpenID Foundation's paper on agent identity puts it this way: "an API call made by an agent on a user's behalf is often logged indistinguishably from an action taken directly by the user, creating a black hole for accountability and forensics" (<a href="https://arxiv.org/abs/2510.25819">OpenID Foundation</a>). OWASP lists the same risk the other way round, a person using a machine identity, as NHI10, with "Indistinguishable activity between humans and automation".</p>
+<p>In our own work the two are already separate. Every commit our agents make is signed with the agent's own key and carries an "Agent:" line naming it; my approval is a separate step, in a separate place. The provenance graph from the first article needs exactly this: an agent that did the work, and a person who approved it, as two nodes joined by one signed edge.</p>
+<figure class="shot" data-shot="ap-log.webp" data-dir="images/" data-alt="The same change, logged two ways: merged into the person, or as the agent acting on the person&#x27;s behalf." data-kind="1600"><figcaption>The same change, logged two ways: merged into the person, or as the agent acting on the person's behalf.</figcaption></figure>
+<figure class="shot" data-shot="ap-n-thread.webp" data-dir="images/" data-alt="The agent goes where its task needs; the thread back to the person never breaks. Made with Nano Banana 3." data-kind="figure"><figcaption>The agent goes where its task needs; the thread back to the person never breaks. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="semi-human">Not semi-human</h2>
+<p>My friend's last point was about how people talk. In July 2024, Lattice announced it would give "digital workers" employee records and place them in organisation charts; it dropped the plan three days later. One critic quoted by Fortune said: "Treating AI agents as employees disrespects the humanity of your real employees" (<a href="https://fortune.com/2024/07/12/lattice-ai-workers-sam-altman-brother-jack-sarah-franklin/">Fortune</a>). Vendors still use the language: "digital teammates", "digital workforce", "non-human employee".</p>
+<p>The language matters because it carries the wrong assumptions into the identity system. An employee is trusted after hiring, held to a contract and given access that grows with time. An agent should get none of that. It gets a key, a licence, a grant for the task and an owner. The friendlier metaphor is a tool with a serial number and a name on the label: whose it is, what it may do, and until when.</p>
+<h2 id="series">What this means for the series</h2>
+<p>For <a href="five-identities-for-media-provenance.html">the provenance work</a>, this moves agents. In the first article I grouped the actors as "the people and the agents". After this feedback, agents sit with the devices and the processors: non-human entities with keys, each linked to an accountable person or organisation. The actors are the people and the organisations; the agents act on their behalf.</p>
+<p>The same applies to <a href="software-needs-a-grant-too.html">software</a>, which has run under borrowed human identities for decades. Agents, devices, models and software are one class. People are another. The link between them is the edge that carries accountability.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Guardrails are not useless.</b> They reduce harm on hosted models whose weights you cannot change. The claim is that a design should not depend on them.</li>
+<li><b>The standards are young.</b> The IETF document is a draft and the NIST paper a concept paper; Microsoft's and Anthropic's are vendor products.</li>
+<li><b>The abliterated model count</b> is a search result on one day; it counts repositories, not distinct models.</li>
+<li><b>The machine identity ratios</b> come from vendor surveys, not from an audit.</li>
+<li><b>Nothing here says agents are harmless</b> because they are not sentient. Unobservable software with wide reach is the risk; that is why the controls go at the edge.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Dario Amodei, The Urgency of Interpretability, April 2025: <a href="https://www.darioamodei.com/post/the-urgency-of-interpretability">darioamodei.com</a></li>
+<li>Arditi et al., Refusal in Language Models Is Mediated by a Single Direction, NeurIPS 2024: <a href="https://arxiv.org/abs/2406.11717">arxiv.org</a></li>
+<li>Maxime Labonne, Uncensor any LLM with abliteration, 13 June 2024: <a href="https://huggingface.co/blog/mlabonne/abliteration">huggingface.co</a></li>
+<li>Hugging Face model search for "abliterated", 19 December 2026: <a href="https://huggingface.co/models?search=abliterated">huggingface.co</a></li>
+<li>Qi et al., Fine-tuning Aligned Language Models Compromises Safety, 2023: <a href="https://arxiv.org/abs/2310.03693">arxiv.org</a></li>
+<li>Tamirisa et al., Tamper-Resistant Safeguards for Open-Weight LLMs: <a href="https://arxiv.org/abs/2408.00761">arxiv.org</a></li>
+<li>Murphy et al., Jailbreak-Tuning, 2025: <a href="https://arxiv.org/abs/2507.11630">arxiv.org</a></li>
+<li>OWASP Non-Human Identities Top 10, 2025: <a href="https://owasp.org/www-project-non-human-identities-top-10/2025/">owasp.org</a></li>
+<li>IETF draft-ietf-wimse-aims-01, 2 November 2026: <a href="https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/">datatracker.ietf.org</a></li>
+<li>NIST NCCoE, Software and AI Agent Identity and Authorization, February 2026, and summary of comments: <a href="https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf">nccoe.nist.gov</a>, <a href="https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html">pages.nist.gov</a></li>
+<li>OpenID Foundation, Identity Management for Agentic AI, October 2025: <a href="https://openid.net/new-whitepaper-tackles-ai-agent-identity-challenges/">openid.net</a>, <a href="https://arxiv.org/abs/2510.25819">arxiv.org</a></li>
+<li>Microsoft Entra Agent ID, overview and owners and sponsors: <a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id">learn.microsoft.com</a>, <a href="https://learn.microsoft.com/en-us/entra/agent-id/agent-owners-sponsors-managers">learn.microsoft.com</a></li>
+<li>CyberArk Identity Security Landscape, 2025 release and 2026 report: <a href="https://www.cyberark.com/threat-landscape/">cyberark.com</a></li>
+<li>W3C PROV-O, 30 April 2013: <a href="https://www.w3.org/TR/prov-o/">w3.org</a></li>
+<li>Fortune on Lattice, 12 July 2024: <a href="https://fortune.com/2024/07/12/lattice-ai-workers-sam-altman-brother-jack-sarah-franklin/">fortune.com</a></li>
+<li>Earlier articles: <a href="five-identities-for-media-provenance.html">five identities for media provenance</a>, <a href="a-grant-is-not-an-identity.html">a grant is not an identity</a>, <a href="software-needs-a-grant-too.html">software needs a grant too</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-19" topics="agents-and-policy vaults-and-method" title="Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#agents-are-not-people">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="five-identities-for-media-provenance.html">A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio</a> <span class="dim">Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.</span></li><li><a href="what-can-your-agent-reach.html">What can your agent reach? RiskMandate and the Agent Behaviour Policy, explained for the person who has to decide</a> <span class="dim">RiskMandate and the Agent Behaviour Policy in plain words: what it does, why it is not real time, which agents it covers, and how it gets into the room.</span></li><li><a href="give-your-agents-a-licence.html">Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit</a> <span class="dim">Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.</span></li><li><a href="assume-they-get-in.html">Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little</a> <span class="dim">If an AI agent's credentials were exposed, what could they unlock? How we design our agents so the answer is very little.</span></li><li><a href="a-grant-is-not-an-identity.html">A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it</a> <span class="dim">Claude now issues agents a Workload Authorization Grant. A good open standard, but a grant is not an identity. What we run, and how to adopt it.</span></li><li><a href="software-needs-a-grant-too.html">Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop</a> <span class="dim">Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="the-economics-of-attack-and-defence.html">The economics of attack and defence: AI cut the cost of attacking, the bill lands on the legacy code nobody paid to fix, and the same AI can read that code and fix it</a> <span class="dim">AI cut the cost of attacking, the bill lands on legacy code nobody paid to fix, and the same AI can read that code and fix it.</span></li><li><a href="five-identities-for-media-provenance.html">A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio</a> <span class="dim">Give every person, agent, device, model, world and moment in a production its own key, and sign them into one provenance graph, beyond C2PA.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 704 &middot; <a href="../for/make.html#r=704">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="the-economics-of-attack-and-defence.html">The economics of attack and defence</a> <span class="dim">19 Dec &middot; 11 min</span></li><li><a href="three-doors-to-the-same-data.html">Three doors to the same data</a> <span class="dim">18 Dec &middot; 7 min</span></li><li><a href="more-you-understand-the-more-you-enjoy.html">The more you understand, the more you enjoy</a> <span class="dim">18 Dec &middot; 11 min</span></li><li><a href="raise-the-odds-for-your-idea.html">Raise the odds for your idea</a> <span class="dim">18 Dec &middot; 10 min</span></li><li><a href="price-the-class-not-the-month.html">Price the class, not the month</a> <span class="dim">18 Dec &middot; 12 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="three-doors-to-the-same-data.html" rel="prev"><span class="dim">&larr; Older in this section</span>Three doors to the same data</a><a class="asec-newer" href="the-economics-of-attack-and-defence.html" rel="next"><span class="dim">Newer in this section &rarr;</span>The economics of attack and defence</a></p><p class="small dim"><a href="../sections/strategy/index.html">All 281 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/agents-are-not-people.jpg" download>agents-are-not-people.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (145 of 150 characters): <span style="user-select:all">Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to someone accountable</span></span><a href="banners/agents-are-not-people.jpg" download><img class="lkit-cover" src="banners/agents-are-not-people.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="agents-are-not-people.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

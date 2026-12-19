@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-18 | published | 2,545 | first published | this release | [current](../more-you-understand-the-more-you-enjoy.md) |
+| **v1.0.0** | 2026-12-18 | published | 2,545 | first published | [`850fbfd04`](https://github.com/SGit-AI/SGit-AI__Website/commit/850fbfd04aae16d29b4f9629fbfe963034ab21ff) | [current](../more-you-understand-the-more-you-enjoy.md) |
 
 [← Back to the article](../more-you-understand-the-more-you-enjoy.md) · [All articles](../index.md)
 

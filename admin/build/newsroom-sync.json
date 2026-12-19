@@ -87,6 +87,7 @@
    "admin/content/articles/agent-workflows-on-ephemeral-vaults.md": "663dcbd4ff97c482153710a87dc73d9af1697002e52cc182e9837f20f34148c4",
    "admin/content/articles/agentic-readers.md": "0f2d4f952279770f42a2fd306197eb81134c9863edaeb6664712e5250712890b",
    "admin/content/articles/agentics-ready-to-sell.md": "1703120592a6d455ff5055cb506fed9d4898e5e2ff21e406105f78e7277efbc0",
+   "admin/content/articles/agents-are-not-people.md": "00403d41736d2e5352d6c0224d2aa1e5c93ec82c1a015bfdd2dbce8d6f87924c",
    "admin/content/articles/agents-have-an-identity-now.md": "994874d44bf5c1b413ac305325085f1216657285623aac4e89b5ac19c3f89d71",
    "admin/content/articles/agents-need-direction.md": "46cf9b8940c0ebb10d081d989d20cf9c861a1e81da9a26857d03d3e24057675c",
    "admin/content/articles/agents-pop-in-and-out.md": "7d0056177f3fecda6990fc2dc76916cf0049d599fea522d168f03ef95f092345",
@@ -183,7 +184,7 @@
    "admin/content/articles/feature-behaviour-policies.md": "18ad968ab9789917a5551f2441cc8e79058f09d1eeb7e65feebb5ca994925925",
    "admin/content/articles/feisty-duck-briefed.md": "c0fb0f3b0c45c42586104c956580de6d393901818daf074ee145366b6a4b4fa8",
    "admin/content/articles/fifteen-minutes-of-an-expert.md": "56a1c3023af25f33b66ffa42be2dbeab98b56724ccca3719a72b4f5eafcb9828",
-   "admin/content/articles/five-identities-for-media-provenance.md": "68189c6428c40365e77d681214587d812b17768e494ffbcc133d9936d9fa6468",
+   "admin/content/articles/five-identities-for-media-provenance.md": "cc486968ca7f0f8c63e482f58c98c645af121b446ae7f0e9ca749e672aca0960",
    "admin/content/articles/five-predictions-on-a-wardley-map.md": "35fe23e676cb809c439695fd1d4d8861a6544a60f88b79a2050a46e87b6ec3bd",
    "admin/content/articles/five-primitives-one-store.md": "d897c2833200917ee20fc683e746d5040e47f10e7d24a11adc6790e090967845",
    "admin/content/articles/five-questions-the-evening-before.md": "7573ae4cb0040bf7ec9d0ba5336ed9d94d2c202fcd78e88730a0e22f374008a6",
@@ -297,6 +298,7 @@
    "admin/content/articles/graphs/agent-workflows-on-ephemeral-vaults.json": "583986b1bae953b6754ad207620f17965e167c29317d6f1d7ae504ca3cc415a4",
    "admin/content/articles/graphs/agentic-readers.json": "2f2b8e5f41389b3c61034322f5187aff3245308311e9199a09711e0aa1895515",
    "admin/content/articles/graphs/agentics-ready-to-sell.json": "2298ceaf173fcd0b929da9acb8b29a9e165539153efef2846b60b0ef09527f67",
+   "admin/content/articles/graphs/agents-are-not-people.json": "c15981da7bcb1b30d79604d76160a90a5926e1657b9fbd1e3d31784cbf3aea42",
    "admin/content/articles/graphs/agents-have-an-identity-now.json": "5203c34bbbb8e4d84b50ab9c2c9bd611f9d1eef786197b1b3d5bb4bc22d55cf4",
    "admin/content/articles/graphs/agents-need-direction.json": "778a324a306ddeb0e79a08d6be16e8394c831f7d468ef0c5c875ababf86a7584",
    "admin/content/articles/graphs/agents-pop-in-and-out.json": "6cb7e1a38d081552eae959a39595d82e834b34a3cd6f42d2fcf8d5ead8f560bb",
@@ -664,6 +666,7 @@
    "admin/content/articles/graphs/the-delegation-record.json": "a0a35490c0611ee8c68574dbcaa759a268be48e82940467b514f768a8343e649",
    "admin/content/articles/graphs/the-economics-of-a-health-cell.json": "07780c0e5ffd7c34af19ab26cb20d37d4657b566149b824d12958bc9bb0dfa06",
    "admin/content/articles/graphs/the-economics-of-a-zero-day.json": "e77b7d9703a843255c78ff4b9ae1f0456c5b791113a0327b59a5bdbbcb752ee0",
+   "admin/content/articles/graphs/the-economics-of-attack-and-defence.json": "e07e66678ae935b0e3ba61fa572ab79d5fc3e8df57f2b96db391dc7a4b1c714c",
    "admin/content/articles/graphs/the-editors-channel.json": "7b68f3583df63161464557b09be695f0bd1789d3458dbab26a865dbf9f5b5ec4",
    "admin/content/articles/graphs/the-email-agentic-cell.json": "ee01ff07e0a49c1cd24e92e93aa93ce042e4ca5a08513aa857426338974d4575",
    "admin/content/articles/graphs/the-evidence-behind-four-days.json": "6bafc85ffb96bdacf0e27b499eaa8ea66134bea78a44788a930bd29866548e90",
@@ -876,8 +879,14 @@
    "admin/content/articles/images/ad-desk.webp": "70eb99ccdf6cd17f4268e9abab487917ba57a03fcfbb5ef9ee178e0c6552a9bd",
    "admin/content/articles/images/ad-vault-view.webp": "afad74036e6b6497e38400d3e665aea5507826ce79bb4f38e4b7995d156573f8",
    "admin/content/articles/images/ae-intro.webp": "ce9f37fc6ad5483f9bce3f8d876ad96c9f94fee55d5f2a9a3c63b5d8749806e9",
+   "admin/content/articles/images/ae-model.webp": "a7ae9a61ffbfee68063985f18c0c50300dab5670a78610925dcae2c7ade9ded4",
+   "admin/content/articles/images/ae-n-fortress.webp": "c769e915cf3e9862dcb1af5897b4dfe9e9559566de3678a7a65f08deeb7e807d",
+   "admin/content/articles/images/ae-n-map.webp": "924fbd0e4f670333692450963435f478e78c9508ba73d9f34fc454f7d8ff08ce",
+   "admin/content/articles/images/ae-n-scale.webp": "221445ce7a75eff5618252523f8a9e7128d808bf400a4a9eaca021a6bff35708",
    "admin/content/articles/images/ae-numbers.webp": "7502155ad778b2be2521fc235842bbf3ab6da0bd6507a4356b7ba158e40c46ff",
    "admin/content/articles/images/ae-room.webp": "c6b1d8987cb23eb9fb079737f03ac341038c95703b08f6f7d3b15a1666abf868",
+   "admin/content/articles/images/ae-tte.webp": "fe2c290b771ca79a459532851dec4af56550762eb9cffe0baf551c9c43381a21",
+   "admin/content/articles/images/ae-wave.webp": "392c0d83b9a4bf181c561d29aba1c47b2b04466acafbb13d5a4b01c2a2570daa",
    "admin/content/articles/images/af-brief.webp": "2ee6e611da1ded082faf74d948b2d9f29719a964d0bc822447fba50fc514f6f8",
    "admin/content/articles/images/af-flow.webp": "93a0bb8d1a4c718b8b9cb015cb401bc1509de9c98c6a0164b62aecb2f234ce57",
    "admin/content/articles/images/ag-anatomy.webp": "ad8e47f1bb5318c60dd813636c0b96ce47bbc63beb5b0082322c792a828d96e9",
@@ -906,7 +915,13 @@
    "admin/content/articles/images/aob-network.webp": "2aaed20baa2f9656dac5e1fb6f334eb4876cf449a95ab828a3263d1212d6bb4e",
    "admin/content/articles/images/aob-sky.webp": "ddd7b9803d0c9232d629b48f86bb21799894e06f5dd2ab98b8e3596faf845808",
    "admin/content/articles/images/aob-timeline.webp": "79da919a965251fb66caefc69ef75a74f96885241b8f31c50aad704b8c858b58",
+   "admin/content/articles/images/ap-class.webp": "81669f485eec619c230af51ead0657c6161266ab5721b150b4a8a94533970e22",
    "admin/content/articles/images/ap-clues.webp": "9945f10d4c34fdd777001df2e788a467258d7fd9bacb0fc8253ca9bc0e1acc23",
+   "admin/content/articles/images/ap-layers.webp": "da76116cc140213460fb932c92cdfc5bf7a63eb6ec755c9120782bda8b92e7d0",
+   "admin/content/articles/images/ap-log.webp": "d54ba91b06357d618176616fa27c2703969291b1d8f1492199ff0d360131efc5",
+   "admin/content/articles/images/ap-n-box.webp": "fb51ee13c5ac51f601983d2d3acfee97aa96adbab1904b84b6f9f78d31c51045",
+   "admin/content/articles/images/ap-n-drawer.webp": "643cb4c8363621f2fe12d66cbaf7dc6fd1f5daa8cf986911c69b31c44118a517",
+   "admin/content/articles/images/ap-n-thread.webp": "50ef1a115aaee990a904d19ce640b7d35e2653d425540a8b119324ba35e960d3",
    "admin/content/articles/images/ap-stack.webp": "af4be49c8e9c9ffb1fc613aa440189df25018de337a3e63b586a0064a10a69fd",
    "admin/content/articles/images/apt-loop.webp": "22026d0e7c3534333401c4d0ea2fae3d7b2c68f4a52c92e287d4fbf82d1c654e",
    "admin/content/articles/images/apt-questions.webp": "d20ab80ea93448e8eaf83a4165b615df131c048fd58cea19012d00e6785636f6",
@@ -2963,7 +2978,7 @@
    "admin/content/articles/monstream-briefing.md": "5cf25f8e4aa769accf686546945022d727bb03f7983fbaefab223ec9a7dbdadf",
    "admin/content/articles/more-on-coffee-than-on-ai.md": "40fe1117128e79c3f8fe20de18630a313709723b8f8be83beb4d76638e85b05b",
    "admin/content/articles/more-roles-not-fewer.md": "d73f6476f3b2e8c474a5d41e88f7d5bd3f5df8e791925425254d1fce2139cc71",
-   "admin/content/articles/more-you-understand-the-more-you-enjoy.md": "5a94b018b1f0f26a90c468397523a1607cdaa096a0dd7a9cf7f350722985d676",
+   "admin/content/articles/more-you-understand-the-more-you-enjoy.md": "f977eccc217d8da391d6eae981560cf73f3480f7d73ce8f8b05e4ba2beadd8bd",
    "admin/content/articles/multica-debriefed.md": "262888edf432f6648363e9bcd8de2d87ef75e090ca3cefabc6dd76f865f2a281",
    "admin/content/articles/my-knee-score-next-steps.md": "cdeb9341d7912e8e4ff10fdfd532479126743059a0bbabdb0cc3e9bdd1f4f689",
    "admin/content/articles/my-knee-score-online.md": "684d972fd662754a7a6ef9d19a864128cc9277ec9b8a3d8d3290a82b30aea587",
@@ -3217,6 +3232,7 @@
    "admin/content/articles/summaries/agentic-cost-is-an-engineering-problem.json": "f0adb0f2e1ffff7dbdc13cb4ac74ef0283acd380b57cb56ad65abd260f2e20da",
    "admin/content/articles/summaries/agentic-readers.json": "7af106c970718ef1903f465fef3823a50759ecad4d5ca540c5bbf3f4ecab3059",
    "admin/content/articles/summaries/agentics-ready-to-sell.json": "730ea75e6b7b470bd0f74bc6c7d2c949ade3c1f0e28baf29c9dabb7d7f8c2bd9",
+   "admin/content/articles/summaries/agents-are-not-people.json": "828087bd8756efa30ba57fbd10d1b2849fff46522851a37727aa00d800accb0b",
    "admin/content/articles/summaries/agents-have-an-identity-now.json": "59477f83452294781244f7b0d529509c39f22f01eab3b337c2e2472353433f6c",
    "admin/content/articles/summaries/agents-need-direction.json": "3373b4051c7ecc82688b9118aa378a510f4913783fd4ae52352f4fd5585e9fe1",
    "admin/content/articles/summaries/agents-pop-in-and-out.json": "000846a772c76e084082e6538026b0569a9b04af1e3d2e538bd49c695b82e5b7",
@@ -3438,7 +3454,7 @@
    "admin/content/articles/summaries/monstream-briefing.json": "4a33955c68b0dabd2c3775c7efdd38a32da662a87754e5f5439b834b9c1ec92a",
    "admin/content/articles/summaries/more-on-coffee-than-on-ai.json": "4fb18ac9bb70a83c87b8e075c7bab76d3b3e4c416c356f129f85a6730a6cd2b9",
    "admin/content/articles/summaries/more-roles-not-fewer.json": "e2712213f0c9e683b05d89c943ec259d6cfed71d606f43648c1c8604d968f2b4",
-   "admin/content/articles/summaries/more-you-understand-the-more-you-enjoy.json": "f1defad885b9e9924c807b7379a891645017c212f848683aa6dfcd79becfe257",
+   "admin/content/articles/summaries/more-you-understand-the-more-you-enjoy.json": "772a30e33bd32ca3ee7f800e6d13e2334980ca6566235d102cddf1b3b09783f6",
    "admin/content/articles/summaries/move-the-cloud-not-the-code.json": "2b81c0f9da9ee56cf8b2d2eacc497f0716e9b9bfe46d3370f43bc4468a689bd4",
    "admin/content/articles/summaries/multica-debriefed.json": "2a3a4b3dbfd033f051d5626bfbc72c3efd75261f9d3ed8e6d4d0250d8d8fe185",
    "admin/content/articles/summaries/my-knee-score-next-steps.json": "24fa289bfc7ba41e8ccecd95d5c6006db04c7851b275f01a590db1e1cbe661cd",
@@ -3645,6 +3661,7 @@
    "admin/content/articles/summaries/the-delegation-record.json": "226f85eaab463a66cb838a416c733375f1e678c0a2cb82f5c077e66db3ec6bce",
    "admin/content/articles/summaries/the-economics-of-a-health-cell.json": "ed5bc5ab8864a84fe54d1627b9dc2d6b43297a35b86e0dab822f606f4693952d",
    "admin/content/articles/summaries/the-economics-of-a-zero-day.json": "2d5ff71e5a1f10fc7151e944741608d872dac3491ddd6f4b2770c9eee4e0e4cc",
+   "admin/content/articles/summaries/the-economics-of-attack-and-defence.json": "bac4b29b8997b58a2320d6b329ca8c11ce95d1a46476efe59f979455c4d5832e",
    "admin/content/articles/summaries/the-editors-channel.json": "b242947ef0ce86043f59c216ab3f83ebe1144ebcd78c26225c94277425d74516",
    "admin/content/articles/summaries/the-email-agentic-cell.json": "d5f52f6f689426bce9c54b861d832179b54b1025595dc160d9033e48e48d361a",
    "admin/content/articles/summaries/the-evidence-behind-four-days.json": "ae34ae1b5b800cbdabb63795b6276382d1611f083f5ef2eef433d60c49298764",
@@ -3739,7 +3756,7 @@
    "admin/content/articles/summaries/the-zen-of-knowing-the-rules.json": "7c6abd522975f242508894bdea03f64cafd2f75c9b0936daf9ce4063269914ba",
    "admin/content/articles/summaries/thirty-nine-days-for-five-books.json": "3abb5cbd8f06c29215de56b7749bc83f9ee02cee152703f3106e00c70a7dde17",
    "admin/content/articles/summaries/three-decisions-mapped.json": "874018fa7e2d7834a12c6ce325d932a5cea1e48655cbd66113b0dace64ff5620",
-   "admin/content/articles/summaries/three-doors-to-the-same-data.json": "22c048ba33167226ae407f1fe6ebf1aee76a8cf66526793ba5d08cf101a55125",
+   "admin/content/articles/summaries/three-doors-to-the-same-data.json": "4c8864f751719d8553bc476d94d015002ad19615b81f4981e01e1b2fca0a3d1d",
    "admin/content/articles/summaries/three-linkedin-pages.json": "a83ff88ea06e12d011cf117c80d45c4964bf2b46c7d30d77d6010e350dca7d99",
    "admin/content/articles/summaries/three-policies-for-an-agent.json": "402e28cf798f93fe7f7946c88eb8023d987e939875a9dcf6ba23fb12230f1c96",
    "admin/content/articles/summaries/to-focus-an-agent-contain-it.json": "a73ab6f68b6e2f2f5622003630b819a50bb72e4ddc60d238915d24e25a8c9c48",
@@ -3862,6 +3879,7 @@
    "admin/content/articles/the-delegation-record.md": "25c494c2c63a570ef0d73567687bebf37247a4ce2493d54645a41aa84172df99",
    "admin/content/articles/the-economics-of-a-health-cell.md": "a58a41d0474914856434b2b38033f98497c3c9dc7c78ec30c99a5316673a347d",
    "admin/content/articles/the-economics-of-a-zero-day.md": "6a9e6d1e40871c40bee55a4809a4cc93ec125ef6c62f68481e6357b006398881",
+   "admin/content/articles/the-economics-of-attack-and-defence.md": "8979257f085e19c67ef9a8a0484724e6ad5b85a6fd506a030352fa52e0d3f710",
    "admin/content/articles/the-editors-channel.md": "32dc27318d6a3ed89facb2976cbb55d15d5b4883f3c5b8e4496e0f7ece18862b",
    "admin/content/articles/the-email-agentic-cell.md": "b263a0b3b2311f99be898f3e5ec2ae44957a0d343aedbbf01fd4297505200e39",
    "admin/content/articles/the-evidence-behind-four-days.md": "53f3d8e05b7a4cae35d6673a554ac3fa5700f666711a3be0e1932a5ad93d8018",
@@ -3943,7 +3961,7 @@
    "admin/content/articles/the-zen-of-knowing-the-rules.md": "de649c5494fc3f6fe94aa4579b83c59148f1c13c2f387bc981ecbd37f61a46c8",
    "admin/content/articles/thirty-nine-days-for-five-books.md": "d06ed0472e24671601e45c09ba96bd64b8b4a0d2b047e27b195d79b28062e87a",
    "admin/content/articles/three-decisions-mapped.md": "57479f8e453a436bc50c827fe8106836c7b7018e44f96dc6c26b3828b98aa1ea",
-   "admin/content/articles/three-doors-to-the-same-data.md": "d5251578290171d32d8cce725c9498f6ada5948186e2f7b5bd6bff312faac98b",
+   "admin/content/articles/three-doors-to-the-same-data.md": "dec5417bf76baab7f04bf6b274ab4303dc13c7a2a351a53df99b8fcd3be1cba2",
    "admin/content/articles/three-linkedin-pages.md": "209c4c82c3229f73192aed5e011111bf763c7fb102e66c07e3a497fdb38462e1",
    "admin/content/articles/three-policies-for-an-agent.md": "16087c7d893072a35fb0e6fe65060163a929ee2d7e6ffb7b7f700d67fa0fcf8c",
    "admin/content/articles/to-focus-an-agent-contain-it.md": "6aea9fd05ac3715195dde090daed0f4a47f9b5e77d06d60ebab4bc7be3a071ee",
@@ -4121,10 +4139,10 @@
   }
  ],
  "counts": {
-  "files": 9763,
-  "pages": 2151,
-  "articles": 701,
-  "verbatim": 4759,
+  "files": 9793,
+  "pages": 2156,
+  "articles": 703,
+  "verbatim": 4777,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -4447,13 +4465,13 @@
   },
   "articles/a-grant-is-not-an-identity.html": {
    "from": "articles/a-grant-is-not-an-identity.html",
-   "sha256_source": "f5c12f814d20608718911018bd4df8bc93036719489f064436bcb60e7e0cbbc9",
-   "sha256": "3cd4213443088f031da6333e170750436114b430735128ca65969b917c0bbe02"
+   "sha256_source": "e0d4f436559215115290dc28e479f7a6a77481ac4dda7dce0efbe4d443c32b36",
+   "sha256": "4ac9a3c034f61b03cb58c03289b4a2f9c1494a84e0a8d9d9e841dea782d02d50"
   },
   "articles/a-grant-is-not-an-identity.md": {
    "from": "articles/a-grant-is-not-an-identity.md",
-   "sha256_source": "04125f220449bb97c3822203487beb012bf176a3507e817481b6ba0dec709e2e",
-   "sha256": "435d5a5ac506c8701aa87db2e4c74212ec30165fee22f3680ab89c65bb51453f"
+   "sha256_source": "30b1aa0169e0190d3f5e71e24093252b2df370d7d06410bb7bf6f28c126462b9",
+   "sha256": "dce748571d03d104faee340d7168139d5438bbdf183e7f399a2cd02745121719"
   },
   "articles/a-guide-born-in-a-storm.html": {
    "from": "articles/a-guide-born-in-a-storm.html",
@@ -5065,6 +5083,16 @@
    "sha256_source": "cb5a31a1fa3cf4844e018513d9137333af8c77929960537e41a86f09dd0bc6c0",
    "sha256": "4fee7cf8569f106b6ee5c136b7c00093aeb900602a478e58c0f72dd51b297551"
   },
+  "articles/agents-are-not-people.html": {
+   "from": "articles/agents-are-not-people.html",
+   "sha256_source": "46b8b4c71de2f0cd3d85e09cbcd4749b6f4f2e3251756eda9ac753ba6b45cebb",
+   "sha256": "e9fbae339689fe5e3d14ac67af62aef5a03028f43a14dfbd2f1e7de421247d33"
+  },
+  "articles/agents-are-not-people.md": {
+   "from": "articles/agents-are-not-people.md",
+   "sha256_source": "0883b1d17483a17fedc1ed32962f4dd066707a3362d3d841e05e3775b76fffcf",
+   "sha256": "8c2ae8561fb5ecb928ff7a659e90f8dcc02933b97db4d07d8335e239f4b6510c"
+  },
   "articles/agents-have-an-identity-now.html": {
    "from": "articles/agents-have-an-identity-now.html",
    "sha256_source": "8d2badb1533a669a0f29b926f0ce767c0f9db6cd4fb4fdac0679eba4604067a7",
@@ -5347,13 +5375,13 @@
   },
   "articles/assume-they-get-in.html": {
    "from": "articles/assume-they-get-in.html",
-   "sha256_source": "dd6cc555ea2a4cd3130f68f9a181c30c7577565fe01edb35774b6bf59370273a",
-   "sha256": "a515115ca0c56202a61dff504fc338b935440692e8eb9a44946c64938cef1a48"
+   "sha256_source": "1fb923cedb1dd0dc14e0406c0f18774bce07985c6a43b97f3061c472e8fb96b7",
+   "sha256": "6f9fd55b7836a2c3d1487c67795874559377d53ef86cb6bc8d29ae11312ee909"
   },
   "articles/assume-they-get-in.md": {
    "from": "articles/assume-they-get-in.md",
-   "sha256_source": "138c90f1aa65d2d6223ff4fdf3487da1eada3c268a789de1ce78fbeb749e09b5",
-   "sha256": "5d96a56edaa891868a4b68a6c6da0f23622002f06342524b722bdf5db134899d"
+   "sha256_source": "2262c7bcc9032da311fdea9a0722de3cd385816d848541e1a08776d9ae42a968",
+   "sha256": "d05216a4f8d8fe28c48d3c429740cf2321867e9192922f96d79a24c1f9fc1272"
   },
   "articles/atomic-cells-end-to-end.html": {
    "from": "articles/atomic-cells-end-to-end.html",
@@ -5407,8 +5435,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "621f49c5288d8b3bb3d60a3fd85658773d75716e280ae1e35b9c1b4c80c9f402",
-   "sha256": "621f49c5288d8b3bb3d60a3fd85658773d75716e280ae1e35b9c1b4c80c9f402"
+   "sha256_source": "64716f68f81dec631770f0403f65343616a90ab3efdf70a36010938ffddd93bb",
+   "sha256": "64716f68f81dec631770f0403f65343616a90ab3efdf70a36010938ffddd93bb"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -5889,6 +5917,11 @@
    "from": "articles/banners/agentics-ready-to-sell.jpg",
    "sha256_source": "c2dbd0859ac2356b9b971584b48bfab8019f1b520300bee7eb39b39b9ebce54e",
    "sha256": "c2dbd0859ac2356b9b971584b48bfab8019f1b520300bee7eb39b39b9ebce54e"
+  },
+  "articles/banners/agents-are-not-people.jpg": {
+   "from": "articles/banners/agents-are-not-people.jpg",
+   "sha256_source": "805bbc370253f988d54d6d4e2ac8793fc6acc2c07d1b710459832ece4c76b218",
+   "sha256": "805bbc370253f988d54d6d4e2ac8793fc6acc2c07d1b710459832ece4c76b218"
   },
   "articles/banners/agents-have-an-identity-now.jpg": {
    "from": "articles/banners/agents-have-an-identity-now.jpg",
@@ -7007,8 +7040,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "ba5d205b363d70442563931ff6c8705ddc9502e05c345adace6146f9cda6daa1",
-   "sha256": "ba5d205b363d70442563931ff6c8705ddc9502e05c345adace6146f9cda6daa1"
+   "sha256_source": "26278616360ada1c74b5f6d85bf9c106f81df4885b00f77fc2168eb0b8ee9fc1",
+   "sha256": "26278616360ada1c74b5f6d85bf9c106f81df4885b00f77fc2168eb0b8ee9fc1"
   },
   "articles/banners/markdown-is-compression-you-control.jpg": {
    "from": "articles/banners/markdown-is-compression-you-control.jpg",
@@ -7907,8 +7940,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "1fe8c7e8449c2123a51c1ecf0381e148cf7d9168cd54940df7b2ddf0a89b4b96",
-   "sha256": "1fe8c7e8449c2123a51c1ecf0381e148cf7d9168cd54940df7b2ddf0a89b4b96"
+   "sha256_source": "03bb92ade620555959165fa998353ff611036ceae38c506b344afa227744e3b3",
+   "sha256": "03bb92ade620555959165fa998353ff611036ceae38c506b344afa227744e3b3"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -8104,6 +8137,11 @@
    "from": "articles/banners/the-economics-of-a-zero-day.jpg",
    "sha256_source": "fdda76a31c19c39ead4385e13c7761d2aaa80cef0f7da15f5254f87b0d7b11ee",
    "sha256": "fdda76a31c19c39ead4385e13c7761d2aaa80cef0f7da15f5254f87b0d7b11ee"
+  },
+  "articles/banners/the-economics-of-attack-and-defence.jpg": {
+   "from": "articles/banners/the-economics-of-attack-and-defence.jpg",
+   "sha256_source": "08d31b2a3ab11e1e245fb135d1a2c21b97174e52a0549c786a57dc01521a780a",
+   "sha256": "08d31b2a3ab11e1e245fb135d1a2c21b97174e52a0549c786a57dc01521a780a"
   },
   "articles/banners/the-editors-channel.jpg": {
    "from": "articles/banners/the-editors-channel.jpg",
@@ -9644,6 +9682,11 @@
    "from": "articles/cards/agentics-ready-to-sell.webp",
    "sha256_source": "a7b9d01aae9e00dbf3dc22d12ab4ba4cac9f8a8670a874313fa6340092874161",
    "sha256": "a7b9d01aae9e00dbf3dc22d12ab4ba4cac9f8a8670a874313fa6340092874161"
+  },
+  "articles/cards/agents-are-not-people.webp": {
+   "from": "articles/cards/agents-are-not-people.webp",
+   "sha256_source": "d9fe8c15eee4e4db9553ab8c20b444bb71217fbfe7df1492741a848317280079",
+   "sha256": "d9fe8c15eee4e4db9553ab8c20b444bb71217fbfe7df1492741a848317280079"
   },
   "articles/cards/agents-have-an-identity-now.webp": {
    "from": "articles/cards/agents-have-an-identity-now.webp",
@@ -11790,6 +11833,11 @@
    "sha256_source": "04fed987382e1f7b6c7ad5d66d6461edc8f201f7e6e1bd49840ef047ba9ded96",
    "sha256": "04fed987382e1f7b6c7ad5d66d6461edc8f201f7e6e1bd49840ef047ba9ded96"
   },
+  "articles/cards/the-economics-of-attack-and-defence.webp": {
+   "from": "articles/cards/the-economics-of-attack-and-defence.webp",
+   "sha256_source": "9b59a2476dfd22887f1aee0d4d042187d10bf2fa33c41362feb2780f073f4399",
+   "sha256": "9b59a2476dfd22887f1aee0d4d042187d10bf2fa33c41362feb2780f073f4399"
+  },
   "articles/cards/the-editors-channel.webp": {
    "from": "articles/cards/the-editors-channel.webp",
    "sha256_source": "4f1f8c4bc6c22789bbd4a36c1409e9411c2ce491a7a0081c221b6befb7ebff8a",
@@ -12877,13 +12925,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "90535768e5153e0a0eaa51eb08d46404e24330723515f29a3aef5af636503c7a",
-   "sha256": "dfa1b059a156fd3e7e5c25659a5558da5f83b2d38e8e4b8a2c61bd2ec46668d3"
+   "sha256_source": "deb2afc98b404840b097a51cf4fa24bb29404dc6cba8c548645e190d1196d92a",
+   "sha256": "ba111d29e002499e1c98d91ede698d21580fafa5719dac2219a90120a624af58"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "8c48250d61975752a5a3e0f59e6c650e9d8a4b2f0f1ae14e0465ff1abbb3edc7",
-   "sha256": "810edf8fbd2f6802e42f86ee8e078ad2e29c9fb1283e1141ca97d9ea288905b0"
+   "sha256_source": "8f2abf2ac5e80f803af46ad62f7d6c15f0bdcf952b39ecef59243060be48181e",
+   "sha256": "c375df04b2f7e641e909992b9aecca4d3488c4dc0531de6e9a3ea18577052829"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -13147,13 +13195,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "1df1ec6ffa57b29f1ce7d3f8e46ff2c38fc62331712865197acf32eba420790f",
-   "sha256": "a9e83af22bd0adb13f538e81fe078efb562a31e1d265d20900a67da66791d060"
+   "sha256_source": "04c2cf72788dabbebbf41889da5e76c7a20d894f8dcc4307d6eb8dfebf221a1a",
+   "sha256": "b2e75c6596a51ffa76140361421f7a244b78f9c01e5f0bc685327f7f1b9a9203"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "97ce33a25006809874fb77308fa5f9752bb5a411e785aeb95c4d96d02686eb2e",
-   "sha256": "f2f3410ff73a614ed121d9597058119ff5fafb827c349634404058e980cab289"
+   "sha256_source": "9f310f8d3983602ca538fa32a67168741ba110d1b68f7136d978eda1c14b643c",
+   "sha256": "d9bb917bba496b612279b6823062b21263be03701ad18080eef88644ec10f31a"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -13397,8 +13445,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "62153c75e9251b33f3b0fc696baef13d76c854a43e82bfc6aeeb623faf1b7c78",
-   "sha256": "07d9d141ba9219e3372d385f875bbc631f59b74fffa8c9bc0e7e1f3adee2cc06"
+   "sha256_source": "b22b6c526f87b126873e2a49e1a7690439f42965e58fcc8a47b2e969c006cd8b",
+   "sha256": "fc35a869fe46fc0d0822b25c4782c1823656108f161a9d46f0b5558442178f23"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -13432,13 +13480,13 @@
   },
   "articles/five-identities-for-media-provenance.html": {
    "from": "articles/five-identities-for-media-provenance.html",
-   "sha256_source": "fcd274be8db635bea8720eb7fa5156921bc7438e9d733a23100672d037df72fb",
-   "sha256": "e1c9e3028647acf029b9687d28d73fe9f395f0a88a792dbdf3583330f598adda"
+   "sha256_source": "0b6210d5ae6644fcb11bee1cfae562a5f0f1d5fb3dcb52290aa01ea8213cdca1",
+   "sha256": "89c8fb0c87001aacc06b390d22172e79e19529930731be76621df4fd1c6051a0"
   },
   "articles/five-identities-for-media-provenance.md": {
    "from": "articles/five-identities-for-media-provenance.md",
-   "sha256_source": "1764d55b2f056aa40b475073ac80fab7caf98652cdca324be88d811fe718ae44",
-   "sha256": "2cda09b1bac37b226ec6c614bc35e23e9467afcfc9136edecf1e3a6b54f63a3c"
+   "sha256_source": "880a62e15e4554efdd1510cccbacbffab59130d50a3b6d464530344fa2fda11c",
+   "sha256": "ce7efaa4715be9c6eec5eefcca976a1c445ab067c8fe5bde1a95b5e5d4d5c572"
   },
   "articles/five-predictions-on-a-wardley-map.html": {
    "from": "articles/five-predictions-on-a-wardley-map.html",
@@ -13722,13 +13770,13 @@
   },
   "articles/give-your-agents-a-licence.html": {
    "from": "articles/give-your-agents-a-licence.html",
-   "sha256_source": "84f00b726f4200d1d428a24239eea82651221335cc691124b3d3b0557073f023",
-   "sha256": "11089caa8116a8de97f61564384eab3e8813e621fe27f3161e6d113bc9c99c96"
+   "sha256_source": "3227b9d41ff9e89d50b4a6a5d3ce865c40343368fcfc4af1d053a4f5a7194978",
+   "sha256": "b792aecbdbd527b702d3e05d6d034ab67fb9c662648632e35ce6d16960fd3be4"
   },
   "articles/give-your-agents-a-licence.md": {
    "from": "articles/give-your-agents-a-licence.md",
-   "sha256_source": "0518c27772bf170e934cc2c57b186aecf2975a334473f75582f3a1a993c5e20b",
-   "sha256": "557f2bfadba37e20aabd9febcd69ef903b725d95af388063b32844fbb5b21da1"
+   "sha256_source": "bc2f25e2dd337d023286cc36d3df481f60fd2ab654292b12719c58b9d6bf6814",
+   "sha256": "6ac852378b7f9c68f5d15c631d0a70b7639e7b31ab35ac2c8623434821333881"
   },
   "articles/glucose-in-the-air.html": {
    "from": "articles/glucose-in-the-air.html",
@@ -13832,18 +13880,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "88db49a8541f51bd9107cc530c389149cde9e9466a36842a3340a7b1bf57b6db",
-   "sha256": "e1375caa82c2bea5973a9e38945d992a30abffc9fc9c582be0658219e0019bd2"
+   "sha256_source": "7c3724dce0a812af761a46b444d1fdf8b9a5b37e60f862b98e4e5e6bc838eb6c",
+   "sha256": "b766a1bcc65737a99449ad93bc3c5a88f2e6e836f185cb591257e8eb5a1bd9d0"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "40ecca3e59e1fc76b9b3718dc618ae53d91565de43acba5c4e29ec787911d920",
-   "sha256": "edb2b07f1ed4f8997f3b13da9530cde32fd104eba2d6b7a526587a856639d632"
+   "sha256_source": "281130ebe55dc109c52a3eb139732007edbf4cf253987bee100f15a03283d965",
+   "sha256": "b4625df2d610f64b5111f54ca7236968f95d2184c4f25132e932ce0bddcc262f"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "a5f69f9a8442339f12a734808393502ab90c5b97a2513a8a1b835ab87da5756e",
-   "sha256": "ef9750f269172023e84cbc4d6f8657fdffd6ccbb9d1e9638da9be0ae60a2825d"
+   "sha256_source": "bc2f3a32ef41b3be32b7c67206db4baff7f6b4364128079594992382f191d61c",
+   "sha256": "9d5b4a6364968e27217dd7f780736d485e8487bc843153f13e01292caa0fcff2"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -14279,6 +14327,11 @@
    "from": "articles/graphs/agentics-ready-to-sell.json",
    "sha256_source": "12d2664ca40087d0796e3057a359baf4a12aebbd4c265183f7746f57c52c87ff",
    "sha256": "8652791da2424ec13150ee3f91ea7e880ca254bc75ca3943591848dd41b8034b"
+  },
+  "articles/graphs/agents-are-not-people.json": {
+   "from": "articles/graphs/agents-are-not-people.json",
+   "sha256_source": "f67fa42be6e9d335514e1a23d9d47c3d1ffb609059af3cc1d46653cfce3fda46",
+   "sha256": "c506646427c4770ece72e9ddba52fc8e657a9de9f2de44ab67ce80072b89f260"
   },
   "articles/graphs/agents-have-an-identity-now.json": {
    "from": "articles/graphs/agents-have-an-identity-now.json",
@@ -16420,6 +16473,11 @@
    "sha256_source": "ed12180f3090425830972c49736d438914555a603efd0a90025b07a8eff63e5f",
    "sha256": "ab8084d399d7f78c402305acf792c6dc339bbea77011828acf59dee14e07ebe4"
   },
+  "articles/graphs/the-economics-of-attack-and-defence.json": {
+   "from": "articles/graphs/the-economics-of-attack-and-defence.json",
+   "sha256_source": "fb68e4a3e8a756899b324fc13d5ea73e3e5440a7e60ed065695bf2989ce848d8",
+   "sha256": "f1ebc4aa50c8e4daec0a8dd1bb729c480d7ffafe5a164a6d35b01f5b95475017"
+  },
   "articles/graphs/the-editors-channel.json": {
    "from": "articles/graphs/the-editors-channel.json",
    "sha256_source": "96677e3f545e8dbdbd0eae85f4aeb1c6f8f336dfff9de7b60197c91481b28953",
@@ -17875,6 +17933,26 @@
    "sha256_source": "ce9f37fc6ad5483f9bce3f8d876ad96c9f94fee55d5f2a9a3c63b5d8749806e9",
    "sha256": "ce9f37fc6ad5483f9bce3f8d876ad96c9f94fee55d5f2a9a3c63b5d8749806e9"
   },
+  "articles/images/ae-model.webp": {
+   "from": "articles/images/ae-model.webp",
+   "sha256_source": "a7ae9a61ffbfee68063985f18c0c50300dab5670a78610925dcae2c7ade9ded4",
+   "sha256": "a7ae9a61ffbfee68063985f18c0c50300dab5670a78610925dcae2c7ade9ded4"
+  },
+  "articles/images/ae-n-fortress.webp": {
+   "from": "articles/images/ae-n-fortress.webp",
+   "sha256_source": "c769e915cf3e9862dcb1af5897b4dfe9e9559566de3678a7a65f08deeb7e807d",
+   "sha256": "c769e915cf3e9862dcb1af5897b4dfe9e9559566de3678a7a65f08deeb7e807d"
+  },
+  "articles/images/ae-n-map.webp": {
+   "from": "articles/images/ae-n-map.webp",
+   "sha256_source": "924fbd0e4f670333692450963435f478e78c9508ba73d9f34fc454f7d8ff08ce",
+   "sha256": "924fbd0e4f670333692450963435f478e78c9508ba73d9f34fc454f7d8ff08ce"
+  },
+  "articles/images/ae-n-scale.webp": {
+   "from": "articles/images/ae-n-scale.webp",
+   "sha256_source": "221445ce7a75eff5618252523f8a9e7128d808bf400a4a9eaca021a6bff35708",
+   "sha256": "221445ce7a75eff5618252523f8a9e7128d808bf400a4a9eaca021a6bff35708"
+  },
   "articles/images/ae-numbers.webp": {
    "from": "articles/images/ae-numbers.webp",
    "sha256_source": "7502155ad778b2be2521fc235842bbf3ab6da0bd6507a4356b7ba158e40c46ff",
@@ -17884,6 +17962,16 @@
    "from": "articles/images/ae-room.webp",
    "sha256_source": "c6b1d8987cb23eb9fb079737f03ac341038c95703b08f6f7d3b15a1666abf868",
    "sha256": "c6b1d8987cb23eb9fb079737f03ac341038c95703b08f6f7d3b15a1666abf868"
+  },
+  "articles/images/ae-tte.webp": {
+   "from": "articles/images/ae-tte.webp",
+   "sha256_source": "fe2c290b771ca79a459532851dec4af56550762eb9cffe0baf551c9c43381a21",
+   "sha256": "fe2c290b771ca79a459532851dec4af56550762eb9cffe0baf551c9c43381a21"
+  },
+  "articles/images/ae-wave.webp": {
+   "from": "articles/images/ae-wave.webp",
+   "sha256_source": "392c0d83b9a4bf181c561d29aba1c47b2b04466acafbb13d5a4b01c2a2570daa",
+   "sha256": "392c0d83b9a4bf181c561d29aba1c47b2b04466acafbb13d5a4b01c2a2570daa"
   },
   "articles/images/af-brief.webp": {
    "from": "articles/images/af-brief.webp",
@@ -18070,10 +18158,40 @@
    "sha256_source": "79da919a965251fb66caefc69ef75a74f96885241b8f31c50aad704b8c858b58",
    "sha256": "79da919a965251fb66caefc69ef75a74f96885241b8f31c50aad704b8c858b58"
   },
+  "articles/images/ap-class.webp": {
+   "from": "articles/images/ap-class.webp",
+   "sha256_source": "81669f485eec619c230af51ead0657c6161266ab5721b150b4a8a94533970e22",
+   "sha256": "81669f485eec619c230af51ead0657c6161266ab5721b150b4a8a94533970e22"
+  },
   "articles/images/ap-clues.webp": {
    "from": "articles/images/ap-clues.webp",
    "sha256_source": "9945f10d4c34fdd777001df2e788a467258d7fd9bacb0fc8253ca9bc0e1acc23",
    "sha256": "9945f10d4c34fdd777001df2e788a467258d7fd9bacb0fc8253ca9bc0e1acc23"
+  },
+  "articles/images/ap-layers.webp": {
+   "from": "articles/images/ap-layers.webp",
+   "sha256_source": "da76116cc140213460fb932c92cdfc5bf7a63eb6ec755c9120782bda8b92e7d0",
+   "sha256": "da76116cc140213460fb932c92cdfc5bf7a63eb6ec755c9120782bda8b92e7d0"
+  },
+  "articles/images/ap-log.webp": {
+   "from": "articles/images/ap-log.webp",
+   "sha256_source": "d54ba91b06357d618176616fa27c2703969291b1d8f1492199ff0d360131efc5",
+   "sha256": "d54ba91b06357d618176616fa27c2703969291b1d8f1492199ff0d360131efc5"
+  },
+  "articles/images/ap-n-box.webp": {
+   "from": "articles/images/ap-n-box.webp",
+   "sha256_source": "fb51ee13c5ac51f601983d2d3acfee97aa96adbab1904b84b6f9f78d31c51045",
+   "sha256": "fb51ee13c5ac51f601983d2d3acfee97aa96adbab1904b84b6f9f78d31c51045"
+  },
+  "articles/images/ap-n-drawer.webp": {
+   "from": "articles/images/ap-n-drawer.webp",
+   "sha256_source": "643cb4c8363621f2fe12d66cbaf7dc6fd1f5daa8cf986911c69b31c44118a517",
+   "sha256": "643cb4c8363621f2fe12d66cbaf7dc6fd1f5daa8cf986911c69b31c44118a517"
+  },
+  "articles/images/ap-n-thread.webp": {
+   "from": "articles/images/ap-n-thread.webp",
+   "sha256_source": "50ef1a115aaee990a904d19ce640b7d35e2653d425540a8b119324ba35e960d3",
+   "sha256": "50ef1a115aaee990a904d19ce640b7d35e2653d425540a8b119324ba35e960d3"
   },
   "articles/images/ap-stack.webp": {
    "from": "articles/images/ap-stack.webp",
@@ -30002,13 +30120,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "9f32f9bd27fa0f290534de7e9baba7e9ba06ed7d1b2a84631e6b2acb7c24b556",
-   "sha256": "70c3ecde75fe2efd049113335ab0f5ff8519432bdba0793f44d477dd3ab15192"
+   "sha256_source": "7d18fc5cfa4f76437cca37914ab41775772ea20cc9b5b9fb6269491907cd4f03",
+   "sha256": "352e49b3ef4a530bb3b040fb113779282ef25cd111c4a1f03c16fd549ca27b5b"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "5cb673c41e8d1e41f13dec9610d6b6b547c7ce54a5cc1a84261e8288d737a157",
-   "sha256": "9e504a2a2f91a02dafa7bcf508567d35804ed7c6beecb071c05e1948109225f2"
+   "sha256_source": "7163fc17786be4d8009688ce7f8d947e5a9bdfc7b5515a70f74e5f6c90bb9585",
+   "sha256": "1806a4aa85542b6a38c9ec5223a90dd79338cbae9c68b34f23cf38b27b1ed855"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -30392,13 +30510,13 @@
   },
   "articles/maintaining-the-core-platforms.html": {
    "from": "articles/maintaining-the-core-platforms.html",
-   "sha256_source": "fb00a0a5a7616f0af8ab20020d5ea39664ddf4c5f13ebc54e8b6daaa3658db2a",
-   "sha256": "55617b909c7431d74a44f58c60c990c6224e5150876434aa05895fca22ac5eb9"
+   "sha256_source": "dbd83d94268e022d12ea90c9d82714712c504c2b3dcaad1cc1b4cca0d72ce4fe",
+   "sha256": "3fc5ab9f9bd25d9c607d3c1fb32f1d6a1c871d25d8817eb01cfd9da63092a3ba"
   },
   "articles/maintaining-the-core-platforms.md": {
    "from": "articles/maintaining-the-core-platforms.md",
-   "sha256_source": "9f261ee35a90b76983381434bb34269826e6d02e6b59f5d6ea7002c5523d6439",
-   "sha256": "338dcc676fbb8e3273978937a941490cd7fb82778cc5592cdcdd58a6094e1662"
+   "sha256_source": "790dddb0e88faee0f0cba4bbe1251b048809b0850d7cd7d7634eaf91d04ef02a",
+   "sha256": "ca955fab103bfa8b0ce9c9fce4c6584f94a9d78f186f6efe4926742dfb37cc42"
   },
   "articles/markdown-is-compression-you-control.html": {
    "from": "articles/markdown-is-compression-you-control.html",
@@ -30512,12 +30630,12 @@
   },
   "articles/more-you-understand-the-more-you-enjoy.html": {
    "from": "articles/more-you-understand-the-more-you-enjoy.html",
-   "sha256_source": "a8e6fecd079411b41cde160fe3186c12b012c2395057c71858fc178077c64455",
+   "sha256_source": "fc440de292c869b1fd54c8bcb015f35d4a836182bc139af6650aeca372c72a5f",
    "sha256": "a28e7d21fd2cda736ab763708b1801beab7eb00bc0b42cd57aa995edf07ad780"
   },
   "articles/more-you-understand-the-more-you-enjoy.md": {
    "from": "articles/more-you-understand-the-more-you-enjoy.md",
-   "sha256_source": "7fb2574079f7f80d101e4d883833ebd05503ed11109490a60307c191838298e2",
+   "sha256_source": "3bafd615469adc15c5fc1cde9a68cda52969c3b7f7620fa220f7e0500fbb7a75",
    "sha256": "3944e2e5f71e9902834356d9c6306fed3cd5dddc29c81700ea05c72089261552"
   },
   "articles/move-the-cloud-not-the-code.html": {
@@ -30692,13 +30810,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "c380b79c492d0040288b0502af427dfffe29862ce8e4b4560af807cf681f6982",
-   "sha256": "3694ceaf8c00f78b0700711a36dab0afa3c8a54857745a55affbe0a33ed6f217"
+   "sha256_source": "c68c73cad042ac179160911b61cb2c100451d948058da7c366b7af544e838360",
+   "sha256": "05ce89190f78a8133a97ed03f236f463cb50ed1d6c8298b38ffcfdbbde5e27c2"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "766eb406aee08254afeb8ab3f2ea5a14e7133a87441d4906503e0aee649b16e6",
-   "sha256": "c4bfb2f842efd990766f1524f5b38d22c2baf750afdfa2eda6e872260f941c8a"
+   "sha256_source": "ceefbac9440d3e11d66b99869c3b3f3ae583d288510cfc940e87013ad8cd3202",
+   "sha256": "97985be6e97d7f1bdf9331a30eea785754c417b0c6e58cec132e7f1b767ace27"
   },
   "articles/newsroom-for-decisions.html": {
    "from": "articles/newsroom-for-decisions.html",
@@ -31062,13 +31180,13 @@
   },
   "articles/patch-for-breakfast.html": {
    "from": "articles/patch-for-breakfast.html",
-   "sha256_source": "d4da169baaf31c993c1c8ddb51d967562331b1d1c90460be72062d1690d1a554",
-   "sha256": "14159f57f6fdd6afd40abd3140446d70d0da6085552883ae20585efea7e4d095"
+   "sha256_source": "75aa67922893287d104de3fa1d787450fe957c85993f4924fb90e8bfc128d2bf",
+   "sha256": "e86022634afac1ab0f268e3adb6cfc75657ee6c85c37e9538350331b25408793"
   },
   "articles/patch-for-breakfast.md": {
    "from": "articles/patch-for-breakfast.md",
-   "sha256_source": "ed5f2eda5b835a2658f9bd98877bee45979f88e1252d641c82b31bc64fae431b",
-   "sha256": "d8abcf9b4ce5cb3721d15432bc4d0f2abc72baacb201e9cd7c686be0a2c99d57"
+   "sha256_source": "daa96f632c3ba12c5d80e48eb524d30700897072560b7183cde346b0a9c8c702",
+   "sha256": "fadf9443e2a26365eaa5fd8b6c1da0e6eb1ad1f266c031f7aa98b47a2c8ba39c"
   },
   "articles/patches-in-a-vault.html": {
    "from": "articles/patches-in-a-vault.html",
@@ -32072,13 +32190,13 @@
   },
   "articles/software-needs-a-grant-too.html": {
    "from": "articles/software-needs-a-grant-too.html",
-   "sha256_source": "63adec577434e9c3efa4eea1605f7e1efc68f74642f9d0844212c807bce5d3ac",
-   "sha256": "1a02ee722858c1d78147a8a0e7ce5f9a202e7e6ae686d3273ad76bcf3da71137"
+   "sha256_source": "4012c478c5cd253915c66fe3cb53bce5d25f868580ba3d41bb76fcf1c4ef697c",
+   "sha256": "b9cf41f9053f771fb189e73dfb922585977206b841b2e1eb2b1bd84aaa94d1fb"
   },
   "articles/software-needs-a-grant-too.md": {
    "from": "articles/software-needs-a-grant-too.md",
-   "sha256_source": "1285ca1150530bc63f0b36e0890524de41fed74d48e5cdfff6a62818d4c5bda5",
-   "sha256": "47c53e8e2230e433fc6f47b63de7c82ce0a42cbb385f93e0d99d9d8b0346e816"
+   "sha256_source": "f9f00155ed34584fa3414f2c7723162ccbe165550583c8961942de61d773a062",
+   "sha256": "f1adfda3681030ea0c68928066482a7288fe1df416f914da67cddf9a60e0b5ac"
   },
   "articles/software-vendors-as-villagers.html": {
    "from": "articles/software-vendors-as-villagers.html",
@@ -32680,6 +32798,16 @@
    "sha256_source": "2d264d481a547c580295941ba05335e60f862cbd6a4a8510ce393f858a0d31bc",
    "sha256": "3bd224be926343c306179747ee3d3afd7408e70d4a7cef5e4569c83a91c2acc2"
   },
+  "articles/the-economics-of-attack-and-defence.html": {
+   "from": "articles/the-economics-of-attack-and-defence.html",
+   "sha256_source": "4a6b47a9ee8323a3e22bb1790a581ee2a2617b9cb67a3f87a5bdc0b149baab90",
+   "sha256": "447dd69ebcd6b089277ad9fc730e826118c4a881cde714caeaef4cde6c3c62ac"
+  },
+  "articles/the-economics-of-attack-and-defence.md": {
+   "from": "articles/the-economics-of-attack-and-defence.md",
+   "sha256_source": "4ee267b6111e53dd44e5e123c773630dd42dcb0c3e78cf1b3726ef05376a7b00",
+   "sha256": "70ab07c7a9a4ef3ac2743126955e464e1c1aea31e61f6cd93d7fb70b57094b92"
+  },
   "articles/the-editors-channel.html": {
    "from": "articles/the-editors-channel.html",
    "sha256_source": "c77a2efb0f5a658a72948e983517f7bfff7a9eb70c11e928b8a348d851e521b8",
@@ -33082,13 +33210,13 @@
   },
   "articles/the-next-generation-of-tools.html": {
    "from": "articles/the-next-generation-of-tools.html",
-   "sha256_source": "b1be2a44247238643a35b3ed60a6d681348f6bbd061cec8e2f21b7d08b261743",
-   "sha256": "33331dd27056a80f281a12f6026f449244bd42c484e12951836a9554d54eb721"
+   "sha256_source": "39775c064a6681f1873edf724cff871e4e7f2e3f2797379450eec78729450ec1",
+   "sha256": "ff687f8f2c24e4cca2d1492e5b8f1b9703640207380bf222760a42aba92ed30e"
   },
   "articles/the-next-generation-of-tools.md": {
    "from": "articles/the-next-generation-of-tools.md",
-   "sha256_source": "dd7eb3278785d01667b3b5e6aa2c198ab5ccf30a6287fa5751425a649c906195",
-   "sha256": "1b6a77538bb136249fbef6d509ff1674618de4237d63edf2877676a9c38bb8df"
+   "sha256_source": "0f0bbd84693358ac98e0c2bf96e08a3af1f492ddfe181cac6cee47e4bf4f2216",
+   "sha256": "8bac8d9acc29ea0d6384112f79ea2905dbb5fb17ea8efcd6b2e301450803ef66"
   },
   "articles/the-no-server-startup.html": {
    "from": "articles/the-no-server-startup.html",
@@ -33622,12 +33750,12 @@
   },
   "articles/three-doors-to-the-same-data.html": {
    "from": "articles/three-doors-to-the-same-data.html",
-   "sha256_source": "aa0f898b87c8d7eed30b4d99ac6ef33e468a937d2d7e4158942ad8f900db882e",
+   "sha256_source": "68aaffc7f779fe62973600e90eec812f080ffda4e6d4b663c50dd7cc70d6e81d",
    "sha256": "0268e4705f34b180639673296c71b7540b5b2cd5026de7351015ff1e3f65639a"
   },
   "articles/three-doors-to-the-same-data.md": {
    "from": "articles/three-doors-to-the-same-data.md",
-   "sha256_source": "2947500bf9d4467a52d13edaada64297112e9672ff09d3db9f4098b7bea8db63",
+   "sha256_source": "2d94e478247b1d57e47e0acbbc10d2e5b74cc4869c9fba19d2592ec1e986634e",
    "sha256": "0d3ffbe853064e7e8d13d1ef4b81d5082fae2354336cd71aa0063c7b5e0c2dd6"
   },
   "articles/three-linkedin-pages.html": {
@@ -35429,6 +35557,16 @@
    "from": "articles/versions/agentics-ready-to-sell/v1.2.0.md",
    "sha256_source": "027dcd207fe6953fe831e2c29b3f5af9ba72943ac53881311017445746185638",
    "sha256": "494b598b691573a6f8613572ef314ce218d16d5f9f2bdf9418603f12c2445c43"
+  },
+  "articles/versions/agents-are-not-people.html": {
+   "from": "articles/versions/agents-are-not-people.html",
+   "sha256_source": "50ff0c2d110c18b1ca5cbed172be3ba14fbe174fe4ee4938249c2cffad3130c3",
+   "sha256": "86fc7f6d5077fd8385b481fadd2c44e424419949eec4e4f1ca6f06d03d69672d"
+  },
+  "articles/versions/agents-are-not-people.md": {
+   "from": "articles/versions/agents-are-not-people.md",
+   "sha256_source": "bfac69e102d41949624bae5e895594493587c1d38ca3109d8a61f1bf257df42e",
+   "sha256": "e2fb7a9538723e6fa1ffd1a30a414c53e3ea0efe6ba0f062d0e7e52b49b264c4"
   },
   "articles/versions/agents-have-an-identity-now.html": {
    "from": "articles/versions/agents-have-an-identity-now.html",
@@ -37452,13 +37590,23 @@
   },
   "articles/versions/five-identities-for-media-provenance.html": {
    "from": "articles/versions/five-identities-for-media-provenance.html",
-   "sha256_source": "c15d896551d4655865b78922983debae56500127c4b9a81c770c20ba14145cc6",
-   "sha256": "8c7f913fe6f73944c3bc97196426ba303952f794a1b9c8c78c3902d8184dc507"
+   "sha256_source": "8dd4213bed538a735f0ffeed9f9eb86f34fb9cee785636171deaa607e0afda4e",
+   "sha256": "d44b02c43cd72a98df58109f91c6d0361e741426ce1ff94b49c1d6a2dfcf4285"
   },
   "articles/versions/five-identities-for-media-provenance.md": {
    "from": "articles/versions/five-identities-for-media-provenance.md",
-   "sha256_source": "eb9edeafc81f7d096ccb9a830474809045de75453d7e0838bf1c011a1ad7b5c0",
-   "sha256": "3a154c42512385dfbf5de2736022c1d1e31b7be859a0cdd64f68d262eef29ee7"
+   "sha256_source": "fccfddaa69ffc57572362a386586960b17b474cbb21556ec2d0b3cc61ef2c0aa",
+   "sha256": "d6924e1e0cbaefca1646148b4df568cc223620d680b3b61ae5781db270584fdc"
+  },
+  "articles/versions/five-identities-for-media-provenance/v1.1.0.html": {
+   "from": "articles/versions/five-identities-for-media-provenance/v1.1.0.html",
+   "sha256_source": "6a4ad22086d829e8e3db925d5e5f12f0e68b15a64dc22cde418137b5b6dc5f7f",
+   "sha256": "2802ef1b4229e8b668d27d0560f8840e6eef5265358e316cc31cb58697c08e43"
+  },
+  "articles/versions/five-identities-for-media-provenance/v1.1.0.md": {
+   "from": "articles/versions/five-identities-for-media-provenance/v1.1.0.md",
+   "sha256_source": "03020d6212ad0009c590a1077a1011a85cc339a21d5087386e971bf5103caf58",
+   "sha256": "890c6ad69dc2e07069c9eaad5a55b593fb0259f37be252a51b183e882cdb1ba7"
   },
   "articles/versions/five-predictions-on-a-wardley-map.html": {
    "from": "articles/versions/five-predictions-on-a-wardley-map.html",
@@ -39852,13 +40000,13 @@
   },
   "articles/versions/more-you-understand-the-more-you-enjoy.html": {
    "from": "articles/versions/more-you-understand-the-more-you-enjoy.html",
-   "sha256_source": "9494e88d047f0c5c1a96364f975128232cfffb7c1e6240e5fcec5c4edee53280",
-   "sha256": "c35c38d7f43411f09855a2d9a56e85a7a7888f5e46c62229e9216032129332a4"
+   "sha256_source": "589f77071aff3765418593e6c1e632db426d4505d5212b30fb22156a3ed7a64c",
+   "sha256": "71298cca9b1f1b49f26d8d8200a4967ed0b1007c84bdb8b9c87c63d1ddaed8f6"
   },
   "articles/versions/more-you-understand-the-more-you-enjoy.md": {
    "from": "articles/versions/more-you-understand-the-more-you-enjoy.md",
-   "sha256_source": "4a6ee580b9919ac26c4e82aae15660035a7b919f7a7204e2e104360d343a7f2c",
-   "sha256": "951140671bae1f33abc64ada75271a455e55f8aba62a821586705f3850f414b7"
+   "sha256_source": "c65220693edb50a029e51e0b83cac69e21a776819d9c2df327ef3c2e05443c8f",
+   "sha256": "b05c7f6f89446d46b8e35b9b0b287ada1fe6f72e701e88c512ee4f3b240e75f3"
   },
   "articles/versions/move-the-cloud-not-the-code.html": {
    "from": "articles/versions/move-the-cloud-not-the-code.html",
@@ -43970,6 +44118,16 @@
    "sha256_source": "361c533bbcd49321beb49cdfc4d5922e7fe540e0bafb956e53d4f20b4af1a317",
    "sha256": "a14e5c9ac4710c10733e5b3297718625da1cf14296f206a914d20c6dc5ee3594"
   },
+  "articles/versions/the-economics-of-attack-and-defence.html": {
+   "from": "articles/versions/the-economics-of-attack-and-defence.html",
+   "sha256_source": "31a25a77aaf34e4d9f53ed8fd0285a0328e35fb985e73d859c1c4beb5575614e",
+   "sha256": "37a0ffe66c4e3f36869c74b0588c1ee32681da237b4f66a7e19ad833b98a55f2"
+  },
+  "articles/versions/the-economics-of-attack-and-defence.md": {
+   "from": "articles/versions/the-economics-of-attack-and-defence.md",
+   "sha256_source": "a826061c02309d04e39b75ceac7f2376cad79a88d583f9f93c11bd63921c9c73",
+   "sha256": "9a2216d26960de62bd0c4ad1df6b65afb39ac657b46ad1282291bcb2d3cc460d"
+  },
   "articles/versions/the-editors-channel.html": {
    "from": "articles/versions/the-editors-channel.html",
    "sha256_source": "27e0cbf7052b4fe79cd799412a6fbd633ba29c0e5d1142d7846c659b5457146f",
@@ -45932,13 +46090,13 @@
   },
   "articles/versions/three-doors-to-the-same-data.html": {
    "from": "articles/versions/three-doors-to-the-same-data.html",
-   "sha256_source": "7dcac1f6f038f0ca4623bc33c181b66df80b1c36791d63fccc2aa6cad4add92b",
-   "sha256": "16a34edc66aec1dc6f636298e14cd8f222a4e5531366638b5cc6f1121630eef6"
+   "sha256_source": "2d8c6ddca63e45f08c741f0e8dd9613ba17faa891d03dda5362c54ea91003cfc",
+   "sha256": "4f62776ffef3ac356d73301a0c4a9c4913afbbc7f9abadbe019f75a30ad178b4"
   },
   "articles/versions/three-doors-to-the-same-data.md": {
    "from": "articles/versions/three-doors-to-the-same-data.md",
-   "sha256_source": "3672df308ff43da80da79f302bb30754de58634aac7df81a8d0a4493620b0639",
-   "sha256": "0caf788bb3249043e90002b8d9746dc3a138466e66d10faa11f5a48798b20f75"
+   "sha256_source": "555f612c498ea841192ad5b24b5315f7a36460feb608a15d4745aa1a63856600",
+   "sha256": "8fae62fa7b15c8b139badf91c9fa7259f47db00188a087f78d1137323523acf0"
   },
   "articles/versions/three-linkedin-pages.html": {
    "from": "articles/versions/three-linkedin-pages.html",
@@ -48267,13 +48425,13 @@
   },
   "articles/what-can-your-agent-reach.html": {
    "from": "articles/what-can-your-agent-reach.html",
-   "sha256_source": "3c942964fdae05a97d65349f40d0c675d148c971ebfb971ce0ff8ad2c199b402",
-   "sha256": "f98a0ba929293b6301e1467654595dd17892950712d4852296b69562b37dd137"
+   "sha256_source": "417c92b9b1bccb53619231aff0107dac36f1c1a12a43f33e5925b172a9c975ce",
+   "sha256": "045cabb889742bf3623d272f4c742688b25e69d0fc0182a82d9d28fb4c103670"
   },
   "articles/what-can-your-agent-reach.md": {
    "from": "articles/what-can-your-agent-reach.md",
-   "sha256_source": "cbe9132343ea013aa850392c51b89f6e0a791540b379ffa791926af534116b7e",
-   "sha256": "3a555004e4e25f266a3ce7cce080aed017f29fdd7362f5c00c6bbe8bc1d3cd6a"
+   "sha256_source": "eb28a910707aa97f337c30ad36777a8ad306be3122dda3d5b2589d3fab713183",
+   "sha256": "ea564d181482fd259db981a93f133e4686b143287eae4ac1d47a5b4902b5894f"
   },
   "articles/what-if-an-agent-loses-its-workspace.html": {
    "from": "articles/what-if-an-agent-loses-its-workspace.html",
@@ -48637,13 +48795,13 @@
   },
   "articles/who-will-fix-your-mess.html": {
    "from": "articles/who-will-fix-your-mess.html",
-   "sha256_source": "d703816b241a2a7ddfb3e61590e850d72e486b7b3a0294d4355e01ca1d3fab79",
-   "sha256": "13820c0e4911afed0198821231637f1b7497ad70b52a6a01b185159f962f51c5"
+   "sha256_source": "80bc1395c6c2cc5f9ffaeaa7c78516d1198e509bf4c8d60f63d96a3731420339",
+   "sha256": "3d4d78cc2f2384e0d90d1db2185fae2f7f7ca0b14824e955a27a208656983846"
   },
   "articles/who-will-fix-your-mess.md": {
    "from": "articles/who-will-fix-your-mess.md",
-   "sha256_source": "f366aeecd36a97251258e3a27996461f078591a47e9175acb8fe61056df2654b",
-   "sha256": "bd58355081302dfb0649bb295a818f50fd1a8d74aa54f37198c441f4c5fd1829"
+   "sha256_source": "ec29158e72218c1a5932bb470388d12611dbedcf19cea60e2cb4bbfb8eda04ce",
+   "sha256": "36222a0ae302c4ee0766a9881187acecd04436014de227baf9c595a4c19a2653"
   },
   "articles/who-will-game-the-reading-meter.html": {
    "from": "articles/who-will-game-the-reading-meter.html",
@@ -49475,13 +49633,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "f289b0ea91e0c07412aa575348e6a35acba44764b9e115e70b1f937ac6d855cd",
-   "sha256": "97644d005d96c3f52a7d16bd85e09c7aad7da8df54aba4e7b6bdcaae7ed05d0d"
+   "sha256_source": "0ba10a5436b5dec401121e095fe3d850a4f8d9bea668a0612f50a8d9cb8db750",
+   "sha256": "b8b3d43db9db7e0a79761e25553a612625e9afb7feeed1b542bf7e226858b198"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "b7b1bd0efd0daf83af25c62de36d18685708396035d9c9f31e7501c8ad58550a",
-   "sha256": "26bd3185f7a9406c00f83258d7a5ef23896d1bdf084b9ccb7a0f92b170d7053d"
+   "sha256_source": "f1ebfe918393d3b8861f5adbb54b636318d69d343cb092d341aa6ae44ed3390f",
+   "sha256": "c00b51b2c037803dd720098d070f9a19194f6e6e8563dc51399015fc3660c9e4"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -49575,8 +49733,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "9b9a6bcbb272941aa502d7d6c79c79a1463a515d1ea8a3c751bc3529b611c6d0",
-   "sha256": "0e8c61219539835991b1b3c7f08efe7da2916e5ad38b03ebac616c344707fe2a"
+   "sha256_source": "1ff33c3669e27008b6ef5e36a688435fb9d6d9c244976ae07920172aa876d244",
+   "sha256": "b970254992bbbf0f4a5cbd0088ad73d8b2f5faef756c18fb91b2759239a81312"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -50012,6 +50170,11 @@
    "from": "og/agentics-ready-to-sell.jpg",
    "sha256_source": "e7583a554cf26bdc44a887d72ca4c2a8fe199115f74d1d7b5a6e809a00791550",
    "sha256": "e7583a554cf26bdc44a887d72ca4c2a8fe199115f74d1d7b5a6e809a00791550"
+  },
+  "og/agents-are-not-people.jpg": {
+   "from": "og/agents-are-not-people.jpg",
+   "sha256_source": "0e0ec0ad8a2c735d05f49ee117b7475541c61396c841946f0c40406e47e3d3b3",
+   "sha256": "0e0ec0ad8a2c735d05f49ee117b7475541c61396c841946f0c40406e47e3d3b3"
   },
   "og/agents-have-an-identity-now.jpg": {
    "from": "og/agents-have-an-identity-now.jpg",
@@ -52157,6 +52320,11 @@
    "from": "og/the-economics-of-a-zero-day.jpg",
    "sha256_source": "8d032a1493332e2a5e5254960cf1aa50c0c27160a87ec0ba65d05079d24b0995",
    "sha256": "8d032a1493332e2a5e5254960cf1aa50c0c27160a87ec0ba65d05079d24b0995"
+  },
+  "og/the-economics-of-attack-and-defence.jpg": {
+   "from": "og/the-economics-of-attack-and-defence.jpg",
+   "sha256_source": "611e07db9dc718928a334a9d3c337ca95d28c79abea0ba61640c6a085d8ee380",
+   "sha256": "611e07db9dc718928a334a9d3c337ca95d28c79abea0ba61640c6a085d8ee380"
   },
   "og/the-editors-channel.jpg": {
    "from": "og/the-editors-channel.jpg",
