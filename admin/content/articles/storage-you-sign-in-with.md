@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others. For each provider we checked four things from its own documentation, and tested one by hand. Can a page sign the user in without a secret on a server? Will the provider's API answer a browser on another website (CORS)? Is there a narrow permission, such as a folder only the app can see? And can the app create a share link, with an expiry or a password? Google Drive, Microsoft OneDrive and Dropbox pass all four, each with its own catch. Yandex Disk passes with public links only. Zoho WorkDrive works with an older sign-in flow and no narrow permission. Box and GitHub need a client secret, so a server; pCloud blocks link creation from web apps; Nextcloud has no PKCE and blocks cross-site requests by default. iCloud, Proton Drive and MEGA are not open to this today. Amazon S3 is a different model, for companies that bring their own bucket. In every case it is the user who grants access, to their own storage, and we use what each platform provides.
-version: v999.0.0
+version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, oauth, pkce, cors, google-drive, onedrive, dropbox, yandex-disk, box, nextcloud, s3, client-side, sovereign-web, article
 status: published

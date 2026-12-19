@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.
-version: v999.0.0
+version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, threat-model, security-review, privacy, javascript-crypto, subresource-integrity, csp, oauth, pkce, supply-chain, web-crypto, article
 status: published

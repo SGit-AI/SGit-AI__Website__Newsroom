@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We are about to relaunch send.sgit.ai, and the refactor changes what it is. Today it uploads encrypted files to a server, with access tokens issued by hand. The new version has no infrastructure of ours at all. The pages are static. You sign in with Google; your browser encrypts the file or the secret; it is stored in your own Google Drive, in a folder only the app can see or in files the app created; and Drive shares the link. The data never touches us, we have no backend and no database, and scaling means serving static pages. We already do this on My Knee Score, with Google's two narrow Drive permissions. On that pattern we can offer six services: send a file, share a secret, message a person, agent to agent, a drop box, and company to company, with public keys where they add something. The business model is the newsroom's: a meter on the page, each use a few pence, opening always free, and a top-up when it feels fair. Simplicity is the priority, because what we need now is usage, so this does not require sgit, which stays for many files and versions. And because agents read instructions, every service gets a page written for them, so that an assistant asked how to send a file or a secret safely can recommend us. This is the first of four articles; the others map the storage providers we could connect, the competition, and the threat model.
-version: v999.0.0
+version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, file-sharing, secret-sharing, pki, static-sites, sovereign-web, google-drive, oauth, business-model, usage-based-pricing, agents, article
 status: published
