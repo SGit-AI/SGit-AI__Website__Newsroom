@@ -14,7 +14,7 @@ For publishers, journalists and anyone thinking about the future of news
 
 For the last two months I have been writing about where publishing could go: readers who pay for what they actually read, after they have read it; personas instead of profiles; stories kept as evidence; agents as readers, and as part of the newsroom. On 11 October it stopped being a set of articles, and I wrote the first version of this page to say so. In the week since, this site shipped more than in the month before: the meter now charges for what you read rather than how far you scroll, an article remembers what you have read and folds it away when you come back, every article can be reviewed on the record, and your reading follows you between devices in a vault only you can open. So this page is now built with every release, from the same register of features the rest of the site uses, and it keeps its own version history. It is a first version of a newsroom: parts are rough, and the workflow changes most days. But the mechanism is live, end to end, and I would rather you try it than read about it.
 
-*This page: **v2.0.0**, 18 Oct 2026, [every version and what changed](versions/index.html). Built with newsroom.sgit.ai v999.0.0: 705 articles, 20 features a publisher can use today, the newest article 19 Dec.*
+*This page: **v2.0.0**, 18 Oct 2026, [every version and what changed](versions/index.html). Built with newsroom.sgit.ai v999.0.0: 706 articles, 20 features a publisher can use today, the newest article 19 Dec.*
 
 [Open newsroom.sgit.ai](../index.html). No sign-up. You start with £5.00 of free credit, kept in your own browser.
 
@@ -83,7 +83,7 @@ The newest pieces on how news gets paid for, answers to the industry, and how re
 - [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](../articles/a-pa-for-my-attention.html), 14 Dec. My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.
 - [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](../articles/slop-is-not-journalism.html), 12 Dec. AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
 
-And 4 in the last week on [how this newsroom runs](../sections/publishers/index.html#method), the newest [To focus an agent, contain it](../articles/to-focus-an-agent-contain-it.html).
+And 5 in the last week on [how this newsroom runs](../sections/publishers/index.html#method), the newest [Poppy and Mizal](../articles/poppy-and-mizal.html).
 
 ## Why I think this is worth your time
 

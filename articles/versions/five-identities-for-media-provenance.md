@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-19 | minor | 3,241 | +82 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](five-identities-for-media-provenance/v1.1.0.md) · [current](../five-identities-for-media-provenance.md) |
+| **v1.1.0** | 2026-12-19 | minor | 3,241 | +82 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`9f0987438`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f098743820efb229f71bdfa9d43fd0c2070af88) | [what changed](five-identities-for-media-provenance/v1.1.0.md) · [current](../five-identities-for-media-provenance.md) |
 | **v1.0.0** | 2026-12-18 | published | 3,159 | first published | [`33973d503`](https://github.com/SGit-AI/SGit-AI__Website/commit/33973d50358e567a51742d4e19139bd94acd0022) |  |
 
 [← Back to the article](../five-identities-for-media-provenance.md) · [All articles](../index.md)

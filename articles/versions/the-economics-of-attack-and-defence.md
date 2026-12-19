@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 2,521 | first published | this release | [current](../the-economics-of-attack-and-defence.md) |
+| **v1.0.0** | 2026-12-19 | published | 2,521 | first published | [`9f0987438`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f098743820efb229f71bdfa9d43fd0c2070af88) | [current](../the-economics-of-attack-and-defence.md) |
 
 [← Back to the article](../the-economics-of-attack-and-defence.md) · [All articles](../index.md)
 

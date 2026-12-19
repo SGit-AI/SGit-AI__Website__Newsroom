@@ -1,0 +1,122 @@
+{
+  "slug": "poppy-and-mizal",
+  "teaser": "Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence",
+    "startups-and-strategy"
+  ],
+  "core_idea": "The Personal Agent Protocol lets a person's agent discover a company through one file, sign in on the company's own page with scopes the person chooses, and keep one signed session across APIs, web pages and company agents; Mizal brings this to publishers, and it meets our work on grants, agent identity, three doors and provenance.",
+  "nodes": [
+    {
+      "id": "poppy",
+      "label": "Poppy",
+      "kind": "artefact",
+      "summary": "Personal Agent Protocol 1.0, Sierra and Meta."
+    },
+    {
+      "id": "file",
+      "label": "poppy.json",
+      "kind": "method",
+      "summary": "One discovery file per company."
+    },
+    {
+      "id": "scopes",
+      "label": "Scopes chosen by the person",
+      "kind": "concept",
+      "summary": "Sign in on the company page, choose access."
+    },
+    {
+      "id": "mizal",
+      "label": "Mizal",
+      "kind": "example",
+      "summary": "Subscribers connect content to their agents."
+    },
+    {
+      "id": "fit",
+      "label": "Our fit",
+      "kind": "claim",
+      "summary": "Grants, on behalf of, three doors, provenance."
+    },
+    {
+      "id": "together",
+      "label": "Six proposals",
+      "kind": "question",
+      "summary": "From a newsroom poppy.json to a joint piece."
+    }
+  ],
+  "edges": [
+    {
+      "from": "file",
+      "to": "poppy",
+      "rel": "example-of"
+    },
+    {
+      "from": "scopes",
+      "to": "poppy",
+      "rel": "depends-on"
+    },
+    {
+      "from": "mizal",
+      "to": "poppy",
+      "rel": "depends-on"
+    },
+    {
+      "from": "fit",
+      "to": "poppy",
+      "rel": "compared-with"
+    },
+    {
+      "from": "fit",
+      "to": "together",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "agents-are-not-people",
+      "three-doors-to-the-same-data",
+      "five-identities-for-media-provenance",
+      "what-can-your-agent-reach",
+      "a-grant-is-not-an-identity"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "MCP standardises access to tools, and Poppy standardises the relationship between my personal agent and the publisher",
+      "why": "Florent Daudens, Substack, 18 December 2026."
+    },
+    {
+      "text": "Let your subscribers connect your content to their AI agents.",
+      "why": "Mizal."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pp-n-door.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pp-n-door.webp",
+      "caption": "At a publisher's door, a person hands a small agent a key cut for one room. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pp-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pp-flow.webp",
+      "caption": "Poppy in four steps: find the file, sign in on the company's page, choose scopes, one signed session.",
+      "kind": "1600"
+    },
+    {
+      "file": "pp-fit.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pp-fit.webp",
+      "caption": "Where Poppy and our work meet: the same ideas, one from the company's side and one from the person's.",
+      "kind": "1600"
+    },
+    {
+      "file": "pp-n-bridge.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pp-n-bridge.webp",
+      "caption": "A newsroom and a reader's agent on two banks, joined by a bridge of signed planks. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

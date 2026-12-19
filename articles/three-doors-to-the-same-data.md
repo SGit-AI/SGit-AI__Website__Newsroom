@@ -112,6 +112,7 @@ Vaults & methodSite & engineeringAgents & policy[This article as a graph →](gr
 
 ### Continued by
 
+- [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](poppy-and-mizal.md) Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.
 - [The more you understand, the more you enjoy: why I love padel, why getting better means going back to basics, and a brief for a padel journal of my own](more-you-understand-the-more-you-enjoy.md) Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.
 
 [All articles](index.md) · [All graphs](graphs.md)
