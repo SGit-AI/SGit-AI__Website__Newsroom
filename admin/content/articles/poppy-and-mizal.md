@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Florent Daudens, co-founder of Mizal, posted that after MCP there is a second protocol to watch, Poppy, the Personal Agent Protocol, and that it could make connecting personal agents to journalism much easier. I asked for a debrief. Poppy is an open standard from Sierra and Meta, version 1.0 published on 14 November 2026 under the Apache License 2.0, with more than 100 partners. A company publishes one file at /.well-known/poppy.json; a person's agent reads it, learns what APIs, web pages and company agent are on offer, and the person signs in on the company's own page and chooses what access to grant. One signed session then covers API calls, web pages and conversations, with a different user ID at each company. Meta's Muse looks for it on every site, according to Sierra. Mizal helps publishers let subscribers connect their content to their own agents, and has benchmarked how personal agents handle sign-in on news sites. This fits our work closely: grants not standing access, agents as non-human identities acting on behalf of a person, three doors to the same data, and signed provenance. This debrief sets out what Poppy and Mizal are, where they meet our work, and six ways we could work together, for me to decide on.
-version: v999.0.0
+version: v0.14.366
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, poppy, personal-agent-protocol, mcp, publishing, journalism, identity, grants, oauth, mizal, debrief, article
 status: published

@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A friend ended his feedback on our provenance article with a request: an article on the economics of attack and defence, and on AI in a legacy codebase, "as we see the Artex meltdown". I looked for a meltdown. I did not find an event by that name, but I found a month that fits the description. Since Portugal's SIS warned about ARTEX on 30 November, the FBI has counted over 1,600 exposed ARTEX consoles, CISA has responded to "numerous incidents", and a flaw in classic ASP.NET patched on 8 December was mass-exploited within hours, with Microsoft observing ARTEX in many of the attacks; Huntress counted 3,374 servers at about 3,051 organisations by that Friday. The UK's NCSC says what is being exploited is not new: it is "unmitigated weaknesses that are often the result of years of technical debt". This is the economics. AI has cut the attacker's cost per attempt, so every weakness left in old code is now worth exploiting. The bill for decades of deferred maintenance is being collected. But the same models can read, map and fix that code: Anthropic's partners found more than ten thousand high or critical vulnerabilities, Google reports 80 percent of migration edits written by AI, and Amazon says it saved 4,500 years of upgrade work. The limit is no longer finding the problems. It is whether anyone pays to fix them.
-version: v999.0.0
+version: v0.14.366
 license: https://creativecommons.org/licenses/by/4.0/
 tags: security, economics, ai, artex, legacy-code, technical-debt, vulnerabilities, patching, modernisation, article
 status: published
