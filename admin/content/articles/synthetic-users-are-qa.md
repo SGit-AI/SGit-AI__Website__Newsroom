@@ -4,7 +4,7 @@ date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We have used synthetic users for two months: invented visitors, each run by its own agent, driving a real browser through a site one screenshot at a time. They have found things every test had missed, from a product not named where it was sold to a JavaScript error on every page. But running them against the website is the smallest part of what they can do. Synthetic users are what QA should be doing: acting as the user. QA should write their briefs. They should catch broken workflows, replay every known bug and security issue until it is fixed, follow the documentation step by step and take its screenshots, guide readers like our Sherpa, and rehearse outreach. Their personas should cover not only roles but how people behave: the expert, the person with no time who just wants to send a file, the worried one, the one who cares about usability far more than security, which is a large part of our market. And each synthetic user should carry its own key pair, even a temporary one, signed by whoever created it, so we can tell their traffic from a person's and know whether it came from our website, GitHub Actions or a laptop. This article is also the brief for the agent that runs them.
-version: v999.0.0
+version: v0.14.367
 license: https://creativecommons.org/licenses/by/4.0/
 tags: synthetic-users, qa, personas, testing, documentation, pki, agent-identity, google-sign-in, google-drive, ux, brief, article
 status: published
