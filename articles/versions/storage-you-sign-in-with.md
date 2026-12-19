@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 1,990 | first published | this release | [current](../storage-you-sign-in-with.md) |
+| **v1.0.0** | 2026-12-19 | published | 1,990 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) | [current](../storage-you-sign-in-with.md) |
 
 [← Back to the article](../storage-you-sign-in-with.md) · [All articles](../index.md)
 

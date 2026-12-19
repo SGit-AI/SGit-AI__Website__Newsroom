@@ -55,6 +55,182 @@
   ],
   "articles": [
     {
+      "slug": "the-junior-myth",
+      "title": "The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against",
+      "date": "2026-12-19",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-junior-myth.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-junior-myth.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-junior-myth.webp",
+      "teaser": "AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "ai",
+        "jobs",
+        "juniors",
+        "entry-level",
+        "interns",
+        "hiring",
+        "productivity",
+        "apprenticeship",
+        "jevons-paradox",
+        "labour-market",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "jobs-that-never-scaled",
+        "hire-people-to-lead-the-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "jm-n-workshop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-n-workshop.webp",
+          "caption": "An apprentice directs robot helpers at the drafting table; the mentor points at the plan. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "jm-gains.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-gains.webp",
+          "caption": "Three field studies, one pattern: the gains from AI are larger for the less experienced and less skilled.",
+          "kind": "1600"
+        },
+        {
+          "file": "jm-hiring.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-hiring.webp",
+          "caption": "What employers say in public: several growing the junior pipeline because of AI, one expecting fewer staff.",
+          "kind": "1600"
+        },
+        {
+          "file": "jm-n-stairs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-n-stairs.webp",
+          "caption": "Robots take the old ladder away; a wide new staircase carries more people higher. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "jm-evidence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-evidence.webp",
+          "caption": "The data for and against: hiring of young workers is down in exposed jobs; the wider picture is mixed.",
+          "kind": "1600"
+        },
+        {
+          "file": "jm-tellers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-tellers.webp",
+          "caption": "ATMs cut the tellers needed per branch from 20 to 13, and banks opened 43% more urban branches.",
+          "kind": "1600"
+        },
+        {
+          "file": "jm-new-job.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-new-job.webp",
+          "caption": "The junior job before and after AI: less drudge work, more ownership, with learning made deliberate.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-junior-myth",
+        "teaser": "AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence",
+          "agents-and-policy"
+        ],
+        "core_idea": "The idea that AI removes junior jobs mistakes the job for its tasks: AI helps the less experienced more, so a junior with AI can be given real responsibility earlier, and some employers are hiring more juniors because of it, while studies of young workers in exposed jobs show fewer hires and learning becomes the risk to design for.",
+        "nodes": [
+          {
+            "id": "myth",
+            "label": "The junior myth",
+            "kind": "claim",
+            "summary": "AI does the junior work, so the jobs go."
+          },
+          {
+            "id": "gains",
+            "label": "Bigger gains for juniors",
+            "kind": "claim",
+            "summary": "27% to 39% against 8% to 13%."
+          },
+          {
+            "id": "hire",
+            "label": "Employers hiring more juniors",
+            "kind": "example",
+            "summary": "IBM, Cloudflare, Shopify."
+          },
+          {
+            "id": "against",
+            "label": "Fewer young hires",
+            "kind": "claim",
+            "summary": "Stanford 19% below trend; Harvard 9%."
+          },
+          {
+            "id": "jevons",
+            "label": "Cheaper work, more of it",
+            "kind": "concept",
+            "summary": "Tellers, spreadsheets, software."
+          },
+          {
+            "id": "learning",
+            "label": "Learning by design",
+            "kind": "method",
+            "summary": "Use AI to understand, not only to produce."
+          }
+        ],
+        "edges": [
+          {
+            "from": "gains",
+            "to": "myth",
+            "rel": "contrasts"
+          },
+          {
+            "from": "hire",
+            "to": "myth",
+            "rel": "contrasts"
+          },
+          {
+            "from": "against",
+            "to": "myth",
+            "rel": "example-of"
+          },
+          {
+            "from": "jevons",
+            "to": "hire",
+            "rel": "extends"
+          },
+          {
+            "from": "learning",
+            "to": "hire",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "jobs-that-never-scaled",
+            "hire-people-to-lead-the-agents",
+            "hire-humans-not-replace-them"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "plans to triple US entry-level hiring in 2026",
+            "why": "IBM Think, March 2026."
+          },
+          {
+            "text": "output by 27% to 39% while long-tenure developers have smaller gains of 8% to 13%.",
+            "why": "Cui, Demirer et al."
+          },
+          {
+            "text": "participants in the AI group scored 17% lower than those who coded by hand",
+            "why": "Anthropic, January 2026."
+          }
+        ]
+      }
+    },
+    {
       "slug": "where-send-fits",
       "title": "Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools",
       "date": "2026-12-19",
@@ -16171,6 +16347,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "the-junior-myth",
         "more-on-coffee-than-on-ai",
         "from-capital-to-talent",
         "five-predictions-on-a-wardley-map",
@@ -83025,6 +83202,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "the-junior-myth",
         "the-room-is-part-of-the-show",
         "more-on-coffee-than-on-ai",
         "a-pa-for-my-attention",

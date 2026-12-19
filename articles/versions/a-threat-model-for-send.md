@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 2,319 | first published | this release | [current](../a-threat-model-for-send.md) |
+| **v1.0.0** | 2026-12-19 | published | 2,319 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) | [current](../a-threat-model-for-send.md) |
 
 [← Back to the article](../a-threat-model-for-send.md) · [All articles](../index.md)
 

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.370 · 711 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 712 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](articles/where-send-fits.md), 2026-12-19, 8 min. Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.
+- [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](articles/the-junior-myth.md), 2026-12-19, 9 min. AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.
 
 ## Five more
 
+- [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](articles/storage-you-sign-in-with.md), Startups & strategy, 2026-12-19, 9 min.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](articles/send-with-no-server-of-ours.md), Startups & strategy, 2026-12-19, 8 min.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](articles/a-threat-model-for-send.md), Startups & strategy, 2026-12-19, 10 min.
 - [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), Startups & strategy, 2026-12-19, 10 min.
 - [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](articles/post-quantum-in-practice.md), Startups & strategy, 2026-12-19, 14 min.
-- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](articles/synthetic-users-are-qa.md), Startups & strategy, 2026-12-19, 11 min.
 
 ## The last five days
 
-### Saturday 19 December 2026 (10 articles)
+### Saturday 19 December 2026 (11 articles)
 
+- Startups & strategy: [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](articles/the-junior-myth.md), 9 min.
 - Startups & strategy: [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](articles/where-send-fits.md), 8 min.
 - Startups & strategy: [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](articles/storage-you-sign-in-with.md), 9 min.
 - Startups & strategy: [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](articles/send-with-no-server-of-ours.md), 8 min.
@@ -121,13 +122,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (289)
+### [Startups & strategy](sections/strategy/index.md) (290)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](articles/the-junior-myth.md), 2026-12-19.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](articles/where-send-fits.md), 2026-12-19.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](articles/storage-you-sign-in-with.md), 2026-12-19.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](articles/send-with-no-server-of-ours.md), 2026-12-19.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](articles/a-threat-model-for-send.md), 2026-12-19.
-- [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), 2026-12-19.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
