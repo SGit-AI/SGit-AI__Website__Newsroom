@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 3,594 | +1,301 / −26 words; 1 changed, 33 added, 1 removed paragraphs | this release | [what changed](the-junior-myth/v1.1.0.md) · [current](../the-junior-myth.md) |
+| **v1.1.0** | 2026-12-20 | minor | 3,594 | +1,301 / −26 words; 1 changed, 33 added, 1 removed paragraphs | [`cd58db98d`](https://github.com/SGit-AI/SGit-AI__Website/commit/cd58db98da2661c36ce6aa2a12ff8a92cbe461be) | [what changed](the-junior-myth/v1.1.0.md) · [current](../the-junior-myth.md) |
 | **v1.0.1** | 2026-12-19 | patch | 2,319 | front matter only (the text is unchanged) | [`597c211d2`](https://github.com/SGit-AI/SGit-AI__Website/commit/597c211d2d21cb31933bcfc06ddba949ced73811) | [what changed](the-junior-myth/v1.0.1.md) |
 | **v1.0.0** | 2026-12-19 | published | 2,319 | first published | [`3c9c0fcf1`](https://github.com/SGit-AI/SGit-AI__Website/commit/3c9c0fcf1571e4297dd591e7b6a913d44c20c302) |  |
 

@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-291 articles, newest first.
+293 articles, newest first.
 
 ## December 2026
 
+- [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](../../articles/learning-is-not-a-passive-sport.md), 2026-12-20, 6 min.
+- [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](../../articles/hierarchy-is-not-power.md), 2026-12-20, 4 min.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](../../articles/move-the-qr-code-not-the-key.md), 2026-12-20, 11 min.
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](../../articles/the-junior-myth.md), 2026-12-19, 15 min.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../../articles/where-send-fits.md), 2026-12-19, 10 min.

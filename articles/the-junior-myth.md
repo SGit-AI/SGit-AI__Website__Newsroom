@@ -199,6 +199,11 @@ Startups & strategyNews & evidenceAgents & policy[This article as a graph →](g
 - [The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all](the-intersection.md) SGit, SHarness, ABP, RiskMandate and AgentiCCells as one stack of separate companies, with real usage and one ladder of offers on every site.
 - [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md) Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.
 
+### Continued by
+
+- [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](learning-is-not-a-passive-sport.md) AI can make learning more engaged, not passive: capture knowledge, shape training to each person, and build paths into hybrid roles.
+- [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](hierarchy-is-not-power.md) Promotion takes people out of what they do well, and our agent org chart shows the top coordinating while the executors hold the power.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 714 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=714)

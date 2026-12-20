@@ -140,6 +140,7 @@ Startups & strategySite & engineeringNews & evidence[This article as a graph →
 
 ### Continued by
 
+- [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](learning-is-not-a-passive-sport.md) AI can make learning more engaged, not passive: capture knowledge, shape training to each person, and build paths into hybrid roles.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](three-doors-to-the-same-data.md) A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.
 
 [All articles](index.md) · [All graphs](graphs.md)

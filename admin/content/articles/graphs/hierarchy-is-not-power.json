@@ -1,0 +1,25 @@
+{
+ "slug": "hierarchy-is-not-power",
+ "teaser": "Promotion takes people out of what they do well, and our agent org chart shows the top coordinating while the executors hold the power.",
+ "topics": ["startups-and-strategy", "agents-and-policy"],
+ "core_idea": "Hierarchy is not power: the Peter principle promotes people out of what they do well, servant leadership puts leaders at the team's service, and in our agent teams the maestro and conductors coordinate while the executing agents hold the power, so pay and power should follow value rather than capital.",
+ "nodes": [
+  {"id": "peter", "label": "The Peter principle", "kind": "concept", "summary": "Promoted to incompetence."},
+  {"id": "power", "label": "Hierarchy is not power", "kind": "claim", "summary": "Leaders serve the team."},
+  {"id": "agents", "label": "Our agent org chart", "kind": "example", "summary": "The top is told not to do the work."},
+  {"id": "value", "label": "Value at the centre", "kind": "claim", "summary": "Pay and power follow value, not capital."}
+ ],
+ "edges": [
+  {"from": "power", "to": "peter", "rel": "answers"},
+  {"from": "agents", "to": "power", "rel": "example-of"},
+  {"from": "value", "to": "agents", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["the-conductors-are-conducting", "agent-teams-and-ours", "types-seats-and-sessions", "from-capital-to-talent", "the-junior-myth", "learning-is-not-a-passive-sport"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "It is far more interesting when the chart is not built that way.", "why": "Where the article lands."}
+ ]
+}

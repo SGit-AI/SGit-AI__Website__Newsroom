@@ -1,0 +1,114 @@
+{
+  "slug": "learning-is-not-a-passive-sport",
+  "teaser": "AI can make learning more engaged, not passive: capture knowledge, shape training to each person, and build paths into hybrid roles.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "AI gives two new abilities, capturing knowledge and shaping training to each person; used as a tutor it raises learning and used to do the work it lowers it, so people must engage and companies must build the paths into hybrid roles that squads and cells make work.",
+  "nodes": [
+    {
+      "id": "abilities",
+      "label": "Two new abilities",
+      "kind": "concept",
+      "summary": "Capture knowledge; shape training to the person."
+    },
+    {
+      "id": "engaged",
+      "label": "Engaged, not passive",
+      "kind": "claim",
+      "summary": "The learner makes the difference."
+    },
+    {
+      "id": "evidence",
+      "label": "Tutor against shortcut",
+      "kind": "example",
+      "summary": "Harvard, World Bank, Anthropic, MIT."
+    },
+    {
+      "id": "doing",
+      "label": "Learning by doing",
+      "kind": "example",
+      "summary": "Music and computing."
+    },
+    {
+      "id": "hybrid",
+      "label": "Hybrid roles",
+      "kind": "concept",
+      "summary": "Squads and cells make them work."
+    },
+    {
+      "id": "both",
+      "label": "Both ways",
+      "kind": "claim",
+      "summary": "People engage; companies make the paths."
+    }
+  ],
+  "edges": [
+    {
+      "from": "engaged",
+      "to": "abilities",
+      "rel": "depends-on"
+    },
+    {
+      "from": "evidence",
+      "to": "engaged",
+      "rel": "example-of"
+    },
+    {
+      "from": "doing",
+      "to": "engaged",
+      "rel": "example-of"
+    },
+    {
+      "from": "hybrid",
+      "to": "abilities",
+      "rel": "leads-to"
+    },
+    {
+      "from": "both",
+      "to": "hybrid",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-junior-myth",
+      "hierarchy-is-not-power",
+      "start-stop-slow-down",
+      "the-cell-borrows-its-experts",
+      "a-book-for-one-reader",
+      "programming-taught-upside-down",
+      "more-you-understand-the-more-you-enjoy",
+      "more-roles-not-fewer"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "This is not a passive sport.",
+      "why": "The line the article turns on."
+    }
+  ],
+  "figures": [
+    {
+      "file": "lp-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lp-hero.webp",
+      "caption": "Guitar and circuit at one bench, an AI helper offering a diagram: learning by doing. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "lp-abilities.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lp-abilities.webp",
+      "caption": "Capture knowledge, and shape learning to the person: both already run in our own work.",
+      "kind": "1600"
+    },
+    {
+      "file": "lp-evidence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lp-evidence.webp",
+      "caption": "With AI as a tutor people learn more; when AI does the work, they learn less: the learner makes the difference.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -4,53 +4,53 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2274 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 2966 | 8289 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5537 | 34457 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2280 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 2973 | 8952 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5541 | 34438 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 262 | 740 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2666 × `sgit.ai/about/index.html`
-- 1347 × `sgit.ai/about/index.md`
-- 236 × `sgit.ai/admin/versions.html`
+- 2677 × `sgit.ai/about/index.html`
+- 1349 × `sgit.ai/about/index.md`
+- 272 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 158 × `pki.sgit.ai/`
 - 132 × `sgit.ai/`
 - 78 × `graphs.sgit.ai/`
 - 72 × `sgit.ai/api/append-lanes.html`
-- 52 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 70 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 66 × `sgit.ai/demos/vaults/index.html`
+- 62 × `sgit.ai/network/index.html`
+- 61 × `sgit.ai/team/index.html`
+- 61 × `sgit.ai/why/index.html`
+- 58 × `sgit.ai/security/index.html`
+- 57 × `sgit.ai/docs/credentials.html`
 - 50 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
 - 48 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
-- 48 × `sgit.ai/demos/vaults/index.html`
-- 48 × `sgit.ai/docs/credentials.html`
+- 47 × `sgit.ai/startups/business-plans.html`
+- 47 × `sgit.ai/updates/index.html`
 - 46 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
+- 46 × `sgit.ai/skills/index.html`
 - 44 × `sgit.ai/docs/append-lane-messaging.html`
-- 44 × `sgit.ai/network/index.html`
-- 40 × `sgit.ai/security/index.html`
-- 38 × `sgit.ai/startups/business-plans.html`
-- 38 × `sgit.ai/updates/index.html`
+- 42 × `sgit.ai/compare/index.html`
+- 42 × `sgit.ai/docs/index.html`
+- 40 × `sgit.ai/docs/guidance/index.html`
+- 38 × `sgit.ai/docs/vault/index.html`
+- 38 × `sgit.ai/docs/briefs/index.html`
+- 38 × `sgit.ai/case-studies/index.html`
+- 38 × `sgit.ai/use-cases/index.html`
+- 38 × `sgit.ai/admin/index.html`
+- 37 × `sgit.ai/demos/fractal-graphs/index.html`
 - 36 × `sgit.ai/docs/append-lane-messaging.md`
+- 35 × `sgit.ai/docs/surfaces.html`
 - 34 × `sgit.ai/demos/vaults/aiuc-1-conformance/index.html`
 - 34 × `nhi.sgit.ai/`
-- 34 × `sgit.ai/team/index.html`
-- 34 × `sgit.ai/why/index.html`
+- 33 × `sgit.ai/docs/vault/sub-vaults.html`
+- 33 × `sgit.ai/docs/limitations.html`
 - 32 × `graphs.sgit.ai/v2/books/index.html`
 - 32 × `graphs.sgit.ai/v1/docs/fractal-risk-registers.html`
 - 32 × `sgit.ai/demos/vaults/regulation-graph/index.html`
-- 30 × `sgit.ai/demos/vaults/risk-acceptance/index.md`
-- 30 × `sgit.ai/demos/vaults/code-review-graphs/index.html`
-- 28 × `sgit.ai/docs/pki.md`
-- 28 × `sgit.ai/demos/vaults/hope-or-enforcement/index.html`
-- 28 × `sgit.ai/demos/fractal-graphs/index.html`
-- 28 × `sgit.ai/demos/vaults/how-much-evidence/index.html`
-- 28 × `sgit.ai/skills/index.html`
-- 28 × `sgit.ai/case-studies/live-vault-docs.html`
-- 26 × `pki.sgit.ai/directory/index.json`
-- 26 × `sgit.ai/docs/credentials.md`
-- 26 × `sgit.ai/api/append-lanes.md`
-- 26 × `sgit.ai/docs/surfaces.html`
-- 26 × `sgit.ai//about/index.html`
 
 ## Network links in pages this site writes itself
 
