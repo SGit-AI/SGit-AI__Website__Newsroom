@@ -4,21 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.374 · 712 articles since 2026-08-17; the newest is 2026-12-19. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 713 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](articles/the-junior-myth.md), 2026-12-19, 9 min. AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.
+- [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](articles/move-the-qr-code-not-the-key.md), 2026-12-20, 11 min. Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 
 ## Five more
 
+- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](articles/where-send-fits.md), Startups & strategy, 2026-12-19, 10 min.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](articles/storage-you-sign-in-with.md), Startups & strategy, 2026-12-19, 10 min.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](articles/send-with-no-server-of-ours.md), Startups & strategy, 2026-12-19, 8 min.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](articles/a-threat-model-for-send.md), Startups & strategy, 2026-12-19, 10 min.
 - [Show me the delta: my car asked me to accept 40,000 words of new terms on its dashboard, the change list named three features, and the changes I would not have expected were not on it](articles/show-me-the-delta.md), Startups & strategy, 2026-12-19, 10 min.
-- [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](articles/post-quantum-in-practice.md), Startups & strategy, 2026-12-19, 14 min.
 
 ## The last five days
+
+### Sunday 20 December 2026 (1 article)
+
+- Startups & strategy: [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](articles/move-the-qr-code-not-the-key.md), 11 min.
 
 ### Saturday 19 December 2026 (11 articles)
 
@@ -76,16 +80,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - The future of news: [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 13 min.
 - Startups & strategy: [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](articles/a-crm-in-nine-views.md), 11 min.
 
-### Tuesday 15 December 2026 (7 articles)
-
-- Startups & strategy: [Digital Me in 3D: two days after the first article, the health check template has a rotating body you tap to rate from 0 to 10, every rating saved as its own encrypted entry in your Drive, and an Agile Cell of Claude and ChatGPT agents that took it from 58 versions to 205](articles/digital-me-in-3d.md), 7 min.
-- Startups & strategy: [Streaming security data: what Skydive suggests about the next generation of security products, built on two live streams, one of what is happening and one of what is being done, read by small, fast models, and a test for any security vendor, does your product get better when a new model ships](articles/streaming-security-data.md), 9 min.
-- Working with agents: [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 11 min.
-- Agent security & behaviour policies: [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 11 min.
-- The future of news: [Skydive and real-time licences: OpenAI's new agent watches the whole screen as live video and acts at the speed of speech, a step on from remote control, Recall and Siri, and its real-time safety monitors point to Licences to Operate that are checked on every action](articles/skydive-and-real-time-licences.md), 14 min.
-- Working with agents: [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), 7 min.
-- Working with agents: [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](articles/chatgpt-sessions-sharing-one-vault.md), 9 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
@@ -122,13 +116,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (290)
+### [Startups & strategy](sections/strategy/index.md) (291)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](articles/move-the-qr-code-not-the-key.md), 2026-12-20.
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](articles/the-junior-myth.md), 2026-12-19.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](articles/where-send-fits.md), 2026-12-19.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](articles/storage-you-sign-in-with.md), 2026-12-19.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](articles/send-with-no-server-of-ours.md), 2026-12-19.
-- [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](articles/a-threat-model-for-send.md), 2026-12-19.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

@@ -41,7 +41,7 @@
     }
    ],
    "count": 231,
-   "secondary_count": 179,
+   "secondary_count": 180,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 117,
+   "count": 118,
    "secondary_count": 128,
    "series": [
     "homepage-rebuild",
@@ -187,11 +187,11 @@
  ],
  "topics_today": {
   "agents-and-policy": 434,
-  "vaults-and-method": 158,
+  "vaults-and-method": 159,
   "news-and-evidence": 124,
-  "startups-and-strategy": 302,
+  "startups-and-strategy": 303,
   "graphs-and-knowledge": 58,
-  "site-and-engineering": 199
+  "site-and-engineering": 200
  },
  "vocabulary": [
   {
@@ -584,7 +584,7 @@
     ],
     [
      "secrets",
-     12
+     13
     ],
     [
      "passkeys",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 45
+   "count": 46
   },
   {
    "id": "agent-tooling",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     2
+     3
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 28
+   "count": 29
   },
   {
    "id": "client-side",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     57
+     58
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 75
+   "count": 76
   },
   {
    "id": "provenance",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   704,
+   705,
    "format"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   51,
+   52,
    "format"
   ],
   [
@@ -2541,7 +2541,7 @@
   ],
   [
    "brand",
-   3
+   4
   ],
   [
    "brands",
@@ -5249,7 +5249,7 @@
   ],
   [
    "qr-codes",
-   10
+   11
   ],
   [
    "quality",
@@ -5661,7 +5661,7 @@
   ],
   [
    "send-sgit-ai",
-   2
+   3
   ],
   [
    "series",
@@ -5693,7 +5693,7 @@
   ],
   [
    "sg-send",
-   5
+   6
   ],
   [
    "sgithub",
@@ -6224,6 +6224,10 @@
    3
   ],
   [
+   "url-fragment",
+   1
+  ],
+  [
    "usage-based-pricing",
    1
   ],
@@ -6357,7 +6361,7 @@
   ],
   [
    "web-crypto",
-   2
+   3
   ],
   [
    "web-of-trust",
@@ -6867,7 +6871,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 619,
+   "analysis": 620,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6877,11 +6881,45 @@
   }
  },
  "raw_tags": {
-  "distinct": 1472,
-  "uses": 6455,
-  "singletons": 804
+  "distinct": 1473,
+  "uses": 6466,
+  "singletons": 805
  },
  "articles": {
+  "move-the-qr-code-not-the-key": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Agent security & policy 2",
+   "tags": [
+    "encryption-and-keys",
+    "identity-and-secrets",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2619,
+   "minutes": 11,
+   "headings": [
+    "In short",
+    "What the # protects, and what it does not",
+    "The visibility problem",
+    "What a QR code can carry",
+    "The site, plus a QR code",
+    "PKI first, so no key travels",
+    "What already works",
+    "How much fits",
+    "Brand and usability",
+    "The risks to design around",
+    "What I would like built",
+    "What this does not claim",
+    "Where this comes from"
+   ]
+  },
   "the-junior-myth": {
    "desk": "strategy",
    "desk2": "security",

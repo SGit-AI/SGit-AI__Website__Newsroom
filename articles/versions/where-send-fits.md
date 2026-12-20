@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-20 | minor | 2,476 | +624 / −6 words; 4 changed, 22 added, 1 removed paragraphs | this release | [what changed](where-send-fits/v1.2.0.md) · [current](../where-send-fits.md) |
+| **v1.2.0** | 2026-12-20 | minor | 2,476 | +624 / −6 words; 4 changed, 22 added, 1 removed paragraphs | [`ce28ed3c3`](https://github.com/SGit-AI/SGit-AI__Website/commit/ce28ed3c340ebde36be3fa13faa324328648b248) | [what changed](where-send-fits/v1.2.0.md) · [current](../where-send-fits.md) |
 | **v1.1.0** | 2026-12-20 | minor | 1,858 | +48 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`aad843e71`](https://github.com/SGit-AI/SGit-AI__Website/commit/aad843e7110c3c9dfc72cf72a8892ad0e43f7f3c) | [what changed](where-send-fits/v1.1.0.md) |
 | **v1.0.0** | 2026-12-19 | published | 1,810 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) |  |
 

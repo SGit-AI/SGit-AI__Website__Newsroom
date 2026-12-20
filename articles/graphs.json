@@ -55,6 +55,205 @@
   ],
   "articles": [
     {
+      "slug": "move-the-qr-code-not-the-key",
+      "title": "Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/move-the-qr-code-not-the-key.html",
+      "markdown": "https://newsroom.sgit.ai/articles/move-the-qr-code-not-the-key.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/move-the-qr-code-not-the-key.webp",
+      "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+      "topics": [
+        "vaults-and-method",
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "send-sgit-ai",
+        "sg-send",
+        "qr-codes",
+        "pki",
+        "secrets",
+        "url-fragment",
+        "web-crypto",
+        "usability",
+        "brand",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "a-threat-model-for-send",
+        "a-secret-is-a-qr-code",
+        "sealed-on-send",
+        "storage-you-sign-in-with",
+        "secrets-on-public-keys",
+        "where-send-fits",
+        "a-key-for-every-person"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "qr-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/qr-hero.webp",
+          "caption": "A QR code slides across the desk; the link with the key in it is left behind. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "qr-where.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/qr-where.webp",
+          "caption": "A key after the # ends up in history, chats, screenshots and extensions; a sealed QR code holds nothing to steal.",
+          "kind": "1600"
+        },
+        {
+          "file": "qr-payloads.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/qr-payloads.webp",
+          "caption": "Five things a QR code can carry, and what someone who copies one gets: only a decryption key gives away the file.",
+          "kind": "1600"
+        },
+        {
+          "file": "qr-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/qr-flow.webp",
+          "caption": "Publish a key, seal to it, send the site and the QR code, drop it, open it: no key in the link.",
+          "kind": "1600"
+        },
+        {
+          "file": "qr-size.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/qr-size.webp",
+          "caption": "A sealed password needs about 200 to 240 bytes in a compact envelope; one QR code holds up to 2,953.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "move-the-qr-code-not-the-key",
+        "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+        "topics": [
+          "vaults-and-method",
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "The # in a share link keeps the key from the server but not from history, chats, screenshots, extensions or page scripts; Send should share QR codes on a known site instead, carrying public keys, IDs and secrets sealed to public keys, so no decryption key travels.",
+        "nodes": [
+          {
+            "id": "fragment",
+            "label": "The key after the #",
+            "kind": "claim",
+            "summary": "Hidden from the server, visible everywhere else."
+          },
+          {
+            "id": "visibility",
+            "label": "Opaque links",
+            "kind": "claim",
+            "summary": "Messy, and they teach people to click."
+          },
+          {
+            "id": "qr",
+            "label": "Move the QR code",
+            "kind": "concept",
+            "summary": "The site plus a QR code, opened by dropping it."
+          },
+          {
+            "id": "payloads",
+            "label": "Five payloads",
+            "kind": "concept",
+            "summary": "Public key, ID, sealed secret, shared-key data, decryption key."
+          },
+          {
+            "id": "pki",
+            "label": "PKI first",
+            "kind": "concept",
+            "summary": "Seal to the recipient's key; no key in transit."
+          },
+          {
+            "id": "works",
+            "label": "pki.sgit.ai QR desk",
+            "kind": "example",
+            "summary": "Drop, paste or choose; used to hand our CRM a key."
+          },
+          {
+            "id": "size",
+            "label": "It fits",
+            "kind": "example",
+            "summary": "About 240 bytes against 2,953."
+          },
+          {
+            "id": "brand",
+            "label": "A brand",
+            "kind": "claim",
+            "summary": "The QR code as the thing you share on Send."
+          },
+          {
+            "id": "risks",
+            "label": "Quishing and other risks",
+            "kind": "question",
+            "summary": "Phishing, copies, dense codes, phones, accessibility."
+          }
+        ],
+        "edges": [
+          {
+            "from": "qr",
+            "to": "fragment",
+            "rel": "answers"
+          },
+          {
+            "from": "qr",
+            "to": "visibility",
+            "rel": "answers"
+          },
+          {
+            "from": "payloads",
+            "to": "qr",
+            "rel": "extends"
+          },
+          {
+            "from": "pki",
+            "to": "payloads",
+            "rel": "leads-to"
+          },
+          {
+            "from": "works",
+            "to": "qr",
+            "rel": "example-of"
+          },
+          {
+            "from": "size",
+            "to": "pki",
+            "rel": "depends-on"
+          },
+          {
+            "from": "brand",
+            "to": "qr",
+            "rel": "produces"
+          },
+          {
+            "from": "risks",
+            "to": "qr",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-secret-is-a-qr-code",
+            "sealed-on-send",
+            "secrets-on-public-keys",
+            "a-threat-model-for-send",
+            "where-send-fits",
+            "storage-you-sign-in-with",
+            "a-key-for-every-person"
+          ],
+          "pages": [],
+          "sites": [
+            "https://pki.sgit.ai/"
+          ]
+        },
+        "quotes": [
+          {
+            "text": "In every one of those places, the key is the file.",
+            "why": "Why the # is not enough."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-junior-myth",
       "title": "The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against",
       "date": "2026-12-19",
@@ -262,6 +461,7 @@
         "a-threat-model-for-send"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "send-with-no-server-of-ours"
       ],
       "figures": [
@@ -439,6 +639,7 @@
         "a-threat-model-for-send"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "send-with-no-server-of-ours",
         "a-threat-model-for-send"
       ],
@@ -780,6 +981,7 @@
         "storage-you-sign-in-with"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "where-send-fits",
         "storage-you-sign-in-with",
         "send-with-no-server-of-ours"
@@ -20897,6 +21099,7 @@
         "what-sealed-opens-up"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "send-with-no-server-of-ours",
         "post-quantum-in-practice",
         "how-our-agents-trust-each-other",
@@ -55774,6 +55977,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
         "sealed-on-send",
@@ -81871,6 +82075,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
         "patches-in-a-vault",
@@ -105148,6 +105353,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "move-the-qr-code-not-the-key",
         "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "sealed-on-send",

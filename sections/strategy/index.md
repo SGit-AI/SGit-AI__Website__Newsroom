@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-290 articles, newest first.
+291 articles, newest first.
 
 ## December 2026
 
+- [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](../../articles/move-the-qr-code-not-the-key.md), 2026-12-20, 11 min.
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](../../articles/the-junior-myth.md), 2026-12-19, 9 min.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../../articles/where-send-fits.md), 2026-12-19, 10 min.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](../../articles/storage-you-sign-in-with.md), 2026-12-19, 10 min.

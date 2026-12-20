@@ -1,0 +1,35 @@
+{
+ "slug": "move-the-qr-code-not-the-key",
+ "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+ "topics": ["vaults-and-method", "startups-and-strategy", "site-and-engineering"],
+ "core_idea": "The # in a share link keeps the key from the server but not from history, chats, screenshots, extensions or page scripts; Send should share QR codes on a known site instead, carrying public keys, IDs and secrets sealed to public keys, so no decryption key travels.",
+ "nodes": [
+  {"id": "fragment", "label": "The key after the #", "kind": "claim", "summary": "Hidden from the server, visible everywhere else."},
+  {"id": "visibility", "label": "Opaque links", "kind": "claim", "summary": "Messy, and they teach people to click."},
+  {"id": "qr", "label": "Move the QR code", "kind": "concept", "summary": "The site plus a QR code, opened by dropping it."},
+  {"id": "payloads", "label": "Five payloads", "kind": "concept", "summary": "Public key, ID, sealed secret, shared-key data, decryption key."},
+  {"id": "pki", "label": "PKI first", "kind": "concept", "summary": "Seal to the recipient's key; no key in transit."},
+  {"id": "works", "label": "pki.sgit.ai QR desk", "kind": "example", "summary": "Drop, paste or choose; used to hand our CRM a key."},
+  {"id": "size", "label": "It fits", "kind": "example", "summary": "About 240 bytes against 2,953."},
+  {"id": "brand", "label": "A brand", "kind": "claim", "summary": "The QR code as the thing you share on Send."},
+  {"id": "risks", "label": "Quishing and other risks", "kind": "question", "summary": "Phishing, copies, dense codes, phones, accessibility."}
+ ],
+ "edges": [
+  {"from": "qr", "to": "fragment", "rel": "answers"},
+  {"from": "qr", "to": "visibility", "rel": "answers"},
+  {"from": "payloads", "to": "qr", "rel": "extends"},
+  {"from": "pki", "to": "payloads", "rel": "leads-to"},
+  {"from": "works", "to": "qr", "rel": "example-of"},
+  {"from": "size", "to": "pki", "rel": "depends-on"},
+  {"from": "brand", "to": "qr", "rel": "produces"},
+  {"from": "risks", "to": "qr", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["a-secret-is-a-qr-code", "sealed-on-send", "secrets-on-public-keys", "a-threat-model-for-send", "where-send-fits", "storage-you-sign-in-with", "a-key-for-every-person"],
+  "pages": [],
+  "sites": ["https://pki.sgit.ai/"]
+ },
+ "quotes": [
+  {"text": "In every one of those places, the key is the file.", "why": "Why the # is not enough."}
+ ]
+}

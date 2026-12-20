@@ -1,0 +1,118 @@
+{
+ "slug": "move-the-qr-code-not-the-key",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 319,
+   "line": "I want Send to share QR codes on a known site, not links with the key after the #.",
+   "para": "I want Send to move away from the # in its links: the key there reaches history, chats and screenshots. Instead, give someone the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 167,
+   "line": "Move QR codes, not keys: seal to public keys, drop the code on a site.",
+   "para": "The # keeps the key from the server and nothing else. A QR code can carry a public key, an ID or a sealed secret; with PKI no key travels. It works on pki.sgit.ai, it fits, and it is a brand.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "fragment",
+   "label": "What the # protects, and what it does not",
+   "words": 248,
+   "line": "The # keeps the key from the server, not from history, chats or extensions.",
+   "para": "The URI standard keeps the fragment in the browser, so the key never reaches the server. But the whole link sits in history, chat logs that previews crawl, screenshots, extensions with the tabs permission and page scripts. There, the key is the file.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "visibility",
+   "label": "The visibility problem",
+   "words": 133,
+   "line": "Long, opaque links are messy and teach people to click them.",
+   "para": "A Send link is a long line of random characters that breaks in chats and says nothing about what it is. A QR code is honest about being an object you move and open on a short, known site.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "payloads",
+   "label": "What a QR code can carry",
+   "words": 196,
+   "line": "A QR code can carry five payloads; only a decryption key gives the file away.",
+   "para": "A public key, a file or object ID, a secret sealed to one key, data sealed to a shared key, or a decryption key, the last to retire. What the recipient has set up decides how it opens.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "flow",
+   "label": "The site, plus a QR code",
+   "words": 170,
+   "line": "Publish a key, seal to it, send the site and the code, drop it, open it.",
+   "para": "Instead of a link, send two things: the website and the QR code. Any channel in between sees an address anyone may know and ciphertext sealed to one key, so any channel can carry it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pki",
+   "label": "PKI first, so no key travels",
+   "words": 190,
+   "line": "Seal the file key to the recipient's public key, so no key travels.",
+   "para": "A decryption key in a QR code is still a key. With PKI, only the file's ID and a sealed key travel, opened by a private key that stays in the recipient's vault. A leak becomes ciphertext.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "works",
+   "label": "What already works",
+   "words": 274,
+   "line": "pki.sgit.ai already opens QR images you drop or paste, and handed our CRM a key.",
+   "para": "Its QR desk reads dropped, pasted or chosen images, zips and text; messages carry signed expiries and sealed access keys. It still offers a link with the sealed message after the #, which I would make the fallback on Send.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "size",
+   "label": "How much fits",
+   "words": 155,
+   "line": "A sealed secret needs about 240 bytes; one code holds up to 2,953.",
+   "para": "Version 40 at level L holds 2,953 bytes, version 10 holds 271. Today's envelope makes a password 1,196 characters, a compact one about 199 to 243. Files stay in storage; the code carries the ID and sealed key.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "brand",
+   "label": "Brand and usability",
+   "words": 157,
+   "line": "Make the QR code the thing you share on Send, every time.",
+   "para": "Services that move keys in QR codes use them for one step. Send could use them for every key, file and secret, with a label, a frame and a mark: a visual identity and a better experience than random characters.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "risks",
+   "label": "The risks to design around",
+   "words": 225,
+   "line": "Design around quishing, copies, dense codes, phones, accessibility and first-time keys.",
+   "para": "Open codes by dropping them on a chosen site and show who sealed them. Keep payloads sealed, the envelope compact, a camera and file button for phones, text beside every code, quick key creation and the site's own reader.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "build",
+   "label": "What I would like built",
+   "words": 170,
+   "line": "QR first, drop and paste, seal to keys, compact envelope, retire keys in links.",
+   "para": "Five steps in order: QR as the default share; the QR desk on Send; sealing file keys to public keys; the compact envelope; keys in links kept only as a marked fallback. All beta, a wish, not dated.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 104,
+   "line": "A brief: Send does not share by QR code yet; sizes partly estimated.",
+   "para": "What works runs on pki.sgit.ai. Compact envelope sizes are estimates; capacities are maximums; browser behaviours come from documentation; sealing moves the risk to the recipient's private key.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 118,
+   "line": "My memo, the URI standard, MDN, Slack, Chrome, Thonky, NCSC, pki.sgit.ai.",
+   "para": "My voice memo of 20 December 2026, the standards and browser documentation, QR capacity tables, the NCSC on quishing, pki.sgit.ai's pages and code, and our earlier articles on QR codes, Sealed and Send.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

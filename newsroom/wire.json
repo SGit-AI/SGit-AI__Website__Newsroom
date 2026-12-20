@@ -73,6 +73,40 @@
   ],
   "articles": [
     {
+      "slug": "move-the-qr-code-not-the-key",
+      "title": "Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know",
+      "date": "2026-12-20",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/move-the-qr-code-not-the-key.html",
+      "markdown": "https://newsroom.sgit.ai/articles/move-the-qr-code-not-the-key.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/move-the-qr-code-not-the-key.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/move-the-qr-code-not-the-key.json",
+      "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+      "summary": "I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.",
+      "topics": [
+        "vaults-and-method",
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "send-sgit-ai",
+        "sg-send",
+        "qr-codes",
+        "pki",
+        "secrets",
+        "url-fragment",
+        "web-crypto",
+        "usability",
+        "brand",
+        "brief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "the-junior-myth",
       "title": "The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against",
       "date": "2026-12-19",

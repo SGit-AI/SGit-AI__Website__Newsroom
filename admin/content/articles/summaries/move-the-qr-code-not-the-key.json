@@ -1,0 +1,76 @@
+{
+ "slug": "move-the-qr-code-not-the-key",
+ "by": "newsroom.writer",
+ "sections": {
+  "top": {
+   "line": "I want Send to share QR codes on a known site, not links with the key after the #.",
+   "para": "I want Send to move away from the # in its links: the key there reaches history, chats and screenshots. Instead, give someone the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+   "hash": "3e11dcab5ab7"
+  },
+  "in-short": {
+   "line": "Move QR codes, not keys: seal to public keys, drop the code on a site.",
+   "para": "The # keeps the key from the server and nothing else. A QR code can carry a public key, an ID or a sealed secret; with PKI no key travels. It works on pki.sgit.ai, it fits, and it is a brand.",
+   "hash": "035738718538"
+  },
+  "fragment": {
+   "line": "The # keeps the key from the server, not from history, chats or extensions.",
+   "para": "The URI standard keeps the fragment in the browser, so the key never reaches the server. But the whole link sits in history, chat logs that previews crawl, screenshots, extensions with the tabs permission and page scripts. There, the key is the file.",
+   "hash": "8801c15e5a4b"
+  },
+  "visibility": {
+   "line": "Long, opaque links are messy and teach people to click them.",
+   "para": "A Send link is a long line of random characters that breaks in chats and says nothing about what it is. A QR code is honest about being an object you move and open on a short, known site.",
+   "hash": "2cde9d8104ae"
+  },
+  "payloads": {
+   "line": "A QR code can carry five payloads; only a decryption key gives the file away.",
+   "para": "A public key, a file or object ID, a secret sealed to one key, data sealed to a shared key, or a decryption key, the last to retire. What the recipient has set up decides how it opens.",
+   "hash": "be88e5787434"
+  },
+  "flow": {
+   "line": "Publish a key, seal to it, send the site and the code, drop it, open it.",
+   "para": "Instead of a link, send two things: the website and the QR code. Any channel in between sees an address anyone may know and ciphertext sealed to one key, so any channel can carry it.",
+   "hash": "0d1a951d8381"
+  },
+  "pki": {
+   "line": "Seal the file key to the recipient's public key, so no key travels.",
+   "para": "A decryption key in a QR code is still a key. With PKI, only the file's ID and a sealed key travel, opened by a private key that stays in the recipient's vault. A leak becomes ciphertext.",
+   "hash": "198416f7fd56"
+  },
+  "works": {
+   "line": "pki.sgit.ai already opens QR images you drop or paste, and handed our CRM a key.",
+   "para": "Its QR desk reads dropped, pasted or chosen images, zips and text; messages carry signed expiries and sealed access keys. It still offers a link with the sealed message after the #, which I would make the fallback on Send.",
+   "hash": "26f7bd011973"
+  },
+  "size": {
+   "line": "A sealed secret needs about 240 bytes; one code holds up to 2,953.",
+   "para": "Version 40 at level L holds 2,953 bytes, version 10 holds 271. Today's envelope makes a password 1,196 characters, a compact one about 199 to 243. Files stay in storage; the code carries the ID and sealed key.",
+   "hash": "3430ad036050"
+  },
+  "brand": {
+   "line": "Make the QR code the thing you share on Send, every time.",
+   "para": "Services that move keys in QR codes use them for one step. Send could use them for every key, file and secret, with a label, a frame and a mark: a visual identity and a better experience than random characters.",
+   "hash": "7237e5ae210b"
+  },
+  "risks": {
+   "line": "Design around quishing, copies, dense codes, phones, accessibility and first-time keys.",
+   "para": "Open codes by dropping them on a chosen site and show who sealed them. Keep payloads sealed, the envelope compact, a camera and file button for phones, text beside every code, quick key creation and the site's own reader.",
+   "hash": "bd3e73670609"
+  },
+  "build": {
+   "line": "QR first, drop and paste, seal to keys, compact envelope, retire keys in links.",
+   "para": "Five steps in order: QR as the default share; the QR desk on Send; sealing file keys to public keys; the compact envelope; keys in links kept only as a marked fallback. All beta, a wish, not dated.",
+   "hash": "b99e5eb5f0ad"
+  },
+  "limits": {
+   "line": "A brief: Send does not share by QR code yet; sizes partly estimated.",
+   "para": "What works runs on pki.sgit.ai. Compact envelope sizes are estimates; capacities are maximums; browser behaviours come from documentation; sealing moves the risk to the recipient's private key.",
+   "hash": "6b1471faa0a8"
+  },
+  "sources": {
+   "line": "My memo, the URI standard, MDN, Slack, Chrome, Thonky, NCSC, pki.sgit.ai.",
+   "para": "My voice memo of 20 December 2026, the standards and browser documentation, QR capacity tables, the NCSC on quishing, pki.sgit.ai's pages and code, and our earlier articles on QR codes, Sealed and Send.",
+   "hash": "83f03914ca82"
+  }
+ }
+}
