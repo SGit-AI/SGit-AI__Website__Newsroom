@@ -1,0 +1,109 @@
+{
+  "slug": "how-far-can-your-claude-reach",
+  "teaser": "A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "A non-technical user cannot know what Claude can reach until he looks, and the connected folders are only one of seven doors, so a read-only audit he pastes into Claude reports the reach and sensitive file names, rates it, asks the job, drafts a light Licence to Operate and lists the switches he must change himself, because access that is not there is the real control.",
+  "nodes": [
+    {
+      "id": "friend",
+      "label": "A friend who is not technical",
+      "kind": "example",
+      "summary": "Claude on his only Mac."
+    },
+    {
+      "id": "doors",
+      "label": "Seven doors",
+      "kind": "concept",
+      "summary": "Only one is limited to connected folders."
+    },
+    {
+      "id": "audit",
+      "label": "The reach audit",
+      "kind": "artefact",
+      "summary": "Look, flag, rate, licence, switches."
+    },
+    {
+      "id": "licence",
+      "label": "A light licence to operate",
+      "kind": "artefact",
+      "summary": "Phase 0, for one job."
+    },
+    {
+      "id": "switches",
+      "label": "The switches",
+      "kind": "method",
+      "summary": "Access that is not there."
+    },
+    {
+      "id": "brief",
+      "label": "A brief for RiskMandate",
+      "kind": "question",
+      "summary": "Pages for friends and a skill."
+    }
+  ],
+  "edges": [
+    {
+      "from": "doors",
+      "to": "friend",
+      "rel": "answers"
+    },
+    {
+      "from": "audit",
+      "to": "doors",
+      "rel": "depends-on"
+    },
+    {
+      "from": "audit",
+      "to": "licence",
+      "rel": "produces"
+    },
+    {
+      "from": "switches",
+      "to": "licence",
+      "rel": "contrasts"
+    },
+    {
+      "from": "brief",
+      "to": "audit",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "give-claude-its-own-account",
+      "the-grant-not-the-prompt",
+      "what-can-your-agent-reach",
+      "give-your-agents-a-licence",
+      "an-agent-that-may-only-chat",
+      "your-agents-logs-are-a-self-report"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A licence written in a chat is a promise, not a lock.",
+      "why": "The point."
+    },
+    {
+      "text": "Nobody decides to give an agent their whole life; they click yes, one useful step at a time.",
+      "why": "How reach grows."
+    }
+  ],
+  "figures": [
+    {
+      "file": "hr-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hr-doors.webp",
+      "caption": "The doors from Claude into a Mac: folders are one; computer use, extensions, the browser and connectors are others.",
+      "kind": "1600"
+    },
+    {
+      "file": "hr-audit.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hr-audit.webp",
+      "caption": "The reach audit in five steps: look, flag, rate, licence, and the switches a person changes.",
+      "kind": "1600"
+    }
+  ]
+}

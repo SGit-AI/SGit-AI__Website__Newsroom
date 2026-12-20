@@ -55,6 +55,291 @@
   ],
   "articles": [
     {
+      "slug": "how-far-can-your-claude-reach",
+      "title": "How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/how-far-can-your-claude-reach.html",
+      "markdown": "https://newsroom.sgit.ai/articles/how-far-can-your-claude-reach.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/how-far-can-your-claude-reach.webp",
+      "teaser": "A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "riskmandate",
+        "licence-to-operate",
+        "claude",
+        "claude-cowork",
+        "agent-reach",
+        "non-technical-users",
+        "security",
+        "privacy",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "the-grant-not-the-prompt",
+        "give-your-agents-a-licence",
+        "an-agent-that-may-only-chat",
+        "give-claude-its-own-account",
+        "your-agents-logs-are-a-self-report",
+        "what-can-your-agent-reach",
+        "why-my-agents-do-not-run-on-my-laptop"
+      ],
+      "links_in": [
+        "give-claude-its-own-account"
+      ],
+      "figures": [
+        {
+          "file": "hr-doors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hr-doors.webp",
+          "caption": "The doors from Claude into a Mac: folders are one; computer use, extensions, the browser and connectors are others.",
+          "kind": "1600"
+        },
+        {
+          "file": "hr-audit.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/hr-audit.webp",
+          "caption": "The reach audit in five steps: look, flag, rate, licence, and the switches a person changes.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "how-far-can-your-claude-reach",
+        "teaser": "A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "A non-technical user cannot know what Claude can reach until he looks, and the connected folders are only one of seven doors, so a read-only audit he pastes into Claude reports the reach and sensitive file names, rates it, asks the job, drafts a light Licence to Operate and lists the switches he must change himself, because access that is not there is the real control.",
+        "nodes": [
+          {
+            "id": "friend",
+            "label": "A friend who is not technical",
+            "kind": "example",
+            "summary": "Claude on his only Mac."
+          },
+          {
+            "id": "doors",
+            "label": "Seven doors",
+            "kind": "concept",
+            "summary": "Only one is limited to connected folders."
+          },
+          {
+            "id": "audit",
+            "label": "The reach audit",
+            "kind": "artefact",
+            "summary": "Look, flag, rate, licence, switches."
+          },
+          {
+            "id": "licence",
+            "label": "A light licence to operate",
+            "kind": "artefact",
+            "summary": "Phase 0, for one job."
+          },
+          {
+            "id": "switches",
+            "label": "The switches",
+            "kind": "method",
+            "summary": "Access that is not there."
+          },
+          {
+            "id": "brief",
+            "label": "A brief for RiskMandate",
+            "kind": "question",
+            "summary": "Pages for friends and a skill."
+          }
+        ],
+        "edges": [
+          {
+            "from": "doors",
+            "to": "friend",
+            "rel": "answers"
+          },
+          {
+            "from": "audit",
+            "to": "doors",
+            "rel": "depends-on"
+          },
+          {
+            "from": "audit",
+            "to": "licence",
+            "rel": "produces"
+          },
+          {
+            "from": "switches",
+            "to": "licence",
+            "rel": "contrasts"
+          },
+          {
+            "from": "brief",
+            "to": "audit",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "give-claude-its-own-account",
+            "the-grant-not-the-prompt",
+            "what-can-your-agent-reach",
+            "give-your-agents-a-licence",
+            "an-agent-that-may-only-chat",
+            "your-agents-logs-are-a-self-report"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A licence written in a chat is a promise, not a lock.",
+            "why": "The point."
+          },
+          {
+            "text": "Nobody decides to give an agent their whole life; they click yes, one useful step at a time.",
+            "why": "How reach grows."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "give-claude-its-own-account",
+      "title": "Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/give-claude-its-own-account.html",
+      "markdown": "https://newsroom.sgit.ai/articles/give-claude-its-own-account.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/give-claude-its-own-account.webp",
+      "teaser": "Use Claude on the web with a separate Google account made for it, a few connectors and only the folders you share, so the damage is bounded in advance.",
+      "topics": [
+        "agents-and-policy"
+      ],
+      "tags": [
+        "claude",
+        "separate-account",
+        "google-account",
+        "connectors",
+        "agent-reach",
+        "non-technical-users",
+        "security",
+        "privacy",
+        "guide",
+        "article"
+      ],
+      "links_out": [
+        "how-far-can-your-claude-reach",
+        "the-grant-not-the-prompt",
+        "why-my-agents-do-not-run-on-my-laptop",
+        "a-personal-agent-that-keeps-your-secrets"
+      ],
+      "links_in": [
+        "how-far-can-your-claude-reach"
+      ],
+      "figures": [
+        {
+          "file": "ga-two.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ga-two.webp",
+          "caption": "Two accounts: your life stays in yours; Claude works in its own, and sees only the folders you share.",
+          "kind": "1600"
+        },
+        {
+          "file": "ga-share.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ga-share.webp",
+          "caption": "Share in, folder by folder: Viewer to read, Editor to write, and remove access when the job is done.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "give-claude-its-own-account",
+        "teaser": "Use Claude on the web with a separate Google account made for it, a few connectors and only the folders you share, so the damage is bounded in advance.",
+        "topics": [
+          "agents-and-policy"
+        ],
+        "core_idea": "People who are not technical should use Claude on the web with a separate Google account and Chrome profile, connect only what the job needs and share folders into it from their real account, because damage in real accounts is worse than they imagine and in a separate account it is bounded by what they chose to share.",
+        "nodes": [
+          {
+            "id": "web",
+            "label": "Claude on the web",
+            "kind": "method",
+            "summary": "No folders, apps or logged-in browser."
+          },
+          {
+            "id": "persona",
+            "label": "A separate persona",
+            "kind": "artefact",
+            "summary": "Its own Google account and Chrome profile."
+          },
+          {
+            "id": "share",
+            "label": "Share in",
+            "kind": "method",
+            "summary": "Folder by folder, then remove."
+          },
+          {
+            "id": "worse",
+            "label": "Ten times worse",
+            "kind": "claim",
+            "summary": "Assume the damage is bigger than you think."
+          },
+          {
+            "id": "bounded",
+            "label": "Bounded by what you shared",
+            "kind": "claim",
+            "summary": "A limit you can see."
+          },
+          {
+            "id": "cost",
+            "label": "The cost",
+            "kind": "question",
+            "summary": "Friction, and it only holds while the account is empty."
+          }
+        ],
+        "edges": [
+          {
+            "from": "persona",
+            "to": "web",
+            "rel": "extends"
+          },
+          {
+            "from": "share",
+            "to": "persona",
+            "rel": "depends-on"
+          },
+          {
+            "from": "bounded",
+            "to": "worse",
+            "rel": "answers"
+          },
+          {
+            "from": "bounded",
+            "to": "share",
+            "rel": "depends-on"
+          },
+          {
+            "from": "cost",
+            "to": "persona",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "how-far-can-your-claude-reach",
+            "the-grant-not-the-prompt"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Claude's account never holds your life; your account lends it a folder.",
+            "why": "The direction."
+          },
+          {
+            "text": "That is a limit you can see, instead of a limit you hope for.",
+            "why": "Why it works."
+          }
+        ]
+      }
+    },
+    {
       "slug": "what-already-exists-for-the-farmer",
       "title": "What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer",
       "date": "2026-12-20",
@@ -19091,6 +19376,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "how-far-can-your-claude-reach",
         "agents-are-not-people",
         "software-needs-a-grant-too",
         "five-identities-for-media-provenance",
@@ -61228,6 +61514,8 @@
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "how-far-can-your-claude-reach",
+        "give-claude-its-own-account",
         "governing-autonomous-agents",
         "bigid-tech-debrief",
         "assume-they-get-in",
@@ -79958,6 +80246,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "how-far-can-your-claude-reach",
         "riskmandate-and-mend",
         "skydive-and-real-time-licences",
         "a-credit-score-for-agents",
@@ -96867,6 +97156,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "how-far-can-your-claude-reach",
         "poppy-and-mizal",
         "agents-are-not-people",
         "software-needs-a-grant-too",
@@ -104919,6 +105209,7 @@
         "a-policy-beside-the-prompt"
       ],
       "links_in": [
+        "how-far-can-your-claude-reach",
         "crowsnest-and-the-control-layer",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
@@ -131815,6 +132106,8 @@
         "a-personal-agent-that-keeps-your-secrets"
       ],
       "links_in": [
+        "how-far-can-your-claude-reach",
+        "give-claude-its-own-account",
         "hooks-are-kernel-code",
         "authority-outside-the-model",
         "a-mac-of-the-agents-own",
@@ -132703,6 +132996,7 @@
         "connector-twin-before-you-deploy-an-agent"
       ],
       "links_in": [
+        "give-claude-its-own-account",
         "where-the-vault-keys-live",
         "where-is-the-why",
         "why-my-agents-do-not-run-on-my-laptop",

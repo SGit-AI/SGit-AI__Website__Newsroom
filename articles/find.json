@@ -40,8 +40,8 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 232,
-   "secondary_count": 183,
+   "count": 233,
+   "secondary_count": 184,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,8 +74,8 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 110,
-   "secondary_count": 144,
+   "count": 111,
+   "secondary_count": 145,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -186,7 +186,7 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 441,
+  "agents-and-policy": 443,
   "vaults-and-method": 160,
   "news-and-evidence": 124,
   "startups-and-strategy": 311,
@@ -391,7 +391,7 @@
     ],
     [
      "licence-to-operate",
-     27
+     28
     ],
     [
      "insurance",
@@ -402,7 +402,7 @@
      9
     ]
    ],
-   "count": 62
+   "count": 63
   },
   {
    "id": "threat-modelling",
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     65
+     67
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 69
+   "count": 71
   },
   {
    "id": "ai-governance",
@@ -617,7 +617,7 @@
    "absorbs": [
     [
      "claude",
-     23
+     25
     ],
     [
      "claude-code",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 68
+   "count": 70
   },
   {
    "id": "multi-agent",
@@ -773,7 +773,7 @@
    "absorbs": [
     [
      "connectors",
-     4
+     5
     ],
     [
      "connector-twin",
@@ -804,7 +804,7 @@
      17
     ]
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "agent-isolation",
@@ -1334,7 +1334,7 @@
    "absorbs": [
     [
      "privacy",
-     18
+     20
     ],
     [
      "sovereignty",
@@ -1353,7 +1353,7 @@
      2
     ]
    ],
-   "count": 38
+   "count": 40
   },
   {
    "id": "micropayments",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   714,
+   716,
    "format"
   ],
   [
@@ -1787,7 +1787,7 @@
   ],
   [
    "riskmandate",
-   101,
+   102,
    "product"
   ],
   [
@@ -1866,6 +1866,11 @@
    "format"
   ],
   [
+   "guide",
+   2,
+   "format"
+  ],
+  [
    "lets",
    2,
    "unclear or one-off word"
@@ -1904,11 +1909,6 @@
    "ft-strategies",
    1,
    "third-party name with no subject of its own"
-  ],
-  [
-   "guide",
-   1,
-   "format"
   ],
   [
    "interview",
@@ -2061,7 +2061,7 @@
   ],
   [
    "agent-reach",
-   2
+   4
   ],
   [
    "agent-skills",
@@ -2745,6 +2745,10 @@
   ],
   [
    "civil-service",
+   1
+  ],
+  [
+   "claude-cowork",
    1
   ],
   [
@@ -3840,6 +3844,10 @@
    4
   ],
   [
+   "google-account",
+   1
+  ],
+  [
    "google-cloud",
    1
   ],
@@ -4748,6 +4756,10 @@
    1
   ],
   [
+   "non-technical-users",
+   2
+  ],
+  [
    "oauth",
    10
   ],
@@ -4881,7 +4893,7 @@
   ],
   [
    "opinion",
-   11
+   12
   ],
   [
    "org-chart",
@@ -5746,6 +5758,10 @@
   [
    "send-sgit-ai",
    3
+  ],
+  [
+   "separate-account",
+   1
   ],
   [
    "series",
@@ -6975,21 +6991,87 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 629,
+   "analysis": 630,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
-   "how-to": 21,
+   "how-to": 22,
    "interview": 1,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1499,
-  "uses": 6564,
-  "singletons": 822
+  "distinct": 1503,
+  "uses": 6584,
+  "singletons": 824
  },
  "articles": {
+  "how-far-can-your-claude-reach": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 6, next Building with agents 2",
+   "tags": [
+    "risk-acceptance",
+    "agent-tooling",
+    "threat-modelling",
+    "privacy"
+   ],
+   "products": [
+    "riskmandate"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2103,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "A friend's message",
+    "The folders are not the only door",
+    "Ask Claude to look",
+    "A light licence to operate",
+    "The switches matter more",
+    "Light, with gaps",
+    "A brief for RiskMandate",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "give-claude-its-own-account": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 5, next Agent security & policy 3",
+   "tags": [
+    "agent-tooling",
+    "connectors",
+    "threat-modelling",
+    "privacy"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "raw tag \"guide\"",
+   "words": 1493,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "Start on the web",
+    "A separate account, a separate persona",
+    "Connect little",
+    "Share in only what the job needs",
+    "Assume ten times worse",
+    "A plan for six months of releases",
+    "The cost of the trade",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "what-already-exists-for-the-farmer": {
    "desk": "strategy",
    "desk2": "building",
@@ -7188,7 +7270,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1852,
+   "words": 1945,
    "minutes": 8,
    "headings": [
     "In short",

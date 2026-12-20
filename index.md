@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.381 · 722 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 724 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min. Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20, 9 min. A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.
 
 ## Five more
 
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), Startups & strategy, 2026-12-20, 13 min.
+- [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), Startups & strategy, 2026-12-20, 5 min.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), Startups & strategy, 2026-12-20, 5 min.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), Startups & strategy, 2026-12-20, 21 min.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](articles/a-factory-for-makers.md), Startups & strategy, 2026-12-20, 5 min.
-- [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](articles/a-wikipedia-for-careers.md), Startups & strategy, 2026-12-20, 9 min.
-- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](articles/github-issues-as-our-coordination-layer.md), Startups & strategy, 2026-12-20, 8 min.
 
 ## The last five days
 
-### Sunday 20 December 2026 (10 articles)
+### Sunday 20 December 2026 (12 articles)
 
+- Agent security & behaviour policies: [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 9 min.
+- Agent security & behaviour policies: [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 6 min.
 - Startups & strategy: [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 13 min.
 - Startups & strategy: [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), 5 min.
 - Startups & strategy: [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), 5 min.
@@ -93,13 +95,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (106)
+### [Agent security & behaviour policies](sections/policy/index.md) (108)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20.
+- [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), 2026-12-16.
 - [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15.
-- [Yes, you can copy it: you can share, sell, remix, modify, close and relicense anything I publish, because it is all under Apache 2.0 or Creative Commons, and all I ask is that you say where it came from](articles/yes-you-can-copy-it.md), 2026-12-14.
-- [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](articles/insuring-agents-from-the-record-up.md), 2026-12-14.
 
 ### [Working with agents](sections/agents/index.md) (87)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.

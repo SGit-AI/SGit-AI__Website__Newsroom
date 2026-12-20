@@ -2,10 +2,12 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-106 articles, newest first.
+108 articles, newest first.
 
 ## December 2026
 
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](../../articles/how-far-can-your-claude-reach.md), 2026-12-20, 9 min.
+- [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](../../articles/give-claude-its-own-account.md), 2026-12-20, 6 min.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](../../articles/replace-claude-with-a-colleague.md), 2026-12-16, 5 min.
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](../../articles/if-you-can-i-can.md), 2026-12-16, 9 min.
 - [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](../../articles/crowsnest-and-the-control-layer.md), 2026-12-15, 11 min.
