@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 4,342 | +1,392 / −0 words; 4 changed, 42 added, 0 removed paragraphs | [`b7fed4a33`](https://github.com/SGit-AI/SGit-AI__Website/commit/b7fed4a33f2c3fb13bbf32cc6ab5e60e397e4607) | [what changed](price-the-class-not-the-month/v1.1.0.md) · [current](../price-the-class-not-the-month.md) |
+| **v1.1.0** | 2026-12-20 | minor | 4,342 | +1,392 / −0 words; 4 changed, 42 added, 0 removed paragraphs | [`d0859c60e`](https://github.com/SGit-AI/SGit-AI__Website/commit/d0859c60ec4417267bb8e94bc5a5d3830ed6bb39) | [what changed](price-the-class-not-the-month/v1.1.0.md) · [current](../price-the-class-not-the-month.md) |
 | **v1.0.0** | 2026-12-18 | published | 2,950 | first published | [`465de3c4e`](https://github.com/SGit-AI/SGit-AI__Website/commit/465de3c4eaaf3a30460407f33f30386860621c30) |  |
 
 [← Back to the article](../price-the-class-not-the-month.md) · [All articles](../index.md)

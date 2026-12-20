@@ -43,6 +43,30 @@
       "label": "Learning by design",
       "kind": "method",
       "summary": "Use AI to understand, not only to produce."
+    },
+    {
+      "id": "waves",
+      "label": "Cost-cutting waves",
+      "kind": "claim",
+      "summary": "AI cited for 4.5% of announced US cuts in 2025."
+    },
+    {
+      "id": "map",
+      "label": "Juniors on a Wardley map",
+      "kind": "concept",
+      "summary": "Explorers, villagers and town planners each need juniors."
+    },
+    {
+      "id": "cells",
+      "label": "Intersection roles",
+      "kind": "claim",
+      "summary": "Cross-function jobs that Agile Cells make scale."
+    },
+    {
+      "id": "available",
+      "label": "Cheaper and available",
+      "kind": "claim",
+      "summary": "Juniors cost less, and many are experienced people starting again."
     }
   ],
   "edges": [
@@ -70,13 +94,40 @@
       "from": "learning",
       "to": "hire",
       "rel": "depends-on"
+    },
+    {
+      "from": "waves",
+      "to": "against",
+      "rel": "contrasts"
+    },
+    {
+      "from": "map",
+      "to": "hire",
+      "rel": "extends"
+    },
+    {
+      "from": "cells",
+      "to": "map",
+      "rel": "extends"
+    },
+    {
+      "from": "available",
+      "to": "hire",
+      "rel": "leads-to"
     }
   ],
   "links": {
     "articles": [
       "jobs-that-never-scaled",
       "hire-people-to-lead-the-agents",
-      "hire-humans-not-replace-them"
+      "hire-humans-not-replace-them",
+      "explorer-coding",
+      "town-planners-for-mission-critical-code",
+      "five-predictions-on-a-wardley-map",
+      "generation-zx",
+      "the-cell-is-the-unit",
+      "the-cell-borrows-its-experts",
+      "the-intersection"
     ],
     "pages": [],
     "sites": []
@@ -117,13 +168,25 @@
     {
       "file": "jm-n-stairs.webp",
       "url": "https://newsroom.sgit.ai/articles/images/jm-n-stairs.webp",
-      "caption": "Robots take the old ladder away; a wide new staircase carries more people higher. Made with Nano Banana 3.",
+      "caption": "Robots take the old steps away; a wide new staircase carries more people higher. Made with Nano Banana 3.",
       "kind": "figure"
+    },
+    {
+      "file": "jm-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jm-map.webp",
+      "caption": "On a Wardley map there is junior work at every stage: explorers, villagers and town planners.",
+      "kind": "1600"
     },
     {
       "file": "jm-evidence.webp",
       "url": "https://newsroom.sgit.ai/articles/images/jm-evidence.webp",
       "caption": "The data for and against: hiring of young workers is down in exposed jobs; the wider picture is mixed.",
+      "kind": "1600"
+    },
+    {
+      "file": "jm-reasons.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jm-reasons.webp",
+      "caption": "US employers cited AI for 54,836 of 1,206,374 announced job cuts in 2025: 4.5%.",
       "kind": "1600"
     },
     {

@@ -283,7 +283,14 @@
       ],
       "links_out": [
         "jobs-that-never-scaled",
-        "hire-people-to-lead-the-agents"
+        "hire-people-to-lead-the-agents",
+        "explorer-coding",
+        "town-planners-for-mission-critical-code",
+        "five-predictions-on-a-wardley-map",
+        "the-cell-is-the-unit",
+        "the-cell-borrows-its-experts",
+        "the-intersection",
+        "generation-zx"
       ],
       "links_in": [],
       "figures": [
@@ -308,13 +315,25 @@
         {
           "file": "jm-n-stairs.webp",
           "url": "https://newsroom.sgit.ai/articles/images/jm-n-stairs.webp",
-          "caption": "Robots take the old ladder away; a wide new staircase carries more people higher. Made with Nano Banana 3.",
+          "caption": "Robots take the old steps away; a wide new staircase carries more people higher. Made with Nano Banana 3.",
           "kind": "figure"
+        },
+        {
+          "file": "jm-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-map.webp",
+          "caption": "On a Wardley map there is junior work at every stage: explorers, villagers and town planners.",
+          "kind": "1600"
         },
         {
           "file": "jm-evidence.webp",
           "url": "https://newsroom.sgit.ai/articles/images/jm-evidence.webp",
           "caption": "The data for and against: hiring of young workers is down in exposed jobs; the wider picture is mixed.",
+          "kind": "1600"
+        },
+        {
+          "file": "jm-reasons.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/jm-reasons.webp",
+          "caption": "US employers cited AI for 54,836 of 1,206,374 announced job cuts in 2025: 4.5%.",
           "kind": "1600"
         },
         {
@@ -375,6 +394,30 @@
             "label": "Learning by design",
             "kind": "method",
             "summary": "Use AI to understand, not only to produce."
+          },
+          {
+            "id": "waves",
+            "label": "Cost-cutting waves",
+            "kind": "claim",
+            "summary": "AI cited for 4.5% of announced US cuts in 2025."
+          },
+          {
+            "id": "map",
+            "label": "Juniors on a Wardley map",
+            "kind": "concept",
+            "summary": "Explorers, villagers and town planners each need juniors."
+          },
+          {
+            "id": "cells",
+            "label": "Intersection roles",
+            "kind": "claim",
+            "summary": "Cross-function jobs that Agile Cells make scale."
+          },
+          {
+            "id": "available",
+            "label": "Cheaper and available",
+            "kind": "claim",
+            "summary": "Juniors cost less, and many are experienced people starting again."
           }
         ],
         "edges": [
@@ -402,13 +445,40 @@
             "from": "learning",
             "to": "hire",
             "rel": "depends-on"
+          },
+          {
+            "from": "waves",
+            "to": "against",
+            "rel": "contrasts"
+          },
+          {
+            "from": "map",
+            "to": "hire",
+            "rel": "extends"
+          },
+          {
+            "from": "cells",
+            "to": "map",
+            "rel": "extends"
+          },
+          {
+            "from": "available",
+            "to": "hire",
+            "rel": "leads-to"
           }
         ],
         "links": {
           "articles": [
             "jobs-that-never-scaled",
             "hire-people-to-lead-the-agents",
-            "hire-humans-not-replace-them"
+            "hire-humans-not-replace-them",
+            "explorer-coding",
+            "town-planners-for-mission-critical-code",
+            "five-predictions-on-a-wardley-map",
+            "generation-zx",
+            "the-cell-is-the-unit",
+            "the-cell-borrows-its-experts",
+            "the-intersection"
           ],
           "pages": [],
           "sites": []
@@ -12471,6 +12541,7 @@
         "predictions-2027-mapped"
       ],
       "links_in": [
+        "the-junior-myth",
         "the-zen-of-knowing-the-rules",
         "insuring-agents-from-the-record-up",
         "which-person-answers-for-it",
@@ -18193,6 +18264,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "the-junior-myth",
         "before-there-were-computer-people",
         "from-capital-to-talent",
         "slop-is-not-journalism",
@@ -19654,6 +19726,7 @@
         "more-roles-not-fewer"
       ],
       "links_in": [
+        "the-junior-myth",
         "crowsnest-and-the-control-layer",
         "a-home-a-cell-and-a-workplace",
         "squiggles-to-a-book",
@@ -46345,6 +46418,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "the-junior-myth",
         "a-home-a-cell-and-a-workplace",
         "a-pa-for-my-attention",
         "hire-people-to-lead-the-agents",
@@ -47970,6 +48044,7 @@
         "where-to-invest-in-sgit"
       ],
       "links_in": [
+        "the-junior-myth",
         "newsroom-for-decisions",
         "the-venn-of-a-follow-up",
         "the-technical-engine",
@@ -53240,6 +53315,7 @@
         "ephemeral-town-planner-services"
       ],
       "links_in": [
+        "the-junior-myth",
         "the-identity-lost-at-the-gate",
         "the-debt-has-come-due",
         "liability-or-asset-on-the-map",
@@ -102413,6 +102489,7 @@
         "a-custom-firefox-of-my-own"
       ],
       "links_in": [
+        "the-junior-myth",
         "keep-exploring-while-we-rebuild",
         "more-roles-not-fewer",
         "liability-or-asset-on-the-map",
