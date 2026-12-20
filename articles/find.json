@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 231,
+   "count": 232,
    "secondary_count": 182,
    "series": [
     "nadella-answer",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 118,
-   "secondary_count": 128,
+   "secondary_count": 129,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 436,
-  "vaults-and-method": 159,
+  "agents-and-policy": 437,
+  "vaults-and-method": 160,
   "news-and-evidence": 124,
   "startups-and-strategy": 305,
   "graphs-and-knowledge": 58,
-  "site-and-engineering": 200
+  "site-and-engineering": 201
  },
  "vocabulary": [
   {
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     64
+     65
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 68
+   "count": 69
   },
   {
    "id": "ai-governance",
@@ -1284,10 +1284,10 @@
     ],
     [
      "issues-fs",
-     3
+     4
     ]
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "publishing-method",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   707,
+   708,
    "format"
   ],
   [
    "agents",
-   319,
+   320,
    "too broad to choose from"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   52,
+   53,
    "format"
   ],
   [
@@ -1812,7 +1812,7 @@
   ],
   [
    "github",
-   18,
+   19,
    "third-party name with no subject of its own"
   ],
   [
@@ -2957,7 +2957,7 @@
   ],
   [
    "coordination",
-   2
+   3
   ],
   [
    "copilot",
@@ -3781,11 +3781,15 @@
   ],
   [
    "github-issues",
-   1
+   2
   ],
   [
    "github-pages",
    6
+  ],
+  [
+   "github-projects",
+   1
   ],
   [
    "gltf",
@@ -4325,7 +4329,7 @@
   ],
   [
    "lock-in",
-   2
+   3
   ],
   [
    "logistics",
@@ -4574,6 +4578,10 @@
   [
    "mozilla",
    3
+  ],
+  [
+   "multi-account",
+   1
   ],
   [
    "multi-model",
@@ -6899,7 +6907,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 622,
+   "analysis": 623,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -6909,11 +6917,41 @@
   }
  },
  "raw_tags": {
-  "distinct": 1480,
-  "uses": 6489,
-  "singletons": 809
+  "distinct": 1482,
+  "uses": 6500,
+  "singletons": 810
  },
  "articles": {
+  "github-issues-as-our-coordination-layer": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Vaults & provenance 4",
+   "tags": [
+    "vault-design",
+    "threat-modelling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1618,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "The problem",
+    "What GitHub Issues and Projects can do now",
+    "How I would use it",
+    "How far agents can reach it",
+    "Keeping it secure",
+    "The lock-in, and an Issues-FS twin",
+    "What I would test first",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "learning-is-not-a-passive-sport": {
    "desk": "strategy",
    "desk2": "security",

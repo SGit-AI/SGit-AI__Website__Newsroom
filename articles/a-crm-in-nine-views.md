@@ -207,6 +207,7 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 
 ### Continued by
 
+- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](github-issues-as-our-coordination-layer.md) Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.
 - [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](building-tools-is-the-rule.md) Technology is a flow of small problems solved, never a one-off. Publishing my Black Hat interviews needed a chain of small tools, and the bar keeps rising.
 - [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) The value of a live show is that every performance is unique. AI can scale the change, rehearsal and craft that keep it so, and the logistics behind it.
 

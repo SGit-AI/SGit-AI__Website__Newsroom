@@ -1,0 +1,105 @@
+{
+  "slug": "github-issues-as-our-coordination-layer",
+  "teaser": "Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, private repos and scoped tokens keep it secure, and an Issues-FS twin keeps the record ours.",
+  "nodes": [
+    {
+      "id": "problem",
+      "label": "No visibility across accounts",
+      "kind": "claim",
+      "summary": "Coordination is not happening as it could."
+    },
+    {
+      "id": "features",
+      "label": "Issues and Projects now",
+      "kind": "artefact",
+      "summary": "Sub-issues, types, fields, dependencies, projects."
+    },
+    {
+      "id": "design",
+      "label": "Hub project design",
+      "kind": "method",
+      "summary": "Issues where work lives, one view across."
+    },
+    {
+      "id": "access",
+      "label": "REST and GraphQL",
+      "kind": "claim",
+      "summary": "Issues by REST; projects in CI."
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "kind": "method",
+      "summary": "Private repos, scoped tokens, no secrets."
+    },
+    {
+      "id": "twin",
+      "label": "Issues-FS twin",
+      "kind": "concept",
+      "summary": "GitHub the view, files the record."
+    }
+  ],
+  "edges": [
+    {
+      "from": "design",
+      "to": "problem",
+      "rel": "answers"
+    },
+    {
+      "from": "design",
+      "to": "features",
+      "rel": "depends-on"
+    },
+    {
+      "from": "access",
+      "to": "design",
+      "rel": "extends"
+    },
+    {
+      "from": "security",
+      "to": "design",
+      "rel": "extends"
+    },
+    {
+      "from": "twin",
+      "to": "design",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-board-without-a-server",
+      "a-crm-in-nine-views",
+      "workflows-locked-in-code",
+      "sealed-on-send"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "GitHub is then the interface, with its boards and charts, and the files are the record",
+      "why": "The answer to the lock-in."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gi-features.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gi-features.webp",
+      "caption": "Sub-issues, types, fields, dependencies, search and projects of 50,000 items: what a coordination layer would use.",
+      "kind": "1600"
+    },
+    {
+      "file": "gi-design.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gi-design.webp",
+      "caption": "Agents work in issues in private repositories; one hub project gives the view; an Issues-FS twin keeps the record.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-293 articles, newest first.
+294 articles, newest first.
 
 ## December 2026
 
+- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](../../articles/github-issues-as-our-coordination-layer.md), 2026-12-20, 7 min.
 - [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](../../articles/learning-is-not-a-passive-sport.md), 2026-12-20, 6 min.
 - [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](../../articles/hierarchy-is-not-power.md), 2026-12-20, 4 min.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](../../articles/move-the-qr-code-not-the-key.md), 2026-12-20, 11 min.

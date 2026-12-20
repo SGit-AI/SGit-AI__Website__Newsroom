@@ -1,0 +1,94 @@
+{
+ "slug": "github-issues-as-our-coordination-layer",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 249,
+   "line": "Use GitHub Issues and Projects to coordinate accounts and agents, with an Issues-FS twin.",
+   "para": "I lack visibility across many accounts. Until Issues-FS matures, GitHub Issues and Projects can coordinate it; Projects need CI, and an Issues-FS twin keeps the record ours.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 117,
+   "line": "GitHub Issues now, Issues-FS later, project automation in CI, records kept as files.",
+   "para": "The features are there; issues reach agents by REST, projects only by GraphQL; private repos and scoped tokens keep it secure; a twin handles the lock-in. A brief, not a build.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "problem",
+   "label": "The problem",
+   "words": 156,
+   "line": "Coordination across Claude and ChatGPT accounts is not working as it could.",
+   "para": "I lack visibility and issue management. Issues-FS is the long-term answer but not mature enough, and I do not want large infrastructure, so I would use what GitHub already gives us.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "features",
+   "label": "What GitHub Issues and Projects can do now",
+   "words": 220,
+   "line": "Sub-issues, types, fields, dependencies, search and 50,000-item projects with charts.",
+   "para": "Up to 100 sub-issues per parent and eight levels, 25 issue types and 25 issue fields per organisation, blocked-by links, AND and OR search, projects drawing from any organisation, with insights.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "design",
+   "label": "How I would use it",
+   "words": 174,
+   "line": "Issues where the work lives, fields for coordination, one hub project for the view.",
+   "para": "Private repositories per project or cell, our own issue types, fields for account, agent and cell, sub-issues for the tree, dependencies for order, and agents logging their work in issues.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "access",
+   "label": "How far agents can reach it",
+   "words": 154,
+   "line": "Agents reach issues by REST; Projects need GraphQL, so that goes in CI.",
+   "para": "Issues can be listed and written through REST and with issues: write in Actions. Projects are automated through GraphQL, which our cloud sessions cannot use, so a CI workflow adds items and fields.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "security",
+   "label": "Keeping it secure",
+   "words": 167,
+   "line": "Private repos, one scoped token per agent and organisation, no secrets in issues.",
+   "para": "Public repos make issues public. Fine-grained tokens cover one owner and selected repos; hub projects belong to an organisation; keys travel sealed; decisions are signed in the twin.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "lock-in",
+   "label": "The lock-in, and an Issues-FS twin",
+   "words": 127,
+   "line": "Keep an Issues-FS twin so GitHub is the view and files are the record.",
+   "para": "I found no export feature. A scheduled workflow copies every issue, with fields, links and comments, into one file per issue, versioned and readable without GitHub.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "tests",
+   "label": "What I would test first",
+   "words": 132,
+   "line": "Seven tests, from one hub project to a week of real use.",
+   "para": "A hub project across three organisations, fields across repositories, agents filing issues, project automation in CI, ChatGPT access, the nightly twin, and whether I can see every account each morning.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 68,
+   "line": "A brief; features from GitHub's documentation; ChatGPT access untested.",
+   "para": "Nothing is set up yet. Some features may be in preview or vary by plan. No REST API for Projects was confirmed. ChatGPT's reach is to be tested.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 60,
+   "line": "My memo, GitHub's documentation, and our articles on issues as files.",
+   "para": "GitHub Docs on sub-issues, types, fields, dependencies, search, Projects, insights, tokens and the REST API, and our articles on the board without a server, the CRM and workflows.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

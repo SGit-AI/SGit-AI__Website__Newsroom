@@ -73,6 +73,40 @@
   ],
   "articles": [
     {
+      "slug": "github-issues-as-our-coordination-layer",
+      "title": "GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours",
+      "date": "2026-12-20",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/github-issues-as-our-coordination-layer.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/github-issues-as-our-coordination-layer.json",
+      "teaser": "Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.",
+      "summary": "I still do not have the workflow I need. I do not have the visibility, and part of it is that I am not doing enough issue management: across several Claude accounts, ChatGPT accounts and activities, the coordination and the synchronisation are not happening as well as they could. I think the long-term answer is Issues-FS, issues as files in our vaults, but it is not mature enough. So my hypothesis now is to use GitHub Issues and GitHub Projects, which we already use, which our agents and CI pipelines can already reach, and which have grown into a capable system: sub-issues up to eight levels deep, up to 25 issue types and 25 issue fields per organisation, dependencies, search with AND and OR, and projects of up to 50,000 items drawn from any organisation, with boards, roadmaps and charts. This brief is not an implementation. It sets out what the latest features are, how we could use them across many projects and accounts, where the access stops, and how to keep it secure. Two findings shape the design. Issues have a REST API that our agents reach today, but Projects are managed through GraphQL, which our cloud sessions cannot use, so project automation belongs in CI. And GitHub is a lock-in, with no export feature I could find, so I would keep an Issues-FS twin: every issue copied as a file into a vault or repository, so GitHub is the view and the files are the record.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "github-issues",
+        "github-projects",
+        "issues-fs",
+        "coordination",
+        "agents",
+        "multi-account",
+        "lock-in",
+        "security",
+        "brief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "learning-is-not-a-passive-sport",
       "title": "Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change",
       "date": "2026-12-20",
