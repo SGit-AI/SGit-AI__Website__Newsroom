@@ -1,0 +1,30 @@
+{
+ "slug": "a-qr-code-for-copy-and-paste",
+ "teaser": "QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.",
+ "topics": ["vaults-and-method"],
+ "core_idea": "Codes that are copied and pasted rather than scanned can drop the square, black and white shape of QR: a wide, branded strip of coloured cells with Reed-Solomon error correction carried 4.2 KB of ciphertext through JPEG, WebP and resizing, while lossless styles carry far more and bar styles show a fingerprint, with the key always sent another way.",
+ "nodes": [
+  {"id": "paste", "label": "Pasted, not scanned", "kind": "claim", "summary": "The channel is a chat app, not a camera."},
+  {"id": "ribbon", "label": "The ribbon", "kind": "artefact", "summary": "Coloured cells, a brand square, Reed-Solomon."},
+  {"id": "noise", "label": "Noise and art", "kind": "artefact", "summary": "Hundreds of kilobytes, PNG only."},
+  {"id": "skyline", "label": "Skyline and tower", "kind": "artefact", "summary": "A fingerprint as bars, flat or 3D."},
+  {"id": "tests", "label": "What survives the trip", "kind": "method", "summary": "JPEG, WebP and resizing, read back."},
+  {"id": "key", "label": "The key goes another way", "kind": "method", "summary": "AES-256-GCM now, a public key next."},
+  {"id": "qre1", "label": "QRE1 inside a strip", "kind": "question", "summary": "Seal to the recipient, no key travels."}
+ ],
+ "edges": [
+  {"from": "paste", "to": "ribbon", "rel": "leads-to"},
+  {"from": "ribbon", "to": "tests", "rel": "depends-on"},
+  {"from": "noise", "to": "ribbon", "rel": "contrasts"},
+  {"from": "skyline", "to": "key", "rel": "produces"},
+  {"from": "key", "to": "qre1", "rel": "leads-to"},
+  {"from": "ribbon", "to": "qre1", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["a-secret-is-a-qr-code", "move-the-qr-code-not-the-key", "secrets-on-public-keys", "handing-secrets-to-agents"]
+ },
+ "quotes": [
+  {"text": "Between two chat windows, nothing forces that shape.", "why": "Why the design can change."},
+  {"text": "Anyone who has the picture and not the key has noise.", "why": "The security model."}
+ ]
+}

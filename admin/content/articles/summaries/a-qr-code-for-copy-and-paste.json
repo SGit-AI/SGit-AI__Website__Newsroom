@@ -1,0 +1,71 @@
+{
+ "slug": "a-qr-code-for-copy-and-paste",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Not scanned but pasted, so wide, coloured and branded; five designs built, the ribbon survives JPEG.",
+   "para": "The picture is ciphertext; the key goes another way.",
+   "hash": "983ababde741"
+  },
+  "idea": {
+   "line": "QR codes are square because of cameras; I asked what a code for copy and paste would look like.",
+   "para": "It builds on QRE1 and on moving QR codes instead of links.",
+   "hash": "e63f5365a884"
+  },
+  "prior": {
+   "line": "QR tops out at 2,953 bytes; PDF417 is wide, JAB Code colour, cimbar dense, brand codes short.",
+   "para": "Hidden watermarks carry tens of bits, enough for a fingerprint.",
+   "hash": "3168fe17ce40"
+  },
+  "channel": {
+   "line": "WhatsApp, Telegram and Signal recompress or resize; Slack strips metadata; Claude scales above 1,568 px.",
+   "para": "So data lives in pixels and must survive JPEG.",
+   "hash": "76ffea18877c"
+  },
+  "styles": {
+   "line": "Ribbon, noise, art, skyline and tower share one byte layer with Reed-Solomon and one reader.",
+   "para": "Skyline and tower carry a fingerprint, not the secret.",
+   "hash": "86bccc8796db"
+  },
+  "ribbon": {
+   "line": "A Data Matrix style frame, a brand square never read, and colours the reader learns.",
+   "para": "Interleaved blocks, a quarter parity.",
+   "hash": "4bbc75597170"
+  },
+  "tests": {
+   "line": "The 2-bit, 5 px ribbon carried 4.2 KB through JPEG 50, WebP and resizing with nothing to repair.",
+   "para": "Noise and art need the PNG unchanged; pale sides fixed the tower, 40 in 40; my tests used an image library.",
+   "hash": "14787e5a1899"
+  },
+  "size": {
+   "line": "An age key is 74 characters; a post-quantum age recipient about 1,959; the ribbon holds 4,316 bytes.",
+   "para": "It grows wider for more.",
+   "hash": "8e17b9e9975e"
+  },
+  "key": {
+   "line": "The browser seals with AES-256-GCM; the key travels another way; next, seal to a public key with QRE1.",
+   "para": "And an expiry with a signature, like tickets.",
+   "hash": "7dd77fb18595"
+  },
+  "next": {
+   "line": "Not built: an animated strip with fountain codes, a real 3D object, art that survives JPEG, a reader in SG/Send.",
+   "para": "Each needs a review first.",
+   "hash": "85791ab7cc4e"
+  },
+  "demo": {
+   "line": "The prototype makes a demo key, seals it, draws it in your colours and logo, and reads a pasted picture back.",
+   "para": "Nothing leaves the page.",
+   "hash": "8643b29a084d"
+  },
+  "limits": {
+   "line": "A beta prototype, unreviewed; tests imitate apps; the picture shows a secret was sent and its size.",
+   "para": "The key is the weak point.",
+   "hash": "0f6f450d1d73"
+  },
+  "sources": {
+   "line": "My memo, code specifications, reverse-engineered brand codes, chat app pages, the age README.",
+   "para": "Tests on 20 December 2026.",
+   "hash": "828e216cbee6"
+  }
+ }
+}

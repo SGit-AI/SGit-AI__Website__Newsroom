@@ -41,7 +41,7 @@
     }
    ],
    "count": 233,
-   "secondary_count": 184,
+   "secondary_count": 185,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 118,
+   "count": 119,
    "secondary_count": 131,
    "series": [
     "homepage-rebuild",
@@ -187,7 +187,7 @@
  ],
  "topics_today": {
   "agents-and-policy": 443,
-  "vaults-and-method": 160,
+  "vaults-and-method": 161,
   "news-and-evidence": 124,
   "startups-and-strategy": 311,
   "graphs-and-knowledge": 58,
@@ -584,7 +584,7 @@
     ],
     [
      "secrets",
-     13
+     14
     ],
     [
      "passkeys",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 46
+   "count": 47
   },
   {
    "id": "agent-tooling",
@@ -1009,10 +1009,10 @@
     ],
     [
      "chat",
-     1
+     2
     ]
    ],
-   "count": 23
+   "count": 24
   },
   {
    "id": "shipping",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     19
+     20
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 76
+   "count": 77
   },
   {
    "id": "provenance",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   716,
+   717,
    "format"
   ],
   [
@@ -2452,6 +2452,10 @@
    2
   ],
   [
+   "barcodes",
+   1
+  ],
+  [
    "bargaining-power",
    1
   ],
@@ -2550,6 +2554,10 @@
   [
    "brand",
    4
+  ],
+  [
+   "branding",
+   1
   ],
   [
    "brands",
@@ -2985,6 +2993,10 @@
   ],
   [
    "copilot",
+   1
+  ],
+  [
+   "copy-and-paste",
    1
   ],
   [
@@ -4185,7 +4197,7 @@
   ],
   [
    "keys",
-   12
+   13
   ],
   [
    "kgell",
@@ -5293,7 +5305,7 @@
   ],
   [
    "prototype",
-   1
+   2
   ],
   [
    "prov",
@@ -5345,7 +5357,7 @@
   ],
   [
    "qr-codes",
-   12
+   13
   ],
   [
    "quality",
@@ -5469,6 +5481,10 @@
   ],
   [
    "redberry",
+   1
+  ],
+  [
+   "reed-solomon",
    1
   ],
   [
@@ -5797,7 +5813,7 @@
   ],
   [
    "sg-send",
-   6
+   7
   ],
   [
    "sgithub",
@@ -6021,6 +6037,10 @@
   ],
   [
    "status",
+   1
+  ],
+  [
+   "steganography",
    1
   ],
   [
@@ -6991,7 +7011,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 630,
+   "analysis": 631,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -7001,11 +7021,45 @@
   }
  },
  "raw_tags": {
-  "distinct": 1503,
-  "uses": 6584,
-  "singletons": 824
+  "distinct": 1508,
+  "uses": 6597,
+  "singletons": 827
  },
  "articles": {
+  "a-qr-code-for-copy-and-paste": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next Agent security & policy 3",
+   "tags": [
+    "identity-and-secrets",
+    "encryption-and-keys",
+    "client-side"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2717,
+   "minutes": 12,
+   "headings": [
+    "In short",
+    "Codes that nobody scans",
+    "What already exists",
+    "What a chat does to a picture",
+    "Five pictures for one secret",
+    "Inside the ribbon",
+    "What survives the trip",
+    "How much fits",
+    "The key goes another way",
+    "What I did not build yet",
+    "Try it",
+    "Limits",
+    "Sources"
+   ]
+  },
   "how-far-can-your-claude-reach": {
    "desk": "security",
    "desk2": "building",
@@ -7351,7 +7405,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2619,
+   "words": 2635,
    "minutes": 11,
    "headings": [
     "In short",

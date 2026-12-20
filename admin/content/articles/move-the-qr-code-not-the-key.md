@@ -150,6 +150,7 @@ All of it is beta, as every service of ours is, and the order is a wish, not a p
 
 Ours:
 
+- [a QR code for copy and paste](/articles/a-qr-code-for-copy-and-paste.html), the follow-up: a strip for chats
 - [a secret is a QR code](/articles/a-secret-is-a-qr-code.html)
 - [Sealed, on send.sgit.ai](/articles/sealed-on-send.html)
 - [secrets.sgit.ai on public keys](/articles/secrets-on-public-keys.html)

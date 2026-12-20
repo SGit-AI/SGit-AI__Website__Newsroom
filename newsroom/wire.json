@@ -73,6 +73,40 @@
   ],
   "articles": [
     {
+      "slug": "a-qr-code-for-copy-and-paste",
+      "title": "A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype",
+      "date": "2026-12-20",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-qr-code-for-copy-and-paste.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-qr-code-for-copy-and-paste.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-qr-code-for-copy-and-paste.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-qr-code-for-copy-and-paste.json",
+      "teaser": "QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.",
+      "summary": "QR codes are made for cameras, so they are square, black and white, and they top out at 2,953 bytes. Nobody scans the codes I need. They copy and paste them, from one chat or agent session to another, to move a key or a secret between our environments. So the design can change. I asked for a set of alternatives with no constraints, and the newsroom built five as a working prototype in the browser. The ribbon is a wide strip of coloured cells with our mark at one end and Reed-Solomon error correction inside: it carried 4.2 KB through JPEG at quality 50, through resizing and through WebP in our tests. Noise, one pixel for three bytes, carries 146 KB but needs the PNG unchanged. Art hides 316 KB in a branded picture, also lossless only. Skyline and tower draw a short fingerprint as bars, flat or in 3D, so both sides can compare it by eye. The picture only ever carries ciphertext; the key travels another way. Everything is beta, and the next step is a review.",
+      "topics": [
+        "vaults-and-method"
+      ],
+      "tags": [
+        "qr-codes",
+        "barcodes",
+        "secrets",
+        "keys",
+        "encryption",
+        "steganography",
+        "reed-solomon",
+        "copy-and-paste",
+        "chat",
+        "branding",
+        "prototype",
+        "sg-send",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "how-far-can-your-claude-reach",
       "title": "How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done",
       "date": "2026-12-20",

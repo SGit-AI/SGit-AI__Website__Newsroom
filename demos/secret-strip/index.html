@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Secret strip prototype &middot; newsroom.sgit.ai</title>
+<meta name="description" content="A prototype of image codes for copy and paste: a secret sealed in the browser and drawn as a ribbon, noise, a picture or a skyline, then read back.">
+<link rel="canonical" href="https://newsroom.sgit.ai/demos/secret-strip/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="newsroom.sgit.ai">
+<meta property="og:url" content="https://newsroom.sgit.ai/demos/secret-strip/index.html">
+<meta property="og:title" content="Secret strip prototype">
+<meta property="og:description" content="A prototype of image codes for copy and paste: a secret sealed in the browser and drawn as a ribbon, noise, a picture or a skyline, then read back.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/newsroom.css">
+</head>
+<body>
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../../assets/themes/themes.css">
+  <link rel="stylesheet" href="../../assets/site-nav.css">
+  <script src="../../assets/themes/themes.js"></script>
+  <script src="../../assets/reader/anim.js" defer></script>
+  <script src="../../assets/obs/config.js" defer></script>
+  <script src="../../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl" href="../../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../index.html">Front page</a>
+      <a class="sl" href="../../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../../videos/index.html">Our videos</a>
+      <a class="sl" href="../../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../wire/index.html">Today's edition</a>
+      <a class="sl" href="../../wire/sources.html">The sources</a>
+      <a class="sl" href="../../wire/how.html">How the wire works</a>
+      <a class="sl" href="../../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../../wire/days.html">Day by day</a>
+      <a class="sl" href="../../wire/charter.html">The charter</a>
+      <a class="sl" href="../../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../account/index.html">Your reading account</a>
+      <a class="sl" href="../../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../../account/personas.html">Your personas</a>
+      <a class="sl" href="../../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../../for/make.html">Make a reading list</a>
+      <a class="sl" href="../../account/top-up.html">Top up</a>
+      <a class="sl" href="../../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../about/index.html">Why this exists</a>
+      <a class="sl" href="../../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../../team/index.html">The team: who does what</a>
+      <a class="sl" href="../../reviews/index.html">Independent review</a>
+      <a class="sl" href="../../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../../admin/versions.html">Release history</a>
+      <a class="sl" href="../../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../../assets/reader/strip.css">
+  <link rel="stylesheet" href="../../assets/reader/side.css">
+  <script src="../../assets/reader/strip.js" defer></script>
+  <script src="../../assets/reader/highlights.js" defer></script>
+  <script src="../../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../../assets/pen/pen.css">
+  <script type="module" src="../../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<main class="doc wide">
+ <p class="crumb"><a href="../../index.html">Home</a> / Secret strip prototype</p>
+ <p class="eyebrow">A prototype</p>
+ <h1>Secret strip prototype</h1>
+ <p class="lead">A QR code for chat windows, not cameras: seal a secret, draw it as a branded strip, paste it on the other side, read it back.</p>
+<div class="note"><b>A prototype, beta.</b> Everything runs in your browser: the demo key is made on the page, sealed with AES-256-GCM, drawn as an image, and read back. Nothing is uploaded. Do not paste a real secret into a prototype. The article it belongs to is <a href="../../articles/a-qr-code-for-copy-and-paste.html">a QR code for copy and paste</a>. The code is in <a href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom/tree/dev/admin/notes/2026-12-20__secret-strip">the newsroom repository</a>.</div>
+<iframe id="ss-app" title="Secret strip prototype" allow="clipboard-write; clipboard-read" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;style&gt;
+:root{--ink:#0b1f33;--paper:#f6f2e9;--teal:#14b8a6;--amber:#f59e0b;--line:#dcd7cb;--body:#33414f}
+*{box-sizing:border-box}
+body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--body);background:#fff;margin:0;padding:16px}
+h2{font-size:18px;color:var(--ink);margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:860px){.grid{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fffdf8}
+label{display:block;font-size:13px;color:#5b6773;margin:8px 0 4px}
+textarea,input[type=text]{width:100%;font:13px/1.4 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;background:#fff}
+textarea{height:150px;resize:vertical}
+.styles{display:flex;flex-wrap:wrap;gap:6px}
+.styles button{flex:1 1 auto}
+button{font:inherit;font-size:14px;border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:6px;padding:7px 12px;cursor:pointer}
+button.on,button.go{background:var(--ink);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.row input[type=color]{width:38px;height:30px;border:1px solid var(--line);border-radius:6px;padding:0;background:#fff}
+.out{margin-top:14px;overflow-x:auto;border:1px dashed var(--line);border-radius:8px;padding:8px;background:#fff;text-align:center}
+.out canvas{max-width:100%;height:auto;image-rendering:pixelated}
+.facts{font-size:13px;margin-top:6px}
+.key{font:13px ui-monospace,Menlo,monospace;word-break:break-all;background:#0b1f33;color:#e6fffb;border-radius:6px;padding:8px;margin-top:6px}
+.drop{border:2px dashed var(--teal);border-radius:10px;padding:20px;text-align:center;color:#0f766e;background:#f0fdfa;min-height:90px;outline:none}
+.drop:focus{border-style:solid}
+.ok{color:#0f766e}.bad{color:#b91c1c}
+.hint{font-size:12px;color:#6b7280}
+pre.plain{white-space:pre-wrap;word-break:break-all;font:12px ui-monospace,Menlo,monospace;background:#f8fafc;border:1px solid var(--line);border-radius:6px;padding:8px;max-height:220px;overflow:auto}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+
+&lt;div class=&quot;grid&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2 style=&quot;margin-top:0&quot;&gt;1. The secret&lt;/h2&gt;
+  &lt;label for=&quot;msg&quot;&gt;Text to seal (a demo key is made fresh in your browser; nothing leaves the page)&lt;/label&gt;
+  &lt;textarea id=&quot;msg&quot; spellcheck=&quot;false&quot;&gt;&lt;/textarea&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;newkey&quot; type=&quot;button&quot;&gt;New demo key&lt;/button&gt;&lt;button id=&quot;bigkey&quot; type=&quot;button&quot;&gt;A 3.5 KB bundle (RSA 4096 and Ed25519)&lt;/button&gt;&lt;span class=&quot;hint&quot; id=&quot;msgsize&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+
+  &lt;h2&gt;2. The style&lt;/h2&gt;
+  &lt;div class=&quot;styles&quot; id=&quot;styles&quot;&gt;
+    &lt;button type=&quot;button&quot; data-s=&quot;ribbon&quot; class=&quot;on&quot;&gt;Ribbon&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-s=&quot;noise&quot;&gt;Noise&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-s=&quot;art&quot;&gt;Art&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-s=&quot;skyline&quot;&gt;Skyline&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-s=&quot;tower&quot;&gt;Tower&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;p class=&quot;hint&quot; id=&quot;stylehint&quot;&gt;&lt;/p&gt;
+
+  &lt;h2&gt;3. The brand&lt;/h2&gt;
+  &lt;div class=&quot;row&quot;&gt;
+    &lt;label style=&quot;margin:0&quot;&gt;Mark &lt;input id=&quot;mark&quot; type=&quot;text&quot; value=&quot;SG&quot; maxlength=&quot;3&quot; style=&quot;width:64px&quot;&gt;&lt;/label&gt;
+    &lt;label style=&quot;margin:0&quot;&gt;Ink &lt;input id=&quot;cink&quot; type=&quot;color&quot; value=&quot;#0b1f33&quot;&gt;&lt;/label&gt;
+    &lt;label style=&quot;margin:0&quot;&gt;Accent &lt;input id=&quot;cacc&quot; type=&quot;color&quot; value=&quot;#14b8a6&quot;&gt;&lt;/label&gt;
+    &lt;label style=&quot;margin:0&quot;&gt;Second &lt;input id=&quot;csec&quot; type=&quot;color&quot; value=&quot;#f59e0b&quot;&gt;&lt;/label&gt;
+    &lt;label style=&quot;margin:0&quot;&gt;Paper &lt;input id=&quot;cpap&quot; type=&quot;color&quot; value=&quot;#f6f2e9&quot;&gt;&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;label style=&quot;margin:0&quot;&gt;Logo image (optional) &lt;input id=&quot;logo&quot; type=&quot;file&quot; accept=&quot;image/*&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;seal&quot; class=&quot;go&quot; type=&quot;button&quot;&gt;Seal and draw&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2 style=&quot;margin-top:0&quot;&gt;4. The image&lt;/h2&gt;
+  &lt;div class=&quot;out&quot;&gt;&lt;canvas id=&quot;cv&quot; width=&quot;10&quot; height=&quot;10&quot;&gt;&lt;/canvas&gt;&lt;/div&gt;
+  &lt;div class=&quot;facts&quot; id=&quot;facts&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;copy&quot; type=&quot;button&quot; disabled&gt;Copy image&lt;/button&gt;&lt;button id=&quot;dl&quot; type=&quot;button&quot; disabled&gt;Download PNG&lt;/button&gt;&lt;button id=&quot;jpg&quot; type=&quot;button&quot; disabled&gt;Test: recompress as JPEG 60 and read it back&lt;/button&gt;&lt;/div&gt;
+  &lt;div id=&quot;jpgres&quot; class=&quot;facts&quot;&gt;&lt;/div&gt;
+  &lt;label&gt;The key, to send another way (not in the same chat as the image)&lt;/label&gt;
+  &lt;div class=&quot;key&quot; id=&quot;key&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;5. The other side: paste an image here&lt;/h2&gt;
+&lt;div class=&quot;grid&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;drop&quot; id=&quot;drop&quot; tabindex=&quot;0&quot;&gt;Click here and paste (Ctrl or Cmd + V), or drop an image file&lt;/div&gt;
+  &lt;div class=&quot;facts&quot; id=&quot;rx&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;label for=&quot;rxkey&quot;&gt;Key&lt;/label&gt;
+  &lt;input id=&quot;rxkey&quot; type=&quot;text&quot; spellcheck=&quot;false&quot; placeholder=&quot;paste the key here&quot;&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;open&quot; type=&quot;button&quot; class=&quot;go&quot; disabled&gt;Open&lt;/button&gt;&lt;/div&gt;
+  &lt;pre class=&quot;plain&quot; id=&quot;plain&quot; hidden&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+/* sgstrip.js: a prototype (beta) of image codes for copy and paste, not for cameras.
+   Four styles share one byte layer (length, CRC32, Reed-Solomon) and one decoder:
+     ribbon  - coloured cells in a framed strip, survives JPEG recompression and resizing
+     noise   - one pixel, three bytes; looks like static; needs a lossless (PNG) copy
+     skyline - mirrored bars, 3 bits a bar; for short things like a key fingerprint
+     tower   - the skyline drawn as 3D blocks; decoded from the front faces
+     art     - data hidden in the low bits of a branded picture; lossless only
+   Pixel buffers are {w, h, data: RGBA Uint8ClampedArray}. No DOM needed; the page adds a logo. */
+(function (root) {
+&#x27;use strict&#x27;;
+
+// ---------- GF(256) and Reed-Solomon ----------
+var EXP = new Uint8Array(512), LOG = new Uint8Array(256);
+(function () { var x = 1; for (var i = 0; i &lt; 255; i++) { EXP[i] = x; LOG[x] = i; x &lt;&lt;= 1; if (x &amp; 256) x ^= 0x11d; } for (i = 255; i &lt; 512; i++) EXP[i] = EXP[i - 255]; })();
+function gmul(a, b) { return a &amp;&amp; b ? EXP[LOG[a] + LOG[b]] : 0; }
+function gdiv(a, b) { if (!b) throw new Error(&#x27;div0&#x27;); return a ? EXP[(LOG[a] + 255 - LOG[b]) % 255] : 0; }
+function gpow(a, n) { return a ? EXP[(LOG[a] * n) % 255] : 0; }
+var genCache = {};
+function generator(nsym) {
+  if (genCache[nsym]) return genCache[nsym];
+  var g = [1];
+  for (var i = 0; i &lt; nsym; i++) { var ng = new Array(g.length + 1).fill(0); for (var j = 0; j &lt; g.length; j++) { ng[j] ^= g[j]; ng[j + 1] ^= gmul(g[j], EXP[i]); } g = ng; }
+  return (genCache[nsym] = g);
+}
+function rsEncode(msg, nsym) {          // msg: array of bytes; returns msg + parity
+  var g = generator(nsym), out = new Uint8Array(msg.length + nsym); out.set(msg);
+  for (var i = 0; i &lt; msg.length; i++) { var c = out[i]; if (c) for (var j = 1; j &lt; g.length; j++) out[i + j] ^= gmul(g[j], c); }
+  out.set(msg); return out;
+}
+function polyEval(p, x) { var y = p[0]; for (var i = 1; i &lt; p.length; i++) y = gmul(y, x) ^ p[i]; return y; }
+function rsDecode(cw, nsym) {           // returns corrected message bytes, or null
+  var n = cw.length, synd = new Array(nsym), bad = false;
+  for (var i = 0; i &lt; nsym; i++) { synd[i] = polyEval(cw, EXP[i]); if (synd[i]) bad = true; }
+  if (!bad) return cw.slice(0, n - nsym);
+  // Berlekamp-Massey (error locator, lowest degree first)
+  var C = [1], B = [1], L = 0, m = 1, b = 1;
+  for (var r = 0; r &lt; nsym; r++) {
+    var d = synd[r]; for (i = 1; i &lt;= L; i++) d ^= gmul(C[i] || 0, synd[r - i]);
+    if (d === 0) { m++; continue; }
+    var T = C.slice(), coef = gdiv(d, b);
+    for (i = 0; i &lt; B.length; i++) { while (C.length &lt;= i + m) C.push(0); C[i + m] ^= gmul(coef, B[i]); }
+    if (2 * L &lt;= r) { L = r + 1 - L; B = T; b = d; m = 1; } else m++;
+  }
+  // Chien search: error at position p (from the start) if C(X^-1)=0 with X = alpha^(n-1-p)
+  var pos = [];
+  for (var p = 0; p &lt; n; p++) {
+    var xinv = EXP[(255 - ((n - 1 - p) % 255)) % 255], s = 0;
+    for (i = 0; i &lt; C.length; i++) s ^= gmul(C[i], gpow(xinv, i));
+    if (s === 0) pos.push(p);
+  }
+  if (pos.length !== L || L * 2 &gt; nsym) return null;
+  // Forney
+  var omega = new Array(nsym).fill(0);
+  for (i = 0; i &lt; nsym; i++) for (var j = 0; j &lt;= i &amp;&amp; j &lt; C.length; j++) omega[i] ^= gmul(C[j], synd[i - j]);
+  var out = cw.slice();
+  for (var k = 0; k &lt; pos.length; k++) {
+    var X = EXP[(n - 1 - pos[k]) % 255], Xi = gdiv(1, X), num = 0, den = 0;
+    for (i = 0; i &lt; nsym; i++) num ^= gmul(omega[i], gpow(Xi, i));
+    for (i = 1; i &lt; C.length; i += 2) den ^= gmul(C[i], gpow(Xi, i - 1));
+    if (!den) return null;
+    out[pos[k]] ^= gmul(X, gdiv(num, den));
+  }
+  for (i = 0; i &lt; nsym; i++) if (polyEval(out, EXP[i])) return null;
+  return out.slice(0, n - nsym);
+}
+
+// ---------- byte layer ----------
+var CRC = (function () { var t = new Uint32Array(256); for (var n = 0; n &lt; 256; n++) { var c = n; for (var k = 0; k &lt; 8; k++) c = c &amp; 1 ? 0xedb88320 ^ (c &gt;&gt;&gt; 1) : c &gt;&gt;&gt; 1; t[n] = c &gt;&gt;&gt; 0; } return t; })();
+function crc32(a) { var c = 0xffffffff; for (var i = 0; i &lt; a.length; i++) c = CRC[(c ^ a[i]) &amp; 255] ^ (c &gt;&gt;&gt; 8); return (c ^ 0xffffffff) &gt;&gt;&gt; 0; }
+function u32(v) { return [v &gt;&gt;&gt; 24 &amp; 255, v &gt;&gt;&gt; 16 &amp; 255, v &gt;&gt;&gt; 8 &amp; 255, v &amp; 255]; }
+function rd32(a, o) { return ((a[o] &lt;&lt; 24) | (a[o + 1] &lt;&lt; 16) | (a[o + 2] &lt;&lt; 8) | a[o + 3]) &gt;&gt;&gt; 0; }
+function prng(seed) { var s = seed &gt;&gt;&gt; 0 || 1; return function () { s ^= s &lt;&lt; 13; s &gt;&gt;&gt;= 0; s ^= s &gt;&gt;&gt; 17; s ^= s &lt;&lt; 5; s &gt;&gt;&gt;= 0; return s &amp; 255; }; }
+var NSYM = [16, 32, 64, 96];            // parity bytes per 255-byte block: ~6%, 12%, 25%, 38%
+function layout(total, ecc) {           // total coded bytes available -&gt; blocks
+  var k = Math.max(1, Math.ceil(total / 255)), n = Math.floor(total / k), nsym = NSYM[ecc];
+  if (n &lt;= nsym + 8) return null;
+  return { k: k, n: n, nsym: nsym, data: k * (n - nsym) };
+}
+function frameBytes(payload, total, ecc) {   // payload -&gt; exactly `total` interleaved coded bytes
+  var L = layout(total, ecc); if (!L) throw new Error(&#x27;too small&#x27;);
+  var need = payload.length + 8; if (need &gt; L.data) throw new Error(&#x27;payload &#x27; + payload.length + &#x27; B &gt; capacity &#x27; + (L.data - 8) + &#x27; B&#x27;);
+  var crc = crc32(payload), raw = new Uint8Array(L.data); raw.set(u32(payload.length)); raw.set(u32(crc), 4); raw.set(payload, 8);
+  var r = prng(crc); for (var i = need; i &lt; L.data; i++) raw[i] = r();      // random padding, so the image stays uniform
+  var out = new Uint8Array(total), r2 = prng(crc ^ 0x5a5a); for (i = 0; i &lt; total; i++) out[i] = r2();
+  var dpb = L.n - L.nsym;
+  for (var b = 0; b &lt; L.k; b++) { var cw = rsEncode(raw.subarray(b * dpb, (b + 1) * dpb), L.nsym); for (var j = 0; j &lt; L.n; j++) out[j * L.k + b] = cw[j]; }
+  return out;
+}
+function unframeBytes(coded, ecc) {     // -&gt; {payload, fixed} or null
+  var L = layout(coded.length, ecc); if (!L) return null;
+  var dpb = L.n - L.nsym, raw = new Uint8Array(L.data), fixed = 0;
+  for (var b = 0; b &lt; L.k; b++) {
+    var cw = new Array(L.n); for (var j = 0; j &lt; L.n; j++) cw[j] = coded[j * L.k + b];
+    var m = rsDecode(cw, L.nsym); if (!m) return null;
+    for (j = 0; j &lt; dpb; j++) { if (m[j] !== cw[j]) fixed++; raw[b * dpb + j] = m[j]; }
+  }
+  var len = rd32(raw, 0), crc = rd32(raw, 4); if (len &gt; L.data - 8) return null;
+  var p = raw.slice(8, 8 + len); if (crc32(p) !== crc) return null;
+  return { payload: p, fixed: fixed };
+}
+
+// ---------- pixels ----------
+function img(w, h, rgb) { var d = new Uint8ClampedArray(w * h * 4); for (var i = 0; i &lt; w * h; i++) { d[i * 4] = rgb[0]; d[i * 4 + 1] = rgb[1]; d[i * 4 + 2] = rgb[2]; d[i * 4 + 3] = 255; } return { w: w, h: h, data: d }; }
+function rect(im, x, y, w, h, c) { x = Math.round(x); y = Math.round(y); w = Math.round(w); h = Math.round(h);
+  for (var j = Math.max(0, y); j &lt; Math.min(im.h, y + h); j++) for (var i = Math.max(0, x); i &lt; Math.min(im.w, x + w); i++) { var o = (j * im.w + i) * 4; im.data[o] = c[0]; im.data[o + 1] = c[1]; im.data[o + 2] = c[2]; im.data[o + 3] = 255; } }
+function px(im, x, y) { x = Math.min(im.w - 1, Math.max(0, x | 0)); y = Math.min(im.h - 1, Math.max(0, y | 0)); var o = (y * im.w + x) * 4; return [im.data[o], im.data[o + 1], im.data[o + 2]]; }
+function lum(c) { return 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; }
+function hex(h) { h = h.replace(&#x27;#&#x27;, &#x27;&#x27;); return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)]; }
+function avg(im, cx, cy, r) { var s = [0, 0, 0], n = 0; for (var y = Math.round(cy - r); y &lt;= Math.round(cy + r); y++) for (var x = Math.round(cx - r); x &lt;= Math.round(cx + r); x++) { var c = px(im, x, y); s[0] += c[0]; s[1] += c[1]; s[2] += c[2]; n++; } return [s[0] / n, s[1] / n, s[2] / n]; }
+function d2(a, b) { var r = (a[0] + b[0]) / 2, dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2]; return (2 + r / 256) * dr * dr + 4 * dg * dg + (2 + (255 - r) / 256) * db * db; }
+
+var BRAND = { ink: &#x27;#0b1f33&#x27;, paper: &#x27;#f6f2e9&#x27;, accent: &#x27;#14b8a6&#x27;,
+  palettes: { 1: [&#x27;#0b1f33&#x27;, &#x27;#f6f2e9&#x27;], 2: [&#x27;#0b1f33&#x27;, &#x27;#14b8a6&#x27;, &#x27;#f59e0b&#x27;, &#x27;#f6f2e9&#x27;],
+              3: [&#x27;#0b1f33&#x27;, &#x27;#14b8a6&#x27;, &#x27;#f59e0b&#x27;, &#x27;#f6f2e9&#x27;, &#x27;#e11d48&#x27;, &#x27;#2563eb&#x27;, &#x27;#7c3aed&#x27;, &#x27;#84cc16&#x27;] } };
+
+// ---------- bits &lt;-&gt; symbols ----------
+function toSyms(bytes, b) { var out = [], acc = 0, n = 0; for (var i = 0; i &lt; bytes.length; i++) { acc = (acc &lt;&lt; 8) | bytes[i]; n += 8; while (n &gt;= b) { n -= b; out.push((acc &gt;&gt; n) &amp; ((1 &lt;&lt; b) - 1)); } acc &amp;= (1 &lt;&lt; n) - 1; } if (n) out.push((acc &lt;&lt; (b - n)) &amp; ((1 &lt;&lt; b) - 1)); return out; }
+function fromSyms(syms, b, nbytes) { var out = new Uint8Array(nbytes), acc = 0, n = 0, k = 0; for (var i = 0; i &lt; syms.length &amp;&amp; k &lt; nbytes; i++) { acc = (acc &lt;&lt; b) | syms[i]; n += b; while (n &gt;= 8 &amp;&amp; k &lt; nbytes) { n -= 8; out[k++] = (acc &gt;&gt; n) &amp; 255; } acc &amp;= (1 &lt;&lt; n) - 1; } return out; }
+
+// ---------- ribbon and noise: a framed grid ----------
+// cells: row 0 and col 0 are clocks (dark on even), last row and col solid dark. Logo square at cols 1..R-2,
+// a blank column, then data. The first 24 data cells hold the mode byte three times (dark/light),
+// then 2^b calibration cells (palette order), then the coded bytes.
+function gridCells(R, C) { var cells = []; for (var r = 1; r &lt; R - 1; r++) for (var c = R; c &lt; C - 1; c++) cells.push([r, c]); return cells; }
+function encodeGrid(payload, o) {
+  o = o || {}; var b = o.bits || 2, cell = o.cell || (b === 24 ? 1 : 5), ecc = o.ecc == null ? (b === 24 ? 0 : 2) : o.ecc, aspect = o.aspect || 4;
+  var pal = b === 24 ? null : (o.palette || BRAND.palettes[b]).map(hex), ink = hex(o.ink || BRAND.ink), paper = hex(o.paper || BRAND.paper);
+  var calib = b === 24 ? 0 : (1 &lt;&lt; b), bitsPerCell = b;
+  for (var R = 9; R &lt; 4000; R += 2) {   // grow until it fits; R and C odd
+    var C = Math.round(R * aspect) | 1, cells = (R - 2) * (C - R - 1), total = Math.floor((cells - 24 - calib) * bitsPerCell / 8), L = layout(total, ecc);
+    if (L &amp;&amp; L.data - 8 &gt;= payload.length) break;
+  }
+  var q = o.quiet == null ? Math.max(2, Math.round(12 / cell)) : o.quiet;
+  var im = img((C + 2 * q) * cell, (R + 2 * q) * cell, paper), X = function (c) { return (c + q) * cell; }, Y = function (r) { return (r + q) * cell; };
+  for (var c = 0; c &lt; C; c++) { if (c % 2 === 0) rect(im, X(c), Y(0), cell, cell, ink); rect(im, X(c), Y(R - 1), cell, cell, ink); }
+  for (var r = 0; r &lt; R; r++) { if (r % 2 === 0) rect(im, X(0), Y(r), cell, cell, ink); rect(im, X(C - 1), Y(r), cell, cell, ink); }
+  var list = gridCells(R, C), mode = (b === 24 ? 3 : b - 1) | (ecc &lt;&lt; 2) | (1 &lt;&lt; 4), coded = frameBytes(payload, total, ecc), k = 0;
+  for (var t = 0; t &lt; 3; t++) for (var i = 0; i &lt; 8; i++) { var cl = list[k++]; rect(im, X(cl[1]), Y(cl[0]), cell, cell, (mode &gt;&gt; (7 - i)) &amp; 1 ? ink : paper); }
+  if (b === 24) {
+    var syms = coded; for (i = 0; i &lt; syms.length; i += 3) { cl = list[k++]; rect(im, X(cl[1]), Y(cl[0]), cell, cell, [syms[i], syms[i + 1] || 0, syms[i + 2] || 0]); }
+  } else {
+    for (i = 0; i &lt; calib; i++) { cl = list[k++]; rect(im, X(cl[1]), Y(cl[0]), cell, cell, pal[i]); }
+    var ss = toSyms(coded, b); for (i = 0; i &lt; ss.length; i++) { cl = list[k++]; rect(im, X(cl[1]), Y(cl[0]), cell, cell, pal[ss[i]]); }
+  }
+  var rr = prng(crc32(payload) ^ 77);
+  while (k &lt; list.length) { cl = list[k++]; rect(im, X(cl[1]), Y(cl[0]), cell, cell, b === 24 ? [rr(), rr(), rr()] : pal[rr() % (1 &lt;&lt; b)]); }
+  return { image: im, logo: { x: X(1), y: Y(1), w: (R - 2) * cell, h: (R - 2) * cell }, R: R, C: C, cell: cell, bits: b, ecc: ecc, capacity: layout(total, ecc).data - 8 };
+}
+function decodeGrid(im, o) {
+  var Ls = []; for (var i = 0; i &lt; im.w * im.h; i += Math.max(1, (im.w * im.h / 20000) | 0)) Ls.push(lum([im.data[i * 4], im.data[i * 4 + 1], im.data[i * 4 + 2]]));
+  var lo = Math.min.apply(null, Ls), hi = Math.max.apply(null, Ls), th = (lo + hi) / 2, dark = function (x, y) { return lum(px(im, x, y)) &lt; th; };
+  // the frame: the bottom row and the right column are solid bands; the top row and left column are clocks
+  var x, y, d, was;
+  function hrun(y) { var best = [0, 0, -1], s = -1; for (var x = 0; x &lt;= im.w; x++) { var k = x &lt; im.w &amp;&amp; dark(x, y); if (k &amp;&amp; s &lt; 0) s = x; if (!k &amp;&amp; s &gt;= 0) { if (x - s &gt; best[2] - best[1] + 1 || best[2] &lt; 0) best = [0, s, x - 1]; s = -1; } } return best[2] &lt; 0 ? null : [best[1], best[2]]; }
+  function vrun(x) { var best = null, s = -1; for (var y = 0; y &lt;= im.h; y++) { var k = y &lt; im.h &amp;&amp; dark(x, y); if (k &amp;&amp; s &lt; 0) s = y; if (!k &amp;&amp; s &gt;= 0) { if (!best || y - 1 - s &gt; best[1] - best[0]) best = [s, y - 1]; s = -1; } } return best; }
+  var yb1 = -1, yb0 = -1, r0;
+  for (y = im.h - 1; y &gt;= 0; y--) { r0 = hrun(y); var long = r0 &amp;&amp; r0[1] - r0[0] &gt; im.w * 0.3; if (long &amp;&amp; yb1 &lt; 0) yb1 = y; if (!long &amp;&amp; yb1 &gt;= 0) { yb0 = y + 1; break; } }
+  if (yb1 &lt; 0 || yb0 &lt; 0) return null;
+  var ym = (yb0 + yb1) &gt;&gt; 1, hr = hrun(ym), left = hr[0], right = hr[1], bottom = yb1, ch = yb1 - yb0 + 1;
+  var xr1 = -1, xr0 = -1;
+  for (x = right; x &gt;= left; x--) { var vr = vrun(x), tall = vr &amp;&amp; vr[1] - vr[0] &gt; (bottom - 0) * 0.15 &amp;&amp; vr[1] &gt;= ym; if (tall &amp;&amp; xr1 &lt; 0) xr1 = x; if (!tall &amp;&amp; xr1 &gt;= 0) { xr0 = x + 1; break; } }
+  if (xr1 &lt; 0 || xr0 &lt; 0) return null;
+  var xm = (xr0 + xr1) &gt;&gt; 1, top = vrun(xm)[0], cw = xr1 - xr0 + 1; right = xr1;
+  var runs = 0; was = false; for (x = left; x &lt;= right; x++) { d = dark(x, top + ch / 2); if (d &amp;&amp; !was) runs++; was = d; }
+  var rrun = 0; was = false; for (y = top; y &lt;= bottom; y++) { d = dark(left + cw / 2, y); if (d &amp;&amp; !was) rrun++; was = d; }
+  if (o &amp;&amp; o.debug) o.debug({ left: left, right: right, top: top, bottom: bottom, ch: ch, cw: cw, runs: runs, rrun: rrun });
+  var C = runs * 2 - 1, R = rrun * 2 - 1; if (C &lt; 9 || R &lt; 9) return null;
+  var W = (right - left + 1) / C, H = (bottom - top + 1) / R, rad = Math.max(0, Math.min(W, H) * 0.22);
+  var list = gridCells(R, C), k = 0, at = function (cl) { return avg(im, left + (cl[1] + 0.5) * W - 0.5, top + (cl[0] + 0.5) * H - 0.5, rad); };
+  var votes = new Array(8).fill(0); for (var t = 0; t &lt; 3; t++) for (i = 0; i &lt; 8; i++) if (lum(at(list[k++])) &lt; th) votes[i]++;
+  var mode = 0; for (i = 0; i &lt; 8; i++) mode = (mode &lt;&lt; 1) | (votes[i] &gt;= 2 ? 1 : 0);
+  if ((mode &gt;&gt; 4) !== 1) return null;
+  var b = [1, 2, 3, 24][mode &amp; 3], ecc = (mode &gt;&gt; 2) &amp; 3, calib = b === 24 ? 0 : 1 &lt;&lt; b, cells = (R - 2) * (C - R - 1);
+  var total = Math.floor((cells - 24 - calib) * b / 8), coded;
+  if (b === 24) {
+    coded = new Uint8Array(total);
+    for (i = 0; i &lt; total; i += 3) { var c = px(im, left + (list[k][1] + 0.5) * W, top + (list[k][0] + 0.5) * H); k++; coded[i] = c[0]; if (i + 1 &lt; total) coded[i + 1] = c[1]; if (i + 2 &lt; total) coded[i + 2] = c[2]; }
+  } else {
+    var pal = []; for (i = 0; i &lt; calib; i++) pal.push(at(list[k++]));
+    var nsy = Math.ceil(total * 8 / b), syms = new Array(nsy);
+    for (i = 0; i &lt; nsy; i++) { var v = at(list[k++]), bi = 0, bd = 1e12; for (var p = 0; p &lt; calib; p++) { var dd = d2(v, pal[p]); if (dd &lt; bd) { bd = dd; bi = p; } } syms[i] = bi; }
+    coded = fromSyms(syms, b, total);
+  }
+  var res = unframeBytes(coded, ecc); if (!res) return null;
+  res.style = b === 24 ? &#x27;noise&#x27; : &#x27;ribbon&#x27;; res.grid = { R: R, C: C, bits: b, ecc: ecc, cellW: +W.toFixed(2) }; return res;
+}
+
+// ---------- skyline and tower: mirrored bars, 3 bits a bar ----------
+// bars: a guard bar of full height at each end, then symbols 0..7 as heights 1..8 units, mirrored about the midline.
+function encodeSkyline(payload, o) {
+  o = o || {}; var ecc = o.ecc == null ? 1 : o.ecc, bw = o.bar || 6, gap = o.gap || (o.tower ? 4 : 3), unit = o.unit || 8, tower = !!o.tower;
+  var L, total; for (total = 24; ; total++) { L = layout(total, ecc); if (L &amp;&amp; L.data - 8 &gt;= payload.length) break; }
+  var syms = toSyms(frameBytes(payload, total, ecc), 3), bars = [8].concat(syms.map(function (s) { return s + 1; }), [8]);
+  var depth = tower ? Math.round(bw * 1.6) : 0, pad = 14, W = pad * 2 + bars.length * (bw + gap) + depth, half = 8 * unit, H = pad * 2 + half * 2 + depth;
+  var im = img(W, H, hex(o.paper || BRAND.paper)), ink = hex(o.ink || BRAND.ink), acc = hex(o.accent || BRAND.accent);
+  var mid = pad + depth + half;
+  if (tower) {                           // sides and tops first, in two shades, then every front face on top
+    var side = hex(o.side || &#x27;#99f6e4&#x27;), topc = hex(o.top || &#x27;#e6fffb&#x27;);
+    for (var i = bars.length - 1; i &gt;= 0; i--) { var x0 = pad + i * (bw + gap), h = bars[i] * unit;
+      for (var d = 1; d &lt;= depth; d++) { rect(im, x0 + bw - 1 + d, mid - h - d, 1, 2 * h, side); rect(im, x0 + d, mid - h - d, bw, 1, topc); } }
+  }
+  for (i = 0; i &lt; bars.length; i++) { x0 = pad + i * (bw + gap); h = bars[i] * unit; rect(im, x0, mid - h, bw, 2 * h, i === 0 || i === bars.length - 1 ? acc : ink); }
+  return { image: im, bars: bars.length, bytes: total, capacity: L.data - 8 };
+}
+function decodeSkyline(im) {
+  var ink = hex(BRAND.ink), acc = hex(BRAND.accent), isBar = function (x, y) { var c = px(im, x, y); return d2(c, ink) &lt; 9000 || d2(c, acc) &lt; 9000; };
+  var isAcc = function (x, y) { return d2(px(im, x, y), acc) &lt; 9000; };
+  // the midline: the row with the most bar pixels
+  var best = -1, by = 0; for (var y = 0; y &lt; im.h; y++) { var n = 0; for (var x = 0; x &lt; im.w; x++) if (isBar(x, y)) n++; if (n &gt; best) { best = n; by = y; } }
+  // front faces: runs of bar pixels on the midline
+  var runs = [], start = -1; for (x = 0; x &lt;= im.w; x++) { var b = x &lt; im.w &amp;&amp; isBar(x, by); if (b &amp;&amp; start &lt; 0) start = x; if (!b &amp;&amp; start &gt;= 0) { runs.push([start, x - 1]); start = -1; } }
+  if (runs.length &lt; 10 || !isAcc((runs[0][0] + runs[0][1]) &gt;&gt; 1, by)) return null;
+  var hs = runs.map(function (r) { var cx = (r[0] + r[1]) &gt;&gt; 1, a = by, z = by; while (a &gt; 0 &amp;&amp; isBar(cx, a - 1)) a--; while (z &lt; im.h - 1 &amp;&amp; isBar(cx, z + 1)) z++; return z - a + 1; });
+  var unit = (hs[0] + hs[hs.length - 1]) / 32, syms = [];
+  for (var i = 1; i &lt; hs.length - 1; i++) syms.push(Math.max(0, Math.min(7, Math.round(hs[i] / (2 * unit)) - 1)));
+  var total = Math.floor(syms.length * 3 / 8);
+  for (var t = total; t &gt;= total - 1; t--) for (var e = 0; e &lt; 4; e++) { var r = unframeBytes(fromSyms(syms, 3, t), e); if (r) { r.style = &#x27;skyline&#x27;; r.bars = hs.length; return r; } }
+  return null;
+}
+
+// ---------- art: low-bit stego in a branded picture ----------
+var ART_MAGIC = [0x53, 0x47, 0x41, 0x31]; // &quot;SGA1&quot;
+function encodeArt(payload, o) {
+  o = o || {}; var W = o.w || 1200, H = o.h || 360, bits = o.bits || 2, im = o.base || paintArt(W, H, o);
+  var data = [].concat(ART_MAGIC, [bits], u32(payload.length), u32(crc32(payload)), Array.from(payload));
+  var cap = Math.floor(W * H * 3 * bits / 8) - 13; if (payload.length &gt; cap) throw new Error(&#x27;payload &gt; &#x27; + cap + &#x27; B&#x27;);
+  var k = 0, d = im.data, put = function (v, nb) { var o2 = Math.floor(k / 3) * 4 + (k % 3), m = (1 &lt;&lt; nb) - 1; d[o2] = (d[o2] &amp; ~m) | v; k++; };
+  // the header always uses 2 bits, so the reader can find it before it knows the depth
+  var hdr = toSyms(data.slice(0, 13), 2); for (var i = 0; i &lt; hdr.length; i++) put(hdr[i], 2);
+  var body = toSyms(data.slice(13), bits);
+  for (i = 0; i &lt; body.length; i++) put(body[i], bits);
+  return { image: im, capacity: cap };
+}
+function decodeArt(im) {
+  var d = im.data, k = 0, get = function (bits) { var o2 = Math.floor(k / 3) * 4 + (k % 3); k++; return d[o2] &amp; ((1 &lt;&lt; bits) - 1); };
+  var hs = []; for (var i = 0; i &lt; 52; i++) hs.push(get(2)); var hdr = fromSyms(hs, 2, 13);
+  for (i = 0; i &lt; 4; i++) if (hdr[i] !== ART_MAGIC[i]) return null;
+  var bits = hdr[4], len = rd32(hdr, 5), crc = rd32(hdr, 9); if (bits &lt; 1 || bits &gt; 4 || len &gt; im.w * im.h) return null;
+  var n = Math.ceil(len * 8 / bits), s = new Array(n); for (i = 0; i &lt; n; i++) s[i] = get(bits);
+  var p = fromSyms(s, bits, len); if (crc32(p) !== crc) return null;
+  return { payload: p, fixed: 0, style: &#x27;art&#x27; };
+}
+function paintArt(W, H, o) {          // waves in the brand colours; the page may draw a logo over a corner it does not use
+  var im = img(W, H, [0, 0, 0]), a = hex((o &amp;&amp; o.accent) || BRAND.accent), b = hex(&#x27;#f59e0b&#x27;), ink = hex(BRAND.ink), d = im.data;
+  for (var y = 0; y &lt; H; y++) for (var x = 0; x &lt; W; x++) {
+    var u = x / W, v = y / H, w1 = 0.5 + 0.5 * Math.sin(u * 9 + Math.sin(v * 5) * 2), w2 = 0.5 + 0.5 * Math.sin(v * 7 - u * 4 + Math.cos(u * 6)), t = Math.pow(w1 * w2, 0.7), o2 = (y * W + x) * 4;
+    for (var c = 0; c &lt; 3; c++) d[o2 + c] = ink[c] * (1 - t) + (a[c] * (1 - u) + b[c] * u) * t;
+  }
+  return im;
+}
+
+// ---------- one decoder for all ----------
+function decode(im) { return decodeArt(im) || decodeGrid(im) || decodeSkyline(im); }
+
+root.SGStrip = { rsEncode: rsEncode, rsDecode: rsDecode, crc32: crc32, encodeGrid: encodeGrid, decodeGrid: decodeGrid,
+  encodeSkyline: encodeSkyline, decodeSkyline: decodeSkyline, encodeArt: encodeArt, decodeArt: decodeArt, paintArt: paintArt,
+  decode: decode, BRAND: BRAND, rect: rect, hex: hex };
+}(typeof module !== &#x27;undefined&#x27; &amp;&amp; module.exports ? (module.exports = {}, module.exports) : window));
+
+&lt;/script&gt;
+&lt;script&gt;
+(function () {
+  var S = window.SGStrip, $ = function (id) { return document.getElementById(id); };
+  var style = &#x27;ribbon&#x27;, lastKey = null, lastPayload = null, rxPayload = null, logoImg = null;
+  var HINTS = {
+    ribbon: &#x27;Coloured cells in a framed strip, 2 bits a cell, a quarter of it Reed-Solomon parity. Survives JPEG and resizing in our tests. A few kilobytes.&#x27;,
+    noise: &#x27;One pixel carries three bytes. Looks like static. Hundreds of kilobytes, but only if the image travels as a PNG, byte for byte.&#x27;,
+    art: &#x27;The data sits in the two lowest bits of each colour of a branded picture. You see the picture. Lossless only.&#x27;,
+    skyline: &#x27;Mirrored bars, 3 bits a bar. Not for the secret: for a short public fingerprint both sides can compare by eye.&#x27;,
+    tower: &#x27;The skyline drawn as blocks in 3D. The reader measures only the front faces.&#x27;
+  };
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  var PEM = [&#x27;PRIVATE&#x27;, &#x27;KEY&#x27;].join(&#x27; &#x27;), BEGIN = &#x27;-----BEGIN &#x27; + PEM + &#x27;-----\n&#x27;, END = &#x27;\n-----END &#x27; + PEM + &#x27;-----\n&#x27;;
+  function b64u(a) { var s = &#x27;&#x27;; for (var i = 0; i &lt; a.length; i++) s += String.fromCharCode(a[i]); return btoa(s).replace(/\+/g, &#x27;-&#x27;).replace(/\//g, &#x27;_&#x27;).replace(/=+$/, &#x27;&#x27;); }
+  function unb64u(s) { s = s.trim().replace(/-/g, &#x27;+&#x27;).replace(/_/g, &#x27;/&#x27;); while (s.length % 4) s += &#x27;=&#x27;; var b = atob(s), a = new Uint8Array(b.length); for (var i = 0; i &lt; b.length; i++) a[i] = b.charCodeAt(i); return a; }
+  function kb(n) { return n &lt; 1024 ? n + &#x27; bytes&#x27; : (n / 1024).toFixed(1) + &#x27; KB&#x27;; }
+
+  async function demoKey() {
+    try {
+      var k = await crypto.subtle.generateKey({ name: &#x27;Ed25519&#x27; }, true, [&#x27;sign&#x27;, &#x27;verify&#x27;]);
+      var der = new Uint8Array(await crypto.subtle.exportKey(&#x27;pkcs8&#x27;, k.privateKey)), pub = new Uint8Array(await crypto.subtle.exportKey(&#x27;raw&#x27;, k.publicKey));
+      var b = btoa(String.fromCharCode.apply(null, der));
+      return &#x27;# demo only: made in this browser just now\n&#x27; + BEGIN + b + END + &#x27;# public key: &#x27; + b64u(pub) + &#x27;\n&#x27;;
+    } catch (e) { var r = crypto.getRandomValues(new Uint8Array(32)); return &#x27;# demo only: 32 random bytes\nsecret=&#x27; + b64u(r) + &#x27;\n&#x27;; }
+  }
+  async function seal(text) {            // AES-256-GCM with a fresh key; the image carries &quot;S1&quot; + iv + ciphertext
+    var raw = crypto.getRandomValues(new Uint8Array(32)), iv = crypto.getRandomValues(new Uint8Array(12));
+    var key = await crypto.subtle.importKey(&#x27;raw&#x27;, raw, &#x27;AES-GCM&#x27;, false, [&#x27;encrypt&#x27;]);
+    var ct = new Uint8Array(await crypto.subtle.encrypt({ name: &#x27;AES-GCM&#x27;, iv: iv }, key, enc.encode(text)));
+    var out = new Uint8Array(2 + 12 + ct.length); out.set([0x53, 0x31]); out.set(iv, 2); out.set(ct, 14);
+    return { payload: out, key: b64u(raw) };
+  }
+  async function unseal(payload, k) {
+    var key = await crypto.subtle.importKey(&#x27;raw&#x27;, unb64u(k), &#x27;AES-GCM&#x27;, false, [&#x27;decrypt&#x27;]);
+    return dec.decode(await crypto.subtle.decrypt({ name: &#x27;AES-GCM&#x27;, iv: payload.slice(2, 14) }, key, payload.slice(14)));
+  }
+  async function fingerprint(text) { var h = new Uint8Array(await crypto.subtle.digest(&#x27;SHA-256&#x27;, enc.encode(text))); var p = new Uint8Array(18); p.set([0x46, 0x31]); p.set(h.slice(0, 16), 2); return p; }
+
+  function brand() { return { ink: $(&#x27;cink&#x27;).value, accent: $(&#x27;cacc&#x27;).value, second: $(&#x27;csec&#x27;).value, paper: $(&#x27;cpap&#x27;).value, mark: $(&#x27;mark&#x27;).value || &#x27;SG&#x27; }; }
+  function toCanvas(im) { var cv = $(&#x27;cv&#x27;); cv.width = im.w; cv.height = im.h; var ctx = cv.getContext(&#x27;2d&#x27;); ctx.putImageData(new ImageData(im.data, im.w, im.h), 0, 0); return ctx; }
+  function drawMark(ctx, box, b) {       // the logo square: anything may go here; the reader skips it
+    var r = Math.max(4, box.w * 0.12), x = box.x, y = box.y, w = box.w, h = box.h;
+    ctx.save(); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+    ctx.fillStyle = b.ink; ctx.fill(); ctx.clip();
+    if (logoImg) { var s = Math.min(w / logoImg.width, h / logoImg.height) * 0.8; ctx.drawImage(logoImg, x + (w - logoImg.width * s) / 2, y + (h - logoImg.height * s) / 2, logoImg.width * s, logoImg.height * s); }
+    else {
+      ctx.fillStyle = b.accent; ctx.fillRect(x, y + h * 0.78, w, h * 0.22);
+      ctx.fillStyle = &#x27;#ffffff&#x27;; ctx.font = &#x27;700 &#x27; + Math.round(h * (b.mark.length &gt; 2 ? 0.3 : 0.38)) + &#x27;px system-ui,sans-serif&#x27;; ctx.textAlign = &#x27;center&#x27;; ctx.textBaseline = &#x27;middle&#x27;;
+      ctx.fillText(b.mark, x + w / 2, y + h * 0.42);
+      ctx.fillStyle = b.ink; ctx.font = &#x27;600 &#x27; + Math.max(7, Math.round(h * 0.09)) + &#x27;px system-ui,sans-serif&#x27;; ctx.fillText(&#x27;SEALED&#x27;, x + w / 2, y + h * 0.89);
+    }
+    ctx.restore();
+  }
+  function drawArtMark(ctx, im, b) {     // art: a mark in the corner, drawn before the data is written so it carries data too
+    var h = Math.round(im.h * 0.22), x = Math.round(im.h * 0.08), y = x;
+    ctx.fillStyle = &#x27;rgba(255,255,255,0.92)&#x27;; ctx.font = &#x27;700 &#x27; + h + &#x27;px system-ui,sans-serif&#x27;; ctx.textBaseline = &#x27;top&#x27;; ctx.fillText(b.mark, x, y);
+    ctx.font = &#x27;600 &#x27; + Math.round(h * 0.32) + &#x27;px system-ui,sans-serif&#x27;; ctx.fillText(&#x27;a sealed message&#x27;, x, y + h * 1.08);
+  }
+
+  async function draw() {
+    var text = $(&#x27;msg&#x27;).value, b = brand(), facts, sealed = null, im, ctx;
+    S.BRAND.ink = b.ink; S.BRAND.accent = b.accent; S.BRAND.paper = b.paper;
+    try {
+      if (style === &#x27;skyline&#x27; || style === &#x27;tower&#x27;) {
+        var fp = await fingerprint(text), r = S.encodeSkyline(fp, { tower: style === &#x27;tower&#x27;, ink: b.ink, accent: b.accent, paper: b.paper });
+        im = r.image; toCanvas(im); lastKey = null; lastPayload = fp;
+        facts = &#x27;A fingerprint, not the secret: the first 16 bytes of SHA-256 of the text, &#x27; + r.bars + &#x27; bars, &#x27; + im.w + &#x27; x &#x27; + im.h + &#x27; px.&#x27;;
+      } else {
+        sealed = await seal(text); lastKey = sealed.key; lastPayload = sealed.payload;
+        if (style === &#x27;art&#x27;) {
+          var base = S.paintArt(1200, 360, { accent: b.accent }); ctx = toCanvas(base); drawArtMark(ctx, base, b);
+          var withMark = ctx.getImageData(0, 0, base.w, base.h); base = { w: base.w, h: base.h, data: withMark.data };
+          r = S.encodeArt(sealed.payload, { base: base }); im = r.image; toCanvas(im);
+          facts = &#x27;Hidden in a 1200 x 360 picture: &#x27; + kb(sealed.payload.length) + &#x27; sealed, room for &#x27; + kb(r.capacity) + &#x27;.&#x27;;
+        } else {
+          var o = style === &#x27;noise&#x27; ? { bits: 24 } : { bits: 2, cell: 5, palette: [b.ink, b.accent, b.second, b.paper] };
+          o.ink = b.ink; o.paper = b.paper;
+          r = S.encodeGrid(sealed.payload, o); im = r.image; ctx = toCanvas(im); drawMark(ctx, r.logo, b);
+          facts = r.C + &#x27; x &#x27; + r.R + &#x27; cells&#x27; + (style === &#x27;noise&#x27; ? &#x27; of one pixel&#x27; : &#x27; of &#x27; + r.cell + &#x27; px&#x27;) + &#x27;, &#x27; + im.w + &#x27; x &#x27; + im.h + &#x27; px. Sealed &#x27; + kb(sealed.payload.length) + &#x27;, room for &#x27; + kb(r.capacity) + &#x27;.&#x27;;
+        }
+      }
+      $(&#x27;facts&#x27;).innerHTML = facts; $(&#x27;key&#x27;).textContent = lastKey || &#x27;(none: a fingerprint is public)&#x27;;
+      [&#x27;copy&#x27;, &#x27;dl&#x27;, &#x27;jpg&#x27;].forEach(function (i) { $(i).disabled = false; }); $(&#x27;jpgres&#x27;).textContent = &#x27;&#x27;;
+    } catch (e) { $(&#x27;facts&#x27;).innerHTML = &#x27;&lt;span class=&quot;bad&quot;&gt;&#x27; + e.message + &#x27;&lt;/span&gt; Try the noise or art style, or a shorter text.&#x27;; }
+  }
+  function readCanvas(cv) { var c = cv.getContext(&#x27;2d&#x27;), d = c.getImageData(0, 0, cv.width, cv.height); return { w: cv.width, h: cv.height, data: d.data }; }
+  function readImage(src, cb) { var i = new Image(); i.onload = function () { var c = document.createElement(&#x27;canvas&#x27;); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext(&#x27;2d&#x27;).drawImage(i, 0, 0); cb(readCanvas(c)); }; i.src = src; }
+
+  function receive(im) {
+    var t0 = performance.now(), r = S.decode(im), ms = Math.round(performance.now() - t0);
+    rxPayload = null; $(&#x27;plain&#x27;).hidden = true;
+    if (!r) { $(&#x27;rx&#x27;).innerHTML = &#x27;&lt;span class=&quot;bad&quot;&gt;No code found in a &#x27; + im.w + &#x27; x &#x27; + im.h + &#x27; image.&lt;/span&gt;&#x27;; $(&#x27;open&#x27;).disabled = true; return; }
+    var p = r.payload, kind = p[0] === 0x53 &amp;&amp; p[1] === 0x31 ? &#x27;sealed&#x27; : p[0] === 0x46 &amp;&amp; p[1] === 0x31 ? &#x27;fingerprint&#x27; : &#x27;unknown&#x27;;
+    var msg = &#x27;&lt;span class=&quot;ok&quot;&gt;Read a &#x27; + r.style + &#x27; code&lt;/span&gt; (&#x27; + im.w + &#x27; x &#x27; + im.h + &#x27; px, &#x27; + ms + &#x27; ms, &#x27; + r.fixed + &#x27; bytes repaired): &#x27; + kb(p.length) + &#x27;, &#x27; + kind + &#x27;.&#x27;;
+    if (kind === &#x27;fingerprint&#x27;) msg += &#x27;&lt;br&gt;Fingerprint: &lt;code&gt;&#x27; + Array.from(p.slice(2)).map(function (x) { return (&#x27;0&#x27; + x.toString(16)).slice(-2); }).join(&#x27; &#x27;) + &#x27;&lt;/code&gt;&#x27;;
+    $(&#x27;rx&#x27;).innerHTML = msg; rxPayload = kind === &#x27;sealed&#x27; ? p : null; $(&#x27;open&#x27;).disabled = !rxPayload;
+    return r;
+  }
+
+  $(&#x27;styles&#x27;).addEventListener(&#x27;click&#x27;, function (e) { var s = e.target.getAttribute(&#x27;data-s&#x27;); if (!s) return; style = s; Array.prototype.forEach.call(this.children, function (c) { c.classList.toggle(&#x27;on&#x27;, c === e.target); }); $(&#x27;stylehint&#x27;).textContent = HINTS[s]; draw(); });
+  $(&#x27;seal&#x27;).onclick = draw;
+  $(&#x27;newkey&#x27;).onclick = async function () { $(&#x27;msg&#x27;).value = await demoKey(); $(&#x27;msgsize&#x27;).textContent = kb(enc.encode($(&#x27;msg&#x27;).value).length); draw(); };
+  $(&#x27;bigkey&#x27;).onclick = async function () {
+    this.disabled = true; var t = this.textContent; this.textContent = &#x27;Making an RSA key...&#x27;;
+    try {
+      var k = await crypto.subtle.generateKey({ name: &#x27;RSA-PSS&#x27;, modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: &#x27;SHA-256&#x27; }, true, [&#x27;sign&#x27;, &#x27;verify&#x27;]);
+      var der = new Uint8Array(await crypto.subtle.exportKey(&#x27;pkcs8&#x27;, k.privateKey)), b = btoa(String.fromCharCode.apply(null, der)).replace(/(.{64})/g, &#x27;$1\n&#x27;);
+      $(&#x27;msg&#x27;).value = (await demoKey()) + BEGIN + b + END;
+    } catch (e) { $(&#x27;msg&#x27;).value = await demoKey(); }
+    this.textContent = t; this.disabled = false; $(&#x27;msgsize&#x27;).textContent = kb(enc.encode($(&#x27;msg&#x27;).value).length); draw();
+  };
+  $(&#x27;msg&#x27;).oninput = function () { $(&#x27;msgsize&#x27;).textContent = kb(enc.encode(this.value).length); };
+  $(&#x27;logo&#x27;).onchange = function () { var f = this.files[0]; if (!f) { logoImg = null; return; } var i = new Image(); i.onload = function () { logoImg = i; draw(); }; i.src = URL.createObjectURL(f); };
+  $(&#x27;copy&#x27;).onclick = function () { $(&#x27;cv&#x27;).toBlob(function (b) { navigator.clipboard.write([new ClipboardItem({ &#x27;image/png&#x27;: b })]).then(function () { $(&#x27;copy&#x27;).textContent = &#x27;Copied&#x27;; setTimeout(function () { $(&#x27;copy&#x27;).textContent = &#x27;Copy image&#x27;; }, 1500); }, function (e) { $(&#x27;copy&#x27;).textContent = &#x27;Copy blocked: use Download&#x27;; }); }, &#x27;image/png&#x27;); };
+  $(&#x27;dl&#x27;).onclick = function () { var a = document.createElement(&#x27;a&#x27;); a.download = &#x27;sealed-&#x27; + style + &#x27;.png&#x27;; a.href = $(&#x27;cv&#x27;).toDataURL(&#x27;image/png&#x27;); a.click(); };
+  $(&#x27;jpg&#x27;).onclick = function () { readImage($(&#x27;cv&#x27;).toDataURL(&#x27;image/jpeg&#x27;, 0.6), function (im) { var r = S.decode(im); $(&#x27;jpgres&#x27;).innerHTML = r ? &#x27;&lt;span class=&quot;ok&quot;&gt;JPEG 60: read back, &#x27; + r.fixed + &#x27; bytes repaired.&lt;/span&gt;&#x27; : &#x27;&lt;span class=&quot;bad&quot;&gt;JPEG 60: lost. This style needs a lossless copy.&lt;/span&gt;&#x27;; }); };
+  $(&#x27;drop&#x27;).addEventListener(&#x27;paste&#x27;, function (e) { var it = Array.prototype.find.call(e.clipboardData.items, function (i) { return i.type.indexOf(&#x27;image&#x27;) === 0; }); if (!it) { $(&#x27;rx&#x27;).textContent = &#x27;No image on the clipboard.&#x27;; return; } e.preventDefault(); readImage(URL.createObjectURL(it.getAsFile()), receive); });
+  $(&#x27;drop&#x27;).addEventListener(&#x27;dragover&#x27;, function (e) { e.preventDefault(); });
+  $(&#x27;drop&#x27;).addEventListener(&#x27;drop&#x27;, function (e) { e.preventDefault(); var f = e.dataTransfer.files[0]; if (f) readImage(URL.createObjectURL(f), receive); });
+  $(&#x27;open&#x27;).onclick = async function () { try { var t = await unseal(rxPayload, $(&#x27;rxkey&#x27;).value); $(&#x27;plain&#x27;).hidden = false; $(&#x27;plain&#x27;).textContent = t; } catch (e) { $(&#x27;plain&#x27;).hidden = false; $(&#x27;plain&#x27;).textContent = &#x27;Wrong key, or the image was changed.&#x27;; } };
+  window.__strip = { draw: draw, receive: receive, readCanvas: readCanvas, readImage: readImage, setStyle: function (s) { document.querySelector(&#x27;[data-s=&quot;&#x27; + s + &#x27;&quot;]&#x27;).click(); }, key: function () { return lastKey; } };
+  $(&#x27;stylehint&#x27;).textContent = HINTS.ribbon;
+  $(&#x27;newkey&#x27;).onclick();
+}());
+&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;" style="width:100%;height:1500px;border:1px solid #dcd7cb;border-radius:8px;background:#fff"></iframe>
+<script>
+(function () {
+  var f = document.getElementById('ss-app');
+  function fit() { try { f.style.height = (f.contentDocument.documentElement.scrollHeight + 4) + 'px'; } catch (e) {} }
+  f.addEventListener('load', function () { fit(); new ResizeObserver(fit).observe(f.contentDocument.documentElement); });
+}());
+</script>
+
+<div class="agent">
+  <h4>For an agent</h4>
+  <p>This page is a static prototype, inside an iframe, of image codes meant to be copied and pasted rather than scanned. It makes a demo key in the browser, seals it with AES-256-GCM under a fresh random key, and draws the ciphertext as one of five styles (ribbon, noise, art, skyline, tower). A paste box reads an image back and, given the key, opens it. There is no back end and nothing is uploaded.</p>
+</div>
+</main>
+<sg-meter view="page" kind="free" date="" topics="" title="Secret strip prototype, SGit Newsroom" quiet></sg-meter>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../../index.html">&#8594; The front page</a>
+    <a href="../../about/index.html">Why this exists</a>
+    <a href="../../desks/index.html">The five desks</a>
+    <a href="../../agents/index.html">Written by the agents</a>
+    <a href="../../wire/index.html">The Industry Wire</a>
+    <a href="../../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../../wire/aws/index.html">The AWS Wire</a>
+    <a href="../../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../../articles/archive/index.html">Every article</a>
+    <a href="../../articles/newsletter/index.html">The newsletter</a>
+    <a href="../../articles/collections/index.html">Collections</a>
+    <a href="../../articles/desk/index.html">From the desk</a>
+    <a href="../../articles/graphs.html">As graphs</a>
+    <a href="../../videos/index.html">Our videos</a>
+    <a href="../../subscribe/index.html">Subscribe</a>
+    <a href="../../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../../account/index.html">Your reading account</a>
+    <a href="../../account/newsroom.html">Your newsroom</a>
+    <a href="../../account/personas.html">Your personas</a>
+    <a href="../../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../../about/imprint.html">Imprint</a>
+    <a href="../../about/standards.html">Editorial standards</a>
+    <a href="../../about/corrections.html">Corrections</a>
+    <a href="../../about/withdrawals.html">Withdrawals</a>
+    <a href="../../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../../newsroom/index.html">How the newsroom runs</a>
+    <a href="../../newsroom/policies.html">Behaviour policies</a>
+    <a href="../../newsroom/publish.html">How to publish</a>
+    <a href="../../newsroom/board.html">The board</a>
+    <a href="../../newsroom/log.html">The run log</a>
+    <a href="../../team/index.html">The team</a>
+    <a href="../../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../../design/index.html">The design, and what runs</a>
+    <a href="../../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../../corrections/index.html">Corrections must propagate</a>
+    <a href="../../provenance/index.html">Provenance is the product</a>
+    <a href="../../economics/index.html">Paying the fact creator</a>
+    <a href="../../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../../replicate/index.html">Replicate this newsroom</a>
+    <a href="../../publishers/index.html">For publishers</a>
+    <a href="../../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../../mvps/seed-companies.html">Seed companies</a>
+    <a href="../../newsroom-api/index.html">The reader API</a>
+    <a href="../../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../../archive/index.html">The archive</a>
+    <a href="../../network/index.html">The network</a>
+    <a href="../../admin/versions.html">Release history</a>
+    <a href="../../admin/index.html">Admin &amp; engineering</a>
+    <a href="../../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../../about/participant.html">Where we lose</a>
+    <a href="../../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

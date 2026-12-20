@@ -10,7 +10,7 @@
 
 # Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/move-the-qr-code-not-the-key.md) · [newsroom v0.14.375](https://newsroom.sgit.ai/admin/versions.html) · send-sgit-aisg-sendqr-codespkisecretsurl-fragmentweb-cryptousabilitybrandbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/move-the-qr-code-not-the-key.md) · [newsroom v0.14.375](https://newsroom.sgit.ai/admin/versions.html) · send-sgit-aisg-sendqr-codespkisecretsurl-fragmentweb-cryptousabilitybrandbriefarticle
 
 ***Abstract:** I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.*
 
@@ -150,6 +150,7 @@ All of it is beta, as every service of ours is, and the order is a wish, not a p
 
 Ours:
 
+- [a QR code for copy and paste](a-qr-code-for-copy-and-paste.md), the follow-up: a strip for chats
 - [a secret is a QR code](a-secret-is-a-qr-code.md)
 - [Sealed, on send.sgit.ai](sealed-on-send.md)
 - [secrets.sgit.ai on public keys](secrets-on-public-keys.md)
@@ -168,9 +169,14 @@ Vaults & methodStartups & strategySite & engineering[This article as a graph →
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](storage-you-sign-in-with.md) Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.
+- [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 - [secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes](secrets-on-public-keys.md) secrets.sgit.ai becomes a service for moving a secret from A to B on public keys only: no shared keys, a vault for the private key, eight scenarios.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](a-key-for-every-person.md) How each person's conductor issues them a key for the team's site: sealed to you, signed by you, and a lane the agents can trust.
+
+### Continued by
+
+- [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

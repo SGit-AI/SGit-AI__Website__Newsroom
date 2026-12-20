@@ -1,0 +1,118 @@
+{
+ "slug": "a-qr-code-for-copy-and-paste",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 182,
+   "line": "QR codes are made for cameras, so they are…",
+   "para": "QR codes are made for cameras, so they are square, black and white, and they top out at 2,953 bytes. Nobody scans the codes I need. They copy and paste them, from one chat or agent session to another, to move a key or a secret between our environments. So the design can change.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 117,
+   "line": "Not scanned but pasted, so wide, coloured and branded; five designs built, the ribbon survives JPEG.",
+   "para": "The picture is ciphertext; the key goes another way.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "idea",
+   "label": "Codes that nobody scans",
+   "words": 303,
+   "line": "QR codes are square because of cameras; I asked what a code for copy and paste would look like.",
+   "para": "It builds on QRE1 and on moving QR codes instead of links.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "prior",
+   "label": "What already exists",
+   "words": 251,
+   "line": "QR tops out at 2,953 bytes; PDF417 is wide, JAB Code colour, cimbar dense, brand codes short.",
+   "para": "Hidden watermarks carry tens of bits, enough for a fingerprint.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "channel",
+   "label": "What a chat does to a picture",
+   "words": 170,
+   "line": "WhatsApp, Telegram and Signal recompress or resize; Slack strips metadata; Claude scales above 1,568 px.",
+   "para": "So data lives in pixels and must survive JPEG.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "styles",
+   "label": "Five pictures for one secret",
+   "words": 196,
+   "line": "Ribbon, noise, art, skyline and tower share one byte layer with Reed-Solomon and one reader.",
+   "para": "Skyline and tower carry a fingerprint, not the secret.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ribbon",
+   "label": "Inside the ribbon",
+   "words": 185,
+   "line": "A Data Matrix style frame, a brand square never read, and colours the reader learns.",
+   "para": "Interleaved blocks, a quarter parity.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "tests",
+   "label": "What survives the trip",
+   "words": 254,
+   "line": "The 2-bit, 5 px ribbon carried 4.2 KB through JPEG 50, WebP and resizing with nothing to repair.",
+   "para": "Noise and art need the PNG unchanged; pale sides fixed the tower, 40 in 40; my tests used an image library.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "size",
+   "label": "How much fits",
+   "words": 95,
+   "line": "An age key is 74 characters; a post-quantum age recipient about 1,959; the ribbon holds 4,316 bytes.",
+   "para": "It grows wider for more.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "key",
+   "label": "The key goes another way",
+   "words": 153,
+   "line": "The browser seals with AES-256-GCM; the key travels another way; next, seal to a public key with QRE1.",
+   "para": "And an expiry with a signature, like tickets.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What I did not build yet",
+   "words": 141,
+   "line": "Not built: an animated strip with fountain codes, a real 3D object, art that survives JPEG, a reader in SG/Send.",
+   "para": "Each needs a review first.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "demo",
+   "label": "Try it",
+   "words": 84,
+   "line": "The prototype makes a demo key, seals it, draws it in your colours and logo, and reads a pasted picture back.",
+   "para": "Nothing leaves the page.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "Limits",
+   "words": 96,
+   "line": "A beta prototype, unreviewed; tests imitate apps; the picture shows a secret was sent and its size.",
+   "para": "The key is the weak point.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 113,
+   "line": "My memo, code specifications, reverse-engineered brand codes, chat app pages, the age README.",
+   "para": "Tests on 20 December 2026.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

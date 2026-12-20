@@ -1,0 +1,11 @@
+const {SGStrip:S}=require('/home/user/SGit-AI__Website__Newsroom/admin/notes/2026-12-20__secret-strip/sgstrip.js');
+const sharp=require('sharp'),crypto=require('crypto'),fs=require('fs');
+const png=im=>sharp(Buffer.from(im.data.buffer),{raw:{width:im.w,height:im.h,channels:4}}).png().toBuffer();
+async function back(buf){const {data,info}=await sharp(buf).ensureAlpha().raw().toBuffer({resolveWithObject:true});return {w:info.width,h:info.height,data:new Uint8ClampedArray(data)};}
+const fit=(n)=>async im=>{const b=await png(im);const L=Math.max(im.w,im.h);return L>n?sharp(b).resize(im.w>=im.h?{width:n}:{height:n}).png().toBuffer():b;};
+const T=[['PNG, byte for byte',png],['JPEG 90',async im=>sharp(await png(im)).jpeg({quality:90}).toBuffer()],['JPEG 70',async im=>sharp(await png(im)).jpeg({quality:70}).toBuffer()],['JPEG 50',async im=>sharp(await png(im)).jpeg({quality:50}).toBuffer()],
+['Long edge 1600, JPEG 70',async im=>sharp(await fit(1600)(im)).jpeg({quality:70}).toBuffer()],['Long edge 1568 (PNG)',fit(1568)],['Shrunk to 60%, JPEG 80',async im=>sharp(await png(im)).resize(Math.round(im.w*0.6)).jpeg({quality:80}).toBuffer()],['WebP 75',async im=>sharp(await png(im)).webp({quality:75}).toBuffer()]];
+const big=crypto.randomBytes(4200), fp=crypto.randomBytes(18);
+const St=[['Ribbon, 2 bits, 5 px',()=>S.encodeGrid(big,{bits:2,cell:5}),big],['Ribbon, 2 bits, 4 px',()=>S.encodeGrid(big,{bits:2,cell:4}),big],['Ribbon, 3 bits, 4 px',()=>S.encodeGrid(big,{bits:3,cell:4}),big],['Noise',()=>S.encodeGrid(big,{bits:24}),big],['Art',()=>S.encodeArt(big),big],['Skyline',()=>S.encodeSkyline(fp),fp],['Tower',()=>S.encodeSkyline(fp,{tower:true}),fp]];
+(async()=>{const out=[];for(const [n,f,pl] of St){const e=f();const row={style:n,size:e.image.w+'x'+e.image.h,cap:e.capacity,res:[]};for(const [tn,g] of T){let ok=false,fx=0;try{const r=S.decode(await back(await g(e.image)));ok=!!r&&Buffer.compare(Buffer.from(r.payload),pl)==0;fx=r?r.fixed:0}catch(x){}row.res.push(ok?fx:-1);}out.push(row);console.log(n.padEnd(22),row.size.padEnd(10),String(row.cap).padEnd(8),row.res.map(x=>x<0?'--':'ok'+x).join(' '));}
+fs.writeFileSync('matrix.json',JSON.stringify({treat:T.map(t=>t[0]),rows:out},null,1));})();

@@ -55,6 +55,180 @@
   ],
   "articles": [
     {
+      "slug": "a-qr-code-for-copy-and-paste",
+      "title": "A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-qr-code-for-copy-and-paste.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-qr-code-for-copy-and-paste.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-qr-code-for-copy-and-paste.webp",
+      "teaser": "QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.",
+      "topics": [
+        "vaults-and-method"
+      ],
+      "tags": [
+        "qr-codes",
+        "barcodes",
+        "secrets",
+        "keys",
+        "encryption",
+        "steganography",
+        "reed-solomon",
+        "copy-and-paste",
+        "chat",
+        "branding",
+        "prototype",
+        "sg-send",
+        "article"
+      ],
+      "links_out": [
+        "a-secret-is-a-qr-code",
+        "move-the-qr-code-not-the-key",
+        "secrets-on-public-keys",
+        "handing-secrets-to-agents",
+        "a-personal-agent-that-keeps-your-secrets"
+      ],
+      "links_in": [
+        "move-the-qr-code-not-the-key"
+      ],
+      "figures": [
+        {
+          "file": "ssp-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ssp-flow.webp",
+          "caption": "Seal in the browser, draw the bytes as a strip, paste it, read it back, open it with a key sent another way.",
+          "kind": "1600"
+        },
+        {
+          "file": "ssp-styles.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ssp-styles.webp",
+          "caption": "The same 3.4 KB bundle as a ribbon and as art, 146 KB as noise, and a fingerprint as skyline and tower.",
+          "kind": "figure"
+        },
+        {
+          "file": "ssp-anatomy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ssp-anatomy.webp",
+          "caption": "A ribbon drawn large: clock row and column, solid edges, the brand square, mode cells, colours, then data and parity.",
+          "kind": "1600"
+        },
+        {
+          "file": "ssp-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ssp-matrix.webp",
+          "caption": "A 4,200-byte payload in each style, read back after JPEG, WebP and resizing; red means lost.",
+          "kind": "1600"
+        },
+        {
+          "file": "ssp-compare.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ssp-compare.webp",
+          "caption": "QR holds 2,953 bytes; the ribbon has room for 4,316 and survives JPEG; noise and art hold far more on a clean path.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-qr-code-for-copy-and-paste",
+        "teaser": "QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.",
+        "topics": [
+          "vaults-and-method"
+        ],
+        "core_idea": "Codes that are copied and pasted rather than scanned can drop the square, black and white shape of QR: a wide, branded strip of coloured cells with Reed-Solomon error correction carried 4.2 KB of ciphertext through JPEG, WebP and resizing, while lossless styles carry far more and bar styles show a fingerprint, with the key always sent another way.",
+        "nodes": [
+          {
+            "id": "paste",
+            "label": "Pasted, not scanned",
+            "kind": "claim",
+            "summary": "The channel is a chat app, not a camera."
+          },
+          {
+            "id": "ribbon",
+            "label": "The ribbon",
+            "kind": "artefact",
+            "summary": "Coloured cells, a brand square, Reed-Solomon."
+          },
+          {
+            "id": "noise",
+            "label": "Noise and art",
+            "kind": "artefact",
+            "summary": "Hundreds of kilobytes, PNG only."
+          },
+          {
+            "id": "skyline",
+            "label": "Skyline and tower",
+            "kind": "artefact",
+            "summary": "A fingerprint as bars, flat or 3D."
+          },
+          {
+            "id": "tests",
+            "label": "What survives the trip",
+            "kind": "method",
+            "summary": "JPEG, WebP and resizing, read back."
+          },
+          {
+            "id": "key",
+            "label": "The key goes another way",
+            "kind": "method",
+            "summary": "AES-256-GCM now, a public key next."
+          },
+          {
+            "id": "qre1",
+            "label": "QRE1 inside a strip",
+            "kind": "question",
+            "summary": "Seal to the recipient, no key travels."
+          }
+        ],
+        "edges": [
+          {
+            "from": "paste",
+            "to": "ribbon",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ribbon",
+            "to": "tests",
+            "rel": "depends-on"
+          },
+          {
+            "from": "noise",
+            "to": "ribbon",
+            "rel": "contrasts"
+          },
+          {
+            "from": "skyline",
+            "to": "key",
+            "rel": "produces"
+          },
+          {
+            "from": "key",
+            "to": "qre1",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ribbon",
+            "to": "qre1",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-secret-is-a-qr-code",
+            "move-the-qr-code-not-the-key",
+            "secrets-on-public-keys",
+            "handing-secrets-to-agents"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Between two chat windows, nothing forces that shape.",
+            "why": "Why the design can change."
+          },
+          {
+            "text": "Anyone who has the picture and not the key has noise.",
+            "why": "The security model."
+          }
+        ]
+      }
+    },
+    {
       "slug": "how-far-can-your-claude-reach",
       "title": "How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done",
       "date": "2026-12-20",
@@ -1866,11 +2040,14 @@
         "a-secret-is-a-qr-code",
         "sealed-on-send",
         "storage-you-sign-in-with",
+        "a-qr-code-for-copy-and-paste",
         "secrets-on-public-keys",
         "where-send-fits",
         "a-key-for-every-person"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-qr-code-for-copy-and-paste"
+      ],
       "figures": [
         {
           "file": "qr-hero.webp",
@@ -83971,6 +84148,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "a-qr-code-for-copy-and-paste",
         "move-the-qr-code-not-the-key",
         "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
@@ -107256,6 +107434,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "a-qr-code-for-copy-and-paste",
         "move-the-qr-code-not-the-key",
         "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
@@ -107477,6 +107656,7 @@
         "the-tokens-hook"
       ],
       "links_in": [
+        "a-qr-code-for-copy-and-paste",
         "riskmandate-and-mend",
         "how-our-agents-trust-each-other",
         "sealed-on-send",
@@ -133030,6 +133210,7 @@
         "connector-twin-before-you-deploy-an-agent"
       ],
       "links_in": [
+        "a-qr-code-for-copy-and-paste",
         "give-claude-its-own-account",
         "where-the-vault-keys-live",
         "where-is-the-why",
