@@ -147,7 +147,7 @@ The technology makes it possible. What you ask it to do decides whether your cus
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 22 in this site's notes).
+- My voice note of 10 December 2026 (memo 22 in this site's notes).
 - Amy Gallo, [The value of keeping the right customers](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers), Harvard Business Review, 29 October 2014.
 - Frederick Reichheld and Thomas Kenny, [The hidden advantages of customer retention](https://go.gale.com/ps/anonymous?id=GALE%7CA9295626), Journal of Retail Banking, 1990; and Bain & Company's [The Loyalty Effect](https://www.bain.com/insights/books/the-loyalty-effect/).
 - Nielsen, [Beyond martech: building trust with consumers](https://www.nielsen.com/insights/2021/beyond-martech-building-trust-with-consumers-and-engaging-where-sentiment-is-high/), 2021.

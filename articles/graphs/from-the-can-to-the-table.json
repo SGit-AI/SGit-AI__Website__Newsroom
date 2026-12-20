@@ -1,0 +1,189 @@
+{
+  "slug": "from-the-can-to-the-table",
+  "teaser": "400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Small farmers are squeezed by middlemen and supermarkets, but agents can now run the connection to the customer: within the EU olive oil rules, which a buyer's consent cannot waive, selling direct in small bottles of 250, 500 and 750 ml could turn a bulk sale of about €1,300 into €5,900 to €7,550 for 400 litres, with the story and the connection to the farmer as the product.",
+  "nodes": [
+    {
+      "id": "squeeze",
+      "label": "The squeeze on growers",
+      "kind": "claim",
+      "summary": "Six cents a kilo in Spain."
+    },
+    {
+      "id": "demand",
+      "label": "Demand for the connection",
+      "kind": "claim",
+      "summary": "Short supply chains and the diaspora."
+    },
+    {
+      "id": "flow",
+      "label": "From the can to the table",
+      "kind": "method",
+      "summary": "Mill, tests, bottling, shop, shipping."
+    },
+    {
+      "id": "law",
+      "label": "The legal floor",
+      "kind": "concept",
+      "summary": "Sealed, labelled, categorised, 5 litres or less."
+    },
+    {
+      "id": "consent",
+      "label": "The informed buyer",
+      "kind": "question",
+      "summary": "Consent covers quality, not the rules."
+    },
+    {
+      "id": "routes",
+      "label": "Four routes",
+      "kind": "artefact",
+      "summary": "Compliance, minimal claims, informed buyer, adopt a tree."
+    },
+    {
+      "id": "costs",
+      "label": "Small bottles beat bulk",
+      "kind": "claim",
+      "summary": "€5,900 to €7,550 against €1,200 to €1,540."
+    },
+    {
+      "id": "story",
+      "label": "The story is the product",
+      "kind": "claim",
+      "summary": "Connection, transparency, custom products."
+    },
+    {
+      "id": "agents",
+      "label": "An agent team for the farm",
+      "kind": "method",
+      "summary": "Shop, orders, compliance, customers."
+    },
+    {
+      "id": "shop",
+      "label": "The prototype shop",
+      "kind": "artefact",
+      "summary": "Beta, nothing sold."
+    }
+  ],
+  "edges": [
+    {
+      "from": "flow",
+      "to": "squeeze",
+      "rel": "answers"
+    },
+    {
+      "from": "demand",
+      "to": "flow",
+      "rel": "leads-to"
+    },
+    {
+      "from": "law",
+      "to": "flow",
+      "rel": "depends-on"
+    },
+    {
+      "from": "consent",
+      "to": "law",
+      "rel": "compared-with"
+    },
+    {
+      "from": "routes",
+      "to": "law",
+      "rel": "depends-on"
+    },
+    {
+      "from": "costs",
+      "to": "routes",
+      "rel": "depends-on"
+    },
+    {
+      "from": "agents",
+      "to": "flow",
+      "rel": "produces"
+    },
+    {
+      "from": "story",
+      "to": "demand",
+      "rel": "answers"
+    },
+    {
+      "from": "story",
+      "to": "costs",
+      "rel": "depends-on"
+    },
+    {
+      "from": "shop",
+      "to": "agents",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "when-the-customer-becomes-the-commodity",
+      "it-was-not-ai-that-took-the-musicians-money",
+      "the-shop-that-sells-time",
+      "keys-after-payment",
+      "local-trust-certified-upwards",
+      "from-capital-to-talent"
+    ],
+    "pages": [
+      "demos/olive-oil-shop/index.html"
+    ],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The key is the connection.",
+      "why": "The thesis."
+    },
+    {
+      "text": "So there is no claim-free retail olive oil.",
+      "why": "The answer on informed buyers."
+    },
+    {
+      "text": "they should compete for the maker's product, not control it.",
+      "why": "On supply chains."
+    }
+  ],
+  "figures": [
+    {
+      "file": "oo-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-hero.webp",
+      "caption": "A grove in the interior of Portugal and a can of this year's oil, drawn for this article. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "oo-squeeze.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-squeeze.webp",
+      "caption": "Spain's public breakdown: the grower kept six cents a kilo, and traditional groves cost three times as much to farm.",
+      "kind": "1600"
+    },
+    {
+      "file": "oo-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-flow.webp",
+      "caption": "The flow from the can to the table, and who does each part: the farmer, the lagar, the carrier and the agents.",
+      "kind": "1600"
+    },
+    {
+      "file": "oo-orders.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-orders.webp",
+      "caption": "What one order leaves when the buyer pays shipping: from about €3.50 for one 250 ml bottle to €56 for six 500 ml.",
+      "kind": "1600"
+    },
+    {
+      "file": "oo-batch.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-batch.webp",
+      "caption": "400 litres: about €1,200 to €1,540 in bulk, against €5,900 to €7,550 in small bottles, buyer paying shipping.",
+      "kind": "1600"
+    },
+    {
+      "file": "oo-shop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/oo-shop.webp",
+      "caption": "The prototype shop: bottles of 250, 500 and 750 ml, a basket priced by country, and a way to pay more.",
+      "kind": "screenshot"
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 
 # A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-brief-for-standard-scores-on-the-health-sites.md) · [newsroom v0.14.360](https://newsroom.sgit.ai/admin/versions.html) · healthdigital-mesf-36rand-36oswestrybournemouth-questionnairepain-scaleoutcome-measuresmvpbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 2 versions](versions/a-brief-for-standard-scores-on-the-health-sites.md) · [newsroom v0.14.360](https://newsroom.sgit.ai/admin/versions.html) · healthdigital-mesf-36rand-36oswestrybournemouth-questionnairepain-scaleoutcome-measuresmvpbriefarticle
 
 ***Abstract:** The health family now has a check-up, a wellness diary, a records store, My Knee Score with 22 published knee questionnaires, and 3D sites for the skeleton, the spine, the ankle, the shoulder and the elbow. The next step is to join them through standard scores clinicians already use, starting with an MVP: a 0 to 10 pain scale per body area, the free RAND version of the SF-36, and the Oswestry Disability Index for the back once its licence is in place, shown on Digital Me and the skeleton, and kept in the person's own Drive. The Bournemouth Questionnaire waits for its authors' permission. This piece is the brief.*
 
@@ -142,7 +142,7 @@ Take it to your clinician: a one-page summary, made at home from your own Drive.
 
 ## Where this comes from
 
-- Dinis's message of 17 December 2026, asking for this brief.
+- My message of 17 December 2026, asking for this brief.
 - The public repositories of the health sites (Health, Wellness, Health metrics, My Knee Score, Skeleton, Ankle, Simulation, Shoulder, Elbow), read 17 December 2026; the check-up wording is from the Health privacy page and the template's questions file.
 - RAND Health Care, 36-Item Short Form Survey, its scoring instructions and terms of use; Hays, Sherbourne and Mazel, The RAND 36-Item Health Survey 1.0, Health Economics, 1993.
 - Mapi Research Trust, [ODI on ePROVIDE](https://eprovide.mapi-trust.org/odi-oswestry-disability-index); Fairbank and Pynsent, The Oswestry Disability Index, Spine, 2000.

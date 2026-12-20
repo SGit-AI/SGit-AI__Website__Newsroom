@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-20 | published | 2,264 | first published | this release | [current](../a-wikipedia-for-careers.md) |
+| **v1.0.0** | 2026-12-20 | published | 2,264 | first published | [`70d098a2d`](https://github.com/SGit-AI/SGit-AI__Website/commit/70d098a2d34bea781da24ff7133d5e3903ab9e5d) | [current](../a-wikipedia-for-careers.md) |
 
 [← Back to the article](../a-wikipedia-for-careers.md) · [All articles](../index.md)
 

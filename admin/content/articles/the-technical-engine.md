@@ -93,7 +93,7 @@ So the line is short. You want to make a movie with special effects? Talk to the
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 18 in this site's notes), which asked for this article and for the partners to stay unnamed.
+- My voice note of 10 December 2026 (memo 18 in this site's notes), which asked for this article and for the partners to stay unnamed.
 - Aardman, [commercials](https://www.aardman.com/short-form-commercials/) and [home page](https://www.aardman.com/), read 10 December 2026; founding year and founders from [Wikipedia](https://en.wikipedia.org/wiki/Aardman_Animations), as Aardman's own about page was broken.
 - Industrial Light & Magic, [its own history of its start in 1975](https://www.ilm.com/?p=40306) and [about page](https://ilm.com/about/), read 10 December 2026.
 - Earlier articles: [the intersection](/articles/the-intersection.html), [partners sell, we build](/articles/partners-sell-we-build.html), [partners sell, the agents build](/articles/partners-sell-the-agents-build.html), [the cell is the unit](/articles/the-cell-is-the-unit.html), [open source so you keep it](/articles/open-source-so-you-keep-it.html) and [give your agents a licence](/articles/give-your-agents-a-licence.html).

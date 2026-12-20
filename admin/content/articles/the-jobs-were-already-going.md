@@ -93,7 +93,7 @@ So my answer to "how will journalists react?" is an invitation. If the industry 
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words, 2 December 2026 (admin/notes/2026-12-01__b.journalist/memo-10.md).
+- My words, 2 December 2026 (admin/notes/2026-12-01__b.journalist/memo-10.md).
 - Pew Research Center, 13 July 2021: [pewresearch.org](https://www.pewresearch.org/short-reads/2021/07/13/u-s-newsroom-employment-has-fallen-26-since-2008/)
 - Medill, "The State of Local News 2025", 20 October 2025: [medill.northwestern.edu](https://www.medill.northwestern.edu/news/2025/news-deserts-hit-new-high-and-50-million-have-limited-access-to-local-news-study-finds.html)
 - US Bureau of Labor Statistics, Occupational Outlook Handbook: [bls.gov](https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm)

@@ -10,13 +10,14 @@
 
 # Versions of: BigID, a tech debrief
 
-1 published version of [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](../bigid-tech-debrief.md). The current one is **v1.0.0**.
+2 published versions of [BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, where it meets our behaviour policies and keys, and how we could help make the business case](../bigid-tech-debrief.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-02 | published | 1,686 | first published | [`36d488ba5`](https://github.com/SGit-AI/SGit-AI__Website/commit/36d488ba559c29d39645e8edd18e046d3a273bd8) | [current](../bigid-tech-debrief.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,685 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](bigid-tech-debrief/v1.1.0.md) · [current](../bigid-tech-debrief.md) |
+| **v1.0.0** | 2026-12-02 | published | 1,686 | first published | [`36d488ba5`](https://github.com/SGit-AI/SGit-AI__Website/commit/36d488ba559c29d39645e8edd18e046d3a273bd8) |  |
 
 [← Back to the article](../bigid-tech-debrief.md) · [All articles](../index.md)
 

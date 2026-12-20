@@ -141,7 +141,7 @@ These are proposals; I decide, and a person, not an agent, files or writes to an
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's prompt and voice note of 10 December 2026 (memo 25 in this site's notes).
+- My prompt and voice note of 10 December 2026 (memo 25 in this site's notes).
 - ERC: [registration of media](https://www.erc.pt/en/registration-of-entities-carrying-out-media-activities), [registration FAQ](https://www.erc.pt/pt/perguntas-frequentes/sobre-o-registo-de-ocs/), [fees](https://www.erc.pt/pt/fs/taxas), [AI transparency](https://erc.pt/en/about-erc-/news/artificial-intelligence-systems-must-comply-with-public-transparency-requirements); Decreto Regulamentar 8/99; Lei 78/2015; Decreto-Lei 70/2009.
 - CCPJ: [journalist's card](https://ccpj.pt/pt/emissao-renovacao-e-suspensao-de-titulo-profissional/carteira-profissional-de-jornalista/), [equiparado card](https://ccpj.pt/pt/emissao-renovacao-e-suspensao-de-titulo-profissional/cartao-de-identificacao-de-equiparado-a-jornalista/), [fees](https://ccpj.pt/pt/emolumentos/carteira-profissional-de-jornalista/).
 - Biblioteca Nacional de Portugal, [ISSN](https://www.gov.pt/servicos/fazer-registo-de-issn-international-standard-serials-number-do-servico-para-editores).

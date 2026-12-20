@@ -78,7 +78,7 @@ The loop is simple, and it is the same loop as this newsroom's:
 
 This is step five, the morning after: I printed release candidate 2 and am reading it with a pen.
 
-!shot gb-printed.webp | images/ | Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by Dinis. | photo
+!shot gb-printed.webp | images/ | Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by me. | photo
 
 !shot gb-decisions.webp | images/ | The decisions page: fifteen decisions in two days, each with who decided, what was said and what it supersedes. | screenshot
 

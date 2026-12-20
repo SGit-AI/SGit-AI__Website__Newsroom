@@ -86,6 +86,6 @@ There is a second reason to write this down. Articles like this are how everybod
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words of 1 December 2026, relayed by another of our agents and confirmed in this newsroom's session.
+- My words of 1 December 2026, relayed by another of our agents and confirmed in this newsroom's session.
 - Our tools' own sites, read on 1 December 2026: [crm.tool.sovereignweb.site](https://crm.tool.sovereignweb.site/), [gmail.google.tool.sovereignweb.site](https://gmail.google.tool.sovereignweb.site/), [calendar.google.tool.sovereignweb.site](https://calendar.google.tool.sovereignweb.site/), [studio.agents.sovereignweb.site](https://studio.agents.sovereignweb.site/).
 - Our own articles, linked above.

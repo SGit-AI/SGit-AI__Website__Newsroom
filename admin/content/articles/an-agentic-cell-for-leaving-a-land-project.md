@@ -24,14 +24,14 @@ status: published
 
 ## The situation {#situation}
 
-Dinis's memo describes a friend (they are not named here, and the plot is not located beyond Portugal). A community group bought a plot of land together to build a shared project. Each person holds a share; the example in the memo is one twelfth. The friend is not in the group's leadership and no longer agrees with where the project is going.
+A friend told me about their situation (they are not named here, and the plot is not located beyond Portugal). A community group bought a plot of land together to build a shared project. Each person holds a share; the example in my memo is one twelfth. The friend is not in the group's leadership and no longer agrees with where the project is going.
 
 They have two concerns:
 
 1. **Responsibility.** If they keep the share but take no part, what are they liable for? What if something goes wrong on the land, or works were done without a licence?
 2. **Money.** Can they get back some of what they paid in? The options they were weighing: do nothing and wait; give the share away or back to the group; or give it back on the condition that if the land is ever sold they receive their percentage, rather than lose everything.
 
-Dinis's idea was to use this as a demonstration of an agentic team: spin up a lawyer agent that researches Portuguese law, map the people and the documents, and write the prompts the friend can use with the real contracts, which we have not seen. Dinis's aim: the person should walk into the conversations with lawyers, the registrar and the other parties better prepared than anyone else there. The agents replace none of those people.
+My idea was to use this as a demonstration of an agentic team: spin up a lawyer agent that researches Portuguese law, map the people and the documents, and write the prompts the friend can use with the real contracts, which we have not seen. My aim: the person should walk into the conversations with lawyers, the registrar and the other parties better prepared than anyone else there. The agents replace none of those people.
 
 ## The cell {#cell}
 

@@ -10,7 +10,7 @@
 
 # Thirty-nine days for five books: my own author copies from Amazon arrive on 5 January, what Amazon says about why, the UK printer that does it in a week, and why bookshops and publishers should be the ones offering authors this
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/thirty-nine-days-for-five-books.md) · [newsroom v0.14.287](https://newsroom.sgit.ai/admin/versions.html) · publishingbooksprint-on-demandstrategywardley-mapsdecisionsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/thirty-nine-days-for-five-books.md) · [newsroom v0.14.287](https://newsroom.sgit.ai/admin/versions.html) · publishingbooksprint-on-demandstrategywardley-mapsdecisionsarticle
 
 ***Abstract:** On 27 November I ordered five author copies of my own book, One Human, Nine Agents, Nineteen Hours, from Amazon's Kindle Direct Publishing. Author copies are a good service: the author pays the printing cost, £4.44 a copy here, and Amazon makes much the same as when it sells the book. The delivery date is 5 January: 39 days. I cannot plan an event or a gift around that. Amazon's own help pages explain it, sort of: author copies have no fixed printing time, "manufacturing times fluctuate according to total order volume", they cannot be expedited and they are not eligible for Prime, while a customer's print-on-demand order "typically takes 2–5 business days". Authors in the KDP forums report the same thing, worse every December. Meanwhile Bookvault, a printer in Peterborough I have used, states 5 to 7 working days to print and offers next-day delivery. It costs a bit more and it works. The bigger point is about who should be doing this. Bookshops like Waterstones and the big publishers have the scale and the relationships to connect authors with readers and to sell authors services they would pay for. Mostly, they do not. There is always time to catch up, but only if you keep innovating, and the decision not to invest is a decision someone made, and should be accountable for.*
 
@@ -108,7 +108,7 @@ That is what I want to change. If decisions are connected to the risks they acce
 
 ## Where this comes from
 
-- Dinis Cruz's voice note and order screenshot, 10 December 2026 (memo 24 in this site's notes).
+- My voice note and order screenshot, 10 December 2026 (memo 24 in this site's notes).
 - Amazon KDP help: [author copy timing](https://kdp.amazon.com/en_US/help/topic/GL9S534PE857E2CN), [holiday season FAQ](https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR), [print-on-demand fulfilment](https://kdp.amazon.com/en_US/help/topic/GNT7B2H74F5NJZW3), [printing cost](https://kdp.amazon.com/en_US/help/topic/G201834340), read on 10 December 2026.
 - KDP community: [author copies taking too long](https://www.kdpcommunity.com/s/question/0D5at00000a39XLCAY/author-copies-taking-too-long-to-deliver), [continuous delays](https://www.kdpcommunity.com/s/question/0D5at00000AMqFRCA1/author-copies-continuous-delays-in-shipping), [bulk orders](https://www.kdpcommunity.com/s/question/0D52T00005gIs23SAC/length-of-time-for-bulk-order-of-author-copies).
 - Bookvault: [printing time](https://help.bookvault.app/how-long-does-it-take-to-print-my-book), [delivery](https://help.bookvault.app/how-long-does-delivery-take), and the [ALLi podcast](https://selfpublishingadvice.org/podcast-bookvault/), 14 May 2025.

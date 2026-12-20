@@ -153,7 +153,7 @@ That does not make migration optional; it makes it a planned engineering job, no
 
 ## What we could do in sgit {#sgit}
 
-These are proposals for discussion, not decisions. Any change to sgit's cryptography is Dinis's call and needs review.
+These are proposals for discussion, not decisions. Any change to sgit's cryptography is my call and needs review.
 
 - **1. Add ML-KEM to sealing, alongside RSA.** Wrap the AES key with both RSA-OAEP and ML-KEM-768, so an attacker must break both. This is the same hybrid the web uses, and it fixes the harvest-now risk.
 - **2. Plan post-quantum signatures.** ML-DSA, standardised in FIPS 204, as a hybrid with today's keys, and SLH-DSA for long-lived roots. Signatures can come after sealing.

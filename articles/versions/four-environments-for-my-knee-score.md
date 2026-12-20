@@ -10,13 +10,14 @@
 
 # Versions of: Four environments for My Knee Score in three GitHub organisations
 
-1 published version of [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](../four-environments-for-my-knee-score.md). The current one is **v1.0.0**.
+2 published versions of [Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts](../four-environments-for-my-knee-score.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-17 | published | 1,546 | first published | [`47eadf74f`](https://github.com/SGit-AI/SGit-AI__Website/commit/47eadf74fa6d8d253aed72ffde9fca0300ece0a7) | [current](../four-environments-for-my-knee-score.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,546 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](four-environments-for-my-knee-score/v1.1.0.md) · [current](../four-environments-for-my-knee-score.md) |
+| **v1.0.0** | 2026-12-17 | published | 1,546 | first published | [`47eadf74f`](https://github.com/SGit-AI/SGit-AI__Website/commit/47eadf74fa6d8d253aed72ffde9fca0300ece0a7) |  |
 
 [← Back to the article](../four-environments-for-my-knee-score.md) · [All articles](../index.md)
 

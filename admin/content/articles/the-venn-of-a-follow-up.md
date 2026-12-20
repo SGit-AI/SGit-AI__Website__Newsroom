@@ -89,7 +89,7 @@ For us, that means each conversation should end with something that needs no wor
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 19 in this site's notes).
+- My voice note of 10 December 2026 (memo 19 in this site's notes).
 - The count of articles on this site, from this repository on 10 December 2026.
 - [open-source.sgit.ai, founders](https://open-source.sgit.ai/founders/index.html#cost), on the cost of copying.
 - Earlier articles: [open source so you keep it](/articles/open-source-so-you-keep-it.html), [where are the Gen ZX journalists?](/articles/where-are-the-gen-zx-journalists.html), [the intersection](/articles/the-intersection.html) and [the technical engine](/articles/the-technical-engine.html).

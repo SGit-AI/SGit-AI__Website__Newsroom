@@ -96,7 +96,7 @@ That is a better use of AI than cutting people, and the civil servants I met are
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's voice note of 11 December 2026 about the conversation at Black Hat Europe (memo 26 in this site's notes).
+- My voice note of 11 December 2026 about the conversation at Black Hat Europe (memo 26 in this site's notes).
 - Civil Service World, [report on uncompetitive tech salaries in the civil service](https://www.civilserviceworld.com/professions/article/uncompetitive-tech-salaries-hindering-recruitment-and-retention-and-missions), 21 January 2025, on a UKDayOne report.
 - Institute for Government, [Staff turnover in the civil service](https://www.instituteforgovernment.org.uk/explainer/staff-turnover-civil-service), 12 April 2022.
 - Stanford Digital Economy Lab, [August 2026 update](https://digitaleconomy.stanford.edu/news/canariesaug26/) to the Canaries in the Coal Mine paper.

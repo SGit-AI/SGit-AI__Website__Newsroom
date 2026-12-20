@@ -10,7 +10,7 @@
 
 # Four environments for My Knee Score in three GitHub organisations: a brief for dev, QA, pre-prod and production, with releases that cross organisations as pull requests, and the same site on several hosts
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/four-environments-for-my-knee-score.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreenvironmentsdevopsgithubforkspull-requestssecuritysovereigntycloudflaregoogle-cloudbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 2 versions](versions/four-environments-for-my-knee-score.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoreenvironmentsdevopsgithubforkspull-requestssecuritysovereigntycloudflaregoogle-cloudbriefarticle
 
 ***Abstract:** My Knee Score now runs in three places: my personal fork, where I experiment; our repository, which deploys to mykneescore.health.sovereignweb.site; and, next, the owner's own GitHub organisation, which should hold production and the real domain. This brief turns that into four environments, dev, QA, pre-prod and prod, with one rule: a release reaches production only as a pull request into the owner's repository, tested there and merged by them. It is sovereignty made practical, a second line of security review, and resilience if any one organisation goes away. It also asks for the same site on Cloudflare, Google Cloud and Lovable, and lists what the owner needs to set up.*
 
@@ -130,7 +130,7 @@ If production moves to a new Google client in the owner's project, it may not se
 
 ## Where this comes from
 
-- Dinis's voice memo of 17 December 2026.
+- My voice memo of 17 December 2026.
 - The My Knee Score repository's hand-over notes (section 9, moving to another account or domain), README and pages workflow, read 17 December 2026.
 - Google, [Store application-specific data](https://developers.google.com/workspace/drive/api/guides/appdata), read 17 December 2026.
 - Earlier pieces: [Fork My Knee Score](fork-my-knee-score.md), [what My Knee Score can see in your Google account](what-my-knee-score-can-see-in-your-google-account.md).

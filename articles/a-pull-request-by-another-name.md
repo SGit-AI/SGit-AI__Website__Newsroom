@@ -10,11 +10,11 @@
 
 # A pull request by another name: the book reviewed chapter by chapter, the principles it should follow, and seven patches in a vault
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-19 · [article v1.1.0, 2 versions](versions/a-pull-request-by-another-name.md) · [newsroom v0.12.127](https://newsroom.sgit.ai/admin/versions.html) · booksgen-z-bookwritingreviewvaultsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-19 · [article v1.2.0, 3 versions](versions/a-pull-request-by-another-name.md) · [newsroom v0.12.127](https://newsroom.sgit.ai/admin/versions.html) · booksgen-z-bookwritingreviewvaultsarticle
 
 ***Abstract:** This morning I am reading the printed release candidate 2 of Generation ZX Developers, with a pen. At the same time, I asked the newsroom's agent to review the same text, chapter by chapter, in my voice, and not just to list problems but to fix them, work out the principles behind the fixes, suggest how the book should be paced and ordered, and bring over what works on this site, including a way to draw the book itself. Six editors worked in parallel, one per part, under one brief whose first rule was never to invent anything. They found that the book's main problem is that it repeats itself: the same story, quote or number told in two to four chapters. They found the point of a chapter often came after the 2018 book or a tour of later parts, that some chapters were their newsroom articles pasted in, and that the company part has five chapters of hypotheses and no result. The fixes come as seven patches, in priority order, that take the book from 74,666 to 64,351 words, still above 200 pages. The seventh exists because a review in parts drops things between the parts. It is all in a vault, because the agent does not have write access to the book's repository and does not need it: a patch is the change, and applying it is the decision. A pull request by another name.*
 
-Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by Dinis.
+Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by me.
 
 ## In short
 

@@ -10,7 +10,7 @@
 
 # A policy harness for media, five identities for everything in a production: the people and agents, the devices, the models and software, the world and the time, signed into one provenance graph, with a series of articles to map it and a plan for our studio
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.1.0, 2 versions](versions/five-identities-for-media-provenance.md) · [newsroom v0.14.362](https://newsroom.sgit.ai/admin/versions.html) · identityprovenancepkic2pacontent-credentialsmediastudiopolicy-harnessbehaviour-policieslicence-to-operatesgitwardley-mapsgraphsseriesbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.2.0, 3 versions](versions/five-identities-for-media-provenance.md) · [newsroom v0.14.362](https://newsroom.sgit.ai/admin/versions.html) · identityprovenancepkic2pacontent-credentialsmediastudiopolicy-harnessbehaviour-policieslicence-to-operatesgitwardley-mapsgraphsseriesbriefarticle
 
 ***Abstract:** A friend who has followed our work on sgit, behaviour policies and licences to operate called what we are building a policy harness, a good name for it. Then he moved to identity, as it applies to media. Everything in a production can have an identity of its own, not a human identity but an entity identity, backed by keys, so every step can be signed. I count five: the world it was made in, the actors, the devices, the models and software that processed it, and the time. Signed together they make a provenance graph, from the final cut back to every camera, crew member, agent and model, which takes C2PA's Content Credentials a step further. This article maps a series of fourteen articles, explains why agents and software need context-bound identities rather than human ones, shows one of our studio's films as a graph and a simulated live production with 216,000 contributors, and sets out a plan for our studio.*
 
@@ -189,7 +189,7 @@ This is for the studio's lead agent, through its conductor, once I pass it on.
 
 ## Sources
 
-- Dinis's voice memo of 18 December 2026, after a conversation with a friend.
+- My voice memo of 18 December 2026, after a conversation with a friend.
 - [C2PA Technical Specification 2.5](https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html), October 2026.
 - [CAWG identity assertion 1.4](https://cawg.io/identity/1.4/), Decentralized Identity Foundation, 9 December 2026.
 - [IPTC Digital Source Type vocabulary](https://cv.iptc.org/newscodes/digitalsourcetype/).

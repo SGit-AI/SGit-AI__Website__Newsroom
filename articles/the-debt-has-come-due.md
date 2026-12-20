@@ -10,7 +10,7 @@
 
 # The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.0.0](versions/the-debt-has-come-due.md) · [newsroom v0.14.228](https://newsroom.sgit.ai/admin/versions.html) · non-functional-requirementstechnical-debtsecurityvulnerabilitiesopen-sourceeconomicslegacywardley-mapsagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.1.0, 2 versions](versions/the-debt-has-come-due.md) · [newsroom v0.14.228](https://newsroom.sgit.ai/admin/versions.html) · non-functional-requirementstechnical-debtsecurityvulnerabilitiesopen-sourceeconomicslegacywardley-mapsagentsarticle
 
 ***Abstract:** For decades we have rewarded features and user experience over the non-functional requirements, the security, reliability and maintainability that users never see but feel every day. Commercial software had the revenue but rewarded the features that win and lock in customers; open source had the attention to quality but no revenue to pay for it. I do not blame the companies; I blame the economic model, which gave the seat at the table to features, not to the people who knew where the problems were. Now the debt has come due. More than 100,000 CVE identifiers were published in 2026 by 13 November, more than double 2025's total, and VulnCheck's Josh Bressers says AI-driven vulnerability hunting "is driving a majority of what we're seeing". The US government already spends about 80 percent of more than $100 billion a year of IT on running and maintaining existing systems. The answer is not a big-bang rewrite, the mistake we keep making; one system I saw mapped had 456 mission-critical business functions depending on it, and the right move was to move them off one by one. In my view the way out is open source built with the tests, pipelines and documentation that agents now make affordable, paid for by models that reach the maintainers. This newsroom has argued it since October, and the earlier articles are linked below.*
 
@@ -119,7 +119,7 @@ None of this is a new argument here. The figure at the top shows how these piece
 
 ## Where this comes from
 
-- Dinis Cruz's words, dictated on 1 December 2026, quoted as recorded or paraphrased where noted.
+- My words, dictated on 1 December 2026, quoted as recorded or paraphrased where noted.
 - The Register, "This year's bug count just passed 100K", Jessica Lyons, 13 November 2026: [theregister.com](https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882) (the VulnCheck count, Josh Bressers' words, the KEV share, time to exploitation, CrowdStrike's 48-hour figure).
 - Black Kite, 100K CVE report, 18 November 2026: [blackkite.com](https://blackkite.com/reports/100k-cve-report-2026)
 - Anthropic, Glasswing initial update, 22 May 2026: [anthropic.com](https://www.anthropic.com/research/glasswing-initial-update) ; disclosure dashboard, updated 2 November 2026: [red.anthropic.com](https://red.anthropic.com/2026/cvd/)

@@ -1,0 +1,170 @@
+<title>Olive oil shop prototype</title>
+<meta name="claude:search" content="A prototype online shop for a small farm's olive oil from the interior of Portugal. Visitors read the story, choose small bottles of 250, 500 or 750 ml, pick a delivery country and see the full price, shipping and where each euro goes. It looks like an illustrated farm shop page with a basket and a cost breakdown. Also called a farm shop, direct-to-consumer store or olive oil storefront.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7ee,#16170f);--ink:light-dark(#22231a,#efe9d8);--soft:light-dark(#5d5b4a,#bdb7a2);--olive:light-dark(#4f5b1f,#b7c46a);--oil:light-dark(#c9a227,#e2c35a);--card:light-dark(#fffdf6,#21231a);--line:light-dark(#e4dcc5,#3a3c2c);--warn:light-dark(#8a3b12,#f0a173)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--soft)}
+header.band{padding-block:14px;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b{font-family:Fraunces,Georgia,serif;font-size:20px}
+.beta{font-size:13px;background:var(--oil);color:#22231a;padding:4px 10px;border-radius:99px;font-weight:600}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:center}
+.hero img{width:100%;border-radius:14px;display:block}
+.hero p{font-size:18px;color:var(--soft);max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px}
+.shop .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.p svg{height:120px;width:100%}
+.price{font-size:24px;font-weight:700}
+.qty{display:flex;align-items:center;gap:10px}
+button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--oil);outline-offset:2px}
+.qty button{width:44px;padding:0;font-size:20px}
+.qty output{min-width:2ch;text-align:center;font-weight:700}
+.basket{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;position:sticky;top:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.row:last-of-type{border:0}
+.total{font-size:22px;font-weight:700}
+.pay{width:100%;margin-top:12px;background:var(--olive);color:var(--bg);border:0;font-weight:700}
+.pay[disabled]{opacity:.55;cursor:not-allowed}
+.split{margin-top:16px}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:8px 0}
+.bar span{display:block;height:100%}
+.legend{display:grid;gap:4px;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.say .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.say ul{padding-left:1.2em;margin:.4em 0}
+.flow ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.flow li{border-top:4px solid var(--olive);background:var(--card);padding:14px;border-radius:0 0 12px 12px}
+.flow li b{display:block;font-family:Fraunces,Georgia,serif;font-size:18px}
+footer{border-top:1px solid var(--line)}
+@media(max-width:800px){.hero .wrap,.shop .wrap,.say .wrap{grid-template-columns:minmax(0,1fr)}.basket{position:static}}
+</style>
+
+<header class="band"><div class="wrap"><b>Azeite da aldeia</b><span class="beta">Prototype, beta: nothing is sold here</span></div></header>
+
+<section class="band hero"><div class="wrap">
+<div>
+<h1>Olive oil from one farm in the interior of Portugal</h1>
+<p>About 400 litres from one harvest, picked and milled the traditional way, sent from the farm to your table. You know where it was made and who made it.</p>
+<ul class="facts"><li>One farm, one harvest</li><li>Milled at the local lagar</li><li>Bottled and sealed, 5 L or less</li><li>Ships to Portugal, Spain, the UK, France, Germany</li></ul>
+<p class="note">Farm name, village and photos come from the farmer. Working name and illustration for this prototype.</p>
+</div>
+<img src="hero.webp" alt="An illustrated olive grove and stone farmhouse, a large oil can with bottles on a table, and a dotted route across a map of Europe">
+</div></section>
+
+<section class="band shop" id="shop"><div class="wrap">
+<div>
+<h2>Choose your oil</h2>
+<div class="prods" id="prods"></div>
+<p class="note">Illustrative prices from our cost model (€7, €12 and €17 a bottle), VAT included at Portugal's reduced rate.</p>
+</div>
+<aside class="basket" aria-live="polite">
+<h3>Your basket</h3>
+<label for="dest">Deliver to</label>
+<select id="dest"></select>
+<div style="margin-top:10px"><label for="more">Pay more for the farmer</label>
+<select id="more"><option value="0">No, the listed price</option><option value="2">+ €2</option><option value="5">+ €5</option><option value="10">+ €10</option></select></div>
+<div id="lines" style="margin-top:12px"></div>
+<button class="pay" disabled>Pay with Stripe</button>
+<p class="note">Checkout goes live when the farm has its own Stripe account and the oil is bottled and labelled. Card fees here use Stripe Portugal's published rates.</p>
+<div class="split" id="split"></div>
+</aside>
+</div></section>
+
+<section class="band say"><div class="wrap">
+<div>
+<h2>What we say</h2>
+<ul>
+<li>Where it was grown and milled, and when it was harvested.</li>
+<li>How it was picked and made, described as it happened.</li>
+<li>The lab and tasting results, once the oil has been tested.</li>
+<li>Where every euro of your order goes, and what the farmer gets if you choose to pay more.</li>
+<li>The legal category on the label, set by those results.</li>
+</ul>
+</div>
+<div>
+<h2>What we do not say, yet</h2>
+<ul>
+<li><b>Organic.</b> The grove is farmed the traditional way, but without certification the law does not let us use the word.</li>
+<li><b>Extra virgin.</b> Only after a lab analysis and a tasting panel confirm it.</li>
+<li><b>Health claims.</b> None, beyond what EU rules allow on the label.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band say"><div class="wrap">
+<div>
+<h2>Gifts and custom orders</h2>
+<ul>
+<li><b>Your own label.</b> A design for a wedding, a party or a set of Christmas presents.</li>
+<li><b>Sets to give.</b> Small bottles for friends, with the grove and the farmer on the label.</li>
+<li><b>Made to order.</b> Bottled and labelled when you order, nothing made in advance.</li>
+</ul>
+</div>
+<div>
+<h2>Why the story matters</h2>
+<ul>
+<li>You buy from one farmer, one place and one land, with photos of the grove.</li>
+<li>You see what the farmer gets, and you can choose to pay more.</li>
+<li>Each order keeps a small farm outside the bulk market.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band flow"><div class="wrap">
+<h2>From the can to your table</h2>
+<ol>
+<li><b>The harvest</b>Harvested the traditional way, milled at the lagar.</li>
+<li><b>Bottling day</b>Small bottles of 250, 500 and 750 ml, sealed, labelled, with a lot number.</li>
+<li><b>Your order</b>Paid by card or MB WAY through Stripe.</li>
+<li><b>Packing</b>Bottles in boxes that protect them; sets and boxes of six travel further.</li>
+<li><b>Delivery</b>CTT in Portugal and Spain, a courier further away.</li>
+<li><b>Your table</b>And a note from the farm with the next harvest date.</li>
+</ol>
+</div></section>
+
+<footer class="band"><div class="wrap note">A prototype by the SGit Newsroom, with agents (beta). Prices, shipping and fees are illustrative, from public price lists read on 20 December 2026. No order can be placed and no payment is taken.</div></footer>
+
+<script>
+{
+const P=[{id:'s',name:'Bottle, 250 ml',sub:'To taste it, or as a gift',price:7,sc:.7,kg:0.5,box:2.02,svg:'bottle'},
+{id:'m',name:'Bottle, 500 ml',sub:'Dark glass, pourer, sealed',price:12,sc:.85,kg:0.85,box:1.9,svg:'bottle'},
+{id:'l',name:'Bottle, 750 ml',sub:'For the kitchen',price:17,sc:1,kg:1.2,box:3.5,svg:'bottle'},
+{id:'b6',name:'Box of six, 500 ml',sub:'Six bottles in one box',price:72,kg:5.4,box:9.9,svg:'box'}];
+const D={PT:['Portugal',[3,3.18,3.46],.015],ES:['Spain',[3.79,4.22,5.31],.015],UK:['United Kingdom',[21.18,21.18,29.32],.025],FR:['France',[17.32,17.32,23.41],.015],DE:['Germany',[18.94,18.94,26.24],.015]};
+const q={s:1,m:2,l:0,b6:0};
+const art={bottle:'<svg viewBox="0 0 100 120"><rect x="42" y="8" width="16" height="16" rx="3" fill="var(--soft)"/><path d="M40 24h20v14c10 6 14 14 14 24v48a6 6 0 0 1-6 6H32a6 6 0 0 1-6-6V62c0-10 4-18 14-24z" fill="var(--olive)"/><rect x="30" y="66" width="40" height="28" rx="3" fill="var(--card)"/><rect x="36" y="74" width="28" height="4" fill="var(--oil)"/><rect x="36" y="82" width="20" height="3" fill="var(--soft)"/></svg>',
+box:'<svg viewBox="0 0 120 120"><path d="M14 44l46-22 46 22v50l-46 22-46-22z" fill="#b98b54"/><path d="M14 44l46 22 46-22" fill="none" stroke="#8a6334" stroke-width="3"/><path d="M60 66v50" stroke="#8a6334" stroke-width="3"/><rect x="26" y="66" width="22" height="14" rx="2" fill="var(--card)" transform="skewY(25) translate(0 -22)"/></svg>',
+tin:'<svg viewBox="0 0 100 120"><rect x="22" y="22" width="56" height="88" rx="6" fill="#c9c3b2"/><rect x="22" y="22" width="12" height="88" fill="#e7e2d4"/><rect x="58" y="10" width="12" height="14" rx="2" fill="var(--soft)"/><rect x="28" y="48" width="44" height="40" rx="3" fill="var(--olive)"/><rect x="34" y="58" width="32" height="5" fill="var(--oil)"/><rect x="34" y="68" width="22" height="3" fill="var(--bg)"/></svg>'};
+const eur=n=>'€'+n.toFixed(2);
+const prods=document.getElementById('prods'),dest=document.getElementById('dest'),lines=document.getElementById('lines'),split=document.getElementById('split');
+dest.innerHTML=Object.entries(D).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+prods.innerHTML=P.map(p=>`<div class="p"><div style="transform:scale(${p.sc||1});transform-origin:50% 100%">${art[p.svg]}</div><h3>${p.name}</h3><div class="note">${p.sub}</div><div class="price">${eur(p.price)}</div><div class="qty"><button id="m-${p.id}" aria-label="One less ${p.name}">−</button><output id="q-${p.id}">0</output><button id="p-${p.id}" aria-label="One more ${p.name}">+</button></div></div>`).join('');
+P.forEach(p=>{document.getElementById('m-'+p.id).onclick=()=>{q[p.id]=Math.max(0,q[p.id]-1);draw()};document.getElementById('p-'+p.id).onclick=()=>{q[p.id]++;draw()}});
+dest.onchange=draw;more.onchange=draw;
+function draw(){
+P.forEach(p=>document.getElementById('q-'+p.id).textContent=q[p.id]);
+const d=D[dest.value];let goods=0,kg=0,pack=0;
+P.forEach(p=>{goods+=q[p.id]*p.price;kg+=q[p.id]*p.kg;pack+=q[p.id]*p.box});
+if(!goods){lines.innerHTML='<p class="note">Your basket is empty.</p>';split.innerHTML='';return}
+const extra=+more.value;goods+=extra;const band=kg<=2?0:kg<=5?1:2;const ship=kg>10?d[1][2]*Math.ceil(kg/10):d[1][band]*1.23;
+const total=goods+ship,fee=total*d[2]+.25,vat=goods-goods/1.06,farm=goods-vat-pack-fee;
+lines.innerHTML=P.filter(p=>q[p.id]).map(p=>`<div class="row"><span>${q[p.id]} × ${p.name}</span><span>${eur(q[p.id]*p.price)}</span></div>`).join('')+(extra?`<div class="row"><span>Extra for the farmer</span><span>${eur(extra)}</span></div>`:'')+`<div class="row"><span>Shipping at cost to ${d[0]}, about ${kg.toFixed(1)} kg</span><span>${eur(ship)}</span></div><div class="row total"><span>Total</span><span>${eur(total)}</span></div>`;
+const parts=[['To the farm and the oil',farm,'var(--olive)'],['Bottles, labels, box',pack,'var(--oil)'],['Shipping',ship,'#8c7b5a'],['Card fee',fee,'var(--warn)'],['VAT',vat,'var(--soft)']];
+split.innerHTML='<b>Where your money goes</b><div class="bar">'+parts.map(x=>`<span style="width:${Math.max(0,x[1])/total*100}%;background:${x[2]}"></span>`).join('')+'</div><div class="legend">'+parts.map(x=>`<div><i style="background:${x[2]}"></i>${x[0]}: ${eur(x[1])} (${Math.round(x[1]/total*100)}%)</div>`).join('')+'</div><p class="note">Before bottling, testing and the farmer’s time. Shipping: CTT e-commerce rates in Portugal and Spain, courier from-prices elsewhere.</p>';
+}
+draw();
+}
+</script>

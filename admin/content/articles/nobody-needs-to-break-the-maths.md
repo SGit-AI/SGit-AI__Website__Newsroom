@@ -82,7 +82,7 @@ The modern version of the wrench is not a person in a room. It is a phished pass
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words and his answer in a private chat, 1 December 2026, quoted as recorded.
+- My words and my answer in a private chat, 1 December 2026, quoted as recorded.
 - Anthropic, formal-math, lattices: [github.com](https://github.com/anthropics/formal-math/tree/main/lattices) and the lead paper, "Galactic quasi-polynomial quantum algorithms for integral and module lattices".
 - Cryptography Incident Review Group, statement 1, 30 November 2026: [cirg.org](https://cirg.org/statements/1/)
 - Scott Aaronson, "Now It Can Be Told", 30 November 2026: [scottaaronson.blog](https://scottaaronson.blog/?p=10405)

@@ -10,7 +10,7 @@
 
 # Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.1.0, 2 versions](versions/hire-people-to-lead-the-agents.md) · [newsroom v0.14.292](https://newsroom.sgit.ai/admin/versions.html) · investmenthiringagent-teamsrolesstartupsservicesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.2.0, 3 versions](versions/hire-people-to-lead-the-agents.md) · [newsroom v0.14.292](https://newsroom.sgit.ai/admin/versions.html) · investmenthiringagent-teamsrolesstartupsservicesarticle
 
 ***Abstract:** I am now ready for investment. I want to sell shares in the companies I have, and I want that money to hire people. Not to buy more agents: I already run a fleet of about a hundred of them, and they are cheap. What the fleet needs is people, and the means to pay them. I want to hire journalists, reporters, developers, librarians, project managers, designers, film makers, architects, lawyers, HR managers, domain experts, even athletes, and give each of them an agent team to lead in one area. They will be a worldwide, distributed team, like the freelancer network I built through Upwork, paid a good rate for where they are and what they bring; how to give them some of what employees have, within each country's law, is still to be mapped. These are roles that never really scaled, because one person's output was bounded by their own hours. With a team of agents behind them, they scale, and the work we have published this autumn shows what that looks like: a newsroom of 61 named agents in 43 roles, a project coordinator with no technical background running more than 20 agents, a site factory that goes from a commit to a live site in minutes. Each of those roles should have a person on the other side, and today, for nearly all of them, that person is me. In October I wrote that I could not pay anyone. This piece is about changing that. My view is that the model works and the services can make money; the numbers belong in a conversation with investors, not on this page, and this is not an offer of shares.*
 
@@ -96,10 +96,10 @@ If you are one of the people on that list, and you want to lead a team of agents
 
 ## Sources
 
-- Dinis Cruz, voice note of 11 December 2026 (admin/notes/2026-12-11__hire-people-to-lead-the-agents/draft.md).
+- My voice note of 11 December 2026 (admin/notes/2026-12-11__hire-people-to-lead-the-agents/draft.md).
 - [A call for help](a-call-for-help.md), October 2026, and [where are the Gen ZX journalists?](where-are-the-gen-zx-journalists.md): "I cannot pay right now".
 - [Sell, don't issue](sell-dont-issue.md): the funding model.
-- Dinis Cruz, message of 11 December 2026: a worldwide, distributed team like the freelancer network built through Upwork, good local rates, and the benefits mapping.
+- My message of 11 December 2026: a worldwide, distributed team like the freelancer network built through Upwork, good local rates, and the benefits mapping.
 - [We already live there](we-already-live-there.md): the agent teams' record, the maestro's counts and PrompTugal.news's 73 articles.
 - [Pennies against dollars](pennies-against-dollars.md): 216 model calls for 6.8 cents.
 - [The cell borrows its experts](the-cell-borrows-its-experts.md): "Each kind of agent should connect to a person accountable for it."

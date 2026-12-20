@@ -10,7 +10,7 @@
 
 # The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/the-venn-of-a-follow-up.md) · [newsroom v0.14.284](https://newsroom.sgit.ai/admin/versions.html) · strategyfoundersadoptionopen-sourcepsychologyfollow-uparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/the-venn-of-a-follow-up.md) · [newsroom v0.14.284](https://newsroom.sgit.ai/admin/versions.html) · strategyfoundersadoptionopen-sourcepsychologyfollow-uparticle
 
 ***Abstract:** A dangerous preconception I meet all the time is that all someone has to do is see an idea and they will copy it. I have data against it. My ideas are public, in 513 articles on this site since 13 October, in open-source repositories, in an open newsroom, in The Cyber Boardroom, and I think they are decent. If seeing were enough, they would be copied, and you would see it happen. You do not. This week at Black Hat I had many good conversations, with people at companies where this work should be very relevant, and the question is what follows. My answer is a small Venn diagram. For a conversation to go anywhere, the person has to understand it, find it relevant, see how it fits their company, feel able to act and that it is worth their time, and see that it is in their interest. Then they need a next step, the materials, and a reason to believe it is real and not too risky. Often the honest answer is "not yet". That is not their fault, and blaming them gets me nowhere. It means my message, my follow-up and my way in are not right yet. So the work is to make it easy to help: add value first, let people try it, and keep publishing so that when the small jump comes, we are on their radar.*
 
@@ -93,7 +93,7 @@ For us, that means each conversation should end with something that needs no wor
 
 ## Where this comes from
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 19 in this site's notes).
+- My voice note of 10 December 2026 (memo 19 in this site's notes).
 - The count of articles on this site, from this repository on 10 December 2026.
 - [open-source.sgit.ai, founders](https://open-source.sgit.ai/founders/index.html#cost), on the cost of copying.
 - Earlier articles: [open source so you keep it](open-source-so-you-keep-it.md), [where are the Gen ZX journalists?](where-are-the-gen-zx-journalists.md), [the intersection](the-intersection.md) and [the technical engine](the-technical-engine.md).

@@ -157,7 +157,7 @@ So the published graph starts with structure, not wording: items described by th
 
 ## Where this comes from {#sources}
 
-- Dinis's voice memo of 17 December 2026.
+- My voice memo of 17 December 2026.
 - US National Library of Medicine, Clinical Table Search Service: LOINC form 97908-8 and item 72514-3, read 17 December 2026.
 - NCI Thesaurus (EVS REST API): CDISC codelists C103479 (ODI v2.1a) and C113862 (RAND 36-Item Health Survey 1.0), read 17 December 2026.
 - RAND Health Care, 36-Item Short Form Survey, terms of use; Mapi Research Trust, [ODI on ePROVIDE](https://eprovide.mapi-trust.org/odi-oswestry-disability-index).

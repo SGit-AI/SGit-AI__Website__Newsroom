@@ -91,5 +91,5 @@ For a company like BigID, that means every customer conversation can end with a 
 
 - BigID: [company](https://bigid.com/company/), [home page](https://bigid.com/), [secrets and passwords in DSPM](https://bigid.com/blog/passwords-and-secrets-protection-with-bigid-dspm/), [the credential leak blog](https://bigid.com/blog/inside-the-184-million-credential-leak-and-how-bigid-can-help-you-stay-secure/), [AI access governance](https://bigid.com/identity-security/ai-access-governance/), [Claude data security](https://bigid.com/claude-data-security/), [MCP server announcement](https://bigid.com/blog/bigid-mcp-server-capabilities/), [MCP server](https://bigid.com/mcp-server/), [AgentIQ](https://bigid.com/agentiq/), [developer.bigid.com](https://developer.bigid.com/), [github.com/bigexchange](https://github.com/bigexchange).
 - Forrester Wave announcement, BigID via PR Newswire, 10 April 2026.
-- Dinis Cruz's words of 2 December 2026, and our own articles linked above.
+- My words of 2 December 2026, and our own articles linked above.
 - Researched by this site's agent from public pages, read on 2 December 2026.

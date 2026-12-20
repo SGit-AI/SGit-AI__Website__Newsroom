@@ -10,7 +10,7 @@
 
 # Leaving a shared plot of land in Portugal: an agentic cell that researches the law, reads the papers and prepares a co-owner for the lawyer, the registry and the other owners
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/an-agentic-cell-for-leaving-a-land-project.md) · [newsroom v0.14.363](https://newsroom.sgit.ai/admin/versions.html) · agentsagile-cellslawportugalco-ownershiplandlegal-researchpromptsmeeting-packsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.1.0, 2 versions](versions/an-agentic-cell-for-leaving-a-land-project.md) · [newsroom v0.14.363](https://newsroom.sgit.ai/admin/versions.html) · agentsagile-cellslawportugalco-ownershiplandlegal-researchpromptsmeeting-packsarticle
 
 ***Abstract:** A friend co-owns a share of a plot in Portugal, bought by a community group for a building project. They no longer share the group's vision and want out. They have two worries. What are they responsible for if they stay but take no part in decisions? And can they get back some of the money they paid in? This article shows how a small team of agents can work on that: a lawyer agent reading the Portuguese Civil Code, a registry and tax agent, a contract reader, a players mapper and an agent that argues the other owners' side. It sets out eight routes out, with the articles that govern each, the taxes and paperwork, and seven prompts the friend can give a fresh ChatGPT or Claude session with the real documents. None of it is legal advice. The aim is to walk into the meetings with a real lawyer, the registry and the other owners already well prepared.*
 
@@ -27,14 +27,14 @@ One plot, twelve shares: leaving it is a legal question with several answers. Ma
 
 ## The situation
 
-Dinis's memo describes a friend (they are not named here, and the plot is not located beyond Portugal). A community group bought a plot of land together to build a shared project. Each person holds a share; the example in the memo is one twelfth. The friend is not in the group's leadership and no longer agrees with where the project is going.
+A friend told me about their situation (they are not named here, and the plot is not located beyond Portugal). A community group bought a plot of land together to build a shared project. Each person holds a share; the example in my memo is one twelfth. The friend is not in the group's leadership and no longer agrees with where the project is going.
 
 They have two concerns:
 
 1. **Responsibility.** If they keep the share but take no part, what are they liable for? What if something goes wrong on the land, or works were done without a licence?
 2. **Money.** Can they get back some of what they paid in? The options they were weighing: do nothing and wait; give the share away or back to the group; or give it back on the condition that if the land is ever sold they receive their percentage, rather than lose everything.
 
-Dinis's idea was to use this as a demonstration of an agentic team: spin up a lawyer agent that researches Portuguese law, map the people and the documents, and write the prompts the friend can use with the real contracts, which we have not seen. Dinis's aim: the person should walk into the conversations with lawyers, the registrar and the other parties better prepared than anyone else there. The agents replace none of those people.
+My idea was to use this as a demonstration of an agentic team: spin up a lawyer agent that researches Portuguese law, map the people and the documents, and write the prompts the friend can use with the real contracts, which we have not seen. My aim: the person should walk into the conversations with lawyers, the registrar and the other parties better prepared than anyone else there. The agents replace none of those people.
 
 ## The cell
 

@@ -190,7 +190,7 @@ This is for the studio's lead agent, through its conductor, once I pass it on.
 
 ## Sources {#sources}
 
-- Dinis's voice memo of 18 December 2026, after a conversation with a friend.
+- My voice memo of 18 December 2026, after a conversation with a friend.
 - [C2PA Technical Specification 2.5](https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html), October 2026.
 - [CAWG identity assertion 1.4](https://cawg.io/identity/1.4/), Decentralized Identity Foundation, 9 December 2026.
 - [IPTC Digital Source Type vocabulary](https://cv.iptc.org/newscodes/digitalsourcetype/).

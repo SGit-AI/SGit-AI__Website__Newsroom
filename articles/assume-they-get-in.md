@@ -10,7 +10,7 @@
 
 # Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-02 · [article v1.0.0](versions/assume-they-get-in.md) · [newsroom v0.14.238](https://newsroom.sgit.ai/admin/versions.html) · securityai-agentscredentialssecretsassumed-breachdspmbehaviour-policieskeysleast-privilegearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-02 · [article v1.1.0, 2 versions](versions/assume-they-get-in.md) · [newsroom v0.14.238](https://newsroom.sgit.ai/admin/versions.html) · securityai-agentscredentialssecretsassumed-breachdspmbehaviour-policieskeysleast-privilegearticle
 
 ***Abstract:** A question I am hearing more and more from security leaders is the right one: if an AI agent's credentials were exposed, what could they unlock, and assuming an attacker gets in, what credentials could they find next? It is the question I learned to ask in application security long before agents: not whether a key leaked, but what an attacker can actually do with it. For most organisations rolling out AI assistants today the honest answer is uncomfortable: everything the agent was given, and everything it can find, because agents are over-permissioned by default and enterprise data is full of passwords, API keys and tokens left in documents, repositories, wikis and chats. This is how we answer the question in our own work, with up to about 250 agents at our busiest. Agents do not hold the tokens: credentials are added on the way out by a proxy the session cannot read. Every session has its own key, retired when it hands over. Tokens that agents must hold can only write, never read. Keys move sealed to a public key, never pasted. Every agent works inside a behaviour policy that says what it may reach, and denies everything else. Accounts are walls, so a breach stays in one. One file stops every agent, and a leak scan runs before every commit. The other half of the answer is finding the credentials already scattered across enterprise data and ranking them by what they would unlock, which is what data security posture tools do. Together, that turns the question from what could they unlock into how little.*
 
@@ -85,7 +85,7 @@ From our own practice, the steps I would take before connecting an assistant to 
 
 ## Where this comes from
 
-- Dinis Cruz's words and our own practice, 2 December 2026, and the earlier articles linked above.
+- My words and our own practice, 2 December 2026, and the earlier articles linked above.
 - SIS (Serviço de Informações de Segurança), Cyber Threat Alert on ARTEX, November 2026: [sis.sirp.pt](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/)
 - Written at my request; drafted by this site's agent, and the argument is mine.
 

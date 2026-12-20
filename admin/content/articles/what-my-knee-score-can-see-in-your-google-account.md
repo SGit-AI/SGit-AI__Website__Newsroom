@@ -158,7 +158,7 @@ The test works without signing in. Signing in only lets you save results to your
 
 ## Where this comes from {#sources}
 
-- Screenshots sent by Dinis on 17 December 2026: Google's consent window, the app's Google Cloud data access and verification pages, and two My area views. The email address and project details were removed.
+- My screenshots of 17 December 2026: Google's consent window, the app's Google Cloud data access and verification pages, and two My area views. The email address and project details were removed.
 - Google, [Choose Google Drive API scopes](https://developers.google.com/workspace/drive/api/guides/api-specific-auth), read 17 December 2026.
 - Google, [Store application-specific data](https://developers.google.com/workspace/drive/api/guides/appdata), read 17 December 2026.
 - The My Knee Score [privacy page](https://mykneescore.health.sovereignweb.site/privacy.html) and its [public source code](https://github.com/SovereignWebsite/Site__Health__MyKneeScore), read 17 December 2026.

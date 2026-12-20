@@ -134,7 +134,7 @@ If production moves to a new Google client in the owner's project, it may not se
 
 ## Where this comes from {#sources}
 
-- Dinis's voice memo of 17 December 2026.
+- My voice memo of 17 December 2026.
 - The My Knee Score repository's hand-over notes (section 9, moving to another account or domain), README and pages workflow, read 17 December 2026.
 - Google, [Store application-specific data](https://developers.google.com/workspace/drive/api/guides/appdata), read 17 December 2026.
 - Earlier pieces: [Fork My Knee Score](/articles/fork-my-knee-score.html), [what My Knee Score can see in your Google account](/articles/what-my-knee-score-can-see-in-your-google-account.html).

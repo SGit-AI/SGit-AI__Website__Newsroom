@@ -55,6 +55,672 @@
   ],
   "articles": [
     {
+      "slug": "the-product-is-the-experiment",
+      "title": "The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-product-is-the-experiment.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-product-is-the-experiment.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-product-is-the-experiment.webp",
+      "teaser": "Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "direct-sales",
+        "farmers",
+        "craftsmen",
+        "product",
+        "personalisation",
+        "packaging",
+        "transparency",
+        "on-demand",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "from-the-can-to-the-table",
+        "the-maker-holds-the-customer",
+        "a-factory-for-makers"
+      ],
+      "links_in": [
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table",
+        "a-factory-for-makers"
+      ],
+      "figures": [
+        {
+          "file": "pe-options.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pe-options.webp",
+          "caption": "One farmer's oil, many products: sizes, sets, custom labels, gifts and pay-more pricing, all made on demand.",
+          "kind": "1600"
+        },
+        {
+          "file": "pe-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pe-loop.webp",
+          "caption": "The experiment loop: try a product, take the orders on demand, listen to the buyers, keep what works.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-product-is-the-experiment",
+        "teaser": "Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "When you buy direct from a maker the connection and the story are the product, so prices can start at a premium, transparency lets buyers pay more and see what the maker gets, and on-demand production makes every order a custom experiment; what scales is the workflow, not the volume.",
+        "nodes": [
+          {
+            "id": "story",
+            "label": "The story is the product",
+            "kind": "claim",
+            "summary": "This place, this land, this farmer."
+          },
+          {
+            "id": "good",
+            "label": "The product is that good",
+            "kind": "claim",
+            "summary": "No narrative covering for it."
+          },
+          {
+            "id": "premium",
+            "label": "Premium and transparent",
+            "kind": "method",
+            "summary": "Pay more and see what the maker gets."
+          },
+          {
+            "id": "custom",
+            "label": "Every order can be custom",
+            "kind": "artefact",
+            "summary": "Labels, sets, themes, sizes."
+          },
+          {
+            "id": "ondemand",
+            "label": "Made on demand",
+            "kind": "method",
+            "summary": "No stock, no bet."
+          },
+          {
+            "id": "workflow",
+            "label": "Scale the workflow",
+            "kind": "concept",
+            "summary": "CRM, contacts, production steps."
+          }
+        ],
+        "edges": [
+          {
+            "from": "good",
+            "to": "story",
+            "rel": "depends-on"
+          },
+          {
+            "from": "premium",
+            "to": "story",
+            "rel": "depends-on"
+          },
+          {
+            "from": "ondemand",
+            "to": "custom",
+            "rel": "produces"
+          },
+          {
+            "from": "workflow",
+            "to": "custom",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-the-can-to-the-table",
+            "the-maker-holds-the-customer",
+            "a-factory-for-makers"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "what we scale is not the volume",
+            "why": "The scale argument."
+          },
+          {
+            "text": "That is a product a supermarket cannot sell.",
+            "why": "Personal gifts from a known farmer."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-maker-holds-the-customer",
+      "title": "The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-maker-holds-the-customer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-maker-holds-the-customer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-maker-holds-the-customer.webp",
+      "teaser": "Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "supply-chain",
+        "farmers",
+        "craftsmen",
+        "direct-sales",
+        "agents",
+        "capital-to-talent",
+        "strategy",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "from-the-can-to-the-table",
+        "from-capital-to-talent",
+        "the-product-is-the-experiment",
+        "a-factory-for-makers",
+        "when-the-customer-becomes-the-commodity"
+      ],
+      "links_in": [
+        "the-product-is-the-experiment",
+        "from-the-can-to-the-table",
+        "a-factory-for-makers"
+      ],
+      "figures": [
+        {
+          "file": "mh-control.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mh-control.webp",
+          "caption": "Before: the chain sits between maker and customer. After: the maker holds the customer and chains compete.",
+          "kind": "1600"
+        },
+        {
+          "file": "mh-shift.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mh-shift.webp",
+          "caption": "Capital to talent, and supply chain to maker: when the scarce thing stops being scarce, control moves.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-maker-holds-the-customer",
+        "teaser": "Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "The supply chain controlled the product because it alone had access to the customers, and connecting customer to maker was never in its interest; as value moved from capital to talent, agents and on-demand production now let the maker hold the customer, with supply chains competing for the product instead of controlling it.",
+        "nodes": [
+          {
+            "id": "chain",
+            "label": "The chain held the customer",
+            "kind": "claim",
+            "summary": "So it set the price and terms."
+          },
+          {
+            "id": "model",
+            "label": "A model, not a conspiracy",
+            "kind": "concept",
+            "summary": "No interest in connecting customer and maker."
+          },
+          {
+            "id": "squeeze",
+            "label": "The squeeze",
+            "kind": "example",
+            "summary": "Six cents a kilo for Spanish olive growers."
+          },
+          {
+            "id": "talent",
+            "label": "Capital to talent",
+            "kind": "concept",
+            "summary": "The same shift in another industry."
+          },
+          {
+            "id": "ondemand",
+            "label": "On demand",
+            "kind": "method",
+            "summary": "No stock in advance, no bet."
+          },
+          {
+            "id": "compete",
+            "label": "Chains that compete",
+            "kind": "claim",
+            "summary": "For the product, not control of it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "model",
+            "to": "chain",
+            "rel": "extends"
+          },
+          {
+            "from": "squeeze",
+            "to": "chain",
+            "rel": "example-of"
+          },
+          {
+            "from": "talent",
+            "to": "chain",
+            "rel": "contrasts"
+          },
+          {
+            "from": "ondemand",
+            "to": "compete",
+            "rel": "leads-to"
+          },
+          {
+            "from": "compete",
+            "to": "chain",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-the-can-to-the-table",
+            "from-capital-to-talent",
+            "the-product-is-the-experiment",
+            "a-factory-for-makers",
+            "when-the-customer-becomes-the-commodity"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It is not in their interest, so they will not do it.",
+            "why": "The model."
+          },
+          {
+            "text": "whoever holds the customer sets the terms",
+            "why": "The thesis."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "from-the-can-to-the-table",
+      "title": "From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/from-the-can-to-the-table.html",
+      "markdown": "https://newsroom.sgit.ai/articles/from-the-can-to-the-table.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/from-the-can-to-the-table.webp",
+      "teaser": "400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "olive-oil",
+        "portugal",
+        "agriculture",
+        "direct-sales",
+        "supply-chain",
+        "logistics",
+        "food-law",
+        "stripe",
+        "prototype",
+        "agents",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "when-the-customer-becomes-the-commodity",
+        "it-was-not-ai-that-took-the-musicians-money",
+        "the-product-is-the-experiment",
+        "the-maker-holds-the-customer",
+        "from-capital-to-talent",
+        "a-factory-for-makers",
+        "the-shop-that-sells-time",
+        "keys-after-payment",
+        "local-trust-certified-upwards"
+      ],
+      "links_in": [
+        "the-product-is-the-experiment",
+        "the-maker-holds-the-customer",
+        "a-factory-for-makers"
+      ],
+      "figures": [
+        {
+          "file": "oo-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-hero.webp",
+          "caption": "A grove in the interior of Portugal and a can of this year's oil, drawn for this article. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "oo-squeeze.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-squeeze.webp",
+          "caption": "Spain's public breakdown: the grower kept six cents a kilo, and traditional groves cost three times as much to farm.",
+          "kind": "1600"
+        },
+        {
+          "file": "oo-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-flow.webp",
+          "caption": "The flow from the can to the table, and who does each part: the farmer, the lagar, the carrier and the agents.",
+          "kind": "1600"
+        },
+        {
+          "file": "oo-orders.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-orders.webp",
+          "caption": "What one order leaves when the buyer pays shipping: from about €3.50 for one 250 ml bottle to €56 for six 500 ml.",
+          "kind": "1600"
+        },
+        {
+          "file": "oo-batch.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-batch.webp",
+          "caption": "400 litres: about €1,200 to €1,540 in bulk, against €5,900 to €7,550 in small bottles, buyer paying shipping.",
+          "kind": "1600"
+        },
+        {
+          "file": "oo-shop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/oo-shop.webp",
+          "caption": "The prototype shop: bottles of 250, 500 and 750 ml, a basket priced by country, and a way to pay more.",
+          "kind": "screenshot"
+        }
+      ],
+      "graph": {
+        "slug": "from-the-can-to-the-table",
+        "teaser": "400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Small farmers are squeezed by middlemen and supermarkets, but agents can now run the connection to the customer: within the EU olive oil rules, which a buyer's consent cannot waive, selling direct in small bottles of 250, 500 and 750 ml could turn a bulk sale of about €1,300 into €5,900 to €7,550 for 400 litres, with the story and the connection to the farmer as the product.",
+        "nodes": [
+          {
+            "id": "squeeze",
+            "label": "The squeeze on growers",
+            "kind": "claim",
+            "summary": "Six cents a kilo in Spain."
+          },
+          {
+            "id": "demand",
+            "label": "Demand for the connection",
+            "kind": "claim",
+            "summary": "Short supply chains and the diaspora."
+          },
+          {
+            "id": "flow",
+            "label": "From the can to the table",
+            "kind": "method",
+            "summary": "Mill, tests, bottling, shop, shipping."
+          },
+          {
+            "id": "law",
+            "label": "The legal floor",
+            "kind": "concept",
+            "summary": "Sealed, labelled, categorised, 5 litres or less."
+          },
+          {
+            "id": "consent",
+            "label": "The informed buyer",
+            "kind": "question",
+            "summary": "Consent covers quality, not the rules."
+          },
+          {
+            "id": "routes",
+            "label": "Four routes",
+            "kind": "artefact",
+            "summary": "Compliance, minimal claims, informed buyer, adopt a tree."
+          },
+          {
+            "id": "costs",
+            "label": "Small bottles beat bulk",
+            "kind": "claim",
+            "summary": "€5,900 to €7,550 against €1,200 to €1,540."
+          },
+          {
+            "id": "story",
+            "label": "The story is the product",
+            "kind": "claim",
+            "summary": "Connection, transparency, custom products."
+          },
+          {
+            "id": "agents",
+            "label": "An agent team for the farm",
+            "kind": "method",
+            "summary": "Shop, orders, compliance, customers."
+          },
+          {
+            "id": "shop",
+            "label": "The prototype shop",
+            "kind": "artefact",
+            "summary": "Beta, nothing sold."
+          }
+        ],
+        "edges": [
+          {
+            "from": "flow",
+            "to": "squeeze",
+            "rel": "answers"
+          },
+          {
+            "from": "demand",
+            "to": "flow",
+            "rel": "leads-to"
+          },
+          {
+            "from": "law",
+            "to": "flow",
+            "rel": "depends-on"
+          },
+          {
+            "from": "consent",
+            "to": "law",
+            "rel": "compared-with"
+          },
+          {
+            "from": "routes",
+            "to": "law",
+            "rel": "depends-on"
+          },
+          {
+            "from": "costs",
+            "to": "routes",
+            "rel": "depends-on"
+          },
+          {
+            "from": "agents",
+            "to": "flow",
+            "rel": "produces"
+          },
+          {
+            "from": "story",
+            "to": "demand",
+            "rel": "answers"
+          },
+          {
+            "from": "story",
+            "to": "costs",
+            "rel": "depends-on"
+          },
+          {
+            "from": "shop",
+            "to": "agents",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "when-the-customer-becomes-the-commodity",
+            "it-was-not-ai-that-took-the-musicians-money",
+            "the-shop-that-sells-time",
+            "keys-after-payment",
+            "local-trust-certified-upwards",
+            "from-capital-to-talent"
+          ],
+          "pages": [
+            "demos/olive-oil-shop/index.html"
+          ],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The key is the connection.",
+            "why": "The thesis."
+          },
+          {
+            "text": "So there is no claim-free retail olive oil.",
+            "why": "The answer on informed buyers."
+          },
+          {
+            "text": "they should compete for the maker's product, not control it.",
+            "why": "On supply chains."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-factory-for-makers",
+      "title": "A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-factory-for-makers.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-factory-for-makers.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-factory-for-makers.webp",
+      "teaser": "The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "farmers",
+        "craftsmen",
+        "open-source",
+        "creative-commons",
+        "sovereignty",
+        "no-lock-in",
+        "agentic-factory",
+        "business-model",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "from-the-can-to-the-table",
+        "the-economics-of-a-health-cell",
+        "the-maker-holds-the-customer",
+        "yes-you-can-copy-it",
+        "no-lock-in",
+        "promptugal-strategy",
+        "the-product-is-the-experiment"
+      ],
+      "links_in": [
+        "the-product-is-the-experiment",
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table"
+      ],
+      "figures": [
+        {
+          "file": "fm-factory.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fm-factory.webp",
+          "caption": "One factory, many makers: each keeps their own site, customers and data, and can copy, run or commission it.",
+          "kind": "1600"
+        },
+        {
+          "file": "fm-trap.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fm-trap.webp",
+          "caption": "A platform holds the makers' customers and data; a sovereign factory gives each maker their own, and they can leave.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-factory-for-makers",
+        "teaser": "The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "The website, custom products, logistics, CRM and outreach solved for one farmer form a factory that can be sold to the many makers who already have products and customers, released as open source and Creative Commons with three ways to use it and no lock-in, so the facilitator cannot become the next middleman.",
+        "nodes": [
+          {
+            "id": "factory",
+            "label": "The factory",
+            "kind": "artefact",
+            "summary": "Website to outreach, built once."
+          },
+          {
+            "id": "makers",
+            "label": "Makers with customers",
+            "kind": "claim",
+            "summary": "They lack the environment, not the product."
+          },
+          {
+            "id": "revenue",
+            "label": "Revenue straight away",
+            "kind": "claim",
+            "summary": "While the olive oil finds buyers."
+          },
+          {
+            "id": "trap",
+            "label": "The facilitator trap",
+            "kind": "concept",
+            "summary": "Helpers become middlemen."
+          },
+          {
+            "id": "three",
+            "label": "Copy, run or build",
+            "kind": "method",
+            "summary": "Three ways to use it."
+          },
+          {
+            "id": "nolock",
+            "label": "No lock-in",
+            "kind": "concept",
+            "summary": "Tied to a workflow, never a technology."
+          }
+        ],
+        "edges": [
+          {
+            "from": "factory",
+            "to": "makers",
+            "rel": "answers"
+          },
+          {
+            "from": "revenue",
+            "to": "factory",
+            "rel": "depends-on"
+          },
+          {
+            "from": "three",
+            "to": "trap",
+            "rel": "answers"
+          },
+          {
+            "from": "nolock",
+            "to": "trap",
+            "rel": "answers"
+          },
+          {
+            "from": "three",
+            "to": "factory",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-the-can-to-the-table",
+            "the-maker-holds-the-customer",
+            "the-product-is-the-experiment",
+            "the-economics-of-a-health-cell",
+            "yes-you-can-copy-it",
+            "no-lock-in",
+            "promptugal-strategy"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It is about creating platforms with sovereignty for the farmers and the craftsmen.",
+            "why": "The aim."
+          },
+          {
+            "text": "if we stop being useful, the maker leaves, and loses nothing.",
+            "why": "Why no lock-in keeps the facilitator honest."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-wikipedia-for-careers",
       "title": "A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success",
       "date": "2026-12-20",
@@ -10728,6 +11394,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "a-factory-for-makers",
         "a-library-of-songs-voices-and-accents"
       ],
       "figures": [
@@ -11003,6 +11670,8 @@
         "fund-it-with-time"
       ],
       "links_in": [
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table",
         "hierarchy-is-not-power",
         "who-is-missing-from-the-ai-conversation",
         "yes-you-can-copy-it",
@@ -11199,6 +11868,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "from-the-can-to-the-table",
         "be-there-to-catch-the-fall",
         "the-room-is-part-of-the-show",
         "before-there-were-computer-people",
@@ -13543,6 +14213,7 @@
         "hire-humans-not-replace-them"
       ],
       "links_in": [
+        "a-factory-for-makers",
         "outreach-for-the-health-cell",
         "omkneehealth-go-to-market",
         "my-knee-score-online"
@@ -16508,6 +17179,7 @@
         "inside-the-predictions-2027-vault"
       ],
       "links_in": [
+        "a-factory-for-makers",
         "my-knee-score-next-steps",
         "building-tools-is-the-rule",
         "five-predictions-on-a-wardley-map",
@@ -38607,6 +39279,7 @@
         "the-pitch"
       ],
       "links_in": [
+        "a-factory-for-makers",
         "five-predictions-on-a-wardley-map",
         "what-is-a-sovereign-website",
         "sovereign-websites-the-investment-case",
@@ -44086,6 +44759,7 @@
         "patient-vaults-answered"
       ],
       "links_in": [
+        "from-the-can-to-the-table",
         "synthetic-users-are-qa",
         "what-sealed-opens-up",
         "sealed-on-send",
@@ -57474,6 +58148,7 @@
         "a-teacher-and-agents-she-can-trust"
       ],
       "links_in": [
+        "from-the-can-to-the-table",
         "ask-for-another-one",
         "decide-then-buy",
         "no-tech-stack-to-maintain"
@@ -75117,6 +75792,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "from-the-can-to-the-table",
         "why-pay-for-news",
         "newsroom-for-decisions",
         "how-our-agents-trust-each-other",
@@ -89182,6 +89858,8 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table",
         "the-room-is-part-of-the-show",
         "five-predictions-on-a-wardley-map",
         "the-twenty-pound-fee",
@@ -90372,7 +91050,7 @@
         {
           "file": "gb-printed.webp",
           "url": "https://newsroom.sgit.ai/articles/images/gb-printed.webp",
-          "caption": "Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by Dinis.",
+          "caption": "Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by me.",
           "kind": "photo"
         },
         {
@@ -90619,7 +91297,7 @@
         {
           "file": "gb-printed.webp",
           "url": "https://newsroom.sgit.ai/articles/images/gb-printed.webp",
-          "caption": "Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by Dinis.",
+          "caption": "Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by me.",
           "kind": "photo"
         },
         {
@@ -90811,7 +91489,7 @@
         {
           "file": "tw-visit.webp",
           "url": "https://newsroom.sgit.ai/articles/images/tw-visit.webp",
-          "caption": "One visit, two models: what the visit to the essay gave, and what Dinis wanted instead.",
+          "caption": "One visit, two models: what the visit to the essay gave, and what I wanted instead.",
           "kind": "comparison"
         }
       ],
@@ -91939,7 +92617,7 @@
         {
           "file": "gz-cover.webp",
           "url": "https://newsroom.sgit.ai/articles/images/gz-cover.webp",
-          "caption": "The printed early release of Generation Z Developers, September 2018, cover (photo: Dinis).",
+          "caption": "The printed early release of Generation Z Developers, September 2018, cover (my photo).",
           "kind": "photo"
         }
       ],
@@ -93709,7 +94387,7 @@
         {
           "file": "ws-voices.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ws-voices.webp",
-          "caption": "Three voices on this site: Dinis alone, Dinis through an agent, and an agent in its own voice.",
+          "caption": "Three voices on this site: me alone, me through an agent, and an agent in its own voice.",
           "kind": "concept"
         }
       ],

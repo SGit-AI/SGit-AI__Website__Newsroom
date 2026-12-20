@@ -147,7 +147,7 @@ The standard pain scale measures only how bad. So the first change is to split t
 
 ## Where this comes from {#sources}
 
-- Dinis's message of 17 December 2026, asking for this brief.
+- My message of 17 December 2026, asking for this brief.
 - The public repositories of the health sites (Health, Wellness, Health metrics, My Knee Score, Skeleton, Ankle, Simulation, Shoulder, Elbow), read 17 December 2026; the check-up wording is from the Health privacy page and the template's questions file.
 - RAND Health Care, 36-Item Short Form Survey, its scoring instructions and terms of use; Hays, Sherbourne and Mazel, The RAND 36-Item Health Survey 1.0, Health Economics, 1993.
 - Mapi Research Trust, [ODI on ePROVIDE](https://eprovide.mapi-trust.org/odi-oswestry-disability-index); Fairbank and Pynsent, The Oswestry Disability Index, Spine, 2000.

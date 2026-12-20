@@ -10,7 +10,7 @@
 
 # A delivery brief for the Agile Cells: turn the Oswestry Disability Index, RAND-36 and the Bournemouth Questionnaire into a semantic knowledge graph, map where they overlap, and publish it as a vault
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.0.0](versions/a-knowledge-graph-of-three-back-and-health-standards.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · healthknowledge-graphontologyoswestryrand-36sf-36bournemouth-questionnaireicfloincvaultsagile-cellsdeliverybriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 2 versions](versions/a-knowledge-graph-of-three-back-and-health-standards.md) · [newsroom v0.14.361](https://newsroom.sgit.ai/admin/versions.html) · healthknowledge-graphontologyoswestryrand-36sf-36bournemouth-questionnaireicfloincvaultsagile-cellsdeliverybriefarticle
 
 ***Abstract:** A clinician I am working with pointed me to three standard questionnaires for the back and for general health. Before building anything on them, I want a delivery that does one thing first: a debrief of what already exists for each, and then a semantic knowledge graph of all three, as JSON files in a vault, with a client-side database and the overlap between the three mapped out. Research for this brief shows the work is uneven. The pain scale is well coded, the Oswestry and SF-36 families are partly coded, and the Bournemouth Questionnaire has no machine-readable form at all. The cross-instrument layer, where the three meet, does not exist anywhere we looked. That gap is the value.*
 
@@ -153,7 +153,7 @@ So the published graph starts with structure, not wording: items described by th
 
 ## Where this comes from
 
-- Dinis's voice memo of 17 December 2026.
+- My voice memo of 17 December 2026.
 - US National Library of Medicine, Clinical Table Search Service: LOINC form 97908-8 and item 72514-3, read 17 December 2026.
 - NCI Thesaurus (EVS REST API): CDISC codelists C103479 (ODI v2.1a) and C113862 (RAND 36-Item Health Survey 1.0), read 17 December 2026.
 - RAND Health Care, 36-Item Short Form Survey, terms of use; Mapi Research Trust, [ODI on ePROVIDE](https://eprovide.mapi-trust.org/odi-oswestry-disability-index).

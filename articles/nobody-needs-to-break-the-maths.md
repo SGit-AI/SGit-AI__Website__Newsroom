@@ -10,7 +10,7 @@
 
 # Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.0.0](versions/nobody-needs-to-break-the-maths.md) · [newsroom v0.14.228](https://newsroom.sgit.ai/admin/versions.html) · securitycryptographypost-quantumainon-functional-requirementsdata-minimisationtokenisationsegmentationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-01 · [article v1.1.0, 2 versions](versions/nobody-needs-to-break-the-maths.md) · [newsroom v0.14.228](https://newsroom.sgit.ai/admin/versions.html) · securitycryptographypost-quantumainon-functional-requirementsdata-minimisationtokenisationsegmentationarticle
 
 ***Abstract:** When a friend sent me a story about Anthropic's encryption "breakthrough" and asked for my take, I answered with a cartoon: XKCD's "Security", where the crypto nerd imagines attackers building a million-dollar cluster to crack his laptop, and in reality they hit him with a five-dollar wrench until he gives them the password. The research is real. Anthropic has published four papers and a Lean 4 formalisation of quantum algorithms, found by an internal research Claude model, for the structured lattice problems under the post-quantum standards ML-KEM and ML-DSA. The papers themselves call the algorithms "galactic": asymptotic, and "not practical for the parameter sets of ML-KEM and ML-DSA". A review group's statement says the attack "falls far short of compromising the current NIST standards". The point is that cryptography is one small layer of security, and usually the strongest one. Attackers go around it: through the application, the credentials, the data that should never have been there. So design applications to minimise sensitive data, use tokens instead of real data, and segment systems so that a stolen secret is not worth much. And remember that the best-funded attackers have been going around the maths for more than a decade, as the Snowden disclosures showed in 2013. The lesson is the same as the vulnerability flood: invest in the non-functional requirements, including the ability to change your cryptography quickly.*
 
@@ -86,7 +86,7 @@ The modern version of the wrench is not a person in a room. It is a phished pass
 
 ## Where this comes from
 
-- Dinis Cruz's words and his answer in a private chat, 1 December 2026, quoted as recorded.
+- My words and my answer in a private chat, 1 December 2026, quoted as recorded.
 - Anthropic, formal-math, lattices: [github.com](https://github.com/anthropics/formal-math/tree/main/lattices) and the lead paper, "Galactic quasi-polynomial quantum algorithms for integral and module lattices".
 - Cryptography Incident Review Group, statement 1, 30 November 2026: [cirg.org](https://cirg.org/statements/1/)
 - Scott Aaronson, "Now It Can Be Told", 30 November 2026: [scottaaronson.blog](https://scottaaronson.blog/?p=10405)

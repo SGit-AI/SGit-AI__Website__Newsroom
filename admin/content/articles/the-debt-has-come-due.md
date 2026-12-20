@@ -115,7 +115,7 @@ None of this is a new argument here. The figure at the top shows how these piece
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words, dictated on 1 December 2026, quoted as recorded or paraphrased where noted.
+- My words, dictated on 1 December 2026, quoted as recorded or paraphrased where noted.
 - The Register, "This year's bug count just passed 100K", Jessica Lyons, 13 November 2026: [theregister.com](https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882) (the VulnCheck count, Josh Bressers' words, the KEV share, time to exploitation, CrowdStrike's 48-hour figure).
 - Black Kite, 100K CVE report, 18 November 2026: [blackkite.com](https://blackkite.com/reports/100k-cve-report-2026)
 - Anthropic, Glasswing initial update, 22 May 2026: [anthropic.com](https://www.anthropic.com/research/glasswing-initial-update) ; disclosure dashboard, updated 2 November 2026: [red.anthropic.com](https://red.anthropic.com/2026/cvd/)

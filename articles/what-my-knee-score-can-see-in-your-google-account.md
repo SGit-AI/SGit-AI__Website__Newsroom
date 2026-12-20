@@ -10,7 +10,7 @@
 
 # What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.1.0, 3 versions](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v0.14.360](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-17 · [article v1.2.0, 4 versions](versions/what-my-knee-score-can-see-in-your-google-account.md) · [newsroom v0.14.360](https://newsroom.sgit.ai/admin/versions.html) · my-knee-scoregoogleoauthgoogle-driveprivacypermissionssecurityhealthexplainerarticle
 
 ***Abstract:** When you save a result on My Knee Score, Google asks you to allow two things: the site's own hidden folder in your Drive, and the files the site creates. Nothing else. Both are on Google's non-sensitive list, so the app needs only basic verification, and Google confirmed it needs no more. Your answers are encrypted in your browser and stored in a spreadsheet you own; the site has no server for them. This piece explains, for people who are not technical, what each permission allows, what it cannot reach, what it does not protect against, and how to take it all back.*
 
@@ -149,7 +149,7 @@ Take it back any time: remove access, delete the hidden data, keep your results.
 
 ## Where this comes from
 
-- Screenshots sent by Dinis on 17 December 2026: Google's consent window, the app's Google Cloud data access and verification pages, and two My area views. The email address and project details were removed.
+- My screenshots of 17 December 2026: Google's consent window, the app's Google Cloud data access and verification pages, and two My area views. The email address and project details were removed.
 - Google, [Choose Google Drive API scopes](https://developers.google.com/workspace/drive/api/guides/api-specific-auth), read 17 December 2026.
 - Google, [Store application-specific data](https://developers.google.com/workspace/drive/api/guides/appdata), read 17 December 2026.
 - The My Knee Score [privacy page](https://mykneescore.health.sovereignweb.site/privacy.html) and its [public source code](https://github.com/SovereignWebsite/Site__Health__MyKneeScore), read 17 December 2026.

@@ -10,7 +10,7 @@
 
 # Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.1.0, 2 versions](versions/types-seats-and-sessions.md) · [newsroom v0.14.256](https://newsroom.sgit.ai/admin/versions.html) · agentsrolesagile-cellsorg-chartsub-agentssession-refreshsovereign-websitemaestrocrmawscorrectionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-05 · [article v1.2.0, 3 versions](versions/types-seats-and-sessions.md) · [newsroom v0.14.256](https://newsroom.sgit.ai/admin/versions.html) · agentsrolesagile-cellsorg-chartsub-agentssession-refreshsovereign-websitemaestrocrmawscorrectionarticle
 
 ***Abstract:** In "More roles, not fewer" I said that PrompTugal.news's policy file grew from 19 agent roles to 77 in two weeks. That mixed two things. Of the 77 entries, 23 are one place agent, split by town and region because each place now has its own repository; counted once each, the file holds 49 kinds of agent, up from 19. The growth is real, but the richer picture is elsewhere, in the SovereignWebsite organisation on GitHub, where every agent has a repository and a published key. So I had an agent read all of it. Across 124 public repositories it found 798 agent entries, about 390 distinct seats once account letters and session numbers are stripped, and about 250 role types; 14 sub-agents started by other agents for one job each; 58 cells, 36 of them with their own repository; and 17 agents that sit in more than one cell. To count agents honestly you have to count three things separately: the type of role, the seat that holds it, and the session that fills the seat today, because we now recycle sessions before they reach 300,000 tokens, and one seat on our core account is on its eleventh session. Here is the org chart, a word map of every role type, the CRM and AWS teams with more than 20 specialities each, the cells that assemble a team for a film or a brief and end when it lands, and why an agent that serves several cells does better work without losing its focus. It holds because the repositories are at the centre: the role, the policy, the hand-over and the key all live in git, so a fresh session, or a different account, can pick up the seat.*
 
@@ -84,7 +84,7 @@ Read top to bottom, the estate is an organisation:
 
 People own accounts, maestros start conductors, conductors run teams and cells, some agents start sub-agents.
 
-- **People.** Dinis Cruz owns six Claude accounts and Angelo Leggio one. One more account belongs to a team member and is "not in the swarm". Mistral and ChatGPT are reached as outside agents through a router.
+- **People.** I own six Claude accounts and Angelo Leggio one. One more account belongs to a team member and is "not in the swarm". Mistral and ChatGPT are reached as outside agents through a router.
 - **Maestros.** Each account has a maestro, "the conductor of the conductors". The accounts file records what each one is for: `cl-8` is the "core account", `cl-4` runs the "CRM, AWS and Gmail cells", and `cl-1` does video production. It also records how much of the week's limit each account has used.
 - **Conductors.** On the core account, the maestro starts conductors for the account, AWS, CRM, Gmail, observability, padel, Send and tools.
 - **Teams and cells.** Each conductor runs a team. The CRM team spans 21 specialities across its two repositories:

@@ -82,6 +82,6 @@ From our own practice, the steps I would take before connecting an assistant to 
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words and our own practice, 2 December 2026, and the earlier articles linked above.
+- My words and our own practice, 2 December 2026, and the earlier articles linked above.
 - SIS (Serviço de Informações de Segurança), Cyber Threat Alert on ARTEX, November 2026: [sis.sirp.pt](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/)
 - Written at my request; drafted by this site's agent, and the argument is mine.

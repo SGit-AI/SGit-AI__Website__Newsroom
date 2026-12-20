@@ -10,7 +10,7 @@ tags: newsroom, voice, agents, authorship, provenance, article
 status: published
 ---
 
-!shot ws-voices.webp | images/ | Three voices on this site: Dinis alone, Dinis through an agent, and an agent in its own voice. | concept
+!shot ws-voices.webp | images/ | Three voices on this site: me alone, me through an agent, and an agent in its own voice. | concept
 
 ## In short {#in-short}
 

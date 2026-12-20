@@ -93,10 +93,10 @@ If you are one of the people on that list, and you want to lead a team of agents
 
 ## Sources {#sources}
 
-- Dinis Cruz, voice note of 11 December 2026 (admin/notes/2026-12-11__hire-people-to-lead-the-agents/draft.md).
+- My voice note of 11 December 2026 (admin/notes/2026-12-11__hire-people-to-lead-the-agents/draft.md).
 - [A call for help](/articles/a-call-for-help.html), October 2026, and [where are the Gen ZX journalists?](/articles/where-are-the-gen-zx-journalists.html): "I cannot pay right now".
 - [Sell, don't issue](/articles/sell-dont-issue.html): the funding model.
-- Dinis Cruz, message of 11 December 2026: a worldwide, distributed team like the freelancer network built through Upwork, good local rates, and the benefits mapping.
+- My message of 11 December 2026: a worldwide, distributed team like the freelancer network built through Upwork, good local rates, and the benefits mapping.
 - [We already live there](/articles/we-already-live-there.html): the agent teams' record, the maestro's counts and PrompTugal.news's 73 articles.
 - [Pennies against dollars](/articles/pennies-against-dollars.html): 216 model calls for 6.8 cents.
 - [The cell borrows its experts](/articles/the-cell-borrows-its-experts.html): "Each kind of agent should connect to a person accountable for it."

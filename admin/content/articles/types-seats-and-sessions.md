@@ -81,7 +81,7 @@ Read top to bottom, the estate is an organisation:
 
 !shot rl-org.webp | images/ | People own accounts, maestros start conductors, conductors run teams and cells, some agents start sub-agents. | figure
 
-- **People.** Dinis Cruz owns six Claude accounts and Angelo Leggio one. One more account belongs to a team member and is "not in the swarm". Mistral and ChatGPT are reached as outside agents through a router.
+- **People.** I own six Claude accounts and Angelo Leggio one. One more account belongs to a team member and is "not in the swarm". Mistral and ChatGPT are reached as outside agents through a router.
 - **Maestros.** Each account has a maestro, "the conductor of the conductors". The accounts file records what each one is for: `cl-8` is the "core account", `cl-4` runs the "CRM, AWS and Gmail cells", and `cl-1` does video production. It also records how much of the week's limit each account has used.
 - **Conductors.** On the core account, the maestro starts conductors for the account, AWS, CRM, Gmail, observability, padel, Send and tools.
 - **Teams and cells.** Each conductor runs a team. The CRM team spans 21 specialities across its two repositories:

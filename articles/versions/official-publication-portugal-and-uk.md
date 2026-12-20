@@ -10,13 +10,14 @@
 
 # Versions of: Research
 
-1 published version of [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](../official-publication-portugal-and-uk.md). The current one is **v1.0.0**.
+2 published versions of [Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it](../official-publication-portugal-and-uk.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-11 | published | 2,341 | first published | [`09f3cbf9b`](https://github.com/SGit-AI/SGit-AI__Website/commit/09f3cbf9b26f3f7a7e4463a0fc2f352fbde71473) | [current](../official-publication-portugal-and-uk.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,340 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](official-publication-portugal-and-uk/v1.1.0.md) · [current](../official-publication-portugal-and-uk.md) |
+| **v1.0.0** | 2026-12-11 | published | 2,341 | first published | [`09f3cbf9b`](https://github.com/SGit-AI/SGit-AI__Website/commit/09f3cbf9b26f3f7a7e4463a0fc2f352fbde71473) |  |
 
 [← Back to the article](../official-publication-portugal-and-uk.md) · [All articles](../index.md)
 

@@ -10,7 +10,7 @@
 
 # Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.0.0](versions/government-the-school.md) · [newsroom v0.14.291](https://newsroom.sgit.ai/admin/versions.html) · governmentcivil-servicecareersentry-jobsaionboardinghandoverblack-hatarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-11 · [article v1.1.0, 2 versions](versions/government-the-school.md) · [newsroom v0.14.291](https://newsroom.sgit.ai/admin/versions.html) · governmentcivil-servicecareersentry-jobsaionboardinghandoverblack-hatarticle
 
 ***Abstract:** One of the conversations I enjoyed at Black Hat Europe was with a couple of UK civil servants. We talked about hiring and AI. In much of the private sector, AI is talked about as a way to cut people, which I think is wrong. Their department sees it the other way: in government there is always more to do, so AI is a way to do more of it, and do it better. That led to the question I keep coming back to, entry-level jobs, which are harder to find now that AI does much of the entry work. I have two views. First, AI can make entry jobs interesting, instead of the mechanical work through which people used to learn slowly. Second, and this is the argument of this piece, one of government's roles is to form the next generation of leaders and technical people. Government cannot pay what the private sector pays; the gap for senior digital roles has been estimated at £17,000 to £27,000 a year. But it can offer what the private sector cannot: a mandate, access, real responsibility, and work that reaches thousands or millions of people. People will stay a couple of years, as they already do. What changes now is the cost of that churn: with agents, onboarding and handover can be fast and cheap, which our own agent teams show every day. That makes a deal possible that was not possible before: hire more people, earlier, give them real work with AI, and let them go on, better, to wherever they go next.*
 
@@ -100,7 +100,7 @@ That is a better use of AI than cutting people, and the civil servants I met are
 
 ## Where this comes from
 
-- Dinis Cruz's voice note of 11 December 2026 about the conversation at Black Hat Europe (memo 26 in this site's notes).
+- My voice note of 11 December 2026 about the conversation at Black Hat Europe (memo 26 in this site's notes).
 - Civil Service World, [report on uncompetitive tech salaries in the civil service](https://www.civilserviceworld.com/professions/article/uncompetitive-tech-salaries-hindering-recruitment-and-retention-and-missions), 21 January 2025, on a UKDayOne report.
 - Institute for Government, [Staff turnover in the civil service](https://www.instituteforgovernment.org.uk/explainer/staff-turnover-civil-service), 12 April 2022.
 - Stanford Digital Economy Lab, [August 2026 update](https://digitaleconomy.stanford.edu/news/canariesaug26/) to the Canaries in the Coal Mine paper.

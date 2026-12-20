@@ -92,7 +92,7 @@ The tools change the cost; the root cause is unchanged. The real problem is not 
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's words, in a private chat and to this newsroom, 1 December 2026.
+- My words, in a private chat and to this newsroom, 1 December 2026.
 - SIS, Cyber Threat Alert on ARTEX, November 2026: [sis.sirp.pt](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/)
 - FBI FLASH-20261113-001, 13 November 2026: [ic3.gov](https://www.ic3.gov/csa/2026/261113.pdf)
 - Euronews Portugal, 1 December 2026: [pt.euronews.com](https://pt.euronews.com/2026/12/01/ferramenta-de-ia-artex-gera-alerta-de-ciberseguranca-em-portugal)

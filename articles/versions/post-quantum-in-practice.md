@@ -10,13 +10,14 @@
 
 # Versions of: Post-quantum in practice
 
-1 published version of [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](../post-quantum-in-practice.md). The current one is **v1.0.0**.
+2 published versions of [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](../post-quantum-in-practice.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-19 | published | 3,261 | first published | [`2f961e3da`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f961e3dad0a37ef72364cc7d70919b3b933eb1d) | [current](../post-quantum-in-practice.md) |
+| **v1.1.0** | 2026-12-20 | minor | 3,261 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](post-quantum-in-practice/v1.1.0.md) · [current](../post-quantum-in-practice.md) |
+| **v1.0.0** | 2026-12-19 | published | 3,261 | first published | [`2f961e3da`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f961e3dad0a37ef72364cc7d70919b3b933eb1d) |  |
 
 [← Back to the article](../post-quantum-in-practice.md) · [All articles](../index.md)
 

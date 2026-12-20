@@ -10,7 +10,7 @@
 
 # The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/the-twenty-pound-fee.md) · [newsroom v0.14.285](https://newsroom.sgit.ai/admin/versions.html) · subscriptionscustomersretentionstrategyagentsbehaviour-policiesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/the-twenty-pound-fee.md) · [newsroom v0.14.285](https://newsroom.sgit.ai/admin/versions.html) · subscriptionscustomersretentionstrategyagentsbehaviour-policiesarticle
 
 ***Abstract:** For about two years I have paid £300 a month for a service whose typical price is £25 to £30 a use. I used it about 20 times a month, so each use cost me about £15: good value, and I told a lot of people about it. Many of the sessions I used were not full, so my use cost the provider almost nothing extra. Then three small rules wore the goodwill away: a £20 charge when I cancel, even with notice and even when nobody lost a place; £20 to pause the membership when I am away; and 30 days' notice to move to a smaller plan. The last one means I am now looking for alternatives, which is the outcome they should fear. The numbers make the point: one year of this customer is £3,600, the same as 180 cancellation fees, and the research on retention and recommendations says keeping me is far cheaper than finding someone new. A fine exists to change behaviour; the moment it makes money, you are making money from your loyal customers. This is exactly the kind of thing an agent could look after every day, noticing that I was coming less and adjusting my plan before I asked. But the agent will only be as good as its guidance: tell it to maximise revenue and ignore the customer, and it will do just that.*
 
@@ -150,7 +150,7 @@ The technology makes it possible. What you ask it to do decides whether your cus
 
 ## Where this comes from
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 22 in this site's notes).
+- My voice note of 10 December 2026 (memo 22 in this site's notes).
 - Amy Gallo, [The value of keeping the right customers](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers), Harvard Business Review, 29 October 2014.
 - Frederick Reichheld and Thomas Kenny, [The hidden advantages of customer retention](https://go.gale.com/ps/anonymous?id=GALE%7CA9295626), Journal of Retail Banking, 1990; and Bain & Company's [The Loyalty Effect](https://www.bain.com/insights/books/the-loyalty-effect/).
 - Nielsen, [Beyond martech: building trust with consumers](https://www.nielsen.com/insights/2021/beyond-martech-building-trust-with-consumers-and-engaging-where-sentiment-is-high/), 2021.

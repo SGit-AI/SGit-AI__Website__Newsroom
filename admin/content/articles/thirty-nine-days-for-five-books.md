@@ -104,7 +104,7 @@ That is what I want to change. If decisions are connected to the risks they acce
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's voice note and order screenshot, 10 December 2026 (memo 24 in this site's notes).
+- My voice note and order screenshot, 10 December 2026 (memo 24 in this site's notes).
 - Amazon KDP help: [author copy timing](https://kdp.amazon.com/en_US/help/topic/GL9S534PE857E2CN), [holiday season FAQ](https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR), [print-on-demand fulfilment](https://kdp.amazon.com/en_US/help/topic/GNT7B2H74F5NJZW3), [printing cost](https://kdp.amazon.com/en_US/help/topic/G201834340), read on 10 December 2026.
 - KDP community: [author copies taking too long](https://www.kdpcommunity.com/s/question/0D5at00000a39XLCAY/author-copies-taking-too-long-to-deliver), [continuous delays](https://www.kdpcommunity.com/s/question/0D5at00000AMqFRCA1/author-copies-continuous-delays-in-shipping), [bulk orders](https://www.kdpcommunity.com/s/question/0D52T00005gIs23SAC/length-of-time-for-bulk-order-of-author-copies).
 - Bookvault: [printing time](https://help.bookvault.app/how-long-does-it-take-to-print-my-book), [delivery](https://help.bookvault.app/how-long-does-delivery-take), and the [ALLi podcast](https://selfpublishingadvice.org/podcast-bookvault/), 14 May 2025.

@@ -10,7 +10,7 @@
 
 # The technical engine: we want to be for agent teams what Industrial Light & Magic and Aardman are for films, the studio you hire to build sovereign agent teams, delivered as fully configured, governed repositories, behind partners who keep the customers, the brand and the story
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/the-technical-engine.md) · [newsroom v0.14.283](https://newsroom.sgit.ai/admin/versions.html) · strategypartnersopen-sourceagentsenginepositioningarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/the-technical-engine.md) · [newsroom v0.14.283](https://newsroom.sgit.ai/admin/versions.html) · strategypartnersopen-sourceagentsenginepositioningarticle
 
 ***Abstract:** When I explain what we do, one line now lands every time: we are the technical engine. A film studio that wants special effects does not build its own effects house; it calls one, and for decades the reference has been Industrial Light & Magic, which George Lucas set up in 1975 to make Star Wars and which has since worked on hundreds of projects. I want us to be that for agents. Security firms, consultancies, agencies and investors' portfolio companies keep their customers, their brand and the story; we bring the engine underneath: vaults and lanes, a key for every person and agent, behaviour policies, licences to operate, the site factory and the cells, run by agent teams that have already built at scale. We are working with partners on exactly this, and I cannot name them yet. The engine is open source, and that is what makes the model work: it removes a lot of complexity, there is nothing to lock in, and a partner can look under the bonnet before they sign anything. So the line is short. You want to make a movie with special effects? Talk to them. You want to run agents in an effective way? Talk to us. Everything here is in beta and nothing has a price.*
 
@@ -97,7 +97,7 @@ So the line is short. You want to make a movie with special effects? Talk to the
 
 ## Where this comes from
 
-- Dinis Cruz's voice note of 10 December 2026 (memo 18 in this site's notes), which asked for this article and for the partners to stay unnamed.
+- My voice note of 10 December 2026 (memo 18 in this site's notes), which asked for this article and for the partners to stay unnamed.
 - Aardman, [commercials](https://www.aardman.com/short-form-commercials/) and [home page](https://www.aardman.com/), read 10 December 2026; founding year and founders from [Wikipedia](https://en.wikipedia.org/wiki/Aardman_Animations), as Aardman's own about page was broken.
 - Industrial Light & Magic, [its own history of its start in 1975](https://www.ilm.com/?p=40306) and [about page](https://ilm.com/about/), read 10 December 2026.
 - Earlier articles: [the intersection](the-intersection.md), [partners sell, we build](partners-sell-we-build.md), [partners sell, the agents build](partners-sell-the-agents-build.md), [the cell is the unit](the-cell-is-the-unit.md), [open source so you keep it](open-source-so-you-keep-it.md) and [give your agents a licence](give-your-agents-a-licence.md).

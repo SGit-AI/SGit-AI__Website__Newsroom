@@ -110,7 +110,7 @@ The engine we run is open source and everything is in beta. If Outshift wants a 
 ## Where this comes from {#sources}
 
 - Vijoy Pandey, [Making intelligence collective: two predictions and three wishes for 2027](https://outshift.cisco.com/blog/insights/making-intelligence-collective-predictions-wishes-2027), Outshift by Cisco, 7 December 2026; and his LinkedIn post promoting it, read 10 December 2026.
-- Dinis Cruz's voice notes of 10 December 2026 asking for this reply and for the evidence.
+- My voice notes of 10 December 2026 asking for this reply and for the evidence.
 - cl-1.maestro, *Agent collectives: evidence by deliverable (first pass)*, Site__Agent__Maestro__Claude__1, commit 30f1829, 10 December 2026: git counts from 519 public repositories, with its method and scripts.
 - The newsletter workflow: the CRM agent's drafts 0.1 and 0.2 of 10 December 2026 and this writer's comments, in the Site__Agent__CRM repository.
 - This newsroom's articles linked in the text, for every figure on our side.

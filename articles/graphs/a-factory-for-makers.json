@@ -1,0 +1,111 @@
+{
+  "slug": "a-factory-for-makers",
+  "teaser": "The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "The website, custom products, logistics, CRM and outreach solved for one farmer form a factory that can be sold to the many makers who already have products and customers, released as open source and Creative Commons with three ways to use it and no lock-in, so the facilitator cannot become the next middleman.",
+  "nodes": [
+    {
+      "id": "factory",
+      "label": "The factory",
+      "kind": "artefact",
+      "summary": "Website to outreach, built once."
+    },
+    {
+      "id": "makers",
+      "label": "Makers with customers",
+      "kind": "claim",
+      "summary": "They lack the environment, not the product."
+    },
+    {
+      "id": "revenue",
+      "label": "Revenue straight away",
+      "kind": "claim",
+      "summary": "While the olive oil finds buyers."
+    },
+    {
+      "id": "trap",
+      "label": "The facilitator trap",
+      "kind": "concept",
+      "summary": "Helpers become middlemen."
+    },
+    {
+      "id": "three",
+      "label": "Copy, run or build",
+      "kind": "method",
+      "summary": "Three ways to use it."
+    },
+    {
+      "id": "nolock",
+      "label": "No lock-in",
+      "kind": "concept",
+      "summary": "Tied to a workflow, never a technology."
+    }
+  ],
+  "edges": [
+    {
+      "from": "factory",
+      "to": "makers",
+      "rel": "answers"
+    },
+    {
+      "from": "revenue",
+      "to": "factory",
+      "rel": "depends-on"
+    },
+    {
+      "from": "three",
+      "to": "trap",
+      "rel": "answers"
+    },
+    {
+      "from": "nolock",
+      "to": "trap",
+      "rel": "answers"
+    },
+    {
+      "from": "three",
+      "to": "factory",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-the-can-to-the-table",
+      "the-maker-holds-the-customer",
+      "the-product-is-the-experiment",
+      "the-economics-of-a-health-cell",
+      "yes-you-can-copy-it",
+      "no-lock-in",
+      "promptugal-strategy"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "It is about creating platforms with sovereignty for the farmers and the craftsmen.",
+      "why": "The aim."
+    },
+    {
+      "text": "if we stop being useful, the maker leaves, and loses nothing.",
+      "why": "Why no lock-in keeps the facilitator honest."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fm-factory.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fm-factory.webp",
+      "caption": "One factory, many makers: each keeps their own site, customers and data, and can copy, run or commission it.",
+      "kind": "1600"
+    },
+    {
+      "file": "fm-trap.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fm-trap.webp",
+      "caption": "A platform holds the makers' customers and data; a sovereign factory gives each maker their own, and they can leave.",
+      "kind": "1600"
+    }
+  ]
+}

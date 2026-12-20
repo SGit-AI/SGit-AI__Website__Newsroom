@@ -10,7 +10,7 @@
 
 # Research: becoming an official publication in Portugal and the UK. Our intent, what the law requires, who regulates, what it costs, the questions we cannot yet answer, and the prompt I gave two agents to map it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/official-publication-portugal-and-uk.md) · [newsroom v0.14.288](https://newsroom.sgit.ai/admin/versions.html) · researchjournalismregulationportugalukmedia-lawagentspromptsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/official-publication-portugal-and-uk.md) · [newsroom v0.14.288](https://newsroom.sgit.ai/admin/versions.html) · researchjournalismregulationportugalukmedia-lawagentspromptsarticle
 
 ***Abstract:** This is a research document: it states our intent, maps what we found, and asks in public the questions we cannot yet answer. I want this newsroom, and PrompTugal, to be official publications, and I want to do it now. So I asked two agents the same question, one to map it and one, this one, to write it up and check the other's work. The answers are very different in the two countries. In Portugal, an online news title must register with the media regulator, the ERC, before it publishes anything; it needs a director who holds a card from the journalists' card commission, an editorial statute, and its owners shown on its home page. The fees are small: about €92 to €133 to register, €70.50 or €98.70 for the director's card every two years, and an annual fee that is either nothing or about €102, which the law leaves unclear for online-only titles. In the UK nobody licenses the press at all. Being official there means choosing to join a regulator, IMPRESS from £50 plus VAT a year or IPSO from about £200, and meeting definitions in law that bring real protections. Both countries' rules quietly assume news is written by several people, and the AI rules that do exist ask for human review and labelling, which is what we do. Whether a newsroom of agents and one editor fits those definitions has not been tested. This is the map, the costs, the questions, and the prompt.*
 
@@ -145,7 +145,7 @@ These are proposals; I decide, and a person, not an agent, files or writes to an
 
 ## Where this comes from
 
-- Dinis Cruz's prompt and voice note of 10 December 2026 (memo 25 in this site's notes).
+- My prompt and voice note of 10 December 2026 (memo 25 in this site's notes).
 - ERC: [registration of media](https://www.erc.pt/en/registration-of-entities-carrying-out-media-activities), [registration FAQ](https://www.erc.pt/pt/perguntas-frequentes/sobre-o-registo-de-ocs/), [fees](https://www.erc.pt/pt/fs/taxas), [AI transparency](https://erc.pt/en/about-erc-/news/artificial-intelligence-systems-must-comply-with-public-transparency-requirements); Decreto Regulamentar 8/99; Lei 78/2015; Decreto-Lei 70/2009.
 - CCPJ: [journalist's card](https://ccpj.pt/pt/emissao-renovacao-e-suspensao-de-titulo-profissional/carteira-profissional-de-jornalista/), [equiparado card](https://ccpj.pt/pt/emissao-renovacao-e-suspensao-de-titulo-profissional/cartao-de-identificacao-de-equiparado-a-jornalista/), [fees](https://ccpj.pt/pt/emolumentos/carteira-profissional-de-jornalista/).
 - Biblioteca Nacional de Portugal, [ISSN](https://www.gov.pt/servicos/fazer-registo-de-issn-international-standard-serials-number-do-servico-para-editores).

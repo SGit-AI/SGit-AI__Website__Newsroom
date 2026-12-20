@@ -10,7 +10,7 @@
 
 # The refund desk, end to end: a proof of concept joining Summit Cognitive's decision receipts with our licences to operate, run by synthetic agents on made-up chat and voice desks
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/the-refund-desk-proof.md) · [newsroom v0.14.286](https://newsroom.sgit.ai/admin/versions.html) · decision-assurancelicence-to-operatecustomer-serviceagentsreceiptssignaturesproof-of-conceptarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/the-refund-desk-proof.md) · [newsroom v0.14.286](https://newsroom.sgit.ai/admin/versions.html) · decision-assurancelicence-to-operatecustomer-serviceagentsreceiptssignaturesproof-of-conceptarticle
 
 ***Abstract:** Summit Cognitive builds decision assurance: before an AI agent does something that matters, its request goes through rules that deny by default, and the yes, no or escalation is saved as a signed, hash-chained Decision Receipt that anyone can check offline. Their Refund Desk demo shows it on a customer-service refund, where the payment system pays only against a signed yes for that exact call and amount. We have the other half: who the agent is and what it may do (a licence to operate), agent keys and signatures tied to that licence, and zero-knowledge vaults for the evidence. We agreed on a call today to build a proof of concept together, on made-up data: a refund workflow run end to end by synthetic agents, on two customer-service desks we will make ourselves, one by chat and one by voice. Every decision is captured: our licence says the agent may ask, their rules say yes, no or escalate, our vault holds the evidence, their receipt holds its hash. The open questions are in this article, because working them out is part of the work. The whole thing will be built in one of our deliveries, with its agents, videos, descriptions and infographics, and published as a case study.*
 
@@ -107,7 +107,7 @@ All of it will be built in one of our deliveries, filed with our Factory as requ
 
 ## Where this comes from
 
-- Dinis Cruz's call with Summit Cognitive and his voice notes of 10 December 2026.
+- My call with Summit Cognitive and my voice notes of 10 December 2026.
 - Summit Cognitive's demo hub [demo.summitcognitive.ai](https://demo.summitcognitive.ai/), the [agentic simulation](https://demo.summitcognitive.ai/agentic-sim.html) and the [Refund Desk](https://demo.summitcognitive.ai/refund-desk/), read on 10 December 2026.
 - The Receipt Ledger [decrec.summitcognitive.ai](https://decrec.summitcognitive.ai/), its [key registry](https://decrec.summitcognitive.ai/.well-known/summit-decrec-keys.json) and [chain audit](https://decrec.summitcognitive.ai/v1/chain/audit), read on 10 December 2026 at about 17:38 UTC.
 - Earlier articles: [give your agents a licence](give-your-agents-a-licence.md), [the first licences to operate](the-first-licences-to-operate.md) and [every rule needs a control](every-rule-needs-a-control.md).

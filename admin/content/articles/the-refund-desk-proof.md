@@ -104,7 +104,7 @@ All of it will be built in one of our deliveries, filed with our Factory as requ
 
 ## Where this comes from {#sources}
 
-- Dinis Cruz's call with Summit Cognitive and his voice notes of 10 December 2026.
+- My call with Summit Cognitive and my voice notes of 10 December 2026.
 - Summit Cognitive's demo hub [demo.summitcognitive.ai](https://demo.summitcognitive.ai/), the [agentic simulation](https://demo.summitcognitive.ai/agentic-sim.html) and the [Refund Desk](https://demo.summitcognitive.ai/refund-desk/), read on 10 December 2026.
 - The Receipt Ledger [decrec.summitcognitive.ai](https://decrec.summitcognitive.ai/), its [key registry](https://decrec.summitcognitive.ai/.well-known/summit-decrec-keys.json) and [chain audit](https://decrec.summitcognitive.ai/v1/chain/audit), read on 10 December 2026 at about 17:38 UTC.
 - Earlier articles: [give your agents a licence](/articles/give-your-agents-a-licence.html), [the first licences to operate](/articles/the-first-licences-to-operate.html) and [every rule needs a control](/articles/every-rule-needs-a-control.html).
