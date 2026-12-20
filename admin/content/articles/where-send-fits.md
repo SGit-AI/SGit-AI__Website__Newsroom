@@ -3,7 +3,7 @@ title: Where Send fits: file sizes, encryption, storage, expiry and experience a
 date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
-summary: A competitive map for the relaunch of send.sgit.ai, from each service's own pages, read on 19 December 2026. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap the new send.sgit.ai takes: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.
+summary: Before we relaunch send.sgit.ai, I wanted to see where it fits: what the others offer on file size, encryption, storage and experience, and where there is room for something different. This is that map, from each service's own pages, read on 19 December 2026. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap I think the new send.sgit.ai can take: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.
 version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, file-sharing, secret-sharing, competitive-analysis, wetransfer, swisstransfer, wormhole, proton, bitwarden, end-to-end-encryption, agents, article
@@ -24,7 +24,7 @@ status: published
 
 ## What we compared {#scope}
 
-Dinis asked for "a sort of a competitive analysis", "in terms of file sizes", documents and user experience, for the relaunch described in [Send, with no server of ours](/articles/send-with-no-server-of-ours.html). We read each service's own pages on 19 December 2026 and noted five things: the free size limit, how long a link lasts, whether the service describes end-to-end encryption, where the file is stored, and what it costs to send. Paid prices change often and several pages showed them only after a click, so we give prices only where the page stated them.
+For the relaunch described in [Send, with no server of ours](/articles/send-with-no-server-of-ours.html), I wanted a competitive analysis: how the others compare on file sizes, on documents and on the experience of sending and opening. We read each service's own pages on 19 December 2026 and noted five things: the free size limit, how long a link lasts, whether the service describes end-to-end encryption, where the file is stored, and what it costs to send. Paid prices change often and several pages showed them only after a click, so we give prices only where the page stated them.
 
 ## File sizes and expiry {#sizes}
 
@@ -54,7 +54,7 @@ The services fall into two groups on encryption, and one group on storage.
 - **End-to-end.** Wormhole uses 128-bit AES with the key after the # in the link, and promises "No ads. No trackers." Tresorit says "Tresorit does not hold the encryption keys". Proton Drive, Internxt and Bitwarden Send describe end-to-end encryption.
 - **Storage.** Every one of them stores the file, or the ciphertext, on servers it runs. Dropbox Transfer and a Google Drive share use the sender's own account, but neither encrypts the file so that the provider cannot read it.
 
-The new send.sgit.ai would sit in the empty corner: encrypted in the browser, so the provider cannot read it, and stored in the sender's own account, so we do not hold it.
+That is the corner I would like the new send.sgit.ai to sit in: encrypted in the browser, so the provider cannot read it, and stored in the sender's own account, so we do not hold it.
 
 ## Secrets: the one-time link market {#secrets}
 
@@ -78,7 +78,7 @@ A few tools now exist for one job: getting a secret to or from an AI assistant w
 - **passwd.page** says the "key never leaves your device" and offers an MCP server, with files up to 1 MB.
 - **CredenShare** and **Shhhs** offer encrypted, expiring links with pages for agents.
 
-This is where Dinis's idea fits: "go to send.sgit.ai, read the instructions, create the public key, and off you go." An agent that can read a page and run Web Crypto can make a key pair, publish the public key, and receive a secret sealed to it. The difference from the tools above is the same as for files: the sealed message sits in the user's own storage, not on our server.
+This is where my idea for Send fits. I would like an agent to be able to go to send.sgit.ai, read the instructions, create a public key, and off it goes. An agent that can read a page and run Web Crypto can make a key pair, publish the public key, and receive a secret sealed to it. The difference from the tools above is the same as for files: the sealed message sits in the user's own storage, not on our server.
 
 ## The experience {#experience}
 

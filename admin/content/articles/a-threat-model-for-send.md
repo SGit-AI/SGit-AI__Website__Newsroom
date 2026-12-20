@@ -3,7 +3,7 @@ title: A threat model for Send: when there is no server and no data of ours, the
 date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
-summary: The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. That removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.
+summary: The new send.sgit.ai has no backend and stores nothing: the browser encrypts, the user's Google Drive stores, and the key travels after the # in the link. I wanted a proper security review of that, from a privacy point of view as well, before we ship it. Having no server removes the usual targets, a database to breach and files to subpoena, and moves the risk to four places. First, the code: whoever can change the JavaScript the browser loads can read every file, which is the old chicken-and-egg problem of crypto in the browser. Second, the Google token in the page, which any injected script could use. Third, the link, which carries the key and can leak through chat previews, history and screenshots. Fourth, abuse, which closed Firefox Send. The controls are known and cheap: no third-party scripts, Subresource Integrity, a strict Content Security Policy and Trusted Types, signed and reproducible releases with a published hash, keys made non-extractable, tokens kept in memory, PKCE where the provider offers it, narrow Drive scopes, sign-in to send, and the option to run the same pages from your own container or AWS account. On privacy, there are no cookies and no tracking; the one statistic, a country and a page, is collected under the UK's statistical exception, encrypted to us, with a way to object. Google's browser sign-in still uses the implicit flow that the IETF now advises against, which we name as a known gap.
 version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, threat-model, security-review, privacy, javascript-crypto, subresource-integrity, csp, oauth, pkce, supply-chain, web-crypto, article
@@ -25,7 +25,7 @@ status: published
 
 ## What changes when there is no server {#scope}
 
-Dinis set the scope: a review "even from a privacy point of view", with "no tracking, any cookies, we're not selling the user", "a little bit of stats" that "goes encrypted to our service", and the observation that "it's just literally the code that needs to be protected". Because the pages can be served from a CDN, a Docker container or someone's own AWS account, he called it a "quite distributed security point of view".
+I wanted this review to cover privacy as well as security. There is no tracking and there are no cookies; we are not selling the user. There is a little bit of stats, and it goes to us encrypted. With no server and no data, what is left to protect is the code. And because the pages can be served from a CDN, a Docker container or someone's own AWS account, the security is quite distributed.
 
 The design is in [Send, with no server of ours](/articles/send-with-no-server-of-ours.html). This article asks what can still go wrong.
 
@@ -113,7 +113,7 @@ Recent history shows why "no third-party scripts" comes first. In 2024, Sansec r
 
 ## A distributed system to secure {#distributed}
 
-Dinis's point holds: with static pages, security is spread across whoever serves them. That cuts both ways.
+This is the point I find interesting: with static pages, security is spread across whoever serves them. That cuts both ways.
 
 - **Good.** A company running its own copy controls its own host, its own CSP and its own release pin. A breach of one host is not a breach of all.
 - **Hard.** Every host is a place the code can be changed. The published hash is how a user tells our release from a changed one, wherever it is served.

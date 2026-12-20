@@ -5,23 +5,23 @@
   {
    "id": "top",
    "label": "The opening",
-   "words": 221,
+   "words": 295,
    "line": "send.sgit.ai is moving to a design with no server…",
-   "para": "send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares. Google Drive is the first provider, because we already use it on My Knee Score. This is the map of the others.",
+   "para": "send.sgit.ai is moving to a design with no server of ours, where the browser encrypts and the user's own cloud account stores and shares.",
    "by": "extract"
   },
   {
    "id": "in-short",
    "label": "In short",
-   "words": 130,
+   "words": 146,
    "line": "Which cloud providers let a page sign in, store an encrypted file in the user's account and share it, with no server of ours.",
-   "para": "Google, Microsoft and Dropbox pass; others have gaps or blockers.",
+   "para": "Google, Microsoft, Dropbox and Yandex pass; a public link is fine for an encrypted file; others have gaps or blockers.",
    "by": "newsroom.writer"
   },
   {
    "id": "why",
    "label": "Why the provider matters",
-   "words": 140,
+   "words": 168,
    "line": "The new Send works only where a provider lets a web page sign in, upload and create a link by itself.",
    "para": "The user grants the access; we use what each platform allows.",
    "by": "newsroom.writer"
@@ -29,31 +29,31 @@
   {
    "id": "tests",
    "label": "The four tests",
-   "words": 178,
+   "words": 309,
    "line": "Four tests: sign-in without a secret, CORS for a browser, a narrow permission, and a share link with limits.",
    "para": "Our CORS checks were preflight requests, a strong signal, not proof.",
    "by": "newsroom.writer"
   },
   {
    "id": "pass",
-   "label": "Three that pass",
-   "words": 401,
+   "label": "Four that pass",
+   "words": 481,
    "line": "Google Drive, OneDrive and Dropbox pass all four tests, each with its own catch.",
    "para": "Google uses the implicit flow; OneDrive refresh lasts 24 hours; Dropbox expiry needs a paid account.",
    "by": "newsroom.writer"
   },
   {
    "id": "gaps",
-   "label": "Two with gaps",
-   "words": 111,
-   "line": "Yandex Disk passes with public links only; Zoho WorkDrive has the implicit flow and no narrow permission.",
+   "label": "One with a gap",
+   "words": 50,
+   "line": "Zoho WorkDrive has the implicit flow and no narrow permission; Yandex now passes, since public links suit encrypted files.",
    "para": "Both work from a browser.",
    "by": "newsroom.writer"
   },
   {
    "id": "blocked",
    "label": "One blocker each",
-   "words": 144,
+   "words": 151,
    "line": "Box and GitHub need a client secret; pCloud blocks link creation from web apps; Nextcloud blocks cross-site calls by default.",
    "para": "A company running Nextcloud could still enable it.",
    "by": "newsroom.writer"
@@ -69,7 +69,7 @@
   {
    "id": "plan",
    "label": "What this means for send.sgit.ai",
-   "words": 173,
+   "words": 210,
    "line": "A proposed order: Google now, OneDrive and Dropbox next, Yandex and S3 as options.",
    "para": "Each connector is a small adapter, tested end to end before it is offered.",
    "by": "newsroom.writer"

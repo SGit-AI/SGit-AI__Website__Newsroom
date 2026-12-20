@@ -42,7 +42,7 @@ The new version takes us out of the path.
 - **Drive shares it.** With anyone who has the link, or with one person. The decryption key travels after the # in the link, which browsers do not send to servers.
 - **We see one thing.** A small usage stat, the country and the page, encrypted to us. No cookies, no tracking, no accounts of ours.
 
-In Dinis's words: "we have no backend, we have no data", and "the data never even touches us".
+That is the part of this design I keep coming back to. We have no backend and we have no data; the data never even touches us.
 
 ## We already do this {#knee}
 

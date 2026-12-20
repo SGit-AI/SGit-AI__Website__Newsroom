@@ -83,7 +83,7 @@ A no-server file service needs providers that let a browser sign in without a se
 
 - **Four tests** (method) No secret, CORS, narrow scope, share link.
 - **Google, OneDrive, Dropbox** (claim) Pass all four, each with a catch.
-- **Yandex and Zoho** (claim) Public links only; no narrow scope.
+- **Zoho WorkDrive** (claim) No narrow scope; public links suit encrypted files.
 - **Box, GitHub, pCloud, Nextcloud** (claim) One blocker each.
 - **S3 with Cognito** (concept) A company brings its own bucket.
 - **A connector is an adapter** (method) Sign in, upload, link, delete.

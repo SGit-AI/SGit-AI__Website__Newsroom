@@ -6,7 +6,7 @@
  "nodes": [
   {"id": "tests", "label": "Four tests", "kind": "method", "summary": "No secret, CORS, narrow scope, share link."},
   {"id": "pass", "label": "Google, OneDrive, Dropbox", "kind": "claim", "summary": "Pass all four, each with a catch."},
-  {"id": "gaps", "label": "Yandex and Zoho", "kind": "claim", "summary": "Public links only; no narrow scope."},
+  {"id": "gaps", "label": "Zoho WorkDrive", "kind": "claim", "summary": "No narrow scope; public links suit encrypted files."},
   {"id": "blocked", "label": "Box, GitHub, pCloud, Nextcloud", "kind": "claim", "summary": "One blocker each."},
   {"id": "s3", "label": "S3 with Cognito", "kind": "concept", "summary": "A company brings its own bucket."},
   {"id": "adapter", "label": "A connector is an adapter", "kind": "method", "summary": "Sign in, upload, link, delete."}

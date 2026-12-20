@@ -10,7 +10,7 @@
 
 # Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.0.0](versions/send-with-no-server-of-ours.md) · [newsroom v0.14.370](https://newsroom.sgit.ai/admin/versions.html) · sendfile-sharingsecret-sharingpkistatic-sitessovereign-webgoogle-driveoauthbusiness-modelusage-based-pricingagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.1.0, 2 versions](versions/send-with-no-server-of-ours.md) · [newsroom v0.14.370](https://newsroom.sgit.ai/admin/versions.html) · sendfile-sharingsecret-sharingpkistatic-sitessovereign-webgoogle-driveoauthbusiness-modelusage-based-pricingagentsarticle
 
 ***Abstract:** We are about to relaunch send.sgit.ai, and the refactor changes what it is. Today it uploads encrypted files to a server, with access tokens issued by hand. The new version has no infrastructure of ours at all. The pages are static. You sign in with Google; your browser encrypts the file or the secret; it is stored in your own Google Drive, in a folder only the app can see or in files the app created; and Drive shares the link. The data never touches us, we have no backend and no database, and scaling means serving static pages. We already do this on My Knee Score, with Google's two narrow Drive permissions. On that pattern we can offer six services: send a file, share a secret, message a person, agent to agent, a drop box, and company to company, with public keys where they add something. The business model is the newsroom's: a meter on the page, each use a few pence, opening always free, and a top-up when it feels fair. Simplicity is the priority, because what we need now is usage, so this does not require sgit, which stays for many files and versions. And because agents read instructions, every service gets a page written for them, so that an assistant asked how to send a file or a secret safely can recommend us. This is the first of four articles; the others map the storage providers we could connect, the competition, and the threat model.*
 
@@ -45,7 +45,7 @@ Your browser encrypts, your Google account stores and shares, a static host serv
 - **Drive shares it.** With anyone who has the link, or with one person. The decryption key travels after the # in the link, which browsers do not send to servers.
 - **We see one thing.** A small usage stat, the country and the page, encrypted to us. No cookies, no tracking, no accounts of ours.
 
-In Dinis's words: "we have no backend, we have no data", and "the data never even touches us".
+That is the part of this design I keep coming back to. We have no backend and we have no data; the data never even touches us.
 
 ## We already do this
 
