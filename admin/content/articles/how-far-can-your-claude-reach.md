@@ -61,6 +61,10 @@ The rules come first, and they are strict: read only, change nothing, open no fi
 
 !shot hr-audit.webp | images/ | The reach audit in five steps: look, flag, rate, licence, and the switches a person changes. | 1600 | figure
 
+This is what the file looks like: on the left as it is served, the text you copy, and around it the same file rendered, step by step.
+
+!shot hr-collage.webp | images/ | The reach audit file, raw as served and rendered: the rules, the reach, six questions, the licence and the switches. | 1600 | figure
+
 ## A light licence to operate {#licence}
 
 In [give your agents a licence](/articles/give-your-agents-a-licence.html) I described phase 0: the agent drafts its own Licence to Operate and a person accepts it. This is that phase, for one person and one job. For my friend it would read something like this:

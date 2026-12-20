@@ -4,7 +4,7 @@
   "topics": [
     "agents-and-policy"
   ],
-  "core_idea": "People who are not technical should use Claude on the web with a separate Google account and Chrome profile, connect only what the job needs and share folders into it from their real account, because damage in real accounts is worse than they imagine and in a separate account it is bounded by what they chose to share.",
+  "core_idea": "People who are not technical should use Claude on the web with a separate Google account and Chrome profile, connect only what the job needs and share folders into it from their real account, because damage in real accounts is worse than they imagine and in a separate account it is bounded by what they chose to share, written down as an Agent Behaviour Policy and a Licence to Operate with each condition next to what enforces it.",
   "nodes": [
     {
       "id": "web",
@@ -41,6 +41,12 @@
       "label": "The cost",
       "kind": "question",
       "summary": "Friction, and it only holds while the account is empty."
+    },
+    {
+      "id": "abp",
+      "label": "An ABP and an LtO for the account",
+      "kind": "artefact",
+      "summary": "Grant, mandate, delta, barrier, and who authorised it."
     }
   ],
   "edges": [
@@ -68,12 +74,24 @@
       "from": "cost",
       "to": "persona",
       "rel": "contrasts"
+    },
+    {
+      "from": "abp",
+      "to": "persona",
+      "rel": "extends"
+    },
+    {
+      "from": "abp",
+      "to": "bounded",
+      "rel": "answers"
     }
   ],
   "links": {
     "articles": [
       "how-far-can-your-claude-reach",
-      "the-grant-not-the-prompt"
+      "the-grant-not-the-prompt",
+      "a-riskmandate-demo",
+      "give-your-agents-a-licence"
     ],
     "pages": [],
     "sites": []
@@ -99,6 +117,12 @@
       "file": "ga-share.webp",
       "url": "https://newsroom.sgit.ai/articles/images/ga-share.webp",
       "caption": "Share in, folder by folder: Viewer to read, Editor to write, and remove access when the job is done.",
+      "kind": "1600"
+    },
+    {
+      "file": "ga-abp.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ga-abp.webp",
+      "caption": "The Claude account's behaviour policy and licence: its reach, the ask, the gap, and what enforces each.",
       "kind": "1600"
     }
   ]

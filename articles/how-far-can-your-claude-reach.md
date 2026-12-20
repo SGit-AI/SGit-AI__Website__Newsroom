@@ -10,7 +10,7 @@
 
 # How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/how-far-can-your-claude-reach.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · riskmandatelicence-to-operateclaudeclaude-coworkagent-reachnon-technical-userssecurityprivacyopinionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/how-far-can-your-claude-reach.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · riskmandatelicence-to-operateclaudeclaude-coworkagent-reachnon-technical-userssecurityprivacyopinionarticle
 
 ***Abstract:** A friend of mine, a musician who says he is not good with computers, has gone from me nudging him to use Claude to loving it. Then he sent me a worried voice message. Claude runs on his only Mac, where everything he has lives, and he has given it a few authorisations to search his files. Could it find his passwords, or reach his bank? The honest answer is that nobody knows until they look, and the connected folders are not the only door: computer use, desktop extensions, the browser, connectors, scheduled tasks and links from the web all reach further. So this is a file he can give to his Claude. It asks Claude to report, read-only, everything it can reach and every file name that looks sensitive, without opening any of them, and to rate the result green, amber or red. Then it asks him what the job is, writes a light Licence to Operate for that job, and lists the settings he should switch off himself. It is RiskMandate for one person, made light: it has gaps, and it is better than not looking.*
 
@@ -63,6 +63,10 @@ So the first step is to see the reach, and Claude is good at describing its own 
 The rules come first, and they are strict: read only, change nothing, open no file that could hold a secret, and do not search his email or documents for content. Claude reports what it could do, not what is there.
 
 The reach audit in five steps: look, flag, rate, licence, and the switches a person changes.
+
+This is what the file looks like: on the left as it is served, the text you copy, and around it the same file rendered, step by step.
+
+The reach audit file, raw as served and rendered: the rules, the reach, six questions, the licence and the switches.
 
 ## A light licence to operate
 

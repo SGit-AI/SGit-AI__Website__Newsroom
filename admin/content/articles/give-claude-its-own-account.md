@@ -18,6 +18,7 @@ status: published
 - **Share in what the job needs.** From your real account, folder by folder, and take it back when done.
 - **Assume ten times worse.** Whatever damage you imagine in your real accounts, the real figure is bigger.
 - **The damage is bounded by what you shared.** That is a limit you can see.
+- **Write it down as a policy and a licence.** An ABP and an LtO for the account, each condition next to what enforces it.
 
 !shot ga-two.webp | images/ | Two accounts: your life stays in yours; Claude works in its own, and sees only the folders you share. | 1600 | figure
 
@@ -78,6 +79,29 @@ For my friend, the job is to organise the next six months: a run of releases, th
 
 He loses a little: Claude cannot rummage through his computer to find a file. He gains a setup where the question "could it find my passwords?" has a plain answer: no, because they are not there.
 
+## A behaviour policy and a licence for the account {#abp}
+
+In [how far can your Claude reach?](/articles/how-far-can-your-claude-reach.html) the reach audit ends with a light Licence to Operate. A separate account makes that licence much easier to keep, because now it describes a place, not a promise. In RiskMandate's words, from [a RiskMandate demo](/articles/a-riskmandate-demo.html), it is an Agent Behaviour Policy, the ABP, and a Licence to Operate, the LtO.
+
+The ABP has four words. For my friend's Claude account:
+
+- **The grant.** What the account can reach: the shared photos folder to read, the plan folder to write, its own Drive and calendar. No email, no Mac, no bank, no logged-in browser.
+- **The mandate.** What he asked for: plan and track six months of releases. Refused: sending anything, buying anything, touching his real accounts.
+- **The delta.** What it can do that nobody asked for. Small, but not zero: as Editor of the plan folder it can delete files there, and it can read everything in its own Drive.
+- **The barrier.** What stands in the way of each row, in rising strength: an expectation (a line in the licence), a setting (a connector tool set to Blocked), or a boundary (the account simply has no access). The separate account turns the big rows, his email, his passwords, his bank, into boundaries.
+
+The LtO is the short record on top: he, by name, authorises that policy, for six months, with each condition next to what enforces it:
+
+- **No email.** Enforced by a boundary: no Gmail connected in the Claude account.
+- **No passwords or banking.** Boundary: none of it is in the account.
+- **No deleting in the plan folder.** Expectation only: a line in the licence, plus a backup of the folder.
+- **No sending or posting.** Setting: send tools Blocked; he sends from his own account.
+- **Review in six months.** The licence expires with the plan, and he runs the reach audit again.
+
+Written down like this, the gap shows itself: every condition that rests only on an expectation is a candidate for a setting or a boundary. That is the whole method of [give your agents a licence](/articles/give-your-agents-a-licence.html), at the size of one person and one account.
+
+!shot ga-abp.webp | images/ | The Claude account's behaviour policy and licence: its reach, the ask, the gap, and what enforces each. | 1600 | figure
+
 ## The cost of the trade {#cost}
 
 - **Friction.** Two accounts, sharing folders, signing in to the right profile.
@@ -103,5 +127,7 @@ Ours:
 
 - [how far can your Claude reach?](/articles/how-far-can-your-claude-reach.html)
 - [the grant, not the prompt](/articles/the-grant-not-the-prompt.html)
+- [a RiskMandate demo](/articles/a-riskmandate-demo.html)
+- [give your agents a licence](/articles/give-your-agents-a-licence.html)
 - [why my agents do not run on my laptop](/articles/why-my-agents-do-not-run-on-my-laptop.html)
 - [a personal agent that keeps your secrets](/articles/a-personal-agent-that-keeps-your-secrets.html)

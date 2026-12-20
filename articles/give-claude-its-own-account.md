@@ -10,7 +10,7 @@
 
 # Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/give-claude-its-own-account.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · claudeseparate-accountgoogle-accountconnectorsagent-reachnon-technical-userssecurityprivacyguidearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/give-claude-its-own-account.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · claudeseparate-accountgoogle-accountconnectorsagent-reachnon-technical-userssecurityprivacyguidearticle
 
 ***Abstract:** My recommendation to anyone starting with Claude, and above all to people who are not technical, is the same. Use Claude on the web, not with access to the computer that holds your life. Create a separate Google account just for the work you do with Claude, a complete separate persona with its own Drive and calendar. Connect only that account, and only the connectors the job needs. Then share into it, from your real account, the folders the job needs, and nothing else. Whatever damage you think a mistake or an injected instruction could do in your real accounts, assume it is ten times worse. In a separate account, the damage is bounded by what you chose to share. I use the same idea for my own agents, and it is what I would apply to a friend planning six months of music releases. It has a cost: a little friction, two accounts to manage, and a separate account is only safe while what is in it is not important. That is the trade, and for the work people start with, it is a good one.*
 
@@ -22,6 +22,7 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0
 - **Share in what the job needs.** From your real account, folder by folder, and take it back when done.
 - **Assume ten times worse.** Whatever damage you imagine in your real accounts, the real figure is bigger.
 - **The damage is bounded by what you shared.** That is a limit you can see.
+- **Write it down as a policy and a licence.** An ABP and an LtO for the account, each condition next to what enforces it.
 Two accounts: your life stays in yours; Claude works in its own, and sees only the folders you share.
 
 ## Start on the web
@@ -81,6 +82,29 @@ For my friend, the job is to organise the next six months: a run of releases, th
 
 He loses a little: Claude cannot rummage through his computer to find a file. He gains a setup where the question "could it find my passwords?" has a plain answer: no, because they are not there.
 
+## A behaviour policy and a licence for the account
+
+In [how far can your Claude reach?](how-far-can-your-claude-reach.md) the reach audit ends with a light Licence to Operate. A separate account makes that licence much easier to keep, because now it describes a place, not a promise. In RiskMandate's words, from [a RiskMandate demo](a-riskmandate-demo.md), it is an Agent Behaviour Policy, the ABP, and a Licence to Operate, the LtO.
+
+The ABP has four words. For my friend's Claude account:
+
+- **The grant.** What the account can reach: the shared photos folder to read, the plan folder to write, its own Drive and calendar. No email, no Mac, no bank, no logged-in browser.
+- **The mandate.** What he asked for: plan and track six months of releases. Refused: sending anything, buying anything, touching his real accounts.
+- **The delta.** What it can do that nobody asked for. Small, but not zero: as Editor of the plan folder it can delete files there, and it can read everything in its own Drive.
+- **The barrier.** What stands in the way of each row, in rising strength: an expectation (a line in the licence), a setting (a connector tool set to Blocked), or a boundary (the account simply has no access). The separate account turns the big rows, his email, his passwords, his bank, into boundaries.
+
+The LtO is the short record on top: he, by name, authorises that policy, for six months, with each condition next to what enforces it:
+
+- **No email.** Enforced by a boundary: no Gmail connected in the Claude account.
+- **No passwords or banking.** Boundary: none of it is in the account.
+- **No deleting in the plan folder.** Expectation only: a line in the licence, plus a backup of the folder.
+- **No sending or posting.** Setting: send tools Blocked; he sends from his own account.
+- **Review in six months.** The licence expires with the plan, and he runs the reach audit again.
+
+Written down like this, the gap shows itself: every condition that rests only on an expectation is a candidate for a setting or a boundary. That is the whole method of [give your agents a licence](give-your-agents-a-licence.md), at the size of one person and one account.
+
+The Claude account's behaviour policy and licence: its reach, the ask, the gap, and what enforces each.
+
 ## The cost of the trade
 
 - **Friction.** Two accounts, sharing folders, signing in to the right profile.
@@ -106,6 +130,8 @@ Ours:
 
 - [how far can your Claude reach?](how-far-can-your-claude-reach.md)
 - [the grant, not the prompt](the-grant-not-the-prompt.md)
+- [a RiskMandate demo](a-riskmandate-demo.md)
+- [give your agents a licence](give-your-agents-a-licence.md)
 - [why my agents do not run on my laptop](why-my-agents-do-not-run-on-my-laptop.md)
 - [a personal agent that keeps your secrets](a-personal-agent-that-keeps-your-secrets.md)
 
@@ -119,6 +145,8 @@ Agents & policy[This article as a graph →](graphs.md#give-claude-its-own-accou
 - [The grant, not the prompt: a technical user believed Claude could only read his email when he asked, and in an unrelated chat it listed his inbox, the gap between mandate and reach that RiskMandate is built to close](the-grant-not-the-prompt.md) A technical user believed Claude read his email only when asked; an unrelated chat listed his inbox.
 - [Why my agents do not run on my laptop: chat, Cowork and Code in the cloud, a vault as the shared drive, and the two walls an operating system has](why-my-agents-do-not-run-on-my-laptop.md) An OS has two hard walls, the kernel and the user; an agent on a laptop runs inside the one marked you, so the agents run in the cloud with a vault as shared drive.
 - [A personal agent that keeps your secrets: the 2026 agents read through behaviour policy and encryption, and a privacy-first design on vaults, enclaves and the browser](a-personal-agent-that-keeps-your-secrets.md) The 2026 personal agents read through behaviour policy and encryption, and a design on vaults, an attested enclave and the browser where no vendor holds a key.
+- [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](a-riskmandate-demo.md) The RiskMandate demo, step by step: one line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate.
+- [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](give-your-agents-a-licence.md) Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.
 
 ### Continued by
 
