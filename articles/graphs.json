@@ -55,6 +55,197 @@
   ],
   "articles": [
     {
+      "slug": "a-wikipedia-for-careers",
+      "title": "A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-wikipedia-for-careers.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-wikipedia-for-careers.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-wikipedia-for-careers.webp",
+      "teaser": "Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "careers",
+        "career-map",
+        "social-mobility",
+        "success",
+        "wardley-maps",
+        "interviews",
+        "agents",
+        "provenance",
+        "creative-commons",
+        "opinion",
+        "article"
+      ],
+      "links_out": [
+        "the-junior-myth",
+        "learning-is-not-a-passive-sport",
+        "hierarchy-is-not-power",
+        "a-web-of-trust-for-careers",
+        "a-career-website-not-a-cv"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "cm-concept.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-concept.webp",
+          "caption": "The plan from February: the overgrown path, and an open, community-built map of real careers. Made with NotebookLM.",
+          "kind": "figure"
+        },
+        {
+          "file": "cm-paths.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-paths.webp",
+          "caption": "The story told is a straight line; the path taken has doubts, a mentor, an \"irrelevant\" job and mistakes.",
+          "kind": "1600"
+        },
+        {
+          "file": "cm-forest.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-forest.webp",
+          "caption": "Pioneers, shrubs, then a canopy whose shade hides the struggle that came first. Made with NotebookLM.",
+          "kind": "figure"
+        },
+        {
+          "file": "cm-entry.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-entry.webp",
+          "caption": "Many routes into one career, drawn to illustrate the idea, not measured data. Made with NotebookLM.",
+          "kind": "figure"
+        },
+        {
+          "file": "cm-success.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-success.webp",
+          "caption": "Success pulls people from exploring to repeating what worked; the creative phase is often the part to capture.",
+          "kind": "1600"
+        },
+        {
+          "file": "cm-pipeline.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-pipeline.webp",
+          "caption": "The pipeline: agents help prepare, interview and analyse; people write the stories. Made with NotebookLM.",
+          "kind": "figure"
+        },
+        {
+          "file": "cm-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-loop.webp",
+          "caption": "The agent interview loop: brief, interview, write-up, the subject's own review, return. Made with NotebookLM.",
+          "kind": "figure"
+        },
+        {
+          "file": "cm-trust.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/cm-trust.webp",
+          "caption": "A chain of custody: consent, transcript, analysis and review, each signed. Made with NotebookLM.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "a-wikipedia-for-careers",
+        "teaser": "Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "Our picture of success hides the non-linear paths people took; an open, Creative Commons Wikipedia for careers, built from interviews and historical records with agents and signed provenance, would give people frames of reference, show where they are on a path, and widen what counts as success beyond financial return.",
+        "nodes": [
+          {
+            "id": "bias",
+            "label": "Success written by the victors",
+            "kind": "claim",
+            "summary": "Survivorship bias applied to careers."
+          },
+          {
+            "id": "forest",
+            "label": "The forest hides its history",
+            "kind": "concept",
+            "summary": "Success overgrows the evidence of the path."
+          },
+          {
+            "id": "wfc",
+            "label": "Wikipedia for careers",
+            "kind": "artefact",
+            "summary": "Open record of real career paths."
+          },
+          {
+            "id": "frames",
+            "label": "Frames of reference",
+            "kind": "concept",
+            "summary": "See someone like you; see where you are."
+          },
+          {
+            "id": "wardley",
+            "label": "Success pulls you to repeat",
+            "kind": "claim",
+            "summary": "Explorer to villager and town planner."
+          },
+          {
+            "id": "agents",
+            "label": "Agent interviews at scale",
+            "kind": "method",
+            "summary": "Briefs, interviews, review, analysis."
+          },
+          {
+            "id": "prov",
+            "label": "Signed provenance",
+            "kind": "method",
+            "summary": "Every interview, analysis and consent signed."
+          }
+        ],
+        "edges": [
+          {
+            "from": "forest",
+            "to": "bias",
+            "rel": "extends"
+          },
+          {
+            "from": "wfc",
+            "to": "bias",
+            "rel": "answers"
+          },
+          {
+            "from": "frames",
+            "to": "wfc",
+            "rel": "depends-on"
+          },
+          {
+            "from": "wardley",
+            "to": "wfc",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agents",
+            "to": "wfc",
+            "rel": "produces"
+          },
+          {
+            "from": "prov",
+            "to": "agents",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-junior-myth",
+            "learning-is-not-a-passive-sport",
+            "hierarchy-is-not-power",
+            "a-web-of-trust-for-careers",
+            "a-career-website-not-a-cv"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The machine that made you successful does not want more exploring; it wants more of what made you successful in the first place.",
+            "why": "From the memo."
+          },
+          {
+            "text": "Success is not pure financial return.",
+            "why": "The wider definition."
+          }
+        ]
+      }
+    },
+    {
       "slug": "github-issues-as-our-coordination-layer",
       "title": "GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours",
       "date": "2026-12-20",
@@ -231,6 +422,7 @@
         "hierarchy-is-not-power"
       ],
       "links_in": [
+        "a-wikipedia-for-careers",
         "hierarchy-is-not-power"
       ],
       "figures": [
@@ -384,6 +576,7 @@
         "learning-is-not-a-passive-sport"
       ],
       "links_in": [
+        "a-wikipedia-for-careers",
         "learning-is-not-a-passive-sport"
       ],
       "figures": [
@@ -684,7 +877,7 @@
       "url": "https://newsroom.sgit.ai/articles/the-junior-myth.html",
       "markdown": "https://newsroom.sgit.ai/articles/the-junior-myth.md",
       "card": "https://newsroom.sgit.ai/articles/cards/the-junior-myth.webp",
-      "teaser": "AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.",
+      "teaser": "AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.",
       "topics": [
         "startups-and-strategy",
         "news-and-evidence",
@@ -705,6 +898,8 @@
         "article"
       ],
       "links_out": [
+        "to-focus-an-agent-contain-it",
+        "the-first-licences-to-operate",
         "jobs-that-never-scaled",
         "hire-people-to-lead-the-agents",
         "explorer-coding",
@@ -716,6 +911,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "a-wikipedia-for-careers",
         "learning-is-not-a-passive-sport",
         "hierarchy-is-not-power"
       ],
@@ -771,13 +967,13 @@
         {
           "file": "jm-new-job.webp",
           "url": "https://newsroom.sgit.ai/articles/images/jm-new-job.webp",
-          "caption": "The junior job before and after AI: less drudge work, more ownership, with learning made deliberate.",
+          "caption": "The junior job before and after AI: fewer tasks that do not matter, more ownership, with learning made deliberate.",
           "kind": "1600"
         }
       ],
       "graph": {
         "slug": "the-junior-myth",
-        "teaser": "AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.",
+        "teaser": "AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.",
         "topics": [
           "startups-and-strategy",
           "news-and-evidence",
@@ -5758,6 +5954,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "the-junior-myth",
         "software-needs-a-grant-too",
         "riskmandate-and-mend",
         "a-riskmandate-demo"
@@ -20893,6 +21090,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "the-junior-myth",
         "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
         "which-person-answers-for-it",
@@ -33256,6 +33454,7 @@
         "hired-as-an-agentic-worker"
       ],
       "links_in": [
+        "a-wikipedia-for-careers",
         "production-ai-experience",
         "our-work-and-ycs-requests",
         "the-primitives-of-trust",
@@ -38975,6 +39174,7 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "a-wikipedia-for-careers",
         "production-ai-experience",
         "looking-for-a-job",
         "partners-sell-the-agents-build",

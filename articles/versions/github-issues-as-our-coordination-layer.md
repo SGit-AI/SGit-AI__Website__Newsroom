@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | this release | [current](../github-issues-as-our-coordination-layer.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | [`e796071f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/e796071f0d62e92169cdc46813ae51a6f31aa911) | [current](../github-issues-as-our-coordination-layer.md) |
 
 [← Back to the article](../github-issues-as-our-coordination-layer.md) · [All articles](../index.md)
 

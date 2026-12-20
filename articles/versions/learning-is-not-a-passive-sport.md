@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-20 | published | 1,592 | first published | [`795167207`](https://github.com/SGit-AI/SGit-AI__Website/commit/7951672077d7d46165b90cf14427819761f47a47) | [current](../learning-is-not-a-passive-sport.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,592 | first published | [`3d5fc5e40`](https://github.com/SGit-AI/SGit-AI__Website/commit/3d5fc5e4023dd48dfd0f3ed16827a00c4cc68038) | [current](../learning-is-not-a-passive-sport.md) |
 
 [← Back to the article](../learning-is-not-a-passive-sport.md) · [All articles](../index.md)
 

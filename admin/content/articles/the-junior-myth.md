@@ -3,8 +3,8 @@ title: The junior myth: AI does not remove the entry-level job, it makes it wort
 date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
-summary: There is a common idea that because AI now does much of the work interns and junior developers used to do, that work, and those jobs, will disappear. I think this is wrong, and it is starting to show in the data. The work that disappears is the drudge work. What is left is the interesting part, and juniors can now be given it much earlier, because AI raises the floor. The research is consistent on one point: AI helps the less experienced more. In a field experiment with nearly 5,000 developers, short-tenure developers gained 27% to 39% in output; long-tenure developers gained 8% to 13%. Some companies are acting on it. IBM plans to triple its US entry-level hiring in 2026; Cloudflare aims to hire 1,111 interns; Shopify is growing its internship programme tenfold because it has gone all in on AI. The counter-evidence is real and I set it out: a Stanford study finds employment of 22 to 25 year olds in the jobs with high AI exposure is 19% below where it would have been, driven by fewer hires; a Harvard study finds junior employment at AI-adopting firms down about 9%; Amazon expects a smaller corporate workforce. Other researchers see no clear disruption yet. My reading is that the companies cutting the first step are making a mistake, and the ones hiring juniors and giving them real work will have the next generation of seniors. The one real risk is learning: an Anthropic study found juniors who leaned on AI scored 17% lower on what they learned, unless they used it to understand. And much of what is read as AI taking jobs is older: waves of cost-cutting, with AI as the reason given. In 2025, US employers cited AI for 4.5% of announced job cuts; over-hiring in the pandemic and pressure on software companies explain more. Juniors also belong at every stage of a Wardley map, as explorers, villagers and town planners, and a junior is not always young. Many of the new junior jobs will be cross-function roles at the intersections, which Agile Cells and setups like them make scale.
-version: v0.14.376
+summary: There is a common idea that because AI now does much of the work juniors used to do, the junior jobs will disappear. I think this is wrong. AI is taking the tasks that were never consequential, and juniors were given those tasks for a reason: containment. Without guardrails it was not safe to hand them meaningful work. With Agent Behaviour Policies and Licences to Operate, for juniors and for the agents they run, it is becoming safe. Field studies find AI helps the less experienced more: short-tenure developers gained 27% to 39%, long-tenure 8% to 13%. IBM, Cloudflare and Shopify are hiring more juniors. The counter-evidence is real, and I set it out. Much of what is read as AI taking jobs is older cost-cutting: in 2025, AI was cited for 4.5% of announced US job cuts. The real risk is learning, and many new junior jobs will be cross-function roles at the intersections.
+version: v0.14.379
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai, jobs, juniors, entry-level, interns, hiring, productivity, apprenticeship, jevons-paradox, labour-market, opinion, article
 status: published
@@ -13,7 +13,7 @@ status: published
 ## In short {#in-short}
 
 - **The myth.** AI does the junior work, so the junior jobs go.
-- **My view.** The drudge work goes. The junior job gets better, and there will be more of them.
+- **My view.** AI takes the tasks that did not matter. With guardrails in place, juniors get meaningful work earlier, and there will be more of them.
 - **AI helps juniors more.** Each field study here finds bigger gains among the less experienced. Short-tenure developers gained 27% to 39%; long-tenure, 8% to 13%.
 - **Some companies agree.** IBM is tripling US entry-level hiring; Cloudflare aims for 1,111 interns; Shopify grew its internship programme tenfold.
 - **The other side is real.** Stanford finds jobs for 22 to 25 year olds in exposed work 19% below trend, through fewer hires.
@@ -31,7 +31,11 @@ status: published
 
 The argument goes like this. Interns and junior developers used to do the first draft, the test, the boilerplate, the research summary, the slide. AI now does all of that, quickly and cheaply. So companies will need fewer juniors, and the entry-level job will go first.
 
-I want to call it a myth. It is the kind of idea that sounds obvious and is wrong in an important way. It assumes the junior job is the list of tasks juniors used to do. It is not. The junior job is how a company turns a person with potential into a person with judgement. The tasks were the means. If AI takes the dull tasks, the junior can be given the interesting ones earlier.
+I want to call it a myth. It is the kind of idea that sounds obvious and is wrong in an important way. It assumes the junior job is the list of tasks juniors used to do. It is not. The junior job is how a company turns a person with potential into a person with judgement. The tasks were the means. And I don't think it is the dull tasks that AI is taking. It is taking the non-important, non-relevant and non-consequential tasks. Dull ones are among them, but it is more than that.
+
+Why were juniors given those tasks in the first place? I think the problem was containment. Without guardrails and safeguards, it was not safe to give a junior meaningful, impactful work, so it was safer to give them work where a mistake did not matter.
+
+This is where our Agent Behaviour Policies and Licences to Operate help juniors too, both for the juniors themselves and for the agents and tools they operate. The containment that lets an agent be productive in a safe place, which I describe in [To focus an agent, contain it](/articles/to-focus-an-agent-contain-it.html), also lets a junior take on work that matters, with the paths drawn and the mistakes caught early. That can now be done safely, and it will be more and more. [The first Licences to Operate](/articles/the-first-licences-to-operate.html) shows what a licence looks like in practice.
 
 That is what we see in our own work. As I wrote in [the jobs that never scaled](/articles/jobs-that-never-scaled.html) and [hire people to lead the agents](/articles/hire-people-to-lead-the-agents.html), agents make roles scale that never could. The same is true at the entry level. A junior with a team of agents is not doing less; they are doing what a senior used to do, with help.
 
@@ -153,7 +157,7 @@ That is the design problem. Juniors need to use AI to understand, not only to pr
 
 ## What I would do {#do}
 
-!shot jm-new-job.webp | images/ | The junior job before and after AI: less drudge work, more ownership, with learning made deliberate. | 1600 | figure
+!shot jm-new-job.webp | images/ | The junior job before and after AI: fewer tasks that do not matter, more ownership, with learning made deliberate. | 1600 | figure
 
 - **1. Keep hiring juniors.** More of them, because each one is now worth more.
 - **2. Give them real work.** A product, a customer, a team of agents.

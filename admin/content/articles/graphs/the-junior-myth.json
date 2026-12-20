@@ -1,37 +1,147 @@
 {
  "slug": "the-junior-myth",
- "teaser": "AI takes the drudge work, not the junior job: the gains are bigger for juniors, IBM is tripling entry-level hiring, and the counter-evidence is set out too.",
- "topics": ["startups-and-strategy", "news-and-evidence", "agents-and-policy"],
+ "teaser": "AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.",
+ "topics": [
+  "startups-and-strategy",
+  "news-and-evidence",
+  "agents-and-policy"
+ ],
  "core_idea": "The idea that AI removes junior jobs mistakes the job for its tasks: AI helps the less experienced more, so a junior with AI can be given real responsibility earlier, and some employers are hiring more juniors because of it, while studies of young workers in exposed jobs show fewer hires and learning becomes the risk to design for.",
  "nodes": [
-  {"id": "myth", "label": "The junior myth", "kind": "claim", "summary": "AI does the junior work, so the jobs go."},
-  {"id": "gains", "label": "Bigger gains for juniors", "kind": "claim", "summary": "27% to 39% against 8% to 13%."},
-  {"id": "hire", "label": "Employers hiring more juniors", "kind": "example", "summary": "IBM, Cloudflare, Shopify."},
-  {"id": "against", "label": "Fewer young hires", "kind": "claim", "summary": "Stanford 19% below trend; Harvard 9%."},
-  {"id": "jevons", "label": "Cheaper work, more of it", "kind": "concept", "summary": "Tellers, spreadsheets, software."},
-  {"id": "learning", "label": "Learning by design", "kind": "method", "summary": "Use AI to understand, not only to produce."},
-  {"id": "waves", "label": "Cost-cutting waves", "kind": "claim", "summary": "AI cited for 4.5% of announced US cuts in 2025."},
-  {"id": "map", "label": "Juniors on a Wardley map", "kind": "concept", "summary": "Explorers, villagers and town planners each need juniors."},
-  {"id": "cells", "label": "Intersection roles", "kind": "claim", "summary": "Cross-function jobs that Agile Cells make scale."},
-  {"id": "available", "label": "Cheaper and available", "kind": "claim", "summary": "Juniors cost less, and many are experienced people starting again."}
+  {
+   "id": "myth",
+   "label": "The junior myth",
+   "kind": "claim",
+   "summary": "AI does the junior work, so the jobs go."
+  },
+  {
+   "id": "gains",
+   "label": "Bigger gains for juniors",
+   "kind": "claim",
+   "summary": "27% to 39% against 8% to 13%."
+  },
+  {
+   "id": "hire",
+   "label": "Employers hiring more juniors",
+   "kind": "example",
+   "summary": "IBM, Cloudflare, Shopify."
+  },
+  {
+   "id": "against",
+   "label": "Fewer young hires",
+   "kind": "claim",
+   "summary": "Stanford 19% below trend; Harvard 9%."
+  },
+  {
+   "id": "jevons",
+   "label": "Cheaper work, more of it",
+   "kind": "concept",
+   "summary": "Tellers, spreadsheets, software."
+  },
+  {
+   "id": "learning",
+   "label": "Learning by design",
+   "kind": "method",
+   "summary": "Use AI to understand, not only to produce."
+  },
+  {
+   "id": "waves",
+   "label": "Cost-cutting waves",
+   "kind": "claim",
+   "summary": "AI cited for 4.5% of announced US cuts in 2025."
+  },
+  {
+   "id": "map",
+   "label": "Juniors on a Wardley map",
+   "kind": "concept",
+   "summary": "Explorers, villagers and town planners each need juniors."
+  },
+  {
+   "id": "cells",
+   "label": "Intersection roles",
+   "kind": "claim",
+   "summary": "Cross-function jobs that Agile Cells make scale."
+  },
+  {
+   "id": "available",
+   "label": "Cheaper and available",
+   "kind": "claim",
+   "summary": "Juniors cost less, and many are experienced people starting again."
+  }
  ],
  "edges": [
-  {"from": "gains", "to": "myth", "rel": "contrasts"},
-  {"from": "hire", "to": "myth", "rel": "contrasts"},
-  {"from": "against", "to": "myth", "rel": "example-of"},
-  {"from": "jevons", "to": "hire", "rel": "extends"},
-  {"from": "learning", "to": "hire", "rel": "depends-on"},
-  {"from": "waves", "to": "against", "rel": "contrasts"},
-  {"from": "map", "to": "hire", "rel": "extends"},
-  {"from": "cells", "to": "map", "rel": "extends"},
-  {"from": "available", "to": "hire", "rel": "leads-to"}
+  {
+   "from": "gains",
+   "to": "myth",
+   "rel": "contrasts"
+  },
+  {
+   "from": "hire",
+   "to": "myth",
+   "rel": "contrasts"
+  },
+  {
+   "from": "against",
+   "to": "myth",
+   "rel": "example-of"
+  },
+  {
+   "from": "jevons",
+   "to": "hire",
+   "rel": "extends"
+  },
+  {
+   "from": "learning",
+   "to": "hire",
+   "rel": "depends-on"
+  },
+  {
+   "from": "waves",
+   "to": "against",
+   "rel": "contrasts"
+  },
+  {
+   "from": "map",
+   "to": "hire",
+   "rel": "extends"
+  },
+  {
+   "from": "cells",
+   "to": "map",
+   "rel": "extends"
+  },
+  {
+   "from": "available",
+   "to": "hire",
+   "rel": "leads-to"
+  }
  ],
  "links": {
-  "articles": ["jobs-that-never-scaled", "hire-people-to-lead-the-agents", "hire-humans-not-replace-them", "explorer-coding", "town-planners-for-mission-critical-code", "five-predictions-on-a-wardley-map", "generation-zx", "the-cell-is-the-unit", "the-cell-borrows-its-experts", "the-intersection"]
+  "articles": [
+   "jobs-that-never-scaled",
+   "hire-people-to-lead-the-agents",
+   "hire-humans-not-replace-them",
+   "explorer-coding",
+   "town-planners-for-mission-critical-code",
+   "five-predictions-on-a-wardley-map",
+   "generation-zx",
+   "the-cell-is-the-unit",
+   "the-cell-borrows-its-experts",
+   "the-intersection"
+  ]
  },
  "quotes": [
-  {"text": "plans to triple US entry-level hiring in 2026", "why": "IBM Think, March 2026."},
-  {"text": "output by 27% to 39% while long-tenure developers have smaller gains of 8% to 13%.", "why": "Cui, Demirer et al."},
-  {"text": "participants in the AI group scored 17% lower than those who coded by hand", "why": "Anthropic, January 2026."}
+  {
+   "text": "plans to triple US entry-level hiring in 2026",
+   "why": "IBM Think, March 2026."
+  },
+  {
+   "text": "output by 27% to 39% while long-tenure developers have smaller gains of 8% to 13%.",
+   "why": "Cui, Demirer et al."
+  },
+  {
+   "text": "participants in the AI group scored 17% lower than those who coded by hand",
+   "why": "Anthropic, January 2026."
+  }
  ]
 }

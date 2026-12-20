@@ -1,0 +1,156 @@
+{
+  "slug": "a-wikipedia-for-careers",
+  "teaser": "Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Our picture of success hides the non-linear paths people took; an open, Creative Commons Wikipedia for careers, built from interviews and historical records with agents and signed provenance, would give people frames of reference, show where they are on a path, and widen what counts as success beyond financial return.",
+  "nodes": [
+    {
+      "id": "bias",
+      "label": "Success written by the victors",
+      "kind": "claim",
+      "summary": "Survivorship bias applied to careers."
+    },
+    {
+      "id": "forest",
+      "label": "The forest hides its history",
+      "kind": "concept",
+      "summary": "Success overgrows the evidence of the path."
+    },
+    {
+      "id": "wfc",
+      "label": "Wikipedia for careers",
+      "kind": "artefact",
+      "summary": "Open record of real career paths."
+    },
+    {
+      "id": "frames",
+      "label": "Frames of reference",
+      "kind": "concept",
+      "summary": "See someone like you; see where you are."
+    },
+    {
+      "id": "wardley",
+      "label": "Success pulls you to repeat",
+      "kind": "claim",
+      "summary": "Explorer to villager and town planner."
+    },
+    {
+      "id": "agents",
+      "label": "Agent interviews at scale",
+      "kind": "method",
+      "summary": "Briefs, interviews, review, analysis."
+    },
+    {
+      "id": "prov",
+      "label": "Signed provenance",
+      "kind": "method",
+      "summary": "Every interview, analysis and consent signed."
+    }
+  ],
+  "edges": [
+    {
+      "from": "forest",
+      "to": "bias",
+      "rel": "extends"
+    },
+    {
+      "from": "wfc",
+      "to": "bias",
+      "rel": "answers"
+    },
+    {
+      "from": "frames",
+      "to": "wfc",
+      "rel": "depends-on"
+    },
+    {
+      "from": "wardley",
+      "to": "wfc",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agents",
+      "to": "wfc",
+      "rel": "produces"
+    },
+    {
+      "from": "prov",
+      "to": "agents",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-junior-myth",
+      "learning-is-not-a-passive-sport",
+      "hierarchy-is-not-power",
+      "a-web-of-trust-for-careers",
+      "a-career-website-not-a-cv"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The machine that made you successful does not want more exploring; it wants more of what made you successful in the first place.",
+      "why": "From the memo."
+    },
+    {
+      "text": "Success is not pure financial return.",
+      "why": "The wider definition."
+    }
+  ],
+  "figures": [
+    {
+      "file": "cm-concept.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-concept.webp",
+      "caption": "The plan from February: the overgrown path, and an open, community-built map of real careers. Made with NotebookLM.",
+      "kind": "figure"
+    },
+    {
+      "file": "cm-paths.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-paths.webp",
+      "caption": "The story told is a straight line; the path taken has doubts, a mentor, an \"irrelevant\" job and mistakes.",
+      "kind": "1600"
+    },
+    {
+      "file": "cm-forest.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-forest.webp",
+      "caption": "Pioneers, shrubs, then a canopy whose shade hides the struggle that came first. Made with NotebookLM.",
+      "kind": "figure"
+    },
+    {
+      "file": "cm-entry.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-entry.webp",
+      "caption": "Many routes into one career, drawn to illustrate the idea, not measured data. Made with NotebookLM.",
+      "kind": "figure"
+    },
+    {
+      "file": "cm-success.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-success.webp",
+      "caption": "Success pulls people from exploring to repeating what worked; the creative phase is often the part to capture.",
+      "kind": "1600"
+    },
+    {
+      "file": "cm-pipeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-pipeline.webp",
+      "caption": "The pipeline: agents help prepare, interview and analyse; people write the stories. Made with NotebookLM.",
+      "kind": "figure"
+    },
+    {
+      "file": "cm-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-loop.webp",
+      "caption": "The agent interview loop: brief, interview, write-up, the subject's own review, return. Made with NotebookLM.",
+      "kind": "figure"
+    },
+    {
+      "file": "cm-trust.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cm-trust.webp",
+      "caption": "A chain of custody: consent, transcript, analysis and review, each signed. Made with NotebookLM.",
+      "kind": "figure"
+    }
+  ]
+}
