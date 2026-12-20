@@ -1,6 +1,6 @@
 # Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent, sgit.ai
 
-> Two London studio chains have collapsed in the last three months, and it made me ask why studios still price the way they do. A reformer class costs the same to run with three people or twelve: the room, the machines and the teacher are paid either way. Yet we price per attendee and sell monthly plans that leave people either paying for classes they never take or wanting more than the plan allows. So I modelled it. A simulated studio with 12 beds and 41 classes a week, priced six ways, over three years. Monthly plans did earn more than a flat price per class, partly because 64% of member-months paid for classes that were not used, which is what researchers found in real gyms. Pricing each class by how busy it is evened the fill and beat a flat price. Last-minute discounts and a loyalty discount that grows with every visit you have ever made, and never resets, added little money on their own but kept more customers. Letting a friend you bring inherit your price was the step that moved the result, and it rests on an assumption about referrals that a studio would have to test. These are simulated numbers, not a studio's accounts, and the article says which assumption each result rests on.
+> Two London studio chains have collapsed in the last three months, and it made me ask why studios still price the way they do. A reformer class costs the same to run with three people or twelve: the room, the machines and the teacher are paid either way. Yet we price per attendee and sell monthly plans that leave people either paying for classes they never take or wanting more than the plan allows. So I modelled it. A simulated studio with 12 beds and 41 classes a week, priced six ways, over three years. Monthly plans did earn more than a flat price per class, partly because 64% of member-months paid for classes that were not used, which is what researchers found in real gyms. Pricing each class by how busy it is evened the fill and beat a flat price. Last-minute discounts and a loyalty discount that grows with every visit you have ever made, and never resets, added little money on their own but kept more customers. Letting a friend you bring inherit your price was the step that moved the result, and it rests on an assumption about referrals that a studio would have to test. An update adds what the first version missed: usage that rises and falls from month to month, members who cancel after a quiet month, and people who come back to Pilates after a break. With those in the model, monthly plans fell well behind every per-class price, though their income was steadier. These are simulated numbers, not a studio's accounts, and the article says which assumption each result rests on.
 
 *Source: <https://newsroom.sgit.ai/articles/price-the-class-not-the-month.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,9 +10,9 @@
 
 # Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money the fixed costs have already spent
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0](versions/price-the-class-not-the-month.md) · [newsroom v0.14.364](https://newsroom.sgit.ai/admin/versions.html) · pricingsubscriptionspilatesfitnessdynamic-pricingloyaltyreferralsyield-managementsimulationdata-analysisarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.1.0, 2 versions](versions/price-the-class-not-the-month.md) · [newsroom v0.14.364](https://newsroom.sgit.ai/admin/versions.html) · pricingsubscriptionspilatesfitnessdynamic-pricingloyaltyreferralsyield-managementsimulationdata-analysisarticle
 
-***Abstract:** Two London studio chains have collapsed in the last three months, and it made me ask why studios still price the way they do. A reformer class costs the same to run with three people or twelve: the room, the machines and the teacher are paid either way. Yet we price per attendee and sell monthly plans that leave people either paying for classes they never take or wanting more than the plan allows. So I modelled it. A simulated studio with 12 beds and 41 classes a week, priced six ways, over three years. Monthly plans did earn more than a flat price per class, partly because 64% of member-months paid for classes that were not used, which is what researchers found in real gyms. Pricing each class by how busy it is evened the fill and beat a flat price. Last-minute discounts and a loyalty discount that grows with every visit you have ever made, and never resets, added little money on their own but kept more customers. Letting a friend you bring inherit your price was the step that moved the result, and it rests on an assumption about referrals that a studio would have to test. These are simulated numbers, not a studio's accounts, and the article says which assumption each result rests on.*
+***Abstract:** Two London studio chains have collapsed in the last three months, and it made me ask why studios still price the way they do. A reformer class costs the same to run with three people or twelve: the room, the machines and the teacher are paid either way. Yet we price per attendee and sell monthly plans that leave people either paying for classes they never take or wanting more than the plan allows. So I modelled it. A simulated studio with 12 beds and 41 classes a week, priced six ways, over three years. Monthly plans did earn more than a flat price per class, partly because 64% of member-months paid for classes that were not used, which is what researchers found in real gyms. Pricing each class by how busy it is evened the fill and beat a flat price. Last-minute discounts and a loyalty discount that grows with every visit you have ever made, and never resets, added little money on their own but kept more customers. Letting a friend you bring inherit your price was the step that moved the result, and it rests on an assumption about referrals that a studio would have to test. An update adds what the first version missed: usage that rises and falls from month to month, members who cancel after a quiet month, and people who come back to Pilates after a break. With those in the model, monthly plans fell well behind every per-class price, though their income was steadier. These are simulated numbers, not a studio's accounts, and the article says which assumption each result rests on.*
 
 ## In short
 
@@ -22,6 +22,8 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-18 · [article v1.0.0
 - **Pricing each class by how busy it is evened the fill.** Every slot ended near 80% full, and it beat a flat price by about £18k a year.
 - **Lifetime loyalty and last-minute spots kept customers more than they made money.** Their value is retention.
 - **Friends who inherit your price moved the result.** £245k against £200k for monthly plans, with three times the customers, if referrals really rise.
+- **Usage swings from month to month, and that hurts plans.** With peaks, dips, quiet-month cancellations and returns in the model, plans fell to £100k against £208k to £248k for per-class pricing. Their income was steadier.
+- **Pilates demand is growing where booking is flexible.** ClassPass recorded 21.2 million Pilates reservations in 2026 to early October, up 39%.
 - **This is a model, not a studio's accounts.** Each result names the assumption it rests on.
 Half past twelve on a weekday: rent, machines and teacher cost what they cost at seven. Made with Nano Banana 3.
 
@@ -86,9 +88,9 @@ The six models, each adding to the one before from the third on:
 
 Year three, simulated: monthly plans £200k, flat £172k, the full package with friends £245k.
 
-**Monthly plans beat a flat price, and part of the reason is classes nobody took.** Plans made £200k of contribution in year three, after fixed and marketing costs, against £172k for a flat £22. In 64% of member-months, the member paid more than the cheapest option would have cost for the classes they took. But the plans ended with 245 customers, against 408 on a flat price, because overpaying and hitting the cap drove people away.
+**Monthly plans beat a flat price, and part of the reason is classes nobody took.** Plans made £200k of contribution in year three, after fixed and marketing costs, against £172k for a flat £22. In 64% of member-months, the member paid more than paying per class or a smaller plan would have cost for the classes they took. But the plans ended with 245 customers, against 408 on a flat price, because overpaying and hitting the cap drove people away.
 
-**Pricing by how busy the class is evened out the fill.** With a flat price, the 7:00 weekday class was 92% full and the 12:30 class 53%, while busy classes turned people away. The engine moved prices until every slot sat near 80% full, and in this model it needed less than £3 between the cheapest and dearest slots to do it. It made £191k, about £18k a year more than the flat price, which is in line with the revenue gains reported for yield management. It did not beat the monthly plans on its own.
+**Pricing by how busy the class is evened out the fill.** With a flat price, the 7:00 weekday class was 92% full and the 12:30 class 53%, while busy classes turned people away. The engine moved prices until every slot sat near 80% full, and in this model it needed a price spread of less than £3 across the slots to do it. It made £191k, about £18k a year more than the flat price, which is in line with the revenue gains reported for yield management. It did not beat the monthly plans on its own.
 
 Flat price: 7am is 92% full, midday 53%. Priced by busyness, each class ends near 80%.
 
@@ -113,6 +115,51 @@ Two things hold across the runs. Pricing each class by how busy it is fills the 
 
 Bring a friend and they start at your price; the visits you have both made carry forward. Made with Nano Banana 3.
 
+## Peaks, dips and break-ups
+
+*Added on 20 December 2026.*
+
+The first version of this model gave every customer the same number of visits in every month. Real people don't work like that, and I know it from my own experience.
+
+I was a Ten customer for a while, and I used it quite a lot. Then I stopped, because I felt I was being charged the full price all the time, whatever kind of month I was having. That is how they lost me. And as with other subscriptions I have cancelled, I did not go back.
+
+Ending a subscription is a small break-up, and break-ups are hard to undo. A customer who pays per class has busy months and quiet months too, but a quiet month costs them little, so there is nothing to break up with. When they pick Pilates up again after a dip, the studio they already know is where they go.
+
+**The demand is there, and it books flexibly.** ClassPass recorded 21.2 million Pilates reservations between 1 January and 9 October 2026, up 39% on the year before. Pilates made up 44% of first-time class bookings on the app, up from 36% in 2025, and more than 19 million of the reservations were repeat bookings. ClassPass has priced classes dynamically since 2018, so its users can book an off-peak time or a quieter class for less, and they book class by class rather than commit to a month. That does not make them disloyal: Mindbody says in a guide for studios that after their third month on the app, 90% of ClassPass users' bookings are at their favourite studios.
+
+**Usage rises and falls with the season.** Placer.ai found US gym visits in January 2024 were 22.1% higher than in December 2023. Health Club Management notes that summer is traditionally quieter, with many customers on holiday, and PureGym says the majority of its members join in January, February and March.
+
+**Members on a plan keep paying through the dips, then leave.** In DellaVigna and Malmendier's data, members waited on average 2.31 full months between their last visit and cancelling.
+
+**When people leave, many stop altogether.** In a survey of lapsed gym members by Teresa Hurley of the Dublin Institute of Technology, 85% had not joined another club, and 54% said they would consider rejoining the same club, given an incentive such as a lower price.
+
+**A pause is not a goodbye.** The subscription billing company Recurly reports that nearly two-thirds of subscribers who pause resume billing within 90 days. In a Zuora and Harris Poll survey, 36% of consumers said they had cancelled and rejoined the same service within a year, and 78% wanted the option to pause. Alberto López, in the Journal of Consumer Behaviour, found that the better a brand break-up goes, the more likely people are to come back. A Glofox guide to Pilates memberships puts it plainly: "A client who pauses and returns is still your client."
+
+Back after a break: the studio you know, where your visits still count. Made with Nano Banana 3.
+
+So I added four things to the model. They are assumptions, informed by the sources above but not measured in a studio:
+
+- **Seasons:** each four-week month has its own demand, about a third above average in January, a fifth below in August and a quarter below over Christmas.
+- **Life:** in any month a customer has a 15% chance of a quiet month at a fifth of their usual visits. Other months vary around their usual rate, so the average over a year is unchanged.
+- **Quiet months on a plan:** a member who uses less than half of what their plan covers is 8 percentage points more likely to cancel that month.
+- **Coming back:** each month, 3% of lapsed customers take up Pilates again. Someone who cancelled a plan comes back to the same studio 30% of the time; someone who paid per class and drifted away, 70%. Either way, their lifetime visits still count.
+With months that swing, plans fall from £200k to £140k; add quiet-month cancels and returns, £100k.
+
+**Swings alone take away the plans' lead.** With usage varying from month to month and nothing else changed, monthly plans fall from £200k to £140k of year-three contribution, behind the flat price (£166k), pricing by busyness (£183k) and the full package (£236k). Much of that fall comes from rules already in the original model: members who overpay or hit their cap are more likely to leave, and swings make both happen more often.
+
+**Add quiet-month cancellations and the break-up gap, and plans fall to £100k,** against £218k for a flat price, £208k priced by busyness and £248k for the full package. The plans end year three with 177 customers; the flat price with 485. In these runs, pricing by busyness no longer beats the flat price, because customers coming back fill quiet slots at the flat price too.
+
+I tested these assumptions as well:
+
+- **If the break-up gap is not real,** and people come back to the same studio half the time whichever way they paid, plans make £140k, still behind every per-class model (£197k to £254k).
+- **Without the extra cancellations after a quiet month,** plans make £196k, level with lifetime loyalty (£194k) and behind the flat price (£218k).
+- **If people come back but usage does not swing,** plans make £237k, ahead of every per-class model except the full package with friends (£260k). Returns on their own favour plans; it is the swings that turn the result.
+Plans bring in about £28k every month; per-class revenue peaks in January and dips in August and December.
+
+**Plans do give steadier income.** Monthly plans brought in between £27k and £29k in every four-week month of year three. Per-class revenue moved with the season: priced by busyness, from about £42k in January to £29k at the end of December; with the full package, from £47k to £34k. A studio that prices per class needs a cash buffer for the quiet months, and that is a real point in the plans' favour.
+
+What it comes down to is how a quiet month feels. On a plan, it feels like paying full price for nothing, and that is when people leave. Priced per class, a quiet month costs the customer little, and the customer is still yours when their busy month comes back.
+
 ## The engine is the easy part now
 
 A few years ago, a price for every class, every customer and every hour would have needed a pricing team and a bespoke system. Today it is a small engine: a booking history, a rule for each slot, a running count of each customer's lifetime visits and who brought them, and an agent that can explain to a customer why this class costs £19 and that one £24.
@@ -128,11 +175,13 @@ And it can be tested before anyone bets the studio on it. A studio could run the
 - **Some inputs are second-hand.** The 12-bed class size, UK prices and the teacher fee come from industry websites, not independent surveys.
 - **The referral and lock-in effects are assumptions.** They drive the large gains and would need to be measured in a real studio.
 - **The model does not add classes** when demand outgrows the studio, or model competitors changing their prices.
+- **The swings and return rates are assumptions.** The seasonal pattern draws on US and UK gym data, the return figures come from general subscription surveys and a billing company's own data, and the 30% against 70% split for coming back to the same studio is a guess to test, not a measured number.
+- **The ClassPass figures come via trade press.** ClassPass's own pages could not be fetched.
 - **The DellaVigna and Malmendier data are from three US clubs between 1997 and 2001.** The referral study is of a German bank.
 
 ## Sources
 
-Checked on 18 December 2026.
+Checked on 18 December 2026; sources for the update checked on 20 December 2026.
 
 - Health Club Management, Common Bond shuts all studios, 24 September 2026: [healthclubmanagement.co.uk](https://www.healthclubmanagement.co.uk/health-club-management-news/Common-Bond-shuts-all-studios-until-further-notice-amid-reports-of-delayed-instructor-payments/363672)
 - Companies House, Common Bond Ltd insolvency record (winding up from 26 October 2026): [gov.uk](https://find-and-update.company-information.service.gov.uk/company/16523903/insolvency)
@@ -145,6 +194,18 @@ Checked on 18 December 2026.
 - Kimes, Yield management, Journal of Operations Management, 1989: [doi.org](https://doi.org/10.1016/0272-6963(89)90035-1)
 - Van Ryzin and Talluri, An introduction to revenue management, INFORMS tutorial, 2005: [columbia.edu](https://business.columbia.edu/sites/default/files-efs/pubfiles/3958/Tutorials2005-chapter06.pdf)
 - TechCrunch, ClassPass introduces credits, 2018: [techcrunch.com](https://techcrunch.com/2018/03/01/classpass-introduces-credits/)
+- Athletech News, ClassPass Pilates data for 2026: [athletechnews.com](https://athletechnews.com/pilates-still-reigns-supreme-strength-training-gains-ground-classpass-data-shows/)
+- Health Club Management, ClassPass dynamic pricing since 2018: [healthclubmanagement.co.uk](https://www.healthclubmanagement.co.uk/health-club-management-features/Everyones-talking-about-Dynamic-pricing/36324)
+- Mindbody, ClassPass users and favourite studios: [mindbodyonline.com](https://www.mindbodyonline.com/business/education/blog/classpass-mythbusters-5-things-you-wish-you-knew-about-wellness-experience)
+- Placer.ai, US gym visits in January 2024: [placer.ai](https://www.placer.ai/anchor/articles/fitness-a-strong-start-to-2024)
+- Health Club Management, summer as a quieter time: [healthclubmanagement.co.uk](https://www.healthclubmanagement.co.uk/health-club-management-features/Everyones-talking-about-The-bounceback/35245)
+- PureGym, Q1 2025 report: [q4cdn.com](https://s25.q4cdn.com/171963401/files/doc_events/2025/05/1/PureGym-Q125-Report-VF.pdf)
+- Health Club Management, engaging ex-members (Hurley's survey): [healthclubmanagement.co.uk](https://www.healthclubmanagement.co.uk/health-club-management-features/Everyones-talking-about-Engaging-ex-members/29177)
+- RTÉ Brainstorm, lapsed gym members, 2022: [rte.ie](https://www.rte.ie/brainstorm/2022/0912/1321916-lapsed-gym-memberships)
+- Recurly, subscription pause: [recurly.com](https://docs.recurly.com/recurly-subscriptions/docs/navigate-retain-subscription-pause-why-it-matters)
+- Zuora, subscribers who pause: [zuora.com](https://www.zuora.com/?p=275201)
+- López, Can we get back together? Measuring brand relationship breakup, Journal of Consumer Behaviour, 2020: [doi.org](https://doi.org/10.1002/cb.1895)
+- Glofox, Pilates membership blueprints, 2026: [glofox.com](https://www.glofox.com/wp-content/uploads/2026/06/Pilates-Membership-Blueprints.pdf)
 - PureGym London Greenwich prices: [puregym.com](https://www.puregym.com/gyms/london-greenwich/)
 - Reformer class prices in the UK: [reformerpilates.com](https://www.reformerpilates.com/studio-owner/reformer-pilates-class-prices)
 - Class size (Balanced Body data, cited second-hand): [smarthealthclubs.com](https://smarthealthclubs.com/blog/how-much-should-pilates-classes-cost-in-2026-studio-reformer-private-sessions/)

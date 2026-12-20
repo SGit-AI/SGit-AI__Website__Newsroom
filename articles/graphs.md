@@ -365,12 +365,12 @@ builds on [Open source what you build, even while you are employed: nobody copie
 
 2026-12-18 · Startups & strategyNews & evidence
 
-Studios have fixed costs per class but price per person and by the month; a simulation shows monthly plans earn partly from unused classes, pricing by busyness evens the fill and beats a flat price, lifetime loyalty and last-minute spots mainly retain customers, and letting friends inherit your price moves the result if referrals really rise.
+Studios have fixed costs per class but price per person and by the month; a simulation shows monthly plans earn partly from unused classes, pricing by busyness evens the fill and beats a flat price, lifetime loyalty and last-minute spots mainly retain customers, and letting friends inherit your price moves the result if referrals really rise.; an update shows that when usage swings month to month and quiet months push members to cancel, plans fall behind every per-class price, though their income is steadier.
 
 *[diagram]*
 **concept**claim**method**artefact**example
 
-**7 nodes, 6 edges**
+**8 nodes, 7 edges**
 
 - **Fixed costs per class** (concept) Rent, machines and teacher are paid either way.
 - **Monthly plans** (claim) Earn partly from classes nobody takes.
@@ -379,6 +379,7 @@ Studios have fixed costs per class but price per person and by the month; a simu
 - **Friends inherit your price** (method) Referrals accumulate and cost less than adverts.
 - **Simulated studio** (artefact) 12 beds, 41 classes, six pricing models.
 - **Two chains collapsed** (example) Common Bond and Ten, 2026.
+- **Months that swing** (claim) Quiet months on a plan lead to cancelling.
 
 > All Common Bond studios are closed until further notice. Common Bond email to customers, via Health Club Management.
 

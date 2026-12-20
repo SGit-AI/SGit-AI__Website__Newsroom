@@ -4,8 +4,8 @@
  "sections": {
   "in-short": {
    "line": "Studio costs are fixed per class but prices are per person; a simulated studio compares six ways to price it.",
-   "para": "Pricing by busyness evens the fill; friends who inherit your price move the result, if referrals rise.",
-   "hash": "1b3280aac845"
+   "para": "Pricing by busyness evens the fill; when usage swings month to month, plans fall behind every per-class price.",
+   "hash": "c4985c5bfd9e"
   },
   "bust": {
    "line": "Common Bond closed all studios in September 2026 and Ten Health & Fitness went into administration in December.",
@@ -30,12 +30,17 @@
   "results": {
    "line": "Plans £200k, flat £172k, busyness £191k, full package with friends £245k, in simulated year three.",
    "para": "Lifetime loyalty and last-minute spots keep customers more than they earn.",
-   "hash": "bb9d3b8cfe05"
+   "hash": "57b775276c50"
   },
   "assumptions": {
    "line": "Changing one assumption at a time shows plans lead only through unused classes and low churn.",
    "para": "Busyness pricing fills the studio more evenly in every run.",
    "hash": "5217977192d9"
+  },
+  "swings": {
+   "line": "Usage swings month to month; with quiet-month cancels and returns, plans fall to £100k against £208k to £248k.",
+   "para": "ClassPass Pilates bookings rose 39%; lapsed members rarely join elsewhere; plans keep steadier income.",
+   "hash": "db1472fb3032"
   },
   "engine": {
    "line": "A per-class, per-customer price engine is now a small piece of software that can explain itself.",
@@ -43,14 +48,14 @@
    "hash": "9847f91e36ac"
   },
   "limits": {
-   "line": "Simulated numbers, second-hand industry inputs, and assumed referral and lock-in effects.",
+   "line": "Simulated numbers, second-hand industry inputs, and assumed referral and lock-in effects; the swings and return rates are assumptions too.",
    "para": "It does not explain why either chain failed.",
-   "hash": "08a68f532c44"
+   "hash": "942e969f656f"
   },
   "sources": {
    "line": "Health Club Management, Companies House, DellaVigna and Malmendier, Schmitt et al., Reichheld, Kimes, Talluri and van Ryzin.",
-   "para": "Checked on 18 December 2026.",
-   "hash": "8ae4094f14a6"
+   "para": "Checked on 18 December 2026; update sources (ClassPass, Placer.ai, Recurly, Zuora, López) checked on 20 December.",
+   "hash": "396445b57d3f"
   }
  }
 }
