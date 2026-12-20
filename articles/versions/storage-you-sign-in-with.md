@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,305 | +564 / −249 words; 8 changed, 11 added, 7 removed paragraphs | this release | [what changed](storage-you-sign-in-with/v1.1.0.md) · [current](../storage-you-sign-in-with.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,305 | +564 / −249 words; 8 changed, 11 added, 7 removed paragraphs | [`aad843e71`](https://github.com/SGit-AI/SGit-AI__Website/commit/aad843e7110c3c9dfc72cf72a8892ad0e43f7f3c) | [what changed](storage-you-sign-in-with/v1.1.0.md) · [current](../storage-you-sign-in-with.md) |
 | **v1.0.0** | 2026-12-19 | published | 1,990 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) |  |
 
 [← Back to the article](../storage-you-sign-in-with.md) · [All articles](../index.md)

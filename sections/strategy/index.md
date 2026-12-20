@@ -7,7 +7,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 ## December 2026
 
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](../../articles/the-junior-myth.md), 2026-12-19, 9 min.
-- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../../articles/where-send-fits.md), 2026-12-19, 8 min.
+- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../../articles/where-send-fits.md), 2026-12-19, 10 min.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](../../articles/storage-you-sign-in-with.md), 2026-12-19, 10 min.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](../../articles/send-with-no-server-of-ours.md), 2026-12-19, 8 min.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](../../articles/a-threat-model-for-send.md), 2026-12-19, 10 min.

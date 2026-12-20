@@ -55,7 +55,7 @@ Across file transfer, one-time secret and agent secret tools, encryption splits 
 *[diagram]*
 **concept**claim**example
 
-**6 nodes, 5 edges**
+**7 nodes, 6 edges**
 
 - **Free limits** (claim) 2 GB to 50 GB; links last up to 30 days.
 - **Who holds the keys** (concept) Big services hold them; a smaller group is end-to-end.
@@ -63,6 +63,7 @@ Across file transfer, one-time secret and agent secret tools, encryption splits 
 - **Agent secret tools** (example) MCP servers for secrets.
 - **The empty corner** (claim) End-to-end and in your own account.
 - **Two lessons** (example) Firefox Send abuse; WeTransfer terms.
+- **SG/Send today** (example) Folders, 10 GB, gallery, secrets and vaults; ciphertext on our servers.
 
 > some abusive users were beginning to use Send to ship malware Mozilla, September 2020.
 

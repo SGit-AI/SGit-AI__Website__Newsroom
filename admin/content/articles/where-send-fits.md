@@ -3,7 +3,7 @@ title: Where Send fits: file sizes, encryption, storage, expiry and experience a
 date: 2026-12-19
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Before we relaunch send.sgit.ai, I wanted to see where it fits: what the others offer on file size, encryption, storage and experience, and where there is room for something different. This is that map, from each service's own pages, read on 19 December 2026. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap I think the new send.sgit.ai can take: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.
+summary: Before we relaunch send.sgit.ai, I wanted to see where it fits: what the others offer on file size, encryption, storage and experience, and where there is room for something different. This is that map, from each service's own pages, read on 19 December 2026, starting with what we already have: SG/Send, live at send.sgraph.ai since February, already sends many files and whole folders, up to 10 GB, with a gallery, a folder view and secrets, and keeps files in vaults. What it does not do yet is keep the ciphertext off our servers. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap I think the new send.sgit.ai can take: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.
 version: v0.14.370
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, file-sharing, secret-sharing, competitive-analysis, wetransfer, swisstransfer, wormhole, proton, bitwarden, end-to-end-encryption, agents, article
@@ -12,6 +12,7 @@ status: published
 
 ## In short {#in-short}
 
+- **What we have today.** SG/Send sends many files and whole folders, up to 10 GB, with folder and gallery views, secrets and vaults.
 - **Sizes.** Free tiers run from 2 GB to 50 GB per transfer; links last from a day to 30 days.
 - **Encryption splits the market.** The big transfer services hold the keys; a smaller group is end-to-end encrypted.
 - **Storage does not.** Every service here stores the file on its own servers.
@@ -26,9 +27,36 @@ status: published
 
 For the relaunch described in [Send, with no server of ours](/articles/send-with-no-server-of-ours.html), I wanted a competitive analysis: how the others compare on file sizes, on documents and on the experience of sending and opening. We read each service's own pages on 19 December 2026 and noted five things: the free size limit, how long a link lasts, whether the service describes end-to-end encryption, where the file is stored, and what it costs to send. Paid prices change often and several pages showed them only after a click, so we give prices only where the page stated them.
 
+## What Send already does {#today}
+
+Before comparing, I would like to be clear about what we already have, because the relaunch builds on it rather than starting again. SG/Send went live at send.sgraph.ai in February 2026, and its development version at dev.send.sgraph.ai shows where it has got to. It is a lot more than a one-file service.
+
+!shot ws-today.webp | images/ | SG/Send today: folders and 10 GB files, three ways to open, secrets, vaults; the ciphertext is on our servers. | 1600 | figure
+
+**Sending.**
+
+- **Many files and whole folders.** Drop a folder and the browser reads the whole tree and packs it into one zip before encrypting, with a choice of compression and whether to keep empty or hidden folders.
+- **Large files.** Up to 5 MB goes up in one request. Above that the browser uploads the encrypted file in parts, five at a time, straight to storage, up to 10 GB per transfer in the interface.
+- **Encrypted in the browser.** AES-256-GCM, with the file name and details inside the ciphertext. The key never leaves the device.
+- **Three ways to share.** A short token the recipient types on the site, with the key sent separately; one link with the key in it; or the link and the key through two different channels.
+- **Secrets as well as files.** The newer share page has a secret tab: a piece of text with a limit on views and an expiry of an hour, a day, a week or none, and a link to destroy it.
+
+**Opening.**
+
+- **Three ways to see what was sent.** A folder view with inline preview, a gallery with thumbnails, or a plain download. The sender chooses; for folders the folder view is the default.
+- **No account and no cookies.** The recipient opens a link or types a token; there are no cookies and no tracking.
+- **Seventeen locales** in the v0.3 interface.
+
+**Keeping.**
+
+- **Vaults.** vault.sgraph.ai opens a vault in the browser: many files, versioned, editable, with HTML apps that run inside the vault and an AI chat beside it. sgit clones the same vault from the command line.
+- **Your own copy.** The code is open source under Apache 2.0, and the service runs as a container image as well as on AWS Lambda.
+
+So the comparison below is not starting from zero. On size, folders, the ways to open and encryption, SG/Send already sits with the end-to-end services. Where it is like all of them is storage: today the ciphertext sits on servers we run, and sending needs an access token during the beta. That is the part the relaunch changes. send.sgit.ai, the newer front end on the same server and link format, does not carry folders, large uploads, the gallery, secrets or the locales yet; its own page lists them as proposed.
+
 ## File sizes and expiry {#sizes}
 
-!shot ws-sizes.webp | images/ | Free per-transfer limits from each service's own page; Wormhole goes peer-to-peer above 5 GB. | 1600 | figure
+!shot ws-sizes.webp | images/ | Per-transfer limits from each service's own page; SG/Send's 10 GB needs a beta access token. | 1600 | figure
 
 - **WeTransfer.** Free: "up to 3 GB per transfer", "up to 10 transfers (or 3 GB total)" in 30 days, and "links that stay active for up to 3 days".
 - **SwissTransfer.** "Envoyez jusqu'à 50 Go" (send up to 50 GB), with "Validité du transfert jusqu'à 30 jours" (valid up to 30 days).
@@ -40,19 +68,20 @@ For the relaunch described in [Send, with no server of ours](/articles/send-with
 - **Dropbox Transfer.** 2 GB on Basic, 50 GB on Plus and Family, 100 GB on Standard and above; Basic transfers last 7 days.
 - **Proton Drive.** 5 GB of free storage, and its page on large files offers sharing "with no file size limits".
 - **timvisee Send.** The open-source continuation of Firefox Send runs on community servers; send.vis.ee takes 2.5 GiB for 3 days.
+- **SG/Send today.** Up to 10 GB per transfer, files or whole folders, with a beta access token.
 - **send.sgit.ai today.** One-off transfers under 4 MB, and larger ones in a vault.
 
 The new send.sgit.ai has no limit of its own. The file sits in the sender's Google Drive, so the limits are Google's: files "Up to 5 TB", and up to 15 GB of free storage per Google account. The link lasts until the sender deletes the file or the app's expiry removes it.
 
 ## Encryption and storage {#encryption}
 
-!shot ws-quad.webp | images/ | Who stores the file, and who can read it: every service here keeps files on its own servers. | 1600 | figure
+!shot ws-quad.webp | images/ | Who stores the file, and who can read it: SG/Send today sits with the end-to-end services. | 1600 | figure
 
 The services fall into two groups on encryption, and one group on storage.
 
 - **They hold the keys.** WeTransfer describes files "encrypted in transit and at rest", which protects against theft from the disk, not against the service itself. SwissTransfer is direct: "Il ne s'agit pas d'un chiffrement de bout en bout" (it is not end-to-end encryption). TransferNow describes AES-256 at rest.
 - **End-to-end.** Wormhole uses 128-bit AES with the key after the # in the link, and promises "No ads. No trackers." Tresorit says "Tresorit does not hold the encryption keys". Proton Drive, Internxt and Bitwarden Send describe end-to-end encryption.
-- **Storage.** Every one of them stores the file, or the ciphertext, on servers it runs. Dropbox Transfer and a Google Drive share use the sender's own account, but neither encrypts the file so that the provider cannot read it.
+- **Storage.** Every one of them stores the file, or the ciphertext, on servers it runs, and so does SG/Send today. Dropbox Transfer and a Google Drive share use the sender's own account, but neither encrypts the file so that the provider cannot read it.
 
 That is the corner I would like the new send.sgit.ai to sit in: encrypted in the browser, so the provider cannot read it, and stored in the sender's own account, so we do not hold it.
 
@@ -84,6 +113,7 @@ This is where my idea for Send fits. I would like an agent to be able to go to s
 
 The experience gap is smaller than the encryption gap.
 
+- **Folders and how they open.** SG/Send already lets the sender choose how a folder arrives: browsable with previews, as a gallery, or as one zip.
 - **No account to send.** WeTransfer, Smash, SwissTransfer and Wormhole let anyone send without signing up. The new send.sgit.ai asks for a Google sign-in, which is one step more, and also the step that limits abuse.
 - **No account to open.** All of them, and send.sgit.ai, let the recipient open without an account.
 - **Links with the key in them.** Wormhole and Yopass already put the key after the #, so a recipient sees the same shape of link.
@@ -113,4 +143,5 @@ Mordor Intelligence puts managed file transfer at "USD 2.19 billion" in 2025, gr
 - Agents: [Volta Notes](https://voltanotes.com/agents/), [passwd.page](https://passwd.page/), [CredenShare](https://credenshare.io/solutions/ai-agents), [Shhhs](https://shhhs.net/)
 - Lessons: [Mozilla, 2020](https://blog.mozilla.org/blog/2020/09/17/update-on-firefox-send-and-firefox-notes/), [Wikipedia](https://en.wikipedia.org/wiki/Firefox_Send), [The Register](https://www.theregister.com/2025/07/18/llm_products_terms_of_service/)
 - Market: [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/managed-file-transfer-market)
-- send.sgit.ai: [home](https://send.sgit.ai/), [reality](https://send.sgit.ai/about/reality/)
+- send.sgit.ai: [home](https://send.sgit.ai/), [reality](https://send.sgit.ai/about/reality/), [from send.sgraph.ai](https://send.sgit.ai/learn/from-sgraph/)
+- SG/Send: [live service](https://send.sgraph.ai/en-gb/), [development version](https://dev.send.sgraph.ai/en-gb/) and its [upload constants](https://dev.send.sgraph.ai/_common/js/components/send-upload/upload-constants.js), [vault browser](https://vault.sgraph.ai/en-gb/), [reality file](https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/dev/team/roles/librarian/reality/index.md), read on 20 December 2026

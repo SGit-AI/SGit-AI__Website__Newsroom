@@ -272,15 +272,21 @@
           "kind": "figure"
         },
         {
+          "file": "ws-today.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ws-today.webp",
+          "caption": "SG/Send today: folders and 10 GB files, three ways to open, secrets, vaults; the ciphertext is on our servers.",
+          "kind": "1600"
+        },
+        {
           "file": "ws-sizes.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ws-sizes.webp",
-          "caption": "Free per-transfer limits from each service's own page; Wormhole goes peer-to-peer above 5 GB.",
+          "caption": "Per-transfer limits from each service's own page; SG/Send's 10 GB needs a beta access token.",
           "kind": "1600"
         },
         {
           "file": "ws-quad.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ws-quad.webp",
-          "caption": "Who stores the file, and who can read it: every service here keeps files on its own servers.",
+          "caption": "Who stores the file, and who can read it: SG/Send today sits with the end-to-end services.",
           "kind": "1600"
         },
         {
@@ -334,6 +340,12 @@
             "label": "Two lessons",
             "kind": "example",
             "summary": "Firefox Send abuse; WeTransfer terms."
+          },
+          {
+            "id": "sgsend",
+            "label": "SG/Send today",
+            "kind": "example",
+            "summary": "Folders, 10 GB, gallery, secrets and vaults; ciphertext on our servers."
           }
         ],
         "edges": [
@@ -361,6 +373,11 @@
             "from": "sizes",
             "to": "storage",
             "rel": "depends-on"
+          },
+          {
+            "from": "sgsend",
+            "to": "storage",
+            "rel": "example-of"
           }
         ],
         "links": {
