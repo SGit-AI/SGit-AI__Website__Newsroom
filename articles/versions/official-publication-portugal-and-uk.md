@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,340 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](official-publication-portugal-and-uk/v1.1.0.md) · [current](../official-publication-portugal-and-uk.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,340 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) | [what changed](official-publication-portugal-and-uk/v1.1.0.md) · [current](../official-publication-portugal-and-uk.md) |
 | **v1.0.0** | 2026-12-11 | published | 2,341 | first published | [`09f3cbf9b`](https://github.com/SGit-AI/SGit-AI__Website/commit/09f3cbf9b26f3f7a7e4463a0fc2f352fbde71473) |  |
 
 [← Back to the article](../official-publication-portugal-and-uk.md) · [All articles](../index.md)

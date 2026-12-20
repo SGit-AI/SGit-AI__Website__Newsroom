@@ -10,7 +10,7 @@
 
 # The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/the-maker-holds-the-customer.md) · [newsroom v0.14.380](https://newsroom.sgit.ai/admin/versions.html) · supply-chainfarmerscraftsmendirect-salesagentscapital-to-talentstrategyopinionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/the-maker-holds-the-customer.md) · [newsroom v0.14.380](https://newsroom.sgit.ai/admin/versions.html) · supply-chainfarmerscraftsmendirect-salesagentscapital-to-talentstrategyopinionarticle
 
 ***Abstract:** For a long time the supply chain controlled the product, because it was the only one with access to the customers. That was not a conspiracy. It was the model: a buyer who owns the relationship with the customer has no reason to connect that customer to the maker, so it never did. The result is a chain that squeezes the people at the start of it, in Spain's public breakdown down to six cents a kilo of olive oil for the grower. In the same way that value is moving from capital to talent, I think control can move from the supply chain to the maker. Agents can run the website, the orders, the logistics and the relationships that used to need a chain, and on-demand production removes much of the risk. Supply chains will still exist, but they should compete for the maker's product, not control it.*
 
@@ -81,6 +81,7 @@ Ours:
 - [from capital to talent](from-capital-to-talent.md)
 - [the product is the experiment](the-product-is-the-experiment.md)
 - [a factory for makers](a-factory-for-makers.md)
+- [what already exists for the farmer](what-already-exists-for-the-farmer.md)
 - [when the customer becomes the commodity](when-the-customer-becomes-the-commodity.md)
 
 ## Threads
@@ -93,10 +94,12 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-ma
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](the-product-is-the-experiment.md) Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](a-factory-for-makers.md) The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](what-already-exists-for-the-farmer.md) Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
 - [When the customer becomes the commodity: where your customer sits on your Wardley map, why Google and Amazon lost my trust, and why local delivery should be infrastructure](when-the-customer-becomes-the-commodity.md) Put your customer on your Wardley map. Google and Amazon moved theirs to commodity and lost trust; airports moved back. Local delivery should be infrastructure.
 
 ### Continued by
 
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](what-already-exists-for-the-farmer.md) Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](the-product-is-the-experiment.md) Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](from-the-can-to-the-table.md) 400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](a-factory-for-makers.md) The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.

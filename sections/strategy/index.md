@@ -2,16 +2,17 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-299 articles, newest first.
+300 articles, newest first.
 
 ## December 2026
 
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](../../articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](../../articles/the-product-is-the-experiment.md), 2026-12-20, 5 min.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](../../articles/the-maker-holds-the-customer.md), 2026-12-20, 5 min.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](../../articles/from-the-can-to-the-table.md), 2026-12-20, 21 min.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](../../articles/a-factory-for-makers.md), 2026-12-20, 5 min.
 - [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](../../articles/a-wikipedia-for-careers.md), 2026-12-20, 9 min.
-- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](../../articles/github-issues-as-our-coordination-layer.md), 2026-12-20, 7 min.
+- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](../../articles/github-issues-as-our-coordination-layer.md), 2026-12-20, 8 min.
 - [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](../../articles/learning-is-not-a-passive-sport.md), 2026-12-20, 6 min.
 - [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](../../articles/hierarchy-is-not-power.md), 2026-12-20, 4 min.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](../../articles/move-the-qr-code-not-the-key.md), 2026-12-20, 11 min.

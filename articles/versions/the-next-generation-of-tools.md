@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,006 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-next-generation-of-tools/v1.1.0.md) · [current](../the-next-generation-of-tools.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,006 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) | [what changed](the-next-generation-of-tools/v1.1.0.md) · [current](../the-next-generation-of-tools.md) |
 | **v1.0.0** | 2026-12-01 | published | 2,007 | first published | [`1026f6927`](https://github.com/SGit-AI/SGit-AI__Website/commit/1026f69271e31d00230ca3dec9593777e144584a) |  |
 
 [← Back to the article](../the-next-generation-of-tools.md) · [All articles](../index.md)

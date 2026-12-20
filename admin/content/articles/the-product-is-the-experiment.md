@@ -81,4 +81,5 @@ Ours:
 - [from the can to the table](/articles/from-the-can-to-the-table.html)
 - [the maker holds the customer](/articles/the-maker-holds-the-customer.html)
 - [a factory for makers](/articles/a-factory-for-makers.html)
+- [what already exists for the farmer](/articles/what-already-exists-for-the-farmer.html)
 - [the olive oil shop prototype](https://newsroom.sgit.ai/demos/olive-oil-shop/index.html)

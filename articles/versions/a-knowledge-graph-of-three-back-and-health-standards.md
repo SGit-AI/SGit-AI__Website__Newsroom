@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 1,748 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-knowledge-graph-of-three-back-and-health-standards/v1.1.0.md) · [current](../a-knowledge-graph-of-three-back-and-health-standards.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,748 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) | [what changed](a-knowledge-graph-of-three-back-and-health-standards/v1.1.0.md) · [current](../a-knowledge-graph-of-three-back-and-health-standards.md) |
 | **v1.0.0** | 2026-12-17 | published | 1,748 | first published | [`47eadf74f`](https://github.com/SGit-AI/SGit-AI__Website/commit/47eadf74fa6d8d253aed72ffde9fca0300ece0a7) |  |
 
 [← Back to the article](../a-knowledge-graph-of-three-back-and-health-standards.md) · [All articles](../index.md)

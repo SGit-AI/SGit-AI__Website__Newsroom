@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,871 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](we-already-live-there/v1.1.0.md) · [current](../we-already-live-there.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,871 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) | [what changed](we-already-live-there/v1.1.0.md) · [current](../we-already-live-there.md) |
 | **v1.0.0** | 2026-12-11 | published | 2,872 | first published | [`aed092e24`](https://github.com/SGit-AI/SGit-AI__Website/commit/aed092e24e3eed57c467aa80467bc1180e01ed79) |  |
 
 [← Back to the article](../we-already-live-there.md) · [All articles](../index.md)

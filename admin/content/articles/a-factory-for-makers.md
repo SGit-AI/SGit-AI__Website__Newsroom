@@ -63,7 +63,7 @@ In every case there is no lock-in to a particular piece of technology, as I argu
 
 ## Learning from others {#learning}
 
-Open source also works in the other direction. When the workflows are public, we learn from every maker and every helper who copies and improves them. A farmer in the UK who adapts the shipping rules, a cooperative in Spain that improves the labels, a craftsman who adds a product type: each improvement can come back for everyone. That is what we saw with [PrompTugal.news](/articles/promptugal-strategy.html), where a newsroom built for one event is now the plan for local sites in many towns.
+Open source also works in the other direction. Much of it already exists, as I map in [what already exists for the farmer](/articles/what-already-exists-for-the-farmer.html), and there is no point in reinventing it. When the workflows are public, we learn from every maker and every helper who copies and improves them. A farmer in the UK who adapts the shipping rules, a cooperative in Spain that improves the labels, a craftsman who adds a product type: each improvement can come back for everyone. That is what we saw with [PrompTugal.news](/articles/promptugal-strategy.html), where a newsroom built for one event is now the plan for local sites in many towns.
 
 Ultimately, some of this should be provided by government organisations, as part of supporting local producers. But that is a different story.
 
@@ -84,6 +84,7 @@ Ours:
 - [from the can to the table](/articles/from-the-can-to-the-table.html)
 - [the maker holds the customer](/articles/the-maker-holds-the-customer.html)
 - [the product is the experiment](/articles/the-product-is-the-experiment.html)
+- [what already exists for the farmer](/articles/what-already-exists-for-the-farmer.html)
 - [the economics of a health cell](/articles/the-economics-of-a-health-cell.html)
 - [yes, you can copy it](/articles/yes-you-can-copy-it.html)
 - [no lock-in](/articles/no-lock-in.html)

@@ -2,7 +2,7 @@
  "slug": "github-issues-as-our-coordination-layer",
  "teaser": "Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.",
  "topics": ["agents-and-policy", "site-and-engineering", "vaults-and-method"],
- "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, private repos and scoped tokens keep it secure, and an Issues-FS twin keeps the record ours.",
+ "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, public issues and scoped tokens keep it open and safe, and an Issues-FS twin keeps the record ours.",
  "nodes": [
   {"id": "problem", "label": "No visibility across accounts", "kind": "claim", "summary": "Coordination is not happening as it could."},
   {"id": "features", "label": "Issues and Projects now", "kind": "artefact", "summary": "Sub-issues, types, fields, dependencies, projects."},

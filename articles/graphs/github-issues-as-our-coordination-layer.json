@@ -6,7 +6,7 @@
     "site-and-engineering",
     "vaults-and-method"
   ],
-  "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, private repos and scoped tokens keep it secure, and an Issues-FS twin keeps the record ours.",
+  "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, public issues and scoped tokens keep it open and safe, and an Issues-FS twin keeps the record ours.",
   "nodes": [
     {
       "id": "problem",
@@ -98,7 +98,7 @@
     {
       "file": "gi-design.webp",
       "url": "https://newsroom.sgit.ai/articles/images/gi-design.webp",
-      "caption": "Agents work in issues in private repositories; one hub project gives the view; an Issues-FS twin keeps the record.",
+      "caption": "Agents work in issues in public repositories; one hub project gives the view; an Issues-FS twin keeps the record.",
       "kind": "1600"
     }
   ]

@@ -55,6 +55,179 @@
   ],
   "articles": [
     {
+      "slug": "what-already-exists-for-the-farmer",
+      "title": "What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer",
+      "date": "2026-12-20",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-already-exists-for-the-farmer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-already-exists-for-the-farmer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-already-exists-for-the-farmer.webp",
+      "teaser": "Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.",
+      "topics": [
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "olive-oil",
+        "farmers",
+        "shipping",
+        "logistics",
+        "cooperatives",
+        "open-source",
+        "traceability",
+        "qr-codes",
+        "vaults",
+        "portugal",
+        "research",
+        "article"
+      ],
+      "links_out": [
+        "from-the-can-to-the-table",
+        "the-maker-holds-the-customer",
+        "how-a-vault-works",
+        "your-website-from-a-vault",
+        "a-factory-for-makers",
+        "the-product-is-the-experiment"
+      ],
+      "links_in": [
+        "the-product-is-the-experiment",
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table",
+        "a-factory-for-makers"
+      ],
+      "figures": [
+        {
+          "file": "wa-scale.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wa-scale.webp",
+          "caption": "From 1 customer to 100: the flow stays the same; who packs, labels and holds the stock changes.",
+          "kind": "1600"
+        },
+        {
+          "file": "wa-parcel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wa-parcel.webp",
+          "caption": "What one 2 kg parcel costs from Portugal, by CTT and Eurosender, list prices on 20 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "wa-eco.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wa-eco.webp",
+          "caption": "What already exists: Portuguese networks, open source tools, and the platforms that hold the customer.",
+          "kind": "1600"
+        },
+        {
+          "file": "wa-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wa-chain.webp",
+          "caption": "The supply chain mapped into a vault the farmer owns, with a QR code on the bottle pointing to each lot.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-already-exists-for-the-farmer",
+        "teaser": "Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.",
+        "topics": [
+          "startups-and-strategy"
+        ],
+        "core_idea": "Before building, map what exists: olive oil can be posted by CTT if packed as a liquid, parcels cost about €7 to €9 at home and to Spain, the flow stays the same from 1 to 100 customers, Portuguese networks and European open source tools already exist, platforms that hold the customer take about 20% and delivery start-ups failed, so the gap is a sovereign setup the farmer owns, with the supply chain in a vault and a QR code on every bottle.",
+        "nodes": [
+          {
+            "id": "post",
+            "label": "Olive oil can be posted",
+            "kind": "claim",
+            "summary": "By CTT, packed as a liquid in a double box."
+          },
+          {
+            "id": "costs",
+            "label": "Parcel costs",
+            "kind": "example",
+            "summary": "About €7 to €9 at home and to Spain."
+          },
+          {
+            "id": "scale",
+            "label": "1 to 100 customers",
+            "kind": "method",
+            "summary": "Same flow, different hands."
+          },
+          {
+            "id": "exists",
+            "label": "What already exists",
+            "kind": "example",
+            "summary": "PROVE, Fruta Feia, Open Food Network and more."
+          },
+          {
+            "id": "failed",
+            "label": "Delivery start-ups failed",
+            "kind": "example",
+            "summary": "Farmdrop and the Food Assembly UK."
+          },
+          {
+            "id": "vault",
+            "label": "A vault per harvest",
+            "kind": "artefact",
+            "summary": "A page per lot and a QR on the bottle."
+          },
+          {
+            "id": "farmer",
+            "label": "The entrepreneur is the farmer",
+            "kind": "claim",
+            "summary": "Connect what exists into a setup they own."
+          }
+        ],
+        "edges": [
+          {
+            "from": "costs",
+            "to": "post",
+            "rel": "depends-on"
+          },
+          {
+            "from": "scale",
+            "to": "costs",
+            "rel": "extends"
+          },
+          {
+            "from": "failed",
+            "to": "exists",
+            "rel": "contrasts"
+          },
+          {
+            "from": "vault",
+            "to": "scale",
+            "rel": "extends"
+          },
+          {
+            "from": "farmer",
+            "to": "exists",
+            "rel": "answers"
+          },
+          {
+            "from": "vault",
+            "to": "farmer",
+            "rel": "answers"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-the-can-to-the-table",
+            "the-maker-holds-the-customer",
+            "the-product-is-the-experiment",
+            "a-factory-for-makers",
+            "how-a-vault-works",
+            "your-website-from-a-vault"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The entrepreneur is the farmer.",
+            "why": "The thesis."
+          },
+          {
+            "text": "There is no point in reinventing the wheel.",
+            "why": "Why map first."
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-product-is-the-experiment",
       "title": "The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try",
       "date": "2026-12-20",
@@ -81,9 +254,11 @@
       "links_out": [
         "from-the-can-to-the-table",
         "the-maker-holds-the-customer",
-        "a-factory-for-makers"
+        "a-factory-for-makers",
+        "what-already-exists-for-the-farmer"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table",
         "a-factory-for-makers"
@@ -219,9 +394,11 @@
         "from-capital-to-talent",
         "the-product-is-the-experiment",
         "a-factory-for-makers",
+        "what-already-exists-for-the-farmer",
         "when-the-customer-becomes-the-commodity"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
         "from-the-can-to-the-table",
         "a-factory-for-makers"
@@ -370,11 +547,13 @@
         "the-maker-holds-the-customer",
         "from-capital-to-talent",
         "a-factory-for-makers",
+        "what-already-exists-for-the-farmer",
         "the-shop-that-sells-time",
         "keys-after-payment",
         "local-trust-certified-upwards"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
         "the-maker-holds-the-customer",
         "a-factory-for-makers"
@@ -600,10 +779,12 @@
         "the-maker-holds-the-customer",
         "yes-you-can-copy-it",
         "no-lock-in",
+        "what-already-exists-for-the-farmer",
         "promptugal-strategy",
         "the-product-is-the-experiment"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table"
@@ -955,7 +1136,7 @@
         {
           "file": "gi-design.webp",
           "url": "https://newsroom.sgit.ai/articles/images/gi-design.webp",
-          "caption": "Agents work in issues in private repositories; one hub project gives the view; an Issues-FS twin keeps the record.",
+          "caption": "Agents work in issues in public repositories; one hub project gives the view; an Issues-FS twin keeps the record.",
           "kind": "1600"
         }
       ],
@@ -967,7 +1148,7 @@
           "site-and-engineering",
           "vaults-and-method"
         ],
-        "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, private repos and scoped tokens keep it secure, and an Issues-FS twin keeps the record ours.",
+        "core_idea": "Until Issues-FS matures, GitHub Issues and Projects can coordinate many accounts and agents: issues reach agents by REST, project automation runs in CI because Projects need GraphQL, public issues and scoped tokens keep it open and safe, and an Issues-FS twin keeps the record ours.",
         "nodes": [
           {
             "id": "problem",
@@ -37738,6 +37919,7 @@
         "a-key-for-every-person"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "out-of-the-box",
         "watch-your-website-being-built",
         "the-launch-plan-in-eleven-turns",
@@ -58529,6 +58711,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "what-already-exists-for-the-farmer",
         "post-quantum-in-practice",
         "testing-past-dev-on-our-vaults",
         "a-crm-in-nine-views",

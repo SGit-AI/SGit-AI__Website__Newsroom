@@ -10,13 +10,14 @@
 
 # Versions of: GitHub Issues as our coordination layer
 
-1 published version of [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](../github-issues-as-our-coordination-layer.md). The current one is **v1.0.0**.
+2 published versions of [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](../github-issues-as-our-coordination-layer.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | [`e796071f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/e796071f0d62e92169cdc46813ae51a6f31aa911) | [current](../github-issues-as-our-coordination-layer.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,013 | +234 / −0 words; 4 changed, 2 added, 0 removed paragraphs | this release | [what changed](github-issues-as-our-coordination-layer/v1.1.0.md) · [current](../github-issues-as-our-coordination-layer.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | [`e796071f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/e796071f0d62e92169cdc46813ae51a6f31aa911) |  |
 
 [← Back to the article](../github-issues-as-our-coordination-layer.md) · [All articles](../index.md)
 

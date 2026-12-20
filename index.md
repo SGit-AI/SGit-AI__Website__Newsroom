@@ -4,30 +4,31 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.380 · 721 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 722 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), 2026-12-20, 5 min. Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min. Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
 
 ## Five more
 
+- [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), Startups & strategy, 2026-12-20, 5 min.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), Startups & strategy, 2026-12-20, 21 min.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](articles/a-factory-for-makers.md), Startups & strategy, 2026-12-20, 5 min.
 - [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](articles/a-wikipedia-for-careers.md), Startups & strategy, 2026-12-20, 9 min.
-- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](articles/github-issues-as-our-coordination-layer.md), Startups & strategy, 2026-12-20, 7 min.
-- [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](articles/learning-is-not-a-passive-sport.md), Startups & strategy, 2026-12-20, 6 min.
+- [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](articles/github-issues-as-our-coordination-layer.md), Startups & strategy, 2026-12-20, 8 min.
 
 ## The last five days
 
-### Sunday 20 December 2026 (9 articles)
+### Sunday 20 December 2026 (10 articles)
 
+- Startups & strategy: [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 13 min.
 - Startups & strategy: [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), 5 min.
 - Startups & strategy: [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), 5 min.
 - Startups & strategy: [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), 21 min.
 - Startups & strategy: [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](articles/a-factory-for-makers.md), 5 min.
 - Startups & strategy: [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](articles/a-wikipedia-for-careers.md), 9 min.
-- Startups & strategy: [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](articles/github-issues-as-our-coordination-layer.md), 7 min.
+- Startups & strategy: [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](articles/github-issues-as-our-coordination-layer.md), 8 min.
 - Startups & strategy: [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](articles/learning-is-not-a-passive-sport.md), 6 min.
 - Startups & strategy: [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](articles/hierarchy-is-not-power.md), 4 min.
 - Startups & strategy: [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](articles/move-the-qr-code-not-the-key.md), 11 min.
@@ -124,13 +125,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (299)
+### [Startups & strategy](sections/strategy/index.md) (300)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 2026-12-20.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), 2026-12-20.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), 2026-12-20.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), 2026-12-20.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](articles/a-factory-for-makers.md), 2026-12-20.
-- [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](articles/a-wikipedia-for-careers.md), 2026-12-20.
 
 ### [Engineering this newsroom](sections/building/index.md) (58)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.

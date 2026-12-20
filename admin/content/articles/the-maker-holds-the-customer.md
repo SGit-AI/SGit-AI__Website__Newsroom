@@ -78,4 +78,5 @@ Ours:
 - [from capital to talent](/articles/from-capital-to-talent.html)
 - [the product is the experiment](/articles/the-product-is-the-experiment.html)
 - [a factory for makers](/articles/a-factory-for-makers.html)
+- [what already exists for the farmer](/articles/what-already-exists-for-the-farmer.html)
 - [when the customer becomes the commodity](/articles/when-the-customer-becomes-the-commodity.html)

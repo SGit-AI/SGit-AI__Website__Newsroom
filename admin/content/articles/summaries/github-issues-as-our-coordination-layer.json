@@ -9,7 +9,7 @@
   },
   "in-short": {
    "line": "GitHub Issues now, Issues-FS later, project automation in CI, records kept as files.",
-   "para": "The features are there; issues reach agents by REST, projects only by GraphQL; private repos and scoped tokens keep it secure; a twin handles the lock-in. A brief, not a build.",
+   "para": "The features are there; issues reach agents by REST, projects only by GraphQL; issues are public and scoped tokens keep it secure; a twin handles the lock-in. A brief, not a build.",
    "hash": "5a9d1ec591fd"
   },
   "problem": {
@@ -24,8 +24,8 @@
   },
   "design": {
    "line": "Issues where the work lives, fields for coordination, one hub project for the view.",
-   "para": "Private repositories per project or cell, our own issue types, fields for account, agent and cell, sub-issues for the tree, dependencies for order, and agents logging their work in issues.",
-   "hash": "8561f8cbe7eb"
+   "para": "Public repositories per project or cell, our own issue types, fields for account, agent and cell, sub-issues for the tree, dependencies for order, and agents logging their work in issues.",
+   "hash": "1a77428c2224"
   },
   "access": {
    "line": "Agents reach issues by REST; Projects need GraphQL, so that goes in CI.",
@@ -33,19 +33,19 @@
    "hash": "0aef97f4709f"
   },
   "security": {
-   "line": "Private repos, one scoped token per agent and organisation, no secrets in issues.",
-   "para": "Public repos make issues public. Fine-grained tokens cover one owner and selected repos; hub projects belong to an organisation; keys travel sealed; decisions are signed in the twin.",
-   "hash": "fd3b83d0ed0b"
+   "line": "Public by default, one scoped token per agent and organisation, no secrets in issues.",
+   "para": "Every issue is public, as our coordination already is, and the setup is itself what we sell with a sovereign cell. Fine-grained tokens cover one owner and selected repos; keys travel sealed; decisions are signed in the twin.",
+   "hash": "27fc4c7cb488"
   },
   "lock-in": {
    "line": "Keep an Issues-FS twin so GitHub is the view and files are the record.",
-   "para": "I found no export feature. A scheduled workflow copies every issue, with fields, links and comments, into one file per issue, versioned and readable without GitHub.",
-   "hash": "0a2ee36cacb5"
+   "para": "A LETS sync (load, extract, transform, save) copies issues into a published repository or a mirror vault, from CI, a Lambda or a Cloudflare function, per issue or on a schedule.",
+   "hash": "458629cf2745"
   },
   "tests": {
    "line": "Seven tests, from one hub project to a week of real use.",
-   "para": "A hub project across three organisations, fields across repositories, agents filing issues, project automation in CI, ChatGPT access, the nightly twin, and whether I can see every account each morning.",
-   "hash": "89d06b778bfc"
+   "para": "A hub project across three organisations, fields across repositories, agents filing issues, project automation in CI, ChatGPT access, the LETS sync to the twin, and whether I can see every account each morning.",
+   "hash": "6f416db2401d"
   },
   "limits": {
    "line": "A brief; features from GitHub's documentation; ChatGPT access untested.",

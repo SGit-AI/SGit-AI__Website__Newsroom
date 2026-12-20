@@ -10,7 +10,7 @@
 
 # The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/the-product-is-the-experiment.md) · [newsroom v0.14.380](https://newsroom.sgit.ai/admin/versions.html) · direct-salesfarmerscraftsmenproductpersonalisationpackagingtransparencyon-demandopinionarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/the-product-is-the-experiment.md) · [newsroom v0.14.380](https://newsroom.sgit.ai/admin/versions.html) · direct-salesfarmerscraftsmenproductpersonalisationpackagingtransparencyon-demandopinionarticle
 
 ***Abstract:** When you buy olive oil direct from a farmer, you are not buying a commodity. You are buying a connection: this place, this land, these photos, and a product that tastes the way food used to taste. That changes what the product can be. Early adopters pay a premium when there is a story behind it, so prices do not have to compete with a supermarket at the start. Transparency becomes part of the product, as on Leanpub, where readers can pay more and see what the author earns. And because nothing is mass-produced, the product itself becomes the experiment: custom labels for a wedding, a set of small bottles for friends, Christmas presents with the grove on them, all made on demand. What we scale is the workflow, not the volume.*
 
@@ -84,6 +84,7 @@ Ours:
 - [from the can to the table](from-the-can-to-the-table.md)
 - [the maker holds the customer](the-maker-holds-the-customer.md)
 - [a factory for makers](a-factory-for-makers.md)
+- [what already exists for the farmer](what-already-exists-for-the-farmer.md)
 - [the olive oil shop prototype](https://newsroom.sgit.ai/demos/olive-oil-shop/index.html)
 
 ## Threads
@@ -95,9 +96,11 @@ Startups & strategy[This article as a graph →](graphs.md#the-product-is-the-ex
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](from-the-can-to-the-table.md) 400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](the-maker-holds-the-customer.md) Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](a-factory-for-makers.md) The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](what-already-exists-for-the-farmer.md) Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
 
 ### Continued by
 
+- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](what-already-exists-for-the-farmer.md) Shipping olive oil from Portugal to 1, 10, 20 and 100 customers, what it costs, and the cooperatives and open source tools that already exist.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](the-maker-holds-the-customer.md) Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](from-the-can-to-the-table.md) 400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](a-factory-for-makers.md) The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.

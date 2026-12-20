@@ -49,7 +49,7 @@ That is a capable system for capturing the data, the players and the state of th
 
 What would good look like? This is how I would lay it out:
 
-- **Issues live where the work lives.** One private repository per project or cell, holding its issues, next to its code or vault.
+- **Issues live where the work lives.** One public repository per project or cell, holding its issues, next to its code or vault.
 - **Issue types for kinds of work.** Task, bug and feature, plus ours: a brief, a decision, a release, a debrief, a request to me.
 - **Issue fields for the coordination.** Which account, which agent or session, which cell, which lane, which effort level. These cross every repository, so one search answers "what is account 6 doing".
 - **Sub-issues for the tree.** A programme, its projects, their cells, their tasks, eight levels being more than we need.
@@ -57,7 +57,7 @@ What would good look like? This is how I would lay it out:
 - **One hub project.** An organisation-level project that pulls issues from every organisation we use, with a board per account, a roadmap, and charts. That is the visibility I am missing.
 - **Agents as players.** Each agent opens, updates and closes its own issues, and comments with what it did, so the issue is the log.
 
-!shot gi-design.webp | images/ | Agents work in issues in private repositories; one hub project gives the view; an Issues-FS twin keeps the record. | 1600 | figure
+!shot gi-design.webp | images/ | Agents work in issues in public repositories; one hub project gives the view; an Issues-FS twin keeps the record. | 1600 | figure
 
 ## How far agents can reach it {#access}
 
@@ -69,7 +69,7 @@ This is the part to test, and two things are already clear.
 
 ## Keeping it secure {#security}
 
-- **Private repositories for coordination.** An issue in a public repository is public. Coordination issues go in private repositories; the public ones keep public issues only.
+- **Public by default.** Everything we publish here is public, and every issue is public. We already coordinate our work in public GitHub repositories. Some private work will happen organically, but the coordination layer is public, because it is also an example of what we sell: when we deliver a sovereign cell, we can deliver this setup with GitHub Issues in it, and explain where the lock-in is, so the customer keeps control of it. Public also means we can build tools on it, and consume and cross-reference the issues, as we do with our other sites.
 - **One token per agent, scoped down.** A fine-grained token "is limited to access resources owned by a single user or organization", and can be limited to selected repositories, with only the Issues permission. An agent working across organisations needs one token per organisation, and a user can hold up to 50 such tokens.
 - **Projects owned by an organisation.** Fine-grained tokens cannot reach projects owned by a user account, so the hub project belongs to an organisation.
 - **No secrets in issues.** A key or token never goes in an issue or a comment; it goes sealed to a public key, as in [Sealed, on send.sgit.ai](/articles/sealed-on-send.html), and the issue links to it.
@@ -81,6 +81,10 @@ I know there is a lock-in. Issues, fields, sub-issues and projects live in GitHu
 
 So I would keep a digital twin in Issues-FS. A scheduled workflow copies every issue, with its fields, sub-issues, dependencies and comments, into a file per issue in a vault or a repository. GitHub is then the interface, with its boards and charts, and the files are the record: versioned, encrypted where needed, readable by our own tools and by agents without GitHub, and the starting point for Issues-FS when it is ready. If we ever leave GitHub, the history leaves with us.
 
+I did something like this before with Jira: synchronise the graph into something accessible, and query from there. Here, the twin can be a second, published repository with the issues as files, in Issues-FS format. Then there are two ways to read the data: from GitHub Issues itself, with its API limits, and from the published files, which anything can read.
+
+The sync is a LETS workflow: load, extract, transform and save. It could run in a CI pipeline on every new issue, on groups of issues, or on a schedule, cleaning up and processing the issues before saving them. It could also run as a Lambda or a Cloudflare function. Or the twin could be a vault that mirrors GitHub Issues: every time an issue changes, the vault is updated. Where to trigger that from, and how, are nice problems to solve, and part of the design.
+
 ## What I would test first {#tests}
 
 - **1. One hub project.** Issues from three organisations, with a board per account and one historical chart.
@@ -88,7 +92,7 @@ So I would keep a digital twin in Issues-FS. A scheduled workflow copies every i
 - **3. Agents filing issues.** A Claude session and a CI workflow each opening, updating and closing issues with a scoped token.
 - **4. Project automation in CI.** A workflow that adds new issues to the hub project and sets its fields.
 - **5. ChatGPT sessions.** How far a ChatGPT account can read and write the same issues, and with what access.
-- **6. The twin.** A nightly export to Issues-FS files, and a check that the files hold everything the board shows.
+- **6. The twin.** A LETS sync to Issues-FS files in a published repository or a mirror vault, triggered per issue or on a schedule, and a check that the files hold everything the board shows.
 - **7. A week of use.** Whether I can see, each morning, what every account and cell is doing.
 
 ## What this does not claim {#limits}
