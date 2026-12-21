@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-20 | published | 2,590 | first published | this release | [current](../a-qr-code-for-copy-and-paste.md) |
+| **v1.0.0** | 2026-12-20 | published | 2,590 | first published | [`24645d453`](https://github.com/SGit-AI/SGit-AI__Website/commit/24645d45336614981b73badbd6e666d5a5f5e4ee) | [current](../a-qr-code-for-copy-and-paste.md) |
 
 [← Back to the article](../a-qr-code-for-copy-and-paste.md) · [All articles](../index.md)
 

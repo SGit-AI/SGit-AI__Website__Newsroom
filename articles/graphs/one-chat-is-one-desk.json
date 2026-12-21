@@ -1,0 +1,143 @@
+{
+  "slug": "one-chat-is-one-desk",
+  "teaser": "For people new to ChatGPT and Claude: a chat is a desk of fixed size, an agent is a model with a role, and an olive oil team is a map of the work.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "A conversation is a context window of fixed size that the model rereads before every reply, so long chats mix topics and get summarised; one chat per job with a brief gives better answers, an agent is the same model with a role, a clean session and tools, a team of agents comes from mapping the work, and the more mature a process is the more of it becomes code instead of a model.",
+  "nodes": [
+    {
+      "id": "desk",
+      "label": "One chat is one desk",
+      "kind": "concept",
+      "summary": "A context window of fixed size, reread every reply."
+    },
+    {
+      "id": "drift",
+      "label": "Topics mix, then squash",
+      "kind": "claim",
+      "summary": "Context rot before full, a summary after."
+    },
+    {
+      "id": "reset",
+      "label": "One chat, one job",
+      "kind": "method",
+      "summary": "Start again with a brief."
+    },
+    {
+      "id": "agent",
+      "label": "Model, role, session, tools",
+      "kind": "concept",
+      "summary": "What an agent is."
+    },
+    {
+      "id": "team",
+      "label": "The olive oil team",
+      "kind": "example",
+      "summary": "Four desks sharing files, the farmer approving."
+    },
+    {
+      "id": "map",
+      "label": "A map of the work",
+      "kind": "method",
+      "summary": "Steps, owners, briefs, then agents."
+    },
+    {
+      "id": "mature",
+      "label": "Less AI as it matures",
+      "kind": "claim",
+      "summary": "Routine steps become code and small apps."
+    }
+  ],
+  "edges": [
+    {
+      "from": "desk",
+      "to": "drift",
+      "rel": "leads-to"
+    },
+    {
+      "from": "drift",
+      "to": "reset",
+      "rel": "answers"
+    },
+    {
+      "from": "reset",
+      "to": "agent",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agent",
+      "to": "team",
+      "rel": "produces"
+    },
+    {
+      "from": "map",
+      "to": "team",
+      "rel": "produces"
+    },
+    {
+      "from": "team",
+      "to": "mature",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-the-can-to-the-table",
+      "compaction-we-control",
+      "markdown-is-compression-you-control",
+      "workflows-locked-in-code",
+      "a-factory-for-makers"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A step you cannot describe is a step no agent can do well.",
+      "why": "Why the map comes first."
+    },
+    {
+      "text": "What you carry forward is then a choice you made, not whatever happened to stay on the desk.",
+      "why": "Why a brief beats a long chat."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ax-desk.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-desk.webp",
+      "caption": "A new chat has room; two hours later topics pile up; when the desk is full, the start is squashed into a summary.",
+      "kind": "1600"
+    },
+    {
+      "file": "ax-reset.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-reset.webp",
+      "caption": "Keep going and the desk fills with every topic; start again with a brief and the desk holds only this job.",
+      "kind": "1600"
+    },
+    {
+      "file": "ax-words.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-words.webp",
+      "caption": "The model, a role, a session and tools add up to an agent: the same model, given a job, a clean desk and a few tools.",
+      "kind": "1600"
+    },
+    {
+      "file": "ax-team.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-team.webp",
+      "caption": "Four agents with their own desks pass work through shared files; the farmer reads them and approves.",
+      "kind": "1600"
+    },
+    {
+      "file": "ax-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-map.webp",
+      "caption": "Write down the steps, what goes in and out, who owns each one, a brief for each agent, then watch and fix the brief.",
+      "kind": "1600"
+    },
+    {
+      "file": "ax-mature.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ax-mature.webp",
+      "caption": "Explore in a chat, split into roles, turn steps into workflows, end with small apps and the model at the edges.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -2,10 +2,11 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-108 articles, newest first.
+109 articles, newest first.
 
 ## December 2026
 
+- [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](../../articles/one-chat-is-one-desk.md), 2026-12-21, 11 min.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](../../articles/how-far-can-your-claude-reach.md), 2026-12-20, 9 min.
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](../../articles/give-claude-its-own-account.md), 2026-12-20, 8 min.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](../../articles/replace-claude-with-a-colleague.md), 2026-12-16, 5 min.

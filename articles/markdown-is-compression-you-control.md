@@ -119,6 +119,10 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#markdow
 - [How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell](a-film-about-refreshing-a-session.md) How we refresh a long agent session: three files, one line, 86% less to re-read; and the film about it, made in one day by an agile cell, embedded.
 - [Any data, with any data: why I am now comfortable saying we can connect any data source with any other, the nine steps from access to a vault, a key and a map on the other side, how each owner keeps control, where the person stays in charge, and why connecting two, five, fifty or a hundred datasets should be something an agentic cell sells](any-data-with-any-data.md) Why we can now connect any data source with any other: nine steps, owners keep control, a person approves every key, sold as cells.
 
+### Continued by
+
+- [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](one-chat-is-one-desk.md) For people new to ChatGPT and Claude: a chat is a desk of fixed size, an agent is a model with a role, and an olive oil team is a map of the work.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 610 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=610)

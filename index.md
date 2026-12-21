@@ -4,21 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.384 · 725 articles since 2026-08-17; the newest is 2026-12-20. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 726 articles since 2026-08-17; the newest is 2026-12-21. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](articles/a-qr-code-for-copy-and-paste.md), 2026-12-20, 12 min. QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
+- [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 2026-12-21, 11 min. For people new to ChatGPT and Claude: a chat is a desk of fixed size, an agent is a model with a role, and an olive oil team is a map of the work.
 
 ## Five more
 
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), Agent security & behaviour policies, 2026-12-20, 9 min.
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), Agent security & behaviour policies, 2026-12-20, 8 min.
 - [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), Startups & strategy, 2026-12-20, 13 min.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](articles/the-product-is-the-experiment.md), Startups & strategy, 2026-12-20, 5 min.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), Startups & strategy, 2026-12-20, 5 min.
-- [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), Startups & strategy, 2026-12-20, 21 min.
 
 ## The last five days
+
+### Monday 21 December 2026 (1 article)
+
+- Agent security & behaviour policies: [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 11 min.
 
 ### Sunday 20 December 2026 (13 articles)
 
@@ -76,33 +80,17 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: [A terms analysis engine: reading licences, NDAs, SLAs and API terms for symmetry, with a worked example of 18 public documents in a public vault, and a service idea priced per use that gets cheaper the more it is used](articles/a-terms-analysis-engine.md), 8 min.
 - Startups & strategy: [A RiskMandate demo, walked through: one pasted line, six examples, the four words of an Agent Behaviour Policy, a kernel that enforces it, and a Licence to Operate, with how our own agents are licensed](articles/a-riskmandate-demo.md), 8 min.
 
-### Wednesday 16 December 2026 (13 articles)
-
-- Agent security & behaviour policies: [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 5 min.
-- Startups & strategy: [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](articles/my-knee-score-next-steps.md), 9 min.
-- Agent security & behaviour policies: [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), 9 min.
-- The future of news: [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 10 min.
-- Startups & strategy: [Building tools is the rule, not the exception: why professionals need engineering teams and access to development all the time, why technology is a continuous flow of small problems solved and never a one-off, and how a set of interviews recorded at Black Hat became a pipeline of small tools](articles/building-tools-is-the-rule.md), 8 min.
-- Startups & strategy: [Testing past.dev on our vaults: a proof of concept on its free tier, five test cases built from vault history, a benchmark and bug hunt against what it is built for, six ways we could go to market together, and what SGit, Agent Behaviour Policies, Licences to Operate and RiskMandate add to an agent memory](articles/testing-past-dev-on-our-vaults.md), 14 min.
-- Startups & strategy: [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](articles/pay-the-project.md), 10 min.
-- Startups & strategy: [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](articles/every-agent-on-the-map-needs-a-licence.md), 9 min.
-- The future of news: [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](articles/who-is-missing-from-the-ai-conversation.md), 11 min.
-- The future of news: [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](articles/the-room-is-part-of-the-show.md), 17 min.
-- The future of news: [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 10 min.
-- The future of news: [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](articles/a-thousand-versions-of-a-song.md), 13 min.
-- Startups & strategy: [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](articles/a-crm-in-nine-views.md), 11 min.
-
 ## Sections
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (108)
+### [Agent security & behaviour policies](sections/policy/index.md) (109)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 2026-12-21.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20.
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
 - [If you can, I can: why symmetric terms are a good test of a fair deal, where the law already looks for asymmetry, what a consulting agreement and a record deal show, and why agents now let us check what really happened under a contract](articles/if-you-can-i-can.md), 2026-12-16.
-- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](articles/crowsnest-and-the-control-layer.md), 2026-12-15.
 
 ### [Working with agents](sections/agents/index.md) (87)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
