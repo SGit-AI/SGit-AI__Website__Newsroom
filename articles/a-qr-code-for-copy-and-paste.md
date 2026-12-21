@@ -10,7 +10,7 @@
 
 # A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.0.0](versions/a-qr-code-for-copy-and-paste.md) · [newsroom v0.14.384](https://newsroom.sgit.ai/admin/versions.html) · qr-codesbarcodessecretskeysencryptionsteganographyreed-solomoncopy-and-pastechatbrandingprototypesg-sendarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/a-qr-code-for-copy-and-paste.md) · [newsroom v0.14.384](https://newsroom.sgit.ai/admin/versions.html) · qr-codesbarcodessecretskeysencryptionsteganographyreed-solomoncopy-and-pastechatbrandingprototypesg-sendarticle
 
 ***Abstract:** QR codes are made for cameras, so they are square, black and white, and they top out at 2,953 bytes. Nobody scans the codes I need. They copy and paste them, from one chat or agent session to another, to move a key or a secret between our environments. So the design can change. I asked for a set of alternatives with no constraints, and the newsroom built five as a working prototype in the browser. The ribbon is a wide strip of coloured cells with our mark at one end and Reed-Solomon error correction inside: it carried 4.2 KB through JPEG at quality 50, through resizing and through WebP in our tests. Noise, one pixel for three bytes, carries 146 KB but needs the PNG unchanged. Art hides 316 KB in a branded picture, also lossless only. Skyline and tower draw a short fingerprint as bars, flat or in 3D, so both sides can compare it by eye. The picture only ever carries ciphertext; the key travels another way. Everything is beta, and the next step is a review.*
 
@@ -123,6 +123,8 @@ That still leaves two things to design. The first is to seal to the recipient's 
 - **3. Art that survives compression.** Today's art style is lossless only. A learned watermark can carry a fingerprint through JPEG, so the picture could prove which key it belongs to, even after a chat app recompressed it.
 - **4. A reader in SG/Send.** The natural home is next to the vault: paste the picture, get the file. That is a decision for the team, and it needs a review first.
 
+A day later, ChatGPT took this article and designed the other half: a card that tells the person who receives the picture what it is and how to open it. I walk through it in [the image is the invitation](the-image-is-the-invitation.md).
+
 ## Try it
 
 The prototype is at [newsroom.sgit.ai/demos/secret-strip](https://newsroom.sgit.ai/demos/secret-strip/index.html). It makes a demo key in your browser, seals it, and draws it in the style you pick, in your colours and with your logo if you upload one. Copy the picture, paste it into the box below, paste the key, and it opens. The button with the larger bundle makes a fresh RSA 4096 key, about 3.5 KB of text, to show a ribbon with something real in it. Nothing leaves the page.
@@ -162,12 +164,14 @@ Vaults & method[This article as a graph →](graphs.md#a-qr-code-for-copy-and-pa
 
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
+- [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
 - [secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes](secrets-on-public-keys.md) secrets.sgit.ai becomes a service for moving a secret from A to B on public keys only: no shared keys, a vault for the private key, eight scenarios.
 - [Handing secrets to agents and browsers: SG/Send's next focus, a key pair where the work runs, one-time drops, and a brief for a site that does only this](handing-secrets-to-agents.md) SG/Send's next focus: agents and browsers make their own key pair, owners encrypt to it, the drop is read once, and the secret never enters the chat.
 - [A personal agent that keeps your secrets: the 2026 agents read through behaviour policy and encryption, and a privacy-first design on vaults, enclaves and the browser](a-personal-agent-that-keeps-your-secrets.md) The 2026 personal agents read through behaviour policy and encryption, and a design on vaults, an attested enclave and the browser where no vendor holds a key.
 
 ### Continued by
 
+- [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 
 [All articles](index.md) · [All graphs](graphs.md)

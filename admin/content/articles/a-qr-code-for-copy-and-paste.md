@@ -120,6 +120,8 @@ That still leaves two things to design. The first is to seal to the recipient's 
 - **3. Art that survives compression.** Today's art style is lossless only. A learned watermark can carry a fingerprint through JPEG, so the picture could prove which key it belongs to, even after a chat app recompressed it.
 - **4. A reader in SG/Send.** The natural home is next to the vault: paste the picture, get the file. That is a decision for the team, and it needs a review first.
 
+A day later, ChatGPT took this article and designed the other half: a card that tells the person who receives the picture what it is and how to open it. I walk through it in [the image is the invitation](/articles/the-image-is-the-invitation.html).
+
 ## Try it {#demo}
 
 The prototype is at [newsroom.sgit.ai/demos/secret-strip](https://newsroom.sgit.ai/demos/secret-strip/index.html). It makes a demo key in your browser, seals it, and draws it in the style you pick, in your colours and with your logo if you upload one. Copy the picture, paste it into the box below, paste the key, and it opens. The button with the larger bundle makes a fresh RSA 4096 key, about 3.5 KB of text, to show a ribbon with something real in it. Nothing leaves the page.

@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');
+const U='file:///tmp/claude-0/s/286747600636/scratchpad/gpt/x/SGit-Send-Studio.html';
+(async()=>{
+ const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1400,height:1000}});
+ await p.goto(U); await p.waitForTimeout(2000);
+ await p.click('[data-tab="lab"]'); await p.waitForTimeout(1500);
+ console.log(await p.evaluate(()=>[...document.getElementById('filter').options].map(o=>o.value+'='+o.text).join(' | ')));
+ await p.selectOption('#lab-art',{label:'Blossom'}); await p.selectOption('#lab-size',{label:'4 KiB'});
+ const n=await p.evaluate(()=>document.getElementById('filter').options.length);
+ await p.selectOption('#filter',{index:n-1}); await p.waitForTimeout(3500);
+ await p.screenshot({path:'g-lab-jpeg.png',clip:{x:0,y:0,width:1400,height:900}});
+ console.log(await p.evaluate(()=>document.body.innerText.match(/Mismatched bytes\s*[\d,]+ \/ [\d,]+/)?.[0]));
+ await p.check('#points').catch(e=>console.log(e.message)); await p.waitForTimeout(1500);
+ await p.screenshot({path:'h-lab-dataonly.png',clip:{x:0,y:0,width:1400,height:900}});
+ await p.goto(U); await p.waitForTimeout(2000);
+ await p.selectOption('#purpose',{label:'Encrypted message'}); await p.selectOption('#design',{label:'Saturn'});
+ await p.click('#try'); await p.waitForTimeout(2000); await p.click('#reveal'); await p.waitForTimeout(2000);
+ await p.screenshot({path:'i-reveal.png',clip:{x:0,y:0,width:1400,height:920}});
+ await p.goto(U); await p.waitForTimeout(2000);
+ await p.selectOption('#purpose',{label:'Gmail password'}); await p.selectOption('#design',{label:'Blossom'}); await p.selectOption('#dest',{index:1}); await p.waitForTimeout(1500);
+ await p.screenshot({path:'j-gmail-web.png',clip:{x:0,y:0,width:1400,height:920}});
+ await b.close();})();

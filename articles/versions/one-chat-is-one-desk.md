@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-21 | published | 2,556 | first published | this release | [current](../one-chat-is-one-desk.md) |
+| **v1.0.0** | 2026-12-21 | published | 2,556 | first published | [`9c833b4e2`](https://github.com/SGit-AI/SGit-AI__Website/commit/9c833b4e227ce6df18ae4a3b9a4ee69dae57eb2a) | [current](../one-chat-is-one-desk.md) |
 
 [← Back to the article](../one-chat-is-one-desk.md) · [All articles](../index.md)
 
