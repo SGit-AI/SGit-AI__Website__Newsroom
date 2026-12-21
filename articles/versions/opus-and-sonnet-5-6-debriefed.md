@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-21 | published | 3,104 | first published | this release | [current](../opus-and-sonnet-5-6-debriefed.md) |
+| **v1.0.0** | 2026-12-21 | published | 3,104 | first published | [`62c924efa`](https://github.com/SGit-AI/SGit-AI__Website/commit/62c924efa33218f8d3557f7f04621de2318cbd0f) | [current](../opus-and-sonnet-5-6-debriefed.md) |
 
 [← Back to the article](../opus-and-sonnet-5-6-debriefed.md) · [All articles](../index.md)
 

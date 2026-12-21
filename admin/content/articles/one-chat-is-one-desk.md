@@ -10,6 +10,8 @@ tags: agents, sessions, roles, context-window, chatgpt, claude, beginners, expla
 status: published
 ---
 
+> **Step 7 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [Markdown is compression you control](/articles/markdown-is-compression-you-control.html).
+
 ## In short {#in-short}
 
 - **A conversation is a desk of fixed size.** Everything said stays on it, and the model reads all of it before every reply.

@@ -10,6 +10,8 @@ tags: claude, separate-account, google-account, connectors, agent-reach, non-tec
 status: published
 ---
 
+> **Step 10 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). This is the last one.
+
 ## In short {#in-short}
 
 - **Use Claude on the web.** Not with access to the computer that holds your life.

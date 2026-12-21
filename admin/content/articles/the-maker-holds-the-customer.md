@@ -10,6 +10,8 @@ tags: supply-chain, farmers, craftsmen, direct-sales, agents, capital-to-talent,
 status: published
 ---
 
+> **Step 2 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [What already exists for the farmer](/articles/what-already-exists-for-the-farmer.html).
+
 ## In short {#in-short}
 
 - **The chain owned the customer.** So it controlled the product, the price and the terms.

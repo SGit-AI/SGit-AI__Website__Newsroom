@@ -12,6 +12,8 @@ status: published
 
 !shot mc-formats.webp | images/ | One article in five forms: the format moves tokens a little, what you keep moves them a lot. | figure
 
+> **Step 8 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [Memory is a lifecycle](/articles/memory-is-a-lifecycle.html).
+
 ## In short {#in-short}
 
 - **The question:** Markdown or raw text, which saves more tokens?

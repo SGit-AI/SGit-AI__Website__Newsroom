@@ -55,6 +55,198 @@
   ],
   "articles": [
     {
+      "slug": "the-olive-oil-tour",
+      "title": "The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are",
+      "date": "2026-12-21",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-olive-oil-tour.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-olive-oil-tour.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-olive-oil-tour.webp",
+      "teaser": "Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.",
+      "topics": [
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "olive-oil",
+        "portugal",
+        "makers",
+        "guided-tour",
+        "reading-list",
+        "prompt",
+        "memory",
+        "compression",
+        "agents",
+        "chatgpt",
+        "claude",
+        "article"
+      ],
+      "links_out": [
+        "from-the-can-to-the-table",
+        "the-maker-holds-the-customer",
+        "a-factory-for-makers",
+        "one-chat-is-one-desk",
+        "what-already-exists-for-the-farmer",
+        "the-product-is-the-experiment",
+        "the-shop-that-sells-time",
+        "markdown-is-compression-you-control",
+        "memory-is-a-lifecycle",
+        "give-claude-its-own-account",
+        "from-capital-to-talent",
+        "when-the-customer-becomes-the-commodity",
+        "it-was-not-ai-that-took-the-musicians-money",
+        "can-you-sell-it",
+        "local-trust-certified-upwards",
+        "yes-you-can-copy-it",
+        "knowledge-that-maintains-itself",
+        "my-memory-checked",
+        "compaction-we-control"
+      ],
+      "links_in": [
+        "one-chat-is-one-desk",
+        "give-claude-its-own-account",
+        "what-already-exists-for-the-farmer",
+        "the-product-is-the-experiment",
+        "the-maker-holds-the-customer",
+        "from-the-can-to-the-table",
+        "a-factory-for-makers",
+        "markdown-is-compression-you-control",
+        "memory-is-a-lifecycle",
+        "the-shop-that-sells-time"
+      ],
+      "figures": [
+        {
+          "file": "ot-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ot-map.webp",
+          "caption": "Ten articles in three rows: the case, the business and how it runs, with what each idea hands to the next.",
+          "kind": "1600"
+        },
+        {
+          "file": "ot-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ot-layers.webp",
+          "caption": "The same ten articles, from 138,975 tokens as web pages to 780 for the prompt that carries the argument.",
+          "kind": "1600"
+        },
+        {
+          "file": "ot-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ot-loop.webp",
+          "caption": "Files feed the prompt, the prompt starts a fresh chat, and the wrap-up comes back into the files.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-olive-oil-tour",
+        "teaser": "Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.",
+        "topics": [
+          "startups-and-strategy",
+          "vaults-and-method"
+        ],
+        "core_idea": "Ten articles tell one story, the maker holding the customer with agents behind them, and a one-page prompt lets any fresh chat start from that understanding.",
+        "nodes": [
+          {
+            "id": "case",
+            "label": "One farmer, one can",
+            "kind": "example",
+            "summary": "400 litres of olive oil with no good way to reach buyers."
+          },
+          {
+            "id": "maker-holds",
+            "label": "The maker holds the customer",
+            "kind": "claim",
+            "summary": "Control moves to the maker when the maker holds the customer relationship."
+          },
+          {
+            "id": "factory",
+            "label": "A factory for makers",
+            "kind": "concept",
+            "summary": "The workflows around the product, sold to many makers without holding their customers."
+          },
+          {
+            "id": "team",
+            "label": "A small team of agents",
+            "kind": "method",
+            "summary": "One job each, sharing files, with a person approving."
+          },
+          {
+            "id": "memory",
+            "label": "A memory made of files",
+            "kind": "concept",
+            "summary": "Short files people choose, read and correct, not a chat history."
+          },
+          {
+            "id": "prompt",
+            "label": "The prompt",
+            "kind": "artefact",
+            "summary": "One page with the idea, its status, ten links and the rules for a debate."
+          },
+          {
+            "id": "tensions",
+            "label": "Where they disagree",
+            "kind": "question",
+            "summary": "Six places where the ten articles pull against each other."
+          }
+        ],
+        "edges": [
+          {
+            "from": "case",
+            "to": "maker-holds",
+            "rel": "leads-to"
+          },
+          {
+            "from": "maker-holds",
+            "to": "factory",
+            "rel": "leads-to"
+          },
+          {
+            "from": "factory",
+            "to": "team",
+            "rel": "depends-on"
+          },
+          {
+            "from": "team",
+            "to": "memory",
+            "rel": "depends-on"
+          },
+          {
+            "from": "memory",
+            "to": "prompt",
+            "rel": "produces"
+          },
+          {
+            "from": "prompt",
+            "to": "tensions",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-the-can-to-the-table",
+            "the-maker-holds-the-customer",
+            "what-already-exists-for-the-farmer",
+            "the-product-is-the-experiment",
+            "the-shop-that-sells-time",
+            "a-factory-for-makers",
+            "one-chat-is-one-desk",
+            "markdown-is-compression-you-control",
+            "memory-is-a-lifecycle",
+            "give-claude-its-own-account"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The olive oil is the first customer of the idea, not the whole idea.",
+            "why": "The turn from one farmer to a business."
+          },
+          {
+            "text": "This is a memory you can read, correct, copy and hand to a friend.",
+            "why": "What the prompt is for."
+          }
+        ]
+      }
+    },
+    {
       "slug": "opus-and-sonnet-5-6-debriefed",
       "title": "Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys",
       "date": "2026-12-21",
@@ -882,14 +1074,17 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "markdown-is-compression-you-control",
         "compaction-we-control",
         "from-the-can-to-the-table",
-        "markdown-is-compression-you-control",
         "workflows-locked-in-code",
         "a-factory-for-makers"
       ],
       "links_in": [
-        "from-the-can-to-the-table"
+        "the-olive-oil-tour",
+        "from-the-can-to-the-table",
+        "a-factory-for-makers"
       ],
       "figures": [
         {
@@ -1389,6 +1584,7 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
         "how-far-can-your-claude-reach",
         "the-grant-not-the-prompt",
         "why-my-agents-do-not-run-on-my-laptop",
@@ -1397,9 +1593,11 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "opus-and-sonnet-5-6-debriefed",
         "a-newsroom-to-think-in-interview",
-        "how-far-can-your-claude-reach"
+        "how-far-can-your-claude-reach",
+        "memory-is-a-lifecycle"
       ],
       "figures": [
         {
@@ -1558,14 +1756,16 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "the-product-is-the-experiment",
         "from-the-can-to-the-table",
         "the-maker-holds-the-customer",
         "how-a-vault-works",
         "your-website-from-a-vault",
-        "a-factory-for-makers",
-        "the-product-is-the-experiment"
+        "a-factory-for-makers"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "the-product-is-the-experiment",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table",
@@ -1729,12 +1929,15 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "the-shop-that-sells-time",
         "from-the-can-to-the-table",
         "the-maker-holds-the-customer",
         "a-factory-for-makers",
         "what-already-exists-for-the-farmer"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "opus-and-sonnet-5-6-debriefed",
         "what-already-exists-for-the-farmer",
         "the-maker-holds-the-customer",
@@ -1868,14 +2071,16 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "what-already-exists-for-the-farmer",
         "from-the-can-to-the-table",
         "from-capital-to-talent",
         "the-product-is-the-experiment",
         "a-factory-for-makers",
-        "what-already-exists-for-the-farmer",
         "when-the-customer-becomes-the-commodity"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
         "from-the-can-to-the-table",
@@ -1999,7 +2204,7 @@
       "url": "https://newsroom.sgit.ai/articles/from-the-can-to-the-table.html",
       "markdown": "https://newsroom.sgit.ai/articles/from-the-can-to-the-table.md",
       "card": "https://newsroom.sgit.ai/articles/cards/from-the-can-to-the-table.webp",
-      "teaser": "400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
+      "teaser": "400 litres of olive oil: bulk pays €1,200 to €1,540; bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
       "topics": [
         "startups-and-strategy",
         "agents-and-policy"
@@ -2019,10 +2224,11 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "the-maker-holds-the-customer",
         "when-the-customer-becomes-the-commodity",
         "it-was-not-ai-that-took-the-musicians-money",
         "the-product-is-the-experiment",
-        "the-maker-holds-the-customer",
         "from-capital-to-talent",
         "one-chat-is-one-desk",
         "a-factory-for-makers",
@@ -2032,6 +2238,7 @@
         "local-trust-certified-upwards"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "one-chat-is-one-desk",
         "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
@@ -2078,7 +2285,7 @@
       ],
       "graph": {
         "slug": "from-the-can-to-the-table",
-        "teaser": "400 litres of olive oil: bulk pays about €1,300; small bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
+        "teaser": "400 litres of olive oil: bulk pays €1,200 to €1,540; bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.",
         "topics": [
           "startups-and-strategy",
           "agents-and-policy"
@@ -2254,6 +2461,8 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "one-chat-is-one-desk",
         "from-the-can-to-the-table",
         "the-economics-of-a-health-cell",
         "the-maker-holds-the-customer",
@@ -2264,11 +2473,13 @@
         "the-product-is-the-experiment"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "one-chat-is-one-desk",
         "what-already-exists-for-the-farmer",
         "the-product-is-the-experiment",
         "the-maker-holds-the-customer",
-        "from-the-can-to-the-table"
+        "from-the-can-to-the-table",
+        "the-shop-that-sells-time"
       ],
       "figures": [
         {
@@ -13068,6 +13279,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "a-factory-for-makers",
         "a-library-of-songs-voices-and-accents"
       ],
@@ -13344,6 +13556,7 @@
         "fund-it-with-time"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table",
         "hierarchy-is-not-power",
@@ -13542,6 +13755,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "from-the-can-to-the-table",
         "be-there-to-catch-the-fall",
         "the-room-is-part-of-the-show",
@@ -20732,6 +20946,8 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "memory-is-a-lifecycle",
         "the-identity-lost-at-the-gate",
         "the-librarian",
         "the-graphs-books",
@@ -20740,6 +20956,7 @@
         "any-data-with-any-data"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "one-chat-is-one-desk"
       ],
       "figures": [
@@ -30477,6 +30694,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "one-chat-is-one-desk",
         "a-home-a-cell-and-a-workplace",
         "government-the-school",
@@ -47632,6 +47850,8 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "give-claude-its-own-account",
         "relate-debriefed",
         "an-inbox-only-your-agents-can-write-to",
         "the-new-data-lake",
@@ -47640,7 +47860,9 @@
         "knowledge-that-maintains-itself"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "a-knowledge-graph-of-three-back-and-health-standards",
+        "markdown-is-compression-you-control",
         "memory-that-knows-what-changed",
         "open-ontologies-reviewed",
         "relate-debriefed"
@@ -59831,11 +60053,15 @@
         "article"
       ],
       "links_out": [
+        "the-olive-oil-tour",
+        "a-factory-for-makers",
         "a-solution-not-a-problem",
         "sell-the-sleeve",
         "a-teacher-and-agents-she-can-trust"
       ],
       "links_in": [
+        "the-olive-oil-tour",
+        "the-product-is-the-experiment",
         "from-the-can-to-the-table",
         "ask-for-another-one",
         "decide-then-buy",
@@ -77484,6 +77710,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-olive-oil-tour",
         "from-the-can-to-the-table",
         "why-pay-for-news",
         "newsroom-for-decisions",
@@ -91557,6 +91784,7 @@
         "saas-apocalypse-decided-by-inertia-not-by-ai"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table",
         "the-room-is-part-of-the-show",
@@ -92581,6 +92809,7 @@
         "start-a-company"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "a-briefing-for-the-ciso-summit",
         "our-first-customers",
         "open-source-so-you-keep-it",
@@ -108910,6 +109139,7 @@
         "introducing-fractal-semantic-graphs"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "versions-of-versions",
         "the-man-behind-the-curtain",
         "bringing-my-past-work-back",
@@ -113683,6 +113913,7 @@
         "memory-is-not-a-spectator-sport"
       ],
       "links_in": [
+        "the-olive-oil-tour",
         "a-newsroom-to-think-in-interview",
         "regulation-is-europes-superpower",
         "relate-debriefed",

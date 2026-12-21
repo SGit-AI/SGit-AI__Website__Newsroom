@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-300 articles, newest first.
+301 articles, newest first.
 
 ## December 2026
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](../../articles/the-olive-oil-tour.md), 2026-12-21, 12 min.
 - [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](../../articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](../../articles/the-product-is-the-experiment.md), 2026-12-20, 5 min.
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](../../articles/the-maker-holds-the-customer.md), 2026-12-20, 5 min.

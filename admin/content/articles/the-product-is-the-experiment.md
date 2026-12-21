@@ -10,6 +10,8 @@ tags: direct-sales, farmers, craftsmen, product, personalisation, packaging, tra
 status: published
 ---
 
+> **Step 4 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [The shop that sells time](/articles/the-shop-that-sells-time.html).
+
 ## In short {#in-short}
 
 - **The story is the product.** Not a side effect: this place, this land, this farmer, with photos.

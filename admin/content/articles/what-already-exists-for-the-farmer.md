@@ -10,6 +10,8 @@ tags: olive-oil, farmers, shipping, logistics, cooperatives, open-source, tracea
 status: published
 ---
 
+> **Step 3 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [The product is the experiment](/articles/the-product-is-the-experiment.html).
+
 ## In short {#in-short}
 
 - **Yes, olive oil can go in the post.** CTT takes it inside Portugal and to Spain, packed as a liquid in a double box.

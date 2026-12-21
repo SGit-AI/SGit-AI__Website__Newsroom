@@ -10,9 +10,11 @@
 
 # Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/give-claude-its-own-account.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · claudeseparate-accountgoogle-accountconnectorsagent-reachnon-technical-userssecurityprivacyguidearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.2.0, 3 versions](versions/give-claude-its-own-account.md) · [newsroom v0.14.382](https://newsroom.sgit.ai/admin/versions.html) · claudeseparate-accountgoogle-accountconnectorsagent-reachnon-technical-userssecurityprivacyguidearticle
 
 ***Abstract:** My recommendation to anyone starting with Claude, and above all to people who are not technical, is the same. Use Claude on the web, not with access to the computer that holds your life. Create a separate Google account just for the work you do with Claude, a complete separate persona with its own Drive and calendar. Connect only that account, and only the connectors the job needs. Then share into it, from your real account, the folders the job needs, and nothing else. Whatever damage you think a mistake or an injected instruction could do in your real accounts, assume it is ten times worse. In a separate account, the damage is bounded by what you chose to share. I use the same idea for my own agents, and it is what I would apply to a friend planning six months of music releases. It has a cost: a little friction, two accounts to manage, and a separate account is only safe while what is in it is not important. That is the trade, and for the work people start with, it is a good one.*
+
+**Step 10 of 10.** This article is part of [a guided tour of the olive oil idea](the-olive-oil-tour.md). This is the last one.
 
 ## In short
 
@@ -141,6 +143,7 @@ Agents & policy[This article as a graph →](graphs.md#give-claude-its-own-accou
 
 ### Builds on
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](how-far-can-your-claude-reach.md) A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.
 - [The grant, not the prompt: a technical user believed Claude could only read his email when he asked, and in an unrelated chat it listed his inbox, the gap between mandate and reach that RiskMandate is built to close](the-grant-not-the-prompt.md) A technical user believed Claude read his email only when asked; an unrelated chat listed his inbox.
 - [Why my agents do not run on my laptop: chat, Cowork and Code in the cloud, a vault as the shared drive, and the two walls an operating system has](why-my-agents-do-not-run-on-my-laptop.md) An OS has two hard walls, the kernel and the user; an agent on a laptop runs inside the one marked you, so the agents run in the cloud with a vault as shared drive.
@@ -150,9 +153,11 @@ Agents & policy[This article as a graph →](graphs.md#give-claude-its-own-accou
 
 ### Continued by
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
 - [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](opus-and-sonnet-5-6-debriefed.md) Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](a-newsroom-to-think-in-interview.md) Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](how-far-can-your-claude-reach.md) A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.
+- [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](memory-is-a-lifecycle.md) A reply to Francois Vanderseypen: agent memory is a lifecycle, written, trusted, merged, forgotten, and how we answer each without a graph database.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

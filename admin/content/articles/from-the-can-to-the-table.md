@@ -10,6 +10,8 @@ tags: olive-oil, portugal, agriculture, direct-sales, supply-chain, logistics, f
 status: published
 ---
 
+> **Step 1 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [The maker holds the customer](/articles/the-maker-holds-the-customer.html).
+
 ## In short {#in-short}
 
 - **The oil exists; the connection does not.** A farmer in Portugal has 400 litres in a can at home, and buyers who would want it.
@@ -120,6 +122,7 @@ A third agent built a cost model from public price lists, read on 20 December 20
 - **Shipping further.** Courier prices from Portugal start at about [€21 to the UK](https://www.eurosender.com/pt/dd/portugal-reino-unido), [€17 to France](https://www.eurosender.com/en/dd/portugal-france) and [€19 to Germany](https://www.eurosender.com/en/dd/portugal-germany). CTT's counter rates are far higher.
 - **Card fees.** [Stripe in Portugal](https://stripe.com/en-pt/pricing) charges 1.5% plus €0.25 for European cards and 2.5% plus €0.25 for UK cards.
 - **Prices.** Producers selling direct list a 0.5 litre bottle at [€9](https://quintadaribeirinha.pt/produto/azeite-virgem-extra-500-ml/) to [€17](https://www.loa.pt/loja). [Continente's own brand](https://www.continente.pt/produto/azeite-virgem-extra-continente-6028467.html) is €4.83 a litre. The model uses €7 for 250 ml, €12 for 500 ml and €17 for 750 ml, as illustrative prices.
+- **Label, box and VAT.** The model also takes off 6% Portuguese VAT, which is inside those prices, €0.15 for a label, and a shipping box at €1.00 for one bottle, €1.50 for two or three and €3.00 for six. The label and box costs are assumptions. So one 250 ml bottle at €7 is €6.60 before VAT, less €1.52 for the bottle and label, €1.00 for the box and €0.40 in card fees: about €3.70 in Portugal, and about €3.50 further away.
 
 !shot oo-orders.webp | images/ | What one order leaves when the buyer pays shipping: from about €3.50 for one 250 ml bottle to €56 for six 500 ml. | 1600 | figure
 

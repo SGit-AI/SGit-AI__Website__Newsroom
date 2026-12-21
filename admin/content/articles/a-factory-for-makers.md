@@ -10,6 +10,8 @@ tags: farmers, craftsmen, open-source, creative-commons, sovereignty, no-lock-in
 status: published
 ---
 
+> **Step 6 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [One chat is one desk](/articles/one-chat-is-one-desk.html).
+
 ## In short {#in-short}
 
 - **The workflows are the product.** Website, custom products, labels, shipping, CRM, contacts and outreach, solved once.

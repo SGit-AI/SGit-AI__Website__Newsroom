@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 113,
+   "count": 114,
    "secondary_count": 147,
    "series": [
     "agent-team",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 94,
-   "secondary_count": 68,
+   "secondary_count": 69,
    "series": [
     "reading-meter",
     "local-news",
@@ -187,9 +187,9 @@
  ],
  "topics_today": {
   "agents-and-policy": 445,
-  "vaults-and-method": 163,
+  "vaults-and-method": 164,
   "news-and-evidence": 125,
-  "startups-and-strategy": 311,
+  "startups-and-strategy": 312,
   "graphs-and-knowledge": 58,
   "site-and-engineering": 202
  },
@@ -617,7 +617,7 @@
    "absorbs": [
     [
      "claude",
-     27
+     28
     ],
     [
      "claude-code",
@@ -629,7 +629,7 @@
     ],
     [
      "chatgpt",
-     13
+     14
     ],
     [
      "hooks",
@@ -652,7 +652,7 @@
      12
     ]
    ],
-   "count": 73
+   "count": 74
   },
   {
    "id": "multi-agent",
@@ -691,7 +691,7 @@
    "absorbs": [
     [
      "memory",
-     19
+     20
     ],
     [
      "agentic-memory",
@@ -722,7 +722,7 @@
      1
     ]
    ],
-   "count": 28
+   "count": 29
   },
   {
    "id": "agentic-email",
@@ -1561,7 +1561,7 @@
     ],
     [
      "compression",
-     3
+     4
     ],
     [
      "llms-txt",
@@ -1580,7 +1580,7 @@
      1
     ]
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "startups",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   722,
+   723,
    "format"
   ],
   [
    "agents",
-   325,
+   326,
    "too broad to choose from"
   ],
   [
@@ -3936,6 +3936,10 @@
    2
   ],
   [
+   "guided-tour",
+   1
+  ],
+  [
    "guilds",
    2
   ],
@@ -4444,6 +4448,10 @@
    5
   ],
   [
+   "makers",
+   1
+  ],
+  [
    "malleable-software",
    1
   ],
@@ -4821,7 +4829,7 @@
   ],
   [
    "olive-oil",
-   3
+   4
   ],
   [
    "omkneehealth",
@@ -5193,7 +5201,7 @@
   ],
   [
    "portugal",
-   22
+   23
   ],
   [
    "post-mortem",
@@ -5293,6 +5301,10 @@
   ],
   [
    "project-management",
+   1
+  ],
+  [
+   "prompt",
    1
   ],
   [
@@ -5457,7 +5469,7 @@
   ],
   [
    "reading-list",
-   3
+   4
   ],
   [
    "reading-lists",
@@ -7039,7 +7051,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 633,
+   "analysis": 634,
    "business-plan": 6,
    "rfc": 1,
    "response": 36,
@@ -7049,11 +7061,46 @@
   }
  },
  "raw_tags": {
-  "distinct": 1515,
-  "uses": 6651,
-  "singletons": 830
+  "distinct": 1518,
+  "uses": 6663,
+  "singletons": 833
  },
  "articles": {
+  "the-olive-oil-tour": {
+   "desk": "building",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next The future of news 2",
+   "tags": [
+    "agent-memory",
+    "agent-readable-web",
+    "agent-tooling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2841,
+   "minutes": 12,
+   "headings": [
+    "In short",
+    "How to use this",
+    "The ten, at a glance",
+    "The case: one farmer, one can of oil",
+    "The business: a product, a first sale, a factory",
+    "How it runs: agents, files and a memory",
+    "How they are interwoven",
+    "Where they pull against each other",
+    "If you want to go further",
+    "The prompt",
+    "Why the prompt works like this",
+    "I tried it first",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "opus-and-sonnet-5-6-debriefed": {
    "desk": "security",
    "desk2": "building",
@@ -7430,7 +7477,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 4778,
+   "words": 4871,
    "minutes": 21,
    "headings": [
     "In short",

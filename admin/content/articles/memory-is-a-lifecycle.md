@@ -12,6 +12,8 @@ status: published
 
 !shot fv-lifecycle.webp | images/ | Memory is a lifecycle: written, trusted, merged, forgotten, and where each lives in our stack. | concept
 
+> **Step 9 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [Give Claude its own account](/articles/give-claude-its-own-account.html).
+
 ## In short {#in-short}
 
 - **Francois is right:** a graph database is not agent memory; the hard part is the lifecycle.

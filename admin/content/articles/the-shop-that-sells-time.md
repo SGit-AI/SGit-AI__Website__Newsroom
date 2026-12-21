@@ -12,6 +12,8 @@ status: published
 
 !shot ptm-todo.webp | images/ | The recommendation, and the days it stayed a problem; an offer on day one would have ended it. | timeline
 
+> **Step 5 of 10.** This article is part of [a guided tour of the olive oil idea](/articles/the-olive-oil-tour.html). Next: [A factory for makers](/articles/a-factory-for-makers.html).
+
 ## In short {#in-short}
 
 - **Can you make a sale, and can you fulfil it?** Nothing else matters at the start.

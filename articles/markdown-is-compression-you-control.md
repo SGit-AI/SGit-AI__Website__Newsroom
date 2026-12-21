@@ -10,11 +10,13 @@
 
 # Markdown or raw text to save tokens? A friend's question, and my answer that the format matters far less than what you choose to keep, because Markdown, JSON and graphs are compression you control, measured on this newsroom's own files
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.0.0](versions/markdown-is-compression-you-control.md) · [newsroom v0.14.280](https://newsroom.sgit.ai/admin/versions.html) · tokensmarkdownjsonknowledge-graphscompressionlibrarianagentssessionsletsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-10 · [article v1.1.0, 2 versions](versions/markdown-is-compression-you-control.md) · [newsroom v0.14.280](https://newsroom.sgit.ai/admin/versions.html) · tokensmarkdownjsonknowledge-graphscompressionlibrarianagentssessionsletsarticle
 
 ***Abstract:** A good friend asked me today: to save tokens when you upload files to an AI agent, is it better to use Markdown or raw text? We measured it on this newsroom's own files. The format makes a small difference: the same article is 3,737 tokens as Markdown, 3,750 as compact JSON, and 3,190 as plain text only if you throw away its links. The page as HTML is 14,045. What makes the big difference is what you choose to keep. I think of Markdown and JSON files as a compression of the data in a way I control. Everything we do ends up in Markdown, even this conversation, and when I start a new agent I choose the reality it thinks on, loading only the files it needs. Our librarian keeps an index, so agents ask for the book on the shelf instead of reading the library. JSON separates content from layout, and semantic graphs keep only the concepts and their connections. Across the site: 7.0 million tokens of HTML, 1.6 million of Markdown, 431,000 of graphs, a 16,000-token index. And I never let an automatic compaction decide what my agents remember.*
 
 One article in five forms: the format moves tokens a little, what you keep moves them a lot.
+
+**Step 8 of 10.** This article is part of [a guided tour of the olive oil idea](the-olive-oil-tour.md). Next: [Memory is a lifecycle](memory-is-a-lifecycle.md).
 
 ## In short
 
@@ -112,6 +114,8 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#markdow
 
 ### Builds on
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
+- [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](memory-is-a-lifecycle.md) A reply to Francois Vanderseypen: agent memory is a lifecycle, written, trusted, merged, forgotten, and how we answer each without a graph database.
 - [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](the-identity-lost-at-the-gate.md) One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.
 - [The librarian: my favourite agent, and why a data platform needs a library at its heart, a catalogue of everything PrompTugal.news has read, each item with its source, licence, evidence and links, a graph of how it all connects, an invitation to real librarians, and the next shelves, official sources and the law](the-librarian.md) The librarian, my favourite agent: a library at the heart of the data platform, every item catalogued, sourced and linked.
 - [The graphs books: three books written by agents in a day, the altitudes, the board and the book as a graph, what they got right, and why they stopped under review](the-graphs-books.md) Three books on graphs.sgit.ai, written by agents in a day: the altitudes, the board, the book as a graph, and why they stopped under review.
@@ -121,6 +125,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#markdow
 
 ### Continued by
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
 - [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](one-chat-is-one-desk.md) For people new to ChatGPT and Claude: a chat is a desk of fixed size, an agent is a model with a role, and an olive oil team is a map of the work.
 
 [All articles](index.md) · [All graphs](graphs.md)
