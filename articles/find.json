@@ -41,7 +41,7 @@
     }
    ],
    "count": 233,
-   "secondary_count": 186,
+   "secondary_count": 187,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 119,
+   "count": 120,
    "secondary_count": 132,
    "series": [
     "homepage-rebuild",
@@ -187,7 +187,7 @@
  ],
  "topics_today": {
   "agents-and-policy": 444,
-  "vaults-and-method": 162,
+  "vaults-and-method": 163,
   "news-and-evidence": 124,
   "startups-and-strategy": 311,
   "graphs-and-knowledge": 58,
@@ -584,7 +584,7 @@
     ],
     [
      "secrets",
-     15
+     16
     ],
     [
      "passkeys",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 48
+   "count": 49
   },
   {
    "id": "agent-tooling",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     3
+     4
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 30
+   "count": 31
   },
   {
    "id": "client-side",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     58
+     59
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 77
+   "count": 78
   },
   {
    "id": "provenance",
@@ -1755,7 +1755,7 @@
    "absorbs": [
     [
      "supply-chain",
-     16
+     17
     ],
     [
      "food",
@@ -1766,13 +1766,13 @@
      1
     ]
    ],
-   "count": 16
+   "count": 17
   }
  ],
  "rejected": [
   [
    "article",
-   719,
+   720,
    "format"
   ],
   [
@@ -1871,6 +1871,11 @@
    "format"
   ],
   [
+   "interview",
+   2,
+   "format"
+  ],
+  [
    "lets",
    2,
    "unclear or one-off word"
@@ -1909,11 +1914,6 @@
    "ft-strategies",
    1,
    "third-party name with no subject of its own"
-  ],
-  [
-   "interview",
-   1,
-   "format"
   ],
   [
    "intro",
@@ -4057,7 +4057,7 @@
   ],
   [
    "images",
-   2
+   3
   ],
   [
    "inboxes",
@@ -4205,7 +4205,7 @@
   ],
   [
    "keys",
-   13
+   14
   ],
   [
    "kgell",
@@ -4546,6 +4546,10 @@
   [
    "meta",
    4
+  ],
+  [
+   "metadata",
+   1
   ],
   [
    "metasploit",
@@ -5365,7 +5369,7 @@
   ],
   [
    "qr-codes",
-   14
+   15
   ],
   [
    "quality",
@@ -5821,7 +5825,7 @@
   ],
   [
    "sg-send",
-   8
+   9
   ],
   [
    "sgithub",
@@ -7024,16 +7028,51 @@
    "rfc": 1,
    "response": 36,
    "how-to": 23,
-   "interview": 1,
+   "interview": 2,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1510,
-  "uses": 6619,
+  "distinct": 1511,
+  "uses": 6630,
   "singletons": 827
  },
  "articles": {
+  "a-secret-in-a-picture-interview": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next Agent security & policy 3",
+   "tags": [
+    "identity-and-secrets",
+    "encryption-and-keys",
+    "supply-chains",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "interview",
+   "format_label": "Interview",
+   "format_by": "raw tag \"interview\"",
+   "words": 2208,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "How this was made",
+    "Should the picture carry a signature?",
+    "And the very first key?",
+    "Are we teaching people to trust pretty pictures?",
+    "The easy way has to be the safe way",
+    "Designed in a day?",
+    "Isn't a decoder an attack surface?",
+    "Can the envelope say what is inside?",
+    "A sealed supply chain",
+    "What I take from it",
+    "Limits",
+    "Sources"
+   ]
+  },
   "the-image-is-the-invitation": {
    "desk": "building",
    "desk2": "vaults",
@@ -7050,7 +7089,7 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 2991,
+   "words": 3016,
    "minutes": 13,
    "headings": [
     "In short",

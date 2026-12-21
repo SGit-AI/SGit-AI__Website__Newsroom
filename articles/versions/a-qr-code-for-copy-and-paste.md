@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-21 | minor | 2,630 | +40 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](a-qr-code-for-copy-and-paste/v1.1.0.md) · [current](../a-qr-code-for-copy-and-paste.md) |
+| **v1.1.0** | 2026-12-21 | minor | 2,630 | +40 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`fcd16eb46`](https://github.com/SGit-AI/SGit-AI__Website/commit/fcd16eb46639e3c208caa6306e69c7c42144e715) | [what changed](a-qr-code-for-copy-and-paste/v1.1.0.md) · [current](../a-qr-code-for-copy-and-paste.md) |
 | **v1.0.0** | 2026-12-20 | published | 2,590 | first published | [`24645d453`](https://github.com/SGit-AI/SGit-AI__Website/commit/24645d45336614981b73badbd6e666d5a5f5e4ee) |  |
 
 [← Back to the article](../a-qr-code-for-copy-and-paste.md) · [All articles](../index.md)

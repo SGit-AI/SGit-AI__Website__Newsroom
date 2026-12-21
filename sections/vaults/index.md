@@ -2,10 +2,11 @@
 
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.
 
-43 articles, newest first.
+44 articles, newest first.
 
 ## December 2026
 
+- [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](../../articles/a-secret-in-a-picture-interview.md), 2026-12-21, 10 min.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](../../articles/the-image-is-the-invitation.md), 2026-12-21, 13 min.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](../../articles/a-qr-code-for-copy-and-paste.md), 2026-12-20, 12 min.
 

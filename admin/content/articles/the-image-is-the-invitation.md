@@ -218,6 +218,8 @@ What I would like next, as wishes:
 
 The Studio will come as a delivery, on its own page, with the package as it is. I also have a couple of changes for the QR code itself, which will come in a separate piece. The question this answers stays for both: when a picture arrives on its own, can the person who gets it tell what to do?
 
+Later the same day I was questioned about all of this on a voice call, in [a secret in a picture, the interview](/articles/a-secret-in-a-picture-interview.html).
+
 ## Limits {#limits}
 
 - **A design study.** The Studio is ChatGPT's offline prototype. It has no encryption, no network and no account integration, and all its examples use sample data.

@@ -10,7 +10,7 @@
 
 # The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.0.0](versions/the-image-is-the-invitation.md) · [newsroom v0.14.386](https://newsroom.sgit.ai/admin/versions.html) · sg-sendqr-codesdesignimageschatgptuxsecretsprototypedata-visualisationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.1.0, 2 versions](versions/the-image-is-the-invitation.md) · [newsroom v0.14.386](https://newsroom.sgit.ai/admin/versions.html) · sg-sendqr-codesdesignimageschatgptuxsecretsprototypedata-visualisationarticle
 
 ***Abstract:** Yesterday the newsroom built a strip that carries a secret through JPEG and resizing. Today ChatGPT took that article and answered a different question. Not how the bytes survive, but how the person who receives the picture knows what it is and what to do. It sent back a package of 134 files: an offline app with four views, a guide, an eight-page article, a nine-slide deck, ten cards, 74 artworks in 23 designs, four earlier studies and a test record. Each card has a title, one line of next action, an illustration whose colours carry bytes, opening instructions and a small reading strip. There are five jobs a card can do, a Discreet label that hides the purpose, and two ways to open it, offline or through a website concept that is not live. It uses sample data only, no encryption, and no error correction. Here is what it made, shown screen by screen, and how it fits with our strip.*
 
@@ -218,6 +218,8 @@ What I would like next, as wishes:
 
 The Studio will come as a delivery, on its own page, with the package as it is. I also have a couple of changes for the QR code itself, which will come in a separate piece. The question this answers stays for both: when a picture arrives on its own, can the person who gets it tell what to do?
 
+Later the same day I was questioned about all of this on a voice call, in [a secret in a picture, the interview](a-secret-in-a-picture-interview.md).
+
 ## Limits
 
 - **A design study.** The Studio is ChatGPT's offline prototype. It has no encryption, no network and no account integration, and all its examples use sample data.
@@ -245,11 +247,13 @@ Vaults & method[This article as a graph →](graphs.md#the-image-is-the-invitati
 ### Builds on
 
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
+- [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](a-secret-in-a-picture-interview.md) Interviewed on a call about secrets as pictures: signed and sealed on PKI, the first key checked twice, and an envelope that says what it is.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
 
 ### Continued by
 
+- [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](a-secret-in-a-picture-interview.md) Interviewed on a call about secrets as pictures: signed and sealed on PKI, the first key checked twice, and an envelope that says what it is.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 
 [All articles](index.md) · [All graphs](graphs.md)
