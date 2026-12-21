@@ -55,6 +55,212 @@
   ],
   "articles": [
     {
+      "slug": "opus-and-sonnet-5-6-debriefed",
+      "title": "Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys",
+      "date": "2026-12-21",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/opus-and-sonnet-5-6-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/opus-and-sonnet-5-6-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/opus-and-sonnet-5-6-debriefed.webp",
+      "teaser": "Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "claude",
+        "opus",
+        "sonnet",
+        "models",
+        "benchmarks",
+        "prompt-injection",
+        "behaviour-policies",
+        "licence-to-operate",
+        "post-quantum",
+        "costs",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "three-policies-for-an-agent",
+        "the-riskmandate-roadmap",
+        "give-your-agents-a-licence",
+        "post-quantum-in-practice",
+        "a-secret-is-a-qr-code",
+        "the-image-is-the-invitation",
+        "the-product-is-the-experiment",
+        "give-claude-its-own-account",
+        "fork-my-knee-score",
+        "spend-fewer-tokens"
+      ],
+      "links_in": [
+        "post-quantum-in-practice"
+      ],
+      "figures": [
+        {
+          "file": "os-scores.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-scores.webp",
+          "caption": "Opus 5.6 against Opus 5.5 on ten benchmarks: up on seven, down on three.",
+          "kind": "1600"
+        },
+        {
+          "file": "os-attacks.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-attacks.webp",
+          "caption": "Opus 5.6 in different surroundings: attacks that worked, and attempts to leave a sandbox.",
+          "kind": "1600"
+        },
+        {
+          "file": "os-curves.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-curves.webp",
+          "caption": "Where our own keys sit against the inventory list in the NSA advisory of 2 December.",
+          "kind": "1600"
+        },
+        {
+          "file": "os-jobs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/os-jobs.webp",
+          "caption": "A starting point for which model gets which job, drawn from the published numbers.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "opus-and-sonnet-5-6-debriefed",
+        "teaser": "Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Opus 5.6 and Sonnet 5.6 bring real gains in coding, design and careful repeated work at the same prices, while the 5.5 models still lead on some office and health-record work; the system card's own tests show that a short written boundary and a good harness change an agent's behaviour sharply and that unclear authority is a main failure, which is the case for behaviour policies and a Licence to Operate, and the related cryptography advisory means our signing and QR keys need an inventory now.",
+        "nodes": [
+          {
+            "id": "models",
+            "label": "Opus and Sonnet 5.6",
+            "kind": "artefact",
+            "summary": "Same prices, medium effort by default."
+          },
+          {
+            "id": "gains",
+            "label": "Where they improve",
+            "kind": "claim",
+            "summary": "Coding, design, workflows, repeated edits."
+          },
+          {
+            "id": "slips",
+            "label": "Where 5.5 still leads",
+            "kind": "claim",
+            "summary": "Office work and health records."
+          },
+          {
+            "id": "boundary",
+            "label": "A written boundary",
+            "kind": "method",
+            "summary": "16% down to 0.6% in a weak sandbox."
+          },
+          {
+            "id": "harness",
+            "label": "The harness matters",
+            "kind": "claim",
+            "summary": "13.1% on a bare API, below 0.1% protected."
+          },
+          {
+            "id": "authority",
+            "label": "Whose yes counts",
+            "kind": "question",
+            "summary": "An agent unsure who decides."
+          },
+          {
+            "id": "licence",
+            "label": "Licence to Operate",
+            "kind": "concept",
+            "summary": "Names who issued it and who decides."
+          },
+          {
+            "id": "keys",
+            "label": "Our curves",
+            "kind": "example",
+            "summary": "P-256, Ed25519 and X25519 to inventory."
+          },
+          {
+            "id": "trials",
+            "label": "Ten trials",
+            "kind": "method",
+            "summary": "Small, dated, with a way to judge them."
+          }
+        ],
+        "edges": [
+          {
+            "from": "models",
+            "to": "gains",
+            "rel": "produces"
+          },
+          {
+            "from": "gains",
+            "to": "slips",
+            "rel": "contrasts"
+          },
+          {
+            "from": "boundary",
+            "to": "licence",
+            "rel": "leads-to"
+          },
+          {
+            "from": "harness",
+            "to": "boundary",
+            "rel": "compared-with"
+          },
+          {
+            "from": "licence",
+            "to": "authority",
+            "rel": "answers"
+          },
+          {
+            "from": "models",
+            "to": "keys",
+            "rel": "leads-to"
+          },
+          {
+            "from": "slips",
+            "to": "trials",
+            "rel": "leads-to"
+          },
+          {
+            "from": "keys",
+            "to": "trials",
+            "rel": "leads-to"
+          },
+          {
+            "from": "authority",
+            "to": "trials",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "post-quantum-in-practice",
+            "give-your-agents-a-licence",
+            "three-policies-for-an-agent",
+            "a-secret-is-a-qr-code",
+            "the-image-is-the-invitation",
+            "give-claude-its-own-account",
+            "fork-my-knee-score",
+            "the-product-is-the-experiment",
+            "spend-fewer-tokens"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "makes the boundary explicit, so the model does not have to infer it from the environment.",
+            "why": "Anthropic on why the description works."
+          },
+          {
+            "text": "struggled to determine whose instructions to follow",
+            "why": "The authority conflict in one line."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-newsroom-to-think-in-interview",
       "title": "A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way",
       "date": "2026-12-21",
@@ -421,6 +627,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "a-secret-in-a-picture-interview",
         "a-qr-code-for-copy-and-paste"
       ],
@@ -1190,6 +1397,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "a-newsroom-to-think-in-interview",
         "how-far-can-your-claude-reach"
       ],
@@ -1527,6 +1735,7 @@
         "what-already-exists-for-the-farmer"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "what-already-exists-for-the-farmer",
         "the-maker-holds-the-customer",
         "from-the-can-to-the-table",
@@ -4147,6 +4356,7 @@
         "article"
       ],
       "links_out": [
+        "opus-and-sonnet-5-6-debriefed",
         "sending-three-gigabytes",
         "nobody-needs-to-break-the-maths",
         "pki-everywhere",
@@ -4155,7 +4365,9 @@
         "sealed-on-send",
         "agents-have-an-identity-now"
       ],
-      "links_in": [],
+      "links_in": [
+        "opus-and-sonnet-5-6-debriefed"
+      ],
       "figures": [
         {
           "file": "pq-n-lab.webp",
@@ -8332,6 +8544,7 @@
         "my-knee-score-next-steps"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "four-environments-for-my-knee-score",
         "what-my-knee-score-can-see-in-your-google-account"
       ],
@@ -20374,6 +20587,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "a-newsroom-to-think-in-interview",
         "how-far-can-your-claude-reach",
         "give-claude-its-own-account",
@@ -52776,6 +52990,7 @@
         "atomic-cells-end-to-end"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "route-the-reads",
         "pennies-against-dollars",
         "from-a-feed-to-meaning",
@@ -84944,6 +85159,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "the-image-is-the-invitation",
         "a-qr-code-for-copy-and-paste",
         "move-the-qr-code-not-the-key",
@@ -87958,6 +88174,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "testing-past-dev-on-our-vaults",
         "insuring-agents-from-the-record-up",
         "documented-or-working",
@@ -99402,6 +99619,7 @@
         "agency-is-not-a-yes"
       ],
       "links_in": [
+        "opus-and-sonnet-5-6-debriefed",
         "skills-with-teams",
         "a-crm-to-run-agile-cells",
         "false-positives-and-the-harness",

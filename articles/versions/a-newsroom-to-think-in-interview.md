@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-21 | published | 2,366 | first published | this release | [current](../a-newsroom-to-think-in-interview.md) |
+| **v1.0.0** | 2026-12-21 | published | 2,366 | first published | [`12aff3deb`](https://github.com/SGit-AI/SGit-AI__Website/commit/12aff3deb451e6951cf4f79e3970b914baaa8e21) | [current](../a-newsroom-to-think-in-interview.md) |
 
 [← Back to the article](../a-newsroom-to-think-in-interview.md) · [All articles](../index.md)
 

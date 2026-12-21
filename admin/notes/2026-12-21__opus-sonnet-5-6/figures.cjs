@@ -1,0 +1,25 @@
+// os-scores: up on seven, down on three (dumbbells: grey = Opus 5.5, colour = Opus 5.6)
+{let b='';
+b+=`<circle cx="62" cy="134" r="8" fill="${GREY}"/>`+T(78,139,'Opus 5.5',15,BODY)+`<circle cx="172" cy="134" r="8" fill="${TEAL}"/>`+T(188,139,'Opus 5.6, higher',15,BODY)+`<circle cx="332" cy="134" r="8" fill="${ORANGE}"/>`+T(348,139,'Opus 5.6, lower',15,BODY);
+const panel=(y0,title,rows,lo,hi,ticks)=>{const X=v=>470+(v-lo)/(hi-lo)*840;b+=T(50,y0,title,17,INK,'font-weight="700"');
+ticks.forEach(t=>{b+=`<line x1="${X(t)}" y1="${y0+14}" x2="${X(t)}" y2="${y0+24+rows.length*38}" stroke="#DDDAD2" stroke-width="1"/>`+T(X(t),y0+42+rows.length*38,t,13,GREY,'text-anchor="middle"');});
+rows.forEach(([n,a,c],i)=>{const y=y0+38+i*38,up=c>a,k=up?TEAL:ORANGE;b+=T(50,y+5,n,16,BODY)+`<line x1="${X(a)}" y1="${y}" x2="${X(c)}" y2="${y}" stroke="${k}" stroke-width="3"/><circle cx="${X(a)}" cy="${y}" r="7" fill="${GREY}" stroke="#F7F6F2" stroke-width="2"/><circle cx="${X(c)}" cy="${y}" r="8" fill="${k}" stroke="#F7F6F2" stroke-width="2"/>`+T(X(a)+(up?-14:14),y+5,a,14,BODY,`text-anchor="${up?'end':'start'}"`)+T(X(c)+(up?14:-14),y+5,c,15,INK,`font-weight="700" text-anchor="${up?'start':'end'}"`);});};
+panel(186,'Per cent',[['FrontierCode 2.0, coding',47.3,57.6],['Terminal-Bench 4.1, command line',69.2,73.0],['BenchCAD 2.1, design',65.3,91.4],['RoboDojo, simulated robots',39.4,82.2],['AutomationBench 1.5, workflows',27,63],['HealthBench Professional',71.4,76.7],['PhysicianBench, records work',68.8,57.8]],0,100,[0,25,50,75,100]);
+panel(560,'Elo ratings',[['Harvey LAB 2.0, legal',2031,2219],['GDPval-AA v2.1, office work',1866,1766],['AA-Briefcase v1.1, long projects',1789,1758]],1600,2300,[1600,1800,2000,2200]);
+run('os-scores',1400,790,'Opus 5.6 against Opus 5.5','Up on seven of these ten, down on three. Scores as reported in the system card, at high effort settings',b,'Source: Anthropic system card, 21 December 2026');}
+// os-attacks
+{let b='';const P=(y,t,rows,max,u)=>{b+=T(50,y,t,18,INK,'font-weight="700"');rows.forEach(([n,v,l],i)=>{const yy=y+22+i*46,w=Math.max(3,v/max*640);b+=T(50,yy+21,n,16,BODY)+`<rect x="560" y="${yy+4}" width="${w}" height="24" rx="4" fill="${TEAL}"/>`+T(560+w+12,yy+22,l,17,INK,'font-weight="700"');});};
+P(146,'New prompt injection attacks on coding agents: how often they worked',[['Bare API, no product around it',13.1,'13.1%'],['In a simulated Claude Code, protections off',1.9,'1.9%'],['The same, probes and auto mode on',0.05,'below 0.1%']],20);
+P(336,'Weak sandbox, over 1,700 scenarios: how often it reached outside, or tried',[['Nobody described the boundary',16,'16%'],['Boundary and rules written down',0.6,'0.6%']],20);
+b+=bar(470,86,'The model improved. What surrounds it, and what it is told, changed the result more.','That is the case for behaviour policies and licences, measured by the company that makes the model.');
+run('os-attacks',1400,600,'Same model, different surroundings','Opus 5.6 in Anthropic\'s own safety tests; lower is better',b,'Source: system card, sections 5.2.2 and 6.5.1');}
+// os-curves
+{let b='';const R=[['Files in a vault','AES-256-GCM','Not on the list: keep it',GREEN],['Sealing for a person','RSA-4096','Not on the list: a stopgap, add ML-KEM beside it',AMBER],['Signing in sgit','ECDSA P-256, Ed25519','On the list: plan ML-DSA beside it',RED],['Secrets in a QR code (QRE1)','X25519','Implied by the list: add ML-KEM beside it',RED],['Commits in this newsroom','Ed25519','On the list: short-lived proof, plan the change',RED]];
+b+=T(50,140,'What it protects',15,GREY)+T(450,140,'What we use today',15,GREY)+T(790,140,'Against the NSA inventory list, and a next step',15,GREY);
+R.forEach(([a,c,d,k],i)=>{const y=156+i*66;b+=`<rect x="50" y="${y}" width="1300" height="54" rx="10" fill="#fff" stroke="#DDDAD2"/><rect x="50" y="${y}" width="8" height="54" rx="4" fill="${k}"/>`+T(76,y+34,a,17,INK,'font-weight="700"')+T(450,y+34,c,17,BODY)+T(790,y+34,d,16,BODY);});
+run('os-curves',1400,540,'Where our own keys sit','The advisory of 2 December asks for an inventory. This is the first page of ours',b,'Proposals, nothing has been changed');}
+// os-jobs
+{let b='';const C=[['Sonnet 5.6, low or medium',TEAL,['Checking facts and links','Repeated edits across files','Reading long document sets','Labels, summaries, graphs']],['Opus 5.6, medium',BLUE,['Research and investigations','Code that crosses projects','Figures, layouts, 3D scenes','Agents that read the open web']],['Compare before switching',ORANGE,['Reports and slide decks','Long office projects','Clinical record work','Anything 5.5 does well today']],['Expect a redirect',PURPLE,['Research on breaking ciphers','Most offensive security work','Some advanced biology','Model pretraining (Opus)']]];
+C.forEach(([t,c,l],i)=>{b+=col(50+i*330,130,310,240,t,c,l,36);});
+b+=bar(400,86,'Start at medium effort, test low, and move up only where the result improves.','A starting point drawn from the published numbers. Our own trials come next.');
+run('os-jobs',1400,530,'Which model for which job','How I would start',b,'newsroom.sgit.ai');}

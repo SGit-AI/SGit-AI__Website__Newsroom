@@ -12,6 +12,7 @@ status: published
 
 ## In short {#in-short}
 
+- **Updated on 21 December.** This article missed the NSA advisory of 2 December, which asks for an immediate move and puts the elliptic curves behind our signatures on the list to inventory. See [Opus and Sonnet 5.6, debriefed](/articles/opus-and-sonnet-5-6-debriefed.html#keys).
 - **The vault files are safe.** They are encrypted with AES-256-GCM. A quantum computer only halves that strength, leaving 128 bits of work, done one step after another.
 - **The generated vault key is strong.** Its 24 characters carry about 124 bits. A passphrase you chose yourself is the weak point, and that was true before quantum computers.
 - **The public-key layer is what would break.** RSA-4096 sealing and the ECDSA and Ed25519 signatures fall to Shor's algorithm, once a large enough machine exists.

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.388 · 729 articles since 2026-08-17; the newest is 2026-12-21. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 730 articles since 2026-08-17; the newest is 2026-12-21. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 2026-12-21, 10 min. Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?
+- [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](articles/opus-and-sonnet-5-6-debriefed.md), 2026-12-21, 13 min. Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.
 
 ## Five more
 
+- [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](articles/a-secret-in-a-picture-interview.md), sgit & vaults, 2026-12-21, 10 min.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](articles/the-image-is-the-invitation.md), sgit & vaults, 2026-12-21, 13 min.
 - [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), Agent security & behaviour policies, 2026-12-21, 11 min.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](articles/a-qr-code-for-copy-and-paste.md), sgit & vaults, 2026-12-20, 12 min.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), Agent security & behaviour policies, 2026-12-20, 9 min.
-- [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), Agent security & behaviour policies, 2026-12-20, 8 min.
 
 ## The last five days
 
-### Monday 21 December 2026 (4 articles)
+### Monday 21 December 2026 (5 articles)
 
+- The future of news: [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](articles/opus-and-sonnet-5-6-debriefed.md), 13 min.
 - The future of news: [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 10 min.
 - sgit & vaults: [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](articles/a-secret-in-a-picture-interview.md), 10 min.
 - sgit & vaults: [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](articles/the-image-is-the-invitation.md), 13 min.
@@ -111,13 +112,13 @@ Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vaul
 - [Patient vaults, answered point by point: the seven questions a healthcare team asked before putting any real patient data into sgit vaults, on the live date, the patient's address, the storage region, erasure, backing up the clinic's key, per-patient tokens and writing from another site, and why QR codes and public keys are how a clinic and its patients should pass keys and links](articles/patient-vaults-answered.md), 2026-11-17.
 - [Deploy sgit in your own environment, from a CI pipeline: one Docker image, ciphertext in your own S3 bucket in the region you choose, an access token only you hold, and the pipeline pattern we learned building the AgentiCCells site factory, a protected environment, AWS through OpenID Connect with no keys, a role that trusts one repository and one environment, check workflows before anything real, and a full cycle that deploys, tests and tears down](articles/deploy-sgit-from-ci.md), 2026-11-17.
 
-### [The future of news](sections/news/index.md) (100)
+### [The future of news](sections/news/index.md) (101)
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](articles/opus-and-sonnet-5-6-debriefed.md), 2026-12-21.
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 2026-12-21.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16.
 - [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](articles/who-is-missing-from-the-ai-conversation.md), 2026-12-16.
 - [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](articles/the-room-is-part-of-the-show.md), 2026-12-16.
-- [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](articles/before-there-were-computer-people.md), 2026-12-16.
 
 ### [Startups & strategy](sections/strategy/index.md) (300)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.

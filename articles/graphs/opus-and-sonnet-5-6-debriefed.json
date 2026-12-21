@@ -1,0 +1,163 @@
+{
+  "slug": "opus-and-sonnet-5-6-debriefed",
+  "teaser": "Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence"
+  ],
+  "core_idea": "Opus 5.6 and Sonnet 5.6 bring real gains in coding, design and careful repeated work at the same prices, while the 5.5 models still lead on some office and health-record work; the system card's own tests show that a short written boundary and a good harness change an agent's behaviour sharply and that unclear authority is a main failure, which is the case for behaviour policies and a Licence to Operate, and the related cryptography advisory means our signing and QR keys need an inventory now.",
+  "nodes": [
+    {
+      "id": "models",
+      "label": "Opus and Sonnet 5.6",
+      "kind": "artefact",
+      "summary": "Same prices, medium effort by default."
+    },
+    {
+      "id": "gains",
+      "label": "Where they improve",
+      "kind": "claim",
+      "summary": "Coding, design, workflows, repeated edits."
+    },
+    {
+      "id": "slips",
+      "label": "Where 5.5 still leads",
+      "kind": "claim",
+      "summary": "Office work and health records."
+    },
+    {
+      "id": "boundary",
+      "label": "A written boundary",
+      "kind": "method",
+      "summary": "16% down to 0.6% in a weak sandbox."
+    },
+    {
+      "id": "harness",
+      "label": "The harness matters",
+      "kind": "claim",
+      "summary": "13.1% on a bare API, below 0.1% protected."
+    },
+    {
+      "id": "authority",
+      "label": "Whose yes counts",
+      "kind": "question",
+      "summary": "An agent unsure who decides."
+    },
+    {
+      "id": "licence",
+      "label": "Licence to Operate",
+      "kind": "concept",
+      "summary": "Names who issued it and who decides."
+    },
+    {
+      "id": "keys",
+      "label": "Our curves",
+      "kind": "example",
+      "summary": "P-256, Ed25519 and X25519 to inventory."
+    },
+    {
+      "id": "trials",
+      "label": "Ten trials",
+      "kind": "method",
+      "summary": "Small, dated, with a way to judge them."
+    }
+  ],
+  "edges": [
+    {
+      "from": "models",
+      "to": "gains",
+      "rel": "produces"
+    },
+    {
+      "from": "gains",
+      "to": "slips",
+      "rel": "contrasts"
+    },
+    {
+      "from": "boundary",
+      "to": "licence",
+      "rel": "leads-to"
+    },
+    {
+      "from": "harness",
+      "to": "boundary",
+      "rel": "compared-with"
+    },
+    {
+      "from": "licence",
+      "to": "authority",
+      "rel": "answers"
+    },
+    {
+      "from": "models",
+      "to": "keys",
+      "rel": "leads-to"
+    },
+    {
+      "from": "slips",
+      "to": "trials",
+      "rel": "leads-to"
+    },
+    {
+      "from": "keys",
+      "to": "trials",
+      "rel": "leads-to"
+    },
+    {
+      "from": "authority",
+      "to": "trials",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "post-quantum-in-practice",
+      "give-your-agents-a-licence",
+      "three-policies-for-an-agent",
+      "a-secret-is-a-qr-code",
+      "the-image-is-the-invitation",
+      "give-claude-its-own-account",
+      "fork-my-knee-score",
+      "the-product-is-the-experiment",
+      "spend-fewer-tokens"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "makes the boundary explicit, so the model does not have to infer it from the environment.",
+      "why": "Anthropic on why the description works."
+    },
+    {
+      "text": "struggled to determine whose instructions to follow",
+      "why": "The authority conflict in one line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "os-scores.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-scores.webp",
+      "caption": "Opus 5.6 against Opus 5.5 on ten benchmarks: up on seven, down on three.",
+      "kind": "1600"
+    },
+    {
+      "file": "os-attacks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-attacks.webp",
+      "caption": "Opus 5.6 in different surroundings: attacks that worked, and attempts to leave a sandbox.",
+      "kind": "1600"
+    },
+    {
+      "file": "os-curves.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-curves.webp",
+      "caption": "Where our own keys sit against the inventory list in the NSA advisory of 2 December.",
+      "kind": "1600"
+    },
+    {
+      "file": "os-jobs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/os-jobs.webp",
+      "caption": "A starting point for which model gets which job, drawn from the published numbers.",
+      "kind": "1600"
+    }
+  ]
+}

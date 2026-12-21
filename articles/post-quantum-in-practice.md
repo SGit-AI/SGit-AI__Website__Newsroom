@@ -10,12 +10,13 @@
 
 # Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.1.0, 2 versions](versions/post-quantum-in-practice.md) · [newsroom v0.14.368](https://newsroom.sgit.ai/admin/versions.html) · post-quantumcryptographyquantum-computingsgitvaultsaesrsaml-kemhybridthreat-modelcrypto-agilitybriefingarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.2.0, 3 versions](versions/post-quantum-in-practice.md) · [newsroom v0.14.368](https://newsroom.sgit.ai/admin/versions.html) · post-quantumcryptographyquantum-computingsgitvaultsaesrsaml-kemhybridthreat-modelcrypto-agilitybriefingarticle
 
 ***Abstract:** Everyone is talking about post-quantum cryptography, so I asked for a research briefing on the threat and on how practical it is. I had four questions. Why not just add entropy, use much bigger keys, or stack two or three algorithms on top of each other, given that encrypting a 3 GB file on SG/Send takes seconds and the real cost is bandwidth? Is my understanding right that today's SG vaults would not be easy to break, even with a quantum computer? Who will be able to run such an attack? And does it matter, given that anyone who could run it already has other ways in? The answers are reassuring, with one clear exception. The vault files are protected by AES-256, a symmetric cipher, and a quantum computer only halves its strength, to a level nobody expects to reach. The part a quantum computer would break is the public-key layer: the RSA-4096 keys that seal secrets for a recipient, and the signatures. Data sealed with those keys today could be recorded and opened later. Stacking algorithms is exactly what the web now does for key exchange, pairing a classical algorithm with a post-quantum one, on 73% of human HTTPS connections. Much bigger RSA keys do not help; the experiment needed a terabyte key. The machines to run the attack do not exist yet. The estimates have fallen twentyfold since 2019, the experts give 28 to 49% odds within ten years, and the first ones will belong to a few governments and companies who already have other ways in.*
 
 ## In short
 
+- **Updated on 21 December.** This article missed the NSA advisory of 2 December, which asks for an immediate move and puts the elliptic curves behind our signatures on the list to inventory. See [Opus and Sonnet 5.6, debriefed](opus-and-sonnet-5-6-debriefed.md#keys).
 - **The vault files are safe.** They are encrypted with AES-256-GCM. A quantum computer only halves that strength, leaving 128 bits of work, done one step after another.
 - **The generated vault key is strong.** Its 24 characters carry about 124 bits. A passphrase you chose yourself is the weak point, and that was true before quantum computers.
 - **The public-key layer is what would break.** RSA-4096 sealing and the ECDSA and Ed25519 signatures fall to Shor's algorithm, once a large enough machine exists.
@@ -195,6 +196,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#post-quant
 
 ### Builds on
 
+- [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](opus-and-sonnet-5-6-debriefed.md) Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.
 - [Sending three gigabytes: how a video I could not send from Black Hat became a large file lab in the SGit Vaults iOS app, twelve proofs of concept in under sixteen hours, and a 634 MB copy made on the phone, encrypted there and opened by an agent](sending-three-gigabytes.md) I could not send a 3 GB video from my phone. In under sixteen hours our agent built twelve POCs, and a 480p copy went encrypted over 5G to an agent.
 - [Nobody needs to break the maths: Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper, because cryptography is one small layer of security](nobody-needs-to-break-the-maths.md) Anthropic's lattice result is real research, but the five-dollar wrench is still cheaper: cryptography is one small layer of security.
 - [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](pki-everywhere.md) From now on every message, secret and handover is signed. The hard part is an agent's first key: two patterns, one built and one proposed.
@@ -202,6 +204,10 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#post-quant
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](how-a-vault-works.md) How an sgit vault acts like a database on a server that cannot read: one key-derived mutable file, everything else immutable.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 - [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](agents-have-an-identity-now.md) A key pair made in every agent session, published with its role in a repository, so any agent can seal a secret to it; what the clouds could add.
+
+### Continued by
+
+- [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](opus-and-sonnet-5-6-debriefed.md) Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
