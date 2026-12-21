@@ -55,6 +55,164 @@
   ],
   "articles": [
     {
+      "slug": "a-newsroom-to-think-in-interview",
+      "title": "A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way",
+      "date": "2026-12-21",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-newsroom-to-think-in-interview.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-newsroom-to-think-in-interview.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-newsroom-to-think-in-interview.webp",
+      "teaser": "Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?",
+      "topics": [
+        "site-and-engineering"
+      ],
+      "tags": [
+        "interview",
+        "newsroom",
+        "knowledge-management",
+        "writing-in-public",
+        "ideas",
+        "behaviour-policies",
+        "briefs",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "a-secret-in-a-picture-interview",
+        "the-venn-of-a-follow-up",
+        "give-claude-its-own-account",
+        "knowledge-that-maintains-itself",
+        "raise-the-odds-for-your-idea",
+        "give-your-agents-a-licence",
+        "an-analysts-blueprint-for-riskmandate",
+        "five-predictions-on-a-wardley-map"
+      ],
+      "links_in": [
+        "a-secret-in-a-picture-interview"
+      ],
+      "figures": [
+        {
+          "file": "nr-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nr-loop.webp",
+          "caption": "The loop: a thought, research, an article in my voice, then a link to a friend or a brief for an agent.",
+          "kind": "1600"
+        },
+        {
+          "file": "nr-copy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nr-copy.webp",
+          "caption": "If someone copies an idea: they do it all, we collaborate, the market is big, or they get stuck and I can help.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-newsroom-to-think-in-interview",
+        "teaser": "Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?",
+        "topics": [
+          "site-and-engineering"
+        ],
+        "core_idea": "The newsroom is both a thinking tool and a way to communicate: corrections are made in the open and linked forward, many articles are written to hand to one person, copying ideas is welcome because acting on them is rare, agent behaviour policies need to become easier as the pain arrives, and a researched, linked, graphed newsroom is a better way for teams to keep knowledge than an intranet, a long game that builds the assets.",
+        "nodes": [
+          {
+            "id": "pushback",
+            "label": "Corrections in the open",
+            "kind": "method",
+            "summary": "Linked forward, never hidden."
+          },
+          {
+            "id": "readers",
+            "label": "Written for one person",
+            "kind": "claim",
+            "summary": "A link handed to a friend."
+          },
+          {
+            "id": "copy",
+            "label": "Copying is welcome",
+            "kind": "claim",
+            "summary": "The risk is that nobody moves."
+          },
+          {
+            "id": "easy",
+            "label": "Not easy enough yet",
+            "kind": "question",
+            "summary": "Why agent policies are not used."
+          },
+          {
+            "id": "loop",
+            "label": "The newsroom loop",
+            "kind": "concept",
+            "summary": "Thought, research, article, brief."
+          },
+          {
+            "id": "teams",
+            "label": "A pattern for teams",
+            "kind": "claim",
+            "summary": "Better than an intranet nobody updates."
+          },
+          {
+            "id": "assets",
+            "label": "A long game",
+            "kind": "concept",
+            "summary": "Graphs, links and sources for later mapping."
+          }
+        ],
+        "edges": [
+          {
+            "from": "loop",
+            "to": "pushback",
+            "rel": "produces"
+          },
+          {
+            "from": "loop",
+            "to": "readers",
+            "rel": "produces"
+          },
+          {
+            "from": "readers",
+            "to": "copy",
+            "rel": "leads-to"
+          },
+          {
+            "from": "copy",
+            "to": "easy",
+            "rel": "leads-to"
+          },
+          {
+            "from": "loop",
+            "to": "teams",
+            "rel": "leads-to"
+          },
+          {
+            "from": "teams",
+            "to": "assets",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-secret-in-a-picture-interview",
+            "the-venn-of-a-follow-up",
+            "raise-the-odds-for-your-idea",
+            "give-claude-its-own-account",
+            "give-your-agents-a-licence",
+            "knowledge-that-maintains-itself",
+            "five-predictions-on-a-wardley-map"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Nobody moving is. Acting on an idea needs the right place, time, skills and resources.",
+            "why": "Why publishing ideas is fine."
+          },
+          {
+            "text": "What we are also doing here is creating the assets for all of it.",
+            "why": "The long game."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-secret-in-a-picture-interview",
       "title": "A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain",
       "date": "2026-12-21",
@@ -86,9 +244,11 @@
         "the-primitives-of-trust",
         "a-directory-of-people-and-keys",
         "how-a-vault-works",
+        "a-newsroom-to-think-in-interview",
         "move-the-qr-code-not-the-key"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "the-image-is-the-invitation"
       ],
       "figures": [
@@ -1030,6 +1190,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "how-far-can-your-claude-reach"
       ],
       "figures": [
@@ -5237,7 +5398,9 @@
         "a-crm-to-run-agile-cells",
         "accountable-all-the-way-up"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-newsroom-to-think-in-interview"
+      ],
       "figures": [
         {
           "file": "mx-n-town.webp",
@@ -15135,6 +15298,7 @@
         "predictions-2027-mapped"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "the-junior-myth",
         "the-zen-of-knowing-the-rules",
         "insuring-agents-from-the-record-up",
@@ -19948,7 +20112,9 @@
         "where-are-the-gen-zx-journalists",
         "the-technical-engine"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-newsroom-to-think-in-interview"
+      ],
       "figures": [
         {
           "file": "vf-venn.webp",
@@ -20208,6 +20374,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "how-far-can-your-claude-reach",
         "give-claude-its-own-account",
         "agents-are-not-people",
@@ -83590,6 +83757,7 @@
         "how-to-help"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "who-else-controls-ai-agents-at-web-summit",
         "the-delegation-record",
         "approved-business-mandates",
@@ -113297,6 +113465,7 @@
         "memory-is-not-a-spectator-sport"
       ],
       "links_in": [
+        "a-newsroom-to-think-in-interview",
         "regulation-is-europes-superpower",
         "relate-debriefed",
         "memory-is-a-lifecycle",

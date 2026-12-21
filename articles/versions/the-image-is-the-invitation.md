@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-21 | minor | 3,309 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](the-image-is-the-invitation/v1.1.0.md) · [current](../the-image-is-the-invitation.md) |
+| **v1.1.0** | 2026-12-21 | minor | 3,309 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`4f5741344`](https://github.com/SGit-AI/SGit-AI__Website/commit/4f57413448ddd194857f3083b35feb31ea1fb54f) | [what changed](the-image-is-the-invitation/v1.1.0.md) · [current](../the-image-is-the-invitation.md) |
 | **v1.0.0** | 2026-12-21 | published | 3,286 | first published | [`fcd16eb46`](https://github.com/SGit-AI/SGit-AI__Website/commit/fcd16eb46639e3c208caa6306e69c7c42144e715) |  |
 
 [← Back to the article](../the-image-is-the-invitation.md) · [All articles](../index.md)

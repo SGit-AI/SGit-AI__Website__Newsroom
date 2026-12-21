@@ -10,7 +10,7 @@
 
 # A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.0.0](versions/a-secret-in-a-picture-interview.md) · [newsroom v0.14.387](https://newsroom.sgit.ai/admin/versions.html) · interviewsecretskeyspkiimagesqr-codessg-sendmetadatasupply-chainusabilityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.1.0, 2 versions](versions/a-secret-in-a-picture-interview.md) · [newsroom v0.14.387](https://newsroom.sgit.ai/admin/versions.html) · interviewsecretskeyspkiimagesqr-codessg-sendmetadatasupply-chainusabilityarticle
 
 ***Abstract:** Two days ago I asked what a QR code would look like if nobody scanned it. The newsroom built a strip that carries a secret through JPEG, and ChatGPT designed cards that say what they are. Today I was interviewed about it on a voice call, and the questions were hard ones. Should the image carry its own signature? It does: the scheme sits on PKI, encrypted to the recipient and signed by the sender. What about the first key? That swap is always the weak point, which is why there is a register at pki.sgit.ai and several ways to check a key. Is a pretty picture teaching people to trust pictures? People trust whoever handed them something, so make the easy way the safe way. Was this designed in a day? The crypto is not new, only the packaging. And should the envelope say what is inside? Yes, on purpose, because a labelled secret gets handled well. It ends with a supply chain where each player opens only its own part. This is our first interview piece.*
 
@@ -117,6 +117,8 @@ One image for the chain: every key, the steps and a sealed part per player; each
 - **Meaning on the outside is a choice.** Say what it is and what to do; never say the secret.
 - **Challenge it.** It is beta, it is in the open, and it needs a review before anyone sends a real secret this way.
 
+The same call went on to the newsroom itself, in [a newsroom to think in, the second interview](a-newsroom-to-think-in-interview.md).
+
 ## Limits
 
 - **A record, not a transcript.** The call was transcribed by speech recognition and not checked; my answers are edited and the questions paraphrased.
@@ -147,10 +149,12 @@ Vaults & method[This article as a graph →](graphs.md#a-secret-in-a-picture-int
 - [The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person, keys made in browsers and in agent sessions, signing and following links done by an engine the user never sees, links that only count from the other side, kinds and provenance that can be confirmed, schemas each owner defines, and why it is easy to game one node and hard to game them all](the-primitives-of-trust.md) Why a web of trust between people works now: commodity primitives, an agent engine users never see, and links that count only both ways.
 - [A directory of people and their keys: pki.sgit.ai for the people I work with, verified by me first, then by each other, and a link that only counts when it goes both ways](a-directory-of-people-and-keys.md) pki.sgit.ai for the people I work with: a passkey and a key, evidence, me as the anchor, and links that only count when they go both ways.
 - [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](how-a-vault-works.md) How an sgit vault acts like a database on a server that cannot read: one key-derived mutable file, everything else immutable.
+- [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](a-newsroom-to-think-in-interview.md) Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 
 ### Continued by
 
+- [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](a-newsroom-to-think-in-interview.md) Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
 
 [All articles](index.md) · [All graphs](graphs.md)

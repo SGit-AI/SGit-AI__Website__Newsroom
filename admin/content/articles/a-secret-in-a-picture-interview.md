@@ -114,6 +114,8 @@ I started exploring this with sgit. The content is encrypted, but we can leak in
 - **Meaning on the outside is a choice.** Say what it is and what to do; never say the secret.
 - **Challenge it.** It is beta, it is in the open, and it needs a review before anyone sends a real secret this way.
 
+The same call went on to the newsroom itself, in [a newsroom to think in, the second interview](/articles/a-newsroom-to-think-in-interview.html).
+
 ## Limits {#limits}
 
 - **A record, not a transcript.** The call was transcribed by speech recognition and not checked; my answers are edited and the questions paraphrased.

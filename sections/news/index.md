@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-99 articles, newest first.
+100 articles, newest first.
 
 ## December 2026
 
+- [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](../../articles/a-newsroom-to-think-in-interview.md), 2026-12-21, 10 min.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](../../articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16, 10 min.
 - [Who is missing from the AI conversation: why slowing AI down and regulating it are the wrong conversation, why the generations, cultures, countries and professions it could serve need a seat at the table, and why the models we already have are good enough to start](../../articles/who-is-missing-from-the-ai-conversation.md), 2026-12-16, 11 min.
 - [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](../../articles/the-room-is-part-of-the-show.md), 2026-12-16, 17 min.
