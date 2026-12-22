@@ -4,7 +4,7 @@ date: 2026-12-22
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.
-version: v999.0.0
+version: v0.14.393
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, issues, issues-fs, github, agents, voice, workflow, secrets, qr-code, privacy, synthetic-users, open-source, article
 status: published

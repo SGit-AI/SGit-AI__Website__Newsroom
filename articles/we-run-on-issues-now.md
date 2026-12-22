@@ -10,7 +10,7 @@
 
 # We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/we-run-on-issues-now.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/we-run-on-issues-now.md) · [newsroom v0.14.393](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
 
 ***Abstract:** Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.*
 
