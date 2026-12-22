@@ -10,7 +10,7 @@
 
 # Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/rattle-debriefed.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · rattleanttformal-verificationtestingproofsknowledge-graphsdecisionsagentscontractsmutation-testingdebriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/rattle-debriefed.md) · [newsroom v0.14.392](https://newsroom.sgit.ai/admin/versions.html) · rattleanttformal-verificationtestingproofsknowledge-graphsdecisionsagentscontractsmutation-testingdebriefarticle
 
 ***Abstract:** Rattle is a Rust-like language that Anthropic published on 17 December 2026, as a research preview. A person states what a function must do, an agent writes the code and the proof, and a checker says yes or no, down to the bytes of the program. I would not build on it yet, and its own documents say the same. I would take its ideas now. This debrief goes through its components, what is proved and what is only trusted, and ten ideas for our workflows, for code and also for the graphs and decisions our agents create. We tried two of them today. Twelve contracts over 636 article graphs found five quotes that no longer match their articles, and showed that one of my contracts was itself wrong. Then we planted faults, and three kinds got past every check on structure. And checking every state of the account check-in workflow I designed this morning found two holes in it, before anything was built.*
 

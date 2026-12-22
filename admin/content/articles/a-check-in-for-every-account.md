@@ -4,7 +4,7 @@ date: 2026-12-22
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.
-version: v999.0.0
+version: v0.14.392
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, github-issues, github-projects, kanban, coordination, multi-account, agents, conductors, licence-to-operate, handover, workflow, article
 status: published
