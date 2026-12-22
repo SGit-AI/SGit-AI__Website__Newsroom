@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-21 | minor | 2,748 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](what-already-exists-for-the-farmer/v1.1.0.md) · [current](../what-already-exists-for-the-farmer.md) |
+| **v1.1.0** | 2026-12-21 | minor | 2,748 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [what changed](what-already-exists-for-the-farmer/v1.1.0.md) · [current](../what-already-exists-for-the-farmer.md) |
 | **v1.0.0** | 2026-12-20 | published | 2,724 | first published | [`94b0d5b5e`](https://github.com/SGit-AI/SGit-AI__Website/commit/94b0d5b5edad6b755fa3aabde5968c7a2f24ed2c) |  |
 
 [← Back to the article](../what-already-exists-for-the-farmer.md) · [All articles](../index.md)

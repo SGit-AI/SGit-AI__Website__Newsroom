@@ -182,6 +182,7 @@ Agents & policy[This article as a graph →](graphs.md#which-person-answers-for-
 
 ### Continued by
 
+- [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](the-record-behind-a-rule.md) What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](insuring-agents-from-the-record-up.md) An insurer will want an agent's record. Our two months on insuring agents in one place: a price per row, the vendor's share, and an insurer to fund.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](a-trusted-brand-is-a-record.md) A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.
 

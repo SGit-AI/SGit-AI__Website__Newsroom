@@ -10,7 +10,7 @@
 
 # A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.1.0, 2 versions](versions/a-secret-in-a-picture-interview.md) · [newsroom v0.14.387](https://newsroom.sgit.ai/admin/versions.html) · interviewsecretskeyspkiimagesqr-codessg-sendmetadatasupply-chainusabilityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.2.0, 3 versions](versions/a-secret-in-a-picture-interview.md) · [newsroom v0.14.387](https://newsroom.sgit.ai/admin/versions.html) · interviewsecretskeyspkiimagesqr-codessg-sendmetadatasupply-chainusabilityarticle
 
 ***Abstract:** Two days ago I asked what a QR code would look like if nobody scanned it. The newsroom built a strip that carries a secret through JPEG, and ChatGPT designed cards that say what they are. Today I was interviewed about it on a voice call, and the questions were hard ones. Should the image carry its own signature? It does: the scheme sits on PKI, encrypted to the recipient and signed by the sender. What about the first key? That swap is always the weak point, which is why there is a register at pki.sgit.ai and several ways to check a key. Is a pretty picture teaching people to trust pictures? People trust whoever handed them something, so make the easy way the safe way. Was this designed in a day? The crypto is not new, only the packaging. And should the envelope say what is inside? Yes, on purpose, because a labelled secret gets handled well. It ends with a supply chain where each player opens only its own part. This is our first interview piece.*
 
@@ -23,7 +23,7 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.1.0
 - **No new crypto.** Only the packaging is new, and 5 KB of ciphertext in a WhatsApp message is a horrible experience.
 - **The envelope says what it is, on purpose.** A labelled secret gets handled well; an anonymous blob gets mishandled.
 - **A sealed supply chain.** One image, a part for each player, and each one opens only its own.
-From text on PKI to a branded picture: five steps, and the crypto stays the same at every one.
+The interview on one page: seven questions about secrets as images, and the short answer to each.
 
 ## How this was made
 
@@ -36,6 +36,8 @@ The background is two pieces from the last two days. In [a QR code for copy and 
 **The interviewer:** If the channel only proves who dropped the image, not where it came from, then passing on a convincing image launders someone else's payload. Shouldn't the image carry its own signature?
 
 **Me:** It should, and that is where it gets interesting, because we use this on top of PKI. The first image that should be swapped is the public key of the recipient. After that, every image contains not just the encryption but the encryption to the target person, and the signature of who sent it. So we have proper confidentiality and integrity.
+
+A postcard in three layers: the picture, the content encrypted to you, and my signature.
 
 This is the decision I made in October, in [PKI everywhere](pki-everywhere.md): every message, secret and handover starts with a signature. The picture changes nothing about that. It is an envelope.
 
@@ -55,6 +57,8 @@ The first swap: my key as an image, checked against the register and a second ch
 
 **Me:** They will not know the difference between a key and binary data. They will trust whoever communicated with them. So I think this is a much more effective way to work. I go to a friend and say: can you drop this image? The image explains, in clear text, what it is: this is my identifier, my way to receive messages. They send me a reply, say on WhatsApp. We swap two messages, and from then on we can exchange information securely.
 
+Two friends swap keys as pictures in three steps, while a second channel checks the first.
+
 You can also tell the channels apart. If the first swap was on WhatsApp and we also talk by email, that gives us extra properties: each channel can check the other.
 
 ## The easy way has to be the safe way
@@ -70,6 +74,7 @@ What I like is that I walked a sequence:
 - **3. A QR code.** Friendly, and it worked when I was sharing a URL.
 - **4. Drop the hash.** I never liked the key after the # in a link. It gets cached in the browser, I do not control it, and if I post it in WhatsApp or Slack I rely on that app not to keep or forward it. It is a thin layer. I prefer to give someone a URL, which could be an internal company one, and then give them something separately.
 - **5. Make the something good.** If you are sending an image anyway, make it nice: branded, readable, friendly.
+The road from encrypted text to a friendly card in five steps, with the same encryption underneath.
 
 That went from an idea to our first experiments, then to another agent with "now go to town and make better ones". The person can even pick the picture they want. And the encryption can be as strong as we want; we can put post-quantum encryption on top.
 
@@ -79,6 +84,8 @@ That went from an idea to our first experiments, then to another agent with "now
 
 **Me:** They will not, and they should not yet. This is us going to market, learning how to use it as it gets used and challenged, and doing it all in the open. We do not have a lot of usage. And we are not introducing new crypto. We are doing what we were doing before. The only difference is an image, now a good-looking one, instead of a large block of raw encrypted text that is hard to paste and does not work well in a UI. Imagine me pasting 5 KB of ciphertext into a WhatsApp message. It is a horrible experience.
 
+5 KB of ciphertext in a chat, next to the same secret as a card. The crypto is the same.
+
 ## Isn't a decoder an attack surface?
 
 **The interviewer:** The packaging has its own risk. Image decoders are a classic attack surface, with malformed files and parser bugs, and now there is a custom decoder reading whatever people drop into it.
@@ -86,6 +93,8 @@ That went from an idea to our first experiments, then to another agent with "now
 **Me:** The image is decoded by the same parsers that decode every image people paste into ChatGPT or Claude all day, and those are battle-hardened by now. If there is a vulnerability there, it gets exploited anyway. We are not running code, and these are well-formed images. The difference is that the bytes in the image's data have more meaning than the picture they draw.
 
 The new code is the part that reads meaning from pixels that have already been decoded. That part is small, and it has to be reviewed.
+
+Two decoders: the image parser the world uses every day, and our small new one that needs a review.
 
 ## Can the envelope say what is inside?
 
@@ -97,13 +106,13 @@ I started exploring this with sgit. The content is encrypted, but we can leak in
 
 **Me:** By use case. A lot of this is about the usability of the data. Say we colour code them: this one holds an actual secret. One use of Send is to encrypt a password I give someone over WhatsApp. That is a much better way to do it than a password in clear text, and it is much more usable. The card can carry extra information: use it only here, delete this, change your password after. Yes, you leak what it is. But I can tell you, if I could see what was in the QR codes I paste, I would be much less likely to make a mistake, and the image gives the intent straight away.
 
-What the envelope may say, and what it never says; decided per use case, trading usability for what leaks.
+Identical envelopes get mixed up; labelled ones get handled well, and the secret stays sealed.What the envelope may say, and what it never says; decided per use case, trading usability for what leaks.
 
 ## A sealed supply chain
 
 **Me:** One more thing: this works well in a supply chain. One of the powerful uses of sgit and encrypted data is that a supply chain can carry not just the public keys of each player but the message for each one, so each player can only see their part, and only a given player can open a given section. Now picture it: we can draw the chain, define what happens at each step, and include the data for every step. That allows much more intelligent routing and more secure workflows, compared with today, where everyone often has access to the data as it flies through the whole chain.
 
-One image for the chain: every key, the steps and a sealed part per player; each opens only its own part.
+One box travels from grower to shop; each player has a key to only their own drawer.One image for the chain: every key, the steps and a sealed part per player; each opens only its own part.
 
 **The interviewer:** That is a leap from one secret to a whole sealed workflow. What happens to capacity and change, when a supplier is swapped halfway through and the image is already out in the world?
 
@@ -136,6 +145,7 @@ The same call went on to the newsroom itself, in [a newsroom to think in, the se
 - [The primitives of trust](the-primitives-of-trust.md) and [a directory of people and their keys](a-directory-of-people-and-keys.md): trust through connectivity, and pki.sgit.ai.
 - [How a vault works](how-a-vault-works.md): immutable objects named -imm that anyone can cache.
 - [pki.sgit.ai](https://pki.sgit.ai/): the register where my key and the keys I certify are published.
+- The illustrations were made with an image model, Nano Banana 3, from the text of this interview, on 22 December 2026; the people in them are invented.
 
 ## Threads
 

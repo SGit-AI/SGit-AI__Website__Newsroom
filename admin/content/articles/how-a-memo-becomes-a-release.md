@@ -12,6 +12,8 @@ status: published
 
 !shot pi-flow.webp | images/ | From a memo to a release in three stages: writing and checking in the session, then shipping on GitHub. | architecture
 
+> **What came next.** [Two loops in this newsroom](/articles/two-loops-in-this-newsroom.html), of 22 December, shows how these checks have changed, which corrections became rules, and what they stopped in December.
+
 ## In short {#in-short}
 
 - **An article starts as a voice memo.** Transcribed, pasted into the writer's session, researched and written up.

@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,69 @@
     }
   ],
   "articles": [
+    {
+      "slug": "two-loops-in-this-newsroom",
+      "title": "Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer",
+      "date": "2026-12-22",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/two-loops-in-this-newsroom.html",
+      "markdown": "https://newsroom.sgit.ai/articles/two-loops-in-this-newsroom.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/two-loops-in-this-newsroom.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/two-loops-in-this-newsroom.json",
+      "teaser": "The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.",
+      "summary": "Markus Franz showed his newsroom's two loops in a video: a work loop where the agent improves a draft, and a rule loop where the newsroom decides what the agent learns. I told him ours are very similar, so here they are, from our repository. A draft goes through checks on the agent's machine and again on GitHub, where the agent cannot skip them. In the first three weeks of December, 181 pushes went in and 14 were stopped before release. Six corrections that became rules show the pattern. The ones wired into the pipeline have held. The one I only wrote down broke within three days. Then I read our own record against the nine things I think an insurer needs. Two are in good shape, five are partly there, and two are missing, starting with my own approval, which is a note and not a signature.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "newsroom",
+        "agents",
+        "workflow",
+        "editorial-rules",
+        "continuous-integration",
+        "provenance",
+        "signed-commits",
+        "insurance",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "the-record-behind-a-rule",
+      "title": "The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record",
+      "date": "2026-12-22",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-record-behind-a-rule.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-record-behind-a-rule.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-record-behind-a-rule.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-record-behind-a-rule.json",
+      "teaser": "What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.",
+      "summary": "Markus Franz is building a second loop for the agents in his newsroom. An editor's correction can become a rule, once it passes a test and the newsroom approves it. He asked me what an insurer would want to see in the record of that approval. My short answer was the entire provenance of all decisions, read and measured by a program. This is the longer one. An approval says somebody agreed. An insurer also needs what they agreed to, on what evidence, tested how, with which identities, where the rule is kept, and whether it was holding on the day of the loss. I make that nine things to keep, with an example record. A signed approval that does not match what was enforced has already cost one company its cyber policy. And what matters in the record depends on what is insured, so the policy's rows come first.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "insurance",
+        "agents",
+        "provenance",
+        "approvals",
+        "editorial-rules",
+        "behaviour-policies",
+        "evidence",
+        "newsroom",
+        "reply",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "the-olive-oil-tour",
       "title": "The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are",

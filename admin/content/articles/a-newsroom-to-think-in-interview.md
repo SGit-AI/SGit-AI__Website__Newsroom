@@ -20,6 +20,8 @@ status: published
 - **A pattern for teams.** Not for everyone, but a better way to keep knowledge than an intranet nobody updates.
 - **A long game.** More articles means more granularity, and the assets are being built now.
 
+!shot nri-story.webp | images/ | The interview on one page: six questions about the newsroom, and the short answer to each. | narrow | figure
+
 !shot nr-loop.webp | images/ | The loop: a thought, research, an article in my voice, then a link to a friend or a brief for an agent. | 1600 | figure
 
 ## How this was made {#how}
@@ -34,11 +36,15 @@ This follows [a secret in a picture, the interview](/articles/a-secret-in-a-pict
 
 **Me:** That is a bit harsh. Credibility comes from learning. There are articles that start in one direction and arrive in another, and articles that correct earlier ones, which is why we link them forward. Look at RiskMandate and licence to operate: track them back and you find dozens of articles, now interwoven, that started from early ideas and kept zooming in until we found the core ones. The more you talk about an idea, explore it and get challenged, the clearer the argument gets.
 
+!shot nri-corrected.webp | images/ | How an idea gets corrected: I say it, the evidence is checked, it changes, and later articles link back. | 1600 | figure
+
 ## Who is it for? {#readers}
 
 **The interviewer:** Over 600 articles is a lot to read. Is the newsroom for readers, or is it your thinking tool with readers as a side effect?
 
 **Me:** Both. You are right that we should grow the reach, and that connects to the work on our contacts and on LinkedIn: many articles would interest people I have already spoken to or want to reach. But a lot of what I write is written to give to someone. Count how many articles here start with a friend's question, or something I wanted to say, or a LinkedIn post I commented on. So there is already real use from me sending a link to one person, and I know a number of people read them and come back with questions.
+
+!shot nri-readers.webp | images/ | Articles start from a question, a thought or a post, are written for one person, and help many. | 1600 | figure
 
 It also gives me a body of work that shows how my thinking evolved, and that this is not something I thought of last week. And it shows, in a very visible way, that publishing an idea does not mean it gets copied. A lot of ideas here I have given to people who never followed them up. We wrote about why in [the Venn of a follow-up](/articles/the-venn-of-a-follow-up.html): to act on an idea someone needs to be in a specific place, at a specific time, with the thinking, skills and resources to do it.
 
@@ -48,7 +54,7 @@ It also gives me a body of work that shows how my thinking evolved, and that thi
 
 **Me:** No. It is not only about the idea. The Venn diagram of who can do it is not that big. And if people copy my ideas, I love it. Challenge it. It is a way to learn and to grow the knowledge. Part of my business plan is selling the customisation of this. So if someone copies an idea and starts to execute, they become a potential customer: either they can do everything I do, which is great and we learn; or we collaborate; or the market is big enough; or they get stuck at the place I have already solved, and I can pick up that part of the journey.
 
-!shot nr-copy.webp | images/ | If someone copies an idea: they do it all, we collaborate, the market is big, or they get stuck and I can help. | 1600 | figure
+!shot nri-copy.webp | images/ | If someone copies an idea: they do it all, we work together, the market is big enough, or I can help. | 1600 | figure
 
 My challenge is the opposite. Sometimes I am working on next-generation problems, and I want people to copy these ideas, because I can help once the car has started. Sometimes there is not much movement. Look at agent behaviour policies and licence to operate. We already have good ways to do them, secure ways. The problem is that people are not using them yet. So we have to keep making them easier.
 
@@ -59,6 +65,8 @@ My challenge is the opposite. Sometimes I am working on next-generation problems
 **Me:** It is the simplicity. It has to be better, much more user friendly. We still had to write [give Claude its own account](/articles/give-claude-its-own-account.html) for a friend asking how to control Claude, which means there is still no easy website, no easy way to start using it inside Claude.
 
 But the reason I am going for agents, rather than ordinary software, is that this is where it is going to hurt, and it is starting to. I now know a lot of people who are really embracing Claude, but in an insecure way, the same way many people inside companies are starting to: they give it far too much access for a much smaller job. The grant is big and the mandate is small. So we are going where the puck will be. On a Wardley map we know the market will move and things will become commodities, and we are working where it is going. That is not a bad place to be.
+
+!shot nri-agents.webp | images/ | An agent with a small job and a huge ring of keys, and skating to where the puck will be. | 1600 | figure
 
 ## Should every team have one? {#everyone}
 
@@ -72,6 +80,8 @@ But this newsroom is the first time I have felt I have a really productive envir
 
 That last one already exists: nearly every article here has its own graph of ideas, linked to the articles it builds on, which is how the [knowledge that maintains itself](/articles/knowledge-that-maintains-itself.html) idea from October turned into practice.
 
+!shot nri-team.webp | images/ | An intranet nobody updates, next to linked articles that a person speaks and an agent can walk. | 1600 | figure
+
 **Me:** The point is that the overhead for the person where the ideas start is much lower. When I say "write an article about what we just did", on the health sites or sgit or anything else, that article is a report, but it also captures the evolution and where we are. That is always the hard part in an organisation: how does everyone know what is going on, have the latest information, and have a graph to find things?
 
 ## Which article is the truth? {#truth}
@@ -79,6 +89,8 @@ That last one already exists: nearly every article here has its own graph of ide
 **The interviewer:** Every article is a snapshot, and with 600 of them, plenty are out of date. How does a new colleague, or a fresh agent, tell which one is the current truth and which is history?
 
 **Me:** That is the evolution of content. Depending on the topic, some articles will contradict each other, and that is not a bad thing; it is the ambiguity of real-world data. What helps is that we always explain where an idea comes from and what the topic is, so you have much more context. More articles does not mean more overhead. It means more granularity: you can go back and see where an idea came from and how it evolved. We can do better, by spending more on librarian and ontologist roles, and with more readers it would be worth it.
+
+!shot nri-truth.webp | images/ | Articles in layers, from first idea to current view, with a thread to follow and a librarian wanted. | 1600 | figure
 
 **The interviewer:** Then granularity only helps if someone keeps the map up to date. Until that librarian exists, isn't more content better only for you and for me, who already know the map?
 
@@ -109,3 +121,4 @@ That last one already exists: nearly every article here has its own graph of ide
 - [Give your agents a licence](/articles/give-your-agents-a-licence.html) and [an analyst's blueprint for RiskMandate](/articles/an-analysts-blueprint-for-riskmandate.html): two of the threads that grew article by article.
 - [Knowledge that maintains itself](/articles/knowledge-that-maintains-itself.html): semantic graphs for an organisation's knowledge.
 - [Five predictions on a Wardley map](/articles/five-predictions-on-a-wardley-map.html): where the market is moving.
+- The illustrations were made with an image model, Nano Banana 3, from the text of this interview, on 22 December 2026; the people in them are invented.

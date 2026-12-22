@@ -1,0 +1,34 @@
+{
+ "slug": "the-record-behind-a-rule",
+ "teaser": "What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "An approval is one line of a rule's record. An insurer needs the entire provenance of the decision, in nine parts a program can read, linked to the row of the policy the rule protects and to whether it was holding on the day of the loss.",
+ "nodes": [
+  {"id": "question", "label": "What is in the record of an approval?", "kind": "question", "summary": "Markus Franz's question about his newsroom's rule loop."},
+  {"id": "provenance", "label": "The entire provenance of a decision", "kind": "claim", "summary": "Evidence, identities, tests, enforcement and history behind a rule, readable by a program."},
+  {"id": "nine", "label": "Nine things to keep", "kind": "method", "summary": "Correction, rule, test, approval, where kept, tested against, life, what it did, the loss."},
+  {"id": "row", "label": "The row it protects", "kind": "concept", "summary": "A rule has value to an insurer only through the insured row it protects."},
+  {"id": "two-sets", "label": "Two sets of test cases", "kind": "method", "summary": "Cases the rule must catch and cases it must leave alone."},
+  {"id": "identities", "label": "Three identities", "kind": "concept", "summary": "Proposer, tester and approver, each signing with a key."},
+  {"id": "strength", "label": "Prompt, warning or stop", "kind": "concept", "summary": "The level at which a rule is kept decides what it earns."},
+  {"id": "example", "label": "An example record", "kind": "example", "summary": "About 30 lines of JSON, invented to show the shape."},
+  {"id": "ics", "label": "Travelers and ICS", "kind": "example", "summary": "A signed statement that did not match the control; the policy was voided by agreement."}
+ ],
+ "edges": [
+  {"from": "provenance", "to": "question", "rel": "answers"},
+  {"from": "nine", "to": "provenance", "rel": "produces"},
+  {"from": "nine", "to": "row", "rel": "depends-on"},
+  {"from": "nine", "to": "two-sets", "rel": "depends-on"},
+  {"from": "nine", "to": "identities", "rel": "depends-on"},
+  {"from": "nine", "to": "strength", "rel": "depends-on"},
+  {"from": "example", "to": "nine", "rel": "example-of"},
+  {"from": "ics", "to": "strength", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["a-payout-for-every-row", "insuring-agents-from-the-record-up", "two-loops-in-this-newsroom", "which-person-answers-for-it", "an-agent-that-may-only-chat", "redberry-debriefed"]
+ },
+ "quotes": [
+  {"text": "A person who has to sign is a control. A person who may look is hope.", "why": "The difference between an approval and a control, in two lines."},
+  {"text": "The signature says what should be true. The log says what was.", "why": "Why an approval alone is not the record."}
+ ]
+}

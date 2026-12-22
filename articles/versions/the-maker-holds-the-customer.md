@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-21 | minor | 1,271 | +25 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](the-maker-holds-the-customer/v1.2.0.md) · [current](../the-maker-holds-the-customer.md) |
+| **v1.2.0** | 2026-12-21 | minor | 1,271 | +25 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [what changed](the-maker-holds-the-customer/v1.2.0.md) · [current](../the-maker-holds-the-customer.md) |
 | **v1.1.0** | 2026-12-20 | minor | 1,246 | +7 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`94b0d5b5e`](https://github.com/SGit-AI/SGit-AI__Website/commit/94b0d5b5edad6b755fa3aabde5968c7a2f24ed2c) | [what changed](the-maker-holds-the-customer/v1.1.0.md) |
 | **v1.0.0** | 2026-12-20 | published | 1,239 | first published | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) |  |
 

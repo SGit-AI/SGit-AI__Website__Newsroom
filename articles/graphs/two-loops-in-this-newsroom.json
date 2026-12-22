@@ -1,0 +1,162 @@
+{
+  "slug": "two-loops-in-this-newsroom",
+  "teaser": "The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "This newsroom runs a work loop and a rule loop. Rules wired into the pipeline held; a rule that was only written broke in three days. Read as an insurer would, the record has gaps, starting with the editor's own approval.",
+  "nodes": [
+    {
+      "id": "work-loop",
+      "label": "The work loop",
+      "kind": "method",
+      "summary": "Draft, checks on the agent machine, checks on GitHub, repair, release."
+    },
+    {
+      "id": "rule-loop",
+      "label": "The rule loop",
+      "kind": "method",
+      "summary": "A correction becomes a note, a script or a gate."
+    },
+    {
+      "id": "six",
+      "label": "Six corrections that became rules",
+      "kind": "example",
+      "summary": "Captions, versions, one writer, full history, wording, commit on a pass."
+    },
+    {
+      "id": "alarm",
+      "label": "An alarm is not a lock",
+      "kind": "claim",
+      "summary": "A check that warns lets the draft through."
+    },
+    {
+      "id": "december",
+      "label": "181 pushes in December",
+      "kind": "example",
+      "summary": "156 went through, 14 were stopped before release, 11 failed at publishing."
+    },
+    {
+      "id": "override",
+      "label": "A routine override",
+      "kind": "example",
+      "summary": "An exception used in 29 of 79 commits."
+    },
+    {
+      "id": "approval",
+      "label": "The editor's unsigned approval",
+      "kind": "claim",
+      "summary": "Agents sign every commit; the approval is a note typed by the agent."
+    },
+    {
+      "id": "record",
+      "label": "Our record against nine fields",
+      "kind": "artefact",
+      "summary": "Two yes, five partly, two no."
+    }
+  ],
+  "edges": [
+    {
+      "from": "six",
+      "to": "rule-loop",
+      "rel": "example-of"
+    },
+    {
+      "from": "december",
+      "to": "work-loop",
+      "rel": "example-of"
+    },
+    {
+      "from": "alarm",
+      "to": "work-loop",
+      "rel": "extends"
+    },
+    {
+      "from": "override",
+      "to": "alarm",
+      "rel": "example-of"
+    },
+    {
+      "from": "approval",
+      "to": "record",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rule-loop",
+      "to": "work-loop",
+      "rel": "extends"
+    },
+    {
+      "from": "record",
+      "to": "rule-loop",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-record-behind-a-rule",
+      "one-writer-one-key",
+      "how-a-memo-becomes-a-release",
+      "every-rule-needs-a-control",
+      "reviews-on-the-record",
+      "how-a-journalist-agent-publishes-here"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A written rule is a line in the prompt.",
+      "why": "Our own newsroom as the test of our own claim."
+    },
+    {
+      "text": "A control whose exception is used that often is a manual check with a good label.",
+      "why": "What an override rate shows."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tln-markus.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-markus.webp",
+      "caption": "A frame from Markus Franz's video: the work loop inside the box, the rule loop around it.",
+      "kind": "aside"
+    },
+    {
+      "file": "tln-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-map.webp",
+      "caption": "Five steps of the two loops in Markus's newsroom and in this one: draft, check, sign-off, correction, rule.",
+      "kind": "1600"
+    },
+    {
+      "file": "tln-gates.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-gates.webp",
+      "caption": "The checks on the agent's machine and on GitHub, and whether each one stops, warns or is done by hand.",
+      "kind": "1600"
+    },
+    {
+      "file": "tln-december.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-december.webp",
+      "caption": "181 pushes from 1 to 21 December: 156 went through, 14 stopped before release, 11 failed at publishing.",
+      "kind": "1600"
+    },
+    {
+      "file": "tln-rules.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-rules.webp",
+      "caption": "Six corrections that became rules between 18 October and 13 December, and how each is kept today.",
+      "kind": "1600"
+    },
+    {
+      "file": "tln-alarm.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-alarm.webp",
+      "caption": "A check that warns lets the page through; a check that stops holds it until somebody fixes it.",
+      "kind": "1600"
+    },
+    {
+      "file": "tln-record.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tln-record.webp",
+      "caption": "The nine things an insurer reads, against this newsroom: two yes, five partly, two no.",
+      "kind": "1600"
+    }
+  ]
+}

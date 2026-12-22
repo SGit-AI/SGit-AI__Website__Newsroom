@@ -1,0 +1,110 @@
+{
+ "slug": "two-loops-in-this-newsroom",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 148,
+   "line": "Markus Franz showed his newsroom's two loops in a…",
+   "para": "Markus Franz showed his newsroom's two loops in a video: a work loop where the agent improves a draft, and a rule loop where the newsroom decides what the agent learns. I told him ours are very similar, so here they are, from our repository.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 161,
+   "line": "Our work loop and rule loop, 181 pushes in December with 14 stopped, six rules, and a record with gaps.",
+   "para": "The rules wired into the pipeline held. The one that was only written broke in three days.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why I am writing this",
+   "words": 91,
+   "line": "Markus Franz showed two loops very similar to ours, so we hold ourselves to the list we gave him.",
+   "para": "Everything comes from the repository, its notes and its pipeline.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "work-loop",
+   "label": "The work loop",
+   "words": 303,
+   "line": "A draft is checked on the agent's machine and again on GitHub, where a failed check refuses the release.",
+   "para": "From 1 to 21 December, 156 pushes went through, 14 were stopped and 11 failed at publishing. The agent could still edit the checks in a push.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sign-off",
+   "label": "Who signs off",
+   "words": 118,
+   "line": "At ippen.ai an editor signs off before an article is live; here the checks release it and I read it live.",
+   "para": "It suits a newsroom of one; a large newsroom needs the editor first.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "rule-loop",
+   "label": "The rule loop",
+   "words": 333,
+   "line": "Six corrections that became rules: captions, version numbers, one writer, full history, wording, and commit only on a pass.",
+   "para": "Four stop a release today. The signatures check has stopped five pushes this month.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "alarm",
+   "label": "The check that rang, and the release that went out",
+   "words": 251,
+   "line": "On 31 October a flagged word went out anyway; the written rule that followed broke on 3 November.",
+   "para": "A written rule is a line in the prompt. That scan still runs on the agent's machine.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "override",
+   "label": "An override that became routine",
+   "words": 139,
+   "line": "The private names list is missing on the writer's machine, so the check is waived and done by hand.",
+   "para": "29 of 79 commits since 13 December say so. An exception used that often is a manual check.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "reviews",
+   "label": "Reviews by other models",
+   "words": 105,
+   "line": "Other models review articles against published criteria: 12 reviews, 90 findings, 88 fixed and two declined.",
+   "para": "The criteria changed twice, and each version says what caused it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "record",
+   "label": "Our own record, read as an insurer would",
+   "words": 234,
+   "line": "Against the nine things an insurer reads: two yes, five partly, two no.",
+   "para": "My approval is a note and not a signature, and logs of stopped releases expire after 90 days by default.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What I would do next",
+   "words": 141,
+   "line": "Six next steps: move the scan to the pipeline, sign my approvals, keep refusals, link corrections, review dates, protect the checks.",
+   "para": "A newsroom designing its rule loop now can have them from the start.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "Limits",
+   "words": 110,
+   "line": "One small newsroom, a selection of rules, and no claim about failures nobody noticed.",
+   "para": "The 181 pushes are workflow runs, not articles.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 140,
+   "line": "The repository, GitHub's run history and documentation, and the earlier articles on this workflow.",
+   "para": "Release numbers are given for each event.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

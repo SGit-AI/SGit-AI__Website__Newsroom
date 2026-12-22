@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-21 | minor | 1,662 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](markdown-is-compression-you-control/v1.1.0.md) · [current](../markdown-is-compression-you-control.md) |
+| **v1.1.0** | 2026-12-21 | minor | 1,662 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [what changed](markdown-is-compression-you-control/v1.1.0.md) · [current](../markdown-is-compression-you-control.md) |
 | **v1.0.0** | 2026-12-10 | published | 1,639 | first published | [`e9383754f`](https://github.com/SGit-AI/SGit-AI__Website/commit/e9383754f79d977cce568bb481e95984a21894f1) |  |
 
 [← Back to the article](../markdown-is-compression-you-control.md) · [All articles](../index.md)

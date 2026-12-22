@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-21 | published | 3,224 | first published | this release | [current](../the-olive-oil-tour.md) |
+| **v1.0.0** | 2026-12-21 | published | 3,224 | first published | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [current](../the-olive-oil-tour.md) |
 
 [← Back to the article](../the-olive-oil-tour.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-21 | minor | 1,230 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](memory-is-a-lifecycle/v1.1.0.md) · [current](../memory-is-a-lifecycle.md) |
+| **v1.1.0** | 2026-12-21 | minor | 1,230 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [what changed](memory-is-a-lifecycle/v1.1.0.md) · [current](../memory-is-a-lifecycle.md) |
 | **v1.0.0** | 2026-11-17 | published | 1,206 | first published | [`cf17da202`](https://github.com/SGit-AI/SGit-AI__Website/commit/cf17da202d8664939d15952fdfd820609d62e1ff) |  |
 
 [← Back to the article](../memory-is-a-lifecycle.md) · [All articles](../index.md)

@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 234,
+   "count": 236,
    "secondary_count": 187,
    "series": [
     "nadella-answer",
@@ -75,7 +75,7 @@
     }
    ],
    "count": 114,
-   "secondary_count": 147,
+   "secondary_count": 148,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 120,
-   "secondary_count": 132,
+   "secondary_count": 133,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 445,
+  "agents-and-policy": 447,
   "vaults-and-method": 164,
-  "news-and-evidence": 125,
+  "news-and-evidence": 126,
   "startups-and-strategy": 312,
   "graphs-and-knowledge": 58,
-  "site-and-engineering": 202
+  "site-and-engineering": 203
  },
  "vocabulary": [
   {
@@ -395,14 +395,14 @@
     ],
     [
      "insurance",
-     14
+     16
     ],
     [
      "liability",
      9
     ]
    ],
-   "count": 64
+   "count": 66
   },
   {
    "id": "threat-modelling",
@@ -649,10 +649,10 @@
     ],
     [
      "workflow",
-     12
+     13
     ]
    ],
-   "count": 74
+   "count": 75
   },
   {
    "id": "multi-agent",
@@ -744,7 +744,7 @@
     ],
     [
      "reply",
-     21
+     22
     ],
     [
      "summary",
@@ -763,7 +763,7 @@
      1
     ]
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "connectors",
@@ -1214,11 +1214,11 @@
    "absorbs": [
     [
      "provenance",
-     48
+     50
     ],
     [
      "evidence",
-     19
+     20
     ],
     [
      "evidence-levels",
@@ -1237,7 +1237,7 @@
      7
     ]
    ],
-   "count": 69
+   "count": 71
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1492,7 +1492,7 @@
    "absorbs": [
     [
      "newsroom",
-     71
+     73
     ],
     [
      "librarian",
@@ -1547,7 +1547,7 @@
      5
     ]
    ],
-   "count": 85
+   "count": 87
   },
   {
    "id": "agent-readable-web",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   723,
+   725,
    "format"
   ],
   [
    "agents",
-   326,
+   328,
    "too broad to choose from"
   ],
   [
@@ -2360,6 +2360,10 @@
    1
   ],
   [
+   "approvals",
+   1
+  ],
+  [
    "apps",
    3
   ],
@@ -2469,7 +2473,7 @@
   ],
   [
    "behaviour-policies",
-   53
+   54
   ],
   [
    "behaviour-policy",
@@ -2949,6 +2953,10 @@
   ],
   [
    "continuous-delivery",
+   1
+  ],
+  [
+   "continuous-integration",
    1
   ],
   [
@@ -3438,6 +3446,10 @@
   [
    "editorial",
    1
+  ],
+  [
+   "editorial-rules",
+   2
   ],
   [
    "education",
@@ -5877,7 +5889,7 @@
   ],
   [
    "signed-commits",
-   1
+   2
   ],
   [
    "signing",
@@ -7051,21 +7063,91 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 634,
+   "analysis": 635,
    "business-plan": 6,
    "rfc": 1,
-   "response": 36,
+   "response": 37,
    "how-to": 23,
    "interview": 3,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1518,
-  "uses": 6663,
-  "singletons": 833
+  "distinct": 1521,
+  "uses": 6682,
+  "singletons": 834
  },
  "articles": {
+  "two-loops-in-this-newsroom": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next Building with agents 3",
+   "tags": [
+    "the-newsroom",
+    "agent-tooling",
+    "provenance",
+    "risk-acceptance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2360,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "Why I am writing this",
+    "The work loop",
+    "Who signs off",
+    "The rule loop",
+    "The check that rang, and the release that went out",
+    "An override that became routine",
+    "Reviews by other models",
+    "Our own record, read as an insurer would",
+    "What I would do next",
+    "Limits",
+    "Sources"
+   ]
+  },
+  "the-record-behind-a-rule": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 5, next Vaults & provenance 2",
+   "tags": [
+    "risk-acceptance",
+    "provenance",
+    "the-newsroom",
+    "agentic-email"
+   ],
+   "products": [],
+   "series": [],
+   "format": "response",
+   "format_label": "Answer",
+   "format_by": "title or teaser says \"a reply to\"",
+   "words": 2727,
+   "minutes": 12,
+   "headings": [
+    "In short",
+    "The question",
+    "Start with what is insured",
+    "The approval is one line",
+    "The second set of test cases",
+    "Identities, not names",
+    "Is the rule kept?",
+    "An example record",
+    "What a program would measure",
+    "At the claim",
+    "Why the record has to match reality",
+    "What I would add to the rule loop",
+    "Limits",
+    "Sources"
+   ]
+  },
   "the-olive-oil-tour": {
    "desk": "building",
    "desk2": "news",
@@ -7149,7 +7231,7 @@
    "format": "interview",
    "format_label": "Interview",
    "format_by": "raw tag \"interview\"",
-   "words": 2186,
+   "words": 2320,
    "minutes": 10,
    "headings": [
     "In short",
@@ -7182,7 +7264,7 @@
    "format": "interview",
    "format_label": "Interview",
    "format_by": "raw tag \"interview\"",
-   "words": 2228,
+   "words": 2373,
    "minutes": 10,
    "headings": [
     "In short",

@@ -12,6 +12,8 @@ status: published
 
 !shot ow-life.webp | images/ | The life of a writer registration: my yes, a new key, signed commits, the gate, closing, and never again. | process
 
+> **What came next.** [Two loops in this newsroom](/articles/two-loops-in-this-newsroom.html), of 22 December, counts what the signatures check stopped this month, and says that my own approval is still a note.
+
 ## In short {#in-short}
 
 - **Two writer agents collided on 30 October.** One release was rejected because the other shipped first.

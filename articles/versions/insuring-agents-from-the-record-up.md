@@ -10,13 +10,14 @@
 
 # Versions of: Insuring agents, from the record up
 
-1 published version of [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](../insuring-agents-from-the-record-up.md). The current one is **v1.0.0**.
+2 published versions of [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](../insuring-agents-from-the-record-up.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-14 | published | 2,983 | first published | [`63db43b44`](https://github.com/SGit-AI/SGit-AI__Website/commit/63db43b441097d0244fdcf5dc5845743f8f08a75) | [current](../insuring-agents-from-the-record-up.md) |
+| **v1.1.0** | 2026-12-22 | minor | 3,025 | +42 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](insuring-agents-from-the-record-up/v1.1.0.md) · [current](../insuring-agents-from-the-record-up.md) |
+| **v1.0.0** | 2026-12-14 | published | 2,983 | first published | [`63db43b44`](https://github.com/SGit-AI/SGit-AI__Website/commit/63db43b441097d0244fdcf5dc5845743f8f08a75) |  |
 
 [← Back to the article](../insuring-agents-from-the-record-up.md) · [All articles](../index.md)
 

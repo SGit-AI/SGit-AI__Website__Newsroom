@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,414 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "two-loops-in-this-newsroom",
+      "title": "Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer",
+      "date": "2026-12-22",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/two-loops-in-this-newsroom.html",
+      "markdown": "https://newsroom.sgit.ai/articles/two-loops-in-this-newsroom.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/two-loops-in-this-newsroom.webp",
+      "teaser": "The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "newsroom",
+        "agents",
+        "workflow",
+        "editorial-rules",
+        "continuous-integration",
+        "provenance",
+        "signed-commits",
+        "insurance",
+        "article"
+      ],
+      "links_out": [
+        "the-record-behind-a-rule",
+        "one-writer-one-key",
+        "reviews-on-the-record",
+        "how-a-memo-becomes-a-release",
+        "how-a-journalist-agent-publishes-here",
+        "every-rule-needs-a-control"
+      ],
+      "links_in": [
+        "the-record-behind-a-rule",
+        "insuring-agents-from-the-record-up",
+        "one-writer-one-key",
+        "how-a-memo-becomes-a-release"
+      ],
+      "figures": [
+        {
+          "file": "tln-markus.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-markus.webp",
+          "caption": "A frame from Markus Franz's video: the work loop inside the box, the rule loop around it.",
+          "kind": "aside"
+        },
+        {
+          "file": "tln-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-map.webp",
+          "caption": "Five steps of the two loops in Markus's newsroom and in this one: draft, check, sign-off, correction, rule.",
+          "kind": "1600"
+        },
+        {
+          "file": "tln-gates.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-gates.webp",
+          "caption": "The checks on the agent's machine and on GitHub, and whether each one stops, warns or is done by hand.",
+          "kind": "1600"
+        },
+        {
+          "file": "tln-december.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-december.webp",
+          "caption": "181 pushes from 1 to 21 December: 156 went through, 14 stopped before release, 11 failed at publishing.",
+          "kind": "1600"
+        },
+        {
+          "file": "tln-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-rules.webp",
+          "caption": "Six corrections that became rules between 18 October and 13 December, and how each is kept today.",
+          "kind": "1600"
+        },
+        {
+          "file": "tln-alarm.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-alarm.webp",
+          "caption": "A check that warns lets the page through; a check that stops holds it until somebody fixes it.",
+          "kind": "1600"
+        },
+        {
+          "file": "tln-record.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tln-record.webp",
+          "caption": "The nine things an insurer reads, against this newsroom: two yes, five partly, two no.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "two-loops-in-this-newsroom",
+        "teaser": "The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "This newsroom runs a work loop and a rule loop. Rules wired into the pipeline held; a rule that was only written broke in three days. Read as an insurer would, the record has gaps, starting with the editor's own approval.",
+        "nodes": [
+          {
+            "id": "work-loop",
+            "label": "The work loop",
+            "kind": "method",
+            "summary": "Draft, checks on the agent machine, checks on GitHub, repair, release."
+          },
+          {
+            "id": "rule-loop",
+            "label": "The rule loop",
+            "kind": "method",
+            "summary": "A correction becomes a note, a script or a gate."
+          },
+          {
+            "id": "six",
+            "label": "Six corrections that became rules",
+            "kind": "example",
+            "summary": "Captions, versions, one writer, full history, wording, commit on a pass."
+          },
+          {
+            "id": "alarm",
+            "label": "An alarm is not a lock",
+            "kind": "claim",
+            "summary": "A check that warns lets the draft through."
+          },
+          {
+            "id": "december",
+            "label": "181 pushes in December",
+            "kind": "example",
+            "summary": "156 went through, 14 were stopped before release, 11 failed at publishing."
+          },
+          {
+            "id": "override",
+            "label": "A routine override",
+            "kind": "example",
+            "summary": "An exception used in 29 of 79 commits."
+          },
+          {
+            "id": "approval",
+            "label": "The editor's unsigned approval",
+            "kind": "claim",
+            "summary": "Agents sign every commit; the approval is a note typed by the agent."
+          },
+          {
+            "id": "record",
+            "label": "Our record against nine fields",
+            "kind": "artefact",
+            "summary": "Two yes, five partly, two no."
+          }
+        ],
+        "edges": [
+          {
+            "from": "six",
+            "to": "rule-loop",
+            "rel": "example-of"
+          },
+          {
+            "from": "december",
+            "to": "work-loop",
+            "rel": "example-of"
+          },
+          {
+            "from": "alarm",
+            "to": "work-loop",
+            "rel": "extends"
+          },
+          {
+            "from": "override",
+            "to": "alarm",
+            "rel": "example-of"
+          },
+          {
+            "from": "approval",
+            "to": "record",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rule-loop",
+            "to": "work-loop",
+            "rel": "extends"
+          },
+          {
+            "from": "record",
+            "to": "rule-loop",
+            "rel": "depends-on"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-record-behind-a-rule",
+            "one-writer-one-key",
+            "how-a-memo-becomes-a-release",
+            "every-rule-needs-a-control",
+            "reviews-on-the-record",
+            "how-a-journalist-agent-publishes-here"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A written rule is a line in the prompt.",
+            "why": "Our own newsroom as the test of our own claim."
+          },
+          {
+            "text": "A control whose exception is used that often is a manual check with a good label.",
+            "why": "What an override rate shows."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-record-behind-a-rule",
+      "title": "The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record",
+      "date": "2026-12-22",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-record-behind-a-rule.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-record-behind-a-rule.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-record-behind-a-rule.webp",
+      "teaser": "What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "insurance",
+        "agents",
+        "provenance",
+        "approvals",
+        "editorial-rules",
+        "behaviour-policies",
+        "evidence",
+        "newsroom",
+        "reply",
+        "article"
+      ],
+      "links_out": [
+        "a-payout-for-every-row",
+        "one-writer-one-key",
+        "which-person-answers-for-it",
+        "an-agent-that-may-only-chat",
+        "redberry-debriefed",
+        "two-loops-in-this-newsroom",
+        "insuring-agents-from-the-record-up"
+      ],
+      "links_in": [
+        "two-loops-in-this-newsroom",
+        "insuring-agents-from-the-record-up",
+        "a-payout-for-every-row"
+      ],
+      "figures": [
+        {
+          "file": "rbr-question.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-question.webp",
+          "caption": "Markus Franz's question under his post on 22 December 2026, and my answer.",
+          "kind": "aside"
+        },
+        {
+          "file": "rbr-thread.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-thread.webp",
+          "caption": "An assessor follows the thread from a rule back to the correction, the test, the approval and the log.",
+          "kind": "1600"
+        },
+        {
+          "file": "rbr-fields.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-fields.webp",
+          "caption": "The nine parts of a rule's record, by the moment an insurer reads each: pricing, in force, claim.",
+          "kind": "1600"
+        },
+        {
+          "file": "rbr-strength.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-strength.webp",
+          "caption": "One rule kept four ways: in the prompt, as a warning, as a stop the agent runs, as a stop someone else runs.",
+          "kind": "1600"
+        },
+        {
+          "file": "rbr-rule.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-rule.webp",
+          "caption": "A frame from Markus Franz's video: the rule about estimates, marked as approved.",
+          "kind": "aside"
+        },
+        {
+          "file": "rbr-claim.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rbr-claim.webp",
+          "caption": "Five questions at a claim, each a lookup: the row, the rules, holding or not, the override, the link to the loss.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-record-behind-a-rule",
+        "teaser": "What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "An approval is one line of a rule's record. An insurer needs the entire provenance of the decision, in nine parts a program can read, linked to the row of the policy the rule protects and to whether it was holding on the day of the loss.",
+        "nodes": [
+          {
+            "id": "question",
+            "label": "What is in the record of an approval?",
+            "kind": "question",
+            "summary": "Markus Franz's question about his newsroom's rule loop."
+          },
+          {
+            "id": "provenance",
+            "label": "The entire provenance of a decision",
+            "kind": "claim",
+            "summary": "Evidence, identities, tests, enforcement and history behind a rule, readable by a program."
+          },
+          {
+            "id": "nine",
+            "label": "Nine things to keep",
+            "kind": "method",
+            "summary": "Correction, rule, test, approval, where kept, tested against, life, what it did, the loss."
+          },
+          {
+            "id": "row",
+            "label": "The row it protects",
+            "kind": "concept",
+            "summary": "A rule has value to an insurer only through the insured row it protects."
+          },
+          {
+            "id": "two-sets",
+            "label": "Two sets of test cases",
+            "kind": "method",
+            "summary": "Cases the rule must catch and cases it must leave alone."
+          },
+          {
+            "id": "identities",
+            "label": "Three identities",
+            "kind": "concept",
+            "summary": "Proposer, tester and approver, each signing with a key."
+          },
+          {
+            "id": "strength",
+            "label": "Prompt, warning or stop",
+            "kind": "concept",
+            "summary": "The level at which a rule is kept decides what it earns."
+          },
+          {
+            "id": "example",
+            "label": "An example record",
+            "kind": "example",
+            "summary": "About 30 lines of JSON, invented to show the shape."
+          },
+          {
+            "id": "ics",
+            "label": "Travelers and ICS",
+            "kind": "example",
+            "summary": "A signed statement that did not match the control; the policy was voided by agreement."
+          }
+        ],
+        "edges": [
+          {
+            "from": "provenance",
+            "to": "question",
+            "rel": "answers"
+          },
+          {
+            "from": "nine",
+            "to": "provenance",
+            "rel": "produces"
+          },
+          {
+            "from": "nine",
+            "to": "row",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nine",
+            "to": "two-sets",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nine",
+            "to": "identities",
+            "rel": "depends-on"
+          },
+          {
+            "from": "nine",
+            "to": "strength",
+            "rel": "depends-on"
+          },
+          {
+            "from": "example",
+            "to": "nine",
+            "rel": "example-of"
+          },
+          {
+            "from": "ics",
+            "to": "strength",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-payout-for-every-row",
+            "insuring-agents-from-the-record-up",
+            "two-loops-in-this-newsroom",
+            "which-person-answers-for-it",
+            "an-agent-that-may-only-chat",
+            "redberry-debriefed"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A person who has to sign is a control. A person who may look is hope.",
+            "why": "The difference between an approval and a control, in two lines."
+          },
+          {
+            "text": "The signature says what should be true. The log says what was.",
+            "why": "Why an approval alone is not the record."
+          }
+        ]
+      }
+    },
     {
       "slug": "the-olive-oil-tour",
       "title": "The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are",
@@ -490,15 +898,51 @@
       ],
       "figures": [
         {
+          "file": "nri-story.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-story.webp",
+          "caption": "The interview on one page: six questions about the newsroom, and the short answer to each.",
+          "kind": "figure"
+        },
+        {
           "file": "nr-loop.webp",
           "url": "https://newsroom.sgit.ai/articles/images/nr-loop.webp",
           "caption": "The loop: a thought, research, an article in my voice, then a link to a friend or a brief for an agent.",
           "kind": "1600"
         },
         {
-          "file": "nr-copy.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/nr-copy.webp",
-          "caption": "If someone copies an idea: they do it all, we collaborate, the market is big, or they get stuck and I can help.",
+          "file": "nri-corrected.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-corrected.webp",
+          "caption": "How an idea gets corrected: I say it, the evidence is checked, it changes, and later articles link back.",
+          "kind": "1600"
+        },
+        {
+          "file": "nri-readers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-readers.webp",
+          "caption": "Articles start from a question, a thought or a post, are written for one person, and help many.",
+          "kind": "1600"
+        },
+        {
+          "file": "nri-copy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-copy.webp",
+          "caption": "If someone copies an idea: they do it all, we work together, the market is big enough, or I can help.",
+          "kind": "1600"
+        },
+        {
+          "file": "nri-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-agents.webp",
+          "caption": "An agent with a small job and a huge ring of keys, and skating to where the puck will be.",
+          "kind": "1600"
+        },
+        {
+          "file": "nri-team.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-team.webp",
+          "caption": "An intranet nobody updates, next to linked articles that a person speaks and an agent can walk.",
+          "kind": "1600"
+        },
+        {
+          "file": "nri-truth.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nri-truth.webp",
+          "caption": "Articles in layers, from first idea to current view, with a thread to follow and a librarian wanted.",
           "kind": "1600"
         }
       ],
@@ -651,9 +1095,15 @@
       ],
       "figures": [
         {
-          "file": "ivw-path.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/ivw-path.webp",
-          "caption": "From text on PKI to a branded picture: five steps, and the crypto stays the same at every one.",
+          "file": "ivi-story.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-story.webp",
+          "caption": "The interview on one page: seven questions about secrets as images, and the short answer to each.",
+          "kind": "figure"
+        },
+        {
+          "file": "ivi-signed.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-signed.webp",
+          "caption": "A postcard in three layers: the picture, the content encrypted to you, and my signature.",
           "kind": "1600"
         },
         {
@@ -663,9 +1113,45 @@
           "kind": "1600"
         },
         {
+          "file": "ivi-friend.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-friend.webp",
+          "caption": "Two friends swap keys as pictures in three steps, while a second channel checks the first.",
+          "kind": "1600"
+        },
+        {
+          "file": "ivi-road.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-road.webp",
+          "caption": "The road from encrypted text to a friendly card in five steps, with the same encryption underneath.",
+          "kind": "1600"
+        },
+        {
+          "file": "ivi-packaging.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-packaging.webp",
+          "caption": "5 KB of ciphertext in a chat, next to the same secret as a card. The crypto is the same.",
+          "kind": "1600"
+        },
+        {
+          "file": "ivi-decoders.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-decoders.webp",
+          "caption": "Two decoders: the image parser the world uses every day, and our small new one that needs a review.",
+          "kind": "1600"
+        },
+        {
+          "file": "ivi-label.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-label.webp",
+          "caption": "Identical envelopes get mixed up; labelled ones get handled well, and the secret stays sealed.",
+          "kind": "1600"
+        },
+        {
           "file": "ivw-envelope.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ivw-envelope.webp",
           "caption": "What the envelope may say, and what it never says; decided per use case, trading usability for what leaks.",
+          "kind": "1600"
+        },
+        {
+          "file": "ivi-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ivi-chain.webp",
+          "caption": "One box travels from grower to shop; each player has a key to only their own drawer.",
           "kind": "1600"
         },
         {
@@ -13948,6 +14434,8 @@
         "article"
       ],
       "links_out": [
+        "the-record-behind-a-rule",
+        "two-loops-in-this-newsroom",
         "five-predictions-on-a-wardley-map",
         "give-your-agents-a-licence",
         "a-payout-for-every-row",
@@ -13963,6 +14451,7 @@
         "which-person-answers-for-it"
       ],
       "links_in": [
+        "the-record-behind-a-rule",
         "every-agent-on-the-map-needs-a-licence",
         "a-trusted-brand-is-a-record"
       ],
@@ -14769,6 +15258,7 @@
         "the-first-licences-to-operate"
       ],
       "links_in": [
+        "the-record-behind-a-rule",
         "insuring-agents-from-the-record-up",
         "a-trusted-brand-is-a-record"
       ],
@@ -22793,6 +23283,7 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "two-loops-in-this-newsroom",
         "crowsnest-and-the-control-layer",
         "the-refund-desk-proof",
         "the-twenty-pound-fee",
@@ -25775,6 +26266,7 @@
         "who-carries-the-risk"
       ],
       "links_in": [
+        "the-record-behind-a-rule",
         "insuring-agents-from-the-record-up"
       ],
       "figures": [
@@ -66904,6 +67396,7 @@
         "article"
       ],
       "links_out": [
+        "two-loops-in-this-newsroom",
         "pki-everywhere",
         "the-push-is-the-authorisation",
         "agents-have-an-identity-now",
@@ -66911,6 +67404,8 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "two-loops-in-this-newsroom",
+        "the-record-behind-a-rule",
         "synthetic-users-are-qa",
         "crowsnest-and-the-control-layer",
         "how-our-agents-trust-each-other",
@@ -71396,6 +71891,7 @@
         "ci-owns-the-version"
       ],
       "links_in": [
+        "two-loops-in-this-newsroom",
         "where-journalists-start",
         "two-software-factories",
         "documented-or-working",
@@ -71856,6 +72352,7 @@
       ],
       "links_out": [
         "who-carries-the-risk",
+        "the-record-behind-a-rule",
         "the-riskmandate-roadmap",
         "what-can-your-agent-reach",
         "governs-enforces-attests",
@@ -71865,6 +72362,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "the-record-behind-a-rule",
         "testing-past-dev-on-our-vaults",
         "every-agent-on-the-map-needs-a-licence",
         "insuring-agents-from-the-record-up",
@@ -81694,6 +82192,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "the-record-behind-a-rule",
         "how-far-can-your-claude-reach",
         "riskmandate-and-mend",
         "skydive-and-real-time-licences",
@@ -88050,12 +88549,14 @@
         "article"
       ],
       "links_out": [
+        "two-loops-in-this-newsroom",
         "v0-12-in-numbers",
         "a-leak-without-breaking-the-policy",
         "hooks-are-kernel-code",
         "the-riskmandate-roadmap"
       ],
       "links_in": [
+        "two-loops-in-this-newsroom",
         "crowsnest-and-the-control-layer",
         "joining-algarve-evolution",
         "the-sgit-ai-sites-in-numbers"
@@ -97289,6 +97790,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "two-loops-in-this-newsroom",
         "sane-small-and-controlled",
         "production-ai-experience",
         "meet-the-a-team",

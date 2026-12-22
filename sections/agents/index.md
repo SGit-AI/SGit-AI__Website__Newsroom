@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-87 articles, newest first.
+88 articles, newest first.
 
 ## December 2026
 
+- [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](../../articles/two-loops-in-this-newsroom.md), 2026-12-22, 10 min.
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](../../articles/gemini-on-a-workspace-account.md), 2026-12-15, 11 min.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](../../articles/a-film-brief-for-blender.md), 2026-12-15, 7 min.
 - [ChatGPT sessions sharing one vault: how PrompTugal's ChatGPT team now hands work across sessions with SGit, with inboxes, manifests and receipts, what already exists elsewhere, and a proposal to make it a skill any agent can load](../../articles/chatgpt-sessions-sharing-one-vault.md), 2026-12-15, 9 min.
