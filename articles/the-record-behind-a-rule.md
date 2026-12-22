@@ -10,7 +10,7 @@
 
 # The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/the-record-behind-a-rule.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · insuranceagentsprovenanceapprovalseditorial-rulesbehaviour-policiesevidencenewsroomreplyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/the-record-behind-a-rule.md) · [newsroom v0.14.391](https://newsroom.sgit.ai/admin/versions.html) · insuranceagentsprovenanceapprovalseditorial-rulesbehaviour-policiesevidencenewsroomreplyarticle
 
 ***Abstract:** Markus Franz is building a second loop for the agents in his newsroom. An editor's correction can become a rule, once it passes a test and the newsroom approves it. He asked me what an insurer would want to see in the record of that approval. My short answer was the entire provenance of all decisions, read and measured by a program. This is the longer one. An approval says somebody agreed. An insurer also needs what they agreed to, on what evidence, tested how, with which identities, where the rule is kept, and whether it was holding on the day of the loss. I make that nine things to keep, with an example record. A signed approval that does not match what was enforced has already cost one company its cyber policy. And what matters in the record depends on what is insured, so the policy's rows come first.*
 

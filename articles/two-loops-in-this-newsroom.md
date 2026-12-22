@@ -10,7 +10,7 @@
 
 # Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/two-loops-in-this-newsroom.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentsworkfloweditorial-rulescontinuous-integrationprovenancesigned-commitsinsurancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/two-loops-in-this-newsroom.md) · [newsroom v0.14.391](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentsworkfloweditorial-rulescontinuous-integrationprovenancesigned-commitsinsurancearticle
 
 ***Abstract:** Markus Franz showed his newsroom's two loops in a video: a work loop where the agent improves a draft, and a rule loop where the newsroom decides what the agent learns. I told him ours are very similar, so here they are, from our repository. A draft goes through checks on the agent's machine and again on GitHub, where the agent cannot skip them. In the first three weeks of December, 181 pushes went in and 14 were stopped before release. Six corrections that became rules show the pattern. The ones wired into the pipeline have held. The one I only wrote down broke within three days. Then I read our own record against the nine things I think an insurer needs. Two are in good shape, five are partly there, and two are missing, starting with my own approval, which is a note and not a signature.*
 

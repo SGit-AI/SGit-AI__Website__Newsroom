@@ -4,7 +4,7 @@ date: 2026-12-22
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Markus Franz is building a second loop for the agents in his newsroom. An editor's correction can become a rule, once it passes a test and the newsroom approves it. He asked me what an insurer would want to see in the record of that approval. My short answer was the entire provenance of all decisions, read and measured by a program. This is the longer one. An approval says somebody agreed. An insurer also needs what they agreed to, on what evidence, tested how, with which identities, where the rule is kept, and whether it was holding on the day of the loss. I make that nine things to keep, with an example record. A signed approval that does not match what was enforced has already cost one company its cyber policy. And what matters in the record depends on what is insured, so the policy's rows come first.
-version: v999.0.0
+version: v0.14.391
 license: https://creativecommons.org/licenses/by/4.0/
 tags: insurance, agents, provenance, approvals, editorial-rules, behaviour-policies, evidence, newsroom, reply, article
 status: published
