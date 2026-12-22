@@ -73,6 +73,74 @@
   ],
   "articles": [
     {
+      "slug": "rattle-debriefed",
+      "title": "Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today",
+      "date": "2026-12-22",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/rattle-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/rattle-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/rattle-debriefed.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/rattle-debriefed.json",
+      "teaser": "What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.",
+      "summary": "Rattle is a Rust-like language that Anthropic published on 17 December 2026, as a research preview. A person states what a function must do, an agent writes the code and the proof, and a checker says yes or no, down to the bytes of the program. I would not build on it yet, and its own documents say the same. I would take its ideas now. This debrief goes through its components, what is proved and what is only trusted, and ten ideas for our workflows, for code and also for the graphs and decisions our agents create. We tried two of them today. Twelve contracts over 636 article graphs found five quotes that no longer match their articles, and showed that one of my contracts was itself wrong. Then we planted faults, and three kinds got past every check on structure. And checking every state of the account check-in workflow I designed this morning found two holes in it, before anything was built.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "rattle",
+        "antt",
+        "formal-verification",
+        "testing",
+        "proofs",
+        "knowledge-graphs",
+        "decisions",
+        "agents",
+        "contracts",
+        "mutation-testing",
+        "debrief",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "a-check-in-for-every-account",
+      "title": "A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card",
+      "date": "2026-12-22",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-check-in-for-every-account.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-check-in-for-every-account.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-check-in-for-every-account.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-check-in-for-every-account.json",
+      "teaser": "One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.",
+      "summary": "The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "github-issues",
+        "github-projects",
+        "kanban",
+        "coordination",
+        "multi-account",
+        "agents",
+        "conductors",
+        "licence-to-operate",
+        "handover",
+        "workflow",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "two-loops-in-this-newsroom",
       "title": "Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer",
       "date": "2026-12-22",

@@ -12,6 +12,8 @@ status: published
 
 !shot opa-view.webp | images/ | Many people, many accounts: each person with a team, and only files, messages and sealed keys crossing. | diagram
 
+> **What came next.** [A check-in for every account](/articles/a-check-in-for-every-account.html), of 22 December, is a design for coordinating the accounts through one GitHub issue per account per day.
+
 ## In short {#in-short}
 
 - **Built for many people.** Each person gets a team; start with one person and one account, then add more.

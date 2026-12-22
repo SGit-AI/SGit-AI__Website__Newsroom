@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.5.0** | 2026-12-22 | minor | 3,988 | +20 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-payout-for-every-row/v1.5.0.md) · [current](../a-payout-for-every-row.md) |
+| **v1.5.0** | 2026-12-22 | minor | 3,988 | +20 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b73091cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/b73091cd7feef9974ce97574a5baec19231ba127) | [what changed](a-payout-for-every-row/v1.5.0.md) · [current](../a-payout-for-every-row.md) |
 | **v1.4.0** | 2026-10-28 | minor | 3,968 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c32727cbe`](https://github.com/SGit-AI/SGit-AI__Website/commit/c32727cbe202225a7d35887378e4b2a11b13c7fd) | [what changed](a-payout-for-every-row/v1.4.0.md) |
 | **v1.3.0** | 2026-10-28 | minor | 3,966 | +8 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`e3b12d230`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3b12d230ccf76ee20bbde5346dbf14dbc6ecc09) | [what changed](a-payout-for-every-row/v1.3.0.md) |
 | **v1.2.0** | 2026-10-28 | minor | 3,958 | +33 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7b80e2576`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b80e2576576cac52fbffe015dbb38300956e57f) | [what changed](a-payout-for-every-row/v1.2.0.md) |

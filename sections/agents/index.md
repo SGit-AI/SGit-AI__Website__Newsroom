@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-88 articles, newest first.
+89 articles, newest first.
 
 ## December 2026
 
+- [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../../articles/a-check-in-for-every-account.md), 2026-12-22, 14 min.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](../../articles/two-loops-in-this-newsroom.md), 2026-12-22, 10 min.
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](../../articles/gemini-on-a-workspace-account.md), 2026-12-15, 11 min.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](../../articles/a-film-brief-for-blender.md), 2026-12-15, 7 min.

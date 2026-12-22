@@ -1,0 +1,126 @@
+{
+ "slug": "a-check-in-for-every-account",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 220,
+   "line": "The challenge now is to coordinate several accounts, each…",
+   "para": "The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 172,
+   "line": "One GitHub issue per account per day as a state machine, on one board, with a Licence to Operate on every card.",
+   "para": "A design with an example, a correction to our own brief, and a one-week pilot to run next.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "The next problem to solve",
+   "words": 178,
+   "line": "The challenge now is defining the work across several accounts; a Jira ticket per day did this well with people.",
+   "para": "A session is recycled, and the next one knows what was written down.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "day",
+   "label": "The day",
+   "words": 207,
+   "line": "A check-in, four blocks of two hours with a claim each, a look up between them, a wrap-up and a handover.",
+   "para": "Two hours is short enough to catch a wrong turn on the same morning.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "states",
+   "label": "One card, four states",
+   "words": 237,
+   "line": "Todo, In progress, In review and Done, GitHub's own statuses, mean checked in, working, wrapped up and accepted.",
+   "para": "The account that did the work does not move its own card to Done; another account or I accept the handover.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "card",
+   "label": "What is on the card",
+   "words": 276,
+   "line": "An example card: what I see, what I plan, what I ask to touch, the licence, the blocks and the wrap-up.",
+   "para": "The body is the current state, the comments are the history, tasks have their own issues, and yesterday is a link.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "board",
+   "label": "The board",
+   "words": 263,
+   "line": "One project with views for today, by account, blocked and waiting for me; the cards live in the board's own organisation.",
+   "para": "A correction: GitHub Projects does have a REST API, though our cloud sessions still cannot use it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "claims",
+   "label": "Two agents, one task",
+   "words": 293,
+   "line": "A claim is a comment with an end time, the first one stands, and a conductor hands out shared work.",
+   "para": "GitHub allows up to 10 assignees on an issue, so assigning does not prevent two agents taking one task.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "licence",
+   "label": "A licence for the account",
+   "words": 393,
+   "line": "One account asks for rows, another grants them for the day, and a gate outside both checks it.",
+   "para": "A yes in a comment is a record. Tokens, required reviewers and protected branches can make it a control.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "players",
+   "label": "Choosing the player",
+   "words": 228,
+   "line": "New models for hard design, another maker's for a second opinion, older ones for work we know, small ones for checks.",
+   "para": "The card records who did the work and what it cost, which becomes evidence for who should take what.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "handover",
+   "label": "The wrap-up is the product",
+   "words": 178,
+   "line": "The wrap-up gives continuity, a morning view, evidence and numbers.",
+   "para": "Time spent waiting for me may be the number to work on.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "safe",
+   "label": "Keeping it safe",
+   "words": 168,
+   "line": "No secrets on a public board, comments are not instructions, one hold stops everybody, and accepted cards are saved in git.",
+   "para": "Ten comments a day per account is far below GitHub's limits.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pilot",
+   "label": "The pilot",
+   "words": 133,
+   "line": "One week, two accounts, one board: check in for five days, grant licences, measure, decide.",
+   "para": "Automation comes after the pilot.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 100,
+   "line": "Nothing described here exists yet; the example card and board are invented.",
+   "para": "Some of GitHub's features are in preview, and the claims result is one author's preprint.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 127,
+   "line": "My voice memo, GitHub's documentation, one preprint and two articles on claims and issues.",
+   "para": "The three illustrations were made with an image model.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

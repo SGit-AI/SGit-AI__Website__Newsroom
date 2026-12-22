@@ -40,8 +40,8 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 236,
-   "secondary_count": 187,
+   "count": 237,
+   "secondary_count": 188,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,8 +74,8 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 114,
-   "secondary_count": 148,
+   "count": 115,
+   "secondary_count": 149,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 447,
-  "vaults-and-method": 164,
+  "agents-and-policy": 449,
+  "vaults-and-method": 165,
   "news-and-evidence": 126,
   "startups-and-strategy": 312,
   "graphs-and-knowledge": 58,
-  "site-and-engineering": 203
+  "site-and-engineering": 204
  },
  "vocabulary": [
   {
@@ -391,7 +391,7 @@
     ],
     [
      "licence-to-operate",
-     29
+     30
     ],
     [
      "insurance",
@@ -402,7 +402,7 @@
      9
     ]
    ],
-   "count": 66
+   "count": 67
   },
   {
    "id": "threat-modelling",
@@ -649,10 +649,10 @@
     ],
     [
      "workflow",
-     13
+     14
     ]
    ],
-   "count": 75
+   "count": 76
   },
   {
    "id": "multi-agent",
@@ -940,7 +940,7 @@
     ],
     [
      "testing",
-     12
+     13
     ],
     [
      "ux",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 31
+   "count": 32
   },
   {
    "id": "client-side",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   725,
+   727,
    "format"
   ],
   [
    "agents",
-   328,
+   330,
    "too broad to choose from"
   ],
   [
@@ -1812,7 +1812,7 @@
   ],
   [
    "github",
-   19,
+   20,
    "third-party name with no subject of its own"
   ],
   [
@@ -2302,6 +2302,10 @@
   [
    "antigravity",
    2
+  ],
+  [
+   "antt",
+   1
   ],
   [
    "apache-2",
@@ -2905,7 +2909,7 @@
   ],
   [
    "conductors",
-   4
+   5
   ],
   [
    "conferences",
@@ -2961,7 +2965,7 @@
   ],
   [
    "contracts",
-   2
+   3
   ],
   [
    "contradictions",
@@ -3001,7 +3005,7 @@
   ],
   [
    "coordination",
-   3
+   4
   ],
   [
    "copilot",
@@ -3257,7 +3261,7 @@
   ],
   [
    "debrief",
-   12
+   13
   ],
   [
    "debriefs",
@@ -3273,7 +3277,7 @@
   ],
   [
    "decisions",
-   11
+   12
   ],
   [
    "decks",
@@ -3749,7 +3753,7 @@
   ],
   [
    "formal-verification",
-   1
+   2
   ],
   [
    "fractal",
@@ -3853,7 +3857,7 @@
   ],
   [
    "github-issues",
-   2
+   3
   ],
   [
    "github-pages",
@@ -3861,7 +3865,7 @@
   ],
   [
    "github-projects",
-   1
+   2
   ],
   [
    "gltf",
@@ -3981,7 +3985,7 @@
   ],
   [
    "handover",
-   3
+   4
   ],
   [
    "handwriting",
@@ -4212,6 +4216,10 @@
    2
   ],
   [
+   "kanban",
+   1
+  ],
+  [
    "karpathy",
    2
   ],
@@ -4257,7 +4265,7 @@
   ],
   [
    "knowledge-graphs",
-   11
+   12
   ],
   [
    "knowledge-management",
@@ -4673,7 +4681,7 @@
   ],
   [
    "multi-account",
-   1
+   2
   ],
   [
    "multi-model",
@@ -4709,6 +4717,10 @@
   ],
   [
    "musicxml",
+   1
+  ],
+  [
+   "mutation-testing",
    1
   ],
   [
@@ -5336,6 +5348,10 @@
    3
   ],
   [
+   "proofs",
+   1
+  ],
+  [
    "prophet",
    1
   ],
@@ -5433,6 +5449,10 @@
   ],
   [
    "rating",
+   1
+  ],
+  [
+   "rattle",
    1
   ],
   [
@@ -7063,7 +7083,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 635,
+   "analysis": 637,
    "business-plan": 6,
    "rfc": 1,
    "response": 37,
@@ -7073,11 +7093,81 @@
   }
  },
  "raw_tags": {
-  "distinct": 1521,
-  "uses": 6682,
-  "singletons": 834
+  "distinct": 1526,
+  "uses": 6706,
+  "singletons": 836
  },
  "articles": {
+  "rattle-debriefed": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next Agent security & policy 1",
+   "tags": [
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2916,
+   "minutes": 13,
+   "headings": [
+    "In short",
+    "Why I looked",
+    "The components",
+    "What a green build rests on",
+    "What the critics say",
+    "Ten ideas to take",
+    "Tried today: contracts on our graphs",
+    "Tried today: every state of a decision",
+    "What I would do next",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "a-check-in-for-every-account": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 5, next Building with agents 2",
+   "tags": [
+    "risk-acceptance",
+    "agent-tooling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 3288,
+   "minutes": 14,
+   "headings": [
+    "In short",
+    "The next problem to solve",
+    "The day",
+    "One card, four states",
+    "What is on the card",
+    "What I see",
+    "What I plan to do",
+    "What I ask to touch today",
+    "Licence for today",
+    "Blocks",
+    "Wrap-up",
+    "The board",
+    "Two agents, one task",
+    "A licence for the account",
+    "Choosing the player",
+    "The wrap-up is the product",
+    "Keeping it safe",
+    "The pilot",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "two-loops-in-this-newsroom": {
    "desk": "security",
    "desk2": "building",

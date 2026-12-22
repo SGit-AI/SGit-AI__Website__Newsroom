@@ -1,0 +1,102 @@
+{
+ "slug": "rattle-debriefed",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 164,
+   "line": "Rattle is a Rust-like language that Anthropic published on…",
+   "para": "Rattle is a Rust-like language that Anthropic published on 17 December 2026, as a research preview. A person states what a function must do, an agent writes the code and the proof, and a checker says yes or no, down to the bytes of the program. I would not build on it yet, and its own documents say the same.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 186,
+   "line": "Anthropic's Rust-like language where code must be proved to meet its contract, and ten ideas from it for our workflows.",
+   "para": "Two tried today: contracts over 636 article graphs, and every state of a workflow design.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why I looked",
+   "words": 146,
+   "line": "If an agent can write a proof and a small program can check it, the cost of proof becomes a loop.",
+   "para": "The question for us is what can be proved about code, graphs, decisions and articles.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "components",
+   "label": "The components",
+   "words": 265,
+   "line": "The language, the AnTT proof assistant, a formal x86 model, a verified backend and two skills for agents.",
+   "para": "A contract says what the caller must ensure and what the function promises.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "trust",
+   "label": "What a green build rests on",
+   "words": 226,
+   "line": "Some layers are proved, some tested, some only trusted, and Rattle's own documents say which.",
+   "para": "They also count 591 wrong yeses by the checker since 31 August, 31 of them false statements.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "critics",
+   "label": "What the critics say",
+   "words": 129,
+   "line": "Suspected parser bugs that follow the specification, researchers not consulted, and no maintainer.",
+   "para": "The proof can work while the specification is off.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ideas",
+   "label": "Ten ideas to take",
+   "words": 539,
+   "line": "Ten ideas, from a contract a person reads to a count of the times each check wrongly said yes.",
+   "para": "The one that fits agents: let the model guess, and check the result at one narrow gate.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "graphs",
+   "label": "Tried today: contracts on our graphs",
+   "words": 374,
+   "line": "Twelve contracts on 636 graphs found five drifted quotes, and that one of my contracts was wrong.",
+   "para": "With faults planted, lost nodes were caught every time; turned-round edges and swapped summaries, never.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "decisions",
+   "label": "Tried today: every state of a decision",
+   "words": 295,
+   "line": "A 75-line program visited all 1,820 states of the check-in design and found two holes before it was built.",
+   "para": "The gate must read the grant, and the merge must check that the claim is still live.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What I would do next",
+   "words": 192,
+   "line": "Graph contracts in the release check, meanings agreed, faults planted monthly, workflows modelled before they are built.",
+   "para": "Rattle itself only as an experiment in a sandbox, on one small function.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 89,
+   "line": "We read Rattle and did not run it; a checked model is not the real workflow.",
+   "para": "A graph can meet every contract and still be wrong about its article.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 119,
+   "line": "Rattle's repository and documents at the 17 December commit, coverage, and our two scripts.",
+   "para": "The scripts and their output are in this site's repository.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

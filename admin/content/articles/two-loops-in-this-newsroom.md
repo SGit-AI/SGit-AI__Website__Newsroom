@@ -12,6 +12,8 @@ status: published
 
 !shot tln-markus.webp | images/ | A frame from Markus Franz's video: the work loop inside the box, the rule loop around it. | medium | aside
 
+> **What came next.** [Rattle, debriefed](/articles/rattle-debriefed.html), later the same day, takes ideas from a language for proved code: plant faults in our own checks, and keep the author of the work away from the target.
+
 ## In short {#in-short}
 
 - **We run the same two loops.** One improves the draft. The other changes the rules.

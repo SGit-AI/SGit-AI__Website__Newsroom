@@ -1,0 +1,178 @@
+{
+  "slug": "rattle-debriefed",
+  "teaser": "What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "When agents can write proofs and a small program can check them, a person reads the contract and not the proof. The ideas work without the language: contracts on graphs, faults planted in the checks, and every state of a decision visited before it is built.",
+  "nodes": [
+    {
+      "id": "rattle",
+      "label": "Rattle",
+      "kind": "artefact",
+      "summary": "A Rust-like language whose build fails if the code is not proved to meet its contract."
+    },
+    {
+      "id": "contract",
+      "label": "The contract",
+      "kind": "concept",
+      "summary": "What the caller must ensure and what the function promises, read by a person."
+    },
+    {
+      "id": "trusted",
+      "label": "Proved, tested, trusted",
+      "kind": "concept",
+      "summary": "The three kinds of support under a green build, stated in the threat model."
+    },
+    {
+      "id": "wrong-yes",
+      "label": "Count the wrong yeses",
+      "kind": "method",
+      "summary": "591 times since 31 August that the checker accepted something it should not have."
+    },
+    {
+      "id": "gate",
+      "label": "Let it guess, check the result",
+      "kind": "claim",
+      "summary": "Free-form work passes through one narrow gate, and the gate is what is proved."
+    },
+    {
+      "id": "graphs",
+      "label": "Contracts on 636 graphs",
+      "kind": "example",
+      "summary": "Five drifted quotes found, and one contract of ours shown to be wrong."
+    },
+    {
+      "id": "planted",
+      "label": "Planted faults",
+      "kind": "method",
+      "summary": "Break the work on purpose and see whether the check notices."
+    },
+    {
+      "id": "states",
+      "label": "Every state of a decision",
+      "kind": "example",
+      "summary": "1,820 states of the check-in design, two holes, three repairs."
+    },
+    {
+      "id": "meaning",
+      "label": "Does the contract say what we meant?",
+      "kind": "question",
+      "summary": "The part no proof answers, and where a person is needed."
+    }
+  ],
+  "edges": [
+    {
+      "from": "contract",
+      "to": "rattle",
+      "rel": "extends"
+    },
+    {
+      "from": "trusted",
+      "to": "rattle",
+      "rel": "extends"
+    },
+    {
+      "from": "wrong-yes",
+      "to": "trusted",
+      "rel": "extends"
+    },
+    {
+      "from": "gate",
+      "to": "contract",
+      "rel": "depends-on"
+    },
+    {
+      "from": "graphs",
+      "to": "contract",
+      "rel": "example-of"
+    },
+    {
+      "from": "planted",
+      "to": "graphs",
+      "rel": "extends"
+    },
+    {
+      "from": "states",
+      "to": "gate",
+      "rel": "example-of"
+    },
+    {
+      "from": "graphs",
+      "to": "meaning",
+      "rel": "leads-to"
+    },
+    {
+      "from": "contract",
+      "to": "meaning",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "two-loops-in-this-newsroom",
+      "a-check-in-for-every-account",
+      "open-ontologies-reviewed",
+      "case-law-for-agents",
+      "workflows-locked-in-code",
+      "give-your-agents-a-licence"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The model is the heuristic. It can be creative, it can be a cheap one, and it can be wrong.",
+      "why": "Why the gate, and not the model, is what gets proved."
+    },
+    {
+      "text": "The graph still has the right shape, and it now says something false.",
+      "why": "What a check on structure cannot see."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rt-pieces.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-pieces.webp",
+      "caption": "From a contract written by a person, through code and proof written by agents, to a checked program.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-trust.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-trust.webp",
+      "caption": "Six layers under a verified program, and whether each is read, proved, tested or trusted.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-map.webp",
+      "caption": "Code, graphs, decisions and articles: what we would like to be sure of, and what to use for each.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-guess.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-guess.webp",
+      "caption": "An agent makes many attempts; one narrow gate checks each; what passes is valid, and the rest goes back.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-break.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-break.webp",
+      "caption": "Plant a fault, run the check, and learn from both results: caught, or missed.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-planted.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-planted.webp",
+      "caption": "Eight kinds of planted fault: three caught every time, two in part, three never.",
+      "kind": "1600"
+    },
+    {
+      "file": "rt-holes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rt-holes.webp",
+      "caption": "Two short routes to a failure in the check-in design, and the repair for each.",
+      "kind": "1600"
+    }
+  ]
+}

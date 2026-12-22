@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-22 | minor | 2,554 | +190 / −2 words; 1 changed, 7 added, 0 removed paragraphs | this release | [what changed](a-newsroom-to-think-in-interview/v1.1.0.md) · [current](../a-newsroom-to-think-in-interview.md) |
+| **v1.1.0** | 2026-12-22 | minor | 2,554 | +190 / −2 words; 1 changed, 7 added, 0 removed paragraphs | [`b73091cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/b73091cd7feef9974ce97574a5baec19231ba127) | [what changed](a-newsroom-to-think-in-interview/v1.1.0.md) · [current](../a-newsroom-to-think-in-interview.md) |
 | **v1.0.0** | 2026-12-21 | published | 2,366 | first published | [`12aff3deb`](https://github.com/SGit-AI/SGit-AI__Website/commit/12aff3deb451e6951cf4f79e3970b914baaa8e21) |  |
 
 [← Back to the article](../a-newsroom-to-think-in-interview.md) · [All articles](../index.md)

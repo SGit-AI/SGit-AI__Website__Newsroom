@@ -55,6 +55,454 @@
   ],
   "articles": [
     {
+      "slug": "rattle-debriefed",
+      "title": "Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today",
+      "date": "2026-12-22",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/rattle-debriefed.html",
+      "markdown": "https://newsroom.sgit.ai/articles/rattle-debriefed.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/rattle-debriefed.webp",
+      "teaser": "What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "rattle",
+        "antt",
+        "formal-verification",
+        "testing",
+        "proofs",
+        "knowledge-graphs",
+        "decisions",
+        "agents",
+        "contracts",
+        "mutation-testing",
+        "debrief",
+        "article"
+      ],
+      "links_out": [
+        "two-loops-in-this-newsroom",
+        "workflows-locked-in-code",
+        "a-check-in-for-every-account",
+        "give-your-agents-a-licence",
+        "the-conductors-are-conducting",
+        "open-ontologies-reviewed",
+        "case-law-for-agents"
+      ],
+      "links_in": [
+        "a-check-in-for-every-account",
+        "two-loops-in-this-newsroom"
+      ],
+      "figures": [
+        {
+          "file": "rt-pieces.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-pieces.webp",
+          "caption": "From a contract written by a person, through code and proof written by agents, to a checked program.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-trust.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-trust.webp",
+          "caption": "Six layers under a verified program, and whether each is read, proved, tested or trusted.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-map.webp",
+          "caption": "Code, graphs, decisions and articles: what we would like to be sure of, and what to use for each.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-guess.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-guess.webp",
+          "caption": "An agent makes many attempts; one narrow gate checks each; what passes is valid, and the rest goes back.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-break.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-break.webp",
+          "caption": "Plant a fault, run the check, and learn from both results: caught, or missed.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-planted.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-planted.webp",
+          "caption": "Eight kinds of planted fault: three caught every time, two in part, three never.",
+          "kind": "1600"
+        },
+        {
+          "file": "rt-holes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rt-holes.webp",
+          "caption": "Two short routes to a failure in the check-in design, and the repair for each.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "rattle-debriefed",
+        "teaser": "What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "When agents can write proofs and a small program can check them, a person reads the contract and not the proof. The ideas work without the language: contracts on graphs, faults planted in the checks, and every state of a decision visited before it is built.",
+        "nodes": [
+          {
+            "id": "rattle",
+            "label": "Rattle",
+            "kind": "artefact",
+            "summary": "A Rust-like language whose build fails if the code is not proved to meet its contract."
+          },
+          {
+            "id": "contract",
+            "label": "The contract",
+            "kind": "concept",
+            "summary": "What the caller must ensure and what the function promises, read by a person."
+          },
+          {
+            "id": "trusted",
+            "label": "Proved, tested, trusted",
+            "kind": "concept",
+            "summary": "The three kinds of support under a green build, stated in the threat model."
+          },
+          {
+            "id": "wrong-yes",
+            "label": "Count the wrong yeses",
+            "kind": "method",
+            "summary": "591 times since 31 August that the checker accepted something it should not have."
+          },
+          {
+            "id": "gate",
+            "label": "Let it guess, check the result",
+            "kind": "claim",
+            "summary": "Free-form work passes through one narrow gate, and the gate is what is proved."
+          },
+          {
+            "id": "graphs",
+            "label": "Contracts on 636 graphs",
+            "kind": "example",
+            "summary": "Five drifted quotes found, and one contract of ours shown to be wrong."
+          },
+          {
+            "id": "planted",
+            "label": "Planted faults",
+            "kind": "method",
+            "summary": "Break the work on purpose and see whether the check notices."
+          },
+          {
+            "id": "states",
+            "label": "Every state of a decision",
+            "kind": "example",
+            "summary": "1,820 states of the check-in design, two holes, three repairs."
+          },
+          {
+            "id": "meaning",
+            "label": "Does the contract say what we meant?",
+            "kind": "question",
+            "summary": "The part no proof answers, and where a person is needed."
+          }
+        ],
+        "edges": [
+          {
+            "from": "contract",
+            "to": "rattle",
+            "rel": "extends"
+          },
+          {
+            "from": "trusted",
+            "to": "rattle",
+            "rel": "extends"
+          },
+          {
+            "from": "wrong-yes",
+            "to": "trusted",
+            "rel": "extends"
+          },
+          {
+            "from": "gate",
+            "to": "contract",
+            "rel": "depends-on"
+          },
+          {
+            "from": "graphs",
+            "to": "contract",
+            "rel": "example-of"
+          },
+          {
+            "from": "planted",
+            "to": "graphs",
+            "rel": "extends"
+          },
+          {
+            "from": "states",
+            "to": "gate",
+            "rel": "example-of"
+          },
+          {
+            "from": "graphs",
+            "to": "meaning",
+            "rel": "leads-to"
+          },
+          {
+            "from": "contract",
+            "to": "meaning",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "two-loops-in-this-newsroom",
+            "a-check-in-for-every-account",
+            "open-ontologies-reviewed",
+            "case-law-for-agents",
+            "workflows-locked-in-code",
+            "give-your-agents-a-licence"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The model is the heuristic. It can be creative, it can be a cheap one, and it can be wrong.",
+            "why": "Why the gate, and not the model, is what gets proved."
+          },
+          {
+            "text": "The graph still has the right shape, and it now says something false.",
+            "why": "What a check on structure cannot see."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-check-in-for-every-account",
+      "title": "A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card",
+      "date": "2026-12-22",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-check-in-for-every-account.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-check-in-for-every-account.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-check-in-for-every-account.webp",
+      "teaser": "One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "github-issues",
+        "github-projects",
+        "kanban",
+        "coordination",
+        "multi-account",
+        "agents",
+        "conductors",
+        "licence-to-operate",
+        "handover",
+        "workflow",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-accounts",
+        "github-issues-as-our-coordination-layer",
+        "who-hands-out-the-work",
+        "rattle-debriefed",
+        "give-your-agents-a-licence",
+        "one-writer-one-key",
+        "reviews-on-the-record",
+        "the-record-behind-a-rule",
+        "the-conductors-are-conducting"
+      ],
+      "links_in": [
+        "rattle-debriefed",
+        "github-issues-as-our-coordination-layer",
+        "one-person-many-accounts"
+      ],
+      "figures": [
+        {
+          "file": "ckin-story.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-story.webp",
+          "caption": "One account's day on one card: check in, read the board, ask, work in blocks, wrap up, hand over.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-day.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-day.webp",
+          "caption": "A check-in, four blocks of two hours and a wrap-up, with what goes on the card at each point.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-states.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-states.webp",
+          "caption": "Todo, In progress, In review and Done, and what each one means for one account's day.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-board.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-board.webp",
+          "caption": "A simulated board: four accounts, one card each per day, in the column each has reached.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-licence.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-licence.webp",
+          "caption": "One account asks for two things, another stamps a licence for today, and a gate checks it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-grant.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-grant.webp",
+          "caption": "Five steps from asking to working, and which of them is a record, a decision or a control.",
+          "kind": "1600"
+        },
+        {
+          "file": "ckin-bench.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ckin-bench.webp",
+          "caption": "A coach with four players on the bench: new and strong, another maker's, older and well known, small and cheap.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-check-in-for-every-account",
+        "teaser": "One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "Many accounts with many agents can be coordinated by one GitHub issue per account per day, used as a state machine, with claims that expire, a licence granted by another account, and a handover somebody else accepts.",
+        "nodes": [
+          {
+            "id": "card",
+            "label": "One account, one day, one card",
+            "kind": "concept",
+            "summary": "A GitHub issue opened at check-in and closed when its handover is accepted."
+          },
+          {
+            "id": "states",
+            "label": "Four states",
+            "kind": "method",
+            "summary": "Todo, In progress, In review, Done, with blocked as a field."
+          },
+          {
+            "id": "blocks",
+            "label": "Four blocks of two hours",
+            "kind": "method",
+            "summary": "A claim at the start and a result at the end of each."
+          },
+          {
+            "id": "board",
+            "label": "One board",
+            "kind": "artefact",
+            "summary": "Views for today, by account, blocked and waiting for me."
+          },
+          {
+            "id": "claims",
+            "label": "Claims that expire",
+            "kind": "method",
+            "summary": "A comment with an end time; the first one stands."
+          },
+          {
+            "id": "account-licence",
+            "label": "A licence for the account",
+            "kind": "concept",
+            "summary": "What the account may touch today, granted by another account."
+          },
+          {
+            "id": "gate",
+            "label": "A gate outside both accounts",
+            "kind": "claim",
+            "summary": "A yes in a comment is a record until something outside checks it."
+          },
+          {
+            "id": "players",
+            "label": "Choosing the player",
+            "kind": "method",
+            "summary": "New, other maker, older or small, by the task and the cost."
+          },
+          {
+            "id": "jira",
+            "label": "The Jira ticket per day",
+            "kind": "example",
+            "summary": "The same workflow with people, with a wrap-up and a handover."
+          },
+          {
+            "id": "pilot",
+            "label": "A one-week pilot",
+            "kind": "question",
+            "summary": "Can I see each morning what every account is doing?"
+          }
+        ],
+        "edges": [
+          {
+            "from": "card",
+            "to": "jira",
+            "rel": "extends"
+          },
+          {
+            "from": "states",
+            "to": "card",
+            "rel": "extends"
+          },
+          {
+            "from": "blocks",
+            "to": "card",
+            "rel": "extends"
+          },
+          {
+            "from": "board",
+            "to": "card",
+            "rel": "depends-on"
+          },
+          {
+            "from": "claims",
+            "to": "blocks",
+            "rel": "depends-on"
+          },
+          {
+            "from": "account-licence",
+            "to": "card",
+            "rel": "extends"
+          },
+          {
+            "from": "gate",
+            "to": "account-licence",
+            "rel": "extends"
+          },
+          {
+            "from": "players",
+            "to": "card",
+            "rel": "depends-on"
+          },
+          {
+            "from": "card",
+            "to": "pilot",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "github-issues-as-our-coordination-layer",
+            "one-person-many-accounts",
+            "the-conductors-are-conducting",
+            "give-your-agents-a-licence",
+            "who-hands-out-the-work",
+            "one-writer-one-key",
+            "the-record-behind-a-rule"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A person remembers yesterday. A session is recycled, and the next one knows what was written down.",
+            "why": "Why agents need the handover."
+          },
+          {
+            "text": "A yes in a comment is a record. An agent that ignores it can still push.",
+            "why": "Why a grant needs a gate."
+          }
+        ]
+      }
+    },
+    {
       "slug": "two-loops-in-this-newsroom",
       "title": "Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer",
       "date": "2026-12-22",
@@ -79,6 +527,7 @@
         "article"
       ],
       "links_out": [
+        "rattle-debriefed",
         "the-record-behind-a-rule",
         "one-writer-one-key",
         "reviews-on-the-record",
@@ -87,6 +536,7 @@
         "every-rule-needs-a-control"
       ],
       "links_in": [
+        "rattle-debriefed",
         "the-record-behind-a-rule",
         "insuring-agents-from-the-record-up",
         "one-writer-one-key",
@@ -290,6 +740,7 @@
         "insuring-agents-from-the-record-up"
       ],
       "links_in": [
+        "a-check-in-for-every-account",
         "two-loops-in-this-newsroom",
         "insuring-agents-from-the-record-up",
         "a-payout-for-every-row"
@@ -3298,12 +3749,15 @@
         "article"
       ],
       "links_out": [
+        "a-check-in-for-every-account",
         "the-board-without-a-server",
         "sealed-on-send",
         "a-crm-in-nine-views",
         "workflows-locked-in-code"
       ],
-      "links_in": [],
+      "links_in": [
+        "a-check-in-for-every-account"
+      ],
       "figures": [
         {
           "file": "gi-features.webp",
@@ -4474,7 +4928,7 @@
         },
         "quotes": [
           {
-            "text": "we will do whatever the platforms provide",
+            "text": "We will do whatever the platforms provide",
             "why": "Dinis, memo of 19 December 2026."
           },
           {
@@ -4665,7 +5119,7 @@
             "why": "send.sgit.ai home page."
           },
           {
-            "text": "we have no backend, we have no data",
+            "text": "We have no backend and we have no data",
             "why": "Dinis, memo of 19 December 2026."
           }
         ]
@@ -21291,6 +21745,8 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "rattle-debriefed",
+        "a-check-in-for-every-account",
         "opus-and-sonnet-5-6-debriefed",
         "a-newsroom-to-think-in-interview",
         "how-far-can-your-claude-reach",
@@ -31016,6 +31472,8 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "rattle-debriefed",
+        "a-check-in-for-every-account",
         "hierarchy-is-not-power",
         "a-home-a-cell-and-a-workplace",
         "we-already-live-there",
@@ -32637,6 +33095,7 @@
         "article"
       ],
       "links_out": [
+        "a-check-in-for-every-account",
         "start-stop-slow-down",
         "one-night-on-mistral",
         "deepseek-in-our-workflows",
@@ -32648,6 +33107,7 @@
         "agent-teams-and-ours"
       ],
       "links_in": [
+        "a-check-in-for-every-account",
         "the-first-licences-to-operate",
         "team-topologies-for-agents",
         "types-seats-and-sessions",
@@ -33296,7 +33756,9 @@
         "cedar-and-the-policy-vault",
         "memory-is-a-lifecycle"
       ],
-      "links_in": [],
+      "links_in": [
+        "rattle-debriefed"
+      ],
       "figures": [
         {
           "file": "oo-integration.webp",
@@ -33439,6 +33901,7 @@
         "the-email-agentic-cell"
       ],
       "links_in": [
+        "rattle-debriefed",
         "one-chat-is-one-desk",
         "github-issues-as-our-coordination-layer",
         "a-crm-in-nine-views",
@@ -48045,6 +48508,7 @@
         "stopping-a-hundred-agents"
       ],
       "links_in": [
+        "a-check-in-for-every-account",
         "five-predictions-on-a-wardley-map",
         "where-journalists-start",
         "sane-small-and-controlled",
@@ -53190,7 +53654,7 @@
         },
         "quotes": [
           {
-            "text": "That is not content to license. It is a capability",
+            "text": "What it produced is not content to license. It is a capability",
             "why": "A storm site is a capability."
           },
           {
@@ -67404,6 +67868,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "a-check-in-for-every-account",
         "two-loops-in-this-newsroom",
         "the-record-behind-a-rule",
         "synthetic-users-are-qa",
@@ -97790,6 +98255,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "a-check-in-for-every-account",
         "two-loops-in-this-newsroom",
         "sane-small-and-controlled",
         "production-ai-experience",
@@ -100805,6 +101271,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "rattle-debriefed",
         "the-delegation-record",
         "approved-business-mandates",
         "what-can-your-agent-reach",
@@ -118110,11 +118577,11 @@
         },
         "quotes": [
           {
-            "text": "Newsprint renders pixel for pixel as before, and the other four reach every heading.",
+            "text": "Newsprint is the look the site has had since v0.6.0 and it renders pixel for pixel as before.",
             "why": "The whole design constraint and its answer in one sentence."
           },
           {
-            "text": "A token is named for what it is for, not for what it looks like in one theme.",
+            "text": "A token is named for what it is for",
             "why": "The naming rule, learnt from a bar that would have turned white."
           }
         ]

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-22 | published | 3,007 | first published | this release | [current](../the-record-behind-a-rule.md) |
+| **v1.0.0** | 2026-12-22 | published | 3,007 | first published | [`b73091cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/b73091cd7feef9974ce97574a5baec19231ba127) | [current](../the-record-behind-a-rule.md) |
 
 [← Back to the article](../the-record-behind-a-rule.md) · [All articles](../index.md)
 

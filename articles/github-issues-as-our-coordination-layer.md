@@ -10,9 +10,11 @@
 
 # GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.2.0, 3 versions](versions/github-issues-as-our-coordination-layer.md) · [newsroom v0.14.378](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectsissues-fscoordinationagentsmulti-accountlock-insecuritybriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.3.0, 4 versions](versions/github-issues-as-our-coordination-layer.md) · [newsroom v0.14.378](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectsissues-fscoordinationagentsmulti-accountlock-insecuritybriefarticle
 
 ***Abstract:** I still do not have the workflow I need. I do not have the visibility, and part of it is that I am not doing enough issue management: across several Claude accounts, ChatGPT accounts and activities, the coordination and the synchronisation are not happening as well as they could. I think the long-term answer is Issues-FS, issues as files in our vaults, but it is not mature enough. So my hypothesis now is to use GitHub Issues and GitHub Projects, which we already use, which our agents and CI pipelines can already reach, and which have grown into a capable system: sub-issues up to eight levels deep, up to 25 issue types and 25 issue fields per organisation, dependencies, search with AND and OR, and projects of up to 50,000 items drawn from any organisation, with boards, roadmaps and charts. This brief is not an implementation. It sets out what the latest features are, how we could use them across many projects and accounts, where the access stops, and how to keep it secure. Two findings shape the design. Issues have a REST API that our agents reach today, but Projects are managed through GraphQL, which our cloud sessions cannot use, so project automation belongs in CI. And GitHub is a lock-in, with no export feature I could find, so I would keep an Issues-FS twin: every issue copied as a file into a vault or repository, so GitHub is the view and the files are the record.*
+
+**What came next, and a correction.** [A check-in for every account](a-check-in-for-every-account.md), of 22 December, turns this into a daily workflow. It also corrects this page: GitHub Projects does have a REST API, to list, add, update and remove items. Our cloud sessions still cannot use it.
 
 ## In short
 
@@ -125,10 +127,15 @@ Agents & policySite & engineeringVaults & method[This article as a graph →](gr
 
 ### Builds on
 
+- [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](a-check-in-for-every-account.md) One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.
 - [The same board without a server: Multica runs a Go server, PostgreSQL, Redis and a collaboration server to put agents on a board; we already have most of that from static pages, encrypted vaults, git and cloud sessions](the-board-without-a-server.md) Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 - [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](a-crm-in-nine-views.md) Mockups of our CRM: one vault of files, nine views inspired by GitHub, Jira, Trello, Miro and Salesforce, and a send step that waits for a yes.
 - [Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs, and why an agent should find no path to send an email outside the flow](workflows-locked-in-code.md) A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.
+
+### Continued by
+
+- [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](a-check-in-for-every-account.md) One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

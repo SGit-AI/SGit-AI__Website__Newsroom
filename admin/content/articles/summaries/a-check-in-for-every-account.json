@@ -1,0 +1,76 @@
+{
+ "slug": "a-check-in-for-every-account",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "One GitHub issue per account per day as a state machine, on one board, with a Licence to Operate on every card.",
+   "para": "A design with an example, a correction to our own brief, and a one-week pilot to run next.",
+   "hash": "eb96c5756c2f"
+  },
+  "why": {
+   "line": "The challenge now is defining the work across several accounts; a Jira ticket per day did this well with people.",
+   "para": "A session is recycled, and the next one knows what was written down.",
+   "hash": "5726dc26013c"
+  },
+  "day": {
+   "line": "A check-in, four blocks of two hours with a claim each, a look up between them, a wrap-up and a handover.",
+   "para": "Two hours is short enough to catch a wrong turn on the same morning.",
+   "hash": "bcc531c1b762"
+  },
+  "states": {
+   "line": "Todo, In progress, In review and Done, GitHub's own statuses, mean checked in, working, wrapped up and accepted.",
+   "para": "The account that did the work does not move its own card to Done; another account or I accept the handover.",
+   "hash": "2ace456135c0"
+  },
+  "card": {
+   "line": "An example card: what I see, what I plan, what I ask to touch, the licence, the blocks and the wrap-up.",
+   "para": "The body is the current state, the comments are the history, tasks have their own issues, and yesterday is a link.",
+   "hash": "509ba3b4002e"
+  },
+  "board": {
+   "line": "One project with views for today, by account, blocked and waiting for me; the cards live in the board's own organisation.",
+   "para": "A correction: GitHub Projects does have a REST API, though our cloud sessions still cannot use it.",
+   "hash": "50a8dfa9543e"
+  },
+  "claims": {
+   "line": "A claim is a comment with an end time, the first one stands, and a conductor hands out shared work.",
+   "para": "GitHub allows up to 10 assignees on an issue, so assigning does not prevent two agents taking one task.",
+   "hash": "953e2d0c8986"
+  },
+  "licence": {
+   "line": "One account asks for rows, another grants them for the day, and a gate outside both checks it.",
+   "para": "A yes in a comment is a record. Tokens, required reviewers and protected branches can make it a control.",
+   "hash": "aca6fb929214"
+  },
+  "players": {
+   "line": "New models for hard design, another maker's for a second opinion, older ones for work we know, small ones for checks.",
+   "para": "The card records who did the work and what it cost, which becomes evidence for who should take what.",
+   "hash": "eb9b1754fd73"
+  },
+  "handover": {
+   "line": "The wrap-up gives continuity, a morning view, evidence and numbers.",
+   "para": "Time spent waiting for me may be the number to work on.",
+   "hash": "8385ae5633f1"
+  },
+  "safe": {
+   "line": "No secrets on a public board, comments are not instructions, one hold stops everybody, and accepted cards are saved in git.",
+   "para": "Ten comments a day per account is far below GitHub's limits.",
+   "hash": "74383b11fc1f"
+  },
+  "pilot": {
+   "line": "One week, two accounts, one board: check in for five days, grant licences, measure, decide.",
+   "para": "Automation comes after the pilot.",
+   "hash": "e1124f165f3e"
+  },
+  "limits": {
+   "line": "Nothing described here exists yet; the example card and board are invented.",
+   "para": "Some of GitHub's features are in preview, and the claims result is one author's preprint.",
+   "hash": "67c350f807ad"
+  },
+  "sources": {
+   "line": "My voice memo, GitHub's documentation, one preprint and two articles on claims and issues.",
+   "para": "The three illustrations were made with an image model.",
+   "hash": "65e82cba2f65"
+  }
+ }
+}

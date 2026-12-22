@@ -1,0 +1,36 @@
+{
+ "slug": "a-check-in-for-every-account",
+ "teaser": "One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "Many accounts with many agents can be coordinated by one GitHub issue per account per day, used as a state machine, with claims that expire, a licence granted by another account, and a handover somebody else accepts.",
+ "nodes": [
+  {"id": "card", "label": "One account, one day, one card", "kind": "concept", "summary": "A GitHub issue opened at check-in and closed when its handover is accepted."},
+  {"id": "states", "label": "Four states", "kind": "method", "summary": "Todo, In progress, In review, Done, with blocked as a field."},
+  {"id": "blocks", "label": "Four blocks of two hours", "kind": "method", "summary": "A claim at the start and a result at the end of each."},
+  {"id": "board", "label": "One board", "kind": "artefact", "summary": "Views for today, by account, blocked and waiting for me."},
+  {"id": "claims", "label": "Claims that expire", "kind": "method", "summary": "A comment with an end time; the first one stands."},
+  {"id": "account-licence", "label": "A licence for the account", "kind": "concept", "summary": "What the account may touch today, granted by another account."},
+  {"id": "gate", "label": "A gate outside both accounts", "kind": "claim", "summary": "A yes in a comment is a record until something outside checks it."},
+  {"id": "players", "label": "Choosing the player", "kind": "method", "summary": "New, other maker, older or small, by the task and the cost."},
+  {"id": "jira", "label": "The Jira ticket per day", "kind": "example", "summary": "The same workflow with people, with a wrap-up and a handover."},
+  {"id": "pilot", "label": "A one-week pilot", "kind": "question", "summary": "Can I see each morning what every account is doing?"}
+ ],
+ "edges": [
+  {"from": "card", "to": "jira", "rel": "extends"},
+  {"from": "states", "to": "card", "rel": "extends"},
+  {"from": "blocks", "to": "card", "rel": "extends"},
+  {"from": "board", "to": "card", "rel": "depends-on"},
+  {"from": "claims", "to": "blocks", "rel": "depends-on"},
+  {"from": "account-licence", "to": "card", "rel": "extends"},
+  {"from": "gate", "to": "account-licence", "rel": "extends"},
+  {"from": "players", "to": "card", "rel": "depends-on"},
+  {"from": "card", "to": "pilot", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["github-issues-as-our-coordination-layer", "one-person-many-accounts", "the-conductors-are-conducting", "give-your-agents-a-licence", "who-hands-out-the-work", "one-writer-one-key", "the-record-behind-a-rule"]
+ },
+ "quotes": [
+  {"text": "A person remembers yesterday. A session is recycled, and the next one knows what was written down.", "why": "Why agents need the handover."},
+  {"text": "A yes in a comment is a record. An agent that ignores it can still push.", "why": "Why a grant needs a gate."}
+ ]
+}

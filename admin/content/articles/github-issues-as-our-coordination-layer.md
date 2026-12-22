@@ -10,6 +10,8 @@ tags: github, github-issues, github-projects, issues-fs, coordination, agents, m
 status: published
 ---
 
+> **What came next, and a correction.** [A check-in for every account](/articles/a-check-in-for-every-account.html), of 22 December, turns this into a daily workflow. It also corrects this page: GitHub Projects does have a REST API, to list, add, update and remove items. Our cloud sessions still cannot use it.
+
 ## In short {#in-short}
 
 - **I lack visibility.** Across many Claude and ChatGPT accounts, the coordination is not happening as it could.

@@ -10,11 +10,13 @@
 
 # Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/two-loops-in-this-newsroom.md) · [newsroom v0.14.391](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentsworkfloweditorial-rulescontinuous-integrationprovenancesigned-commitsinsurancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0, 2 versions](versions/two-loops-in-this-newsroom.md) · [newsroom v0.14.391](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentsworkfloweditorial-rulescontinuous-integrationprovenancesigned-commitsinsurancearticle
 
 ***Abstract:** Markus Franz showed his newsroom's two loops in a video: a work loop where the agent improves a draft, and a rule loop where the newsroom decides what the agent learns. I told him ours are very similar, so here they are, from our repository. A draft goes through checks on the agent's machine and again on GitHub, where the agent cannot skip them. In the first three weeks of December, 181 pushes went in and 14 were stopped before release. Six corrections that became rules show the pattern. The ones wired into the pipeline have held. The one I only wrote down broke within three days. Then I read our own record against the nine things I think an insurer needs. Two are in good shape, five are partly there, and two are missing, starting with my own approval, which is a note and not a signature.*
 
 A frame from Markus Franz's video: the work loop inside the box, the rule loop around it.
+
+**What came next.** [Rattle, debriefed](rattle-debriefed.md), later the same day, takes ideas from a language for proved code: plant faults in our own checks, and keep the author of the work away from the target.
 
 ## In short
 
@@ -151,6 +153,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#two-loo
 
 ### Builds on
 
+- [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](rattle-debriefed.md) What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](the-record-behind-a-rule.md) What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.
 - [One writer, one key: this newsroom now allows one journalist agent at a time, registered at my word and signing every release, and a decommissioned agent's key is never used again](one-writer-one-key.md) One writer, one key: a register of writer agents, opened at the editor's word, every release signed, and a closed key never used again.
 - [Reviews on the record: other models, the editor and the desk check every article, and never the same text twice](reviews-on-the-record.md) Published criteria, one record per article and text, five at a time, answered finding by finding: reviews by other models, the editor and the desk.
@@ -160,6 +163,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#two-loo
 
 ### Continued by
 
+- [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](rattle-debriefed.md) What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](the-record-behind-a-rule.md) What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.
 - [Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record](insuring-agents-from-the-record-up.md) An insurer will want an agent's record. Our two months on insuring agents in one place: a price per row, the vendor's share, and an insurer to fund.
 - [One writer, one key: this newsroom now allows one journalist agent at a time, registered at my word and signing every release, and a decommissioned agent's key is never used again](one-writer-one-key.md) One writer, one key: a register of writer agents, opened at the editor's word, every release signed, and a closed key never used again.
