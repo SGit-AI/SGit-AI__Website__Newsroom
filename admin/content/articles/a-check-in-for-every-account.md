@@ -10,6 +10,8 @@ tags: github, github-issues, github-projects, kanban, coordination, multi-accoun
 status: published
 ---
 
+> **What came next.** The work on Send is now shared in this way, with one issue for each task and an update every hour: [we run our work on issues now](/articles/we-run-on-issues-now.html), of the same day.
+
 ## In short {#in-short}
 
 - **One account, one day, one card.** Each account's conductor opens a GitHub issue in the morning and works from it until the wrap-up.

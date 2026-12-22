@@ -10,9 +10,11 @@
 
 # A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/a-check-in-for-every-account.md) · [newsroom v0.14.392](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectskanbancoordinationmulti-accountagentsconductorslicence-to-operatehandoverworkflowarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0, 2 versions](versions/a-check-in-for-every-account.md) · [newsroom v0.14.392](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectskanbancoordinationmulti-accountagentsconductorslicence-to-operatehandoverworkflowarticle
 
 ***Abstract:** The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.*
+
+**What came next.** The work on Send is now shared in this way, with one issue for each task and an update every hour: [we run our work on issues now](we-run-on-issues-now.md), of the same day.
 
 ## In short
 
@@ -255,6 +257,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-check-in
 
 ### Builds on
 
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](one-person-many-accounts.md) Why we run agents across isolated accounts, who does what, and the three things that may cross between them.
 - [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](github-issues-as-our-coordination-layer.md) Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.
 - [Who hands out the work? A reply to Markus Franz on Ippen's editorial team of agents, with our answer from six people and around 250 agents at Web Summit and from this newsroom, a person sets the work, one conductor agent hands it out, specialists and a reviewer do it, and a person decides what goes out, plus one thing we would add to one front door, a way to close it](who-hands-out-the-work.md) A reply to Markus Franz: who hands out the work to agents? A person sets it, one conductor hands it out, a person signs off, and the door can close.
@@ -267,6 +270,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-check-in
 
 ### Continued by
 
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](rattle-debriefed.md) What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.
 - [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](github-issues-as-our-coordination-layer.md) Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](one-person-many-accounts.md) Why we run agents across isolated accounts, who does what, and the three things that may cross between them.

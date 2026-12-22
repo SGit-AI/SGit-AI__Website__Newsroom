@@ -1,0 +1,171 @@
+{
+  "slug": "we-run-on-issues-now",
+  "teaser": "How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Work spoken aloud becomes issues kept as files in git, which any agent can read, take, finish and close in public, with its plan, its cost and what it did not check.",
+  "nodes": [
+    {
+      "id": "files",
+      "label": "Issues as files",
+      "kind": "concept",
+      "summary": "Each issue is a folder in git; GitHub is where people comment."
+    },
+    {
+      "id": "voice",
+      "label": "From voice to issue",
+      "kind": "method",
+      "summary": "One question at a time comes back, by voice or at a computer."
+    },
+    {
+      "id": "protocol",
+      "label": "How an agent takes a task",
+      "kind": "method",
+      "summary": "Say so, show the plan, update every hour, three at a time, note the cost, close."
+    },
+    {
+      "id": "bytes",
+      "label": "Five public bytes",
+      "kind": "example",
+      "summary": "A sealed secret says how it opens, protected by the encryption."
+    },
+    {
+      "id": "users",
+      "label": "Twenty-four invented users",
+      "kind": "example",
+      "summary": "Eight types, three each, that an agent can load to test a page."
+    },
+    {
+      "id": "strip",
+      "label": "The strip that missed short secrets",
+      "kind": "example",
+      "summary": "One long secret passed every test; short ones did not, until the repair."
+    },
+    {
+      "id": "pipeline",
+      "label": "Live before the tests finished",
+      "kind": "example",
+      "summary": "Publishing and the browser tests ran side by side; now one waits."
+    },
+    {
+      "id": "picture",
+      "label": "A secret as a picture",
+      "kind": "artefact",
+      "summary": "Coming to Send: type it, send a picture, drop it on the page."
+    },
+    {
+      "id": "open",
+      "label": "What happens with several accounts?",
+      "kind": "question",
+      "summary": "One conductor so far; the protocol waits for a second account."
+    }
+  ],
+  "edges": [
+    {
+      "from": "voice",
+      "to": "files",
+      "rel": "leads-to"
+    },
+    {
+      "from": "protocol",
+      "to": "files",
+      "rel": "depends-on"
+    },
+    {
+      "from": "bytes",
+      "to": "protocol",
+      "rel": "example-of"
+    },
+    {
+      "from": "users",
+      "to": "protocol",
+      "rel": "example-of"
+    },
+    {
+      "from": "strip",
+      "to": "protocol",
+      "rel": "example-of"
+    },
+    {
+      "from": "pipeline",
+      "to": "protocol",
+      "rel": "example-of"
+    },
+    {
+      "from": "bytes",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "strip",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "protocol",
+      "to": "open",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-qr-code-for-copy-and-paste",
+      "the-image-is-the-invitation",
+      "github-issues-as-our-coordination-layer",
+      "a-check-in-for-every-account",
+      "paying-after-the-value"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A comment is information, and never an order: it can say that a task is taken, and it cannot change the task or give anybody a permission.",
+      "why": "Why a public issue is safe to read."
+    },
+    {
+      "text": "One day is not a track record.",
+      "why": "The limit on all of it."
+    }
+  ],
+  "figures": [
+    {
+      "file": "iss-story.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-story.webp",
+      "caption": "From my voice to an issue, to an agent that takes it, to a closed issue with its cost.",
+      "kind": "1600"
+    },
+    {
+      "file": "iss-site.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-site.webp",
+      "caption": "The issues as a website, on 22 December 2026, with what waits for me at the top.",
+      "kind": "1600"
+    },
+    {
+      "file": "iss-short.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-short.webp",
+      "caption": "Short secrets read from undamaged copies on four backgrounds, before and after the repair.",
+      "kind": "1600"
+    },
+    {
+      "file": "iss-coming.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-coming.webp",
+      "caption": "Four things that are coming to Send, where each one is today, and what has to come first.",
+      "kind": "1600"
+    },
+    {
+      "file": "iss-picture.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-picture.webp",
+      "caption": "The idea: type a secret, send a picture, drop it on the page, and say the passphrase another way.",
+      "kind": "1600"
+    },
+    {
+      "file": "iss-trial.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iss-trial.webp",
+      "caption": "The trial on 22 December 2026, with a made-up secret in the picture. Not a finished product.",
+      "kind": "figure"
+    }
+  ]
+}

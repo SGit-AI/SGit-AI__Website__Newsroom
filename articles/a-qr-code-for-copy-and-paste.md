@@ -10,9 +10,11 @@
 
 # A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.1.0, 2 versions](versions/a-qr-code-for-copy-and-paste.md) · [newsroom v0.14.384](https://newsroom.sgit.ai/admin/versions.html) · qr-codesbarcodessecretskeysencryptionsteganographyreed-solomoncopy-and-pastechatbrandingprototypesg-sendarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-20 · [article v1.2.0, 3 versions](versions/a-qr-code-for-copy-and-paste.md) · [newsroom v0.14.384](https://newsroom.sgit.ai/admin/versions.html) · qr-codesbarcodessecretskeysencryptionsteganographyreed-solomoncopy-and-pastechatbrandingprototypesg-sendarticle
 
 ***Abstract:** QR codes are made for cameras, so they are square, black and white, and they top out at 2,953 bytes. Nobody scans the codes I need. They copy and paste them, from one chat or agent session to another, to move a key or a secret between our environments. So the design can change. I asked for a set of alternatives with no constraints, and the newsroom built five as a working prototype in the browser. The ribbon is a wide strip of coloured cells with our mark at one end and Reed-Solomon error correction inside: it carried 4.2 KB through JPEG at quality 50, through resizing and through WebP in our tests. Noise, one pixel for three bytes, carries 146 KB but needs the PNG unchanged. Art hides 316 KB in a branded picture, also lossless only. Skyline and tower draw a short fingerprint as bars, flat or in 3D, so both sides can compare it by eye. The picture only ever carries ciphertext; the key travels another way. Everything is beta, and the next step is a review.*
+
+**A correction, 22 December 2026.** The ribbon below was tested with one long secret of 4,200 bytes. With short ones, such as a password, this prototype does not read every strip, even from an undamaged copy: 463 of 500 on white, and none on a dark card. It never showed a wrong secret. A repaired version read 20,000 of 20,000, in [issue 166](https://sovereignwebsite.github.io/Issues__Send/issues/send-166/). The demo linked here is still the first version. The story is in [we run our work on issues now](we-run-on-issues-now.md).
 
 ## In short
 
@@ -162,6 +164,7 @@ Vaults & method[This article as a graph →](graphs.md#a-qr-code-for-copy-and-pa
 
 ### Builds on
 
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
@@ -171,6 +174,7 @@ Vaults & method[This article as a graph →](graphs.md#a-qr-code-for-copy-and-pa
 
 ### Continued by
 
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](a-secret-in-a-picture-interview.md) Interviewed on a call about secrets as pictures: signed and sealed on PKI, the first key checked twice, and an envelope that says what it is.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.

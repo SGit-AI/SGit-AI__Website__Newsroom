@@ -42,6 +42,10 @@
 //      2026), keys never reused (retired keys included), and a writer's commit is signed by its open registration's
 //      key over its tree (the editor's rule, 31 October 2026, revised 28 November and 2 December 2026;
 //      admin/build/writer_register.js has the details).
+//  16. the article graphs keep their contracts, admin/build/graph_contracts.js: unique nodes, whole edges, no circle of
+//      dependencies, links to articles that exist, quotes that are still word for word. A graph in pieces or a node on
+//      no edge is a warning and does not stop a release (22 December 2026; admin/build/test_graph_contracts.mjs
+//      plants a fault for each and checks that it is caught).
 // Any failure exits 1: no tag, no publish.
 'use strict';
 const fs   = require('fs');
@@ -555,6 +559,16 @@ try {
 // --- 15. one writer at a time ---------------------------------------------
 require('./writer_register').check(ROOT, errors);
 
+// --- 16. the article graphs keep their contracts ---------------------------
+const warnings = [];
+const graphCount = require('./graph_contracts').check(ROOT, errors, warnings);
+if (warnings.length) {
+  const files = new Set(warnings.map(w => w.split(': ')[0])).size;
+  console.log(`validate: ${warnings.length} warning(s) on ${files} of ${graphCount} article graphs, none stops a release` +
+              (process.env.VALIDATE_WARNINGS ? '' : ' (VALIDATE_WARNINGS=1 lists them)'));
+  if (process.env.VALIDATE_WARNINGS) for (const w of warnings) console.log('  ! ' + w);
+}
+
 // --- report ---------------------------------------------------------------
 if (errors.length) {
   console.error(`validate: ${errors.length} error(s)`);
@@ -564,4 +578,4 @@ if (errors.length) {
 console.log(`validate: OK — ${VERSION} on ${HOST}, ${htmlFiles.length} pages, ` +
             `${hubs.length} hubs in llms.txt, sitemap agrees, links resolve, blocks balanced, ` +
             `every page carries an agent block, provenance blocks sourced, no redacted material, ` +
-            `no key-shaped strings, the imported newsroom unedited, the article numbers hold, captions short, one writer`);
+            `no key-shaped strings, the imported newsroom unedited, the article numbers hold, captions short, one writer, ${graphCount} article graphs keep their contracts`);

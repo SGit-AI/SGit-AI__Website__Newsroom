@@ -10,6 +10,8 @@ tags: qr-codes, barcodes, secrets, keys, encryption, steganography, reed-solomon
 status: published
 ---
 
+> **A correction, 22 December 2026.** The ribbon below was tested with one long secret of 4,200 bytes. With short ones, such as a password, this prototype does not read every strip, even from an undamaged copy: 463 of 500 on white, and none on a dark card. It never showed a wrong secret. A repaired version read 20,000 of 20,000, in [issue 166](https://sovereignwebsite.github.io/Issues__Send/issues/send-166/). The demo linked here is still the first version. The story is in [we run our work on issues now](/articles/we-run-on-issues-now.html).
+
 ## In short {#in-short}
 
 - **Not for cameras.** The codes I need are copied and pasted between chats and agent sessions, not scanned.

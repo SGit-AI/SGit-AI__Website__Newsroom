@@ -10,13 +10,14 @@
 
 # Versions of: A check-in for every account
 
-1 published version of [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../a-check-in-for-every-account.md). The current one is **v1.0.0**.
+2 published versions of [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../a-check-in-for-every-account.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-22 | published | 3,520 | first published | this release | [current](../a-check-in-for-every-account.md) |
+| **v1.1.0** | 2026-12-22 | minor | 3,556 | +36 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](a-check-in-for-every-account/v1.1.0.md) · [current](../a-check-in-for-every-account.md) |
+| **v1.0.0** | 2026-12-22 | published | 3,520 | first published | [`e1a9ff774`](https://github.com/SGit-AI/SGit-AI__Website/commit/e1a9ff77418cc690fd7c093c1f70a160957d428d) |  |
 
 [← Back to the article](../a-check-in-for-every-account.md) · [All articles](../index.md)
 

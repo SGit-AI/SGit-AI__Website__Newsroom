@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-22 | minor | 1,688 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](one-person-many-accounts/v1.2.0.md) · [current](../one-person-many-accounts.md) |
+| **v1.2.0** | 2026-12-22 | minor | 1,688 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`e1a9ff774`](https://github.com/SGit-AI/SGit-AI__Website/commit/e1a9ff77418cc690fd7c093c1f70a160957d428d) | [what changed](one-person-many-accounts/v1.2.0.md) · [current](../one-person-many-accounts.md) |
 | **v1.1.0** | 2026-12-01 | minor | 1,661 | +449 / −37 words; 5 changed, 14 added, 1 removed paragraphs | [`9f23dd11b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f23dd11b1c985284528970e0f6416e4e799b09e) | [what changed](one-person-many-accounts/v1.1.0.md) |
 | **v1.0.0** | 2026-12-01 | published | 1,248 | first published | [`af023b917`](https://github.com/SGit-AI/SGit-AI__Website/commit/af023b917fe6f2ebe252029ce94f5b8011f52294) |  |
 

@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-89 articles, newest first.
+90 articles, newest first.
 
 ## December 2026
 
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](../../articles/we-run-on-issues-now.md), 2026-12-22, 12 min.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../../articles/a-check-in-for-every-account.md), 2026-12-22, 14 min.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](../../articles/two-loops-in-this-newsroom.md), 2026-12-22, 10 min.
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](../../articles/gemini-on-a-workspace-account.md), 2026-12-15, 11 min.

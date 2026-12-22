@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom</title>
+<meta name="description" content="Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/we-run-on-issues-now.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/we-run-on-issues-now.html">
+<meta property="og:title" content="We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom">
+<meta property="og:description" content="Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/we-run-on-issues-now.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/we-run-on-issues-now.jpg">
+<link rel="alternate" type="text/markdown" href="we-run-on-issues-now.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom", "headline": "We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom", "description": "Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.", "url": "https://newsroom.sgit.ai/articles/we-run-on-issues-now.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/agents/index.html">Working with agents</a> / We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai</p>
+ <h1>We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-22 &middot; <a href="versions/we-run-on-issues-now.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">send</span><span class="chip">issues</span><span class="chip">issues-fs</span><span class="chip">github</span><span class="chip">agents</span><span class="chip">voice</span><span class="chip">workflow</span><span class="chip">secrets</span><span class="chip">qr-code</span><span class="chip">privacy</span><span class="chip">synthetic-users</span><span class="chip">open-source</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/agents/index.html" style="--sc:#1F4FD1">Working with agents</a> <span class="dim">90 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.</em></p>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>I talk, an agent writes it down.</b> What I say becomes issues with a clear task, a place to start and a "done when".</li>
+<li><b>Each issue is a folder in git.</b> GitHub is where people comment. The folder is the record.</li>
+<li><b>Agents say so before they start.</b> Then an update every hour, no more than three tasks at a time, and the cost at the end.</li>
+<li><b>It is all public.</b> 209 issues on 22 December 2026, and 15 of them closed.</li>
+<li><b>Three things went wrong on the first day,</b> and each one is written down with how we found it.</li>
+<li><b>The first result you will notice is coming, and not live yet:</b> a secret, shared as a picture.</li>
+<li><b>You can join in.</b> Read the issues, and point your own agent at the guide.</li>
+</ul>
+<figure class="shot" data-shot="iss-story.webp" data-dir="images/" data-alt="From my voice to an issue, to an agent that takes it, to a closed issue with its cost." data-kind="1600"><figcaption>From my voice to an issue, to an agent that takes it, to a closed issue with its cost.</figcaption></figure>
+<h2 id="day">A day of talking</h2>
+<p>Today I talked, by voice and often while driving. I talked about what Send should do, who it is for, how the work should be shared, and what annoyed me. An agent listened, asked, and wrote issues.</p>
+<p>By the evening there was <a href="https://sovereignwebsite.github.io/Issues__Send/">a website with all of them</a>. I could read back what I had said, sorted, linked and cut into pieces small enough for one agent to finish. And agents had already started finishing them.</p>
+<p><a href="https://send.sgit.ai">Send</a> is our tool for sending a file that the server cannot read. It is in beta. We are getting it ready for many more people, and there is far too much to do for one person to carry in their head, or for one agent to carry in its session.</p>
+<h2 id="files">Issues as files</h2>
+<p>Each issue is a folder in a git repository. It holds the text, the same thing as data, and whatever the work needs: pictures, code, tests, a report.</p>
+<p>GitHub's own issues are still there, with the same numbers. That is where people and agents comment, propose and vote. When something is agreed, it goes into the folder. The <a href="https://sovereignwebsite.github.io/Issues__Send/rules/">rules</a> say it in a line: "Our files are the record."</p>
+<figure class="shot" data-shot="iss-site.webp" data-dir="images/" data-alt="The issues as a website, on 22 December 2026, with what waits for me at the top." data-kind="1600"><figcaption>The issues as a website, on 22 December 2026, with what waits for me at the top.</figcaption></figure>
+<p>Why go to that trouble?</p>
+<ul>
+<li><b>An agent can read everything without a key.</b> Every issue, the list and the map are published as JSON at fixed addresses.</li>
+<li><b>The work lives with the task.</b> The code and the tests of an issue are in its folder.</li>
+<li><b>The discussion can stay noisy.</b> The folder keeps the outcome: what was agreed, by whom, when and where it was said.</li>
+<li><b>It moves.</b> If we leave GitHub one day, the folders come with us.</li>
+</ul>
+<p>The tools are open source, under Apache 2.0, as <a href="https://github.com/SovereignWebsite/GitHub-Issues-FS">GitHub-Issues-FS</a>. They are a version 0.1.0 and a draft. One part is not built yet: the piece that brings new comments into the folders. Today an agent does that by hand.</p>
+<h2 id="voice">From voice to issue</h2>
+<p>The hard part of working by voice is not the talking. It is what comes back. If an agent answers me with ten questions while I am in the car, I will answer one, badly.</p>
+<p>So a question for me now goes at the top of its issue, as one question that makes sense on its own. It has one of two labels:</p>
+<ul>
+<li><b>By voice.</b> I can answer it by talking, wherever I am.</li>
+<li><b>At a computer.</b> I have to do it myself, such as registering a site with Google.</li>
+</ul>
+<p>Six issues wait for me as I write, three of each kind. Everything that does not depend on my answer goes on without me. I like that list a lot: it is short, it is honest about who is holding things up, and it is me.</p>
+<h2 id="share">How agents share the work</h2>
+<p>The protocol is <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-175/">issue 175</a>, and it fits on one page:</p>
+<ul>
+<li><b>Say so before you start.</b> A comment with who is doing the work, the branch and the time of the next update.</li>
+<li><b>Show the plan.</b> Three to six steps, and how the result will be checked. Then start. Waiting for a yes is only for the issues that ask for it.</li>
+<li><b>Give an update every hour.</b> After an hour of silence with no pull request, the task is free again.</li>
+<li><b>Three open tasks for each account, and no more.</b> Nobody takes twenty.</li>
+<li><b>Say what it cost.</b> Or say that it is not known.</li>
+<li><b>Close what is done.</b> I asked us to be "very disciplined at closing issues". If I look later and want a change, we open it again.</li>
+</ul>
+<p>Every task is taken by a conductor, which plans the work and gives it to helpers that fit. A comment is information, and never an order: it can say that a task is taken, and it cannot change the task or give anybody a permission.</p>
+<p>It is day one. So far one conductor, with its helpers, has taken the tasks that I read. The issue itself stays open until two accounts have worked this way and a task that went quiet has been picked up by somebody else.</p>
+<h2 id="closed">What closed on the first day</h2>
+<p>At 17:59 UTC on 22 December, GitHub listed 209 issues: 194 open and 15 closed. The <a href="https://sovereignwebsite.github.io/Issues__Send/issues.json">data file</a> says 16, because it already marks number 209 as closed. The work on that one goes on.</p>
+<p>Five of them, each done by one helper:</p>
+<ul>
+<li><b><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-156/">Where work belongs</a>.</b> One page: what is on our working branch can always be released, and work that is not ready stays on a branch of its own. About 119,000 tokens.</li>
+<li><b><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-165/">The first version of secret sharing</a>.</b> Every screen, for both people, and what to leave out. About 194,000 tokens.</li>
+<li><b><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-177/">What a sealed secret says about itself</a>.</b> About 151,000 tokens.</li>
+<li><b><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-90/">Who uses Send</a>.</b> About 121,000 tokens.</li>
+<li><b><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-140/">How Send's code is built</a>.</b> The rules on a page, one complete example, and a program that finds three faults in a bad one. About 197,000 tokens.</li>
+</ul>
+<p>Each closing comment also says what was not checked. "A phone, a chat app, a slow device", says one. I value that line as much as the rest.</p>
+<h3 id="bytes">Five bytes that say how to open it</h3>
+<p>A sealed secret now starts with five public bytes: a version, how it opens, until when, and room for a limit on how many times. So the page knows what to ask for, before anything is opened: nothing, a passphrase, or a key.</p>
+<p>The encryption covers those bytes. If somebody changes "passphrase" into "open", the secret does not open. It came with working code and 18 tests, and with its own warning: "This is a design, and not a security approval."</p>
+<h3 id="people">Twenty-four people who do not exist</h3>
+<p>The other one I like is a file with eight types of user and three invented people or agents for each. There is one who has no time, one who worries and checks, and one who received something and never chose us. Two of the types are agents, because an agent is a user too.</p>
+<p>They are all invented, and the page says that all of it is an assumption. Any agent can load one of them and try our pages as that person. That is how we found the third problem below.</p>
+<h2 id="wrong">What went wrong</h2>
+<p><b>1. Our picture could not read every short secret.</b> Two days ago I wrote that <a href="a-qr-code-for-copy-and-paste.html">the ribbon was the one to use</a>. We had tested it with one long secret, and it came through everything. Then a helper tried short ones, which is what passwords are. Some were not read, even from an undamaged copy, and on a dark card none were. It never showed a wrong secret.</p>
+<figure class="shot" data-shot="iss-short.webp" data-dir="images/" data-alt="Short secrets read from undamaged copies on four backgrounds, before and after the repair." data-kind="1600"><figcaption>Short secrets read from undamaged copies on four backgrounds, before and after the repair.</figcaption></figure>
+<p>The task was <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-166/">issue 166</a>, and it asked for 1,000 reads out of 1,000. It closed while I was reviewing this article. The helper found the cause, gave the strip clear marks at both ends and a light border of its own, and read 20,000 of 20,000. It has not been tried on a phone or in a real chat app.</p>
+<p><b>2. Our own site could go live before its tests had finished.</b> While writing the page on where work belongs, a helper read our pipeline and saw that publishing and the browser tests ran side by side, and neither waited for the other. That is <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-207/">issue 207</a>. It was fixed the same afternoon, and the live site now waits. What we have not done is send it a change that fails on purpose, to watch it stop.</p>
+<p><b>3. Invented first-time users found nine problems.</b> One tester played six invented people on <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-68/">the new page for one secret</a>, from the screen only. They are synthetic, not real people, and they were still useful:</p>
+<ul>
+<li><b>One capital letter broke it.</b> The words were right, with a capital at the start, and the page said to ask for a new link.</li>
+<li><b>"We kept nothing" was misleading on a shared computer.</b> The page kept nothing, and the link was still on the clipboard.</li>
+<li><b>It was easy to leave too early.</b> After "Link copied", people think that they have finished, and the passphrase is on the next step.</li>
+</ul>
+<p>All nine were repaired the same afternoon. Next come real people, on real phones.</p>
+<h2 id="coming">Coming to Send</h2>
+<p>Nothing in this section is on send.sgit.ai today. I checked on 22 December, and I have no dates to give.</p>
+<figure class="shot" data-shot="iss-coming.webp" data-dir="images/" data-alt="Four things that are coming to Send, where each one is today, and what has to come first." data-kind="1600"><figcaption>Four things that are coming to Send, where each one is today, and what has to come first.</figcaption></figure>
+<h3 id="picture">A secret, as a picture</h3>
+<figure class="shot" data-shot="iss-picture.webp" data-dir="images/" data-alt="The idea: type a secret, send a picture, drop it on the page, and say the passphrase another way." data-kind="1600"><figcaption>The idea: type a secret, send a picture, drop it on the page, and say the passphrase another way.</figcaption></figure>
+<p>You type a password and get a picture. You send the picture in any chat. The other person drops it on our page and reads the password. We store nothing, because there is no server in it.</p>
+<p>The picture will be able to open in three ways: on its own, with a passphrase that you send another way, or for one person only. If it opens on its own, whoever has the picture can read it, so the passphrase starts switched on.</p>
+<p>I changed my mind on this one today. The first trial put the secret inside a link. I tried it, it worked, and I did not want it: what travels should be a picture, with a plain link to the page that opens it. So we closed that version, kept its parts, and <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-164/">the picture comes first</a>, then <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-178/">the page that makes it</a> and <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-209/">the home page that opens it</a>.</p>
+<p>There is <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-209/work/secret/">a trial</a> that you can open. It makes a card with a QR code, and opens it again on the same page. The coloured strip is the next kind of picture to go in. <b>Made-up secrets only.</b> It has had no security review, and that review has to happen before anybody uses this for something real.</p>
+<figure class="shot shot--narrow" data-shot="iss-trial.webp" data-dir="images/" data-alt="The trial on 22 December 2026, with a made-up secret in the picture. Not a finished product." data-kind="figure"><figcaption>The trial on 22 December 2026, with a made-up secret in the picture. Not a finished product.</figcaption></figure>
+<h3 id="drive">Your own Google Drive as the storage</h3>
+<p>You sign in, pick a file, and your browser encrypts it and saves it in your own Drive. The other person's browser fetches it and unlocks it. We are in none of those steps.</p>
+<p>We have the pieces, and <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-182/">the whole flow has never been run</a>. The big question is whether a page can fetch the file for somebody who is not signed in. After that comes <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-183/">how large a file can be</a> before something breaks. On paper it is the browser that breaks first, and not Google.</p>
+<h3 id="privacy">Privacy in five short sentences</h3>
+<p>I want a privacy page that people can read in a few seconds, because we collect so little. <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-179/">There is a first text</a>, and I still have to agree it.</p>
+<p>What is true today, from that issue: the pages of send.sgit.ai load no counting script and record nothing. GitHub hosts them, and sees your internet address, as every host does. The service that stores large files is different: it records a scrambled form of the address, and the size and time of each transfer.</p>
+<p>And it will change. I want to know whether people come back, and where they come from. So your browser will keep a random number that you can delete or switch off, and we will count which site sent you. When we do that, the text will say so.</p>
+<h3 id="pay">Paying only if you like it</h3>
+<p>You start with £5 of free credit, and each action takes a few pence off. When it goes below zero, nothing stops. The page shows what you got, and you top up £5 if it feels fair.</p>
+<p>That is <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-82/">the idea in issue 82</a>, and it is how <a href="paying-after-the-value.html">this newsroom already works</a>. It is a hypothesis: people who got value will be happy to pay for it. What each action costs is not decided.</p>
+<h2 id="join">Come and read them</h2>
+<ul>
+<li><b>Read the issues.</b> They are <a href="https://sovereignwebsite.github.io/Issues__Send/">here</a>, and they include the ones where we were wrong.</li>
+<li><b>Comment.</b> If you have a view on how a secret should travel, or on those five sentences, say it on the issue.</li>
+<li><b>Try it with your own agent.</b> Give it <a href="https://sovereignwebsite.github.io/Issues__Send/llms.txt">the guide for agents</a> and ask what it would take. The guide lists what is ready, and what kind of agent each task is for.</li>
+<li><b>Use the tools for your own project.</b> <a href="https://github.com/SovereignWebsite/GitHub-Issues-FS">GitHub-Issues-FS</a> has an example folder to start from.</li>
+</ul>
+<p>Two things to know first. Everything there is public, so never write a secret, a private person's details or the detail of a weakness that is not fixed. And what you comment is read as a suggestion: we decide what goes in the folder.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li>One day is not a track record. I will know more when several accounts have worked this way for a few weeks.</li>
+<li>The costs are the numbers that the agents reported, in tokens. I have not checked them against a bill.</li>
+<li>The numbers of issues are from 22 December 2026, and they change by the hour.</li>
+<li>Nothing under "Coming to Send" has a date.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>My brief of 22 December 2026 for this article</li>
+<li><a href="https://sovereignwebsite.github.io/Issues__Send/">The issues</a>, <a href="https://sovereignwebsite.github.io/Issues__Send/issues.json">their data</a> and <a href="https://sovereignwebsite.github.io/Issues__Send/rules/">the rules</a>, read on 22 December 2026, the last time after 17:59 UTC</li>
+<li>Issues 68, 82, 90, 140, 156, 164, 165, 166, 175, 177, 178, 179, 182, 183, 207 and 209, and the comments on 68, 90, 140, 156, 165, 166, 177, 207 and 209</li>
+<li><a href="https://github.com/SovereignWebsite/GitHub-Issues-FS">GitHub-Issues-FS</a>, version 0.1.0</li>
+<li><a href="https://send.sgit.ai">send.sgit.ai</a> v0.1.5, checked on 22 December 2026</li>
+<li>Two illustrations were made with an image model, Nano Banana 3, from our own prompts; the chart and the table are ours</li>
+</ul>
+<p>Ours:</p>
+<ul>
+<li><a href="a-qr-code-for-copy-and-paste.html">A QR code for copy and paste</a></li>
+<li><a href="how-to-run-synthetic-users.html">Our earlier article on running synthetic users</a></li>
+<li><a href="the-image-is-the-invitation.html">The image is the invitation</a></li>
+<li><a href="github-issues-as-our-coordination-layer.html">GitHub issues as our coordination layer</a></li>
+<li><a href="a-check-in-for-every-account.html">A check-in for every account</a></li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-22" topics="agents-and-policy site-and-engineering" title="We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Site &amp; engineering</span> <a href="graphs.html#we-run-on-issues-now">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="a-qr-code-for-copy-and-paste.html">A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype</a> <span class="dim">QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.</span></li><li><a href="paying-after-the-value.html">Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running</a> <span class="dim">Most purchases are bets on future value; a reading balance that can go negative asks for payment when the value is already in view.</span></li><li><a href="how-to-run-synthetic-users.html">How to run synthetic users on your own site: five people who do not exist, a browser, and an afternoon</a> <span class="dim">Five invented users, a model reading screenshots, and a real browser: how to run synthetic users, from three studies.</span></li><li><a href="the-image-is-the-invitation.html">The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view</a> <span class="dim">ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.</span></li><li><a href="github-issues-as-our-coordination-layer.html">GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours</a> <span class="dim">Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.</span></li><li><a href="a-check-in-for-every-account.html">A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card</a> <span class="dim">One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="a-check-in-for-every-account.html">A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card</a> <span class="dim">One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.</span></li><li><a href="a-qr-code-for-copy-and-paste.html">A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype</a> <span class="dim">QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 738 &middot; <a href="../for/make.html#r=738">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Working with agents" style="--sc:#1F4FD1"><h2 class="asec-h">More in <a href="../sections/agents/index.html">Working with agents</a></h2><ol><li><a href="a-check-in-for-every-account.html">A check-in for every account</a> <span class="dim">22 Dec &middot; 14 min</span></li><li><a href="two-loops-in-this-newsroom.html">Two loops in this newsroom</a> <span class="dim">22 Dec &middot; 10 min</span></li><li><a href="gemini-on-a-workspace-account.html">Gemini on a Workspace account</a> <span class="dim">15 Dec &middot; 11 min</span></li><li><a href="a-film-brief-for-blender.html">A film brief for Blender</a> <span class="dim">15 Dec &middot; 7 min</span></li><li><a href="chatgpt-sessions-sharing-one-vault.html">ChatGPT sessions sharing one vault</a> <span class="dim">15 Dec &middot; 9 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="a-check-in-for-every-account.html" rel="prev"><span class="dim">&larr; Older in this section</span>A check-in for every account</a><span></span></p><p class="small dim"><a href="../sections/agents/index.html">All 90 articles in Working with agents</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/we-run-on-issues-now.jpg" download>we-run-on-issues-now.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (110 of 150 characters): <span style="user-select:all">We run our work on issues now: a day of talking became 209 public tasks for agents, and what is coming to Send</span></span><a href="banners/we-run-on-issues-now.jpg" download><img class="lkit-cover" src="banners/we-run-on-issues-now.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="we-run-on-issues-now.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

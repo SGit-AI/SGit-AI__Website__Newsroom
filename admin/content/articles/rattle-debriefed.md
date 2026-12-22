@@ -10,6 +10,8 @@ tags: rattle, antt, formal-verification, testing, proofs, knowledge-graphs, deci
 status: published
 ---
 
+> **What came next.** The ten contracts on structure are now in our release check. Eight stop a release, and two warn, because a graph in two pieces can be a choice.
+
 ## In short {#in-short}
 
 - **What it is.** A Rust-like language where each function can carry a contract, and the build fails if the code is not proved to meet it.
