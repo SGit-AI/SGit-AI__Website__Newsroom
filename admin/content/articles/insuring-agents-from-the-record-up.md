@@ -14,6 +14,8 @@ status: published
 
 > **What came next.** Markus Franz asked what an insurer would want to see when an editor's correction becomes a rule. [The record behind a rule](/articles/the-record-behind-a-rule.html) is the answer, and [two loops in this newsroom](/articles/two-loops-in-this-newsroom.html) reads our own record the same way.
 
+> **Too many agents to insure?** Craig A. Linton thinks so. [My reply](/articles/insurance-for-every-agent.html) is that the number is the reason to do it.
+
 ## In short {#in-short}
 
 - **Markus Franz picked out insurance.** Of my list, it is the one he had not put on his map, and he thinks it may move first.

@@ -55,6 +55,376 @@
   ],
   "articles": [
     {
+      "slug": "start-with-the-incidents",
+      "title": "\"Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place\"",
+      "date": "2026-12-23",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/start-with-the-incidents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/start-with-the-incidents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/start-with-the-incidents.webp",
+      "teaser": "A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "ciso",
+        "incident-response",
+        "incidents",
+        "cybersecurity",
+        "p3-as-p1",
+        "agentic-teams",
+        "leadership",
+        "first-90-days",
+        "article"
+      ],
+      "links_out": [
+        "see-the-storm-coming",
+        "if-i-were-a-ciso-today"
+      ],
+      "links_in": [
+        "see-the-storm-coming"
+      ],
+      "figures": [
+        {
+          "file": "inc-team.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/inc-team.webp",
+          "caption": "People from every department, agents beside them, and small mishaps that turn into a map.",
+          "kind": "1600"
+        },
+        {
+          "file": "inc-five.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/inc-five.webp",
+          "caption": "Five everyday incidents, and the item on the list that each of them leads to.",
+          "kind": "1600"
+        },
+        {
+          "file": "inc-who.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/inc-who.webp",
+          "caption": "The response team: people from the departments, freelancers, and agents with one job each.",
+          "kind": "1600"
+        },
+        {
+          "file": "inc-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/inc-loop.webp",
+          "caption": "From an event to a fix, and back to the next event with a team that knows more.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "start-with-the-incidents",
+        "teaser": "A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "A new CISO can start with the incidents that are already happening, because each one shows what to fix, brings the right people together and gives the reason to do it now.",
+        "nodes": [
+          {
+            "id": "question",
+            "label": "What do you do first?",
+            "kind": "question",
+            "summary": "A new CISO, 400 people, very little in place."
+          },
+          {
+            "id": "incidents",
+            "label": "Start with the incidents",
+            "kind": "claim",
+            "summary": "They set the order and give the reason."
+          },
+          {
+            "id": "team",
+            "label": "The response team",
+            "kind": "method",
+            "summary": "People from the departments, freelancers and teams of agents."
+          },
+          {
+            "id": "agents",
+            "label": "Agents with one job each",
+            "kind": "method",
+            "summary": "Timeline, search, history, map, scribe and follow-up."
+          },
+          {
+            "id": "p3",
+            "label": "Small ones as if they were big",
+            "kind": "method",
+            "summary": "The full process for a small incident."
+          },
+          {
+            "id": "five",
+            "label": "The five on the list",
+            "kind": "concept",
+            "summary": "MFA, EDR, backups, admin rights and policies."
+          },
+          {
+            "id": "plan",
+            "label": "The security plan",
+            "kind": "artefact",
+            "summary": "What keeps coming back, with an owner and a date."
+          },
+          {
+            "id": "door",
+            "label": "A door wide open",
+            "kind": "example",
+            "summary": "Close it today, and run it as the first incident."
+          }
+        ],
+        "edges": [
+          {
+            "from": "question",
+            "to": "incidents",
+            "rel": "leads-to"
+          },
+          {
+            "from": "incidents",
+            "to": "team",
+            "rel": "depends-on"
+          },
+          {
+            "from": "team",
+            "to": "agents",
+            "rel": "depends-on"
+          },
+          {
+            "from": "incidents",
+            "to": "p3",
+            "rel": "leads-to"
+          },
+          {
+            "from": "p3",
+            "to": "plan",
+            "rel": "produces"
+          },
+          {
+            "from": "plan",
+            "to": "five",
+            "rel": "leads-to"
+          },
+          {
+            "from": "door",
+            "to": "incidents",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "see-the-storm-coming",
+            "if-i-were-a-ciso-today"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "An incident changes that conversation. It is theirs, it is real, and it has just happened.",
+            "why": "Why incidents come first."
+          },
+          {
+            "text": "People decide, and agents prepare.",
+            "why": "The part of the agents."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "insurance-for-every-agent",
+      "title": "\"Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last\"",
+      "date": "2026-12-23",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/insurance-for-every-agent.html",
+      "markdown": "https://newsroom.sgit.ai/articles/insurance-for-every-agent.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/insurance-for-every-agent.webp",
+      "teaser": "Craig A. Linton says agents are too many to underwrite one by one. My reply: that is why each one needs its own insurance.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "insurance",
+        "insuring-agents",
+        "underwriting",
+        "agents",
+        "spreadsheets",
+        "metr",
+        "riskmandate",
+        "behaviour-policies",
+        "licence-to-operate",
+        "article"
+      ],
+      "links_out": [
+        "the-citizen-developer",
+        "dear-github-a-key-for-every-agent",
+        "a-payout-for-every-row",
+        "who-carries-the-risk",
+        "redberry-debriefed",
+        "insuring-agents-from-the-record-up"
+      ],
+      "links_in": [
+        "insuring-agents-from-the-record-up"
+      ],
+      "figures": [
+        {
+          "file": "iea-harbour.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iea-harbour.webp",
+          "caption": "A life ring for every boat, and a sea wall for the harbour.",
+          "kind": "1600"
+        },
+        {
+          "file": "iea-scale.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iea-scale.webp",
+          "caption": "METR's numbers for one week in November, in the part of Anthropic that it could see.",
+          "kind": "1600"
+        },
+        {
+          "file": "iea-shoes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iea-shoes.webp",
+          "caption": "What makes cover for one parcel possible, and what would do the same for one agent.",
+          "kind": "1600"
+        },
+        {
+          "file": "iea-need.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iea-need.webp",
+          "caption": "Six things that cover for each agent needs, and how far each of them is.",
+          "kind": "1600"
+        },
+        {
+          "file": "iea-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/iea-layers.webp",
+          "caption": "A limit for each action, a policy for each agent, and a limit for what fails together.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "insurance-for-every-agent",
+        "teaser": "Craig A. Linton says agents are too many to underwrite one by one. My reply: that is why each one needs its own insurance.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "The size and quantity of agents are the reason to insure each one, with a limit for the fleet on top, and the same will hold for spreadsheets and apps once platforms make it possible.",
+        "nodes": [
+          {
+            "id": "objection",
+            "label": "Too many to insure one by one",
+            "kind": "claim",
+            "summary": "They change all the time and depend on each other."
+          },
+          {
+            "id": "fleet",
+            "label": "A fleet of agents",
+            "kind": "example",
+            "summary": "METR counted hundreds of thousands of ensembles active in a week."
+          },
+          {
+            "id": "each",
+            "label": "Insurance for each agent",
+            "kind": "claim",
+            "summary": "The size is the reason to do it."
+          },
+          {
+            "id": "platform",
+            "label": "A platform that knows",
+            "kind": "concept",
+            "summary": "Identity, permissions, controls, record, price and payout."
+          },
+          {
+            "id": "zhongan",
+            "label": "Billions of small policies",
+            "kind": "example",
+            "summary": "6,699 million in six months, with underwriting automated."
+          },
+          {
+            "id": "sheets",
+            "label": "Spreadsheets and apps",
+            "kind": "concept",
+            "summary": "They carry risk that nobody can see today."
+          },
+          {
+            "id": "limit",
+            "label": "A limit for the fleet",
+            "kind": "method",
+            "summary": "For what can fail together."
+          },
+          {
+            "id": "row",
+            "label": "A limit for each action",
+            "kind": "method",
+            "summary": "Each row of the behaviour policy."
+          },
+          {
+            "id": "together",
+            "label": "What if they all fail at once?",
+            "kind": "question",
+            "summary": "Then the price of one agent says little."
+          }
+        ],
+        "edges": [
+          {
+            "from": "fleet",
+            "to": "objection",
+            "rel": "leads-to"
+          },
+          {
+            "from": "objection",
+            "to": "each",
+            "rel": "contrasts"
+          },
+          {
+            "from": "each",
+            "to": "platform",
+            "rel": "depends-on"
+          },
+          {
+            "from": "zhongan",
+            "to": "platform",
+            "rel": "example-of"
+          },
+          {
+            "from": "each",
+            "to": "sheets",
+            "rel": "leads-to"
+          },
+          {
+            "from": "each",
+            "to": "row",
+            "rel": "depends-on"
+          },
+          {
+            "from": "limit",
+            "to": "each",
+            "rel": "extends"
+          },
+          {
+            "from": "together",
+            "to": "limit",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "insuring-agents-from-the-record-up",
+            "a-payout-for-every-row",
+            "who-carries-the-risk",
+            "redberry-debriefed",
+            "dear-github-a-key-for-every-agent",
+            "the-citizen-developer"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "What insurance for each agent asks for is what you need in any case to run that many of them.",
+            "why": "Why the size is the reason."
+          },
+          {
+            "text": "Imagine that we did. The sheet that decides the bonus pool has an owner, a list of what it feeds, a set of tests, and a limit.",
+            "why": "What it would look like for a spreadsheet."
+          }
+        ]
+      }
+    },
+    {
       "slug": "four-accounts-one-list",
       "title": "\"Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next\"",
       "date": "2026-12-23",
@@ -280,6 +650,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "four-accounts-one-list",
         "agents-have-an-identity-now"
       ],
@@ -8000,7 +8371,9 @@
         "software-needs-a-grant-too",
         "accountable-all-the-way-up"
       ],
-      "links_in": [],
+      "links_in": [
+        "start-with-the-incidents"
+      ],
       "figures": [
         {
           "file": "cs-n-stairs.webp",
@@ -15733,6 +16106,7 @@
       "links_out": [
         "the-record-behind-a-rule",
         "two-loops-in-this-newsroom",
+        "insurance-for-every-agent",
         "five-predictions-on-a-wardley-map",
         "give-your-agents-a-licence",
         "a-payout-for-every-row",
@@ -15748,6 +16122,7 @@
         "which-person-answers-for-it"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "the-record-behind-a-rule",
         "every-agent-on-the-map-needs-a-licence",
         "a-trusted-brand-is-a-record"
@@ -27565,6 +27940,7 @@
         "who-carries-the-risk"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "the-record-behind-a-rule",
         "insuring-agents-from-the-record-up"
       ],
@@ -30440,12 +30816,14 @@
       ],
       "links_out": [
         "a-wedding-and-an-open-door",
+        "start-with-the-incidents",
         "classifying-our-own-control-incidents",
         "every-risk-is-already-accepted",
         "assume-they-get-in",
         "what-can-your-agent-reach"
       ],
       "links_in": [
+        "start-with-the-incidents",
         "a-wedding-and-an-open-door",
         "the-identity-lost-at-the-gate",
         "the-implied-mandate",
@@ -73412,6 +73790,7 @@
         "who-maintains-the-php-you-run"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "every-agent-on-the-map-needs-a-licence",
         "insuring-agents-from-the-record-up",
         "redberry-debriefed",
@@ -73679,6 +74058,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "the-record-behind-a-rule",
         "testing-past-dev-on-our-vaults",
         "every-agent-on-the-map-needs-a-licence",
@@ -112171,6 +112551,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "insurance-for-every-agent",
         "if-i-were-a-ciso-today",
         "keep-exploring-while-we-rebuild",
         "programming-taught-upside-down",

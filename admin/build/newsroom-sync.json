@@ -169,7 +169,7 @@
    "admin/content/articles/data/the-evidence-behind-four-days__dataset.json": "2237824bdb9c8f9df0de2108f243728f8456e951863e58741c8e121ab3bde17f",
    "admin/content/articles/data/the-rules-of-the-game__policy.json": "0356cb39c1e5d1264f0ffd8a6491a31b679495e1417d9ab054b7961d4a7ab585",
    "admin/content/articles/data/where-to-build-the-agent-insurer__capital.json": "a2900547bb830767c532427b3d892fe08d24f83d6a0817b1a9255a178f7c7bae",
-   "admin/content/articles/dear-github-a-key-for-every-agent.md": "c5c1dc530f53046fab013baa89fb88393fd815baed72e8a7de3bf943d1bf456f",
+   "admin/content/articles/dear-github-a-key-for-every-agent.md": "dc7e785f5d15c45a817a3d25ba25dc17d043f474aa321c9482fb0b24e340dda5",
    "admin/content/articles/decide-then-buy.md": "38adf8e1e2de61ea1c0b634d1d2e384c3b960f333084f908f7949a3929dc3092",
    "admin/content/articles/deepseek-in-our-workflows.md": "83486711b1c57ba00ba7634e55597e04067fa8abaa8d911e1846a02620b8cb46",
    "admin/content/articles/deploy-sgit-from-ci.md": "2b222d39f88b5f59955dfb2b38ed0240ef7c42c6d023fa1e2894997f92c4bd65",
@@ -201,7 +201,7 @@
    "admin/content/articles/fliplet-and-the-website-cell.md": "cc599a50c0d6e736340261ef7255d9050d161fb86b178f31b4f27056c9ca63d3",
    "admin/content/articles/fork-it.md": "8b1d71c9987adf46853d7330212a2505c08bf3befa8d7c8bdc92119ce0a51c3e",
    "admin/content/articles/fork-my-knee-score.md": "b13379edf2324aa7ad4facf6ade479928138ef4c91915b0dbb77291c66e09ebd",
-   "admin/content/articles/four-accounts-one-list.md": "59d3b0a390bcd06bb23de1dd9676a7182f7cea81541b3cd8140b49f9250ac764",
+   "admin/content/articles/four-accounts-one-list.md": "8e60d11f99282a36c7abb28aac757c03bd1e5b305db12a15ed5e65de3d6bd906",
    "admin/content/articles/four-environments-for-my-knee-score.md": "80df20d7e86479607f4ef8363a4551909974fa0db2075b912f6f7bbc4192256c",
    "admin/content/articles/four-frameworks-one-agent.md": "3fc9d4132959021e57102fb08ed9d2dd99e72c88fe178fc05c53c6b3ca1fa463",
    "admin/content/articles/four-iphones-and-an-ipad.md": "86fcc53681a6d5482fdbb5fb9983f4edcd5aff287fb1effb074729c122619c4e",
@@ -480,6 +480,7 @@
    "admin/content/articles/graphs/inside-the-pellbridge-agents.json": "1f20ec450f7cf9cc2025c4c7059b35f0b8356d59f150060b9ecb65c0f00fe259",
    "admin/content/articles/graphs/inside-the-predictions-2027-vault.json": "1f2e6a356f690986cc990ee0305793920c5eeaeea7f4d4ec391b2a9e620dceb8",
    "admin/content/articles/graphs/inside-the-thistlewood-twin.json": "c28fee9329bdad114c52f0f457dd9be8684a06fc63ba6a05e86f8f4ba5e6645e",
+   "admin/content/articles/graphs/insurance-for-every-agent.json": "1e52961041799df328ea68e2a8af25b2378c2936595bceb956c224ea2c6ec87e",
    "admin/content/articles/graphs/insuring-agents-from-the-record-up.json": "3df8317e86d5c0c24354027fa024f53612a882f83130b4c3f0586614a02b3576",
    "admin/content/articles/graphs/insuring-agents-the-whole-story.json": "dc4037650ab9d5219f2dd61281e16dc92340c8f60f2ebe268ab2cc35ca48c2b6",
    "admin/content/articles/graphs/integrate-with-whatever-is-on-the-other-side.json": "eaf715be52bc55a3aa09f7fbe1ebbcac6c036ce1944a0cc517e5d5788415f8b0",
@@ -665,6 +666,7 @@
    "admin/content/articles/graphs/start-a-company.json": "ad5c17001d94474041f6e3494d5896d023c2f50c1e7f66206091f89964d04c75",
    "admin/content/articles/graphs/start-stop-slow-down.json": "a44ee76c3ec7903444aff8dfbd9f1a41f677048768c7a9ac219977a6be64bc15",
    "admin/content/articles/graphs/start-with-an-interview.json": "f2efe3731fe58f17655f3373aa5211cf4321a31dc37887a9b6d0a09553aa39c7",
+   "admin/content/articles/graphs/start-with-the-incidents.json": "7c2601630c94544af072fb2809db8ed0c2895592d1281bb424c47aa5f0f18f35",
    "admin/content/articles/graphs/starting-agenticcells.json": "cccb7c4f2b3b640c5961b533da56c4d1e4dfccc8a2059f25312333d073d4d2c5",
    "admin/content/articles/graphs/static-against-the-platforms.json": "4c7b1c863e18886392370384a0e790c34fc3a0949ae7db9cb66e148b92728811",
    "admin/content/articles/graphs/stop-copying-and-pasting-between-your-agents.json": "2ff5d42bb504818c698287f1215b8493e1e0c47fb524b2139cbf8d6bbc7a6e6d",
@@ -1652,14 +1654,23 @@
    "admin/content/articles/images/idl-chain.webp": "25f84ae0c6d12e32289c62a64dcc1cdd8789e68933a667979546ccbe362a885f",
    "admin/content/articles/images/idl-layers.webp": "4bc456708574a4dd30ceb21c67db6e4b8aad51da4a703b8174f96d0be384cdc3",
    "admin/content/articles/images/idl-question.webp": "0f2512ddd51f358bfff12cbf4d36a53982b0891c3b84870e6bebae0208649fb2",
+   "admin/content/articles/images/iea-harbour.webp": "ff525fc0a29cc682ab63c3ec1056fc412bd93bbec965fd504b89de991af444ae",
+   "admin/content/articles/images/iea-layers.webp": "7712bda84370a9152964fefa63f3bba723edc50db474f2ea68f8d09e4ff4efa1",
+   "admin/content/articles/images/iea-need.webp": "7cb2fec442189618b6f776a3a1dd9b2724141006be1bc7655543c38f3158a9c2",
+   "admin/content/articles/images/iea-scale.webp": "a3d48100830d06d521e14815b0da0a89e86fc86194c7d88f7b5b7320177db8d4",
+   "admin/content/articles/images/iea-shoes.webp": "daf58863ef0406e0bf0c0f699f71d19f9f7decb53a52d9d68dc5cf4adcf2ef5b",
    "admin/content/articles/images/ik-post.webp": "4c1c59d5b56b4f7829fb468db688e2fcb7987bc9b70b5276d577979308131d61",
    "admin/content/articles/images/ik-ratio.webp": "48da744ac3a310c09c34191c9b21111ced61b6b14fd2b46d5b5cd7434988cffe",
    "admin/content/articles/images/ik-scorecard.webp": "8ec2e97f3cb7ce98ec33cb7f4e5a8a9c0a1de28445c0aca1f2de7dfedb31a835",
    "admin/content/articles/images/im-journey.webp": "aa41ea0bb7f571f0e221700b94a5aa30e4590e5a1fa3ca9a1be9fee9b7f1452a",
+   "admin/content/articles/images/inc-five.webp": "baa79d71cfdc1064b0bc942d4aafb8d2a642ad55e8aafa9d28ce0e111497cb95",
    "admin/content/articles/images/inc-hero.webp": "5a744a2a723a7b05d1389df684adf792e15bdb863bbddf91ad04e4d4dfc839d2",
+   "admin/content/articles/images/inc-loop.webp": "da70b813b984217f5ca881d971f454b474f7932b7bed0a8e79a84dabc79c92ce",
    "admin/content/articles/images/inc-matrix.webp": "5b298781ff3297896ddb16b3f363ec8172b6b123fe2424359ad02c69439f1de3",
    "admin/content/articles/images/inc-quad.webp": "fada7003aa1329d156fad436f3f10c566ac52a71697d3a85297136e90350b486",
+   "admin/content/articles/images/inc-team.webp": "3fafb103685c62fbd6044bae40e76b6ca3de3b0056dcd7d11b25c8bbaf0cca69",
    "admin/content/articles/images/inc-two.webp": "76a97bfd7d099523d11d21a104dc3eca46e19f555f7d664a87205ce8ce9eb2b2",
+   "admin/content/articles/images/inc-who.webp": "d449f7bf02c9a76972053619414a74954c175fb40817133cb64c57db0a242433",
    "admin/content/articles/images/ink-desk.webp": "624ccf1f16c2c493fde2fe3f1aa876b09ed8d2eeed59d0e1dea6065ae4b7cb97",
    "admin/content/articles/images/ink-margins.webp": "9edc8bcd3b6760093d09dc9224d427c63e5ffbf971232b327f83d11ed8054fcc",
    "admin/content/articles/images/ink-page-15.webp": "324d8cfff214109f8d48e6ca3578078d635f320258cb656922a4237ce029d704",
@@ -3200,7 +3211,8 @@
    "admin/content/articles/inside-the-pellbridge-agents.md": "68323178e1500568d47841beebbd8a275e41f010c1668fc5b73ebd5db3594358",
    "admin/content/articles/inside-the-predictions-2027-vault.md": "008af6d467a575a6d4c7000408ac59bd3af390e9d330146324675f3c60f95ce6",
    "admin/content/articles/inside-the-thistlewood-twin.md": "d3ae0f0f5a5a5de86253ff8feff803865695735f315761f94666ec46dbce5c01",
-   "admin/content/articles/insuring-agents-from-the-record-up.md": "ce820cf61b09f22570c803db4c68ecb3892d0c3a67813eb5aa89d078ceb7c250",
+   "admin/content/articles/insurance-for-every-agent.md": "d7d43d3e91a07f8fb3246fc93b4369d74ee0e412728fdac0c99cc7e8a1b3ca85",
+   "admin/content/articles/insuring-agents-from-the-record-up.md": "03db7f77d144a49842f7896fc871050f3063cb7ddef1a184249cb70298a5b316",
    "admin/content/articles/insuring-agents-the-whole-story.md": "e956a5f11b682ddee5064b2ffc782fb467045c7ec772e9087821b8f02d687ae2",
    "admin/content/articles/integrate-with-whatever-is-on-the-other-side.md": "4be81e863ec7cf1adf1f59fcdd8c5c3b296f8a3695867f8bf6c2ed8342a53959",
    "admin/content/articles/introducing-sharness.md": "d34db1c807cb4984cca96aebff06d3e017b1b53cf29e87324c05bf041e1088b6",
@@ -3361,7 +3373,7 @@
    "admin/content/articles/sealed-on-send.md": "b29e93ce9d7b8c22aef7c2a153274da375eee16407d84f0168f105772fcbf2bf",
    "admin/content/articles/search-as-navigation.md": "2f9274aa0dce8e517033e95bb55498601a882773a65762023621dc67a681c11f",
    "admin/content/articles/secrets-on-public-keys.md": "f736ab7754b8e3b1489aebb5d26f5829349c08559291aac05cf0ed513b149529",
-   "admin/content/articles/see-the-storm-coming.md": "309ad5ff67ee8a7cf51c64f317361af88a7227adf275ad94b42c841d3f7afcc4",
+   "admin/content/articles/see-the-storm-coming.md": "a37696c2a8ba8c36561d745d2919597ebac74724254b0c3707b978b2b2dbc32a",
    "admin/content/articles/sell-dont-issue.md": "79ae60b64b0d25f166a04df40a6380caf1efbe2c28d2d821b4440e638a50d8c7",
    "admin/content/articles/sell-the-sleeve.md": "675cbac07ee4aeb934671bb58c2d3d33336459e00c5f4d02e0c4d332a6343d98",
    "admin/content/articles/sell-to-the-companies-that-already-have-the-problem.md": "f3064cbe5bcdc37946538ad4ba1d3ba2d9b5262896002f5b58ccfc1e29b0499a",
@@ -3406,6 +3418,7 @@
    "admin/content/articles/start-a-company.md": "e0aa367fafde1a05e642ee43aee079b30439cac92b4ecfe6e33be746b3235997",
    "admin/content/articles/start-stop-slow-down.md": "3a5addae0b4f4b8db4a0d7120333c9eb00c0807a18889e2df5158dc397b3fb85",
    "admin/content/articles/start-with-an-interview.md": "f6397486c5be06a84fcf8bd0cfdaca663f19a3e646606daffdfb331ad8045d62",
+   "admin/content/articles/start-with-the-incidents.md": "529817010d974612729d7ba024fc547aef35892abb5e52786ea421bab6186daf",
    "admin/content/articles/starting-agenticcells.md": "fb02aef55fa7601ce00083c44ba1a7b176347104754ecba7b05c20cd0c475d39",
    "admin/content/articles/static-against-the-platforms.md": "24bd5d139da7f1adafc871e1759d55787e6a28b99880228083beeddb3afcd096",
    "admin/content/articles/stop-copying-and-pasting-between-your-agents.md": "63e8b900e9955f89ac2ee3041cef3152a6dc294746b1b47f6a0275c2c7a6b1d1",
@@ -3696,6 +3709,7 @@
    "admin/content/articles/summaries/inside-the-pellbridge-agents.json": "8fb3a22785475b86c59220f0858e357b50bf9c79262e8b1ed6ece8a8a32dac9a",
    "admin/content/articles/summaries/inside-the-predictions-2027-vault.json": "ea320177135a5ab5006d329573dccbd943f08d507a2cc353c7c819abb96b9528",
    "admin/content/articles/summaries/inside-the-thistlewood-twin.json": "ff3947411cd932fe468e08aff126c2434eb19ccf2407a3aeac114d2afcb93851",
+   "admin/content/articles/summaries/insurance-for-every-agent.json": "e79a56607fec85b6dd564eb8f99040dd418009f2f0ce7b8a93609ec83dd9b0e3",
    "admin/content/articles/summaries/insuring-agents-from-the-record-up.json": "c30b13649916fb4a79989c6340bc7dac50ebd820c63a084e5bcbcdd36b55c6e1",
    "admin/content/articles/summaries/insuring-agents-the-whole-story.json": "bd9781c3b58302749b21bbfbf02f236962ecfd63e6620e0de35f48e1f6f11094",
    "admin/content/articles/summaries/integrate-with-whatever-is-on-the-other-side.json": "c27570be534526915f51faa04e2129f4a4cd8f1135dd85e648609583c08c592e",
@@ -3858,7 +3872,7 @@
    "admin/content/articles/summaries/sealed-on-send.json": "52a0a9ca88f922d2933361773347f3f85ddedd4da3dde5bdb2d9519d34b460c5",
    "admin/content/articles/summaries/search-as-navigation.json": "b0467f911657af900664cf3994f3f78fe29bbff9de1c4e180e3931b9173e8a1e",
    "admin/content/articles/summaries/secrets-on-public-keys.json": "5247cd6d208eacfd92cfb49a3d7835da8c495476b4a46c1c5d6f41a6aeb1e142",
-   "admin/content/articles/summaries/see-the-storm-coming.json": "f895fde003374015bcdf20b0327250b547362ab9cf2b8b9232011c68fe7baee8",
+   "admin/content/articles/summaries/see-the-storm-coming.json": "ec652a0347f3a992c04889465c59b8db718a7258d08a0ea2d6ff5c58a2ee2dd2",
    "admin/content/articles/summaries/sell-dont-issue.json": "a6d7ddb12e13ecb6fb794131fcd1e7bdd09ba0880efda66b13092d5607e09034",
    "admin/content/articles/summaries/sell-the-sleeve.json": "83bf40027a00ac0a40ab566d9a2349841353bffa231e7c8a5afaa9d857c6c616",
    "admin/content/articles/summaries/sell-to-the-companies-that-already-have-the-problem.json": "c7210b9fc48e510b521604ebd918ecbf9c8f41316f6f388703da155fd19abaf8",
@@ -3907,6 +3921,7 @@
    "admin/content/articles/summaries/start-a-company.json": "98d343c6d03505042c6aac400309e35bbef0bb3a38f4c93e0e410aa70f25fcbe",
    "admin/content/articles/summaries/start-stop-slow-down.json": "dadcdeb4891f30a08f019e42a26ddda1698e7fc8e6a615244a8e227e03cc52ca",
    "admin/content/articles/summaries/start-with-an-interview.json": "03b9c59adc27871475448ccf217de0294599e1566522c1aa251b7ad063217146",
+   "admin/content/articles/summaries/start-with-the-incidents.json": "727a6c93f1e0a30b4631a85c64de384b616b26d5f0a32b1be766883906f5b7b8",
    "admin/content/articles/summaries/starting-agenticcells.json": "1617f5ae9d5a65c8a33ce31c92945bd83fa0d2f9e369ff05ecf0a0611e8ec493",
    "admin/content/articles/summaries/static-against-the-platforms.json": "310e7ddd2406e7900d778b90df9923a953327f7b32a25d14601d9713f971c593",
    "admin/content/articles/summaries/stop-copying-and-pasting-between-your-agents.json": "45e9274dfab9a62e10096db3994f0dc50b1a8f7ffded86869dfab1f73c3ad3f1",
@@ -4455,10 +4470,10 @@
   }
  ],
  "counts": {
-  "files": 10453,
-  "pages": 2310,
-  "articles": 739,
-  "verbatim": 5093,
+  "files": 10482,
+  "pages": 2316,
+  "articles": 741,
+  "verbatim": 5108,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -4991,13 +5006,13 @@
   },
   "articles/a-payout-for-every-row.html": {
    "from": "articles/a-payout-for-every-row.html",
-   "sha256_source": "734ab5568535f95cb218b2375763c143a56574b94fba992ff13f70637769e23f",
-   "sha256": "4e8afdb68e92474854a5cf0c3b44210984938131e13d8d9d1f42ea3bc1a9b62f"
+   "sha256_source": "75743ebb2070c4129630bcdbd2e80b298cbc471a271b2a0720235549e5056000",
+   "sha256": "320cc729eded9b6f236aa7aa6385697f70cfe385f1eb47e215218faf49e0c5e8"
   },
   "articles/a-payout-for-every-row.md": {
    "from": "articles/a-payout-for-every-row.md",
-   "sha256_source": "37156506e4c61d735e98de92170b7c628dc600bf8b2c328a428bed4f593ab0f7",
-   "sha256": "3dc73f92b3d37b4d3ad722396965d099b15dff00ee425c8fdda936a29aec21f6"
+   "sha256_source": "2cfc9c066cd9d8e464bfba119b31d6952f9004fc1eeeadfc48c183d69e90f436",
+   "sha256": "82bab94467a3d97b03778ee86cfb8c42a03ee01b3b489f595a9b6c8b76966a05"
   },
   "articles/a-pen-and-a-key.html": {
    "from": "articles/a-pen-and-a-key.html",
@@ -5831,8 +5846,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "61d7a931411fb700b5f567417c3d4025eaf573c0d4e9a2f03e530214c8223e34",
-   "sha256": "61d7a931411fb700b5f567417c3d4025eaf573c0d4e9a2f03e530214c8223e34"
+   "sha256_source": "f78adc80663761b62e6007383e99b028d01dee3425e8f914dc56951092654aba",
+   "sha256": "f78adc80663761b62e6007383e99b028d01dee3425e8f914dc56951092654aba"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -7354,6 +7369,11 @@
    "sha256_source": "bd978e9427e91257546352edea7c126463e29dd1d2b6e5a010136ee49d53651b",
    "sha256": "bd978e9427e91257546352edea7c126463e29dd1d2b6e5a010136ee49d53651b"
   },
+  "articles/banners/insurance-for-every-agent.jpg": {
+   "from": "articles/banners/insurance-for-every-agent.jpg",
+   "sha256_source": "5fabb5930abfccf3f1b3df481b865386e9270a9a692987e2092b8ffc5f732d25",
+   "sha256": "5fabb5930abfccf3f1b3df481b865386e9270a9a692987e2092b8ffc5f732d25"
+  },
   "articles/banners/insuring-agents-from-the-record-up.jpg": {
    "from": "articles/banners/insuring-agents-from-the-record-up.jpg",
    "sha256_source": "2a6e5bb9c095ea3f154f97e08555d788e06d7b317a0e2c2e95bfe10282e1332c",
@@ -7516,8 +7536,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "869d6d114b5b81e002c961eea09850bfe8fe9f1d94f5ab7306f15580cc14e6f6",
-   "sha256": "869d6d114b5b81e002c961eea09850bfe8fe9f1d94f5ab7306f15580cc14e6f6"
+   "sha256_source": "52c8b2940d4048654651ace3b7626c5327f598f5c5e0ac878ca104d9d62a04f0",
+   "sha256": "52c8b2940d4048654651ace3b7626c5327f598f5c5e0ac878ca104d9d62a04f0"
   },
   "articles/banners/markdown-is-compression-you-control.jpg": {
    "from": "articles/banners/markdown-is-compression-you-control.jpg",
@@ -8414,6 +8434,11 @@
    "sha256_source": "fcfce452e7668ae3dca22d60845945e3fb65fc8e01c53a92d8301c1dafa34f4c",
    "sha256": "fcfce452e7668ae3dca22d60845945e3fb65fc8e01c53a92d8301c1dafa34f4c"
   },
+  "articles/banners/start-with-the-incidents.jpg": {
+   "from": "articles/banners/start-with-the-incidents.jpg",
+   "sha256_source": "1cceb23ba79f4b2a9946ad789bd491f7aa98f1eb7be7c5ce95a0080d4a2e4f74",
+   "sha256": "1cceb23ba79f4b2a9946ad789bd491f7aa98f1eb7be7c5ce95a0080d4a2e4f74"
+  },
   "articles/banners/starting-agenticcells.jpg": {
    "from": "articles/banners/starting-agenticcells.jpg",
    "sha256_source": "797b75b9e521fab84a03aa72e75f7767e63b8461713b83ecfb6c368322ab8acf",
@@ -8461,8 +8486,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "b8a5f76f2542b699d7b95886db8018f94cc182336f3d5eb36b479b21c506d7f4",
-   "sha256": "b8a5f76f2542b699d7b95886db8018f94cc182336f3d5eb36b479b21c506d7f4"
+   "sha256_source": "1904c983f42b71ca48d5657d6c65b190b07ff2bad610cef114ebab4ade7ad9aa",
+   "sha256": "1904c983f42b71ca48d5657d6c65b190b07ff2bad610cef114ebab4ade7ad9aa"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -11239,6 +11264,11 @@
    "sha256_source": "e2825370021a36808ef839c9e35c114b117c177cc2d8d3108e32f4d0ab01f927",
    "sha256": "e2825370021a36808ef839c9e35c114b117c177cc2d8d3108e32f4d0ab01f927"
   },
+  "articles/cards/insurance-for-every-agent.webp": {
+   "from": "articles/cards/insurance-for-every-agent.webp",
+   "sha256_source": "898b039252e0b560efa7a84f7743c8d0dd20d73b72fe1cf33fcff4d8156397f6",
+   "sha256": "898b039252e0b560efa7a84f7743c8d0dd20d73b72fe1cf33fcff4d8156397f6"
+  },
   "articles/cards/insuring-agents-from-the-record-up.webp": {
    "from": "articles/cards/insuring-agents-from-the-record-up.webp",
    "sha256_source": "5d1a7eb27dd50a13bc369bf5b0a54f78f69aeeecdd4ea8dbeebccd08f1ea7d49",
@@ -12293,6 +12323,11 @@
    "from": "articles/cards/start-with-an-interview.webp",
    "sha256_source": "caab5f7e76115075959a27222633730adbe0ab30c7bf35d37bbcc3ee69b19233",
    "sha256": "caab5f7e76115075959a27222633730adbe0ab30c7bf35d37bbcc3ee69b19233"
+  },
+  "articles/cards/start-with-the-incidents.webp": {
+   "from": "articles/cards/start-with-the-incidents.webp",
+   "sha256_source": "502ddeb336dd0b32cfb6df15a34086ce5a4b5c07e1a80df84c15199be79c6da6",
+   "sha256": "502ddeb336dd0b32cfb6df15a34086ce5a4b5c07e1a80df84c15199be79c6da6"
   },
   "articles/cards/starting-agenticcells.webp": {
    "from": "articles/cards/starting-agenticcells.webp",
@@ -13681,13 +13716,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "a9e85079150a3c71c9cdd8a8c10878987184ac6598595cae3286e02020adf89f",
-   "sha256": "03d7026ade997d042338f6e0c6920e288923e7fd8d651145116e1ed8fa5aa4a3"
+   "sha256_source": "b9a7a501a37ee6756a2dad8eda1fc7719dc60b4802148b0cc2a5311ef7c4759f",
+   "sha256": "15a89717e0a059266158a3b956e750a794cde599492f8295e97fd9aa4aae9145"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "38d1f076a864bb7f8fa03ee75ea953516a5766296b8f7748ae371e044f292d00",
-   "sha256": "b3ea2208622bc3086a10ca2b761b6837cfc1dbb0b663f67005f08d24e7675dfe"
+   "sha256_source": "74e4492199c01f43272c15a36ddecc611945e12e589a7b2716ab042263b1ec73",
+   "sha256": "4754569684dc818fc0619f0f549e25c53423013cfbe95c906d6968a517845f52"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -13871,13 +13906,13 @@
   },
   "articles/dear-github-a-key-for-every-agent.html": {
    "from": "articles/dear-github-a-key-for-every-agent.html",
-   "sha256_source": "0e403435919767de56f3b6d21562a8c0cb16afb1722592a34d2eff108a2d2011",
-   "sha256": "0ca0fff5799f36716050811ee7dd9c47d2d07efe4d53f8e1902ff57909579a40"
+   "sha256_source": "3c293e32e9573f7989589f693991a3a61994590840aaa44535bde485abe313cd",
+   "sha256": "167124e3586be37e35bed21de54cd7033d021d9ed07416753587f8ee63f0f14c"
   },
   "articles/dear-github-a-key-for-every-agent.md": {
    "from": "articles/dear-github-a-key-for-every-agent.md",
-   "sha256_source": "7bd9b9ca37ca4cfcd7c515122df3add82fac1abcd2e09669e2e5fa79f5e02591",
-   "sha256": "fc0e57ee9897f1a3919da2c122c8fd581a2b36506c6a1fb1a0a7806f8315c4e5"
+   "sha256_source": "732aa29fae180a42626a11dc40a867fca9014669607831b717943c4efccc5385",
+   "sha256": "f0e13134d21eb4509024154770c3dd5fb67e24a3ec55d8c8c0e907ec5edaa994"
   },
   "articles/decide-then-buy.html": {
    "from": "articles/decide-then-buy.html",
@@ -13961,13 +13996,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "a0e4b5f2347ed527c3d1985f56eef79e2e9e7ea0c1287208ef9fa37c2a319a44",
-   "sha256": "f20f07692c1cac6188bb222c3f17ef1ea161c9fa0e8e01881de208bc3c6d9faf"
+   "sha256_source": "ca0df14dde22c2a32303b78422b3f6da7ad4b20d5b0313b195cae5054da78a69",
+   "sha256": "c5f8cfbf615aab2accb9044c8f59274c687bed64e5a2a07b055b6080eb7c833a"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "5410fd3e21b21b93560f67aee3d51e0bf3066c53048c132bc7acc51928cbc7ff",
-   "sha256": "200c5e3d732ff175c1c953f4af06030ce0a76b3553e2cac17c83ef08ca3f9ca5"
+   "sha256_source": "10306ace7897b44ad9ac10ff5d4c536fae3504f30986faf14fe10ba57d0305a4",
+   "sha256": "1278dbf7864644e28d48f0ba89ac7cb86c8348031d04ee5f0421b3cf74236d1d"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -14211,8 +14246,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "0a935671bfef74082d4fbd52cf3568b1251bfe62856a72f55044a9c8ae2c2099",
-   "sha256": "6f98b42ea0a20278b98d6eb385585a3bd8dc5a42ef1de0e125aa007c000da156"
+   "sha256_source": "33a626a9caf3ba2b8fe6a43f6306f8b64d082bc96fb3b9390a982e2a107d4857",
+   "sha256": "ebfe7caa15b75ce9a130f6468c8c317a5ecd8989f3ef5aa8ce7a0dbcfc3ab618"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -14336,12 +14371,12 @@
   },
   "articles/four-accounts-one-list.html": {
    "from": "articles/four-accounts-one-list.html",
-   "sha256_source": "e108b67673db9fa8079141a43ba599e5553e074e0a420af9a208fa4b7ae60375",
+   "sha256_source": "e987517c258408dd1d8b63a95d3523c0fb8eb3ed55da70a964a657bb68c5f5b7",
    "sha256": "99c116c48e6364e60e6305e7954da8d1d37bd8da3046ae22ede8def88e006abe"
   },
   "articles/four-accounts-one-list.md": {
    "from": "articles/four-accounts-one-list.md",
-   "sha256_source": "70ab9463a2194b6085d06affd244da9fea226d46e00cf18cd291b595e31fb44f",
+   "sha256_source": "8fabc54d74d1c47780cbb80abedcc6127de443000e0979a70589647b6e3ebe27",
    "sha256": "0c6115cf15a4d1cc70d62eee60c0a85f6f197c507874344d17cfd9983dd40d2d"
   },
   "articles/four-environments-for-my-knee-score.html": {
@@ -14686,18 +14721,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "c0db84af4b8e55bbc4debfa6b72744d0453186ce61f26a34aec31e03c32490fb",
-   "sha256": "cf961f9a351cac857774d36cda6825b4730f27c5215352a0e7f62ef980eaf647"
+   "sha256_source": "4565b188a8d57b729f3221020cd4a1e1fcfc124162ac2e67b4ddd42c8e064152",
+   "sha256": "114ffbfbf05129cf6e210390c3e8053295f51933cb512877aec79223b2576d1e"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "6a0f8263e17005119e2c01154470c561126f6f9b962b5c5de3a364bc7fd7c17f",
-   "sha256": "0f0dc0542d98d5ae5f76fb968c74652f15ddf0a603f9c1a3f7956fbf3e62d07b"
+   "sha256_source": "0ba098c2fdc0fd9517275b9a465ebaef1613de09a42b2e8e0bf7a1a6f42837ad",
+   "sha256": "35c04da61e0aa77dd1aa588ed63e9503e25b056422c3dc359601216aa438f0da"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "715dec4d5794c232e5d7f68d3d22337d3f7dd15049f7af33bc799f99ab71fb31",
-   "sha256": "31691d1de90f34298c9f156082fde55b805e9c808b4a681cf3ddb4fb0992e8e1"
+   "sha256_source": "902d14dabfac27885dccfc853cb19f6491efed6b69d1b40dff31a28dcc485316",
+   "sha256": "8835fccdb3e9842154de7a61f4f69be4153fe4ef7548d8bad568af9cd943b541"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -16109,6 +16144,11 @@
    "sha256_source": "fbef89948173316bec8556b6189d95543edef5e89066abba358c324b517f468b",
    "sha256": "2def64fcdf3a0705255bc77129aa8855b1ff2e4dce205e7745ba1b93873f0ab9"
   },
+  "articles/graphs/insurance-for-every-agent.json": {
+   "from": "articles/graphs/insurance-for-every-agent.json",
+   "sha256_source": "b9fbda6f1d4015f70f2740f2b4db1a534e843100258f79a3d22461c3eec3fc83",
+   "sha256": "5c5116c85013452c94b2a074ebb2c8b61ba8d40b8d2108ad4401580b1cdd8d3b"
+  },
   "articles/graphs/insuring-agents-from-the-record-up.json": {
    "from": "articles/graphs/insuring-agents-from-the-record-up.json",
    "sha256_source": "b18a477bd797dd16630088362af30513ee2da09a0d82f7b9e790ac7e71d9c190",
@@ -17163,6 +17203,11 @@
    "from": "articles/graphs/start-with-an-interview.json",
    "sha256_source": "5229b01c91084d786b16ec90e4bee5d5f1e053a7f4817570905a4aa0d2623f7f",
    "sha256": "dbd95533b67a04cc625f34fef44295bfa9dfde9186623557ccf0093e65c8e89e"
+  },
+  "articles/graphs/start-with-the-incidents.json": {
+   "from": "articles/graphs/start-with-the-incidents.json",
+   "sha256_source": "55c050791bbda2a7bfcbd186058fa4ed19cfdd4753981294f43ef1a32bcfb676",
+   "sha256": "156bffa05a1804c268527ed4f933e26443dae645900b0d99a99491badb1cd199"
   },
   "articles/graphs/starting-agenticcells.json": {
    "from": "articles/graphs/starting-agenticcells.json",
@@ -18696,13 +18741,13 @@
   },
   "articles/if-i-were-a-ciso-today.html": {
    "from": "articles/if-i-were-a-ciso-today.html",
-   "sha256_source": "b579f823da52eebdbc279e7812217a6a0cdd02cb47e2aecbbc4e587aa99ec888",
-   "sha256": "5c5503c236eec137b9f8777dd2b7c196bd5d24c17cc5df2ec226ab2d0d5233ec"
+   "sha256_source": "cf8a6579c3759388eba9114da42efb9ebe64642d8ec951ff0781505c6a6af478",
+   "sha256": "0a2e6aefa8af196f80dd8dc1d6bb1ba3c3b4f148ea7ba8524b8b93446dabb742"
   },
   "articles/if-i-were-a-ciso-today.md": {
    "from": "articles/if-i-were-a-ciso-today.md",
-   "sha256_source": "81fe9e9f099f6d0aa13d377341eda588874ae4444c1fcd8f316e95219430fc39",
-   "sha256": "1b166978d3ef6fa58cd7e0866dfdad5b910cdcb7739d5697af8a8bc5645d5495"
+   "sha256_source": "811dcdd065f3a4cbad142eec923905f84b21fdae84e192a1aed7d98d81f3f618",
+   "sha256": "4f802fe5cf81b799773f5687e3e186ca0891d1c37a174593e425c6b9621330a7"
   },
   "articles/if-somebody-built-a-company-on-code-review.html": {
    "from": "articles/if-somebody-built-a-company-on-code-review.html",
@@ -23289,6 +23334,31 @@
    "sha256_source": "0f2512ddd51f358bfff12cbf4d36a53982b0891c3b84870e6bebae0208649fb2",
    "sha256": "0f2512ddd51f358bfff12cbf4d36a53982b0891c3b84870e6bebae0208649fb2"
   },
+  "articles/images/iea-harbour.webp": {
+   "from": "articles/images/iea-harbour.webp",
+   "sha256_source": "ff525fc0a29cc682ab63c3ec1056fc412bd93bbec965fd504b89de991af444ae",
+   "sha256": "ff525fc0a29cc682ab63c3ec1056fc412bd93bbec965fd504b89de991af444ae"
+  },
+  "articles/images/iea-layers.webp": {
+   "from": "articles/images/iea-layers.webp",
+   "sha256_source": "7712bda84370a9152964fefa63f3bba723edc50db474f2ea68f8d09e4ff4efa1",
+   "sha256": "7712bda84370a9152964fefa63f3bba723edc50db474f2ea68f8d09e4ff4efa1"
+  },
+  "articles/images/iea-need.webp": {
+   "from": "articles/images/iea-need.webp",
+   "sha256_source": "7cb2fec442189618b6f776a3a1dd9b2724141006be1bc7655543c38f3158a9c2",
+   "sha256": "7cb2fec442189618b6f776a3a1dd9b2724141006be1bc7655543c38f3158a9c2"
+  },
+  "articles/images/iea-scale.webp": {
+   "from": "articles/images/iea-scale.webp",
+   "sha256_source": "a3d48100830d06d521e14815b0da0a89e86fc86194c7d88f7b5b7320177db8d4",
+   "sha256": "a3d48100830d06d521e14815b0da0a89e86fc86194c7d88f7b5b7320177db8d4"
+  },
+  "articles/images/iea-shoes.webp": {
+   "from": "articles/images/iea-shoes.webp",
+   "sha256_source": "daf58863ef0406e0bf0c0f699f71d19f9f7decb53a52d9d68dc5cf4adcf2ef5b",
+   "sha256": "daf58863ef0406e0bf0c0f699f71d19f9f7decb53a52d9d68dc5cf4adcf2ef5b"
+  },
   "articles/images/ik-post.webp": {
    "from": "articles/images/ik-post.webp",
    "sha256_source": "4c1c59d5b56b4f7829fb468db688e2fcb7987bc9b70b5276d577979308131d61",
@@ -23354,10 +23424,20 @@
    "sha256_source": "0b4ee2ed553959eb95fce0fffbd0bb76b8bec1be26f766b4a72b7b72676cec61",
    "sha256": "0b4ee2ed553959eb95fce0fffbd0bb76b8bec1be26f766b4a72b7b72676cec61"
   },
+  "articles/images/inc-five.webp": {
+   "from": "articles/images/inc-five.webp",
+   "sha256_source": "baa79d71cfdc1064b0bc942d4aafb8d2a642ad55e8aafa9d28ce0e111497cb95",
+   "sha256": "baa79d71cfdc1064b0bc942d4aafb8d2a642ad55e8aafa9d28ce0e111497cb95"
+  },
   "articles/images/inc-hero.webp": {
    "from": "articles/images/inc-hero.webp",
    "sha256_source": "5a744a2a723a7b05d1389df684adf792e15bdb863bbddf91ad04e4d4dfc839d2",
    "sha256": "5a744a2a723a7b05d1389df684adf792e15bdb863bbddf91ad04e4d4dfc839d2"
+  },
+  "articles/images/inc-loop.webp": {
+   "from": "articles/images/inc-loop.webp",
+   "sha256_source": "da70b813b984217f5ca881d971f454b474f7932b7bed0a8e79a84dabc79c92ce",
+   "sha256": "da70b813b984217f5ca881d971f454b474f7932b7bed0a8e79a84dabc79c92ce"
   },
   "articles/images/inc-matrix.webp": {
    "from": "articles/images/inc-matrix.webp",
@@ -23369,10 +23449,20 @@
    "sha256_source": "fada7003aa1329d156fad436f3f10c566ac52a71697d3a85297136e90350b486",
    "sha256": "fada7003aa1329d156fad436f3f10c566ac52a71697d3a85297136e90350b486"
   },
+  "articles/images/inc-team.webp": {
+   "from": "articles/images/inc-team.webp",
+   "sha256_source": "3fafb103685c62fbd6044bae40e76b6ca3de3b0056dcd7d11b25c8bbaf0cca69",
+   "sha256": "3fafb103685c62fbd6044bae40e76b6ca3de3b0056dcd7d11b25c8bbaf0cca69"
+  },
   "articles/images/inc-two.webp": {
    "from": "articles/images/inc-two.webp",
    "sha256_source": "76a97bfd7d099523d11d21a104dc3eca46e19f555f7d664a87205ce8ce9eb2b2",
    "sha256": "76a97bfd7d099523d11d21a104dc3eca46e19f555f7d664a87205ce8ce9eb2b2"
+  },
+  "articles/images/inc-who.webp": {
+   "from": "articles/images/inc-who.webp",
+   "sha256_source": "d449f7bf02c9a76972053619414a74954c175fb40817133cb64c57db0a242433",
+   "sha256": "d449f7bf02c9a76972053619414a74954c175fb40817133cb64c57db0a242433"
   },
   "articles/images/ink-desk.webp": {
    "from": "articles/images/ink-desk.webp",
@@ -32166,13 +32256,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "a69e5240c90aa7d198616810f2f9eaa449a8d0201261f4d6512a4625e21b313d",
-   "sha256": "46263dcccdf2abbc31a449caff52171d41d9c0effc4453483ceddb267953a71e"
+   "sha256_source": "26e5b2a6f248a0235a36c46261c04de16ef2a7d003553dc4d4e895d573d78a33",
+   "sha256": "ed8673ecd311b6f9528a4d72f4610b0fe847e49019c73088cd7790afdfc134e4"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "fd6c907dfa10ac2694a52860e636ed9f38437138282b0ceed6adcda0c269936a",
-   "sha256": "4609945effa34823b0a89e697ab142a957f8e30fcad49e7094dd39a731b1ea78"
+   "sha256_source": "84d57d0950560c7c7f4aac1e06a2e509e5fdea20a66cdda1b50cefd08b614a56",
+   "sha256": "1d00f840182da98ee7bfb4683609fb5185d1a6a9ca1edaefdffc2a778740d3dc"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -32254,15 +32344,25 @@
    "sha256_source": "33d4039d00e228135129c85aef2f9495718cbca7bb225cd773ab42378e26039e",
    "sha256": "bdcc1a17b3b3600fb432faaec71a5271bebb7342d190ce8fc509192e1fc7c00f"
   },
+  "articles/insurance-for-every-agent.html": {
+   "from": "articles/insurance-for-every-agent.html",
+   "sha256_source": "aad5dd578cf231d61f784aeecdf0c68a0c179b2398f1b6df2ac94d745ed81d5e",
+   "sha256": "5e78423d91149507dfe93c2d8e5d9b1723dfea055c327d1a0d480b4b61d9d623"
+  },
+  "articles/insurance-for-every-agent.md": {
+   "from": "articles/insurance-for-every-agent.md",
+   "sha256_source": "2f10397b134642abbfe87302b81be5bc8d05d0fc4d03b0234baebb60ed6dc94e",
+   "sha256": "071172137a4106cb7496d8cdc71c1d1824a44203c0a38d5b8ef212d2ccc2e952"
+  },
   "articles/insuring-agents-from-the-record-up.html": {
    "from": "articles/insuring-agents-from-the-record-up.html",
-   "sha256_source": "569ff10664b6b3c72d23ed41648dce2e1ff7070f4dd2b65cad159ed009b68d44",
-   "sha256": "53926ab34929ad2b845452cc068b8915d01767fb42c570c3cb888160036723ca"
+   "sha256_source": "90581fbcd88d7de864e81ff6ee296c9221e7f92314732c684e10fda2e261f841",
+   "sha256": "fda116efa29504867fd4f4d19ba3bdcc24573403cf7539829f4262792d47c259"
   },
   "articles/insuring-agents-from-the-record-up.md": {
    "from": "articles/insuring-agents-from-the-record-up.md",
-   "sha256_source": "28c82170cc4ce3ed645a90203d1e026a2bc9cc6a9a958d0ff88bba9a75a02917",
-   "sha256": "6e56dfc000246c02a24be4bb27c19c878de77f1def74ab6cdcea2a61a1a5c161"
+   "sha256_source": "6132b781bff18d98d048e5d4c928cb69abeeb51784d19c154ca35059d71ffc4c",
+   "sha256": "010e115de64de1f8f2a4df906e44c1747a8ee726cd7108e6acfaf2c0e0473e4d"
   },
   "articles/insuring-agents-the-whole-story.html": {
    "from": "articles/insuring-agents-the-whole-story.html",
@@ -32876,13 +32976,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "34bf4080438d419d40bb1b25ff208083e7ff7297594f7ca5f6f975ade5aeaa1c",
-   "sha256": "fb204fbda65896b2839a7d0fa73aa51122dc898f5a5f2767deeb0bcd9e30c7a2"
+   "sha256_source": "cb539cc91656d20ccd0223098edd8108f5c5f559d5ca894e4d89f12a35e507f1",
+   "sha256": "1a66c9e52fa9debd771246b58fd97a75c49a486262e042d15765a4420f24e467"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "36581a01a0ca647153b6c0317bcec42be43625b38ab01f10bad90cefa900e8a3",
-   "sha256": "7567a5c2a8f1f3f8619e579575fd942b49ef71f76e18c7df8fc5988f596893cd"
+   "sha256_source": "8c1220b490eb44b7049805588d215cc68d32d931d2a87d64b95e7ccee7d73e2e",
+   "sha256": "411fa205691b96c61a255f20c21d5b0cf0d3064a16846a89c693754700e343c2"
   },
   "articles/newsroom-for-decisions.html": {
    "from": "articles/newsroom-for-decisions.html",
@@ -33716,13 +33816,13 @@
   },
   "articles/redberry-debriefed.html": {
    "from": "articles/redberry-debriefed.html",
-   "sha256_source": "fb7aed233ccf8c2a88145a80c48d6ff0c527cacb26d1bca3dc3ba21661ba9d23",
-   "sha256": "be33be41271be490bd0f6537d851ad6cdc743465aee64502922035a57ba8950f"
+   "sha256_source": "d8d442160ff8deb31424adb161d17fa8bd61de764f0cddd2e9d2e0a86ed6e720",
+   "sha256": "892150015ef4c26dc23c3ded7c152adb310b8c96d781bb7d6234b69e4b36823f"
   },
   "articles/redberry-debriefed.md": {
    "from": "articles/redberry-debriefed.md",
-   "sha256_source": "3f60291fb7d77202b74e966e14f7a51394ac2322bb143ab6427eca998ecab333",
-   "sha256": "949a95a77bb8b90d8b608ed908e3dc55075dc4811afd4f5b9d9669c54ad4fa84"
+   "sha256_source": "7bce7909f5c0326fcc4ed051402dd8c208638f38038edbaeeb6fdb2c77339f3b",
+   "sha256": "d1ff95614724f46af6569b40ff32876c6859ee6c246ee512d0ee870bb2ded07c"
   },
   "articles/regulation-is-europes-superpower.html": {
    "from": "articles/regulation-is-europes-superpower.html",
@@ -33976,13 +34076,13 @@
   },
   "articles/see-the-storm-coming.html": {
    "from": "articles/see-the-storm-coming.html",
-   "sha256_source": "9d6d4b0b6faedbeefc5434012dbffa21d007371f07fe1dada02f564cc15eaa16",
-   "sha256": "753d8a629904d9e3d8392d8568338c05167c359272087b43574e35e6019f6f71"
+   "sha256_source": "a46b3601e73e86222af40b4327b50bd8ad2dc050750be41bed95d971c8cf3151",
+   "sha256": "f59cf36baaa792f49360b956af635a0b13d60543d9c1c3a94fcf2908a6f8601a"
   },
   "articles/see-the-storm-coming.md": {
    "from": "articles/see-the-storm-coming.md",
-   "sha256_source": "d8588abcb0dc8f0e024b32fd96a1e207ea4624e685703c08e99e935a48b6aded",
-   "sha256": "c2e14d1698a8bc9d5dcdf8bb03a87d2cc7546d2d86b522c709fff0e82299e03f"
+   "sha256_source": "eaa67d3d344aef7e056b289b27681e0e415405d3bcd96ca82c1cca63d279df47",
+   "sha256": "ae19f754f607bbe37ab010519ae3d8fe1355bf0e782b70b0c5aeb855fc5f6269"
   },
   "articles/sell-dont-issue.html": {
    "from": "articles/sell-dont-issue.html",
@@ -34464,6 +34564,16 @@
    "sha256_source": "af714c72884aa65532d678bb408c23ed02bd20e2b5c21be68c3063123d92aa38",
    "sha256": "4a4c5bf150fe30824e03960162fe2b8821f8ae4dcb8450ab9b31f67e686f14df"
   },
+  "articles/start-with-the-incidents.html": {
+   "from": "articles/start-with-the-incidents.html",
+   "sha256_source": "4aeafafd856e77d7547da5f1d8ecfdfd312c5f44c405aefc8ac4a6f37c865e8f",
+   "sha256": "2e9749b4ab7e239ed126b6d36c26680d107a55b64dcc7329d4808a4a9299550b"
+  },
+  "articles/start-with-the-incidents.md": {
+   "from": "articles/start-with-the-incidents.md",
+   "sha256_source": "525ec15af05fce843ac091a3df04b86d2c34f926edf3b1f5ada1d44c77adc906",
+   "sha256": "047a40eccb33838cee395ba79e4a87dd8983af259c01ed38f6630cd63e4fc38d"
+  },
   "articles/starting-agenticcells.html": {
    "from": "articles/starting-agenticcells.html",
    "sha256_source": "8ce98dcdbf167faea8c49d38fddde54cd4661da133ffec3d39d8115f02e7b8c5",
@@ -34846,13 +34956,13 @@
   },
   "articles/the-citizen-developer.html": {
    "from": "articles/the-citizen-developer.html",
-   "sha256_source": "28f7d4a85652e362694cccbe0bfd0013b3f9594fc038db5ec7d63df98ad24777",
-   "sha256": "0cefc51ea2a24661ce8080e6da30e12380e0a8c0b785d84f6764fb2d10dde9ec"
+   "sha256_source": "c1886482166fe87f195bd194b629a4252b32b50a7b7b33ae1bb81183e2f161fb",
+   "sha256": "07cb8753b2ee6c28bae8c5990211ad42bae5b2fdaa56145b8d1ed9b81430bfc0"
   },
   "articles/the-citizen-developer.md": {
    "from": "articles/the-citizen-developer.md",
-   "sha256_source": "27fd880b8a8e94dc9afdfed9132504cf1268b012c422df5807ef10071da93c53",
-   "sha256": "5f9ec375f29b8a773f154ec7e401a4b98231f5918c0662f380e9dba7de494f1f"
+   "sha256_source": "ad599d394f738efa693af88053bcf6a0e72e652696c71bba6ebff5ad68767155",
+   "sha256": "4e68a6b70debf2f21936b1c1abf805aeb53452da36f4dd30ce11731fd31c20b6"
   },
   "articles/the-code-you-do-not-ship.html": {
    "from": "articles/the-code-you-do-not-ship.html",
@@ -38016,23 +38126,23 @@
   },
   "articles/versions/agents-have-an-identity-now.html": {
    "from": "articles/versions/agents-have-an-identity-now.html",
-   "sha256_source": "d05e8230c08e57a744d41b2b28da0be77e0ccb0d2d6dbf832955d2ae9c069d28",
-   "sha256": "7c7fc70b8685620714aea7ceed498698292d3503fccedb411cc477236c1c263f"
+   "sha256_source": "3e2933c5f433ddfeb6e04016b45243d0e1d89f6890d6bec34e5914b4c002e777",
+   "sha256": "aa79f90f7cb7b042230ef3eb84c19f61e4b487d71c194971167854e9e18c9b9d"
   },
   "articles/versions/agents-have-an-identity-now.md": {
    "from": "articles/versions/agents-have-an-identity-now.md",
-   "sha256_source": "a2022c3c9c350ab8035e2d6d1698c6853d3f76f7a67d332dc0fbd0ae8d12475d",
-   "sha256": "15abf569469fdc00b5fca64104a70c6543d083849b301086623f4425d8d6fc3c"
+   "sha256_source": "9ec67cea4831e282f866fd46e00a5f294fbef88eeffb02b89fbb55afd6477129",
+   "sha256": "dea0f53374632624d60512809551e28ea95b1c44e11b53f5cb35266a8fe795a3"
   },
   "articles/versions/agents-have-an-identity-now/v1.1.0.html": {
    "from": "articles/versions/agents-have-an-identity-now/v1.1.0.html",
-   "sha256_source": "de91870a26f6864e7aa48d8c66e7d5b8b4201a479df1a6fd0854e2b3704da61d",
-   "sha256": "4848f82e8687eb0f989a15375a711398991cc87412bf2b7d906517d30e1d99bd"
+   "sha256_source": "e5a5cbf4ff98b0e79c7ad7fb10eb6e345d83802a03511bb057eb4207ac6f11f5",
+   "sha256": "6c0bac262aaac823e8e65951625c2ef6ab49401c46d89cc2325df2ba41981a00"
   },
   "articles/versions/agents-have-an-identity-now/v1.1.0.md": {
    "from": "articles/versions/agents-have-an-identity-now/v1.1.0.md",
-   "sha256_source": "9fb2b6498d59ed5cc01ea7ac5e29c964b1f3bfcf76b0e2a8f52ea2cf8b9753b8",
-   "sha256": "0b559c476eaa3135f3668ed21aa19168fd2f62097fe88c3e5fa563d2a86a3188"
+   "sha256_source": "af7a260c856f076b7b362f448d7bffff23c7807bd77b087bf3f949ca9c78cef3",
+   "sha256": "bb61b11b4043d9229177f2870fbc2685955358861d70ab47b96f8ec7b95abbc4"
   },
   "articles/versions/agents-need-direction.html": {
    "from": "articles/versions/agents-need-direction.html",
@@ -39626,13 +39736,13 @@
   },
   "articles/versions/dear-github-a-key-for-every-agent.html": {
    "from": "articles/versions/dear-github-a-key-for-every-agent.html",
-   "sha256_source": "bb63f6414de86655717db03c902fe1ce9dc3f74e83e3cfcffd65a1731db4934d",
-   "sha256": "90402863068f6dcaf963244da27d625e100103f581a793c5bb16a8328d764e21"
+   "sha256_source": "3bd4cd6d61aa40f02280ebbf3d7a3cc4d7396487582b5bf1ee717257760c9e70",
+   "sha256": "28ce9847a39712a09dbc937bb3f07029975ecd5c3616156941c0d1245781c9d4"
   },
   "articles/versions/dear-github-a-key-for-every-agent.md": {
    "from": "articles/versions/dear-github-a-key-for-every-agent.md",
-   "sha256_source": "869179ea02ae25157aaa788d6374845cbeafd9f22f4e5ca65827c1dc70b5991e",
-   "sha256": "88f52c827882380ca5e50ad3511f6440dc78c47853bda4f948a060b666c0a859"
+   "sha256_source": "41903c2efd84032b9ffd2afe16f0db71106a31a7d9ebb2248fe1af5830d4c1a4",
+   "sha256": "7f119d188018de5f036891e4a0ea3615b5f9206b7cd109c6cad6d6ec1f2587e9"
   },
   "articles/versions/decide-then-buy.html": {
    "from": "articles/versions/decide-then-buy.html",
@@ -40296,13 +40406,13 @@
   },
   "articles/versions/four-accounts-one-list.html": {
    "from": "articles/versions/four-accounts-one-list.html",
-   "sha256_source": "4852763dec1b078c448d857316ffef028b5ef4ef13cd1b52beda791a77c9b601",
-   "sha256": "6d93f5d66f9b57454ea63b1f4a55ca651a0b800fbf3e28ccf6cef17ef7ab6699"
+   "sha256_source": "8e00ee81deddb4f357d0763e5a97e1f0de47ffb4702de6799c64aa799fc335b8",
+   "sha256": "0d5bd025e765119dc0a022e04f719ab77a88f0ab463f0a4ebf5722692e817637"
   },
   "articles/versions/four-accounts-one-list.md": {
    "from": "articles/versions/four-accounts-one-list.md",
-   "sha256_source": "f187ff81ad30d1a635728f28e136369780165be90997d39f7c45ff47ebb02591",
-   "sha256": "683a46da6878ff3363cbe4beac05854fa04cd3843c6b90fcb38098c23c58d0a1"
+   "sha256_source": "740707935d98c9a344aee7be0ebc3264bac2060fac443c927c69de25786d4a7f",
+   "sha256": "50836a3861be2d3e82e85af5b1fac29a9e4609bef8f781537181963c97daf629"
   },
   "articles/versions/four-environments-for-my-knee-score.html": {
    "from": "articles/versions/four-environments-for-my-knee-score.html",
@@ -41994,25 +42104,45 @@
    "sha256_source": "56538120f20543ddc1ce7af927ea004fab82f674cc4bc71cada892168917f93e",
    "sha256": "fe016e49dc0702bdf9dc51d11d81bfa8b232fe482b76462b4324374bdddc1d64"
   },
+  "articles/versions/insurance-for-every-agent.html": {
+   "from": "articles/versions/insurance-for-every-agent.html",
+   "sha256_source": "922c6f3d4d446f5f05f442e01327305a839422be83856deab8167f79b3503f56",
+   "sha256": "6b67c91547b7ed032be7e81ee1f3b3e2b441947fd55be5afb68dda5e391aec4c"
+  },
+  "articles/versions/insurance-for-every-agent.md": {
+   "from": "articles/versions/insurance-for-every-agent.md",
+   "sha256_source": "aaf4514fc432a9b10381991b7caf7ba55e9b00c3b2684ae27a03bd7c1f5b062c",
+   "sha256": "6a84baa620f4a3ec1a02eee3d32e6bd8f044a2e21759beff847ba678b277bd4f"
+  },
   "articles/versions/insuring-agents-from-the-record-up.html": {
    "from": "articles/versions/insuring-agents-from-the-record-up.html",
-   "sha256_source": "4d72e9d494a855a10561a178219f15896f02a14cb067f7c691d6dca9a2f3904e",
-   "sha256": "998085e4be0c98c5a582b55053f673ef65754de7f762b88ec1f4805421bec1a9"
+   "sha256_source": "c08d6ea8b3140298f7b36c4b99541264daa51648b070ec8ba95bae6973f03885",
+   "sha256": "04d28eb2e77b95b44c762c8906190177db8edf5d2b7200c6314090d17cae1342"
   },
   "articles/versions/insuring-agents-from-the-record-up.md": {
    "from": "articles/versions/insuring-agents-from-the-record-up.md",
-   "sha256_source": "1f88b195f6b0709033c8f8e6c3e688e4719b1b46ad70ffafda4ca769af9bd1a4",
-   "sha256": "634b258f1b0b2f99d1156ef8067258359ec5df9cfe9b04ca22536656c38aa64b"
+   "sha256_source": "96f79626bb985f605377c3a78cd81dc81aee7e35a00433c7e33b84e729f4af0d",
+   "sha256": "9c8337e6ea4732f7b348170c8b6526cfb180daa47beadaea0879c0c716768fa8"
   },
   "articles/versions/insuring-agents-from-the-record-up/v1.1.0.html": {
    "from": "articles/versions/insuring-agents-from-the-record-up/v1.1.0.html",
-   "sha256_source": "1424b54d06bd715c2322d850a6e68c34db85c8955bcc48b9524b05e6494a5ba0",
-   "sha256": "bce05f0b5ec75db165fc1f06ecb0b254d31922524bc2d9c4e6b639df6f04ec89"
+   "sha256_source": "1b87eb33f94bfe7891d487e821bcff487f0e0c81f849797b50686d822edc773c",
+   "sha256": "fe14eba7057bacf46797ee218c6134e0c1bbcb5632daf32469a5452f8d6d7d4d"
   },
   "articles/versions/insuring-agents-from-the-record-up/v1.1.0.md": {
    "from": "articles/versions/insuring-agents-from-the-record-up/v1.1.0.md",
-   "sha256_source": "44771b9c5b1a14fb8c6ec55223149f0a1bc2d2a926567637cf5a43e3d901b148",
-   "sha256": "bf5f6b9f52e0ed19019112b1a6793a1d5299910cd35da618f9d7b7e12c486eaa"
+   "sha256_source": "c8a791d1d7c939bffc24b7c89043da8b808fdac821aa1f0b78778b7d6ba30933",
+   "sha256": "bd9f83c90fb1dd74ed1b8d896c013190dfefc15d262060524b2f8c9a3945f0c6"
+  },
+  "articles/versions/insuring-agents-from-the-record-up/v1.2.0.html": {
+   "from": "articles/versions/insuring-agents-from-the-record-up/v1.2.0.html",
+   "sha256_source": "4ecc563a635a78c73b5e965685177917acec2ca5e96cbefc8ff7aee730e796b3",
+   "sha256": "16a63c5588ff9e4e9a6cbf1fbfec5038eb5e002a20cb38d17c1cb5e50dbb32bb"
+  },
+  "articles/versions/insuring-agents-from-the-record-up/v1.2.0.md": {
+   "from": "articles/versions/insuring-agents-from-the-record-up/v1.2.0.md",
+   "sha256_source": "6d6994835bbf6c4d615497c3c25f9b5011bb198640598446e7c6131c7ef37256",
+   "sha256": "057cbac83cdd46043b0c0b8805ddd5287adc29e49c60f894f35d0cedb801dab7"
   },
   "articles/versions/insuring-agents-the-whole-story.html": {
    "from": "articles/versions/insuring-agents-the-whole-story.html",
@@ -45176,23 +45306,33 @@
   },
   "articles/versions/see-the-storm-coming.html": {
    "from": "articles/versions/see-the-storm-coming.html",
-   "sha256_source": "6242f21661b75153a3382531bffbf9547ba54408bd72e1231588780759549263",
-   "sha256": "3da408bf09a30dc2fa9cff3727b8c3cc628c288eb5a91629200d8bbf8b02e3ae"
+   "sha256_source": "e9fe72af91d0958e822f7dc77f7289a69853859748c97ccea7c1c1d9dc5c0fb6",
+   "sha256": "b29d6ee2f7a0a8c9f45f585c3639a22d73c47e441c57582567fbf1798aa7f5d9"
   },
   "articles/versions/see-the-storm-coming.md": {
    "from": "articles/versions/see-the-storm-coming.md",
-   "sha256_source": "86d29c9ec04c9abd41fd779ec539289e1a3a56c3175d161ec7fc7d96c2fa0281",
-   "sha256": "1165feac938b299f9f57d2053af5f390dcc20750078a488533aea90e7a8779fd"
+   "sha256_source": "3ab5229aa3b10973ed6453c9c897568d6eeef0af6c0359894836042d3ee51766",
+   "sha256": "095cf00bd13176b7c592cfde36151c87695f9ee5aa9045d784fe52bdfae905c6"
   },
   "articles/versions/see-the-storm-coming/v1.1.0.html": {
    "from": "articles/versions/see-the-storm-coming/v1.1.0.html",
-   "sha256_source": "607f15302fd80362b7e7e238d31a673fcb578f98459c38cea1cf59c099a81b78",
-   "sha256": "b1132d572a3a8d32bdf31ffb306a5cbcfe9bc16a2302d0e3db0e9dd2191aba6b"
+   "sha256_source": "0b32d0ee5c78cfb07bd29bf43665c0792d82db345c00f9ecea070b1d6e26d09e",
+   "sha256": "8307410a7524fc541d55e87cb47ab14c4d42ee6e641585e93aa0578f5144bd0d"
   },
   "articles/versions/see-the-storm-coming/v1.1.0.md": {
    "from": "articles/versions/see-the-storm-coming/v1.1.0.md",
-   "sha256_source": "f9844be7143bc64a3b2cfa0ebc0d6e3781b4ff3249816cfaa2ac5e7998942c1e",
-   "sha256": "e4aa4e1d813a2b779d972a790387258d11bbaf2d6d6c38d5dc3a403797692865"
+   "sha256_source": "2f081de8902cb08227f970d363fb9b53caa28273f3a63b0673b024dd6a3b0c43",
+   "sha256": "15ba4b452256ebbec9c8d9de77e32f4c62d8e71afcef0dc712543235fb3771db"
+  },
+  "articles/versions/see-the-storm-coming/v1.2.0.html": {
+   "from": "articles/versions/see-the-storm-coming/v1.2.0.html",
+   "sha256_source": "fc0f123edee51fb17b3a5261d0210096c3a88dbe5b129b6ea56ac136962598a1",
+   "sha256": "2d512976f1ab4e80642cc61605e29ff441ee78f4c3f236dbda3e260241c56e74"
+  },
+  "articles/versions/see-the-storm-coming/v1.2.0.md": {
+   "from": "articles/versions/see-the-storm-coming/v1.2.0.md",
+   "sha256_source": "e150bddb73bd2b0bb57f9b7f46cc39b2b35a603710bdaf3d8603467300f2642c",
+   "sha256": "a8ff5bc48449ec49546e3152bb83cf74511fc154811010db5401b9278931bed1"
   },
   "articles/versions/sell-dont-issue.html": {
    "from": "articles/versions/sell-dont-issue.html",
@@ -46113,6 +46253,16 @@
    "from": "articles/versions/start-with-an-interview.md",
    "sha256_source": "6219c2723b067a096ac6fefec9b2f15b9f8af232c3c6ae21e7aa021ea9cb3d8d",
    "sha256": "9d0d87bda9bab3426246de048364f48ad7246e484f8758053318d87d36de867c"
+  },
+  "articles/versions/start-with-the-incidents.html": {
+   "from": "articles/versions/start-with-the-incidents.html",
+   "sha256_source": "f7f20cb0fce599f84447a890fec7ddf5ca148106de107632976c455d777dc38f",
+   "sha256": "3a775de1d95d1b8a590fc0c7d37655b76de8b39d4090f98361554a94fea06e43"
+  },
+  "articles/versions/start-with-the-incidents.md": {
+   "from": "articles/versions/start-with-the-incidents.md",
+   "sha256_source": "a3c627618fe5c031f00c7a45ac24ddeac42cc775cf044b46390ef95109ee4e07",
+   "sha256": "ff06a2b07d2dbc7d908283976fad89744cb1eeb9ab89deabfbc52c9d56935157"
   },
   "articles/versions/starting-agenticcells.html": {
    "from": "articles/versions/starting-agenticcells.html",
@@ -49836,23 +49986,23 @@
   },
   "articles/versions/we-run-on-issues-now.html": {
    "from": "articles/versions/we-run-on-issues-now.html",
-   "sha256_source": "dff8f1e6be67a0cf7c9830bb00db6a3239e0c30c94f09f3f9f79f3f5a12cc1b9",
-   "sha256": "c9ea0237b93ccd56ced682b7d3d080fea1eae14251287a1f15074973f2e269d5"
+   "sha256_source": "c7802e221e1746f13bf0cefc7a0409ba66e2b41d2010fb79859b71ad08ab8f5c",
+   "sha256": "e503676a5a203e7601ef76bb18b001b79f6ed0ea73a417d68aabab5a7021fbfa"
   },
   "articles/versions/we-run-on-issues-now.md": {
    "from": "articles/versions/we-run-on-issues-now.md",
-   "sha256_source": "76e490902d4c99e3d8b1973eb26ef8773977373bd183cd8bfba2fedd60897c91",
-   "sha256": "73dbe90ca2853ae99758c47454ef366fc35c2a5b5cc7620cec1c56ddb04349aa"
+   "sha256_source": "e951657b01e0ccf29204c722128628d6eb8a8256064691fe4ffa96b89fe3eacd",
+   "sha256": "0a369d0399e4bcb508606b0c1005e33a3f9e06ef1bc32f2d0a3352e6e57fa43c"
   },
   "articles/versions/we-run-on-issues-now/v1.1.0.html": {
    "from": "articles/versions/we-run-on-issues-now/v1.1.0.html",
-   "sha256_source": "2d2d61a8185750368c5f8111ef9550edb9bd3821642c858de373be4b90569b9b",
-   "sha256": "ba54579df23ef6308e9e71848a6cfbe4b30f29960fc35ff674d088aaacef4b74"
+   "sha256_source": "10344ec4bf0cef22efafbccb435865071a84829d872082ee6a09c2a5ae2303b7",
+   "sha256": "ee15e716a63a69bb84551119549390e0089801841747b973a5ffa68147a85369"
   },
   "articles/versions/we-run-on-issues-now/v1.1.0.md": {
    "from": "articles/versions/we-run-on-issues-now/v1.1.0.md",
-   "sha256_source": "84bf0c67af409cc6a173039878a8b95671bc9cba6722035e545c518fe9249313",
-   "sha256": "43ff7c748c0c268a5911c59bc5a8711fbdd71952d7c9dc70779362f0dc35c48d"
+   "sha256_source": "b4918dc4f2962561715632251d61349d081a48d6dc7bb04821fce8b9ba31f393",
+   "sha256": "8980ce51bd00e99100be3eada4a5936e6dc354817a56148348c7e33b8f3feaa8"
   },
   "articles/versions/we-use-ai-to-write-the-film.html": {
    "from": "articles/versions/we-use-ai-to-write-the-film.html",
@@ -52101,13 +52251,13 @@
   },
   "articles/who-carries-the-risk.html": {
    "from": "articles/who-carries-the-risk.html",
-   "sha256_source": "ee42649b40fa40e6ecf5a36417748847102bc311f3952720980b7a383d1ff096",
-   "sha256": "d02ac00db93b3da65f36bdf5aed368c8678b4eafac96f30848a01016036b15ed"
+   "sha256_source": "f258a71f9098092545fea6434b43fddb58ef5decd4944884e2a92237d06b3438",
+   "sha256": "eb3eb8c4590633e35e490ac7ebd86700c11a3c10e933cb9a21a3f126d4a65ac2"
   },
   "articles/who-carries-the-risk.md": {
    "from": "articles/who-carries-the-risk.md",
-   "sha256_source": "5396b5589e1b596f3c3c2d34e113fec05d945103909533efb0e3cbd1e240d971",
-   "sha256": "63f4a9e12ac898d9fbfb1926905cdc311f3e84861e9bbd60403601bfe04bac70"
+   "sha256_source": "96b33c9b48af6134725e64b116feaf5d568c2d730ce568d9ae3b68daf45d8edf",
+   "sha256": "6d360dc317f171986fa99e70a244824c051c35f6dda9018c1bedd363e8ba520e"
   },
   "articles/who-creates-the-original.html": {
    "from": "articles/who-creates-the-original.html",
@@ -53069,13 +53219,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "1bce168e52dcff6006991ae264403744a5bb2cb7d35f58e8a6dfde2d61d41d9b",
-   "sha256": "ad7c2bea1e1ac10354e1fc936d27793987bddc1ec2a5ab4e68d109bbaa325ab3"
+   "sha256_source": "d9ad70dae841e833651f5d773869240a03189d4b8e2b19595b4def436a283f50",
+   "sha256": "ce1ff06af8d853a576ab8f95df2652669acee11e71b5885e6dd1f43f7eb242b0"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "00d915b46c5ac294157be949ae03e28528aa8cc24014b7e96e12227cf937bfd8",
-   "sha256": "72277788951e91c3b0926154cb7bf496557d861d978b85c771a6499b7df1bafa"
+   "sha256_source": "842d5acd227551ae80c1ec4752d8d3e739133fe0c46236f0a13a069984ce8e43",
+   "sha256": "469b3792e2cb8c5cfc043c1af6ecec8fba6c88623bf195ef392f17b6247daa75"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -53169,8 +53319,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "561d8473753448c015e0d4119decdf4ca02cbf027bb8f8a8e1a40e8dd673c126",
-   "sha256": "76c884f32167dc43df98b34ff186204abbd35b662525a15f1b932a0c0d239724"
+   "sha256_source": "530b194820c2fcdfbc29ee5a8a32ddbe7f1a97346de005c7fae8dd9ac11921c5",
+   "sha256": "074a65c278060d454df4461b0d0d466ec8f003981b6e6533a47c2a6fcbdc3990"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -54587,6 +54737,11 @@
    "sha256_source": "8179d5f64c616cb7f4d531ca9ebee669c098193b96b3580147bed53bb7051991",
    "sha256": "8179d5f64c616cb7f4d531ca9ebee669c098193b96b3580147bed53bb7051991"
   },
+  "og/insurance-for-every-agent.jpg": {
+   "from": "og/insurance-for-every-agent.jpg",
+   "sha256_source": "c708580f1086fc5fb6488d892ffc8420771657b688a0f5f17068d6fa68f288c9",
+   "sha256": "c708580f1086fc5fb6488d892ffc8420771657b688a0f5f17068d6fa68f288c9"
+  },
   "og/insuring-agents-from-the-record-up.jpg": {
    "from": "og/insuring-agents-from-the-record-up.jpg",
    "sha256_source": "56d36af54d3bda8689e2cffb02352ec5288ea77cb0a4b1b959f14f3c93df1e8d",
@@ -55641,6 +55796,11 @@
    "from": "og/start-with-an-interview.jpg",
    "sha256_source": "fd0a7760df1a2727f6725c89af09cfe988d7e678a56964c36ce4508418fe86a0",
    "sha256": "fd0a7760df1a2727f6725c89af09cfe988d7e678a56964c36ce4508418fe86a0"
+  },
+  "og/start-with-the-incidents.jpg": {
+   "from": "og/start-with-the-incidents.jpg",
+   "sha256_source": "07193a7b0907c8bb61cb9f567632cb9c5dfea022684d58a10222a708b070d3ba",
+   "sha256": "07193a7b0907c8bb61cb9f567632cb9c5dfea022684d58a10222a708b070d3ba"
   },
   "og/starting-agenticcells.jpg": {
    "from": "og/starting-agenticcells.jpg",

@@ -14,6 +14,8 @@ status: published
 
 > **What came next.** On 20 December OpenAI reported a new incident, with a wedding in it. I look at what happened, and ask how many near misses there have been, in [a wedding and an open door](/articles/a-wedding-and-an-open-door.html).
 
+> **Where to start.** Mike Miller asked what a new CISO does first. My answer is [the incidents that are already happening](/articles/start-with-the-incidents.html).
+
 ## In short {#in-short}
 
 - **Potential impact should be a forecast,** made before anything happens, not a judgement reconstructed afterwards.

@@ -10,13 +10,15 @@
 
 # Insuring agents, from the record up: everything we have written and proposed on insurance for AI agents in two months, from a payout for every row to an insurer someone could fund, and why Markus Franz is right that an insurer will want the record
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.1.0, 2 versions](versions/insuring-agents-from-the-record-up.md) · [newsroom v0.14.321](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingriskmandatebehaviour-policieslicence-to-operatemarkus-franzinvestorsconsolidatedarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-14 · [article v1.2.0, 3 versions](versions/insuring-agents-from-the-record-up.md) · [newsroom v0.14.321](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingriskmandatebehaviour-policieslicence-to-operatemarkus-franzinvestorsconsolidatedarticle
 
 ***Abstract:** Markus Franz wrote that insurance is the part of my list he had not put on his map, and may be the part that moves first, because an insurer pricing an agent will want its record: who signed off its work and how often it needed fixing. I agree, and since October we have written that record down in the open. This article brings it together as a guided tour. An agent's behaviour policy can be read as an insurance policy, priced row by row, where only enforced controls lower the premium and what it does not name is not covered. Several companies already sell AI agent cover, and none we found prices per row. The vendor should carry a share of each row. And there is a company to build: a managing agent in London first, raising once for the cover it means to sell. £10 million backs about £94 million to £188 million of cover. If you fund insurers, this is the proposal.*
 
 What an insurer will read: who signed off, how often it needed fixing, what it can reach, which controls held.
 
 **What came next.** Markus Franz asked what an insurer would want to see when an editor's correction becomes a rule. [The record behind a rule](the-record-behind-a-rule.md) is the answer, and [two loops in this newsroom](two-loops-in-this-newsroom.md) reads our own record the same way.
+
+**Too many agents to insure?** Craig A. Linton thinks so. [My reply](insurance-for-every-agent.md) is that the number is the reason to do it.
 
 ## In short
 
@@ -184,6 +186,7 @@ Agents & policy[This article as a graph →](graphs.md#insuring-agents-from-the-
 
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](the-record-behind-a-rule.md) What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](two-loops-in-this-newsroom.md) The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.
+- ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](insurance-for-every-agent.md) Craig A. Linton says agents are too many to underwrite one by one. My reply: that is why each one needs its own insurance.
 - [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](five-predictions-on-a-wardley-map.md) Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.
 - [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](give-your-agents-a-licence.md) Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.
 - [A payout for every row: underwriting an agent behaviour policy, where each risk it names has its own limit, each enforced control lowers the premium, and what it does not name is not covered](a-payout-for-every-row.md) Underwriting an agent behaviour policy row by row: a limit per named risk, a lower premium per enforced control, and no cover for what is not named.
@@ -200,6 +203,7 @@ Agents & policy[This article as a graph →](graphs.md#insuring-agents-from-the-
 
 ### Continued by
 
+- ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](insurance-for-every-agent.md) Craig A. Linton says agents are too many to underwrite one by one. My reply: that is why each one needs its own insurance.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](the-record-behind-a-rule.md) What would an insurer want to see when an editor's correction becomes a rule for an agent? Nine things, with an example record.
 - [Every agent on the map needs a licence: Alan Lin's count of insurance's AI agents, why every one of them makes decisions, and why behaviour policies and a licence to operate come before the insurance](every-agent-on-the-map-needs-a-licence.md) 31 of 133 insurance startups are agent-native, on the calls and claim files. Every one makes decisions, so each needs a licence and a behaviour policy first.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](a-trusted-brand-is-a-record.md) A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.

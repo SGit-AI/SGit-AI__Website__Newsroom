@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-23 | published | 2,656 | first published | this release | [current](../dear-github-a-key-for-every-agent.md) |
+| **v1.0.0** | 2026-12-23 | published | 2,656 | first published | [`5b0fb79ef`](https://github.com/SGit-AI/SGit-AI__Website/commit/5b0fb79ef69be605ce1d4039592257327f6482ec) | [current](../dear-github-a-key-for-every-agent.md) |
 
 [← Back to the article](../dear-github-a-key-for-every-agent.md) · [All articles](../index.md)
 

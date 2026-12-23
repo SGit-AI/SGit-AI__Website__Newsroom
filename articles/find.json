@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 240,
+   "count": 242,
    "secondary_count": 188,
    "series": [
     "nadella-answer",
@@ -179,17 +179,17 @@
     }
    ],
    "count": 169,
-   "secondary_count": 111,
+   "secondary_count": 113,
    "series": [
     "startup-loop"
    ]
   }
  ],
  "topics_today": {
-  "agents-and-policy": 453,
+  "agents-and-policy": 454,
   "vaults-and-method": 166,
-  "news-and-evidence": 127,
-  "startups-and-strategy": 312,
+  "news-and-evidence": 128,
+  "startups-and-strategy": 314,
   "graphs-and-knowledge": 58,
   "site-and-engineering": 206
  },
@@ -391,18 +391,18 @@
     ],
     [
      "licence-to-operate",
-     30
+     31
     ],
     [
      "insurance",
-     16
+     17
     ],
     [
      "liability",
      9
     ]
    ],
-   "count": 67
+   "count": 68
   },
   {
    "id": "threat-modelling",
@@ -535,7 +535,7 @@
    "absorbs": [
     [
      "incidents",
-     5
+     6
     ],
     [
      "resilience",
@@ -562,7 +562,7 @@
      1
     ]
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "identity-and-secrets",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   731,
+   733,
    "format"
   ],
   [
    "agents",
-   334,
+   335,
    "too broad to choose from"
   ],
   [
@@ -1787,7 +1787,7 @@
   ],
   [
    "riskmandate",
-   102,
+   103,
    "product"
   ],
   [
@@ -2113,7 +2113,7 @@
   ],
   [
    "agentic-teams",
-   3
+   4
   ],
   [
    "agentic-workers",
@@ -2477,7 +2477,7 @@
   ],
   [
    "behaviour-policies",
-   54
+   55
   ],
   [
    "behaviour-policy",
@@ -2761,7 +2761,7 @@
   ],
   [
    "ciso",
-   6
+   7
   ],
   [
    "citizen-developer",
@@ -3173,7 +3173,7 @@
   ],
   [
    "cybersecurity",
-   4
+   5
   ],
   [
    "cybersecurity-market",
@@ -3720,6 +3720,10 @@
    3
   ],
   [
+   "first-90-days",
+   1
+  ],
+  [
    "first-principles",
    1
   ],
@@ -4101,7 +4105,7 @@
   ],
   [
    "incident-response",
-   4
+   5
   ],
   [
    "incumbents",
@@ -4125,7 +4129,7 @@
   ],
   [
    "insuring-agents",
-   7
+   8
   ],
   [
    "integration",
@@ -4341,6 +4345,10 @@
   ],
   [
    "layoffs",
+   1
+  ],
+  [
+   "leadership",
    1
   ],
   [
@@ -4609,6 +4617,10 @@
   ],
   [
    "methodology",
+   1
+  ],
+  [
+   "metr",
    1
   ],
   [
@@ -5042,6 +5054,10 @@
   [
    "ownership",
    2
+  ],
+  [
+   "p3-as-p1",
+   1
   ],
   [
    "pack-mode",
@@ -6093,7 +6109,7 @@
   ],
   [
    "spreadsheets",
-   3
+   4
   ],
   [
    "squads",
@@ -6429,7 +6445,7 @@
   ],
   [
    "underwriting",
-   7
+   8
   ],
   [
    "unfair-terms",
@@ -7107,21 +7123,85 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 641,
+   "analysis": 642,
    "business-plan": 6,
    "rfc": 1,
-   "response": 37,
+   "response": 38,
    "how-to": 23,
    "interview": 3,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1532,
-  "uses": 6753,
-  "singletons": 840
+  "distinct": 1536,
+  "uses": 6772,
+  "singletons": 844
  },
  "articles": {
+  "start-with-the-incidents": {
+   "desk": "security",
+   "desk2": "strategy",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next Strategy & startups 2",
+   "tags": [
+    "incidents"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2312,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "The question",
+    "Why not one of the five",
+    "They are already happening",
+    "The team",
+    "What the agents do",
+    "Run the small ones as if they were big",
+    "The first 30 days",
+    "What I assumed",
+    "When I would do something else",
+    "Limits",
+    "Sources"
+   ]
+  },
+  "insurance-for-every-agent": {
+   "desk": "security",
+   "desk2": "strategy",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 5, next Strategy & startups 1",
+   "tags": [
+    "risk-acceptance"
+   ],
+   "products": [
+    "riskmandate"
+   ],
+   "series": [],
+   "format": "response",
+   "format_label": "Answer",
+   "format_by": "title or teaser says \"a reply to\"",
+   "words": 2484,
+   "minutes": 11,
+   "headings": [
+    "In short",
+    "What Craig wrote",
+    "The facts behind it",
+    "The size is the reason",
+    "Large numbers are normal in insurance",
+    "And yes, spreadsheets",
+    "What has to exist first",
+    "Where Craig is right",
+    "What could prove me wrong",
+    "The state of things today",
+    "Limits",
+    "Sources"
+   ]
+  },
   "four-accounts-one-list": {
    "desk": "security",
    "desk2": "building",

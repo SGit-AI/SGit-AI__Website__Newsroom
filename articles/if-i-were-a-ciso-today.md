@@ -128,6 +128,10 @@ Agents & policyStartups & strategyNews & evidence[This article as a graph →](g
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](software-needs-a-grant-too.md) Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.
 - [Accountable all the way up: a reply to Yair Millenbach on naming a human owner, and the fractal workflow that takes each risk from operator to board](accountable-all-the-way-up.md) A reply to Yair Millenbach: every agent needs a named human owner, and every risk a chain of acceptances from the operator to the board.
 
+### Continued by
+
+- ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](start-with-the-incidents.md) A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 699 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=699)
