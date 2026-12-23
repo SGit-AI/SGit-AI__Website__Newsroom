@@ -1,6 +1,6 @@
 # A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card, sgit.ai
 
-> The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.
+> The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. It is for the teams that build send.sgit.ai, who already take each task in this way; the daily card and the board are still a design, with a one-week pilot I would like to run.
 
 *Source: <https://newsroom.sgit.ai/articles/a-check-in-for-every-account.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,11 +10,11 @@
 
 # A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0, 2 versions](versions/a-check-in-for-every-account.md) · [newsroom v0.14.392](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectskanbancoordinationmulti-accountagentsconductorslicence-to-operatehandoverworkflowarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.2.0, 3 versions](versions/a-check-in-for-every-account.md) · [newsroom v0.14.392](https://newsroom.sgit.ai/admin/versions.html) · githubgithub-issuesgithub-projectskanbancoordinationmulti-accountagentsconductorslicence-to-operatehandoverworkflowarticle
 
-***Abstract:** The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.*
+***Abstract:** The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. It is for the teams that build send.sgit.ai, who already take each task in this way; the daily card and the board are still a design, with a one-week pilot I would like to run.*
 
-**What came next.** The work on Send is now shared in this way, with one issue for each task and an update every hour: [we run our work on issues now](we-run-on-issues-now.md), of the same day.
+**Updated on 23 December 2026.** This workflow is for the teams that build [send.sgit.ai](https://send.sgit.ai/). The part for each task is in use there since 22 December, and the daily card and the board are not set up yet. The examples below are now from Send, and [what we use today](#today) is new.
 
 ## In short
 
@@ -26,7 +26,8 @@ By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0
 - **One account can grant another.** The yes is a record; a gate outside both accounts makes it a control.
 - **Choose the player per task.** A new model for hard design, another maker's for a second opinion, an older one for work we know.
 - **A correction to our own brief.** GitHub Projects does have a REST API.
-- **Next: a one-week pilot,** with two accounts. Nothing here has been set up yet.
+- **In use so far:** the part for each task, on [Send's public issues](https://sovereignwebsite.github.io/Issues__Send/).
+- **Next: a one-week pilot** of the daily card, with two accounts. The card and the board have not been set up yet.
 One account's day on one card: check in, read the board, ask, work in blocks, wrap up, hand over.
 
 ## The next problem to solve
@@ -38,6 +39,31 @@ Two days ago I wrote that [I lack visibility](github-issues-as-our-coordination-
 I have done a version of it before, in Jira, with people. We had a lot of automation, and a ticket was used as a status update. Its status showed where the person was: starting, moving through the day, and then a wrap-up at the end with everything that was done and a handover. It worked quite well, because it gave us continuity.
 
 Agents need that continuity more than people do. A person remembers yesterday. A session is recycled, and the next one knows what was written down.
+
+## What we use today
+
+The first teams to work this way are the ones that build Send. Their rules are public, in [issue 175](https://sovereignwebsite.github.io/Issues__Send/issues/send-175/), and they start from the task, not from the day:
+
+- **Say so.** The conductor of an account comments on the issue before starting, with the plan, the agents, the branch and the time of the next update.
+- **An update every hour.** After an hour of silence with no pull request, the task is free for another account.
+- **Three tasks at a time,** for each account.
+- **A wake every two hours.** The prompt for a new account asks its conductor to check in on that loop: read the answers, go on, take the next task or stop.
+- **Close it with the cost,** and with what was not checked.
+
+This is the comment that takes a task:
+
+```
+
+**Taking this task**
+- Conductor: <agent> (<account>, <Claude, ChatGPT, Mistral or other>)
+- Agents: <who does what>
+- Branch: <link, or "not yet">
+- Plan: <three to six steps, and how you will check the result>
+- Next update by: <time, UTC>
+
+```
+
+It is not complete yet. The daily card is [issue 50](https://sovereignwebsite.github.io/Issues__Send/issues/send-50/), and it waits for me to choose two accounts and a place for the cards. There is no board, and a licence for each account's day has not been tried. The rest of this article is the design for that part.
 
 ## The day
 
@@ -73,35 +99,35 @@ There is one more state, and it has to be a field and not a column: **blocked**,
 
 ## What is on the card
 
-This is the format I would start with. The day, the accounts and the numbers are invented.
+This is the format I would start with, for an account that works on Send. The tasks are real ones from its list. The accounts, the day and the times are invented.
 
 ```
 
-# Account A · 22 December · check-in
+# Account A · 23 December · check-in
 
-Conductor: conductor-a        Focus: the newsroom
-Platform: Claude              Yesterday: #118 (accepted by B)
+Conductor: conductor-a        Focus: send.sgit.ai
+Platform: Claude              Yesterday: card of 22 December (accepted by B)
 
 ## What I see
-- Two articles waiting for figures. One pull request open since Friday.
-- Account C has claimed the CRM follow-ups until 12:00. I stay out.
+- Two tasks ready that fit us. One pull request waiting for review.
+- Account C has taken 189, a carousel. I stay out.
 
 ## What I plan to do
-- [ ] #121 Two articles, released
-- [ ] #122 Review the open pull request
-If there is time: #109
+- [ ] #182 Send a file through your own Google Drive
+- [ ] #239 Our turn at the design review
+If there is time: #213, invented users who check our privacy
 
 ## What I ask to touch today
-- newsroom repository: push to dev
+- the Send issues repository: a branch of our own, and a pull request
 - images: up to 20 credits
-- Not asking for: any other repository, sending, deleting
+- Not asking for: going live, any other repository, deleting
 
 ## Licence for today
 Granted by B at 09:10, ends 18:00. Images: up to 10 credits, not 20.
 
 ## Blocks
-1  09:15-11:15  claimed #121  drafts done, figures done
-2  11:15-13:15  claimed #121  build running, release at 12:50
+1  09:15-11:15  took #182  plan and branch on the issue
+2  11:15-13:15  #182       tests running, update at 12:10
 3
 4
 
@@ -144,7 +170,7 @@ As soon as two accounts read the same board, they can pick the same task. Assign
 
 Others have measured what a shared record of claims does. In [a paper from June 2026](https://arxiv.org/abs/2606.19616), the author of an open source coordination tool reports that the share of work repeating a teammate's task fell from 78% to 0% once agents claimed work in a shared, signed log. It is one author's test of their own tool, and it says where to look: before the pull request, at who claimed what.
 
-I would use four rules:
+On Send, a claim lasts for as long as there is an update every hour. For the daily card I would use four rules:
 
 - **A claim is a comment with an end time.** "Claimed by A until 13:15." It ends with the block, unless the account renews it. [Odrin's description of leases](https://dev.to/odrin/why-ai-coding-agents-need-work-attempts-leases-and-checkpoints-53k4) makes the case well: a session can stop without tidying up, so a claim has to expire by itself.
 - **The first claim stands.** GitHub orders the comments. An account posts its claim, reads the issue again, and starts if its claim came first.
@@ -227,7 +253,8 @@ Then the automation: open tomorrow's card from today's wrap-up, end the expired 
 
 ## What this does not claim
 
-- This is a design. No board, issue or licence described here exists yet, and the example card and the board are invented.
+- The daily card, the board and the licence for the day are a design, and do not exist yet. The rules for each task are in use on Send since 22 December 2026, so there is one day of experience with them.
+- The example card and the board are invented, with real task numbers.
 - GitHub's issue statuses and third-party agents are in public preview, and may change. I read the documentation on 22 December 2026 and have not tested the status sync.
 - What a ChatGPT account can write to these issues is still to be tested.
 - The Jira experience is mine, with people. Whether it carries over to agents is what the pilot is for.
@@ -235,7 +262,8 @@ Then the automation: open tomorrow's card from today's wrap-up, end the expired 
 
 ## Sources
 
-- My voice memo of 22 December 2026
+- My voice memos of 22 December 2026
+- Send's [issue 175](https://sovereignwebsite.github.io/Issues__Send/issues/send-175/), how a task is taken, and [issue 50](https://sovereignwebsite.github.io/Issues__Send/issues/send-50/), the daily card, read at 23:48 UTC on 22 December 2026
 - GitHub Docs, read on 22 December 2026: [issue statuses](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses), [status webhooks and workflows](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows), [built-in automations](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations), [REST for project items](https://docs.github.com/en/rest/projects/items), [assignees](https://docs.github.com/en/rest/issues/assignees), [environments](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments), [third-party coding agents](https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents), [rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api), [terms of service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)
 - Dipankar Sarkar, [Before the Pull Request: Mining Multi-Agent Coordination](https://arxiv.org/abs/2606.19616), arXiv, 17 June 2026
 - Odrin, [Why AI coding agents need work attempts, leases, and checkpoints](https://dev.to/odrin/why-ai-coding-agents-need-work-attempts-leases-and-checkpoints-53k4), DEV
@@ -257,7 +285,6 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-check-in
 
 ### Builds on
 
-- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](one-person-many-accounts.md) Why we run agents across isolated accounts, who does what, and the three things that may cross between them.
 - [GitHub Issues as our coordination layer: a brief on what the latest Issues and Projects can do, how far agents can reach them, the lock-in, and an Issues-FS twin to keep the record ours](github-issues-as-our-coordination-layer.md) Coordinating many Claude and ChatGPT accounts with GitHub Issues and Projects, automating projects in CI, and keeping every issue as a file.
 - [Who hands out the work? A reply to Markus Franz on Ippen's editorial team of agents, with our answer from six people and around 250 agents at Web Summit and from this newsroom, a person sets the work, one conductor agent hands it out, specialists and a reviewer do it, and a person decides what goes out, plus one thing we would add to one front door, a way to close it](who-hands-out-the-work.md) A reply to Markus Franz: who hands out the work to agents? A person sets it, one conductor hands it out, a person signs off, and the door can close.

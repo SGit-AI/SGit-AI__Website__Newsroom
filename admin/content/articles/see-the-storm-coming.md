@@ -12,6 +12,8 @@ status: published
 
 !shot inc-hero.webp | images/ | See the storm coming: the forecast on the screen, and the town already preparing. | figure
 
+> **What came next.** On 20 December OpenAI reported a new incident, with a wedding in it. I look at what happened, and ask how many near misses there have been, in [a wedding and an open door](/articles/a-wedding-and-an-open-door.html).
+
 ## In short {#in-short}
 
 - **Potential impact should be a forecast,** made before anything happens, not a judgement reconstructed afterwards.

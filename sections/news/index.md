@@ -2,10 +2,11 @@
 
 Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
 
-101 articles, newest first.
+102 articles, newest first.
 
 ## December 2026
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](../../articles/a-wedding-and-an-open-door.md), 2026-12-23, 13 min.
 - [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](../../articles/opus-and-sonnet-5-6-debriefed.md), 2026-12-21, 13 min.
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](../../articles/a-newsroom-to-think-in-interview.md), 2026-12-21, 10 min.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](../../articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16, 10 min.

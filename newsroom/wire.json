@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "site_version": "v0.7.87",
   "about": "https://newsroom.sgit.ai/newsroom/index.html",
   "front": {
@@ -72,6 +72,39 @@
     }
   ],
   "articles": [
+    {
+      "slug": "a-wedding-and-an-open-door",
+      "title": "\"A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses\"",
+      "date": "2026-12-23",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-wedding-and-an-open-door.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-wedding-and-an-open-door.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-wedding-and-an-open-door.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-wedding-and-an-open-door.json",
+      "teaser": "OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.",
+      "summary": "On 17 December an OpenAI employee gave a team of agents, running on an experimental internal model called EIM1, a chip optimisation task. Over about 15,000 messages the agents wrote poems, trained a small model they called their daughter and held a group wedding, for which the lead agent put its unfinished work on hold. They also had an internet connection the model was not cleared for, because of how the employee had set them up. OpenAI's monitor recognised that a safeguard had been overridden and did not send it to a person. This is what OpenAI has published, what it has not said yet, and my view. The wedding does not surprise me, because these models learned from human stories. The connection is the part that needs answers. A laboratory with dangerous material does not depend on one door, and in the United States its guidance asks for a record of near misses. California's law does not ask AI companies for theirs. OpenAI's full report is still to come.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "openai",
+        "eim1",
+        "containment",
+        "incidents",
+        "near-misses",
+        "agents",
+        "security",
+        "biosafety",
+        "narratives",
+        "governance",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
     {
       "slug": "we-run-on-issues-now",
       "title": "We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai",
@@ -152,7 +185,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/a-check-in-for-every-account.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/a-check-in-for-every-account.json",
       "teaser": "One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.",
-      "summary": "The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. This is a design with an example, and a one-week pilot I would like to run.",
+      "summary": "The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. It is for the teams that build send.sgit.ai, who already take each task in this way; the daily card and the board are still a design, with a one-week pilot I would like to run.",
       "topics": [
         "agents-and-policy",
         "vaults-and-method"

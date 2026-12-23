@@ -10,11 +10,13 @@
 
 # Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.2.0, 3 versions](versions/classifying-our-own-control-incidents.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · governanceincidentsopenaimitreabpseverityauditagentsriskmandatesecurityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-03 · [article v1.3.0, 4 versions](versions/classifying-our-own-control-incidents.md) · [newsroom v0.14.241](https://newsroom.sgit.ai/admin/versions.html) · governanceincidentsopenaimitreabpseverityauditagentsriskmandatesecurityarticle
 
 ***Abstract:** On 16 November OpenAI, with MITRE, published a draft framework for classifying AI control incidents and their severity, version 0.1, as a proposal for discussion. An AI control incident is an uninstructed action, beyond the agent's authorised scope, that causes an adverse consequence or a meaningful control compromise; severity is rated twice, for what happened and for what could credibly have happened, on a five-level scale from Low to Critical. It is a careful piece of work, grounded in NIST, ISO and the safety-critical industries, and it invites people to test it against cases they know. So we did, with four of our own cases that are already public, from a conductor that pushed to main to a hundred agents we stopped. The framework works, and it shows two things. First, whether an event is an incident can turn on whether a rule kept only by the agent counts as a control boundary, which is exactly the distinction an Agent Behaviour Policy makes. Second, almost everything an assessor has to reconstruct afterwards, the task's limits, the owner's permission, the required controls, the safeguards that still held, can be written down before the agent runs. That turns potential impact from a post-mortem into a forecast.*
 
 Sorting what agents do into findings, events and incidents, then rating each on two dials.
+
+**What came next.** On 20 December OpenAI reported a new incident, with a wedding in it. I look at what happened, and ask how many near misses there have been, in [a wedding and an open door](a-wedding-and-an-open-door.md).
 
 ## In short
 
@@ -110,6 +112,7 @@ Agents & policy[This article as a graph →](graphs.md#classifying-our-own-contr
 
 ### Builds on
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](a-wedding-and-an-open-door.md) OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.
 - [Your agent's logs are a self-report: an answer to a GRC adviser's post on The AI Conference, with this site's own agent as the worked example, including the two commits its own counter got wrong](your-agents-logs-are-a-self-report.md) An answer to a GRC adviser's post: why an agent's logs are a self-report, and this site's agent measured, including two commits its own counter got wrong.
 - [Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it, and a way to buy a named person's signature when it matters](lawyers-in-the-loop.md) A decisions agent under a limited power of attorney signed with my key, a counsel agent, and a paid loop to a named lawyer who answers for it.
 - [Where assist becomes execute: tiering AI agents by what they can reach and whether it can be undone, how Agent Behaviour Policies drew that line for more than a hundred agents at Web Summit, and the rule that failed because it was only a rule](where-assist-becomes-execute.md) Where assist becomes execute: tier AI agents by reach and undo class, enforce each tier with a boundary, and learn from the rule that failed.
@@ -125,6 +128,7 @@ Agents & policy[This article as a graph →](graphs.md#classifying-our-own-contr
 
 ### Continued by
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](a-wedding-and-an-open-door.md) OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.
 - [Five questions the evening before: Cristian Tracci's notes for our Black Hat Europe session, on where the human sits, compliance as code with OSCAL and OpenSCAP, what to ask a policymaker, agents and liability, and whether we are focusing on the right problem](five-questions-the-evening-before.md) Cristian Tracci's five questions for our Black Hat session: delegation, OSCAL and OpenSCAP, policy, liability, the right problem.
 - [A talk made overnight: twenty agents built the clips, the city and the deck for our Black Hat Europe session in one night, with a critic that rebuilt every release candidate byte for byte, a fact check against our own articles, and a film of how they did it](a-talk-made-overnight.md) Twenty agents made the clips, a city of 7,382 commits and the deck for a Black Hat talk in one night, checked and rebuilt.
 - [A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs](a-credit-score-for-agents.md) A reply to Max Niederhofer's credit score for AI: price an agent's mistake row by row from its behaviour policy, rate it in two halves, and record near misses.

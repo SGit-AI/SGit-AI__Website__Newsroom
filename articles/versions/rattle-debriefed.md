@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-22 | minor | 3,055 | +32 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](rattle-debriefed/v1.1.0.md) · [current](../rattle-debriefed.md) |
+| **v1.1.0** | 2026-12-22 | minor | 3,055 | +32 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`bd02090fa`](https://github.com/SGit-AI/SGit-AI__Website/commit/bd02090fa30c2f7104a50279b776e116bcceb0e5) | [what changed](rattle-debriefed/v1.1.0.md) · [current](../rattle-debriefed.md) |
 | **v1.0.0** | 2026-12-22 | published | 3,023 | first published | [`e1a9ff774`](https://github.com/SGit-AI/SGit-AI__Website/commit/e1a9ff77418cc690fd7c093c1f70a160957d428d) |  |
 
 [← Back to the article](../rattle-debriefed.md) · [All articles](../index.md)

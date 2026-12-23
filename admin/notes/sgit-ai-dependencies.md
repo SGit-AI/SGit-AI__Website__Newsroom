@@ -4,15 +4,15 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2343 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 3015 | 8656 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5606 | 34837 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2346 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 3017 | 8659 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5610 | 34860 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 262 | 740 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2693 × `sgit.ai/about/index.html`
-- 1370 × `sgit.ai/about/index.md`
+- 2694 × `sgit.ai/about/index.html`
+- 1371 × `sgit.ai/about/index.md`
 - 252 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 164 × `pki.sgit.ai/`
@@ -24,7 +24,7 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 - 52 × `sgit.ai/docs/credentials.html`
 - 52 × `sgit.ai/network/index.html`
 - 50 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
-- 49 × `sgit.ai//about/index.html`
+- 50 × `sgit.ai//about/index.html`
 - 48 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
 - 48 × `sgit.ai/security/index.html`
 - 46 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
@@ -188,6 +188,7 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/agentics-ready-to-sell.html` (27)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/every-risk-is-already-accepted.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/three-linkedin-pages.html` (26)
+- `desks/vaults.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/ids.json` (25)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/pki-everywhere.html` (25)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-scripted-talk.html` (25)
@@ -198,4 +199,3 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/what-sgit-is.html` (24)
 - `.claude/worktrees/agent-a7117ecf745e6b927/newsroom-api/map.json` (24)
 - `newsroom-api/map.json` (24)
-- `.claude/worktrees/agent-a7117ecf745e6b927/articles/a-tangent-that-shipped.html` (23)

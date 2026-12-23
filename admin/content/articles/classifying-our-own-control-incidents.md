@@ -12,6 +12,8 @@ status: published
 
 !shot cin-hero.webp | images/ | Sorting what agents do into findings, events and incidents, then rating each on two dials. | figure
 
+> **What came next.** On 20 December OpenAI reported a new incident, with a wedding in it. I look at what happened, and ask how many near misses there have been, in [a wedding and an open door](/articles/a-wedding-and-an-open-door.html).
+
 ## In short {#in-short}
 
 - **A common language for when agents go wrong.** OpenAI and MITRE's draft, v0.1 of 16 November, defines AI control incidents and rates their severity.

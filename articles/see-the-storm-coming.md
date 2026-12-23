@@ -10,11 +10,13 @@
 
 # See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-04 · [article v1.0.0](versions/see-the-storm-coming.md) · [newsroom v0.14.245](https://newsroom.sgit.ai/admin/versions.html) · incidentsincident-responseriskforecastingweatheragentsabpsecurityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-04 · [article v1.1.0, 2 versions](versions/see-the-storm-coming.md) · [newsroom v0.14.245](https://newsroom.sgit.ai/admin/versions.html) · incidentsincident-responseriskforecastingweatheragentsabpsecurityarticle
 
 ***Abstract:** Yesterday, classifying our own agent incidents against OpenAI and MITRE's draft framework, I wrote that an Agent Behaviour Policy turns potential impact from a post-mortem into a forecast. That line deserves its own article, because it joins two things I have argued for years. The first is how I run incidents: P3s as P1s, because a near miss and a disaster have the same causes and the only difference is luck, and incidents are the best time to fix things. The second is weather. A weather service does not wait for the storm to land before it says anything; it forecasts what the storm could do and how likely that is, and people change their plans. Potential impact should work the same way. And it follows that the real major incident is not the storm with the biggest impact. It is the one that hit you without warning, because nobody saw it coming, nobody prepared, and nobody made a conscious decision about it.*
 
 See the storm coming: the forecast on the screen, and the town already preparing.
+
+**What came next.** On 20 December OpenAI reported a new incident, with a wedding in it. I look at what happened, and ask how many near misses there have been, in [a wedding and an open door](a-wedding-and-an-open-door.md).
 
 ## In short
 
@@ -127,6 +129,7 @@ Agents & policy[This article as a graph →](graphs.md#see-the-storm-coming)
 
 ### Builds on
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](a-wedding-and-an-open-door.md) OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.
 - [Classifying our own control incidents: OpenAI and MITRE's draft framework for AI control incidents, tested against four cases from our agent teams that are already public, and why the scope it asks assessors to reconstruct afterwards should be written down before anything happens](classifying-our-own-control-incidents.md) OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.
 - [Every risk is already accepted. The only question is by whom, and for how long.](every-risk-is-already-accepted.md) A risk exists the moment the exposure does, so somebody is already carrying it; the only questions worth asking are who has accepted it and until when.
 - [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](assume-they-get-in.md) If an AI agent's credentials were exposed, what could they unlock? How we design our agents so the answer is very little.
@@ -134,6 +137,7 @@ Agents & policy[This article as a graph →](graphs.md#see-the-storm-coming)
 
 ### Continued by
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](a-wedding-and-an-open-door.md) OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.
 - [The identity lost at the gate: a single git push gave code execution on GitHub's storage servers, what GitHub did well in response, and the questions an incident like this should answer, from architecture and detection to what could have happened and who was told](the-identity-lost-at-the-gate.md) One git push gave code execution on GitHub's storage servers. GitHub responded well; the harder questions are about identity, detection and who was told.
 - [The implied mandate: when nobody has written down what an agent is for, its reach is its mandate, so the first question to answer is what my agents can do right now, and the policy that follows has to be primitives with an ID and parameters, enforced outside the model](the-implied-mandate.md) When nobody has written an agent's mandate, its reach is its mandate: map it, react, limit it with primitives held outside the model.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.

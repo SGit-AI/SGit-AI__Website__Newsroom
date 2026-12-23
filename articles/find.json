@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 237,
+   "count": 238,
    "secondary_count": 188,
    "series": [
     "nadella-answer",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 94,
-   "secondary_count": 69,
+   "secondary_count": 70,
    "series": [
     "reading-meter",
     "local-news",
@@ -186,9 +186,9 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 450,
+  "agents-and-policy": 451,
   "vaults-and-method": 165,
-  "news-and-evidence": 126,
+  "news-and-evidence": 127,
   "startups-and-strategy": 312,
   "graphs-and-knowledge": 58,
   "site-and-engineering": 205
@@ -275,7 +275,7 @@
     ],
     [
      "containment",
-     3
+     4
     ],
     [
      "observability",
@@ -286,7 +286,7 @@
      2
     ]
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "prompt-injection",
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     67
+     68
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 71
+   "count": 72
   },
   {
    "id": "ai-governance",
@@ -465,7 +465,7 @@
     ],
     [
      "governance",
-     42
+     43
     ],
     [
      "ai-bcf",
@@ -492,7 +492,7 @@
      1
     ]
    ],
-   "count": 50
+   "count": 51
   },
   {
    "id": "regulation",
@@ -535,7 +535,7 @@
    "absorbs": [
     [
      "incidents",
-     4
+     5
     ],
     [
      "resilience",
@@ -543,7 +543,7 @@
     ],
     [
      "near-misses",
-     1
+     2
     ],
     [
      "second-stories",
@@ -562,7 +562,7 @@
      1
     ]
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "identity-and-secrets",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   728,
+   729,
    "format"
   ],
   [
    "agents",
-   331,
+   332,
    "too broad to choose from"
   ],
   [
@@ -2498,6 +2498,10 @@
   [
    "billing",
    5
+  ],
+  [
+   "biosafety",
+   1
   ],
   [
    "bitwarden",
@@ -3458,6 +3462,10 @@
   [
    "education",
    9
+  ],
+  [
+   "eim1",
+   1
   ],
   [
    "elevenlabs",
@@ -4748,6 +4756,10 @@
    1
   ],
   [
+   "narratives",
+   1
+  ],
+  [
    "natural-language-policy",
    1
   ],
@@ -4937,7 +4949,7 @@
   ],
   [
    "openai",
-   3
+   4
   ],
   [
    "openness",
@@ -7091,7 +7103,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 638,
+   "analysis": 639,
    "business-plan": 6,
    "rfc": 1,
    "response": 37,
@@ -7101,11 +7113,43 @@
   }
  },
  "raw_tags": {
-  "distinct": 1528,
-  "uses": 6719,
-  "singletons": 838
+  "distinct": 1531,
+  "uses": 6730,
+  "singletons": 840
  },
  "articles": {
+  "a-wedding-and-an-open-door": {
+   "desk": "security",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 9, next The future of news 1",
+   "tags": [
+    "blast-radius",
+    "incidents",
+    "threat-modelling",
+    "ai-governance"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 3054,
+   "minutes": 13,
+   "headings": [
+    "In short",
+    "What happened",
+    "The wedding does not surprise me",
+    "The connection is the story",
+    "It is not the first time",
+    "How many near misses?",
+    "The questions I would ask",
+    "My comment, in short",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "we-run-on-issues-now": {
    "desk": "building",
    "desk2": "vaults",
@@ -7185,11 +7229,12 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 3288,
-   "minutes": 14,
+   "words": 3635,
+   "minutes": 16,
    "headings": [
     "In short",
     "The next problem to solve",
+    "What we use today",
     "The day",
     "One card, four states",
     "What is on the card",
