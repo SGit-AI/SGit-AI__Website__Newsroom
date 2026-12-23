@@ -10,9 +10,11 @@
 
 # We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.0.0](versions/we-run-on-issues-now.md) · [newsroom v0.14.393](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0, 2 versions](versions/we-run-on-issues-now.md) · [newsroom v0.14.393](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
 
 ***Abstract:** Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.*
+
+**What came next.** A day later, four AI accounts work from this list. [How we work now](four-accounts-one-list.md), step by step, and what gets in the way.
 
 ## In short
 
@@ -199,6 +201,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#we-run-
 
 ### Builds on
 
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](four-accounts-one-list.md) Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 - [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](paying-after-the-value.md) Most purchases are bets on future value; a reading balance that can go negative asks for payment when the value is already in view.
 - [How to run synthetic users on your own site: five people who do not exist, a browser, and an afternoon](how-to-run-synthetic-users.md) Five invented users, a model reading screenshots, and a real browser: how to run synthetic users, from three studies.
@@ -208,6 +211,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#we-run-
 
 ### Continued by
 
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](four-accounts-one-list.md) Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 
 [All articles](index.md) · [All graphs](graphs.md)

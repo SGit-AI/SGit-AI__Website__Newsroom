@@ -55,6 +55,407 @@
   ],
   "articles": [
     {
+      "slug": "four-accounts-one-list",
+      "title": "\"Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next\"",
+      "date": "2026-12-23",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/four-accounts-one-list.html",
+      "markdown": "https://newsroom.sgit.ai/articles/four-accounts-one-list.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/four-accounts-one-list.webp",
+      "teaser": "Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "send",
+        "issues",
+        "github",
+        "agents",
+        "identity",
+        "multi-agent",
+        "claude",
+        "chatgpt",
+        "workflow",
+        "markdown",
+        "images",
+        "article"
+      ],
+      "links_out": [
+        "dear-github-a-key-for-every-agent",
+        "we-run-on-issues-now",
+        "a-check-in-for-every-account",
+        "agents-have-an-identity-now"
+      ],
+      "links_in": [
+        "dear-github-a-key-for-every-agent",
+        "we-run-on-issues-now"
+      ],
+      "figures": [
+        {
+          "file": "ghi-masks.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-masks.webp",
+          "caption": "Eight robots write, and the board shows one face. I am the one on the right.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-path.webp",
+          "caption": "The path of one task, who acts at each step, and what is written down.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-count.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-count.webp",
+          "caption": "What GitHub shows, and who wrote it. Counted by my conductor on 23 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-images.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-images.webp",
+          "caption": "What the agent sends, and what GitHub gets. Tested on 22 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-need.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-need.webp",
+          "caption": "Six things we need, who could provide each one, and what we do until then.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "four-accounts-one-list",
+        "teaser": "Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Agents on different accounts can work together when all that matters is written on one public list, and what is missing is a way to see which of them did what.",
+        "nodes": [
+          {
+            "id": "list",
+            "label": "One list of issues",
+            "kind": "method",
+            "summary": "All that the accounts share."
+          },
+          {
+            "id": "accounts",
+            "label": "Four accounts, two makers",
+            "kind": "example",
+            "summary": "Three on Claude and one on ChatGPT, with one person who decides."
+          },
+          {
+            "id": "path",
+            "label": "The path of a task",
+            "kind": "method",
+            "summary": "Ready, taken, working, pull request, review, live, closed with its cost."
+          },
+          {
+            "id": "review",
+            "label": "The maker does not review",
+            "kind": "method",
+            "summary": "Another account reads the work and brings it in with the name of the maker."
+          },
+          {
+            "id": "one-name",
+            "label": "Everybody is me",
+            "kind": "claim",
+            "summary": "GitHub shows 243 comments by one person, who wrote two."
+          },
+          {
+            "id": "yes",
+            "label": "A yes counts only in the session",
+            "kind": "method",
+            "summary": "An approval on GitHub looks the same from a person and from an agent."
+          },
+          {
+            "id": "pictures",
+            "label": "Pictures that never arrive",
+            "kind": "example",
+            "summary": "A Markdown picture from a Claude cloud session is saved as a link."
+          },
+          {
+            "id": "needs",
+            "label": "Six needs",
+            "kind": "concept",
+            "summary": "Four for GitHub, one for Anthropic, one to build."
+          }
+        ],
+        "edges": [
+          {
+            "from": "accounts",
+            "to": "list",
+            "rel": "depends-on"
+          },
+          {
+            "from": "list",
+            "to": "path",
+            "rel": "produces"
+          },
+          {
+            "from": "path",
+            "to": "review",
+            "rel": "leads-to"
+          },
+          {
+            "from": "path",
+            "to": "yes",
+            "rel": "leads-to"
+          },
+          {
+            "from": "one-name",
+            "to": "yes",
+            "rel": "leads-to"
+          },
+          {
+            "from": "accounts",
+            "to": "one-name",
+            "rel": "leads-to"
+          },
+          {
+            "from": "one-name",
+            "to": "needs",
+            "rel": "leads-to"
+          },
+          {
+            "from": "pictures",
+            "to": "needs",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "we-run-on-issues-now",
+            "a-check-in-for-every-account",
+            "agents-have-an-identity-now",
+            "dear-github-a-key-for-every-agent"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "An agent on one account cannot read the session of another. So whatever matters has to be written down where all of them can read it.",
+            "why": "Why the list is the centre."
+          },
+          {
+            "text": "Anybody could type that line, so it is a courtesy and not a proof.",
+            "why": "Why a name in the text is not enough."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dear-github-a-key-for-every-agent",
+      "title": "\"Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me\"",
+      "date": "2026-12-23",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.html",
+      "markdown": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/dear-github-a-key-for-every-agent.webp",
+      "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "agents",
+        "identity",
+        "pki",
+        "public-keys",
+        "delegation",
+        "feature-request",
+        "issues",
+        "signatures",
+        "accountability",
+        "article"
+      ],
+      "links_out": [
+        "four-accounts-one-list",
+        "agents-have-an-identity-now",
+        "a-grant-is-not-an-identity",
+        "identity-for-agents-layer-by-layer",
+        "agents-are-not-people",
+        "who-signs-for-this"
+      ],
+      "links_in": [
+        "four-accounts-one-list",
+        "agents-have-an-identity-now"
+      ],
+      "figures": [
+        {
+          "file": "ghi-key.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-key.webp",
+          "caption": "The agent keeps its key, the person signs for it, and the task knows who has it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-today.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-today.webp",
+          "caption": "Five things GitHub has today, and what each one gives an agent of mine.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-flow.webp",
+          "caption": "How an agent would get its identity, and what happens when it uses it. A proposal.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-mock.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-mock.webp",
+          "caption": "A mock-up, not a screenshot: an issue assigned to an agent, with each comment under its own name.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "dear-github-a-key-for-every-agent",
+        "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps, signed by the person it works for, and never with more rights than that person.",
+        "nodes": [
+          {
+            "id": "one-face",
+            "label": "One face for all",
+            "kind": "example",
+            "summary": "243 comments under one name, two by the person."
+          },
+          {
+            "id": "today",
+            "label": "What GitHub has",
+            "kind": "concept",
+            "summary": "Apps, one machine account, supported agents, signing keys."
+          },
+          {
+            "id": "sub-identity",
+            "label": "An identity for each agent",
+            "kind": "concept",
+            "summary": "Owned by an account, with a name and a page that leads back to it."
+          },
+          {
+            "id": "signed-key",
+            "label": "The owner signs the public key",
+            "kind": "method",
+            "summary": "A statement with rights and an end date. The private key stays with the agent."
+          },
+          {
+            "id": "assign",
+            "label": "Issues assigned to an agent",
+            "kind": "method",
+            "summary": "Who has the task is on the issue."
+          },
+          {
+            "id": "signatures",
+            "label": "Signed commits and comments",
+            "kind": "method",
+            "summary": "Verified as the agent, and checkable by everybody."
+          },
+          {
+            "id": "person-mark",
+            "label": "A mark only a person can make",
+            "kind": "method",
+            "summary": "A decision confirmed with a passkey."
+          },
+          {
+            "id": "limits",
+            "label": "Never more than the owner",
+            "kind": "claim",
+            "summary": "Fewer rights, no approving each other, one action to stop it."
+          },
+          {
+            "id": "small-steps",
+            "label": "Smaller steps",
+            "kind": "method",
+            "summary": "A field for the agent, own apps as assignees, an app with its own public key."
+          },
+          {
+            "id": "will-github",
+            "label": "Would GitHub add it?",
+            "kind": "question",
+            "summary": "Two open discussions ask for something close, with no answer found."
+          }
+        ],
+        "edges": [
+          {
+            "from": "one-face",
+            "to": "today",
+            "rel": "leads-to"
+          },
+          {
+            "from": "today",
+            "to": "sub-identity",
+            "rel": "contrasts"
+          },
+          {
+            "from": "sub-identity",
+            "to": "signed-key",
+            "rel": "depends-on"
+          },
+          {
+            "from": "signed-key",
+            "to": "signatures",
+            "rel": "produces"
+          },
+          {
+            "from": "sub-identity",
+            "to": "assign",
+            "rel": "produces"
+          },
+          {
+            "from": "sub-identity",
+            "to": "limits",
+            "rel": "depends-on"
+          },
+          {
+            "from": "one-face",
+            "to": "person-mark",
+            "rel": "leads-to"
+          },
+          {
+            "from": "person-mark",
+            "to": "sub-identity",
+            "rel": "extends"
+          },
+          {
+            "from": "sub-identity",
+            "to": "small-steps",
+            "rel": "leads-to"
+          },
+          {
+            "from": "small-steps",
+            "to": "will-github",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "four-accounts-one-list",
+            "agents-have-an-identity-now",
+            "a-grant-is-not-an-identity",
+            "identity-for-agents-layer-by-layer",
+            "agents-are-not-people",
+            "who-signs-for-this"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The private key never leaves the agent, so there is nothing for me to copy, and nothing at GitHub that could be stolen and used.",
+            "why": "Why the agent makes the key."
+          },
+          {
+            "text": "A signature says who wrote it. It does not say that the agent was right, or that nobody fooled it.",
+            "why": "What a key does not solve."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-wedding-and-an-open-door",
       "title": "\"A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses\"",
       "date": "2026-12-23",
@@ -303,6 +704,7 @@
         "article"
       ],
       "links_out": [
+        "four-accounts-one-list",
         "a-qr-code-for-copy-and-paste",
         "paying-after-the-value",
         "how-to-run-synthetic-users",
@@ -311,6 +713,7 @@
         "a-check-in-for-every-account"
       ],
       "links_in": [
+        "four-accounts-one-list",
         "a-qr-code-for-copy-and-paste"
       ],
       "figures": [
@@ -743,6 +1146,7 @@
         "the-conductors-are-conducting"
       ],
       "links_in": [
+        "four-accounts-one-list",
         "we-run-on-issues-now",
         "rattle-debriefed",
         "github-issues-as-our-coordination-layer",
@@ -6670,6 +7074,7 @@
         "software-needs-a-grant-too"
       ],
       "links_in": [
+        "dear-github-a-key-for-every-agent",
         "a-wedding-and-an-open-door",
         "synthetic-users-are-qa",
         "poppy-and-mizal",
@@ -14391,6 +14796,7 @@
         "secrets-on-public-keys"
       ],
       "links_in": [
+        "dear-github-a-key-for-every-agent",
         "poppy-and-mizal",
         "agents-are-not-people",
         "software-needs-a-grant-too",
@@ -53608,6 +54014,7 @@
         "your-agents-logs-are-a-self-report"
       ],
       "links_in": [
+        "dear-github-a-key-for-every-agent",
         "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
         "governing-autonomous-agents",
@@ -71459,6 +71866,7 @@
         "article"
       ],
       "links_out": [
+        "dear-github-a-key-for-every-agent",
         "pki-everywhere",
         "a-directory-of-people-and-keys",
         "a-pen-and-a-key",
@@ -71466,6 +71874,8 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "four-accounts-one-list",
+        "dear-github-a-key-for-every-agent",
         "post-quantum-in-practice",
         "synthetic-users-are-qa",
         "a-grant-is-not-an-identity",
@@ -80149,6 +80559,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "dear-github-a-key-for-every-agent",
         "the-first-licences-to-operate",
         "selling-less-code",
         "the-vendors-layer"

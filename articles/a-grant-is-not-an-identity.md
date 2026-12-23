@@ -111,6 +111,7 @@ Agents & policy[This article as a graph →](graphs.md#a-grant-is-not-an-identit
 
 ### Continued by
 
+- ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](dear-github-a-key-for-every-agent.md) Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.
 - [Poppy and Mizal: a debrief on the Personal Agent Protocol that lets your agent find a publisher and sign in with your permission, the company helping newsrooms use it, and where our work fits](poppy-and-mizal.md) Poppy lets your agent find a publisher, sign in on its page and get only the access you choose. A debrief, and six ways our work could fit.
 - [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](agents-are-not-people.md) Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](software-needs-a-grant-too.md) Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.

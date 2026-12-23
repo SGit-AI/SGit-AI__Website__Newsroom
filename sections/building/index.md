@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-59 articles, newest first.
+60 articles, newest first.
 
 ## December 2026
 
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](../../articles/four-accounts-one-list.md), 2026-12-23, 11 min.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](../../articles/rattle-debriefed.md), 2026-12-22, 13 min.
 - [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](../../articles/knee-vr-in-a-day.md), 2026-12-13, 5 min.
 - [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](../../articles/google-as-the-data-store.md), 2026-12-13, 3 min.

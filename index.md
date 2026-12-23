@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.394 · 737 articles since 2026-08-17; the newest is 2026-12-23. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 739 articles since 2026-08-17; the newest is 2026-12-23. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 2026-12-23, 13 min. OpenAI's agents held a wedding. The part to ask about is how an experimental model reached the internet, and how often it nearly happens.
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 2026-12-23, 11 min. Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.
 
 ## Five more
 
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), The future of news, 2026-12-23, 13 min.
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](articles/we-run-on-issues-now.md), Working with agents, 2026-12-22, 12 min.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](articles/rattle-debriefed.md), Engineering this newsroom, 2026-12-22, 13 min.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](articles/a-check-in-for-every-account.md), Working with agents, 2026-12-22, 16 min.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](articles/two-loops-in-this-newsroom.md), Working with agents, 2026-12-22, 10 min.
-- [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](articles/the-record-behind-a-rule.md), Agent security & behaviour policies, 2026-12-22, 12 min.
-- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](articles/the-olive-oil-tour.md), Startups & strategy, 2026-12-21, 12 min.
 
 ## The last five days
 
-### Wednesday 23 December 2026 (1 article)
+### Wednesday 23 December 2026 (3 articles)
 
+- Engineering this newsroom: ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 11 min.
+- Working with agents: ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](articles/dear-github-a-key-for-every-agent.md), 11 min.
 - The future of news: ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 13 min.
 
 ### Tuesday 22 December 2026 (5 articles)
@@ -83,13 +85,13 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
 - [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
 
-### [Working with agents](sections/agents/index.md) (90)
+### [Working with agents](sections/agents/index.md) (91)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](articles/dear-github-a-key-for-every-agent.md), 2026-12-23.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](articles/we-run-on-issues-now.md), 2026-12-22.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](articles/a-check-in-for-every-account.md), 2026-12-22.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](articles/two-loops-in-this-newsroom.md), 2026-12-22.
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](articles/gemini-on-a-workspace-account.md), 2026-12-15.
-- [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](articles/a-film-brief-for-blender.md), 2026-12-15.
 
 ### [sgit & vaults](sections/vaults/index.md) (44)
 Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.
@@ -115,13 +117,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](articles/the-maker-holds-the-customer.md), 2026-12-20.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](articles/from-the-can-to-the-table.md), 2026-12-20.
 
-### [Engineering this newsroom](sections/building/index.md) (59)
+### [Engineering this newsroom](sections/building/index.md) (60)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 2026-12-23.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](articles/rattle-debriefed.md), 2026-12-22.
 - [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](articles/knee-vr-in-a-day.md), 2026-12-13.
 - [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](articles/google-as-the-data-store.md), 2026-12-13.
 - [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](articles/squiggles-to-a-book.md), 2026-12-12.
-- [The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code](articles/the-part-we-use.md), 2026-12-01.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

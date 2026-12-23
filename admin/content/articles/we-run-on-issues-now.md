@@ -10,6 +10,8 @@ tags: send, issues, issues-fs, github, agents, voice, workflow, secrets, qr-code
 status: published
 ---
 
+> **What came next.** A day later, four AI accounts work from this list. [How we work now](/articles/four-accounts-one-list.html), step by step, and what gets in the way.
+
 ## In short {#in-short}
 
 - **I talk, an agent writes it down.** What I say becomes issues with a clear task, a place to start and a "done when".

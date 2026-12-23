@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-90 articles, newest first.
+91 articles, newest first.
 
 ## December 2026
 
+- ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](../../articles/dear-github-a-key-for-every-agent.md), 2026-12-23, 11 min.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](../../articles/we-run-on-issues-now.md), 2026-12-22, 12 min.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../../articles/a-check-in-for-every-account.md), 2026-12-22, 16 min.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](../../articles/two-loops-in-this-newsroom.md), 2026-12-22, 10 min.

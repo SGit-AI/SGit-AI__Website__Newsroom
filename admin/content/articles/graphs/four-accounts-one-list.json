@@ -1,0 +1,33 @@
+{
+ "slug": "four-accounts-one-list",
+ "teaser": "Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Agents on different accounts can work together when all that matters is written on one public list, and what is missing is a way to see which of them did what.",
+ "nodes": [
+  {"id": "list", "label": "One list of issues", "kind": "method", "summary": "All that the accounts share."},
+  {"id": "accounts", "label": "Four accounts, two makers", "kind": "example", "summary": "Three on Claude and one on ChatGPT, with one person who decides."},
+  {"id": "path", "label": "The path of a task", "kind": "method", "summary": "Ready, taken, working, pull request, review, live, closed with its cost."},
+  {"id": "review", "label": "The maker does not review", "kind": "method", "summary": "Another account reads the work and brings it in with the name of the maker."},
+  {"id": "one-name", "label": "Everybody is me", "kind": "claim", "summary": "GitHub shows 243 comments by one person, who wrote two."},
+  {"id": "yes", "label": "A yes counts only in the session", "kind": "method", "summary": "An approval on GitHub looks the same from a person and from an agent."},
+  {"id": "pictures", "label": "Pictures that never arrive", "kind": "example", "summary": "A Markdown picture from a Claude cloud session is saved as a link."},
+  {"id": "needs", "label": "Six needs", "kind": "concept", "summary": "Four for GitHub, one for Anthropic, one to build."}
+ ],
+ "edges": [
+  {"from": "accounts", "to": "list", "rel": "depends-on"},
+  {"from": "list", "to": "path", "rel": "produces"},
+  {"from": "path", "to": "review", "rel": "leads-to"},
+  {"from": "path", "to": "yes", "rel": "leads-to"},
+  {"from": "one-name", "to": "yes", "rel": "leads-to"},
+  {"from": "accounts", "to": "one-name", "rel": "leads-to"},
+  {"from": "one-name", "to": "needs", "rel": "leads-to"},
+  {"from": "pictures", "to": "needs", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["we-run-on-issues-now", "a-check-in-for-every-account", "agents-have-an-identity-now", "dear-github-a-key-for-every-agent"]
+ },
+ "quotes": [
+  {"text": "An agent on one account cannot read the session of another. So whatever matters has to be written down where all of them can read it.", "why": "Why the list is the centre."},
+  {"text": "Anybody could type that line, so it is a courtesy and not a proof.", "why": "Why a name in the text is not enough."}
+ ]
+}

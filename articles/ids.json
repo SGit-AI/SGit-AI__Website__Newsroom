@@ -1,7 +1,7 @@
 {
  "what": "A stable number for every article on newsroom.sgit.ai, assigned once in the order the articles were first published and never changed or reused. A link to a reading list names articles by these numbers (https://newsroom.sgit.ai/for/#r=61,44,70). Only n and slug are the contract; every other field is display text, refreshed on each build. Written by admin/build/ids.py.",
- "count": 737,
- "next": 740,
+ "count": 739,
+ "next": 742,
  "personas": [
   {
    "id": "founder",
@@ -4582,7 +4582,7 @@
    "slug": "agents-have-an-identity-now",
    "title": "Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add",
    "date": "2026-10-29",
-   "minutes": 11,
+   "minutes": 12,
    "teaser": "A key pair made in every agent session, published with its role in a repository, so any agent can seal a secret to it; what the clouds could add.",
    "topics": [
     "agents-and-policy",
@@ -10339,6 +10339,34 @@
    ],
    "personas": [],
    "url": "https://newsroom.sgit.ai/articles/a-wedding-and-an-open-door.html"
+  },
+  {
+   "n": 740,
+   "slug": "dear-github-a-key-for-every-agent",
+   "title": "\"Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me\"",
+   "date": "2026-12-23",
+   "minutes": 13,
+   "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+   "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.html"
+  },
+  {
+   "n": 741,
+   "slug": "four-accounts-one-list",
+   "title": "\"Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next\"",
+   "date": "2026-12-23",
+   "minutes": 13,
+   "teaser": "Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.",
+   "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+   ],
+   "personas": [],
+   "url": "https://newsroom.sgit.ai/articles/four-accounts-one-list.html"
   }
  ]
 }

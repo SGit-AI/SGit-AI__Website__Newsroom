@@ -1,0 +1,37 @@
+{
+ "slug": "dear-github-a-key-for-every-agent",
+ "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps, signed by the person it works for, and never with more rights than that person.",
+ "nodes": [
+  {"id": "one-face", "label": "One face for all", "kind": "example", "summary": "243 comments under one name, two by the person."},
+  {"id": "today", "label": "What GitHub has", "kind": "concept", "summary": "Apps, one machine account, supported agents, signing keys."},
+  {"id": "sub-identity", "label": "An identity for each agent", "kind": "concept", "summary": "Owned by an account, with a name and a page that leads back to it."},
+  {"id": "signed-key", "label": "The owner signs the public key", "kind": "method", "summary": "A statement with rights and an end date. The private key stays with the agent."},
+  {"id": "assign", "label": "Issues assigned to an agent", "kind": "method", "summary": "Who has the task is on the issue."},
+  {"id": "signatures", "label": "Signed commits and comments", "kind": "method", "summary": "Verified as the agent, and checkable by everybody."},
+  {"id": "person-mark", "label": "A mark only a person can make", "kind": "method", "summary": "A decision confirmed with a passkey."},
+  {"id": "limits", "label": "Never more than the owner", "kind": "claim", "summary": "Fewer rights, no approving each other, one action to stop it."},
+  {"id": "small-steps", "label": "Smaller steps", "kind": "method", "summary": "A field for the agent, own apps as assignees, an app with its own public key."},
+  {"id": "will-github", "label": "Would GitHub add it?", "kind": "question", "summary": "Two open discussions ask for something close, with no answer found."}
+ ],
+ "edges": [
+  {"from": "one-face", "to": "today", "rel": "leads-to"},
+  {"from": "today", "to": "sub-identity", "rel": "contrasts"},
+  {"from": "sub-identity", "to": "signed-key", "rel": "depends-on"},
+  {"from": "signed-key", "to": "signatures", "rel": "produces"},
+  {"from": "sub-identity", "to": "assign", "rel": "produces"},
+  {"from": "sub-identity", "to": "limits", "rel": "depends-on"},
+  {"from": "one-face", "to": "person-mark", "rel": "leads-to"},
+  {"from": "person-mark", "to": "sub-identity", "rel": "extends"},
+  {"from": "sub-identity", "to": "small-steps", "rel": "leads-to"},
+  {"from": "small-steps", "to": "will-github", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["four-accounts-one-list", "agents-have-an-identity-now", "a-grant-is-not-an-identity", "identity-for-agents-layer-by-layer", "agents-are-not-people", "who-signs-for-this"]
+ },
+ "quotes": [
+  {"text": "The private key never leaves the agent, so there is nothing for me to copy, and nothing at GitHub that could be stolen and used.", "why": "Why the agent makes the key."},
+  {"text": "A signature says who wrote it. It does not say that the agent was right, or that nobody fooled it.", "why": "What a key does not solve."}
+ ]
+}
