@@ -10,7 +10,7 @@
 
 # "Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/dear-github-a-key-for-every-agent.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · githubagentsidentitypkipublic-keysdelegationfeature-requestissuessignaturesaccountabilityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/dear-github-a-key-for-every-agent.md) · [newsroom v0.14.395](https://newsroom.sgit.ai/admin/versions.html) · githubagentsidentitypkipublic-keysdelegationfeature-requestissuessignaturesaccountabilityarticle
 
 ***Abstract:** More than ten agents work on our issues, and GitHub shows them all as me. I would like my GitHub account to be able to create identities for agents. An agent makes its own key pair and keeps the private key. I sign its public key, with a name, limits and an end date. From then on the agent signs in with its key, its comments and commits carry its name and "agent of" mine, and I can assign an issue to it. This is the request in detail, with what GitHub has today and where it stops, a sketch of how it could look, the rules that would keep it safe, and what can go wrong. GitHub already has many of the pieces, and two open discussions with 44 votes ask for something close to it.*
 

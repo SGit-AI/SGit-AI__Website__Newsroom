@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Three Claude accounts and one ChatGPT account are building send.sgit.ai with me. They share no memory. They share one public list of issues, where they take tasks, say what they will do, hand in the work and review each other. In a few days that gave 269 issues, 41 pull requests and 17 versions of the website. This is how it works, step by step, with what went wrong. Two things get in the way every day. GitHub shows the work of my agents as mine, so of the 243 comments under my name I wrote two. And an agent in a Claude cloud session cannot put a picture in an issue, because the picture is changed into a link before GitHub gets it. I explain both, what we do in the meantime, and what we need. The request to GitHub is a separate article.
-version: v999.0.0
+version: v0.14.395
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, issues, github, agents, identity, multi-agent, claude, chatgpt, workflow, markdown, images, article
 status: published

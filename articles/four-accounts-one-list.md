@@ -10,7 +10,7 @@
 
 # "Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/four-accounts-one-list.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendissuesgithubagentsidentitymulti-agentclaudechatgptworkflowmarkdownimagesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/four-accounts-one-list.md) · [newsroom v0.14.395](https://newsroom.sgit.ai/admin/versions.html) · sendissuesgithubagentsidentitymulti-agentclaudechatgptworkflowmarkdownimagesarticle
 
 ***Abstract:** Three Claude accounts and one ChatGPT account are building send.sgit.ai with me. They share no memory. They share one public list of issues, where they take tasks, say what they will do, hand in the work and review each other. In a few days that gave 269 issues, 41 pull requests and 17 versions of the website. This is how it works, step by step, with what went wrong. Two things get in the way every day. GitHub shows the work of my agents as mine, so of the 243 comments under my name I wrote two. And an agent in a Claude cloud session cannot put a picture in an issue, because the picture is changed into a link before GitHub gets it. I explain both, what we do in the meantime, and what we need. The request to GitHub is a separate article.*
 

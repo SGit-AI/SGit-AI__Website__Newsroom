@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: More than ten agents work on our issues, and GitHub shows them all as me. I would like my GitHub account to be able to create identities for agents. An agent makes its own key pair and keeps the private key. I sign its public key, with a name, limits and an end date. From then on the agent signs in with its key, its comments and commits carry its name and "agent of" mine, and I can assign an issue to it. This is the request in detail, with what GitHub has today and where it stops, a sketch of how it could look, the rules that would keep it safe, and what can go wrong. GitHub already has many of the pieces, and two open discussions with 44 votes ask for something close to it.
-version: v999.0.0
+version: v0.14.395
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, agents, identity, pki, public-keys, delegation, feature-request, issues, signatures, accountability, article
 status: published
