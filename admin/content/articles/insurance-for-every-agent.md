@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Craig A. Linton wrote that underwriting individual AI agents would be like underwriting individual spreadsheets. There are thousands, they depend on each other and they change all the time, so an insurer has to look at the whole system. I agree with the facts and I arrive at the other end. The size and the quantity of agents are the reason why each of them needs its own insurance. And yes, I think that spreadsheets and apps should have it too, and one day will, once we have the platforms and the workflows for it. This reply looks at the report behind the post, at an insurer that issued 6,699 million policies in six months, at what spreadsheets have already cost, and at what has to exist before any of this works.
-version: v999.0.0
+version: v0.14.396
 license: https://creativecommons.org/licenses/by/4.0/
 tags: insurance, insuring-agents, underwriting, agents, spreadsheets, metr, riskmandate, behaviour-policies, licence-to-operate, article
 status: published

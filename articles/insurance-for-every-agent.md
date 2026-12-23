@@ -10,7 +10,7 @@
 
 # "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/insurance-for-every-agent.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingagentsspreadsheetsmetrriskmandatebehaviour-policieslicence-to-operatearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/insurance-for-every-agent.md) · [newsroom v0.14.396](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingagentsspreadsheetsmetrriskmandatebehaviour-policieslicence-to-operatearticle
 
 ***Abstract:** Craig A. Linton wrote that underwriting individual AI agents would be like underwriting individual spreadsheets. There are thousands, they depend on each other and they change all the time, so an insurer has to look at the whole system. I agree with the facts and I arrive at the other end. The size and the quantity of agents are the reason why each of them needs its own insurance. And yes, I think that spreadsheets and apps should have it too, and one day will, once we have the platforms and the workflows for it. This reply looks at the report behind the post, at an insurer that issued 6,699 million policies in six months, at what spreadsheets have already cost, and at what has to exist before any of this works.*
 

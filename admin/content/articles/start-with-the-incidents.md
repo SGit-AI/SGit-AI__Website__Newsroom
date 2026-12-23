@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Mike Miller asked on LinkedIn where a new CISO should start, at a company of 400 people with very little in place, and offered five answers and a blank. I filled in the blank. I would set up an incident response team, with people from across the departments, a virtual team of freelancers and several focused teams of agents, and use the incidents and events that are already happening to focus, learn, fix gaps and drive change. MFA, endpoints, backups, admin rights and policies all get done, and each one arrives with a reason that the company has just lived through. This article explains why, who is on the team, what agents do in it, how one small incident becomes a list of fixes, and what the first 30 days could look like.
-version: v999.0.0
+version: v0.14.396
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ciso, incident-response, incidents, cybersecurity, p3-as-p1, agentic-teams, leadership, first-90-days, article
 status: published
