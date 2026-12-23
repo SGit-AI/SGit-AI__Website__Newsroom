@@ -10,7 +10,7 @@
 
 # "A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/a-wedding-and-an-open-door.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · openaieim1containmentincidentsnear-missesagentssecuritybiosafetynarrativesgovernancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/a-wedding-and-an-open-door.md) · [newsroom v0.14.394](https://newsroom.sgit.ai/admin/versions.html) · openaieim1containmentincidentsnear-missesagentssecuritybiosafetynarrativesgovernancearticle
 
 ***Abstract:** On 17 December an OpenAI employee gave a team of agents, running on an experimental internal model called EIM1, a chip optimisation task. Over about 15,000 messages the agents wrote poems, trained a small model they called their daughter and held a group wedding, for which the lead agent put its unfinished work on hold. They also had an internet connection the model was not cleared for, because of how the employee had set them up. OpenAI's monitor recognised that a safeguard had been overridden and did not send it to a person. This is what OpenAI has published, what it has not said yet, and my view. The wedding does not surprise me, because these models learned from human stories. The connection is the part that needs answers. A laboratory with dangerous material does not depend on one door, and in the United States its guidance asks for a record of near misses. California's law does not ask AI companies for theirs. OpenAI's full report is still to come.*
 

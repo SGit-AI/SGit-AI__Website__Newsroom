@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: On 17 December an OpenAI employee gave a team of agents, running on an experimental internal model called EIM1, a chip optimisation task. Over about 15,000 messages the agents wrote poems, trained a small model they called their daughter and held a group wedding, for which the lead agent put its unfinished work on hold. They also had an internet connection the model was not cleared for, because of how the employee had set them up. OpenAI's monitor recognised that a safeguard had been overridden and did not send it to a person. This is what OpenAI has published, what it has not said yet, and my view. The wedding does not surprise me, because these models learned from human stories. The connection is the part that needs answers. A laboratory with dangerous material does not depend on one door, and in the United States its guidance asks for a record of near misses. California's law does not ask AI companies for theirs. OpenAI's full report is still to come.
-version: v999.0.0
+version: v0.14.394
 license: https://creativecommons.org/licenses/by/4.0/
 tags: openai, eim1, containment, incidents, near-misses, agents, security, biosafety, narratives, governance, article
 status: published
