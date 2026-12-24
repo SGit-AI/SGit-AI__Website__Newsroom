@@ -10,9 +10,11 @@
 
 # What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.0.0](versions/what-sealed-opens-up.md) · [newsroom v0.14.260](https://newsroom.sgit.ai/admin/versions.html) · pkisecretssend-sgit-aiwhite-labelvulnerability-disclosuresecurity-txtcyber-resilience-actwhistleblowingopen-sourcebrandservicesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-06 · [article v1.1.0, 2 versions](versions/what-sealed-opens-up.md) · [newsroom v0.14.260](https://newsroom.sgit.ai/admin/versions.html) · pkisecretssend-sgit-aiwhite-labelvulnerability-disclosuresecurity-txtcyber-resilience-actwhistleblowingopen-sourcebrandservicesarticle
 
 ***Abstract:** Sealed, the brief for send.sgit.ai, lets a person seal a secret to another person's public key in the browser, from static files, with no server and no tracking. As it gets used, the same page can do much more, and this is a map of what. Turn it around and a company publishes its key: anyone can then send it a secret or a message from a web page, and the company's existing email address becomes a secure channel, because what arrives is already sealed. That fits needs that are growing because the law now requires them. From 11 September 2026 the EU's Cyber Resilience Act requires manufacturers to report actively exploited vulnerabilities, and its annex already asks for a coordinated vulnerability disclosure policy and a contact address for reports; EU employers with 50 or more workers must run reporting channels designed and operated in a secure manner; the Netherlands requires security.txt of its public bodies. Yet security.txt is on about one in a hundred of the top million sites, and public keys on contact pages have failed for 25 years because people cannot use them: in the 1999 study, 4 of 12 people managed to sign and encrypt a message in 90 minutes. So the services I see are, in order: Sealed for people; a "send us a secret" page for companies; vulnerability reports, with security.txt pointing at it; reporting channels for staff and the public; Sealed on a company's own domain and brand; and a repository anyone can clone and host, which carries the SGIT brand to wherever it runs. All of it stays static, without tracking, and in beta.*
+
+**Who needs it first.** [Start with the use case](start-with-the-use-case.md) looks at what people ask for in public, with a drop box for any website.
 
 ## In short
 
@@ -141,6 +143,7 @@ Vaults & methodStartups & strategyNews & evidence[This article as a graph →](g
 
 ### Builds on
 
+- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
@@ -151,6 +154,7 @@ Vaults & methodStartups & strategyNews & evidence[This article as a graph →](g
 
 ### Continued by
 
+- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 - [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](how-our-agents-trust-each-other.md) Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 

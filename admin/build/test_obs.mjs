@@ -129,6 +129,24 @@ const waitFor = async (fn, ms = 6000) => { const t = Date.now(); while (Date.now
         'each payload is base64 text (of the sealed envelope, itself base64)')
     check(ns.every(n => n && Object.keys(n).sort().join() === 'append_token,payload'), 'the body is the token and the payload, nothing else')
     check(foreign.length === 0, `nothing goes to any other host (${foreign.slice(0, 3).join('; ')})`)
+    // the visitor ID: random, kept in local storage, the same on the next page, in every note, and no name or e-mail
+    const vid = () => pg.evaluate(() => JSON.parse(localStorage.getItem('sg.obs.vid') || 'null'))
+    const first = await vid()
+    check(first && /^[0-9a-f]{16}$/.test(first.id) && /^\d{4}-\d{2}-\d{2}$/.test(first.made), 'a random visitor ID is kept in local storage, with the day it was made')
+    const firstNotes = await pg.evaluate(() => window.SGObs.sent().map(x => x.note))
+    check(firstNotes.length >= 2 && firstNotes.every(n => n.vid === first.id && !('email' in n) && !('account' in n)), 'every note carries the visitor ID, and no e-mail or account')
+    check(await pg.evaluate(() => window.SGObs.identity().mode) === 'off', 'sharing an e-mail or account is off')
+    await pg.goto('https://newsroom.sgit.ai/' + METER, { waitUntil: 'load' })
+    check((await vid()).id === first.id, 'the next page keeps the same visitor ID')
+    check((await ctx.cookies()).length === 0, 'no cookies')
+    const ageTo = (d) => pg.evaluate((d) => { const r = JSON.parse(localStorage.getItem('sg.obs.vid')); r.made = new Date(Date.now() - d * 86400000).toISOString().slice(0, 10); localStorage.setItem('sg.obs.vid', JSON.stringify(r)) }, d)
+    await ageTo(300); await pg.reload({ waitUntil: 'load' }); await sleep(300)
+    check((await vid()).id === first.id, 'after 300 days it is still the same')
+    await ageTo(366); await pg.reload({ waitUntil: 'load' }); await sleep(300)
+    check((await vid()).id !== first.id, 'after 366 days the browser makes a new one')
+    check(/random visitor code kept in this browser for up to 365 days/.test(await pg.locator('[data-sg-obs-switch]').first().textContent()), 'the meter page says how long it is kept')
+    await pg.locator('.sg-obs-panel-btn').first().click()
+    check(/"vid"/.test(await pg.locator('aside[aria-label="What this page sent"]').textContent()), 'the panel shows the notes, with the visitor ID in them')
     await ctx.close()
 }
 
@@ -140,6 +158,7 @@ const waitFor = async (fn, ms = 6000) => { const t = Date.now(); while (Date.now
     await hide(pg)
     await sleep(1200)
     check(posts.length === 0 && foreign.length === 0, `with Global Privacy Control, nothing is sent (${posts.length})`)
+    check(await pg.evaluate(() => localStorage.getItem('sg.obs.vid')) === null, 'with Global Privacy Control, no visitor ID is kept')
     await ctx.close()
 }
 
@@ -152,6 +171,7 @@ const waitFor = async (fn, ms = 6000) => { const t = Date.now(); while (Date.now
     check(await btn.count() === 1 && (await btn.textContent()) === 'Pause', 'on newsroom.sgit.ai the meter page offers Pause')
     await btn.click()
     check(await pg.evaluate(() => localStorage.getItem('sg.obs.off')) === '1', 'after Pause, localStorage sg.obs.off is "1"')
+    check(await pg.evaluate(() => localStorage.getItem('sg.obs.vid')) === null, 'Pause deletes the visitor ID')
     const before = posts.length
     await hide(pg)
     await pg.goto('https://newsroom.sgit.ai/' + ARTICLE, { waitUntil: 'load' })

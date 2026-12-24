@@ -151,6 +151,7 @@ Startups & strategySite & engineeringAgents & policy[This article as a graph →
 
 ### Continued by
 
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](storage-you-sign-in-with.md) Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](a-threat-model-for-send.md) With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.

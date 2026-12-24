@@ -1,0 +1,34 @@
+{
+ "slug": "a-free-service-anybody-can-copy",
+ "teaser": "Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.",
+ "topics": ["startups-and-strategy", "agents-and-policy"],
+ "core_idea": "The code can be copied and run with no billing, and the organisations to start with are the small ones that government tools leave out, in their own language, after a security review.",
+ "nodes": [
+  {"id": "free", "label": "Free, and free to copy", "kind": "claim", "summary": "Versions with no billing in them, next to ours."},
+  {"id": "uk", "label": "Who is left out in the UK", "kind": "example", "summary": "Charities cannot use GOV.UK Notify."},
+  {"id": "news", "label": "Newsrooms", "kind": "example", "summary": "Pictures and documents from readers."},
+  {"id": "anon", "label": "Nobody is made anonymous", "kind": "claim", "summary": "Whistleblowers need another tool."},
+  {"id": "pt", "label": "Portugal", "kind": "example", "summary": "Open-source and privacy groups, then one council."},
+  {"id": "lang", "label": "In Portuguese, from Portugal", "kind": "method", "summary": "Written in it from the start."},
+  {"id": "repos", "label": "Two small repositories", "kind": "artefact", "summary": "One to send, one to receive."},
+  {"id": "review", "label": "A security review", "kind": "method", "summary": "Before anybody trusts it with something serious."},
+  {"id": "startups", "label": "Startups", "kind": "example", "summary": "Papers, exports, access requests and logins."}
+ ],
+ "edges": [
+  {"from": "free", "to": "repos", "rel": "depends-on"},
+  {"from": "uk", "to": "free", "rel": "example-of"},
+  {"from": "news", "to": "anon", "rel": "depends-on"},
+  {"from": "news", "to": "free", "rel": "example-of"},
+  {"from": "pt", "to": "free", "rel": "example-of"},
+  {"from": "pt", "to": "lang", "rel": "depends-on"},
+  {"from": "repos", "to": "review", "rel": "depends-on"},
+  {"from": "startups", "to": "free", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["start-with-the-use-case", "send-it-to-somebody", "what-sealed-opens-up"]
+ },
+ "quotes": [
+  {"text": "Those are people who receive very personal papers, with very little money.", "why": "Why to start with those left out."},
+  {"text": "If I get stuck, a parish clerk will too.", "why": "Why we copy it ourselves first."}
+ ]
+}

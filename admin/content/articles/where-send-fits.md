@@ -10,6 +10,8 @@ tags: send, file-sharing, secret-sharing, competitive-analysis, wetransfer, swis
 status: published
 ---
 
+> **How it should feel to use.** [Send it to somebody](/articles/send-it-to-somebody.html) has the design that I would choose, and a working prototype.
+
 ## In short {#in-short}
 
 - **What we have today.** SG/Send sends many files and whole folders, up to 10 GB, with folder and gallery views, secrets and vaults.

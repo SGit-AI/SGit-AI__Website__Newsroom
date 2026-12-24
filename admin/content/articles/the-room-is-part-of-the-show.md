@@ -12,6 +12,8 @@ status: published
 
 !shot pa-panto.webp | images/ | What a panto is: the Dame, "Oh no it isn't!", jokes on two levels, and a cast trying to make each other laugh. | figure
 
+> **The same idea, for films.** [The story is the hard part](/articles/the-story-is-the-hard-part.html) is about hearing it while you can still change it.
+
 ## In short {#in-short}
 
 - **Pantomime,** a great British tradition, super funny and super interesting, is a good example of something I have thought about for a long time.

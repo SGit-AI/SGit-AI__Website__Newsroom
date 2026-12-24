@@ -10,6 +10,8 @@ tags: pki, secrets, send-sgit-ai, white-label, vulnerability-disclosure, securit
 status: published
 ---
 
+> **Who needs it first.** [Start with the use case](/articles/start-with-the-use-case.html) looks at what people ask for in public, with a drop box for any website.
+
 ## In short {#in-short}
 
 - **Turn it around.** A company publishes a public key, and anyone can send it a sealed secret or message from a web page.

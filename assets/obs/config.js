@@ -1,4 +1,5 @@
-// sg-obs config for newsroom.sgit.ai, from Site__Template__Observability (maestro repo dev, 5a6a2f6), sites/newsroom.sgit.ai/site.json with enabled true and its about key dropped. The lane tokens and the key are public on purpose: a token can only append to its lane, the key can only encrypt.
+// sg-obs config for newsroom.sgit.ai, for client v1.6.0 of Site__Template__Observability (dev, 9d7128d). The lane tokens and the key are public on purpose: a token can only append to its lane, the key can only encrypt.
+// visitor: a random id kept in the reader's browser for up to visitor_days days (365, the longest the client allows; Dinis Cruz, 24 December 2026). identity is off: this site never asks for an e-mail or an account. The meter page says both, and validate.js holds them together.
 window.SG_OBS_CONFIG = {
  "enabled": true,
  "site": "newsroom.sgit.ai",
@@ -27,5 +28,9 @@ window.SG_OBS_CONFIG = {
   "store": "sgit.reading.v1",
   "paused": "sgit.reading.paused",
   "wpm": 300
- }
+ },
+ "visitor": true,
+ "visitor_days": 365,
+ "identity": "off",
+ "about_url": "/meter/index.html#what-this-site-counts"
 }

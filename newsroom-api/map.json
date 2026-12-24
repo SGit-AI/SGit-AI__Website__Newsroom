@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.14.397",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -579,9 +579,9 @@
    "path": "articles/ids.json",
    "what": "A number for every article: the contract reading lists are built on",
    "from": "this site, generated",
-   "lines": 10400,
-   "bytes": 483121,
-   "sha256": "62d93d31c40682d35dc85fc3ea9f8da325bbc9f08573e1a89d257d6b2ed2ceb8",
+   "lines": 10456,
+   "bytes": 485450,
+   "sha256": "813dd41d8c916fa53139456d953ebdaadd65885c8300fa43874c13c46e8e8796",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -611,9 +611,9 @@
    "path": "articles/graphs.json",
    "what": "The feed the picks and the graph read: every article with topics, tags and citations",
    "from": "sgit.ai, imported",
-   "lines": 145571,
-   "bytes": 5399753,
-   "sha256": "6243d80590a2fbeb2f909d69b29290b37e490ebf2635ad7c9bb6c6fe2bea0957",
+   "lines": 146378,
+   "bytes": 5426369,
+   "sha256": "da4037e64b2496b76313be841d1577f4d09ca57ea99b4352303746cd503efd26",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -1370,8 +1370,8 @@
   {
    "path": "meter/index.html",
    "what": "SG Meter, documented",
-   "lines": 405,
-   "sha256": "957fe12b743862d523fbd2013048e0bdc033b4f7e3dce84025c4ef42b7674628"
+   "lines": 407,
+   "sha256": "be4a91bb486de469367c0410b7ca0032262448fe87b40441038bf076fa7d0300"
   },
   {
    "path": "meter/security.html",
@@ -1410,7 +1410,7 @@
   {
    "path": "admin/build/sync_newsroom.py",
    "what": "the import: re-points the meter to v1.5.0, applies the text rules, prints the article number",
-   "lines": 998
+   "lines": 1037
   },
   {
    "path": "admin/build/newsroom-meter.json",
@@ -1460,7 +1460,7 @@
   {
    "path": "admin/build/validate.js",
    "what": "the gate: checks 2d (live link), 5 (key tripwire), 11 (imports unedited), 12 (numbers hold)",
-   "lines": 581
+   "lines": 588
   }
  ],
  "tests": [
@@ -1549,7 +1549,7 @@
  "loader": {
   "lines": 17,
   "sha256": "f114004ba2928d82754ef83afff66b889bed92db083064323e78440d488e1e91",
-  "pages_that_eval": 2317
+  "pages_that_eval": 2328
  },
  "frozen": [
   {
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 3211,
+  "page": 3226,
   "personas": 1,
   "share": 1,
   "topped-up": 1,

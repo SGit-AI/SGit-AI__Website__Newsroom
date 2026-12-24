@@ -55,6 +55,799 @@
   ],
   "articles": [
     {
+      "slug": "the-story-is-the-hard-part",
+      "title": "\"The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back\"",
+      "date": "2026-12-24",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-story-is-the-hard-part.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-story-is-the-hard-part.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-story-is-the-hard-part.webp",
+      "teaser": "A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "film",
+        "storytelling",
+        "creativity",
+        "ai-video",
+        "pixar",
+        "toy-story",
+        "feedback-loops",
+        "accessibility",
+        "music",
+        "article"
+      ],
+      "links_out": [
+        "it-was-not-ai-that-took-the-musicians-money",
+        "know-the-reach",
+        "every-hour-is-twenty-years",
+        "natal-de-elvas-the-music-video",
+        "the-room-is-part-of-the-show"
+      ],
+      "links_in": [
+        "the-room-is-part-of-the-show"
+      ],
+      "figures": [
+        {
+          "file": "swh-wall.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swh-wall.webp",
+          "caption": "A wall of drawings, many of them crossed out, and people watching. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "swh-volume.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swh-volume.webp",
+          "caption": "Series made in the US are down by a third since 2022, and films made in the world are up.",
+          "kind": "1600"
+        },
+        {
+          "file": "swh-original.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swh-original.webp",
+          "caption": "Original screenplays: about the same part of the films, and a much smaller part of the money.",
+          "kind": "1600"
+        },
+        {
+          "file": "swh-work.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swh-work.webp",
+          "caption": "The work behind four AI-made videos, as their makers describe it.",
+          "kind": "1600"
+        },
+        {
+          "file": "swh-loops.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/swh-loops.webp",
+          "caption": "One long line, where the audience comes last, and many short rounds.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-story-is-the-hard-part",
+        "teaser": "A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Films that people remember were bad early and were done again, and AI video makes that second go cheap for many more people, without giving anybody a story.",
+        "nodes": [
+          {
+            "id": "friend",
+            "label": "A friend and Toy Story 5",
+            "kind": "example",
+            "summary": "Did not finish it. Many others loved it."
+          },
+          {
+            "id": "hard",
+            "label": "The story is the hard part",
+            "kind": "claim",
+            "summary": "Pictures got cheap, and having something to say did not."
+          },
+          {
+            "id": "early",
+            "label": "Bad first, then done again",
+            "kind": "example",
+            "summary": "Toy Story, Shrek and the rule of Ed Catmull."
+          },
+          {
+            "id": "numbers",
+            "label": "What the numbers say",
+            "kind": "concept",
+            "summary": "More films, fewer US series, and less money for original stories."
+          },
+          {
+            "id": "work",
+            "label": "The work behind a clip",
+            "kind": "example",
+            "summary": "242 hours, or one part in 300."
+          },
+          {
+            "id": "people",
+            "label": "Who never got the chance",
+            "kind": "claim",
+            "summary": "Other countries, other languages and other lives."
+          },
+          {
+            "id": "slop",
+            "label": "And the rubbish?",
+            "kind": "question",
+            "summary": "More of it, and more creativity too."
+          },
+          {
+            "id": "loop",
+            "label": "Hear it while you can change it",
+            "kind": "method",
+            "summary": "Rough versions, a few people, and again."
+          }
+        ],
+        "edges": [
+          {
+            "from": "friend",
+            "to": "hard",
+            "rel": "leads-to"
+          },
+          {
+            "from": "early",
+            "to": "hard",
+            "rel": "example-of"
+          },
+          {
+            "from": "numbers",
+            "to": "hard",
+            "rel": "compared-with"
+          },
+          {
+            "from": "work",
+            "to": "hard",
+            "rel": "example-of"
+          },
+          {
+            "from": "hard",
+            "to": "loop",
+            "rel": "leads-to"
+          },
+          {
+            "from": "loop",
+            "to": "early",
+            "rel": "extends"
+          },
+          {
+            "from": "hard",
+            "to": "people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "slop",
+            "to": "people",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-room-is-part-of-the-show",
+            "it-was-not-ai-that-took-the-musicians-money",
+            "every-hour-is-twenty-years",
+            "know-the-reach"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "They had a way to be bad early, hear about it, and do it again.",
+            "why": "What the early films had."
+          },
+          {
+            "text": "When the story is missing, AI does not hide it.",
+            "why": "Why the story is the hard part."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "start-with-the-use-case",
+      "title": "\"Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it\"",
+      "date": "2026-12-24",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/start-with-the-use-case.html",
+      "markdown": "https://newsroom.sgit.ai/articles/start-with-the-use-case.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/start-with-the-use-case.webp",
+      "teaser": "People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.",
+      "topics": [
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "send",
+        "use-cases",
+        "go-to-market",
+        "drop-box",
+        "public-keys",
+        "msp",
+        "subject-access-request",
+        "security-txt",
+        "forks",
+        "open-source",
+        "article"
+      ],
+      "links_out": [
+        "send-it-to-somebody",
+        "a-free-service-anybody-can-copy",
+        "what-sealed-opens-up",
+        "pay-the-project"
+      ],
+      "links_in": [
+        "send-it-to-somebody",
+        "a-free-service-anybody-can-copy",
+        "what-sealed-opens-up"
+      ],
+      "figures": [
+        {
+          "file": "sfu-street.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-street.webp",
+          "caption": "Every door with the same letter slot. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "sfu-asks.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-asks.webp",
+          "caption": "Three requests, from two public forums.",
+          "kind": "1600"
+        },
+        {
+          "file": "sfu-sites.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-sites.webp",
+          "caption": "One drop box on four made-up websites, each with its own words and colours.",
+          "kind": "2000"
+        },
+        {
+          "file": "sfu-where.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-where.webp",
+          "caption": "Four ways to reach the owner of the drop box, and what each one asks of the visitor.",
+          "kind": "1600"
+        },
+        {
+          "file": "sfu-picture.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-picture.webp",
+          "caption": "A photo on top, and under it the files, encrypted. This one carries 3 MB.",
+          "kind": "figure"
+        },
+        {
+          "file": "sfu-ten.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-ten.webp",
+          "caption": "Ten use cases, by what the person on the page would say.",
+          "kind": "1600"
+        },
+        {
+          "file": "sfu-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sfu-path.webp",
+          "caption": "Five steps from somebody who drops a file to somebody who pays for help.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "start-with-the-use-case",
+        "teaser": "People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.",
+        "topics": [
+          "startups-and-strategy",
+          "vaults-and-method"
+        ],
+        "core_idea": "The public demand is for receiving, so the thing to lead with is a drop box on any website, with a public key behind it.",
+        "nodes": [
+          {
+            "id": "ask",
+            "label": "People ask how to receive",
+            "kind": "claim",
+            "summary": "A client, with no account, has something sensitive to hand over."
+          },
+          {
+            "id": "box",
+            "label": "A drop box on any website",
+            "kind": "artefact",
+            "summary": "One element, and a public key."
+          },
+          {
+            "id": "where",
+            "label": "Where does the file land?",
+            "kind": "question",
+            "summary": "The visitor should need nothing."
+          },
+          {
+            "id": "lane",
+            "label": "A write-only box",
+            "kind": "example",
+            "summary": "RiskMandate has one today, for messages."
+          },
+          {
+            "id": "drive",
+            "label": "The owner's own Drive",
+            "kind": "method",
+            "summary": "Documented by Google, and not tried yet."
+          },
+          {
+            "id": "first",
+            "label": "We go first",
+            "kind": "method",
+            "summary": "Our own ten websites."
+          },
+          {
+            "id": "ten",
+            "label": "Ten jobs",
+            "kind": "concept",
+            "summary": "Logins, papers and weaknesses first."
+          },
+          {
+            "id": "copy",
+            "label": "A copy is a lead",
+            "kind": "claim",
+            "summary": "Somebody who takes the code has the problem."
+          },
+          {
+            "id": "help",
+            "label": "We sell the help",
+            "kind": "claim",
+            "summary": "Set it up, brand it and look after it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "ask",
+            "to": "box",
+            "rel": "leads-to"
+          },
+          {
+            "from": "box",
+            "to": "where",
+            "rel": "leads-to"
+          },
+          {
+            "from": "lane",
+            "to": "where",
+            "rel": "answers"
+          },
+          {
+            "from": "drive",
+            "to": "where",
+            "rel": "answers"
+          },
+          {
+            "from": "box",
+            "to": "first",
+            "rel": "leads-to"
+          },
+          {
+            "from": "box",
+            "to": "ten",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ten",
+            "to": "copy",
+            "rel": "leads-to"
+          },
+          {
+            "from": "copy",
+            "to": "help",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "what-sealed-opens-up",
+            "pay-the-project",
+            "send-with-no-server-of-ours",
+            "send-it-to-somebody"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So turn it around. The business publishes a public key, and puts a box on its site.",
+            "why": "The drop box."
+          },
+          {
+            "text": "Each person who takes a copy has shown that they have the problem, and that they are able to do something about it.",
+            "why": "Why a copy is a lead."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "send-it-to-somebody",
+      "title": "\"Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it\"",
+      "date": "2026-12-24",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/send-it-to-somebody.html",
+      "markdown": "https://newsroom.sgit.ai/articles/send-it-to-somebody.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/send-it-to-somebody.webp",
+      "teaser": "We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.",
+      "topics": [
+        "vaults-and-method",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "send",
+        "usability",
+        "design",
+        "prototype",
+        "encryption",
+        "file-sharing",
+        "public-keys",
+        "google-drive",
+        "user-experience",
+        "article"
+      ],
+      "links_out": [
+        "start-with-the-use-case",
+        "where-send-fits",
+        "send-with-no-server-of-ours",
+        "the-image-is-the-invitation"
+      ],
+      "links_in": [
+        "start-with-the-use-case",
+        "a-free-service-anybody-can-copy",
+        "where-send-fits"
+      ],
+      "figures": [
+        {
+          "file": "sts-houses.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-houses.webp",
+          "caption": "Two people, and something on its way between them. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "sts-ten.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-ten.webp",
+          "caption": "The ten designs that anybody can switch between on send.sgit.ai, on 24 December 2026.",
+          "kind": "2000"
+        },
+        {
+          "file": "sts-mock.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-mock.webp",
+          "caption": "A mock-up of the home page: your box on the left, and what the other person sees on the right.",
+          "kind": "2000"
+        },
+        {
+          "file": "sts-open.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-open.webp",
+          "caption": "Maren opened the picture. In the middle, the chat that both of you use already.",
+          "kind": "2000"
+        },
+        {
+          "file": "sts-connected.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-connected.webp",
+          "caption": "After one answer the two are connected, and the chat can no longer read what they send.",
+          "kind": "2000"
+        },
+        {
+          "file": "sts-keys.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-keys.webp",
+          "caption": "How the keys travel: with the first file, and with the answer.",
+          "kind": "1600"
+        },
+        {
+          "file": "sts-numbers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-numbers.webp",
+          "caption": "Words, buttons and fields in the box, on a phone.",
+          "kind": "1600"
+        },
+        {
+          "file": "sts-changes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sts-changes.webp",
+          "caption": "Seven changes, with the public issue where there is one.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "send-it-to-somebody",
+        "teaser": "We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.",
+        "topics": [
+          "vaults-and-method",
+          "site-and-engineering"
+        ],
+        "core_idea": "Sending is between two people, so the page should show both, ask who can open it, and let the keys travel with the files.",
+        "nodes": [
+          {
+            "id": "gap",
+            "label": "It does not connect yet",
+            "kind": "question",
+            "summary": "Ten designs, and in none can you drop a file to send."
+          },
+          {
+            "id": "box",
+            "label": "The box on the first screen",
+            "kind": "artefact",
+            "summary": "Issue 385, being built."
+          },
+          {
+            "id": "person",
+            "label": "Show the other person",
+            "kind": "claim",
+            "summary": "The one who receives is how Send grows."
+          },
+          {
+            "id": "proto",
+            "label": "A prototype with two people",
+            "kind": "artefact",
+            "summary": "Real encryption, with a chat between them."
+          },
+          {
+            "id": "back",
+            "label": "Send one back",
+            "kind": "method",
+            "summary": "The main button after opening."
+          },
+          {
+            "id": "keys",
+            "label": "Keys travel with the files",
+            "kind": "method",
+            "summary": "A contact is somebody you have sent something to."
+          },
+          {
+            "id": "who",
+            "label": "Ask who can open it",
+            "kind": "method",
+            "summary": "Where it is kept can wait."
+          },
+          {
+            "id": "test",
+            "label": "Five people, on their own phone",
+            "kind": "method",
+            "summary": "To find out if it connects."
+          }
+        ],
+        "edges": [
+          {
+            "from": "gap",
+            "to": "box",
+            "rel": "leads-to"
+          },
+          {
+            "from": "box",
+            "to": "person",
+            "rel": "leads-to"
+          },
+          {
+            "from": "person",
+            "to": "proto",
+            "rel": "produces"
+          },
+          {
+            "from": "proto",
+            "to": "back",
+            "rel": "depends-on"
+          },
+          {
+            "from": "back",
+            "to": "keys",
+            "rel": "produces"
+          },
+          {
+            "from": "proto",
+            "to": "who",
+            "rel": "depends-on"
+          },
+          {
+            "from": "proto",
+            "to": "test",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "where-send-fits",
+            "send-with-no-server-of-ours",
+            "the-image-is-the-invitation",
+            "start-with-the-use-case"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Sending is something that two people do. All our pages show one of them.",
+            "why": "What is missing."
+          },
+          {
+            "text": "A contact is then somebody that you have sent something to.",
+            "why": "How keys become contacts."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-free-service-anybody-can-copy",
+      "title": "\"A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese\"",
+      "date": "2026-12-24",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-free-service-anybody-can-copy.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-free-service-anybody-can-copy.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-free-service-anybody-can-copy.webp",
+      "teaser": "Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "send",
+        "outreach",
+        "open-source",
+        "forks",
+        "public-service",
+        "uk",
+        "portugal",
+        "charities",
+        "journalism",
+        "portuguese",
+        "article"
+      ],
+      "links_out": [
+        "start-with-the-use-case",
+        "send-it-to-somebody"
+      ],
+      "links_in": [
+        "start-with-the-use-case"
+      ],
+      "figures": [
+        {
+          "file": "fsc-square.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fsc-square.webp",
+          "caption": "The same letterbox for everybody, and each one painted by its owner. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "fsc-gap.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fsc-gap.webp",
+          "caption": "Three groups in the UK, and what each one has.",
+          "kind": "1600"
+        },
+        {
+          "file": "fsc-first.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fsc-first.webp",
+          "caption": "Five in each country, in order. We have not contacted any of them.",
+          "kind": "1600"
+        },
+        {
+          "file": "fsc-mock-pt.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fsc-mock-pt.webp",
+          "caption": "The same home page in European Portuguese. A mock-up.",
+          "kind": "2000"
+        },
+        {
+          "file": "fsc-repos.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fsc-repos.webp",
+          "caption": "A proposal: one repository to send, one to receive, and four steps.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-free-service-anybody-can-copy",
+        "teaser": "Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "The code can be copied and run with no billing, and the organisations to start with are the small ones that government tools leave out, in their own language, after a security review.",
+        "nodes": [
+          {
+            "id": "free",
+            "label": "Free, and free to copy",
+            "kind": "claim",
+            "summary": "Versions with no billing in them, next to ours."
+          },
+          {
+            "id": "uk",
+            "label": "Who is left out in the UK",
+            "kind": "example",
+            "summary": "Charities cannot use GOV.UK Notify."
+          },
+          {
+            "id": "news",
+            "label": "Newsrooms",
+            "kind": "example",
+            "summary": "Pictures and documents from readers."
+          },
+          {
+            "id": "anon",
+            "label": "Nobody is made anonymous",
+            "kind": "claim",
+            "summary": "Whistleblowers need another tool."
+          },
+          {
+            "id": "pt",
+            "label": "Portugal",
+            "kind": "example",
+            "summary": "Open-source and privacy groups, then one council."
+          },
+          {
+            "id": "lang",
+            "label": "In Portuguese, from Portugal",
+            "kind": "method",
+            "summary": "Written in it from the start."
+          },
+          {
+            "id": "repos",
+            "label": "Two small repositories",
+            "kind": "artefact",
+            "summary": "One to send, one to receive."
+          },
+          {
+            "id": "review",
+            "label": "A security review",
+            "kind": "method",
+            "summary": "Before anybody trusts it with something serious."
+          },
+          {
+            "id": "startups",
+            "label": "Startups",
+            "kind": "example",
+            "summary": "Papers, exports, access requests and logins."
+          }
+        ],
+        "edges": [
+          {
+            "from": "free",
+            "to": "repos",
+            "rel": "depends-on"
+          },
+          {
+            "from": "uk",
+            "to": "free",
+            "rel": "example-of"
+          },
+          {
+            "from": "news",
+            "to": "anon",
+            "rel": "depends-on"
+          },
+          {
+            "from": "news",
+            "to": "free",
+            "rel": "example-of"
+          },
+          {
+            "from": "pt",
+            "to": "free",
+            "rel": "example-of"
+          },
+          {
+            "from": "pt",
+            "to": "lang",
+            "rel": "depends-on"
+          },
+          {
+            "from": "repos",
+            "to": "review",
+            "rel": "depends-on"
+          },
+          {
+            "from": "startups",
+            "to": "free",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "start-with-the-use-case",
+            "send-it-to-somebody",
+            "what-sealed-opens-up"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Those are people who receive very personal papers, with very little money.",
+            "why": "Why to start with those left out."
+          },
+          {
+            "text": "If I get stuck, a parish clerk will too.",
+            "why": "Why we copy it ourselves first."
+          }
+        ]
+      }
+    },
+    {
       "slug": "start-with-the-incidents",
       "title": "\"Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place\"",
       "date": "2026-12-23",
@@ -2963,6 +3756,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "send-it-to-somebody",
         "we-run-on-issues-now",
         "opus-and-sonnet-5-6-debriefed",
         "a-secret-in-a-picture-interview",
@@ -5844,10 +6638,12 @@
         "article"
       ],
       "links_out": [
+        "send-it-to-somebody",
         "send-with-no-server-of-ours",
         "a-threat-model-for-send"
       ],
       "links_in": [
+        "send-it-to-somebody",
         "move-the-qr-code-not-the-key",
         "send-with-no-server-of-ours"
       ],
@@ -6194,6 +6990,7 @@
         "sending-three-gigabytes"
       ],
       "links_in": [
+        "send-it-to-somebody",
         "where-send-fits",
         "storage-you-sign-in-with",
         "a-threat-model-for-send"
@@ -12453,6 +13250,7 @@
         "i-just-want-to-buy-the-article"
       ],
       "links_in": [
+        "start-with-the-use-case",
         "building-tools-is-the-rule"
       ],
       "figures": [
@@ -12963,13 +13761,16 @@
         "article"
       ],
       "links_out": [
+        "the-story-is-the-hard-part",
         "a-thousand-versions-of-a-song",
         "a-crm-in-nine-views",
         "jobs-that-never-scaled",
         "when-the-customer-becomes-the-commodity",
         "it-was-not-ai-that-took-the-musicians-money"
       ],
-      "links_in": [],
+      "links_in": [
+        "the-story-is-the-hard-part"
+      ],
       "figures": [
         {
           "file": "pa-panto.webp",
@@ -15911,6 +16712,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "the-story-is-the-hard-part",
         "the-olive-oil-tour",
         "from-the-can-to-the-table",
         "be-there-to-catch-the-fall",
@@ -21869,6 +22671,7 @@
         "hire-people-to-lead-the-agents"
       ],
       "links_in": [
+        "the-story-is-the-hard-part",
         "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
         "it-was-not-ai-that-took-the-musicians-money"
@@ -26175,6 +26978,7 @@
         "article"
       ],
       "links_out": [
+        "start-with-the-use-case",
         "sealed-on-send",
         "repos-built-to-be-used",
         "a-secret-is-a-qr-code",
@@ -26184,6 +26988,7 @@
         "fork-it"
       ],
       "links_in": [
+        "start-with-the-use-case",
         "how-our-agents-trust-each-other",
         "sealed-on-send"
       ],
@@ -58036,6 +58841,7 @@
         "a-film-studio-on-a-laptop"
       ],
       "links_in": [
+        "the-story-is-the-hard-part",
         "a-thousand-versions-of-a-song",
         "it-was-not-ai-that-took-the-musicians-money",
         "a-portfolio-with-a-film-first",
@@ -58193,6 +58999,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "the-story-is-the-hard-part",
         "our-work-and-ycs-requests",
         "our-companies-and-uth",
         "a-portfolio-with-a-film-first",

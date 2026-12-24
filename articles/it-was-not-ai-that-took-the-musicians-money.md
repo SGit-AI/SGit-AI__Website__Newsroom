@@ -240,6 +240,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#it-was
 
 ### Continued by
 
+- ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
 - [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](from-the-can-to-the-table.md) 400 litres of olive oil: bulk pays €1,200 to €1,540; bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.
 - ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](be-there-to-catch-the-fall.md) Suno blocked two public-domain Mozart melodies as copyrighted recordings. ACE Music made both from the score. Careful companies leave room for the ready.

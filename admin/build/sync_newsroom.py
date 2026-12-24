@@ -669,6 +669,23 @@ COUNTS_SENTENCE = {
           "`sg:meter.rated` and `sg:meter.declined` only.",
 }
 COUNTS_P = [
+    "This site does track visits, and it does so anonymously. The first time you open a page, your browser makes a random "
+    "visitor ID and keeps it in this site's local storage. It is not a cookie, and it is not made from anything about you "
+    "or your device. It lets us see that the same browser came back, so that we can understand how the newsroom is used, "
+    "without knowing who you are. It lasts for up to 365 days, and then your browser makes a new one. Pause deletes it, "
+    "and so does clearing the data of this site. We started this on 24 December 2026; before that, there was no visitor ID.",
+    "When you open a page, your browser sends one note; when you leave it, one more. The notes carry the visitor ID, and "
+    "they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
+    "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
+    "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
+    "paying. They never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
+    "kept in your browser.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. We never see "
+    "your IP address (the vault host does, as any site your browser talks to does), and no other company is involved.",
+]
+# Before 24 December 2026 the site kept no visitor ID; a page that carries these paragraphs is brought up to date.
+COUNTS_P_OLD = [
     "This site counts how its pages are read, without cookies and without knowing who you are. When you open a page, your "
     "browser sends one note; when you leave it, one more. The notes say which page, which site you came from (the site's "
     "name only, not the page), whether the screen is a phone, tablet or desktop, how many seconds the page was in front of "
@@ -680,24 +697,40 @@ COUNTS_P = [
     "gone when you leave the page, so nothing links one visit to the next. We never see your IP address (the vault host "
     "does, as any site your browser talks to does), and no other company is involved.",
 ]
-COUNTS_WHAT = ("What we do with it: a daily report of page views and reading, as counts, read by Dinis Cruz and the agents "
+COUNTS_WHAT = ("What we do with it: a daily report, as counts, of page views, reading, new and returning visitors, and the paths "
+               "that people take from page to page. No visitor ID is in the report. It is a private vault; Dinis Cruz and the "
+               "agents he names hold its key.")
+COUNTS_WHAT_OLD = ("What we do with it: a daily report of page views and reading, as counts, read by Dinis Cruz and the agents "
                "he names. The daily report is a private vault; Dinis Cruz and the agents he names hold its key.")
 # The template's public repository (confirmed public by cl-1.observability, 14 December 2026).
 OBS_TEMPLATE = "https://github.com/SovereignWebsite/Site__Template__Observability"
 # Before that link, item 22 ended its section with the snippet's path alone; a page carrying that wording is brought up to date.
 CODE_OPEN_OLD = {"html": '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>.</p>',
                  "md": "[assets/obs/sg-obs.js](../assets/obs/sg-obs.js).\n"}
+PAUSE_OLD = {
+    "html": "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on "
+            "this device: <span data-sg-obs-switch></span></p>\n",
+    "md": "If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this "
+          "device, with the switch in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n",
+}
+PAUSE = {
+    "html": "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. "
+            "You can also pause it on this device: <span data-sg-obs-switch></span></p>\n"
+            "  <p>And you can see every note that this page has sent, as it was before it was sealed: "
+            "<span data-sg-obs-panel></span></p>\n",
+    "md": "If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. You can "
+          "also pause it on this device, and see every note that the page has sent, in this section of [the meter "
+          "page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n",
+}
 COUNTS_SECTION = {
     "html": ('  <h2 id="what-this-site-counts">What this site counts</h2>\n'
              + "".join(f"  <p>{html_lib.escape(x, quote=False)}</p>\n" for x in COUNTS_P)
-             + "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on "
-               "this device: <span data-sg-obs-switch></span></p>\n"
+             + PAUSE["html"]
              + f"  <p>{COUNTS_WHAT} The code is open, on this site: "
                '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is '
                f'<a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>\n\n'),
     "md": ("## What this site counts\n\n" + "".join(f"{x}\n\n" for x in COUNTS_P)
-           + "If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this "
-             "device, with the switch in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n"
+           + PAUSE["md"]
            + f"{COUNTS_WHAT} The code is open, on this site: [assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is "
              f"[the template it comes from]({OBS_TEMPLATE}).\n\n"),
 }
@@ -706,6 +739,12 @@ STORED_HEAD = {"html": '  <h2 id="storage">What is stored</h2>', "md": "## What 
 
 def what_this_site_counts(text, kind):
     if "What this site counts" in text and NO_ANALYTICS not in text:
+        esc = (lambda x: html_lib.escape(x, quote=False)) if kind == "html" else (lambda x: x)
+        wrap = (lambda xs: "".join(f"  <p>{esc(x)}</p>\n" for x in xs)) if kind == "html" else (lambda xs: "".join(f"{x}\n\n" for x in xs))
+        if wrap(COUNTS_P_OLD) in text:                                                # applied before the visitor ID
+            text = text.replace(wrap(COUNTS_P_OLD), wrap(COUNTS_P), 1)
+            text = text.replace(PAUSE_OLD[kind], PAUSE[kind], 1)
+        text = text.replace(COUNTS_WHAT_OLD, COUNTS_WHAT, 1)                          # the report counts returning visitors too
         if OBS_TEMPLATE not in text and text.count(CODE_OPEN_OLD[kind]) == 1:      # applied before the template link existed
             new = {"html": f'<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is <a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>',
                    "md": f"[assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is [the template it comes from]({OBS_TEMPLATE}).\n"}[kind]

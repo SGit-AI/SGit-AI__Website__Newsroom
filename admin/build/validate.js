@@ -493,16 +493,16 @@ try {
 }
 
 // --- 13b. page counting is the pinned sg-obs, and only on this host ----------------
-// assets/obs/sg-obs.js is client/sg-obs.js of Site__Template__Observability (cl-1.observability, maestro repo dev,
-// commit 5a6a2f6), byte for byte: a changed snippet is a new version, reviewed there first. Its config may only send
+// assets/obs/sg-obs.js is client/sg-obs.js of Site__Template__Observability (client/v1.6.0, dev,
+// commit 9d7128d), byte for byte: a changed snippet is a new version, reviewed there first. Its config may only send
 // from newsroom.sgit.ai, to the vault host, and must be on, because the meter page says the site counts.
 {
   const nodeCrypto = require('crypto');
-  const OBS_SHA = 'f5d7f860d28592937d98ee8a703ea60317c94b26fc731a51c6a81bda93a69400';
+  const OBS_SHA = '489d40f89d71b2a8423a54479fb537fe5404d935832cf3268f3be7848cf579a2';
   const snippet = path.join(ROOT, 'assets/obs/sg-obs.js'), cfgFile = path.join(ROOT, 'assets/obs/config.js');
   if (!fs.existsSync(snippet)) errors.push('assets/obs/sg-obs.js is missing');
   else if (nodeCrypto.createHash('sha256').update(fs.readFileSync(snippet)).digest('hex') !== OBS_SHA)
-    errors.push('assets/obs/sg-obs.js differs from sg-obs v1.0.0 (template 5a6a2f6); change it upstream, then the pin');
+    errors.push('assets/obs/sg-obs.js differs from sg-obs v1.6.0 (template 9d7128d); change it upstream, then the pin');
   if (!fs.existsSync(cfgFile)) errors.push('assets/obs/config.js is missing');
   else {
     let cfg = null;
@@ -511,6 +511,13 @@ try {
     else {
       if (cfg.enabled !== true) errors.push('assets/obs/config.js: enabled is not true, but the meter page says this site counts');
       if (JSON.stringify(cfg.hosts) !== JSON.stringify(['newsroom.sgit.ai'])) errors.push('assets/obs/config.js: hosts must be exactly ["newsroom.sgit.ai"]');
+      if (cfg.visitor !== true || cfg.visitor_days !== 365) errors.push('assets/obs/config.js: the meter page says a random visitor ID is kept for up to 365 days; change both together');
+      if (cfg.identity !== 'off') errors.push('assets/obs/config.js: identity must be off; the meter page says this site never asks who you are');
+      const meterPage = path.join(ROOT, 'meter/index.html');
+      if (fs.existsSync(meterPage)) {
+        const said = fs.readFileSync(meterPage, 'utf8');
+        if (!said.includes('a random visitor ID') || said.includes('nothing links one visit to the next')) errors.push('meter/index.html does not say that this site keeps a random visitor ID; run sync_newsroom.py --reapply');
+      }
       if (cfg.endpoint !== 'https://dev.send.sgraph.ai') errors.push('assets/obs/config.js: endpoint must be https://dev.send.sgraph.ai');
     }
   }

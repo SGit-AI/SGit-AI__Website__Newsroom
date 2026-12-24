@@ -1,0 +1,33 @@
+{
+ "slug": "the-story-is-the-hard-part",
+ "teaser": "A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.",
+ "topics": ["news-and-evidence", "startups-and-strategy"],
+ "core_idea": "Films that people remember were bad early and were done again, and AI video makes that second go cheap for many more people, without giving anybody a story.",
+ "nodes": [
+  {"id": "friend", "label": "A friend and Toy Story 5", "kind": "example", "summary": "Did not finish it. Many others loved it."},
+  {"id": "hard", "label": "The story is the hard part", "kind": "claim", "summary": "Pictures got cheap, and having something to say did not."},
+  {"id": "early", "label": "Bad first, then done again", "kind": "example", "summary": "Toy Story, Shrek and the rule of Ed Catmull."},
+  {"id": "numbers", "label": "What the numbers say", "kind": "concept", "summary": "More films, fewer US series, and less money for original stories."},
+  {"id": "work", "label": "The work behind a clip", "kind": "example", "summary": "242 hours, or one part in 300."},
+  {"id": "people", "label": "Who never got the chance", "kind": "claim", "summary": "Other countries, other languages and other lives."},
+  {"id": "slop", "label": "And the rubbish?", "kind": "question", "summary": "More of it, and more creativity too."},
+  {"id": "loop", "label": "Hear it while you can change it", "kind": "method", "summary": "Rough versions, a few people, and again."}
+ ],
+ "edges": [
+  {"from": "friend", "to": "hard", "rel": "leads-to"},
+  {"from": "early", "to": "hard", "rel": "example-of"},
+  {"from": "numbers", "to": "hard", "rel": "compared-with"},
+  {"from": "work", "to": "hard", "rel": "example-of"},
+  {"from": "hard", "to": "loop", "rel": "leads-to"},
+  {"from": "loop", "to": "early", "rel": "extends"},
+  {"from": "hard", "to": "people", "rel": "leads-to"},
+  {"from": "slop", "to": "people", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["the-room-is-part-of-the-show", "it-was-not-ai-that-took-the-musicians-money", "every-hour-is-twenty-years", "know-the-reach"]
+ },
+ "quotes": [
+  {"text": "They had a way to be bad early, hear about it, and do it again.", "why": "What the early films had."},
+  {"text": "When the story is missing, AI does not hide it.", "why": "Why the story is the hard part."}
+ ]
+}

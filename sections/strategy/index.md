@@ -2,10 +2,12 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-302 articles, newest first.
+304 articles, newest first.
 
 ## December 2026
 
+- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](../../articles/start-with-the-use-case.md), 2026-12-24, 12 min.
+- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](../../articles/a-free-service-anybody-can-copy.md), 2026-12-24, 10 min.
 - ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](../../articles/start-with-the-incidents.md), 2026-12-23, 10 min.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](../../articles/the-olive-oil-tour.md), 2026-12-21, 12 min.
 - [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](../../articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min.
