@@ -10,7 +10,7 @@
 
 # "Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/start-with-the-use-case.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · senduse-casesgo-to-marketdrop-boxpublic-keysmspsubject-access-requestsecurity-txtforksopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/start-with-the-use-case.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · senduse-casesgo-to-marketdrop-boxpublic-keysmspsubject-access-requestsecurity-txtforksopen-sourcearticle
 
 ***Abstract:** We now have a way to send files and secrets that is free, open source and has no lock-in, so it is time to take it to market. I wanted to start from the end, with the people who have the problem, and we looked for them. What we found changes the plan. In public forums, people ask how to receive something safely from a client more than they ask how to send it. So the thing to lead with is a drop box that any website can have, with a public key behind it. There is a working prototype with five sites, ours included. This is also a map of ten use cases, the four ways that a file can reach the owner, what I would not go after, and how somebody who takes a copy becomes a customer.*
 

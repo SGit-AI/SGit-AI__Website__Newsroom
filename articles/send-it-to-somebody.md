@@ -10,7 +10,7 @@
 
 # "Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/send-it-to-somebody.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendusabilitydesignprototypeencryptionfile-sharingpublic-keysgoogle-driveuser-experiencearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/send-it-to-somebody.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · sendusabilitydesignprototypeencryptionfile-sharingpublic-keysgoogle-driveuser-experiencearticle
 
 ***Abstract:** We want to compete on usability with send.sgit.ai, and I still feel that the message does not connect. We have ten designs of the home page, and a version being built today that puts the drop box on the first screen, which is right. What I miss in all of them is the other person. Sending is between two people, and every page shows one of them. So here is my choice, and a working prototype with two people and their own chat between them. You drop a file, it is encrypted in your browser, the other person opens it with one press, and the main button they see is "Send one back". The keys travel with the files, so after one answer you are connected, and nobody had to learn what a key is.*
 

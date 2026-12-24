@@ -10,7 +10,7 @@
 
 # "A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/a-free-service-anybody-can-copy.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendoutreachopen-sourceforkspublic-serviceukportugalcharitiesjournalismportuguesearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/a-free-service-anybody-can-copy.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · sendoutreachopen-sourceforkspublic-serviceukportugalcharitiesjournalismportuguesearticle
 
 ***Abstract:** We have a way to send and receive files that is free, open source and encrypted before anything leaves the browser. Our version may charge for some things. Somebody else can copy it and run one with no billing at all, and I would like them to. So we looked at who could use it for the public or for their members, in the UK and in Portugal, and at what they have today. The gap is smaller than I thought, and clearer. Governments built good free tools for themselves, and those tools leave out charities, small newsrooms and small offices. This is who I would talk to first in each country, the two small repositories that would make copying easy, what startups could do with it, and what has to be ready before we knock on a door.*
 

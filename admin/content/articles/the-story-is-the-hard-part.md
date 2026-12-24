@@ -4,7 +4,7 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A friend told me that he started Toy Story 5 and did not finish it, because for him the story wasn't there. It made me think about the early computer-animated films, the ones that we still watch, and about what happened when making pictures became cheaper than having something to say. I checked my own opinion against the numbers, and some of it did not hold, so that is here too. What did hold is this. The films that we remember were bad first, and somebody was allowed to hear it and do it again. AI video makes that second go cheap, for a lot more people. It does not give anybody a story, and I think that is the good news.
-version: v999.0.0
+version: v0.14.398
 license: https://creativecommons.org/licenses/by/4.0/
 tags: film, storytelling, creativity, ai-video, pixar, toy-story, feedback-loops, accessibility, music, article
 status: published

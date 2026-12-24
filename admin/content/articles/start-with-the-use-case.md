@@ -4,7 +4,7 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We now have a way to send files and secrets that is free, open source and has no lock-in, so it is time to take it to market. I wanted to start from the end, with the people who have the problem, and we looked for them. What we found changes the plan. In public forums, people ask how to receive something safely from a client more than they ask how to send it. So the thing to lead with is a drop box that any website can have, with a public key behind it. There is a working prototype with five sites, ours included. This is also a map of ten use cases, the four ways that a file can reach the owner, what I would not go after, and how somebody who takes a copy becomes a customer.
-version: v999.0.0
+version: v0.14.398
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, use-cases, go-to-market, drop-box, public-keys, msp, subject-access-request, security-txt, forks, open-source, article
 status: published

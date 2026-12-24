@@ -4,7 +4,7 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We want to compete on usability with send.sgit.ai, and I still feel that the message does not connect. We have ten designs of the home page, and a version being built today that puts the drop box on the first screen, which is right. What I miss in all of them is the other person. Sending is between two people, and every page shows one of them. So here is my choice, and a working prototype with two people and their own chat between them. You drop a file, it is encrypted in your browser, the other person opens it with one press, and the main button they see is "Send one back". The keys travel with the files, so after one answer you are connected, and nobody had to learn what a key is.
-version: v999.0.0
+version: v0.14.398
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, usability, design, prototype, encryption, file-sharing, public-keys, google-drive, user-experience, article
 status: published
