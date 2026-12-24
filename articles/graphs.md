@@ -86,7 +86,7 @@ Agents on different accounts can work together when all that matters is written 
 
 **8 nodes, 8 edges**
 
-- **One list of issues** (method) All that the accounts share.
+- **One list of issues** (method) The shared memory of the accounts, with the Markdown files in the repositories.
 - **Four accounts, two makers** (example) Three on Claude and one on ChatGPT, with one person who decides.
 - **The path of a task** (method) Ready, taken, working, pull request, review, live, closed with its cost.
 - **The maker does not review** (method) Another account reads the work and brings it in with the name of the maker.

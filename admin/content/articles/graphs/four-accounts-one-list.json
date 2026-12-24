@@ -4,7 +4,7 @@
  "topics": ["agents-and-policy", "site-and-engineering"],
  "core_idea": "Agents on different accounts can work together when all that matters is written on one public list, and what is missing is a way to see which of them did what.",
  "nodes": [
-  {"id": "list", "label": "One list of issues", "kind": "method", "summary": "All that the accounts share."},
+  {"id": "list", "label": "One list of issues", "kind": "method", "summary": "The shared memory of the accounts, with the Markdown files in the repositories."},
   {"id": "accounts", "label": "Four accounts, two makers", "kind": "example", "summary": "Three on Claude and one on ChatGPT, with one person who decides."},
   {"id": "path", "label": "The path of a task", "kind": "method", "summary": "Ready, taken, working, pull request, review, live, closed with its cost."},
   {"id": "review", "label": "The maker does not review", "kind": "method", "summary": "Another account reads the work and brings it in with the name of the maker."},

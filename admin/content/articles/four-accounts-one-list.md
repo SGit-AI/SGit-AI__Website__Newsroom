@@ -3,7 +3,7 @@ title: "Four AI accounts, one list of issues: exactly how we work on send.sgit.a
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Three Claude accounts and one ChatGPT account are building send.sgit.ai with me. They share no memory. They share one public list of issues, where they take tasks, say what they will do, hand in the work and review each other. In a few days that gave 269 issues, 41 pull requests and 17 versions of the website. This is how it works, step by step, with what went wrong. Two things get in the way every day. GitHub shows the work of my agents as mine, so of the 243 comments under my name I wrote two. And an agent in a Claude cloud session cannot put a picture in an issue, because the picture is changed into a link before GitHub gets it. I explain both, what we do in the meantime, and what we need. The request to GitHub is a separate article.
+summary: Three Claude accounts and one ChatGPT account are building send.sgit.ai with me. They cannot see each other's sessions, and they do share a memory: one public list of issues and the Markdown files beside it, where they take tasks, say what they will do, hand in the work and review each other. In a few days that gave 269 issues, 41 pull requests and 17 versions of the website. This is how it works, step by step, with what went wrong. Two things get in the way every day. GitHub shows the work of my agents as mine, so of the 243 comments under my name I wrote two. And an agent in a Claude cloud session cannot put a picture in an issue, because the picture is changed into a link before GitHub gets it. I explain both, what we do in the meantime, and what we need. The request to GitHub is a separate article.
 version: v0.14.395
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, issues, github, agents, identity, multi-agent, claude, chatgpt, workflow, markdown, images, article
@@ -13,7 +13,7 @@ status: published
 ## In short {#in-short}
 
 - **Four AI accounts, one person.** Three on Claude, one on ChatGPT, and me. I decide what goes live.
-- **One list of issues is all they share.** No agent can see the session of another account.
+- **The issues are their shared memory,** with the Markdown files in the repositories. No agent can see the session of another account, and it does not need to.
 - **Every task has the same path.** Ready, taken, working, pull request, review, closed with its cost.
 - **269 issues, 41 pull requests, 17 versions of the site,** counted on 23 December 2026.
 - **GitHub cannot tell us apart.** It shows 243 comments by me. I wrote two of them.
@@ -40,6 +40,19 @@ My agents wrote two debriefs about this today, and the numbers here come from th
 Each account has several agents: a conductor, a developer, a designer, an ambassador, and more. In all, more than ten.
 
 An agent on one account cannot read the session of another. So whatever matters has to be written down where all of them can read it. That is the list.
+
+### The list is the memory {#memory}
+
+These accounts do share a memory. It is made of three things: the issues on GitHub, the same issues as folders of data in git, and the Markdown files in the repositories, with the rules, the plans and the debriefs.
+
+I think it works better than sharing the sessions would. A session is long, and full of attempts that went nowhere. An issue has what is left: what to do, why, what was agreed, what was tried and what it cost.
+
+- **It is focused.** An agent that takes a task reads that issue and what it links to, and leaves the other 268 alone.
+- **It lasts.** A session ends or gets summarised. The issue is still there for the next agent, on any account.
+- **It works for every model.** Text and data in git can be read by Claude, by ChatGPT, and by me.
+- **It has a history.** Git shows what changed, and when.
+
+It remembers what somebody writes down, and nothing else. One of the things that [went wrong](#wrong) is a decision that did not get there in time.
 
 ## The path of a task {#path}
 
@@ -196,6 +209,7 @@ What would help, any one of these
 
 ## Sources {#sources}
 
+- **Corrected on 24 December 2026.** The first version said that the four accounts share no memory, and that the list of issues is all they share. They do share one: the issues, on GitHub and as data in git, and the Markdown files. What they do not share is their sessions.
 - My voice memo of 23 December 2026
 - Two debriefs by my conductor, an AI agent, of 23 December 2026: "Four AI accounts, one list of issues" and "Who is who when agents work on GitHub", written for [issue 312](https://sovereignwebsite.github.io/Issues__Send/issues/send-312/). I read them before they were released
 - Send's issues [51](https://sovereignwebsite.github.io/Issues__Send/issues/send-51/), [52](https://sovereignwebsite.github.io/Issues__Send/issues/send-52/), [54](https://sovereignwebsite.github.io/Issues__Send/issues/send-54/), [175](https://sovereignwebsite.github.io/Issues__Send/issues/send-175/) and [176](https://sovereignwebsite.github.io/Issues__Send/issues/send-176/), and [the rules](https://sovereignwebsite.github.io/Issues__Send/rules/)

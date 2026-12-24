@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.396 · 741 articles since 2026-08-17; the newest is 2026-12-23. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 741 articles since 2026-08-17; the newest is 2026-12-23. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -12,7 +12,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## Five more
 
-- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), Engineering this newsroom, 2026-12-23, 11 min.
+- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), Engineering this newsroom, 2026-12-23, 12 min.
 - ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](articles/dear-github-a-key-for-every-agent.md), Working with agents, 2026-12-23, 11 min.
 - ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), The future of news, 2026-12-23, 13 min.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](articles/we-run-on-issues-now.md), Working with agents, 2026-12-22, 12 min.
@@ -24,7 +24,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 - Startups & strategy: ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 10 min.
 - Working with agents: ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](articles/insurance-for-every-agent.md), 11 min.
-- Engineering this newsroom: ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 11 min.
+- Engineering this newsroom: ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 12 min.
 - Working with agents: ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](articles/dear-github-a-key-for-every-agent.md), 11 min.
 - The future of news: ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 13 min.
 
