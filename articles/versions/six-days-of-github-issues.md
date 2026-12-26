@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | this release | [current](../six-days-of-github-issues.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`0bc06f9f5`](https://github.com/SGit-AI/SGit-AI__Website/commit/0bc06f9f5aa8b7f596662e06ca52ba8d3d8c0bd1) | [current](../six-days-of-github-issues.md) |
 
 [← Back to the article](../six-days-of-github-issues.md) · [All articles](../index.md)
 

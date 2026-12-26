@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-26 | minor | 2,848 | +19 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](start-with-the-use-case/v1.1.0.md) · [current](../start-with-the-use-case.md) |
+| **v1.1.0** | 2026-12-26 | minor | 2,848 | +19 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`0bc06f9f5`](https://github.com/SGit-AI/SGit-AI__Website/commit/0bc06f9f5aa8b7f596662e06ca52ba8d3d8c0bd1) | [what changed](start-with-the-use-case/v1.1.0.md) · [current](../start-with-the-use-case.md) |
 | **v1.0.0** | 2026-12-24 | published | 2,829 | first published | [`72873b768`](https://github.com/SGit-AI/SGit-AI__Website/commit/72873b768d281cbc2332334ba407b44a44d827e4) |  |
 
 [← Back to the article](../start-with-the-use-case.md) · [All articles](../index.md)

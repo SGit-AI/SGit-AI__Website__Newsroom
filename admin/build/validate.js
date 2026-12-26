@@ -517,6 +517,7 @@ try {
       const meterPage = path.join(ROOT, 'meter/index.html');
       if (fs.existsSync(meterPage)) {
         const said = fs.readFileSync(meterPage, 'utf8');
+        for (const w of ['campaign tag', 'says that it is automated', 'joins the notes of that visit']) if (!said.includes(w)) errors.push(`meter/index.html does not list everything that the notes carry ("${w}"); run sync_newsroom.py --reapply`);
         if (!said.includes('works out a two-letter country')) errors.push('meter/index.html does not say that a two-letter country is sent; run sync_newsroom.py --reapply');
         if (!said.includes('a random visitor ID') || said.includes('nothing links one visit to the next')) errors.push('meter/index.html does not say that this site keeps a random visitor ID; run sync_newsroom.py --reapply');
       }

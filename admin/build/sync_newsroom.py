@@ -683,6 +683,32 @@ COUNTS_P = [
     "country, and they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
     "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
     "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
+    "paying. If the link that you followed has a campaign tag in its address (via, utm_campaign or utm_source), the notes "
+    "say which tag, and if your browser says that it is automated, or a search engine's robot, they say which kind. "
+    "A random number, new each time a page opens, joins the notes of that visit; your browser does not keep it, and it is "
+    "stored with the notes in our private vault. The notes never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
+    "kept in your browser.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. Your "
+    "IP address is not in the notes. The service that takes them, our own SG/Send at dev.send.sgraph.ai, sees it, as any "
+    "server your browser talks to does. No analytics company is involved.",
+]
+# 26 December 2026, v0.14.399: without the campaign tag, the kind of robot and the number of each visit, which the notes did carry.
+COUNTS_P_26 = [
+    "This is the privacy notice for our page counting. This site does track visits, and it does so anonymously. We carry no "
+    "adverts, and we do not follow you to other sites. The first time you open a page, your browser makes a random "
+    "visitor ID and keeps it in this site's local storage. It is not a cookie, and it is not made from anything about you "
+    "or your device. It lets us see that the same browser came back, so that we can understand how the newsroom is used, "
+    "without knowing who you are. It lasts for up to 365 days, and then your browser makes a new one. Pause deletes it, "
+    "and so does clearing the data of this site. We started this on 24 December 2026; before that, there was no visitor ID.",
+    "Your browser also works out a two-letter country, such as PT or GB, from its own time zone setting. No address is used "
+    "for it, and no other company is asked. It is a guess: a traveller, or a clock set to another place, gives another country. "
+    "It goes in each note, next to the visitor ID, and it helps us to see where our readers are. We started this on "
+    "26 December 2026.",
+    "When you open a page, your browser sends one note; when you leave it, one more. The notes carry the visitor ID and the "
+    "country, and they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
+    "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
+    "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
     "paying. They never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
     "kept in your browser.",
     "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
@@ -770,6 +796,7 @@ def what_this_site_counts(text, kind):
             text = text.replace(wrap(COUNTS_P_OLD), wrap(COUNTS_P), 1)
             text = text.replace(PAUSE_OLD[kind], PAUSE[kind], 1)
         text = text.replace(wrap(COUNTS_P_24), wrap(COUNTS_P), 1)                     # applied before the country
+        text = text.replace(wrap(COUNTS_P_26), wrap(COUNTS_P), 1)                     # applied before every field was listed
         text = text.replace(COUNTS_WHAT_24, COUNTS_WHAT, 1)
         text = text.replace(COUNTS_WHAT_OLD, COUNTS_WHAT, 1)                          # the report counts returning visitors too
         if OBS_TEMPLATE not in text and text.count(CODE_OPEN_OLD[kind]) == 1:      # applied before the template link existed
