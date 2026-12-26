@@ -10,7 +10,7 @@
 
 # "Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/send-0-2-the-first-release.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/send-0-2-the-first-release.md) · [newsroom v0.14.399](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
 
 ***Abstract:** Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.*
 

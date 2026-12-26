@@ -10,7 +10,7 @@
 
 # "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/applications-with-no-back-end.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · architectureno-back-endsendidentitypublic-keyspasskeysgoogle-drivevaultslocal-storageagentscliarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/applications-with-no-back-end.md) · [newsroom v0.14.399](https://newsroom.sgit.ai/admin/versions.html) · architectureno-back-endsendidentitypublic-keyspasskeysgoogle-drivevaultslocal-storageagentscliarticle
 
 ***Abstract:** While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.*
 

@@ -4,7 +4,7 @@ date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.
-version: v999.0.0
+version: v0.14.399
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, release, encryption, pictures, files, passwords, public-keys, google-drive, privacy, article
 status: published
