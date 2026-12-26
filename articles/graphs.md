@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-748 of 748 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+749 of 749 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-748 articles, 4210 links between them (6722 mentions in all). 677 articles cite an earlier one; 248 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+749 articles, 4212 links between them (6724 mentions in all). 678 articles cite an earlier one; 248 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+
+## ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md)
+
+2026-12-26 · Site & engineeringStartups & strategy
+
+An encrypted message can be the drawing itself, sturdy enough to survive LinkedIn and a screenshot, and clear enough to show people what encryption is.
+
+*[diagram]*
+**concept**claim**method**example**question
+
+**8 nodes, 7 edges**
+
+- **Four cards on LinkedIn** (example) A rocket, a lake, a flower and a double helix.
+- **The drawing is the message** (concept) Each square is two bits.
+- **Extra squares for repairs** (method) The family of codes that QR codes use.
+- **A screenshot is enough** (claim) All four opened from the LinkedIn app.
+- **What it takes to break one** (example) Small, grey, tilted, covered and cut.
+- **A greeting is not a secret** (claim) The key is in the picture.
+- **In public, for one person** (concept) Everybody sees it, one can read it.
+- **A picture torn in two** (question) Message and key on two ways. A design.
+
+> What you see is the data. Where the message is.
+
+> Everybody sees it, and one person can read it. What this is for.
+
+builds on ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release).
 
 ## ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md)
 
@@ -46,7 +72,7 @@ A public list of issues lets agents of several accounts work together and show w
 
 > It is what the tests are for. Why the failed rounds are on the page.
 
-builds on [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](#we-run-on-issues-now), ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](#four-accounts-one-list), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release); continued by ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release), ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](#four-accounts-one-list).
+builds on [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](#we-run-on-issues-now), ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](#four-accounts-one-list), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release); continued by ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](#the-cloud-is-the-message), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release), ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](#four-accounts-one-list).
 
 ## ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md)
 
@@ -73,7 +99,7 @@ Send now turns a file, a folder or a password into an encrypted picture that tra
 
 > Today you send something, and then what? What comes next.
 
-builds on ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](#send-it-to-somebody), ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](#start-with-the-use-case); continued by ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](#start-with-the-use-case).
+builds on ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](#send-it-to-somebody), ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](#start-with-the-use-case); continued by ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](#the-cloud-is-the-message), ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](#start-with-the-use-case).
 
 ## ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md)
 

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.401 · 748 articles since 2026-08-17; the newest is 2026-12-26. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 749 articles since 2026-08-17; the newest is 2026-12-26. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 2026-12-26, 8 min. Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
+- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 2026-12-26, 6 min. Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 
 ## Five more
 
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), Engineering this newsroom, 2026-12-26, 6 min.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), Engineering this newsroom, 2026-12-26, 7 min.
 - ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](articles/the-story-is-the-hard-part.md), The future of news, 2026-12-24, 11 min.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), Startups & strategy, 2026-12-24, 12 min.
 - ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), Engineering this newsroom, 2026-12-24, 9 min.
-- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), Startups & strategy, 2026-12-24, 10 min.
 
 ## The last five days
 
-### Saturday 26 December 2026 (3 articles)
+### Saturday 26 December 2026 (4 articles)
 
+- Engineering this newsroom: ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 6 min.
 - Working with agents: ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 8 min.
 - Engineering this newsroom: ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), 6 min.
 - Engineering this newsroom: ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), 7 min.
@@ -102,13 +103,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](articles/the-olive-oil-tour.md), 2026-12-21.
 - [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 2026-12-20.
 
-### [Engineering this newsroom](sections/building/index.md) (63)
+### [Engineering this newsroom](sections/building/index.md) (64)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 2026-12-26.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), 2026-12-26.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), 2026-12-26.
 - ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), 2026-12-24.
 - ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 2026-12-23.
-- [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](articles/rattle-debriefed.md), 2026-12-22.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

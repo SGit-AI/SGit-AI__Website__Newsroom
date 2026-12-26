@@ -128,6 +128,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sen
 
 ### Continued by
 
+- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 

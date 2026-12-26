@@ -1,0 +1,159 @@
+{
+  "slug": "the-cloud-is-the-message",
+  "teaser": "Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.",
+  "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+  ],
+  "core_idea": "An encrypted message can be the drawing itself, sturdy enough to survive LinkedIn and a screenshot, and clear enough to show people what encryption is.",
+  "nodes": [
+    {
+      "id": "cards",
+      "label": "Four cards on LinkedIn",
+      "kind": "example",
+      "summary": "A rocket, a lake, a flower and a double helix."
+    },
+    {
+      "id": "drawing",
+      "label": "The drawing is the message",
+      "kind": "concept",
+      "summary": "Each square is two bits."
+    },
+    {
+      "id": "repair",
+      "label": "Extra squares for repairs",
+      "kind": "method",
+      "summary": "The family of codes that QR codes use."
+    },
+    {
+      "id": "shot",
+      "label": "A screenshot is enough",
+      "kind": "claim",
+      "summary": "All four opened from the LinkedIn app."
+    },
+    {
+      "id": "tests",
+      "label": "What it takes to break one",
+      "kind": "example",
+      "summary": "Small, grey, tilted, covered and cut."
+    },
+    {
+      "id": "greeting",
+      "label": "A greeting is not a secret",
+      "kind": "claim",
+      "summary": "The key is in the picture."
+    },
+    {
+      "id": "person",
+      "label": "In public, for one person",
+      "kind": "concept",
+      "summary": "Everybody sees it, one can read it."
+    },
+    {
+      "id": "torn",
+      "label": "A picture torn in two",
+      "kind": "question",
+      "summary": "Message and key on two ways. A design."
+    }
+  ],
+  "edges": [
+    {
+      "from": "cards",
+      "to": "drawing",
+      "rel": "example-of"
+    },
+    {
+      "from": "drawing",
+      "to": "repair",
+      "rel": "depends-on"
+    },
+    {
+      "from": "repair",
+      "to": "shot",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tests",
+      "to": "repair",
+      "rel": "example-of"
+    },
+    {
+      "from": "cards",
+      "to": "greeting",
+      "rel": "example-of"
+    },
+    {
+      "from": "greeting",
+      "to": "person",
+      "rel": "leads-to"
+    },
+    {
+      "from": "person",
+      "to": "torn",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "send-0-2-the-first-release",
+      "start-with-the-use-case",
+      "six-days-of-github-issues"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "What you see is the data.",
+      "why": "Where the message is."
+    },
+    {
+      "text": "Everybody sees it, and one person can read it.",
+      "why": "What this is for."
+    }
+  ],
+  "figures": [
+    {
+      "file": "li-four.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-four.webp",
+      "caption": "The four cards that I posted. To read one, use the large ones below.",
+      "kind": "figure"
+    },
+    {
+      "file": "li-newyear.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-newyear.webp",
+      "caption": "Happy New Year! The cloud is the message.",
+      "kind": "figure"
+    },
+    {
+      "file": "li-thanks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-thanks.webp",
+      "caption": "Thank you! The lake is the message.",
+      "kind": "figure"
+    },
+    {
+      "file": "li-congrats.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-congrats.webp",
+      "caption": "Congratulations! The petals are the message.",
+      "kind": "figure"
+    },
+    {
+      "file": "li-birthday.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-birthday.webp",
+      "caption": "Happy Birthday! The two ribbons are the message.",
+      "kind": "figure"
+    },
+    {
+      "file": "li-open.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-open.webp",
+      "caption": "The rocket, opened. The page says who wrote the text: the sender, and not us.",
+      "kind": "1600"
+    },
+    {
+      "file": "li-tests.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/li-tests.webp",
+      "caption": "Four kinds of damage that it survives, and two that it does not.",
+      "kind": "1600"
+    }
+  ]
+}
