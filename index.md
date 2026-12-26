@@ -4,11 +4,11 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.400 · 748 articles since 2026-08-17; the newest is 2026-12-26. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 748 articles since 2026-08-17; the newest is 2026-12-26. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 2026-12-26, 6 min. Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
+- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 2026-12-26, 8 min. Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 
 ## Five more
 
@@ -22,7 +22,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ### Saturday 26 December 2026 (3 articles)
 
-- Working with agents: ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 6 min.
+- Working with agents: ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 8 min.
 - Engineering this newsroom: ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), 6 min.
 - Engineering this newsroom: ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), 7 min.
 

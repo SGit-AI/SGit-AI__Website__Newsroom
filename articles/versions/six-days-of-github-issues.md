@@ -10,13 +10,15 @@
 
 # Versions of: "Six days of GitHub issues
 
-1 published version of ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](../six-days-of-github-issues.md). The current one is **v1.0.0**.
+3 published versions of ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](../six-days-of-github-issues.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`0bc06f9f5`](https://github.com/SGit-AI/SGit-AI__Website/commit/0bc06f9f5aa8b7f596662e06ca52ba8d3d8c0bd1) | [current](../six-days-of-github-issues.md) |
+| **v1.1.0** | 2026-12-26 | minor | 1,780 | +416 / −47 words; 0 changed, 16 added, 2 removed paragraphs | this release | [what changed](six-days-of-github-issues/v1.1.0.md) · [current](../six-days-of-github-issues.md) |
+| **v1.0.1** | 2026-12-26 | patch | 1,411 | front matter only (the text is unchanged) | [`43d93714f`](https://github.com/SGit-AI/SGit-AI__Website/commit/43d93714f0c32e6e448a623c627fc3ff13d7efbf) | [what changed](six-days-of-github-issues/v1.0.1.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`45dfb7fc5`](https://github.com/SGit-AI/SGit-AI__Website/commit/45dfb7fc57cc129123036ce0910648c33001692e) |  |
 
 [← Back to the article](../six-days-of-github-issues.md) · [All articles](../index.md)
 

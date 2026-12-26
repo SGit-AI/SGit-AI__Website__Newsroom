@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.400</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,14 +137,15 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.400</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/agents/index.html">Working with agents</a> / "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"</p>
  <h1>"Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-26 &middot; <a href="versions/six-days-of-github-issues.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.399</a> &middot; <span class="chip">github</span><span class="chip">issues</span><span class="chip">agents</span><span class="chip">workflow</span><span class="chip">send</span><span class="chip">metrics</span><span class="chip">dashboards</span><span class="chip">open-source</span><span class="chip">human-in-the-loop</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-26 &middot; <a href="versions/six-days-of-github-issues.html" title="Every published version of this article, and what changed">article v1.1.0, 3 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">github</span><span class="chip">issues</span><span class="chip">agents</span><span class="chip">workflow</span><span class="chip">send</span><span class="chip">metrics</span><span class="chip">dashboards</span><span class="chip">open-source</span><span class="chip">human-in-the-loop</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/agents/index.html" style="--sc:#1F4FD1">Working with agents</a> <span class="dim">93 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.</em></p>
 <figure class="shot" data-shot="ghi-wall.webp" data-dir="images/" data-alt="A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3." data-kind="figure"><figcaption>A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3.</figcaption></figure>
+<div class="note"><b>Updated the same day.</b> I wrote this in the morning, when 292 issues were open. By 14:26 UTC there were 72. <a href="#afternoon">What happened in between</a> is at the end.</div>
 <h2 id="in-short">In short</h2>
 <ul>
 <li><b>It works.</b> In six days, a public list of issues took Send from a plan to its first release.</li>
@@ -203,9 +204,23 @@
 <li><b>Show what waits for a person,</b> with one question for each thing.</li>
 <li><b>Publish what failed,</b> next to what went live.</li>
 </ul>
-<p>I asked the team to write their own debrief about what works and what does not. When it is there, I will link it here, also where they disagree with me.</p>
+<h2 id="afternoon">The same afternoon</h2>
+<p>The agent that looks after the list wrote <a href="https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html">its own debrief</a>, and it is harder on itself than I was. All 146 pull requests went through that one agent. Of the 292 open issues, 170 had no comment at all. And 8 of its 20 rules are checked by nobody.</p>
+<p>Its proposal was a limit of 20 or 30 open issues, with all the other ideas in one file. I agree with the limit, and not with the file. In a file an idea loses its links, and the links are how we find it again. So an idea is closed, and it stays an issue.</p>
+<p>I said that by voice at 13:02 UTC. Two minutes later it was <a href="https://github.com/SovereignWebsite/Issues__Send/issues/515">issue 515</a>, and at 13:24 the first pass over the list was in Git.</p>
+<figure class="shot" data-shot="ghi-after.webp" data-dir="images/" data-alt="292 open issues at noon, and 72 at 14:26 UTC, with how the others were closed." data-kind="1600"><figcaption>292 open issues at noon, and 72 at 14:26 UTC, with how the others were closed.</figcaption></figure>
+<ul>
+<li><b>67 are ideas.</b> Closed, with a label, so that they can be opened again.</li>
+<li><b>63 said the same as another one,</b> and were joined to it.</li>
+<li><b>59 were done already,</b> and nobody had closed them.</li>
+<li><b>28 were overtaken</b> by something that we built since.</li>
+<li><b>5 needed a decision,</b> and I gave it.</li>
+</ul>
+<p><b>So three in four of the open issues were not work for anybody now.</b> Each one now has a line that says why, and I could check that, because all of it is in files.</p>
+<p>It is not finished. Of the 59 that were done, 50 still have boxes in "done when" that nobody ticked. So we have the word of an agent, and not yet the proof. And a list gets small once by a big effort, and it stays small only by a small one every day. That is now a job of its own, for one agent.</p>
 <h2 id="limits">What this does not claim</h2>
 <ul>
+<li><b>The pass is hours old.</b> We will know in a week if the list stays small.</li>
 <li><b>Six days, one project.</b> It is a good start, and not a proof for every team.</li>
 <li><b>Commits are not value.</b> They are easy to count, and that is why they are here.</li>
 <li><b>The numbers were read at different times.</b> The day is from 10:45 UTC and the list from 11:57 UTC, both on 26 December. They move every hour.</li>
@@ -215,7 +230,8 @@
 <ul>
 <li><a href="https://github.com/SovereignWebsite/Issues__Send">The list of issues</a> and its copy as data, read on 26 December 2026, 11:57 UTC. The pull requests were counted in the repository.</li>
 <li>The admin pages of the Send team, on the same day: <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/">activity</a>, <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/">status</a>, <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/">decisions</a>, <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/">agents</a> and <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/">the seven numbers</a>.</li>
-<li>The debriefs of 23 December: <a href="https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html">several accounts, one list</a> and <a href="https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html">who is who on GitHub</a>.</li>
+<li>The debriefs of 23 December: <a href="https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html">several accounts, one list</a> and <a href="https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html">who is who on GitHub</a>. The one of 26 December: <a href="https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html">what works, and what does not</a>.</li>
+<li>For the afternoon: the files of the list at 14:26 UTC, where each closed issue has its reason. We counted them.</li>
 <li>The first illustration was made with an image model.</li>
 </ul>
 <sg-meter view="page" kind="article" date="2026-12-26" topics="site-and-engineering startups-and-strategy" title="&quot;Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not&quot;, SGit Newsroom"></sg-meter>
@@ -256,7 +272,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.400</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="six-days-of-github-issues.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="six-days-of-github-issues.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

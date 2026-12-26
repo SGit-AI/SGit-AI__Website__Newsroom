@@ -10,3 +10,9 @@ From the messages of Dinis: the release of Send, the message to the Send team ab
 - Google's page on the application data folder and WebKit's post on the seven days were read on the day.
 - Page counter: a two-letter country from the time zone of the browser, asked for by Dinis on 26 December 2026.
 - Illustrations: three, Nano Banana 3 through Higgsfield, 2.25 credits.
+
+## The update of the issues article, the same day
+
+- Issues__Send at 14:26 UTC: 370 issues, 72 open (68 open and 4 waiting), 298 closed. 222 of them were closed in the pass of issue 515 and just after it.
+- How they were closed is in each issue.json: idea 67, join 63, done 59, overtaken 28, decided 5. None is without a reason. 50 of the 59 done ones have an unticked box in their README.
+- The debrief of cl-1.send.conductor, live on send.sgit.ai with the answer of Dinis.

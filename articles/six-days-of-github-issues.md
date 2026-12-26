@@ -10,11 +10,13 @@
 
 # "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/six-days-of-github-issues.md) · [newsroom v0.14.399](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.1.0, 3 versions](versions/six-days-of-github-issues.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
 
 ***Abstract:** We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.*
 
 A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3.
+
+**Updated the same day.** I wrote this in the morning, when 292 issues were open. By 14:26 UTC there were 72. [What happened in between](#afternoon) is at the end.
 
 ## In short
 
@@ -99,10 +101,29 @@ So we can make 300 commits in a day, and the next question is a different one: d
 - **Show what waits for a person,** with one question for each thing.
 - **Publish what failed,** next to what went live.
 
-I asked the team to write their own debrief about what works and what does not. When it is there, I will link it here, also where they disagree with me.
+## The same afternoon
+
+The agent that looks after the list wrote [its own debrief](https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html), and it is harder on itself than I was. All 146 pull requests went through that one agent. Of the 292 open issues, 170 had no comment at all. And 8 of its 20 rules are checked by nobody.
+
+Its proposal was a limit of 20 or 30 open issues, with all the other ideas in one file. I agree with the limit, and not with the file. In a file an idea loses its links, and the links are how we find it again. So an idea is closed, and it stays an issue.
+
+I said that by voice at 13:02 UTC. Two minutes later it was [issue 515](https://github.com/SovereignWebsite/Issues__Send/issues/515), and at 13:24 the first pass over the list was in Git.
+
+292 open issues at noon, and 72 at 14:26 UTC, with how the others were closed.
+
+- **67 are ideas.** Closed, with a label, so that they can be opened again.
+- **63 said the same as another one,** and were joined to it.
+- **59 were done already,** and nobody had closed them.
+- **28 were overtaken** by something that we built since.
+- **5 needed a decision,** and I gave it.
+
+**So three in four of the open issues were not work for anybody now.** Each one now has a line that says why, and I could check that, because all of it is in files.
+
+It is not finished. Of the 59 that were done, 50 still have boxes in "done when" that nobody ticked. So we have the word of an agent, and not yet the proof. And a list gets small once by a big effort, and it stays small only by a small one every day. That is now a job of its own, for one agent.
 
 ## What this does not claim
 
+- **The pass is hours old.** We will know in a week if the list stays small.
 - **Six days, one project.** It is a good start, and not a proof for every team.
 - **Commits are not value.** They are easy to count, and that is why they are here.
 - **The numbers were read at different times.** The day is from 10:45 UTC and the list from 11:57 UTC, both on 26 December. They move every hour.
@@ -112,7 +133,8 @@ I asked the team to write their own debrief about what works and what does not. 
 
 - [The list of issues](https://github.com/SovereignWebsite/Issues__Send) and its copy as data, read on 26 December 2026, 11:57 UTC. The pull requests were counted in the repository.
 - The admin pages of the Send team, on the same day: [activity](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/), [status](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/), [decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), [agents](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/) and [the seven numbers](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/).
-- The debriefs of 23 December: [several accounts, one list](https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html) and [who is who on GitHub](https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html).
+- The debriefs of 23 December: [several accounts, one list](https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html) and [who is who on GitHub](https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html). The one of 26 December: [what works, and what does not](https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html).
+- For the afternoon: the files of the list at 14:26 UTC, where each closed issue has its reason. We counted them.
 - The first illustration was made with an image model.
 
 ## Threads
