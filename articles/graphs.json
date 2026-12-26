@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,588 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "six-days-of-github-issues",
+      "title": "\"Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not\"",
+      "date": "2026-12-26",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/six-days-of-github-issues.html",
+      "markdown": "https://newsroom.sgit.ai/articles/six-days-of-github-issues.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/six-days-of-github-issues.webp",
+      "teaser": "Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "github",
+        "issues",
+        "agents",
+        "workflow",
+        "send",
+        "metrics",
+        "dashboards",
+        "open-source",
+        "human-in-the-loop",
+        "article"
+      ],
+      "links_out": [
+        "we-run-on-issues-now",
+        "four-accounts-one-list",
+        "send-0-2-the-first-release"
+      ],
+      "links_in": [
+        "send-0-2-the-first-release",
+        "four-accounts-one-list"
+      ],
+      "figures": [
+        {
+          "file": "ghi-wall.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-wall.webp",
+          "caption": "A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ghi-days.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-days.webp",
+          "caption": "Issues opened, and issues closed, on three days.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-24h.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-24h.webp",
+          "caption": "The 24 hours to 10:45 UTC on 26 December, with Christmas Day in them.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-hours.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-hours.webp",
+          "caption": "The commits in each hour of that day, from the page itself.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-admin.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-admin.webp",
+          "caption": "The admin page of Send. Anybody can open it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-both.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-both.webp",
+          "caption": "My reading of it, after six days.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "six-days-of-github-issues",
+        "teaser": "Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A public list of issues lets agents of several accounts work together and show what they did, and the person who decides becomes the slow part.",
+        "nodes": [
+          {
+            "id": "list",
+            "label": "One public list",
+            "kind": "method",
+            "summary": "368 issues and 146 pull requests in six days."
+          },
+          {
+            "id": "day",
+            "label": "One day in numbers",
+            "kind": "example",
+            "summary": "300 commits, 99 rounds of tests, 8 releases."
+          },
+          {
+            "id": "admin",
+            "label": "Public admin pages",
+            "kind": "artefact",
+            "summary": "What is live, who works, what waits."
+          },
+          {
+            "id": "memory",
+            "label": "The list is the memory",
+            "kind": "claim",
+            "summary": "An agent that starts today can begin."
+          },
+          {
+            "id": "two",
+            "label": "Two kinds of AI",
+            "kind": "method",
+            "summary": "One finds what the other missed."
+          },
+          {
+            "id": "queue",
+            "label": "The person is the queue",
+            "kind": "claim",
+            "summary": "34 things wait for a yes."
+          },
+          {
+            "id": "names",
+            "label": "One name for many agents",
+            "kind": "example",
+            "summary": "GitHub shows the login of the person."
+          },
+          {
+            "id": "use",
+            "label": "Output is not use",
+            "kind": "claim",
+            "summary": "17 visitors on 25 December."
+          }
+        ],
+        "edges": [
+          {
+            "from": "day",
+            "to": "list",
+            "rel": "example-of"
+          },
+          {
+            "from": "list",
+            "to": "admin",
+            "rel": "produces"
+          },
+          {
+            "from": "list",
+            "to": "memory",
+            "rel": "produces"
+          },
+          {
+            "from": "two",
+            "to": "list",
+            "rel": "extends"
+          },
+          {
+            "from": "list",
+            "to": "queue",
+            "rel": "leads-to"
+          },
+          {
+            "from": "names",
+            "to": "list",
+            "rel": "example-of"
+          },
+          {
+            "from": "day",
+            "to": "use",
+            "rel": "contrasts"
+          }
+        ],
+        "links": {
+          "articles": [
+            "four-accounts-one-list",
+            "we-run-on-issues-now",
+            "send-0-2-the-first-release"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "I am the queue.",
+            "why": "What slows it down."
+          },
+          {
+            "text": "It is what the tests are for.",
+            "why": "Why the failed rounds are on the page."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "send-0-2-the-first-release",
+      "title": "\"Send has its first release: put a file, a folder or a password in a picture, and send it in any chat\"",
+      "date": "2026-12-26",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/send-0-2-the-first-release.html",
+      "markdown": "https://newsroom.sgit.ai/articles/send-0-2-the-first-release.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/send-0-2-the-first-release.webp",
+      "teaser": "The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "send",
+        "release",
+        "encryption",
+        "pictures",
+        "files",
+        "passwords",
+        "public-keys",
+        "google-drive",
+        "privacy",
+        "article"
+      ],
+      "links_out": [
+        "six-days-of-github-issues",
+        "applications-with-no-back-end",
+        "send-it-to-somebody",
+        "start-with-the-use-case"
+      ],
+      "links_in": [
+        "six-days-of-github-issues",
+        "start-with-the-use-case"
+      ],
+      "figures": [
+        {
+          "file": "s02-swift.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-swift.webp",
+          "caption": "A file, some photos and a key, folded into one paper bird. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "s02-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-home.webp",
+          "caption": "The home page of send.sgit.ai, on 26 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "s02-trio.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-trio.webp",
+          "caption": "The try on the live site: four files, the picture, and the same four files in another browser.",
+          "kind": "2000"
+        },
+        {
+          "file": "s02-ways.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-ways.webp",
+          "caption": "Three ways to carry a file, and three ways to say who can open it.",
+          "kind": "1600"
+        },
+        {
+          "file": "s02-photo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-photo.webp",
+          "caption": "A test photo, and what it says about you. The place in it is a square in Lisbon.",
+          "kind": "1600"
+        },
+        {
+          "file": "s02-list.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/s02-list.webp",
+          "caption": "40 things work, 73 are on trial, 22 are planned and 9 are not there.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "send-0-2-the-first-release",
+        "teaser": "The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Send now turns a file, a folder or a password into an encrypted picture that travels in any chat, with three ways to carry it and three ways to lock it.",
+        "nodes": [
+          {
+            "id": "release",
+            "label": "Send v0.2.0",
+            "kind": "artefact",
+            "summary": "The first release, 25 December 2026."
+          },
+          {
+            "id": "picture",
+            "label": "The picture opens it",
+            "kind": "method",
+            "summary": "Send it in any chat."
+          },
+          {
+            "id": "try",
+            "label": "One real try",
+            "kind": "example",
+            "summary": "Four files in, the same four out."
+          },
+          {
+            "id": "ways",
+            "label": "Three ways to carry it",
+            "kind": "method",
+            "summary": "In the picture, in your Drive, on our server."
+          },
+          {
+            "id": "key",
+            "label": "One person, with a key",
+            "kind": "concept",
+            "summary": "Swap keys in three messages."
+          },
+          {
+            "id": "photo",
+            "label": "Photos lose their hidden data",
+            "kind": "method",
+            "summary": "The place, the time and the phone."
+          },
+          {
+            "id": "look",
+            "label": "Look before you save",
+            "kind": "method",
+            "summary": "Nothing in it runs."
+          },
+          {
+            "id": "list",
+            "label": "A public list of what works",
+            "kind": "artefact",
+            "summary": "With the test behind each line."
+          },
+          {
+            "id": "next",
+            "label": "A place of your own",
+            "kind": "question",
+            "summary": "After you sent it, then what?"
+          }
+        ],
+        "edges": [
+          {
+            "from": "release",
+            "to": "picture",
+            "rel": "depends-on"
+          },
+          {
+            "from": "try",
+            "to": "picture",
+            "rel": "example-of"
+          },
+          {
+            "from": "ways",
+            "to": "picture",
+            "rel": "extends"
+          },
+          {
+            "from": "key",
+            "to": "ways",
+            "rel": "extends"
+          },
+          {
+            "from": "photo",
+            "to": "release",
+            "rel": "extends"
+          },
+          {
+            "from": "look",
+            "to": "release",
+            "rel": "extends"
+          },
+          {
+            "from": "release",
+            "to": "list",
+            "rel": "produces"
+          },
+          {
+            "from": "release",
+            "to": "next",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "start-with-the-use-case",
+            "send-it-to-somebody",
+            "applications-with-no-back-end",
+            "six-days-of-github-issues"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "They never see the word PKI, and they are using it.",
+            "why": "Why swapping keys matters."
+          },
+          {
+            "text": "Today you send something, and then what?",
+            "why": "What comes next."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "applications-with-no-back-end",
+      "title": "\"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them\"",
+      "date": "2026-12-26",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/applications-with-no-back-end.html",
+      "markdown": "https://newsroom.sgit.ai/articles/applications-with-no-back-end.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/applications-with-no-back-end.webp",
+      "teaser": "A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.",
+      "topics": [
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "architecture",
+        "no-back-end",
+        "send",
+        "identity",
+        "public-keys",
+        "passkeys",
+        "google-drive",
+        "vaults",
+        "local-storage",
+        "agents",
+        "cli",
+        "article"
+      ],
+      "links_out": [
+        "inside-the-no-server-studio",
+        "the-no-server-startup"
+      ],
+      "links_in": [
+        "send-0-2-the-first-release"
+      ],
+      "figures": [
+        {
+          "file": "nbe-house.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nbe-house.webp",
+          "caption": "A house that stands on nobody's land, and three places for its boxes. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "nbe-places.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nbe-places.webp",
+          "caption": "Three places with different strengths, and encryption before any of them.",
+          "kind": "1600"
+        },
+        {
+          "file": "nbe-login.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nbe-login.webp",
+          "caption": "An account only in this browser, and an account that follows you.",
+          "kind": "1600"
+        },
+        {
+          "file": "nbe-yours.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nbe-yours.webp",
+          "caption": "A mock-up: your files, where each one is, and what is kept in each place.",
+          "kind": "2000"
+        }
+      ],
+      "graph": {
+        "slug": "applications-with-no-back-end",
+        "teaser": "A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.",
+        "topics": [
+          "site-and-engineering",
+          "vaults-and-method"
+        ],
+        "core_idea": "The browser, the person's own Google Drive and an encrypted vault can hold an application's data, with a short-lived or a lasting account, and nobody else can read it.",
+        "nodes": [
+          {
+            "id": "app",
+            "label": "An application with no back end",
+            "kind": "concept",
+            "summary": "A login, an identity, files, and no server of ours."
+          },
+          {
+            "id": "places",
+            "label": "Three places to keep things",
+            "kind": "method",
+            "summary": "Browser, Google Drive, vault."
+          },
+          {
+            "id": "encrypt",
+            "label": "Encrypted first, in the browser",
+            "kind": "method",
+            "summary": "No place can read what is private."
+          },
+          {
+            "id": "key",
+            "label": "Where the private key goes",
+            "kind": "question",
+            "summary": "In a hidden folder of your own Drive, encrypted."
+          },
+          {
+            "id": "short",
+            "label": "An account only in this browser",
+            "kind": "concept",
+            "summary": "One press, and it can end tonight."
+          },
+          {
+            "id": "long",
+            "label": "An account that follows you",
+            "kind": "concept",
+            "summary": "With Google, on each device."
+          },
+          {
+            "id": "agent",
+            "label": "An identity for one job",
+            "kind": "example",
+            "summary": "For an agent, with an end."
+          },
+          {
+            "id": "area",
+            "label": "Your own area",
+            "kind": "artefact",
+            "summary": "Files, secrets, what you sent and got."
+          },
+          {
+            "id": "limits",
+            "label": "What it cannot do",
+            "kind": "claim",
+            "summary": "No reset, no count of users."
+          }
+        ],
+        "edges": [
+          {
+            "from": "app",
+            "to": "places",
+            "rel": "depends-on"
+          },
+          {
+            "from": "places",
+            "to": "encrypt",
+            "rel": "depends-on"
+          },
+          {
+            "from": "app",
+            "to": "short",
+            "rel": "depends-on"
+          },
+          {
+            "from": "app",
+            "to": "long",
+            "rel": "depends-on"
+          },
+          {
+            "from": "short",
+            "to": "long",
+            "rel": "leads-to"
+          },
+          {
+            "from": "key",
+            "to": "long",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agent",
+            "to": "short",
+            "rel": "example-of"
+          },
+          {
+            "from": "app",
+            "to": "area",
+            "rel": "produces"
+          },
+          {
+            "from": "app",
+            "to": "limits",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-no-server-startup",
+            "inside-the-no-server-studio",
+            "pki-everywhere",
+            "send-0-2-the-first-release"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "I don't want to hold it.",
+            "why": "Why there is no server with everybody's data."
+          },
+          {
+            "text": "Where each one is kept is only a column.",
+            "why": "The file area."
+          }
+        ]
+      }
+    },
     {
       "slug": "the-story-is-the-hard-part",
       "title": "\"The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back\"",
@@ -270,12 +852,14 @@
         "article"
       ],
       "links_out": [
+        "send-0-2-the-first-release",
         "send-it-to-somebody",
         "a-free-service-anybody-can-copy",
         "what-sealed-opens-up",
         "pay-the-project"
       ],
       "links_in": [
+        "send-0-2-the-first-release",
         "send-it-to-somebody",
         "a-free-service-anybody-can-copy",
         "what-sealed-opens-up"
@@ -484,6 +1068,7 @@
         "the-image-is-the-invitation"
       ],
       "links_in": [
+        "send-0-2-the-first-release",
         "start-with-the-use-case",
         "a-free-service-anybody-can-copy",
         "where-send-fits"
@@ -1245,12 +1830,14 @@
         "article"
       ],
       "links_out": [
+        "six-days-of-github-issues",
         "dear-github-a-key-for-every-agent",
         "we-run-on-issues-now",
         "a-check-in-for-every-account",
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "six-days-of-github-issues",
         "dear-github-a-key-for-every-agent",
         "we-run-on-issues-now"
       ],
@@ -1877,6 +2464,7 @@
         "a-check-in-for-every-account"
       ],
       "links_in": [
+        "six-days-of-github-issues",
         "four-accounts-one-list",
         "a-qr-code-for-copy-and-paste"
       ],
@@ -93050,6 +93638,7 @@
         "free-models-your-own-key"
       ],
       "links_in": [
+        "applications-with-no-back-end",
         "synthetic-users-are-qa",
         "the-attack-surface-you-do-not-have",
         "a-leak-without-breaking-the-policy",
@@ -93246,6 +93835,7 @@
         "inside-the-no-server-studio"
       ],
       "links_in": [
+        "applications-with-no-back-end",
         "our-work-and-ycs-requests",
         "no-tech-stack-to-maintain",
         "the-attack-surface-you-do-not-have",

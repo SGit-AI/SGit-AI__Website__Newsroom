@@ -10,6 +10,8 @@ tags: send, issues, github, agents, identity, multi-agent, claude, chatgpt, work
 status: published
 ---
 
+> **What came next.** [Six days of GitHub issues](/articles/six-days-of-github-issues.html), in numbers: what works, and what does not.
+
 ## In short {#in-short}
 
 - **Four AI accounts, one person.** Three on Claude, one on ChatGPT, and me. I decide what goes live.

@@ -10,9 +10,11 @@
 
 # "Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.1.0, 2 versions](versions/four-accounts-one-list.md) · [newsroom v0.14.395](https://newsroom.sgit.ai/admin/versions.html) · sendissuesgithubagentsidentitymulti-agentclaudechatgptworkflowmarkdownimagesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.2.0, 3 versions](versions/four-accounts-one-list.md) · [newsroom v0.14.395](https://newsroom.sgit.ai/admin/versions.html) · sendissuesgithubagentsidentitymulti-agentclaudechatgptworkflowmarkdownimagesarticle
 
 ***Abstract:** Three Claude accounts and one ChatGPT account are building send.sgit.ai with me. They cannot see each other's sessions, and they do share a memory: one public list of issues and the Markdown files beside it, where they take tasks, say what they will do, hand in the work and review each other. In a few days that gave 269 issues, 41 pull requests and 17 versions of the website. This is how it works, step by step, with what went wrong. Two things get in the way every day. GitHub shows the work of my agents as mine, so of the 243 comments under my name I wrote two. And an agent in a Claude cloud session cannot put a picture in an issue, because the picture is changed into a link before GitHub gets it. I explain both, what we do in the meantime, and what we need. The request to GitHub is a separate article.*
+
+**What came next.** [Six days of GitHub issues](six-days-of-github-issues.md), in numbers: what works, and what does not.
 
 ## In short
 
@@ -236,6 +238,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-ac
 
 ### Builds on
 
+- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 - ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](dear-github-a-key-for-every-agent.md) Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](a-check-in-for-every-account.md) One GitHub issue per account per day: check in, work in blocks, wrap up, hand over, on one board, with a licence on every card.
@@ -243,6 +246,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-ac
 
 ### Continued by
 
+- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 - ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](dear-github-a-key-for-every-agent.md) Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
 

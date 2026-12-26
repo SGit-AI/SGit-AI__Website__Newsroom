@@ -512,10 +512,12 @@ try {
       if (cfg.enabled !== true) errors.push('assets/obs/config.js: enabled is not true, but the meter page says this site counts');
       if (JSON.stringify(cfg.hosts) !== JSON.stringify(['newsroom.sgit.ai'])) errors.push('assets/obs/config.js: hosts must be exactly ["newsroom.sgit.ai"]');
       if (cfg.visitor !== true || cfg.visitor_days !== 365) errors.push('assets/obs/config.js: the meter page says a random visitor ID is kept for up to 365 days; change both together');
+      if (cfg.country !== true) errors.push('assets/obs/config.js: the meter page says a two-letter country is in each note; change both together');
       if (cfg.identity !== 'off') errors.push('assets/obs/config.js: identity must be off; the meter page says this site never asks who you are');
       const meterPage = path.join(ROOT, 'meter/index.html');
       if (fs.existsSync(meterPage)) {
         const said = fs.readFileSync(meterPage, 'utf8');
+        if (!said.includes('works out a two-letter country')) errors.push('meter/index.html does not say that a two-letter country is sent; run sync_newsroom.py --reapply');
         if (!said.includes('a random visitor ID') || said.includes('nothing links one visit to the next')) errors.push('meter/index.html does not say that this site keeps a random visitor ID; run sync_newsroom.py --reapply');
       }
       if (cfg.endpoint !== 'https://dev.send.sgraph.ai') errors.push('assets/obs/config.js: endpoint must be https://dev.send.sgraph.ai');

@@ -174,6 +174,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#send-it
 
 ### Continued by
 
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 - ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
 - [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.

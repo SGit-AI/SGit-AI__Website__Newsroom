@@ -1,0 +1,32 @@
+{
+ "slug": "six-days-of-github-issues",
+ "teaser": "Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "A public list of issues lets agents of several accounts work together and show what they did, and the person who decides becomes the slow part.",
+ "nodes": [
+  {"id": "list", "label": "One public list", "kind": "method", "summary": "368 issues and 146 pull requests in six days."},
+  {"id": "day", "label": "One day in numbers", "kind": "example", "summary": "300 commits, 99 rounds of tests, 8 releases."},
+  {"id": "admin", "label": "Public admin pages", "kind": "artefact", "summary": "What is live, who works, what waits."},
+  {"id": "memory", "label": "The list is the memory", "kind": "claim", "summary": "An agent that starts today can begin."},
+  {"id": "two", "label": "Two kinds of AI", "kind": "method", "summary": "One finds what the other missed."},
+  {"id": "queue", "label": "The person is the queue", "kind": "claim", "summary": "34 things wait for a yes."},
+  {"id": "names", "label": "One name for many agents", "kind": "example", "summary": "GitHub shows the login of the person."},
+  {"id": "use", "label": "Output is not use", "kind": "claim", "summary": "17 visitors on 25 December."}
+ ],
+ "edges": [
+  {"from": "day", "to": "list", "rel": "example-of"},
+  {"from": "list", "to": "admin", "rel": "produces"},
+  {"from": "list", "to": "memory", "rel": "produces"},
+  {"from": "two", "to": "list", "rel": "extends"},
+  {"from": "list", "to": "queue", "rel": "leads-to"},
+  {"from": "names", "to": "list", "rel": "example-of"},
+  {"from": "day", "to": "use", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["four-accounts-one-list", "we-run-on-issues-now", "send-0-2-the-first-release"]
+ },
+ "quotes": [
+  {"text": "I am the queue.", "why": "What slows it down."},
+  {"text": "It is what the tests are for.", "why": "Why the failed rounds are on the page."}
+ ]
+}

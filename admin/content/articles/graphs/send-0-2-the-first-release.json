@@ -1,0 +1,34 @@
+{
+ "slug": "send-0-2-the-first-release",
+ "teaser": "The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "Send now turns a file, a folder or a password into an encrypted picture that travels in any chat, with three ways to carry it and three ways to lock it.",
+ "nodes": [
+  {"id": "release", "label": "Send v0.2.0", "kind": "artefact", "summary": "The first release, 25 December 2026."},
+  {"id": "picture", "label": "The picture opens it", "kind": "method", "summary": "Send it in any chat."},
+  {"id": "try", "label": "One real try", "kind": "example", "summary": "Four files in, the same four out."},
+  {"id": "ways", "label": "Three ways to carry it", "kind": "method", "summary": "In the picture, in your Drive, on our server."},
+  {"id": "key", "label": "One person, with a key", "kind": "concept", "summary": "Swap keys in three messages."},
+  {"id": "photo", "label": "Photos lose their hidden data", "kind": "method", "summary": "The place, the time and the phone."},
+  {"id": "look", "label": "Look before you save", "kind": "method", "summary": "Nothing in it runs."},
+  {"id": "list", "label": "A public list of what works", "kind": "artefact", "summary": "With the test behind each line."},
+  {"id": "next", "label": "A place of your own", "kind": "question", "summary": "After you sent it, then what?"}
+ ],
+ "edges": [
+  {"from": "release", "to": "picture", "rel": "depends-on"},
+  {"from": "try", "to": "picture", "rel": "example-of"},
+  {"from": "ways", "to": "picture", "rel": "extends"},
+  {"from": "key", "to": "ways", "rel": "extends"},
+  {"from": "photo", "to": "release", "rel": "extends"},
+  {"from": "look", "to": "release", "rel": "extends"},
+  {"from": "release", "to": "list", "rel": "produces"},
+  {"from": "release", "to": "next", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["start-with-the-use-case", "send-it-to-somebody", "applications-with-no-back-end", "six-days-of-github-issues"]
+ },
+ "quotes": [
+  {"text": "They never see the word PKI, and they are using it.", "why": "Why swapping keys matters."},
+  {"text": "Today you send something, and then what?", "why": "What comes next."}
+ ]
+}

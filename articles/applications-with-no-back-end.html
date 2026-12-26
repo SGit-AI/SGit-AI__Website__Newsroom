@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them", SGit Newsroom</title>
+<meta name="description" content="While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/applications-with-no-back-end.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/applications-with-no-back-end.html">
+<meta property="og:title" content=""Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them", sgit.ai">
+<meta property="og:description" content="While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/applications-with-no-back-end.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content=""Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them", sgit.ai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/applications-with-no-back-end.jpg">
+<link rel="alternate" type="text/markdown" href="applications-with-no-back-end.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "\"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them\", sgit.ai", "headline": "\"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them\", sgit.ai", "description": "While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.", "url": "https://newsroom.sgit.ai/articles/applications-with-no-back-end.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"</p>
+ <h1>"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-26 &middot; <a href="versions/applications-with-no-back-end.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">architecture</span><span class="chip">no-back-end</span><span class="chip">send</span><span class="chip">identity</span><span class="chip">public-keys</span><span class="chip">passkeys</span><span class="chip">google-drive</span><span class="chip">vaults</span><span class="chip">local-storage</span><span class="chip">agents</span><span class="chip">cli</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">63 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.</em></p>
+<figure class="shot" data-shot="nbe-house.webp" data-dir="images/" data-alt="A house that stands on nobody&#x27;s land, and three places for its boxes. Made with Nano Banana 3." data-kind="figure"><figcaption>A house that stands on nobody's land, and three places for its boxes. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>We are making applications with a login and no back end.</b> Send is the first one.</li>
+<li><b>Three places to keep things:</b> this browser, your own Google Drive, and a vault. You can use more than one.</li>
+<li><b>Your browser encrypts first,</b> so what is private can't be read in any of the three.</li>
+<li><b>Two kinds of account:</b> one only in this browser, for a short time, and one with Google, that follows you.</li>
+<li><b>The short one is also for agents.</b> An identity for one job, with an end.</li>
+<li><b>It gives people their own files back,</b> and it shows them what is kept, and where.</li>
+<li><b>This is the design.</b> The parts exist. The login page and the file area are being built now.</li>
+</ul>
+<h2 id="question">The question that we never answered</h2>
+<p>Send was always good at one thing: you send, somebody opens. And then what?</p>
+<p>People sent something, closed the page, and there was nothing to come back to. No list, no files, no place that was theirs. To give them that, everybody builds the same thing: a server, a database, a table with users, a page for a forgotten password. And from that day you hold everybody's data, and you have to protect it.</p>
+<p>I don't want to hold it. And this week I saw that we already have the parts to do it in another way.</p>
+<h2 id="places">Three places to keep things</h2>
+<figure class="shot" data-shot="nbe-places.webp" data-dir="images/" data-alt="Three places with different strengths, and encryption before any of them." data-kind="1600"><figcaption>Three places with different strengths, and encryption before any of them.</figcaption></figure>
+<ul>
+<li><b>The browser.</b> Every browser can keep things for a site. It is there at once, and it asks for nothing. It is also only on this device, and Safari <a href="https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/">removes it after seven days</a> of use without a visit to the site.</li>
+<li><b>The person's own Google Drive.</b> Files that they can see, and also something that few people know: <a href="https://developers.google.com/workspace/drive/api/guides/appdata">a hidden folder</a> that belongs to one application. Google says that it "is only accessible by your app".</li>
+<li><b>A vault.</b> Our encrypted folder, with every version kept, that you can share by giving somebody its key.</li>
+</ul>
+<p>Each one is good at something different, so the application should not have to choose. The plan has <a href="https://github.com/SovereignWebsite/Issues__Send/issues/508">one small module</a> with the same five calls for the three of them: list, read, write, remove, and "what can you do?".</p>
+<h2 id="key">Where does the private key go?</h2>
+<p>This was the hard question, and it is why PKI never reached normal people. If you have a private key, where do you keep it? On this laptop, and then you lose the laptop. On our server, and then we have it.</p>
+<p><b>The hidden folder is a good answer.</b> Your key goes there, encrypted, and it is on each device where you sign in. Google keeps something that it can't read. We don't have it at all.</p>
+<p>What opens it is a passkey: your face, your finger, or the lock of your phone. And because one way in is not enough, there are others for the same file: six words, or a recovery code on paper. The plan says that nobody should be able to remove the last one.</p>
+<h2 id="login">Two ways to sign in</h2>
+<figure class="shot" data-shot="nbe-login.webp" data-dir="images/" data-alt="An account only in this browser, and an account that follows you." data-kind="1600"><figcaption>An account only in this browser, and an account that follows you.</figcaption></figure>
+<p><b>Only in this browser.</b> One press, and you have an account: a key and a list, made here. No password and no e-mail address. It can end when you close the tab, or after a day. It is good for somebody else's computer, for a try, and for one task.</p>
+<p><b>With Google.</b> The same account, encrypted, in your own Drive. Now your phone has it too.</p>
+<p>You can start with the first one, and later press "keep this". Nothing is lost on the way. And in both cases there is one thing that we don't have: a list of users. We couldn't tell you who has an account, and that is good.</p>
+<h2 id="agents">The short one is for agents</h2>
+<p>I think that this is a very powerful part, and we have not talked about it enough.</p>
+<p>When an agent does a job for you, which identity does it use? Too often it is yours, with everything that you can do. An account that lives in one place, for one job, and then ends is what an agent should have.</p>
+<ul>
+<li><b>You make it, you see it in your list, and you end it.</b></li>
+<li><b>It never holds your own key.</b></li>
+<li><b>It works outside a browser,</b> because it is a small file with a key, a name and an end date.</li>
+</ul>
+<p>And for that we need a command line. There are two ways to do it, and I want to try both. One is a small program. The other is only instructions: a page that says the format, the steps and the answers to check against, and the agent writes the code by itself. We did that for <a href="https://send.sgit.ai/use/rest-api/">the REST API of Send</a>, and I would like to see how far it goes.</p>
+<p>One thing that an end date can't do: what was encrypted for that key before can still be opened by whoever has a copy of the key.</p>
+<h2 id="area">Your own area</h2>
+<p>Now put those together, and Send stops being a page that you use once.</p>
+<figure class="shot" data-shot="nbe-yours.webp" data-dir="images/" data-alt="A mock-up: your files, where each one is, and what is kept in each place." data-kind="2000"><figcaption>A mock-up: your files, where each one is, and what is kept in each place.</figcaption></figure>
+<p>You sign in, and you have your files, your secrets, what you sent and what you got. <b>Where each one is kept is only a column.</b> It can be in your browser, in your Drive, in a vault, or in more than one.</p>
+<p>It becomes a file manager in the browser, and it takes away some of the black magic. Google shows you how large that hidden folder is, and not what is in it. We will show you what is there, for each place, with a button to take it out.</p>
+<h2 id="after">After Send</h2>
+<p>These parts have nothing to do with sending files. A login, an identity, a place to keep things, and then something to do with them. That is a kit for applications.</p>
+<ul>
+<li><b>Videos.</b> We have a recorder that runs in the browser. You record, and today you save the file somewhere. With this you have all your videos in one place, and you send one from there.</li>
+<li><b>A CRM.</b> This is where we go next. The people that you know are your data, so they should be in your place, and not in ours.</li>
+<li><b>Yours.</b> All of Send is open source. If you build something for people, you could start from here, and never have a database to lose.</li>
+</ul>
+<p>We wrote before about <a href="inside-the-no-server-studio.html">a studio</a> and <a href="the-no-server-startup.html">a startup</a> with no server. What is new is the person: now they can come back.</p>
+<h2 id="cannot">What it cannot do</h2>
+<ul>
+<li><b>Nobody can bring back a lost key.</b> We can't reset it, because we never had it. That is why there has to be more than one way in.</li>
+<li><b>Two devices can write at the same moment.</b> A database solves that for you, and here we have to do it with care.</li>
+<li><b>The page itself has to be honest.</b> The code comes from our site each time, so you trust that code. It is public, and the part that encrypts has a fixed version and a hash.</li>
+<li><b>You depend on Google for one of the places.</b> It deletes the hidden folder <a href="https://developers.google.com/workspace/drive/api/guides/appdata">when somebody removes the application</a>. So a copy has to be somewhere else.</li>
+<li><b>We can't count users.</b> We can count devices, a little, and that is all.</li>
+<li><b>Some things need a server.</b> Work while nobody is there, or many people in one document, are not for this.</li>
+</ul>
+<h2 id="today">What works today</h2>
+<ul>
+<li><b>Live:</b> your key, your contacts, the list of what you sent, and vaults, each on its own page and in one browser. Some of these are on trial, and so is sending through your own Drive.</li>
+<li><b>Being built:</b> the encrypted file with several ways to open it. The team says that a first version is made.</li>
+<li><b>Next:</b> the login page and the module for the three places.</li>
+<li><b>Not known yet:</b> how the hidden folder behaves with many files, and how long a sign-in lasts. <a href="https://github.com/SovereignWebsite/Issues__Send/issues/511">Somebody has that question</a>.</li>
+</ul>
+<p>You can follow all of it <a href="https://github.com/SovereignWebsite/Issues__Send/issues/485">on the public list</a>. And if you build applications, tell me what you would make with this.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>My message to the Send team of 26 December 2026, and the issues that came from it: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/485">485</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/486">486</a>, and <a href="https://github.com/SovereignWebsite/Issues__Send/issues/507">507</a> to 514.</li>
+<li>Google, <a href="https://developers.google.com/workspace/drive/api/guides/appdata">Store application-specific data</a>, and WebKit, <a href="https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/">on the seven days</a>, read on 26 December 2026.</li>
+<li><a href="https://send.sgit.ai/about/reality/">What works on Send</a>, at v0.2.5.</li>
+<li>The mock-up shows made-up people and files.</li>
+<li>The first illustration was made with an image model.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-26" topics="site-and-engineering vaults-and-method" title="&quot;Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them&quot;, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#applications-with-no-back-end">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="inside-the-no-server-studio.html">Inside the no-server studio: an infographic studio built to the no-server blueprint, what is real, what is simulated, and the business plan in its vault</a> <span class="dim">An infographic studio built to the no-server blueprint, mostly simulated, in a vault: what is real, the business plan, and a bug found live.</span></li><li><a href="the-no-server-startup.html">The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them</a> <span class="dim">A blueprint for products with no server and no database of yours: static files, the user's own AI key and storage, and agents to build them.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="send-0-2-the-first-release.html">"Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"</a> <span class="dim">The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 748 &middot; <a href="../for/make.html#r=748">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="send-0-2-the-first-release.html">&quot;Send has its first release</a> <span class="dim">26 Dec &middot; 6 min</span></li><li><a href="send-it-to-somebody.html">&quot;Send it to somebody</a> <span class="dim">24 Dec &middot; 9 min</span></li><li><a href="four-accounts-one-list.html">&quot;Four AI accounts, one list of issues</a> <span class="dim">23 Dec &middot; 12 min</span></li><li><a href="rattle-debriefed.html">Rattle, debriefed</a> <span class="dim">22 Dec &middot; 13 min</span></li><li><a href="knee-vr-in-a-day.html">Knee VR</a> <span class="dim">13 Dec &middot; 5 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="send-it-to-somebody.html" rel="prev"><span class="dim">&larr; Older in this section</span>&quot;Send it to somebody</a><a class="asec-newer" href="send-0-2-the-first-release.html" rel="next"><span class="dim">Newer in this section &rarr;</span>&quot;Send has its first release</a></p><p class="small dim"><a href="../sections/building/index.html">All 63 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/applications-with-no-back-end.jpg" download>applications-with-no-back-end.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (114 of 150 characters): <span style="user-select:all">Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them</span></span><a href="banners/applications-with-no-back-end.jpg" download><img class="lkit-cover" src="banners/applications-with-no-back-end.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="applications-with-no-back-end.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

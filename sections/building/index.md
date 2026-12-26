@@ -2,10 +2,12 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-61 articles, newest first.
+63 articles, newest first.
 
 ## December 2026
 
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](../../articles/send-0-2-the-first-release.md), 2026-12-26, 6 min.
+- ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](../../articles/applications-with-no-back-end.md), 2026-12-26, 7 min.
 - ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](../../articles/send-it-to-somebody.md), 2026-12-24, 9 min.
 - ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](../../articles/four-accounts-one-list.md), 2026-12-23, 12 min.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](../../articles/rattle-debriefed.md), 2026-12-22, 13 min.

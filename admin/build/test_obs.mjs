@@ -92,7 +92,7 @@ const hide = (pg) => pg.evaluate(() => {
 
 // ---- 2. the live host, with the vault host answered here ----
 async function live(init) {
-    const ctx = await browser.newContext()
+    const ctx = await browser.newContext({ timezoneId: 'Europe/Lisbon' })
     if (init) await ctx.addInitScript(init)
     const posts = [], foreign = []
     await ctx.route('**/*', async (route) => {
@@ -135,6 +135,7 @@ const waitFor = async (fn, ms = 6000) => { const t = Date.now(); while (Date.now
     check(first && /^[0-9a-f]{16}$/.test(first.id) && /^\d{4}-\d{2}-\d{2}$/.test(first.made), 'a random visitor ID is kept in local storage, with the day it was made')
     const firstNotes = await pg.evaluate(() => window.SGObs.sent().map(x => x.note))
     check(firstNotes.length >= 2 && firstNotes.every(n => n.vid === first.id && !('email' in n) && !('account' in n)), 'every note carries the visitor ID, and no e-mail or account')
+    check(firstNotes.every(n => n.country === 'PT'), 'every note carries the two-letter country of the browser time zone')
     check(await pg.evaluate(() => window.SGObs.identity().mode) === 'off', 'sharing an e-mail or account is off')
     await pg.goto('https://newsroom.sgit.ai/' + METER, { waitUntil: 'load' })
     check((await vid()).id === first.id, 'the next page keeps the same visitor ID')

@@ -12,6 +12,8 @@ status: published
 
 !shot sfu-street.webp | images/ | Every door with the same letter slot. Made with Nano Banana 3. | figure
 
+> **Two days later:** [Send had its first release](/articles/send-0-2-the-first-release.html), and a file inside a picture is part of it.
+
 ## In short {#in-short}
 
 - **Start with the job.** "Send us your papers" is a reason to come. "Encrypted file sharing" is a category.

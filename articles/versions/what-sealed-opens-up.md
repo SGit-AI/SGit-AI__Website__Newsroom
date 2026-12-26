@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-24 | minor | 2,116 | +25 / −0 words; 0 changed, 1 added, 0 removed paragraphs | this release | [what changed](what-sealed-opens-up/v1.1.0.md) · [current](../what-sealed-opens-up.md) |
+| **v1.1.0** | 2026-12-24 | minor | 2,116 | +25 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`72873b768`](https://github.com/SGit-AI/SGit-AI__Website/commit/72873b768d281cbc2332334ba407b44a44d827e4) | [what changed](what-sealed-opens-up/v1.1.0.md) · [current](../what-sealed-opens-up.md) |
 | **v1.0.0** | 2026-12-06 | published | 2,091 | first published | [`aaa9e91ce`](https://github.com/SGit-AI/SGit-AI__Website/commit/aaa9e91ce89abbaca4715ae7ce21f89fa048e9bb) |  |
 
 [← Back to the article](../what-sealed-opens-up.md) · [All articles](../index.md)
