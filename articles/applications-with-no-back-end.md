@@ -133,6 +133,7 @@ Site & engineeringVaults & method[This article as a graph →](graphs.md#applica
 
 ### Continued by
 
+- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 [All articles](index.md) · [All graphs](graphs.md)

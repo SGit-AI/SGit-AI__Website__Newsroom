@@ -10,13 +10,15 @@
 
 # Versions of: "The rocket's cloud is the message
 
-1 published version of ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](../the-cloud-is-the-message.md). The current one is **v1.0.0**.
+3 published versions of ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](../the-cloud-is-the-message.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | [`1915d086c`](https://github.com/SGit-AI/SGit-AI__Website/commit/1915d086c2e63b5b54804649c1261b641bab5129) | [current](../the-cloud-is-the-message.md) |
+| **v1.1.0** | 2026-12-27 | minor | 1,494 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-cloud-is-the-message/v1.1.0.md) · [current](../the-cloud-is-the-message.md) |
+| **v1.0.1** | 2026-12-26 | patch | 1,494 | front matter only (the text is unchanged) | [`db73c7a62`](https://github.com/SGit-AI/SGit-AI__Website/commit/db73c7a6217bc7e04b19a1f42642dcc33c4990e3) | [what changed](the-cloud-is-the-message/v1.0.1.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | [`5b32d149d`](https://github.com/SGit-AI/SGit-AI__Website/commit/5b32d149dfa27f76e5944a47277c834c450ba18d) |  |
 
 [← Back to the article](../the-cloud-is-the-message.md) · [All articles](../index.md)
 

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>"One person, many identities: choose who you are in each tab, and keep each identity where you want", SGit Newsroom</title>
+<meta name="description" content="You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/one-person-many-identities.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/one-person-many-identities.html">
+<meta property="og:title" content=""One person, many identities: choose who you are in each tab, and keep each identity where you want", sgit.ai">
+<meta property="og:description" content="You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/one-person-many-identities.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content=""One person, many identities: choose who you are in each tab, and keep each identity where you want", sgit.ai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/one-person-many-identities.jpg">
+<link rel="alternate" type="text/markdown" href="one-person-many-identities.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "\"One person, many identities: choose who you are in each tab, and keep each identity where you want\", sgit.ai", "headline": "\"One person, many identities: choose who you are in each tab, and keep each identity where you want\", sgit.ai", "description": "You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.", "url": "https://newsroom.sgit.ai/articles/one-person-many-identities.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / "One person, many identities: choose who you are in each tab, and keep each identity where you want"</p>
+ <h1>"One person, many identities: choose who you are in each tab, and keep each identity where you want"</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-27 &middot; <a href="versions/one-person-many-identities.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">identity</span><span class="chip">pki</span><span class="chip">sovereignty</span><span class="chip">send</span><span class="chip">storage</span><span class="chip">personas</span><span class="chip">ephemeral</span><span class="chip">threat-model</span><span class="chip">browser</span><span class="chip">principles</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">65 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.</em></p>
+<figure class="shot" data-shot="mi-coats.webp" data-dir="images/" data-alt="One person, a few identities, and more than one place to keep them. Made with Nano Banana 3." data-kind="figure"><figcaption>One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>You have many identities,</b> and you should be able to use two of them side by side.</li>
+<li><b>Which identity you use, and where it is stored, are two choices.</b> We take them apart.</li>
+<li><b>Some identities are for years, and some are for an hour.</b> Losing a short one is fine.</li>
+<li><b>An identity has keys.</b> That is how others know that it is you, and how your identities can write to each other.</li>
+<li><b>The site follows the identity:</b> the language, the settings, and how much it shows.</li>
+<li><b>You can take it with you.</b> One file, from one place to another, and from one site to another.</li>
+<li><b>No passphrases for now.</b> The alternative is not better security. It is no keys.</li>
+</ul>
+<h2 id="what">What is an identity?</h2>
+<p>Start with the usual case. You have an account on a site. Behind it there is a record in a database, or a JSON file somewhere: your name, your settings, your list of things. That is what the site calls you.</p>
+<p><b>Then something stands behind it.</b> Somebody vouches for it, or a company does, or a credential. Your bank looked at your passport. Your employer gave you an e-mail address. Google knows that you have the password. And sometimes nobody vouches for it, and it is only a name that you chose a minute ago. That one is an identity too.</p>
+<p>And you have several. You are one person at work and another one in the family group. You want to try a tool without mixing it with the rest. An agent does a job for you, and it needs an identity for today, and not yours.</p>
+<p>Sites give you one account, and one of you. If you want two, you sign out and in again, or you open another browser.</p>
+<h2 id="two-choices">Two choices, and not one</h2>
+<p>Here is the key idea. An account always ties two things together:</p>
+<ul>
+<li><b>Who am I here?</b> Which identity am I using now?</li>
+<li><b>Where is it kept?</b> Where are the files that make that identity?</li>
+</ul>
+<figure class="shot" data-shot="mi-two.webp" data-dir="images/" data-alt="Four identities of one person, and the place where each one is kept." data-kind="1600"><figcaption>Four identities of one person, and the place where each one is kept.</figcaption></figure>
+<p><b>We take them apart.</b> To use an identity, you click on its name. That's it. You say "this is who I am now".</p>
+<p>Where its files are is another choice, and each place has its own properties:</p>
+<ul>
+<li><b>This browser.</b> It is there at once, and it asks for nothing. It is only on this device, and it can go when the browser is cleaned.</li>
+<li><b>Your Google Drive.</b> It follows you to your other devices.</li>
+<li><b>A vault.</b> Our encrypted folder, with its history, that you can open from any place where you have its key.</li>
+<li><b>Another one, later.</b> A company can have its own place, with stronger rules.</li>
+</ul>
+<p>The application doesn't need to know which one it is. It asks for the files of this identity, and it gets them. I wrote about <a href="applications-with-no-back-end.html#places">the three places</a> yesterday, and <a href="storage-you-sign-in-with.html">the providers</a> that could be next.</p>
+<h2 id="tabs">A different you in each tab</h2>
+<p>If choosing an identity is a click, why only one at a time?</p>
+<figure class="shot" data-shot="mi-tabs.webp" data-dir="images/" data-alt="A mock-up: two tabs of the same site, and two identities of the same person." data-kind="2000"><figcaption>A mock-up: two tabs of the same site, and two identities of the same person.</figcaption></figure>
+<p>In one tab I am the person who runs a company, and in the next one I am somebody who arrived five minutes ago. Each tab has its name at the top, so that I always know who I am there.</p>
+<p><b>And then I can write to myself.</b> One identity sends a message to the other, encrypted for its key. The other one opens it, and sees who it is from. It is a great way to test the system, because you see both sides at once. It is also a good way to learn it. You understand what a key does when you are on both ends.</p>
+<h2 id="view">The site follows the identity</h2>
+<p>An identity is more than a name. It is an angle from which you see the site.</p>
+<p>In this newsroom you can already have <a href="https://newsroom.sgit.ai/account/personas.html">personas</a>. You are not one reader, so each persona has its own picks and its own list. It is the same idea, and I want it in everything that we build:</p>
+<ul>
+<li><b>The language and the culture.</b> One of my identities reads in Portuguese.</li>
+<li><b>The settings.</b> Dark or light, large letters or small ones.</li>
+<li><b>How much there is to see.</b> Somebody new needs one button. Somebody with two hundred files and fifty contacts needs a search, a table and shortcuts. <b>It is the same site, and it should not look the same.</b></li>
+</ul>
+<p>The site doesn't have to ask what kind of user you are. It looks at what the identity has.</p>
+<h2 id="move">If I can't move it, it isn't mine</h2>
+<p>This is the part that I care about.</p>
+<p>I should be able to move an identity from my browser to my Drive, and back. I should be able to save it as a file, a JSON or a zip, and drag it into another place. <b>And that place can be another site.</b> Somebody else can run their own copy of Send, because the code is open. I drop my file there, and I am the same person, with the same keys, contacts and files.</p>
+<figure class="shot" data-shot="mi-move.webp" data-dir="images/" data-alt="The identity as one file: from the browser to a Drive, and to another site." data-kind="1600"><figcaption>The identity as one file: from the browser to a Drive, and to another site.</figcaption></figure>
+<p>That is what sovereignty means. If my identity, my data and my contacts can't go from one site to another, I am locked in, and it doesn't matter how nice the building is. I said the same about <a href="sovereignty-you-can-move.html">websites</a>, and it is more important for people.</p>
+<p>I am not the first one to say it. Christopher Allen wrote <a href="https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/">ten principles for self-sovereign identity</a> in 2016, and one of them is portability: "Information and services about identity must be transportable."</p>
+<p>One thing to keep in mind: <b>that file is you.</b> It has your keys in it. So you drop it only on a site that you trust, as you would with your passport.</p>
+<h2 id="pki">It is all PKI</h2>
+<p>What holds all of this together is a pair of keys for each identity. The public one you give away. The private one stays with the identity.</p>
+<ul>
+<li><b>It pins who you are.</b> A name can be copied. A key can't be guessed.</li>
+<li><b>It is how others recognise you.</b> Your message is signed, and they can see that it is the same key as last time.</li>
+<li><b>It is how identities talk.</b> I encrypt for your key, and it doesn't matter which channel carries it.</li>
+<li><b>It doesn't need a server in the middle.</b> Nobody has to keep a list of who we are.</li>
+</ul>
+<p>And it leaves the first question open, on purpose. A key says that this is the same identity as before. It doesn't say who the person is. For that, somebody vouches: I compare a number with you on the phone, or your company signs your key.</p>
+<h2 id="no-passphrase">Why no passphrase and no passkey</h2>
+<p>Security people won't like this part, so let me explain it.</p>
+<p>The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. <b>So we are taking it out.</b> It also changes what I wrote yesterday, that <a href="applications-with-no-back-end.html#key">a passkey or six words</a> would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.</p>
+<p>"But then somebody could read the key!" Yes. And what is the alternative? It is not a person with a well protected key. <b>It is a person with no key,</b> who sends the password of the bank in an e-mail.</p>
+<p>We have known this for a long time. In 1999, two researchers gave twelve people <a href="https://www.usenix.org/legacy/publications/library/proceedings/sec99/whitten.html">90 minutes to sign and encrypt one message</a> with PGP, and the majority <a href="https://people.eecs.berkeley.edu/~tygar/papers/Why_Johnny_Cant_Encrypt/USENIX.pdf">could not do it</a>. PKI has always worked. It is people who never got to use it, because we put all the hard parts at the door.</p>
+<p>An identity that lives for an hour doesn't need a recovery plan. You lose it, and you make another one. We can add protection later, for the identities that need it, when somebody has something to protect.</p>
+<h2 id="risks">The risks that we accept</h2>
+<p>A decision like that has to be written down, with what it costs. So here is the threat model for now.</p>
+<figure class="shot" data-shot="mi-risks.webp" data-dir="images/" data-alt="For each place: who could read it, how it can be lost, and what it is good for." data-kind="1600"><figcaption>For each place: who could read it, how it can be lost, and what it is good for.</figcaption></figure>
+<ul>
+<li><b>Code on the page can use the key.</b> If our site is attacked, or a browser extension is bad, it can act as you. All the identities of one browser are in the same house. They are apart so that you can tell them apart, and it is not a wall between them.</li>
+<li><b>Whoever uses your computer can use your identity,</b> if it is not locked.</li>
+<li><b>Google can read what is in your Drive.</b> So can somebody who gets into your Google account. If you use Drive for your files today, you have already made that decision.</li>
+<li><b>You can lose it.</b> Clean the browser, and the identity that lived there is gone, with everything that was encrypted for it.</li>
+</ul>
+<p><b>We accept these four, for now.</b> What we have to do in exchange is say them, in plain words, at the place where you make the identity.</p>
+<p>There is one more to keep in mind. <b>Two identities are not two strangers.</b> The same browser and the same contact can link them. This helps you to keep things apart. It doesn't hide you.</p>
+<h2 id="principles">The principles</h2>
+<ul>
+<li><b>1. One person has many identities.</b> The site never assumes that there is only one.</li>
+<li><b>2. Choosing an identity is a click,</b> and it counts for this tab.</li>
+<li><b>3. Storage is another choice,</b> and the application works the same with each place.</li>
+<li><b>4. Every identity has keys from its first second.</b> Nobody has to ask for them.</li>
+<li><b>5. Short lives are normal.</b> Some identities end tonight, and nothing breaks.</li>
+<li><b>6. The view belongs to the identity:</b> language, settings, and how much it shows.</li>
+<li><b>7. It can always leave,</b> as one file, and another site can take it in.</li>
+<li><b>8. Identities can write to each other,</b> also when both are mine.</li>
+<li><b>9. The risks are said where you make the choice,</b> and not in a document that nobody opens.</li>
+</ul>
+<h2 id="today">What works today</h2>
+<p>On <a href="https://send.sgit.ai/">send.sgit.ai</a>, at v0.2.32, on 27 December 2026:</p>
+<ul>
+<li><b>Live, on trial:</b> <a href="https://send.sgit.ai/login/">an account in this browser</a> with one press. It still has the eight words.</li>
+<li><b>Live:</b> your keys, contacts, a key that is good for one exchange and one day, and letters that are signed and encrypted.</li>
+<li><b>In the code:</b> one module that talks to the browser, Google Drive and a vault in the same way.</li>
+<li><b>Being built:</b> no words, many identities with a name, a different one in each tab, and Google Drive as a place for them. It is all in <a href="https://github.com/SovereignWebsite/Issues__Send/issues/605">issue 605</a>, and you can follow it.</li>
+<li><b>Not there yet:</b> one file that takes the whole identity to another site, and a view that changes with what the identity has.</li>
+</ul>
+<p>If you think that one of the risks is not acceptable, or that a principle is missing, tell me. This is the right moment, because it is being built now.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>My voice memo of 27 December 2026.</li>
+<li>The public issues of Send: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/605">605</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/507">507</a> and <a href="https://github.com/SovereignWebsite/Issues__Send/issues/489">489</a>, read on 27 December 2026, and <a href="https://send.sgit.ai/versions/">the versions</a>.</li>
+<li>C. Allen, <a href="https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/">The Path to Self-Sovereign Identity</a>, 2016.</li>
+<li>A. Whitten and J. D. Tygar, <a href="https://www.usenix.org/legacy/publications/library/proceedings/sec99/whitten.html">Why Johnny Can't Encrypt</a>, USENIX Security, 1999.</li>
+<li>The mock-up shows made-up people and files.</li>
+<li>The first illustration was made with an image model.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-27" topics="graphs-and-knowledge vaults-and-method" title="&quot;One person, many identities: choose who you are in each tab, and keep each identity where you want&quot;, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Graphs &amp; knowledge</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#one-person-many-identities">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="applications-with-no-back-end.html">"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"</a> <span class="dim">A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</a> <span class="dim">Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.</span></li><li><a href="sovereignty-you-can-move.html">Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it</a> <span class="dim">Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 753 &middot; <a href="../for/make.html#r=753">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="the-cloud-is-the-message.html">&quot;The rocket&#x27;s cloud is the message</a> <span class="dim">26 Dec &middot; 6 min</span></li><li><a href="send-0-2-the-first-release.html">&quot;Send has its first release</a> <span class="dim">26 Dec &middot; 6 min</span></li><li><a href="applications-with-no-back-end.html">&quot;Applications with no back end</a> <span class="dim">26 Dec &middot; 7 min</span></li><li><a href="send-it-to-somebody.html">&quot;Send it to somebody</a> <span class="dim">24 Dec &middot; 9 min</span></li><li><a href="four-accounts-one-list.html">&quot;Four AI accounts, one list of issues</a> <span class="dim">23 Dec &middot; 12 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="the-cloud-is-the-message.html" rel="prev"><span class="dim">&larr; Older in this section</span>&quot;The rocket&#x27;s cloud is the message</a><span></span></p><p class="small dim"><a href="../sections/building/index.html">All 65 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/one-person-many-identities.jpg" download>one-person-many-identities.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (98 of 150 characters): <span style="user-select:all">One person, many identities: choose who you are in each tab, and keep each identity where you want</span></span><a href="banners/one-person-many-identities.jpg" download><img class="lkit-cover" src="banners/one-person-many-identities.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="one-person-many-identities.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

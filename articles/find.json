@@ -41,7 +41,7 @@
     }
    ],
    "count": 243,
-   "secondary_count": 189,
+   "secondary_count": 190,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 122,
+   "count": 123,
    "secondary_count": 137,
    "series": [
     "homepage-rebuild",
@@ -187,10 +187,10 @@
  ],
  "topics_today": {
   "agents-and-policy": 456,
-  "vaults-and-method": 169,
+  "vaults-and-method": 170,
   "news-and-evidence": 129,
   "startups-and-strategy": 321,
-  "graphs-and-knowledge": 58,
+  "graphs-and-knowledge": 59,
   "site-and-engineering": 211
  },
  "vocabulary": [
@@ -420,7 +420,7 @@
     ],
     [
      "threat-model",
-     3
+     4
     ],
     [
      "threat-models",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 72
+   "count": 73
   },
   {
    "id": "ai-governance",
@@ -572,7 +572,7 @@
    "absorbs": [
     [
      "identity",
-     30
+     31
     ],
     [
      "identity-platform",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 53
+   "count": 54
   },
   {
    "id": "agent-tooling",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     60
+     61
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 82
+   "count": 83
   },
   {
    "id": "provenance",
@@ -1338,7 +1338,7 @@
     ],
     [
      "sovereignty",
-     24
+     25
     ],
     [
      "data-sovereignty",
@@ -1353,7 +1353,7 @@
      2
     ]
    ],
-   "count": 42
+   "count": 43
   },
   {
    "id": "micropayments",
@@ -1384,7 +1384,7 @@
    "absorbs": [
     [
      "personas",
-     19
+     20
     ],
     [
      "personalisation",
@@ -1399,7 +1399,7 @@
      12
     ]
    ],
-   "count": 39
+   "count": 40
   },
   {
    "id": "story-vault",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   742,
+   743,
    "format"
   ],
   [
@@ -2593,7 +2593,7 @@
   ],
   [
    "browser",
-   2
+   3
   ],
   [
    "browser-agents",
@@ -3561,6 +3561,10 @@
   ],
   [
    "environments",
+   1
+  ],
+  [
+   "ephemeral",
    1
   ],
   [
@@ -5361,7 +5365,7 @@
   ],
   [
    "principles",
-   1
+   2
   ],
   [
    "print",
@@ -5937,7 +5941,7 @@
   ],
   [
    "send",
-   13
+   14
   ],
   [
    "send-sgit-ai",
@@ -6221,6 +6225,10 @@
   ],
   [
    "stop-button",
+   1
+  ],
+  [
+   "storage",
    1
   ],
   [
@@ -7203,7 +7211,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 650,
+   "analysis": 651,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7213,11 +7221,46 @@
   }
  },
  "raw_tags": {
-  "distinct": 1556,
-  "uses": 6865,
-  "singletons": 860
+  "distinct": 1558,
+  "uses": 6876,
+  "singletons": 861
  },
  "articles": {
+  "one-person-many-identities": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Agent security & policy 4",
+   "tags": [
+    "identity-and-secrets",
+    "encryption-and-keys",
+    "privacy",
+    "personas",
+    "threat-modelling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2096,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "What is an identity?",
+    "Two choices, and not one",
+    "A different you in each tab",
+    "The site follows the identity",
+    "If I can't move it, it isn't mine",
+    "It is all PKI",
+    "Why no passphrase and no passkey",
+    "The risks that we accept",
+    "The principles",
+    "What works today",
+    "Sources"
+   ]
+  },
   "the-paths-not-taken": {
    "desk": "strategy",
    "desk2": "security",
@@ -7265,7 +7308,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1401,
+   "words": 1383,
    "minutes": 6,
    "headings": [
     "In short",

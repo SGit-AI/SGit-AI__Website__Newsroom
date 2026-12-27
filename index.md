@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.404 · 750 articles since 2026-08-17; the newest is 2026-12-27. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 751 articles since 2026-08-17; the newest is 2026-12-27. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 2026-12-27, 12 min. We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
+- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 2026-12-27, 9 min. Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 
 ## Five more
 
+- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), Engineering this newsroom, 2026-12-26, 6 min.
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), Working with agents, 2026-12-26, 8 min.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), Engineering this newsroom, 2026-12-26, 6 min.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), Engineering this newsroom, 2026-12-26, 7 min.
 - ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](articles/the-story-is-the-hard-part.md), The future of news, 2026-12-24, 11 min.
-- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), Startups & strategy, 2026-12-24, 12 min.
 
 ## The last five days
 
-### Sunday 27 December 2026 (1 article)
+### Sunday 27 December 2026 (2 articles)
 
+- Engineering this newsroom: ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 9 min.
 - Startups & strategy: ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 12 min.
 
 ### Saturday 26 December 2026 (4 articles)
@@ -98,13 +99,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 2026-12-23.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](articles/the-olive-oil-tour.md), 2026-12-21.
 
-### [Engineering this newsroom](sections/building/index.md) (64)
+### [Engineering this newsroom](sections/building/index.md) (65)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 2026-12-27.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 2026-12-26.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), 2026-12-26.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), 2026-12-26.
 - ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), 2026-12-24.
-- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 2026-12-23.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (17)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

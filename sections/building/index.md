@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-64 articles, newest first.
+65 articles, newest first.
 
 ## December 2026
 
+- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](../../articles/one-person-many-identities.md), 2026-12-27, 9 min.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](../../articles/the-cloud-is-the-message.md), 2026-12-26, 6 min.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](../../articles/send-0-2-the-first-release.md), 2026-12-26, 6 min.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](../../articles/applications-with-no-back-end.md), 2026-12-26, 7 min.
