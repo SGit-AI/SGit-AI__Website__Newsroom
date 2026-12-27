@@ -4,7 +4,7 @@ date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Today I posted four pictures on LinkedIn, and each one has a message inside. It is not hidden behind the drawing, it is the drawing. The cloud under the rocket, the water of a lake, the petals of a flower and the ribbons of a double helix are made of coloured squares, and the squares are the encrypted text. A screenshot is enough to read them. Here are the four pictures, so that you can try it from this page, how it works, what we did to them until they stopped working, and what I would use this for.
-version: v999.0.0
+version: v0.14.405
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, pictures, linkedin, greetings, public-keys, agents, design, demo, article
 status: published
