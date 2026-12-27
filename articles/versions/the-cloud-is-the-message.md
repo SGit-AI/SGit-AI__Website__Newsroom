@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | this release | [current](../the-cloud-is-the-message.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | [`1915d086c`](https://github.com/SGit-AI/SGit-AI__Website/commit/1915d086c2e63b5b54804649c1261b641bab5129) | [current](../the-cloud-is-the-message.md) |
 
 [← Back to the article](../the-cloud-is-the-message.md) · [All articles](../index.md)
 

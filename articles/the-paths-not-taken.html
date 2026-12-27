@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>"The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right", SGit Newsroom</title>
+<meta name="description" content="Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/the-paths-not-taken.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/the-paths-not-taken.html">
+<meta property="og:title" content=""The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right", sgit.ai">
+<meta property="og:description" content="Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/the-paths-not-taken.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content=""The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right", sgit.ai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/the-paths-not-taken.jpg">
+<link rel="alternate" type="text/markdown" href="the-paths-not-taken.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "\"The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right\", sgit.ai", "headline": "\"The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right\", sgit.ai", "description": "Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.", "url": "https://newsroom.sgit.ai/articles/the-paths-not-taken.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/strategy/index.html">Startups &amp; strategy</a> / "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"</p>
+ <h1>"The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-27 &middot; <a href="versions/the-paths-not-taken.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">decisions</span><span class="chip">open-source</span><span class="chip">counterfactuals</span><span class="chip">worries</span><span class="chip">luck</span><span class="chip">founders</span><span class="chip">learning</span><span class="chip">venture-capital</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/strategy/index.html" style="--sc:#B7791F">Startups &amp; strategy</a> <span class="dim">305 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.</em></p>
+<figure class="shot" data-shot="pnt-paths.webp" data-dir="images/" data-alt="One path has footprints. The others are still worth a look. Made with Nano Banana 3." data-kind="figure"><figcaption>One path has footprints. The others are still worth a look. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Every decision has other paths,</b> and we rarely go back to look at them.</li>
+<li><b>There is an easier question that we skip too.</b> Did the worries about the path that we took come true?</li>
+<li><b>It is a reason why we don't learn.</b> The worry is forgotten, and it comes back at the next decision.</li>
+<li><b>Open source is my example.</b> "They will copy it" is a worry that I can check, because I publish.</li>
+<li><b>The other side should answer too.</b> If you kept your idea closed, what did it give you, six months later?</li>
+<li><b>What usually happens is nothing.</b> People worry, they don't release, and a year later the idea is where it was.</li>
+<li><b>Openness removes the barriers.</b> What is left is the question that matters: is the idea good enough?</li>
+<li><b>Elastic is the case to study.</b> Amazon sold its product, so it closed the licence, and that created its own competitor.</li>
+</ul>
+<h2 id="node">A decision is a node</h2>
+<p>When you have to decide something, there are several paths in front of you. Think of it as a graph. You are at a node, and each edge is a scenario that could unfold. People around you have opinions about each of them.</p>
+<p>Then one path gets taken. It can be a decision, or an event, or plain happenstance. Reality carves one path, and the others stay on paper.</p>
+<figure class="shot" data-shot="pnt-graph.webp" data-dir="images/" data-alt="One decision, one path taken, and the questions that we could ask six months later." data-kind="1600"><figcaption>One decision, one path taken, and the questions that we could ask six months later.</figcaption></figure>
+<p>The interesting question is what would have happened on the other ones. I know why we don't ask. <b>It is hard.</b> There can be too many paths, and nobody can run the past again.</p>
+<p>But often there were only two or three, and they were very clear. Everybody in the room could name them. For those, I think that we can have a good conversation, and we don't have it.</p>
+<h2 id="worries">The question that we can answer</h2>
+<p>There is a second question, and this one has an answer. <b>People were worried about A, B and C. Did any of it happen?</b></p>
+<p>We took that path. We have the facts. And still, nobody goes back. The person who was worried doesn't bring it up, and the person who decided is busy with the next thing.</p>
+<p>Psychology has tested this on a small scale. In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/">a study from 2020</a>, 29 students with an anxiety disorder wrote down their worries for ten days, and then tracked for a month what happened. <b>91.4% of the worries did not come true.</b> The students for whom more worries turned out untrue also had fewer symptoms after the exercise.</p>
+<p>A project is not a person with anxiety, so I would not use that number for a company. What I like is the method: write the worry down, with a date, and go back to look.</p>
+<h2 id="why">Why we don't look</h2>
+<ul>
+<li><b>The result covers everything.</b> If it went well, the decision was good. If it went badly, somebody knew it all along. In <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf">five studies from 1988</a>, people rated the same decision as better thinking when the outcome was good. They did it even when they said that the outcome should not count.</li>
+<li><b>Nobody wrote it down.</b> Six months later, each person remembers another version of what was said.</li>
+<li><b>It looks like blame.</b> "You were wrong about this" is a hard way to begin a meeting.</li>
+<li><b>From outside, it looks different.</b> Somebody who was not in the decision sees one line from A to B. They don't see the paths that were there, or what people knew on that day.</li>
+</ul>
+<p>And so the same worry comes back at the next decision, with the same weight as before. Nobody can say "we were afraid of that last time, and this is what happened".</p>
+<h2 id="anti-portfolio">A firm that keeps the list</h2>
+<p>Some people do look. Bessemer Venture Partners is an investment firm, and it has a public page for the companies that it did not invest in. It calls it <a href="https://www.bvp.com/anti-portfolio">the anti-portfolio</a>, and it says why:</p>
+<div class="note">"the only thing worse than missing a great company is pretending it didn't happen."</div>
+<p>It passed on Apple at a valuation of 60 million dollars, which somebody there called "outrageously expensive". It passed on Federal Express seven times. The words that people used on the day are there, next to what happened.</p>
+<p><b>That is the path not taken, measured.</b> And it is a list with only one side. The companies that they passed on, and that failed, are not there. That is where they were right, and it would be good to see those too.</p>
+<h2 id="open-source">Open source is my way to check</h2>
+<p>Here is a decision that I see again and again. People have an idea, and they don't publish it, because somebody will copy it. It is so unique, and it is theirs.</p>
+<p>I took the other path. I have published my ideas and my code for years, and this site alone has more than 600 articles since October, many of them with the recipe inside. So I can go back and check the worry. <b>As far as I can tell, it did not happen.</b> I wrote about <a href="open-source-so-you-keep-it.html">the reasons</a> and about <a href="the-venn-of-a-follow-up.html#evidence">the evidence</a> before. People are busy, and it is hard to get somebody to pick up an idea even when you want them to.</p>
+<p>This is an old observation. The computer pioneer Howard Aiken had a student who was worried that somebody would steal his ideas. The answer, <a href="https://quoteinvestigator.com/2026/03/06/idea-original/">as told in 1985</a>, was: "Don't worry about people stealing an idea. If it's original, you will have to ram it down their throats."</p>
+<p>The part that matters here is this: <b>publishing is the path that gives you the data.</b> If you publish, you find out who reads it, who copies it, who disagrees, and who wants to help. The worry gets an answer, and it stops taking space in your head. If you keep it closed, you still have the worry, and no way to check it.</p>
+<h2 id="six-months">So, did it help?</h2>
+<p>My question is for the people who did not publish. It is a real question, and I would like to hear the answers.</p>
+<figure class="shot" data-shot="pnt-six.webp" data-dir="images/" data-alt="Six months later, what can each of the two paths tell you?" data-kind="1600"><figcaption>Six months later, what can each of the two paths tell you?</figcaption></figure>
+<p>Six months later, can you say that keeping it closed gave you an advantage? Who would have copied it? Did you get to market first because of it? Which people never heard about it, and could have helped?</p>
+<p>That last one is the path not taken.</p>
+<p>They say that luck is what happens when preparation meets opportunity. I believe in that, and so I want as many opportunities as I can get. Each thing that I publish is one more path that can open, to somebody that I have never met. I wrote more about that in <a href="raise-the-odds-for-your-idea.html">raise the odds for your idea</a>.</p>
+<h2 id="nothing">Usually, nothing happens</h2>
+<p>I have seen this many times. Somebody is worried about something, so they don't decide, or they don't publish. They worry about the technology, or about who will see it.</p>
+<p>Six months later, or twelve, it hasn't moved. The product didn't go to market. The event didn't happen. <b>The thing that they were afraid of didn't happen either. Nothing did.</b> And I think that is a tragedy.</p>
+<p>Nobody notices it, because there is nothing to see. A project that fails in public has a date and a story. An idea that stayed in a drawer has neither, and nobody does a post-mortem on it.</p>
+<p>That is why I like openness. <b>It removes the barriers to release, and the barriers to adoption.</b> After that, one question is left: is the idea good enough?</p>
+<p>I can answer that for my own work. A lot of what I do has not been more successful, and it is not because I shared it, or because I didn't. The idea was not good enough, or the service was not good enough, or it was not the right time for the market. That is hard to hear, and I can do something with it. "Somebody might have copied it" gives me nothing to work on.</p>
+<h2 id="product">What you stop looking at</h2>
+<p>There is something else that happens when you keep it closed. <b>You live in a bubble.</b> "I just need to get it right first." And while you get it right, nobody is using it.</p>
+<p>Open sourcing means releasing. You make it available, and then you have to make it easy to install, to read and to use, because somebody might try it today. You care a bit less about your technology, and a lot more about whether it solves the problem of the person in front of you. You reach your users sooner, and they tell you what is wrong.</p>
+<p>People worry too much about who can see the code. I would put that energy into the user experience.</p>
+<p>Because a product works out, or doesn't, for another reason: <b>whether people want it.</b> That is product-market fit, and it has very little to do with somebody copying you. In <a href="https://cdn.shopify.com/s/files/1/1707/0685/files/CB-Insights_Top-Reasons-Startups-Fail.pdf">111 post-mortems of failed startups</a>, 35% said that there was no market need, and 20% that somebody outcompeted them. The first one you find out by putting it in front of people.</p>
+<h2 id="elastic">Elastic closed the licence</h2>
+<p>"But Amazon took Elasticsearch, and sold it." I hear that one a lot, and it is a great case, because here the worry did come true. <b>Look at what happened next.</b></p>
+<p>Elasticsearch was a success because it was an open platform. Its licence, Apache 2.0, says that anybody can use it, and sell it. Amazon did. Fair enough, that is what the licence is for.</p>
+<ul>
+<li><b>January 2021.</b> Elastic <a href="https://www.elastic.co/blog/licensing-change">closes the licence</a>, to protect itself from the cloud providers. Its founder writes that what Amazon does is <a href="https://www.elastic.co/blog/why-license-change-aws">"NOT OK"</a>.</li>
+<li><b>A week later,</b> Amazon says that it will <a href="https://aws.amazon.com/blogs/opensource/stepping-up-for-a-truly-open-source-elasticsearch/">make its own fork</a>, under Apache 2.0.</li>
+<li><b>April 2021.</b> The fork gets its name, <a href="https://aws.amazon.com/blogs/opensource/introducing-opensearch/">OpenSearch</a>. Red Hat, SAP and Capital One support it.</li>
+<li><b>August 2024.</b> Elastic is <a href="https://www.elastic.co/blog/elasticsearch-is-open-source-again">open source again</a>.</li>
+<li><b>September 2024.</b> OpenSearch <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics">moves to the Linux Foundation</a>. Two years later it counts <a href="https://opensearch.org/announcements/opensearch-software-foundation-expands-enterprise-ecosystem-with-new-members/">more than 2.4 billion downloads</a>.</li>
+</ul>
+<figure class="shot" data-shot="pnt-elastic.webp" data-dir="images/" data-alt="The path that Elastic took, and the one that we can only ask about." data-kind="1600"><figcaption>The path that Elastic took, and the one that we can only ask about.</figcaption></figure>
+<p>Before, Amazon was selling Elastic's product, and since 2019 it also had <a href="https://aws.amazon.com/blogs/opensource/keeping-open-source-open-open-distro-for-elasticsearch/">its own open distribution</a> of it, built on Elastic's code. After, Amazon had a product of its own, with other large companies behind it. <b>By closing the licence, Elastic created its own competitor.</b> It also upset the community that had made it a success. And then it went back.</p>
+<p>I think that it was a really bad decision, and a typical one. It is what you do when you don't fully understand the game that is being played. Your strength is the open platform, and you close it to stop somebody who is making the platform larger.</p>
+<p>So let's ask the question of this article. <b>What would have happened if they had not closed it?</b> Would Amazon have made a fork, and put years of work into it? What did closing it give them, that they would not have had?</p>
+<p>Elastic has its own answer. Its founder says that "while it was painful, it worked", because the confusion between the two products went away, and Amazon is a partner again. The company did keep growing. But an analyst at RedMonk <a href="https://redmonk.com/rstephens/2024/08/26/software-licensing-changes-and-their-impact-on-financial-outcomes/">looked at the numbers</a> of four companies that closed a licence, and Elastic is one of them. Revenue grew after the change, and "the rate of increase is not materially different than the rate of increase prior to the license change."</p>
+<p>That is a path not taken that somebody did try to measure. I wrote about other forks like this one in <a href="the-fork-next-door.html">the fork next door</a>.</p>
+<h2 id="do">What I would do</h2>
+<p>It takes a few minutes, and an agent can do the boring part.</p>
+<figure class="shot" data-shot="pnt-ledger.webp" data-dir="images/" data-alt="What somebody said before, and what happened." data-kind="1600"><figcaption>What somebody said before, and what happened.</figcaption></figure>
+<ul>
+<li><b>1. At the decision, write down the paths.</b> Two or three are enough, with who preferred which one, and why.</li>
+<li><b>2. Write down the worries as something that can be checked.</b> "Somebody will copy it" becomes "by June, another company will offer this".</li>
+<li><b>3. Set a date.</b> Six months is a good one. The agent keeps it, and brings it back.</li>
+<li><b>4. On that day, ask three things.</b> Which worries came true? What happened that nobody was worried about? What do we now know about the other paths?</li>
+<li><b>5. Keep it about the path, and not about the person.</b> Whoever was wrong has given us something to learn from.</li>
+</ul>
+<p>We had a small one this week. An agent of ours warned me not to use screenshots for <a href="the-cloud-is-the-message.html">the four cards on LinkedIn</a>, because they might cut something off. I sent it screenshots, and all four opened. It wrote down that it had been too careful, and now everybody knows that a screenshot works. That took one day, and not six months. It happened only because the worry was written down, and somebody tried.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>Nobody can run the past again.</b> What we say about a path not taken is a guess. It is a better one when it was written down before.</li>
+<li><b>"Nobody copied it" is my experience.</b> I can only see what is public.</li>
+<li><b>Some things should stay closed.</b> The data of customers, the secrets of a system, and what belongs to somebody else.</li>
+<li><b>The studies are small, or old, or about something close to this.</b> The one about worries has 29 people. The founders of the failed startups explain their own failures.</li>
+<li><b>On Elastic, this is my opinion.</b> Elastic sees it in another way. RedMonk looked at four companies, and that can't show what caused what. The downloads are counted by the OpenSearch foundation itself.</li>
+</ul>
+<p>If you kept an idea closed, and it helped you, please tell me. I want that one on the list.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>My three voice memos of 27 December 2026.</li>
+<li>L. S. LaFreniere and M. G. Newman, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/">Exposing Worry's Deceit</a>, Behavior Therapy, 2020.</li>
+<li>J. Baron and J. C. Hershey, <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf">Outcome Bias in Decision Evaluation</a>, Journal of Personality and Social Psychology, 1988.</li>
+<li>Bessemer Venture Partners, <a href="https://www.bvp.com/anti-portfolio">The Anti-Portfolio</a>, read on 27 December 2026.</li>
+<li>Quote Investigator, <a href="https://quoteinvestigator.com/2026/03/06/idea-original/">on the words of Howard Aiken</a>.</li>
+<li>CB Insights, <a href="https://cdn.shopify.com/s/files/1/1707/0685/files/CB-Insights_Top-Reasons-Startups-Fail.pdf">The Top 12 Reasons Startups Fail</a>. A company can give more than one reason.</li>
+<li>Elastic: <a href="https://www.elastic.co/blog/licensing-change">the licence change</a> and <a href="https://www.elastic.co/blog/why-license-change-aws">the reasons</a>, January 2021, and <a href="https://www.elastic.co/blog/elasticsearch-is-open-source-again">open source, again</a>, August 2024.</li>
+<li>Amazon: <a href="https://aws.amazon.com/blogs/opensource/stepping-up-for-a-truly-open-source-elasticsearch/">the fork</a>, January 2021, and <a href="https://aws.amazon.com/blogs/opensource/introducing-opensearch/">OpenSearch</a>, April 2021.</li>
+<li>The Linux Foundation, <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics">the OpenSearch Software Foundation</a>, 2024, and <a href="https://opensearch.org/announcements/opensearch-software-foundation-expands-enterprise-ecosystem-with-new-members/">its numbers</a>, September 2026.</li>
+<li>R. Stephens, <a href="https://redmonk.com/rstephens/2024/08/26/software-licensing-changes-and-their-impact-on-financial-outcomes/">Software Licensing Changes and Their Impact on Financial Outcomes</a>, RedMonk, August 2024.</li>
+<li>The first illustration was made with an image model.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-27" topics="startups-and-strategy agents-and-policy" title="&quot;The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right&quot;, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Startups &amp; strategy</span><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#the-paths-not-taken">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="open-source-so-you-keep-it.html">Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it</a> <span class="dim">Nobody copies your open source ideas; the real advantage is that you keep using your own work from job to job, and a rough public history protects you.</span></li><li><a href="the-venn-of-a-follow-up.html">The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs</a> <span class="dim">Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.</span></li><li><a href="raise-the-odds-for-your-idea.html">Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager</a> <span class="dim">The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.</span></li><li><a href="the-fork-next-door.html">The fork next door: why open source protects founders, customers and investors from each other, why forks only take hold when someone stops executing, and why a maturing company should give its explorers a way out</a> <span class="dim">Founders, customers and investors are each protected from the others because anyone can fork; forks take hold only after a breakdown.</span></li><li><a href="the-cloud-is-the-message.html">"The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"</a> <span class="dim">Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 752 &middot; <a href="../for/make.html#r=752">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Startups &amp; strategy" style="--sc:#B7791F"><h2 class="asec-h">More in <a href="../sections/strategy/index.html">Startups &amp; strategy</a></h2><ol><li><a href="start-with-the-use-case.html">&quot;Start with the use case</a> <span class="dim">24 Dec &middot; 12 min</span></li><li><a href="a-free-service-anybody-can-copy.html">&quot;A free service that anybody can copy</a> <span class="dim">24 Dec &middot; 10 min</span></li><li><a href="start-with-the-incidents.html">&quot;Start with the incidents</a> <span class="dim">23 Dec &middot; 10 min</span></li><li><a href="the-olive-oil-tour.html">The olive oil tour</a> <span class="dim">21 Dec &middot; 12 min</span></li><li><a href="what-already-exists-for-the-farmer.html">What already exists for the farmer</a> <span class="dim">20 Dec &middot; 13 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="start-with-the-use-case.html" rel="prev"><span class="dim">&larr; Older in this section</span>&quot;Start with the use case</a><span></span></p><p class="small dim"><a href="../sections/strategy/index.html">All 305 articles in Startups &amp; strategy</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/the-paths-not-taken.jpg" download>the-paths-not-taken.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (105 of 150 characters): <span style="user-select:all">The paths not taken: we argue about a decision before we take it, and rarely go back to see who was right</span></span><a href="banners/the-paths-not-taken.jpg" download><img class="lkit-cover" src="banners/the-paths-not-taken.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="the-paths-not-taken.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

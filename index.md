@@ -4,21 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.402 · 749 articles since 2026-08-17; the newest is 2026-12-26. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 750 articles since 2026-08-17; the newest is 2026-12-27. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 2026-12-26, 6 min. Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
+- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 2026-12-27, 12 min. We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
 
 ## Five more
 
+- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), Working with agents, 2026-12-26, 8 min.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), Engineering this newsroom, 2026-12-26, 6 min.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), Engineering this newsroom, 2026-12-26, 7 min.
 - ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](articles/the-story-is-the-hard-part.md), The future of news, 2026-12-24, 11 min.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), Startups & strategy, 2026-12-24, 12 min.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), Engineering this newsroom, 2026-12-24, 9 min.
 
 ## The last five days
+
+### Sunday 27 December 2026 (1 article)
+
+- Startups & strategy: ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 12 min.
 
 ### Saturday 26 December 2026 (4 articles)
 
@@ -49,15 +53,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Working with agents: [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](articles/a-check-in-for-every-account.md), 16 min.
 - Working with agents: [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](articles/two-loops-in-this-newsroom.md), 10 min.
 - Agent security & behaviour policies: [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](articles/the-record-behind-a-rule.md), 12 min.
-
-### Monday 21 December 2026 (6 articles)
-
-- Startups & strategy: [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](articles/the-olive-oil-tour.md), 12 min.
-- The future of news: [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](articles/opus-and-sonnet-5-6-debriefed.md), 13 min.
-- The future of news: [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 10 min.
-- sgit & vaults: [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](articles/a-secret-in-a-picture-interview.md), 10 min.
-- sgit & vaults: [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](articles/the-image-is-the-invitation.md), 13 min.
-- Agent security & behaviour policies: [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 11 min.
 
 ## Sections
 
@@ -95,13 +90,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 2026-12-21.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (304)
+### [Startups & strategy](sections/strategy/index.md) (305)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 2026-12-27.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 2026-12-24.
 - ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 - ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 2026-12-23.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](articles/the-olive-oil-tour.md), 2026-12-21.
-- [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](articles/what-already-exists-for-the-farmer.md), 2026-12-20.
 
 ### [Engineering this newsroom](sections/building/index.md) (64)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
