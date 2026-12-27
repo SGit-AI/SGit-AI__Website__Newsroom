@@ -4,7 +4,7 @@ date: 2026-12-27
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.
-version: v999.0.0
+version: v0.14.403
 license: https://creativecommons.org/licenses/by/4.0/
 tags: decisions, open-source, counterfactuals, worries, luck, founders, learning, venture-capital, article
 status: published
