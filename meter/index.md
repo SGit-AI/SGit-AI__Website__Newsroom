@@ -141,6 +141,8 @@ When you open a page, your browser sends one note; when you leave it, one more. 
 
 Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. Your IP address is not in the notes. The service that takes them, our own SG/Send at dev.send.sgraph.ai, sees it, as any server your browser talks to does. No analytics company is involved.
 
+We keep the individual notes for up to 400 days, and then we delete them. The daily totals, which are counts and carry no visitor ID, stay for as long as this site runs.
+
 If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. You can also pause it on this device, and see every note that the page has sent, in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).
 
 What we do with it: a daily report, as counts, of page views, reading, new and returning visitors, countries, and the paths that people take from page to page. No visitor ID is in the report. It is a private vault; Dinis Cruz and the agents he names hold its key. The code is open, on this site: [assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is [the template it comes from](https://github.com/SovereignWebsite/Site__Template__Observability).

@@ -693,6 +693,11 @@ COUNTS_P = [
     "IP address is not in the notes. The service that takes them, our own SG/Send at dev.send.sgraph.ai, sees it, as any "
     "server your browser talks to does. No analytics company is involved.",
 ]
+# 27 December 2026: how long the notes are kept, said by Dinis Cruz; the drain (tools/obs_drain.py, --retain 400) drops older rows.
+COUNTS_P_KEEP = ("We keep the individual notes for up to 400 days, and then we delete them. The daily totals, which are counts and carry "
+                 "no visitor ID, stay for as long as this site runs.")
+COUNTS_P_26B = COUNTS_P
+COUNTS_P = COUNTS_P_26B + [COUNTS_P_KEEP]
 # 26 December 2026, v0.14.399: without the campaign tag, the kind of robot and the number of each visit, which the notes did carry.
 COUNTS_P_26 = [
     "This is the privacy notice for our page counting. This site does track visits, and it does so anonymously. We carry no "
@@ -797,6 +802,8 @@ def what_this_site_counts(text, kind):
             text = text.replace(PAUSE_OLD[kind], PAUSE[kind], 1)
         text = text.replace(wrap(COUNTS_P_24), wrap(COUNTS_P), 1)                     # applied before the country
         text = text.replace(wrap(COUNTS_P_26), wrap(COUNTS_P), 1)                     # applied before every field was listed
+        if wrap(COUNTS_P) not in text:
+            text = text.replace(wrap(COUNTS_P_26B), wrap(COUNTS_P), 1)                # applied before it said how long notes are kept
         text = text.replace(COUNTS_WHAT_24, COUNTS_WHAT, 1)
         text = text.replace(COUNTS_WHAT_OLD, COUNTS_WHAT, 1)                          # the report counts returning visitors too
         if OBS_TEMPLATE not in text and text.count(CODE_OPEN_OLD[kind]) == 1:      # applied before the template link existed
