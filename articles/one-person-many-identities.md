@@ -10,7 +10,7 @@
 
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.2.0, 5 versions](versions/one-person-many-identities.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.2.0, 5 versions](versions/one-person-many-identities.md) · [newsroom v0.14.407](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
 
 ***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
 

@@ -10,7 +10,7 @@
 
 # "Here are my keys, and what each one is for: how to end a key by changing one file"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/here-are-my-keys.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkikeystrustrevocationknown-hostsgoogle-drivesendthreat-modelarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/here-are-my-keys.md) · [newsroom v0.14.407](https://newsroom.sgit.ai/admin/versions.html) · identitypkikeystrustrevocationknown-hostsgoogle-drivesendthreat-modelarticle
 
 ***Abstract:** When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. Nothing of this is built yet, so it is a good moment to tell me what is wrong with it.*
 
