@@ -10,11 +10,13 @@
 
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.0.0](versions/one-person-many-identities.md) · [newsroom v0.14.405](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.1.0, 3 versions](versions/one-person-many-identities.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
 
 ***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
 
 One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.
+
+**Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). How that happened is [an article of its own](my-article-became-the-rules.md).
 
 ## In short
 
@@ -91,6 +93,16 @@ I am not the first one to say it. Christopher Allen wrote [ten principles for se
 
 One thing to keep in mind: **that file is you.** It has your keys in it. So you drop it only on a site that you trust, as you would with your passport.
 
+## Copies are fine
+
+If I can move my identity, I can also copy it. So can there be two of me? Yes, and there can be ten.
+
+That is what we do already. I have more than one laptop, I need my private key on all of them, and a keychain does exactly that. **The identity travels, and the key travels with it.** That is sometimes the point.
+
+What decides if you trust it is not that there is only one copy. It is the connections and the context: where this identity has been used, who knows it, and what you are about to decide. For a message about lunch, a key that you have seen before is enough. For a contract, you ask for more.
+
+There can be cases where only one copy may exist, and then that is one more requirement, for that case. You will also be able to choose a key that stays on one device and can't be copied out. That one you can't take with you.
+
 ## It is all PKI
 
 What holds all of this together is a pair of keys for each identity. The public one you give away. The private one stays with the identity.
@@ -100,7 +112,7 @@ What holds all of this together is a pair of keys for each identity. The public 
 - **It is how identities talk.** I encrypt for your key, and it doesn't matter which channel carries it.
 - **It doesn't need a server in the middle.** Nobody has to keep a list of who we are.
 
-And it leaves the first question open, on purpose. A key says that this is the same identity as before. It doesn't say who the person is. For that, somebody vouches: I compare a number with you on the phone, or your company signs your key.
+And it leaves the first question open, on purpose. A key says that this is the same key as before, so it is the same identity, unless somebody copied the key. It doesn't say who the person is. For that, somebody vouches: I compare a number with you on the phone, or your company signs your key.
 
 ## Why no passphrase and no passkey
 
@@ -127,6 +139,13 @@ For each place: who could read it, how it can be lost, and what it is good for.
 
 **We accept these four, for now.** What we have to do in exchange is say them, in plain words, at the place where you make the identity.
 
+When these became [the principles of the Send project](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md), the agent that does security read them and named four more. They come from a key that can travel, and from signing:
+
+- **The file of an identity is not encrypted.** Whoever gets it is you.
+- **A copied key can't be taken back.** Your contacts go on trusting it until you tell them.
+- **A key that is taken opens the past too,** with all that was sent to it before. For one exchange, use a key that ends.
+- **What you sign can be shown to others.** You can't say later that it was not your key.
+
 There is one more to keep in mind. **Two identities are not two strangers.** The same browser and the same contact can link them. This helps you to keep things apart. It doesn't hide you.
 
 ## The principles
@@ -137,7 +156,7 @@ There is one more to keep in mind. **Two identities are not two strangers.** The
 - **4. Every identity has keys from its first second.** Nobody has to ask for them.
 - **5. Short lives are normal.** Some identities end tonight, and nothing breaks.
 - **6. The view belongs to the identity:** language, settings, and how much it shows.
-- **7. It can always leave,** as one file, and another site can take it in.
+- **7. It can always leave,** as one file, and another site can take it in. Unless you chose a key that stays.
 - **8. Identities can write to each other,** also when both are mine.
 - **9. The risks are said where you make the choice,** and not in a document that nobody opens.
 
@@ -155,7 +174,7 @@ If you think that one of the risks is not acceptable, or that a principle is mis
 
 ## Sources
 
-- My voice memo of 27 December 2026.
+- My voice memo and my message of 27 December 2026.
 - The public issues of Send: [605](https://github.com/SovereignWebsite/Issues__Send/issues/605), [507](https://github.com/SovereignWebsite/Issues__Send/issues/507) and [489](https://github.com/SovereignWebsite/Issues__Send/issues/489), read on 27 December 2026, and [the versions](https://send.sgit.ai/versions/).
 - C. Allen, [The Path to Self-Sovereign Identity](https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/), 2016.
 - A. Whitten and J. D. Tygar, [Why Johnny Can't Encrypt](https://www.usenix.org/legacy/publications/library/proceedings/sec99/whitten.html), USENIX Security, 1999.
@@ -168,9 +187,14 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#one-per
 
 ### Builds on
 
+- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md) A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](storage-you-sign-in-with.md) Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.
 - [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](sovereignty-you-can-move.md) Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.
+
+### Continued by
+
+- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.14.405</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,14 +137,15 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.405</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / "One person, many identities: choose who you are in each tab, and keep each identity where you want"</p>
  <h1>"One person, many identities: choose who you are in each tab, and keep each identity where you want"</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-27 &middot; <a href="versions/one-person-many-identities.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.14.405</a> &middot; <span class="chip">identity</span><span class="chip">pki</span><span class="chip">sovereignty</span><span class="chip">send</span><span class="chip">storage</span><span class="chip">personas</span><span class="chip">ephemeral</span><span class="chip">threat-model</span><span class="chip">browser</span><span class="chip">principles</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-27 &middot; <a href="versions/one-person-many-identities.html" title="Every published version of this article, and what changed">article v1.1.0, 3 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">identity</span><span class="chip">pki</span><span class="chip">sovereignty</span><span class="chip">send</span><span class="chip">storage</span><span class="chip">personas</span><span class="chip">ephemeral</span><span class="chip">threat-model</span><span class="chip">browser</span><span class="chip">principles</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">65 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.</em></p>
 <figure class="shot" data-shot="mi-coats.webp" data-dir="images/" data-alt="One person, a few identities, and more than one place to keep them. Made with Nano Banana 3." data-kind="figure"><figcaption>One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.</figcaption></figure>
+<div class="note"><b>Updated on 28 December.</b> I corrected what a key says about who you are, and I added <a href="#risks">four more risks</a> that our security agent found, and <a href="#copies">why copies are fine</a>. How that happened is <a href="my-article-became-the-rules.html">an article of its own</a>.</div>
 <h2 id="in-short">In short</h2>
 <ul>
 <li><b>You have many identities,</b> and you should be able to use two of them side by side.</li>
@@ -197,6 +198,11 @@
 <p>That is what sovereignty means. If my identity, my data and my contacts can't go from one site to another, I am locked in, and it doesn't matter how nice the building is. I said the same about <a href="sovereignty-you-can-move.html">websites</a>, and it is more important for people.</p>
 <p>I am not the first one to say it. Christopher Allen wrote <a href="https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/">ten principles for self-sovereign identity</a> in 2016, and one of them is portability: "Information and services about identity must be transportable."</p>
 <p>One thing to keep in mind: <b>that file is you.</b> It has your keys in it. So you drop it only on a site that you trust, as you would with your passport.</p>
+<h2 id="copies">Copies are fine</h2>
+<p>If I can move my identity, I can also copy it. So can there be two of me? Yes, and there can be ten.</p>
+<p>That is what we do already. I have more than one laptop, I need my private key on all of them, and a keychain does exactly that. <b>The identity travels, and the key travels with it.</b> That is sometimes the point.</p>
+<p>What decides if you trust it is not that there is only one copy. It is the connections and the context: where this identity has been used, who knows it, and what you are about to decide. For a message about lunch, a key that you have seen before is enough. For a contract, you ask for more.</p>
+<p>There can be cases where only one copy may exist, and then that is one more requirement, for that case. You will also be able to choose a key that stays on one device and can't be copied out. That one you can't take with you.</p>
 <h2 id="pki">It is all PKI</h2>
 <p>What holds all of this together is a pair of keys for each identity. The public one you give away. The private one stays with the identity.</p>
 <ul>
@@ -205,7 +211,7 @@
 <li><b>It is how identities talk.</b> I encrypt for your key, and it doesn't matter which channel carries it.</li>
 <li><b>It doesn't need a server in the middle.</b> Nobody has to keep a list of who we are.</li>
 </ul>
-<p>And it leaves the first question open, on purpose. A key says that this is the same identity as before. It doesn't say who the person is. For that, somebody vouches: I compare a number with you on the phone, or your company signs your key.</p>
+<p>And it leaves the first question open, on purpose. A key says that this is the same key as before, so it is the same identity, unless somebody copied the key. It doesn't say who the person is. For that, somebody vouches: I compare a number with you on the phone, or your company signs your key.</p>
 <h2 id="no-passphrase">Why no passphrase and no passkey</h2>
 <p>Security people won't like this part, so let me explain it.</p>
 <p>The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. <b>So we are taking it out.</b> It also changes what I wrote yesterday, that <a href="applications-with-no-back-end.html#key">a passkey or six words</a> would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.</p>
@@ -222,6 +228,13 @@
 <li><b>You can lose it.</b> Clean the browser, and the identity that lived there is gone, with everything that was encrypted for it.</li>
 </ul>
 <p><b>We accept these four, for now.</b> What we have to do in exchange is say them, in plain words, at the place where you make the identity.</p>
+<p>When these became <a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md">the principles of the Send project</a>, the agent that does security read them and named four more. They come from a key that can travel, and from signing:</p>
+<ul>
+<li><b>The file of an identity is not encrypted.</b> Whoever gets it is you.</li>
+<li><b>A copied key can't be taken back.</b> Your contacts go on trusting it until you tell them.</li>
+<li><b>A key that is taken opens the past too,</b> with all that was sent to it before. For one exchange, use a key that ends.</li>
+<li><b>What you sign can be shown to others.</b> You can't say later that it was not your key.</li>
+</ul>
 <p>There is one more to keep in mind. <b>Two identities are not two strangers.</b> The same browser and the same contact can link them. This helps you to keep things apart. It doesn't hide you.</p>
 <h2 id="principles">The principles</h2>
 <ul>
@@ -231,7 +244,7 @@
 <li><b>4. Every identity has keys from its first second.</b> Nobody has to ask for them.</li>
 <li><b>5. Short lives are normal.</b> Some identities end tonight, and nothing breaks.</li>
 <li><b>6. The view belongs to the identity:</b> language, settings, and how much it shows.</li>
-<li><b>7. It can always leave,</b> as one file, and another site can take it in.</li>
+<li><b>7. It can always leave,</b> as one file, and another site can take it in. Unless you chose a key that stays.</li>
 <li><b>8. Identities can write to each other,</b> also when both are mine.</li>
 <li><b>9. The risks are said where you make the choice,</b> and not in a document that nobody opens.</li>
 </ul>
@@ -247,7 +260,7 @@
 <p>If you think that one of the risks is not acceptable, or that a principle is missing, tell me. This is the right moment, because it is being built now.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li>My voice memo of 27 December 2026.</li>
+<li>My voice memo and my message of 27 December 2026.</li>
 <li>The public issues of Send: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/605">605</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/507">507</a> and <a href="https://github.com/SovereignWebsite/Issues__Send/issues/489">489</a>, read on 27 December 2026, and <a href="https://send.sgit.ai/versions/">the versions</a>.</li>
 <li>C. Allen, <a href="https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/">The Path to Self-Sovereign Identity</a>, 2016.</li>
 <li>A. Whitten and J. D. Tygar, <a href="https://www.usenix.org/legacy/publications/library/proceedings/sec99/whitten.html">Why Johnny Can't Encrypt</a>, USENIX Security, 1999.</li>
@@ -259,7 +272,7 @@
 <section class="athreads" id="threads">
  <h2>Threads</h2>
  <p class="athreads-meta"><span class="tchip">Graphs &amp; knowledge</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#one-person-many-identities">This article as a graph &rarr;</a></p>
- <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="applications-with-no-back-end.html">"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"</a> <span class="dim">A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</a> <span class="dim">Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.</span></li><li><a href="sovereignty-you-can-move.html">Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it</a> <span class="dim">Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.</span></li></ul></div></div>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="my-article-became-the-rules.html">"My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"</a> <span class="dim">Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.</span></li><li><a href="applications-with-no-back-end.html">"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"</a> <span class="dim">A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.</span></li><li><a href="storage-you-sign-in-with.html">Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows</a> <span class="dim">Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.</span></li><li><a href="sovereignty-you-can-move.html">Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it</a> <span class="dim">Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="my-article-became-the-rules.html">"My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"</a> <span class="dim">Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.</span></li></ul></div></div>
  <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
  <p class="small dim">Article No. 753 &middot; <a href="../for/make.html#r=753">start a reading list with it</a></p>
 </section>
@@ -292,7 +305,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.14.405</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="one-person-many-identities.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="one-person-many-identities.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

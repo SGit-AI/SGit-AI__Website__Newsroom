@@ -14,13 +14,40 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-751 of 751 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+752 of 752 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-751 articles, 4220 links between them (6733 mentions in all). 680 articles cite an earlier one; 248 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+752 articles, 4222 links between them (6737 mentions in all). 681 articles cite an earlier one; 249 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+
+## ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md)
+
+2026-12-28 · Agents & policyVaults & method
+
+A principle becomes useful for agents when it has a line that says what it means for the work, and a review of those rules makes the text that they came from better.
+
+*[diagram]*
+**claim**method**artefact**example**question
+
+**9 nodes, 8 edges**
+
+- **The article with nine principles** (artefact) Written for people.
+- **The principles of Send** (artefact) Every agent reads them first.
+- **The line for the work** (method) What to do, and what not to do.
+- **Security reads the page** (example) Four more risks, minutes later.
+- **A design in line with the nine** (example) One by one, in a table.
+- **A sentence that will stop being true** (example) Found with principle 7.
+- **An article has the reasons** (claim) For the case that no rule covers.
+- **It goes in both directions** (claim) The review made the article better.
+- **Can a rule check itself?** (question) Some could be tests.
+
+> If you can't write the line for the work, then it is only an opinion. A test for a principle.
+
+> An article has the reasons in it. Why not a specification.
+
+builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities); continued by ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
 
 ## ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md)
 
@@ -48,7 +75,7 @@ Which identity I am using and where its files are stored are two separate choice
 
 > It is a person with no key, The alternative to an easy key.
 
-builds on ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](#storage-you-sign-in-with), [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](#sovereignty-you-can-move).
+builds on ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](#storage-you-sign-in-with), [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](#sovereignty-you-can-move); continued by ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules).
 
 ## ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md)
 

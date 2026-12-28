@@ -2,10 +2,11 @@
 
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
 
-93 articles, newest first.
+94 articles, newest first.
 
 ## December 2026
 
+- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](../../articles/my-article-became-the-rules.md), 2026-12-28, 6 min.
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](../../articles/six-days-of-github-issues.md), 2026-12-26, 8 min.
 - ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](../../articles/insurance-for-every-agent.md), 2026-12-23, 11 min.
 - ["Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"](../../articles/dear-github-a-key-for-every-agent.md), 2026-12-23, 11 min.
