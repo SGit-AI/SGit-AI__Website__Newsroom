@@ -10,7 +10,7 @@
 
 # The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.2.0, 3 versions](versions/the-image-is-the-invitation.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sg-sendqr-codesdesignimageschatgptuxsecretsprototypedata-visualisationarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-21 · [article v1.2.0, 3 versions](versions/the-image-is-the-invitation.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · sg-sendqr-codesdesignimageschatgptuxsecretsprototypedata-visualisationarticle
 
 ***Abstract:** Yesterday the newsroom built a strip that carries a secret through JPEG and resizing. Today ChatGPT took that article and answered a different question. Not how the bytes survive, but how the person who receives the picture knows what it is and what to do. It sent back a package of 134 files: an offline app with four views, a guide, an eight-page article, a nine-slide deck, ten cards, 74 artworks in 23 designs, four earlier studies and a test record. Each card has a title, one line of next action, an illustration whose colours carry bytes, opening instructions and a small reading strip. There are five jobs a card can do, a Discreet label that hides the purpose, and two ways to open it, offline or through a website concept that is not live. It uses sample data only, no encryption, and no error correction. Here is what it made, shown screen by screen, and how it fits with our strip.*
 

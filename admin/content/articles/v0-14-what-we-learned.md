@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Version 0.14 closes after sixty days, 430 articles and 408 releases. This is what we learned, with what happened, what we changed, and where you can read more. A rule that is only written down breaks. A session ends, and what was not in a file is lost. Fix the pipeline, and not the release. An article can start a project. The easy mistakes are the ones about our own work. And under many of these there is one question, which is where the next version starts, of who did this and who allowed it.
-version: v999.0.0
+version: v0.15.2
 license: https://creativecommons.org/licenses/by/4.0/
 tags: newsroom, releases, lessons, agents, data, identity, article
 status: published

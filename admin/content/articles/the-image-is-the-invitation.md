@@ -4,7 +4,7 @@ date: 2026-12-21
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Yesterday the newsroom built a strip that carries a secret through JPEG and resizing. Today ChatGPT took that article and answered a different question. Not how the bytes survive, but how the person who receives the picture knows what it is and what to do. It sent back a package of 134 files: an offline app with four views, a guide, an eight-page article, a nine-slide deck, ten cards, 74 artworks in 23 designs, four earlier studies and a test record. Each card has a title, one line of next action, an illustration whose colours carry bytes, opening instructions and a small reading strip. There are five jobs a card can do, a Discreet label that hides the purpose, and two ways to open it, offline or through a website concept that is not live. It uses sample data only, no encryption, and no error correction. Here is what it made, shown screen by screen, and how it fits with our strip.
-version: v999.0.0
+version: v0.15.2
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sg-send, qr-codes, design, images, chatgpt, ux, secrets, prototype, data-visualisation, article
 status: published

@@ -10,7 +10,7 @@
 
 # "What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/what-could-an-encrypted-picture-look-like.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · designsendencryptionstorytellingbrandingwhite-labelusabilitycardsimagesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/what-could-an-encrypted-picture-look-like.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · designsendencryptionstorytellingbrandingwhite-labelusabilitycardsimagesarticle
 
 ***Abstract:** We can put an encrypted message inside a picture, and send it in any chat. Until now we asked if it works. This time I asked if it is beautiful, and if somebody would want to open it. So here is a set of designs where the windows of a city, the petals of a garden or the stitches of a jumper are the message. There are colour schemes for different moments, pictures inside the picture, and the same system with the brand of a law firm, a clinic and a festival. Then I follow two people in a business, from the two pictures that swap their keys to the board report whose cover says who can read it. And there is one idea that I think is powerful, a picture that has nothing to say except how to read the pictures that come after it. All of them are mock-ups, and I left out on purpose how to build them.*
 

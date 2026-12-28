@@ -10,7 +10,7 @@
 
 # "The picture is the label: data classification that you can see, compare and check, with a prototype to try"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/the-picture-is-the-label.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/the-picture-is-the-label.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
 
 ***Abstract:** Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.*
 
