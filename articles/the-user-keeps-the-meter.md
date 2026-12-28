@@ -243,6 +243,12 @@ Vaults & method[This article as a graph →](graphs.md#the-user-keeps-the-meter)
 
 ### Continued by
 
+- [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](the-top-up-came-after-the-value.md) I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.
+- [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
+- [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](our-work-and-ycs-requests.md) Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.
+- [Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes, and the two places the rule did not reach](versioned-api-sites.md) Three API hosts, 296 live files matching their manifests, and two places the never-edit rule did not reach: the docs and the newsroom's own copies.
+- [Villager services for explorer coders: the founders with ten years of checklists will build the apps, and the business is everything behind them, sold in finite packs, never as rent](villager-services-for-explorer-coders.md) Villager services for explorer coders: founders with ten years of checklists build the apps; we sell everything behind them in finite packs.
+- [An iPad to review the book: a brief for an app that reads the PDFs, shows the comments on the page, opens its vault with my passkey and carries sgit in Swift](an-ipad-to-review-the-book.md) A brief for an iPad app to review the book: PDFs, comments on the page, append lanes, a vault opened with my passkey, and sgit in Swift.
 - [The reading account, as built: the meter, the credit, Stripe top-ups and the account in your own vault are running today; checking each payment and signing it is what is proposed](the-reading-account-as-built.md) The meter, the credit, Stripe top-ups and the account in your own vault run today; checking payments is what is proposed.
 - [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](the-attack-surface-you-do-not-have.md) Every CVE makes me smile: moving to the client side took my servers out of the news, and the constraint turned out to be speed.
 - [Messaging-FS: an encrypted messenger between vaults, built on append lanes and PKI, from the first crude inbox to messages in the browser and on the command line](messaging-fs.md) A proposed encrypted messenger between vaults: append lanes for transport, PKI for trust, and Messaging-FS as the schema.
@@ -253,6 +259,8 @@ Vaults & method[This article as a graph →](graphs.md#the-user-keeps-the-meter)
 Article No. 233 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=233)
 
 **Posting this article on LinkedIn?** The cover is [the-user-keeps-the-meter.jpg](banners/the-user-keeps-the-meter.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (148 of 150 characters): The user keeps the meter: a proposed design for user management, activity and billing on vaults, with one billing vault per user, two signed writers
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

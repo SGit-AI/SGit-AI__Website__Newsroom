@@ -1,0 +1,51 @@
+import subprocess as sp,re,json,glob,os,collections as C,statistics as S,datetime as D
+R='/home/user/SGit-AI__Website__Newsroom';os.chdir(R)
+g=lambda *a:sp.run(['git',*a],capture_output=True,text=True).stdout
+A='admin/content/articles/'
+old={x[len(A):] for x in g('ls-tree','--name-only','v0.14.0',A).split('\n') if x.endswith('.md')}
+new=sorted({x[len(A):] for x in g('ls-tree','--name-only','origin/dev',A).split('\n') if x.endswith('.md')}-old)
+out={'new':len(new)}
+def body(f):
+    t=open(A+f).read();fm,b=re.match(r'---\n(.*?)\n---\n(.*)',t,re.S).groups();return fm,b
+W={};F={};tags=C.Counter();out_l=C.Counter();inn=C.Counter();dates=C.Counter();dw=C.Counter();ext=C.Counter();vers=C.Counter();bg=C.Counter();wc=C.Counter()
+allnames={f[:-3] for f in new}
+for f in new:
+    fm,b=body(f);n=f[:-3]
+    F[n]=len(re.findall(r'^!shot ',b,re.M))
+    c=re.sub(r'```.*?```','',b,flags=re.S);c=re.sub(r'^!shot .*$','',c,flags=re.M);c=re.sub(r'\{#[^}]+\}','',c);c=re.sub(r'\]\([^)]*\)',']',c)
+    w=re.findall(r"[A-Za-z0-9][\w'’.,-]*",c);W[n]=len(w)
+    ws=[x.lower().strip(".,'’") for x in w];wc.update(ws);bg.update(zip(ws,ws[1:]))
+    d=re.search(r'^date: (\S+)',fm,re.M).group(1);dates[d]+=1;dw[d]+=W[n]
+    for t in re.search(r'^tags: (.*)',fm,re.M).group(1).split(','):tags[t.strip()]+=1
+    L={m for m in re.findall(r'\]\((?:https://newsroom\.sgit\.ai)?/articles/([a-z0-9-]+)\.html',b)}-{n};out_l[n]=len(L);inn.update(L)
+    for h in set(re.findall(r'\]\((https?://[^)\s]+)',b)):ext[re.match(r'https?://([^/]+)',h).group(1).replace('www.','')]+=1
+out['words']=sum(W.values());out['mean']=round(S.mean(W.values()));out['median']=S.median(W.values());out['short']=W and sorted(W.items(),key=lambda x:x[1])[:3];out['long']=sorted(W.items(),key=lambda x:-x[1])[:4]
+out['figs']=sum(F.values());out['topfig']=sorted(F.items(),key=lambda x:-x[1])[:4];out['tags']=tags.most_common(25);out['intlinks']=round(S.mean(out_l.values()),1);out['inlinked']=inn.most_common(12);out['outlinked']=out_l.most_common(4);out['ext']=ext.most_common(20);out['extn']=sum(ext.values());out['extd']=len(ext)
+out['days']=sorted(dates.items(),key=lambda x:-x[1])[:6];out['wmonth']={m:(sum(v for k,v in dates.items() if k[:7]==m),sum(v for k,v in dw.items() if k[:7]==m)) for m in sorted({k[:7] for k in dates})}
+st=set('the a an of to and in is it that for on with as are be or by not this from at can has have its which i my we you they one was so what an do if but their our there more who when no your will own all it\'s how than each every then them does would only where also into about'.split())
+out['wc']=[x for x in wc.most_common(120) if x[0] not in st and len(x[0])>2][:30]
+N=E=Q=0;kinds=C.Counter();rels=C.Counter();top=C.Counter();gr=0
+for n in allnames:
+    for p in (glob.glob(f'admin/content/articles/graphs/{n}.json')or glob.glob(f'admin/content/**/{n}*.json',recursive=True)):
+        try:j=json.load(open(p))
+        except Exception:continue
+        if 'nodes' in j and 'edges' in j:
+            gr+=1;N+=len(j['nodes']);E+=len(j['edges']);kinds.update(x.get('kind') for x in j['nodes']);rels.update(x.get('rel') for x in j['edges']);Q+=sum(1 for x in j['nodes'] if x.get('quote'))
+            t=j.get('topics') or j.get('topic');top.update(t if isinstance(t,list) else [t]);break
+out['graphs']=(gr,N,E,Q,kinds.most_common(),rels.most_common(),top.most_common())
+sec=0
+for n in allnames:
+    p=f'{A}summaries/{n}.json'
+    if os.path.exists(p):sec+=len(json.load(open(p)).get('sections',[]))
+out['sections']=sec
+rel=[l.split('\t') for l in g('log','--format=%cI\t%s','--grep=^site v0.14','v0.14.0..origin/dev').strip().split('\n')]
+T=sorted(D.datetime.fromisoformat(a) for a,_ in rel);gp=[(b-a).total_seconds()/60 for a,b in zip(T,T[1:])]
+out['rel']=len(T);out['span']=(str(T[0]),str(T[-1]));out['gap']=(S.median(gp),S.mean(gp),sum(x<30 for x in gp),sum(x>480 for x in gp),sorted(gp)[-3:]);out['hours']=sorted(C.Counter(t.hour for t in T).items());out['wd']=C.Counter(t.strftime('%a') for t in T);out['relday']=sorted(C.Counter(str(t.date()) for t in T).items())
+sub=[s.split(': ',1)[1] for _,s in rel];out['corr']=[s for s in sub if re.search('correct|fix|wrong|withdraw',s,re.I)]
+img=[l for l in g('diff','--diff-filter=A','--name-only','v0.14.0','origin/dev','--',A+'images').split('\n') if l];out['img']=(len(img),round(sum(os.path.getsize(x) for x in img if os.path.exists(x))/1e6))
+json.dump({'W':W,'F':F,'relday':out['relday'],'dates':dates,'dw':dw,'out':{k:v for k,v in out.items()}},open('/tmp/claude-0/s/286747600636/scratchpad/v15/st.json','w'),default=str)
+for k,v in out.items():
+    if k!='relday':print(k,v)
+
+json.dump(list(wc.items()),open('/tmp/claude-0/s/286747600636/scratchpad/v15/wc.json','w'))
+json.dump(sum(len(json.load(open(f'{A}graphs/{n}.json')).get('quotes',[])) for n in allnames),open('/tmp/claude-0/s/286747600636/scratchpad/v15/q.json','w'))

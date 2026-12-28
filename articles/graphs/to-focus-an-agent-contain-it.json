@@ -1,0 +1,217 @@
+{
+  "slug": "to-focus-an-agent-contain-it",
+  "teaser": "To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "RiskMandate's larger market is agents that are productive in a safe environment where mistakes are expected, many of which are valid actions in the wrong session or moment; because models know a vast and contradictory amount, direction is constraint, and the Agent Behaviour Policy maps the paths while the Licence to Operate records who allowed them; pictures make it understood.",
+  "nodes": [
+    {
+      "id": "markets",
+      "label": "Two markets",
+      "kind": "claim",
+      "summary": "Locked-down, and productive in a safe place."
+    },
+    {
+      "id": "mistakes",
+      "label": "Four kinds of mistake",
+      "kind": "example",
+      "summary": "Wrong, not now, not here, not to be done."
+    },
+    {
+      "id": "design",
+      "label": "Direction is constraint",
+      "kind": "concept",
+      "summary": "Models know a vast, contradictory amount."
+    },
+    {
+      "id": "roles",
+      "label": "A role is not enough",
+      "kind": "concept",
+      "summary": "Lane, guidelines and who signs off."
+    },
+    {
+      "id": "flow",
+      "label": "Licence workflow",
+      "kind": "method",
+      "summary": "Four reviews, a licence, a ledger."
+    },
+    {
+      "id": "card",
+      "label": "Licence on one card",
+      "kind": "example",
+      "summary": "Five rows filled by our licences."
+    }
+  ],
+  "edges": [
+    {
+      "from": "markets",
+      "to": "mistakes",
+      "rel": "produces"
+    },
+    {
+      "from": "mistakes",
+      "to": "design",
+      "rel": "extends"
+    },
+    {
+      "from": "design",
+      "to": "roles",
+      "rel": "produces"
+    },
+    {
+      "from": "roles",
+      "to": "flow",
+      "rel": "extends"
+    },
+    {
+      "from": "flow",
+      "to": "card",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-riskmandate-demo",
+      "the-first-licences-to-operate",
+      "the-licence-agent",
+      "give-your-agents-a-licence",
+      "what-can-your-agent-reach",
+      "drift-is-the-mandate-moving",
+      "introducing-sharness"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A licence with no expiry is not a decision",
+      "why": "riskmandate.ai, Licence to Operate page."
+    },
+    {
+      "text": "drafting and queueing only",
+      "why": "The social agent's licence, 6 December 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fc-funnel.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-funnel.webp",
+      "caption": "From all a model knows to what one agent may do today: our social agent, as its licence recorded it.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-s-markets.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-markets.webp",
+      "caption": "Two markets: locked down, or productive and safe. Frame 2 made with Nano Banana 3.",
+      "kind": "side",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-s-markets.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-fc-markets.webp"
+      ]
+    },
+    {
+      "file": "fc-s-ladder.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-ladder.webp",
+      "caption": "Four questions sort a “mistake”: valid, here, now, and a yes. Frame 2 made with Nano Banana 3.",
+      "kind": "side",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-s-ladder.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-fc-ladder.webp"
+      ]
+    },
+    {
+      "file": "fc-mistakes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-mistakes.webp",
+      "caption": "Four kinds of \"mistake\", all real, from our own agents between 6 and 17 December 2026.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-s-knows.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-knows.webp",
+      "caption": "A model knows many right answers; direction picks one. Frame 2 made with Nano Banana 3.",
+      "kind": "side",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-s-knows.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-fc-knows.webp"
+      ]
+    },
+    {
+      "file": "fc-s-path.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-path.webp",
+      "caption": "Direction is a path through all the agent could do. Frame 2 made with Nano Banana 3.",
+      "kind": "side",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-s-path.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-fc-path.webp"
+      ]
+    },
+    {
+      "file": "fc-s-grant.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-grant.webp",
+      "caption": "Map the grant: what it can do, what it is for, and the delta between them (illustrative rows).",
+      "kind": "side"
+    },
+    {
+      "file": "fc-s-calibrate.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-calibrate.webp",
+      "caption": "Calibrate with use: run, see, decide, version. Frame 2 made with Nano Banana 3.",
+      "kind": "side",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-s-calibrate.webp",
+        "https://newsroom.sgit.ai/articles/images/nb-fc-calibrate.webp"
+      ]
+    },
+    {
+      "file": "fc-s-role.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-role.webp",
+      "caption": "A role made specific: where, the task, what it must not do, and who says yes (illustrative).",
+      "kind": "side"
+    },
+    {
+      "file": "fc-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-roles.webp",
+      "caption": "A role names the job; the behaviour policy names the lane, the guidelines and who signs off.",
+      "kind": "figure"
+    },
+    {
+      "file": "nb-fc-online.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nb-fc-online.webp",
+      "caption": "Before an agent comes online: key, four reviewers, licence, ledger. Made with Nano Banana 3.",
+      "kind": "side"
+    },
+    {
+      "file": "fc-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-flow.webp",
+      "caption": "Before an agent works: its key, four signed reviews, a licence, a ledger row; it expires with the session.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-online-1.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-online-1.webp",
+      "caption": "Before an agent comes online, in six steps: key, reviews, licence, ledger, work, expiry. Press play.",
+      "kind": "figure",
+      "frames": [
+        "https://newsroom.sgit.ai/articles/images/fc-online-1.webp",
+        "https://newsroom.sgit.ai/articles/images/fc-online-2.webp",
+        "https://newsroom.sgit.ai/articles/images/fc-online-3.webp",
+        "https://newsroom.sgit.ai/articles/images/fc-online-4.webp",
+        "https://newsroom.sgit.ai/articles/images/fc-online-5.webp",
+        "https://newsroom.sgit.ai/articles/images/fc-online-6.webp"
+      ]
+    },
+    {
+      "file": "fc-lto.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-lto.webp",
+      "caption": "A Licence to Operate on one card: RiskMandate's five rows, and how our agents' licences fill them.",
+      "kind": "figure"
+    },
+    {
+      "file": "fc-s-demo.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fc-s-demo.webp",
+      "caption": "Show it as it happens: the agent is held, the policy row says why, the yes arrives (illustrative).",
+      "kind": "side"
+    }
+  ]
+}

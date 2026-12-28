@@ -1,0 +1,110 @@
+{
+ "slug": "open-ontologies-reviewed",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 282,
+   "line": "A Terraform for ontologies, with proofs",
+   "para": "Open Ontologies plans, applies, watches and rolls back changes to ontologies, shows every consequence, and writes certificates a separate Lean 4 checker verifies. It is close to our ideas, and the gap is the gate on apply.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 175,
+   "line": "Eight lines from the tool to the integration",
+   "para": "A Terraform for ontologies; one triple and 901 consequences; a proof checked without trust; honest limits; tested words; close to our ideas; the gate as the gap; and the integration we propose.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "what",
+   "label": "What it is",
+   "words": 170,
+   "line": "Plan, apply, drift, rollback",
+   "para": "MIT, Rust, about 3,060 stars. The plan reports blast radius, conservativity and logic; apply has safe, migrate and force modes; monitors can block or roll back; every operation goes into a lineage. It is not an editor.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "901",
+   "label": "One triple, 901 consequences",
+   "words": 141,
+   "line": "One triple, 901 consequences",
+   "para": "One rdfs:domain triple: nothing added or removed, blast radius zero, and 901 new consequences, on a 900-individual test fixture re-measured on every build.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "proof",
+   "label": "A proof you can check without trusting it",
+   "words": 215,
+   "line": "Certificates and an independent checker",
+   "para": "Derivations are written as files and re-derived by a Lean 4 checker sharing no code with the engine: certified, opinion or unasked. Independent Isabelle, Rocq, Dafny and Aeneas work adds more checks, and found real ambiguities.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits-theirs",
+   "label": "Honest about its limits",
+   "words": 119,
+   "line": "Almost none of the engine is verified, and it says so",
+   "para": "A trusted computing base that names the small pieces carrying the weight, an assurance architecture that names its boundary, a measured SHACL result and benchmarks that say tools buy auditability, not accuracy.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "published",
+   "label": "How it is built and published",
+   "words": 330,
+   "line": "Tested words, named decisions, provable releases",
+   "para": "Simplified English enforced by a test, generated and gated tool reference, decision records naming their failures, determinism as a rule, agents as first-class readers, about 70% of commits co-written by an AI agent, and attested releases.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "align",
+   "label": "Where our ideas meet",
+   "words": 147,
+   "line": "Where our ideas meet, nearly word for word",
+   "para": "A checker outside the engine and our control test; certificates as files and our signed files; re-measured headlines and our sourced numbers; profiles and our behaviour policies; a server with no model and AI that writes software.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "differ",
+   "label": "Where we differ",
+   "words": 143,
+   "line": "The gate on apply",
+   "para": "Apply checks only its monitor, skipped in force mode, which the caller can choose; locks and policies are advisory tools. Lineage is an unsigned SQLite log and the default store is in memory.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "integrate",
+   "label": "How we could integrate",
+   "words": 242,
+   "line": "Five ways to integrate",
+   "para": "Its plan and certificate as states in our workflow with a signed approval and a gateway; a behaviour policy for its 124 tools; certificates as files in vaults; its vocabulary in our provenance; our graphs as its first inputs.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "learn",
+   "label": "What we can learn",
+   "words": 91,
+   "line": "What we can learn",
+   "para": "Test our own words, publish a trusted computing base for each platform, name the failure each rule prevents, and re-measure every headline on every build.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 119,
+   "line": "Read, not run",
+   "para": "The repository was read from a clone, not run; commit counts come from a shallow clone; the integration is a proposal not yet discussed with the maintainer; the apply gap is a design choice.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 167,
+   "line": "The repository, and my request",
+   "para": "My request with the LinkedIn post; the project's files read on 29 November 2026 with a research sub-agent, key quotes checked; and the related articles on locked workflows, Cedar, memory and knowledge graphs.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

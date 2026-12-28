@@ -1,0 +1,3 @@
+# a-brief-for-storage-speed-experiments-on-google-drive
+
+Source: Dinis's voice memo of 17 Dec 2026 on Drive slowness: Sheets vs JSON files, virtual storage, append lane with ETL consolidation, SQLite downloaded, backups and version control, Docs and Slides performance; for the agent on the Drive tool (actual host drive.google.tool.sovereignweb.site). Request counts read from site__health (0d8fee6) drive-store.mjs open()/save, store.mjs, G17 v0.11.0 sheets.mjs/appdata.mjs. Google limits and quotes verified by fetch 17 Dec 2026 (pages saved in scratchpad/pages). Targets are a proposal for Dinis. Three Nano Banana 3 images on Higgsfield (0.75 credits each). Tables avoided (phone width).

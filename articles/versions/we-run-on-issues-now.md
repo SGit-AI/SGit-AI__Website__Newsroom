@@ -1,0 +1,27 @@
+# Versions of We run our work on issues now, sgit.ai
+
+> Every published version of the article "We run our work on issues now", with the date, the words and what changed.
+
+*Source: <https://newsroom.sgit.ai/articles/versions/we-run-on-issues-now.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
+
+---
+
+[Home](../../index.md) / [Articles](../index.md) / [We run our work on issues now](../we-run-on-issues-now.md) / Versions
+
+# Versions of: We run our work on issues now
+
+2 published versions of [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](../we-run-on-issues-now.md). The current one is **v1.1.0**.
+
+v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
+
+| Version | Date | Kind | Words | Change from the version before | Commit |  |
+|---|---|---|---|---|---|---|
+| **v1.1.0** | 2026-12-23 | minor | 2,773 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`5eea8c6fd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5eea8c6fd383d800e0e37d4645d3423f636cc1a1) | [what changed](we-run-on-issues-now/v1.1.0.md) · [current](../we-run-on-issues-now.md) |
+| **v1.0.0** | 2026-12-22 | published | 2,746 | first published | [`9b2f36cc8`](https://github.com/SGit-AI/SGit-AI__Website/commit/9b2f36cc82bb6782387e705884f00107f4b3e629) |  |
+
+[← Back to the article](../we-run-on-issues-now.md) · [All articles](../index.md)
+
+
+---
+
+*[Site index for agents](../../llms.txt) · [HTML version](https://newsroom.sgit.ai/articles/versions/we-run-on-issues-now.html)*

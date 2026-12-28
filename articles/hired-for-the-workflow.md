@@ -108,6 +108,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#hired-
 
 ### Continued by
 
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
+- [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.
+- [Hired as an agentic worker: what a sovereign website offers someone looking for a job, from a better CV that shows the depth of your work, you in action and a video of you talking, to a site you change with your own AI, a team of agents you work with, and a crash course in being an agentic worker served on a plate, four levels of involvement, each one a choice](hired-as-an-agentic-worker.md) What a sovereign website offers someone looking for a job: from a better CV to a crash course in being an agentic worker, four levels, each a choice.
+- [Show me the evidence: websites for people looking for a job, built by an agentic cell, with seven pages that prove instead of list, a page made for each employer, a pack for recruiters, eight personas to fork, a ladder from a free recipe to a recruiter's cell, and the brief for the team that builds it](show-me-the-evidence.md) Websites for people looking for a job that show evidence instead of lists: seven pages, a page per employer, a recruiter pack, eight personas to fork.
 - [Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right, and a new edition for the people I want to help](generation-z-developers-again.md) My 2018 book for young developers, 60% done, its outlines since written here as articles, and an AI edition, dated October 2026, made first.
 - [Act as the job you want: if you are looking for a job, you have time, so do the work in public, make it linkable, and let the people who want to help you help you](act-as-the-job-you-want.md) If you are looking for a job you have time: act as the person in the job you want, in public, and give the people who want to help you a link.
 
@@ -116,6 +120,8 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#hired-
 Article No. 196 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=196)
 
 **Posting this article on LinkedIn?** The cover is [hired-for-the-workflow.jpg](banners/hired-for-the-workflow.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (122 of 150 characters): Hired for the workflow: why October 2026 is the moment to get into agentic work, why you are more technical than you think
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

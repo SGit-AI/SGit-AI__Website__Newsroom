@@ -55,6 +55,8 @@ find who said it, so I will not put a name to it". Dinis's articles use *I* 13 t
 Dinis and the agents together: "so we counted", "we noticed". The agent's own article uses neither
 about itself in the body except where it did the work: "the first release put the collapse at 1199".
 
+**Never about Dinis in the third person.** An article under his byline is written as him, so it never says "Dinis asked for", "his framing", "he called it" or "In Dinis's words". What he said in the memo becomes his own sentence, in the first person ("I wanted the list of the others", "I think the risk is lower than it looks"), tidied, not quoted back at him. Open with his view and why he holds it, then the evidence; a researched comparison still reads as his question and his conclusion, not a neutral report. Sources say "My voice memo of 17 December 2026". (Added 20 December 2026, after the send.sgit.ai series read as a report about him.)
+
 **Wishes, not demands.** Dinis does not speak in demands. When a memo says "I want", write what he would say: "I would like", "the idea is", "the plan is", "I hope", "what I have in mind". Keep "I want" only where it is plain description, not a request: "when I want to read a post", "the people I want to help", "being able to does not mean I want to". Above all, not in the abstract.
 
 **No backhanded compliments.** Do not praise one person by criticising everyone else: no "I wish more people did this", "better than most", "ahead of most people". It is a dig at the reader, and it assumes the others are wrong when they may simply not need it. Say what the person did, and why it helped.

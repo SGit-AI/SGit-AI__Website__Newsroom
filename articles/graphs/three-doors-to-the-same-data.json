@@ -1,0 +1,121 @@
+{
+  "slug": "three-doors-to-the-same-data",
+  "teaser": "A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.",
+  "topics": [
+    "vaults-and-method",
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "Websites, LLM chats and apps are different doors to the same data, which stays encrypted in the person's own Google Drive; a QR key handshake wraps the data key to an agent, it is built and switched off, and four gaps remain before an after-game chat can write to the record the website shows.",
+  "nodes": [
+    {
+      "id": "doors",
+      "label": "Three doors",
+      "kind": "concept",
+      "summary": "Website, LLM session, app."
+    },
+    {
+      "id": "record",
+      "label": "One record in your Drive",
+      "kind": "artefact",
+      "summary": "Encrypted cells, key in the app folder."
+    },
+    {
+      "id": "handshake",
+      "label": "QR handshake",
+      "kind": "method",
+      "summary": "Data key wrapped to the agent and signed."
+    },
+    {
+      "id": "built",
+      "label": "Built and off",
+      "kind": "claim",
+      "summary": "Health check API v0.4, off on the live site."
+    },
+    {
+      "id": "gaps",
+      "label": "Four gaps",
+      "kind": "question",
+      "summary": "Turn on, per-app files, finding data, rotation."
+    },
+    {
+      "id": "debrief",
+      "label": "After-game debrief",
+      "kind": "example",
+      "summary": "Talk to Claude, see it on the website."
+    }
+  ],
+  "edges": [
+    {
+      "from": "doors",
+      "to": "record",
+      "rel": "depends-on"
+    },
+    {
+      "from": "handshake",
+      "to": "doors",
+      "rel": "produces"
+    },
+    {
+      "from": "built",
+      "to": "handshake",
+      "rel": "example-of"
+    },
+    {
+      "from": "gaps",
+      "to": "debrief",
+      "rel": "leads-to"
+    },
+    {
+      "from": "debrief",
+      "to": "doors",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-secret-is-a-qr-code",
+      "a-key-for-every-person",
+      "an-inbox-only-your-agents-can-write-to",
+      "a-crm-for-us-and-our-agents"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "a special hidden folder that your app can use to store application-specific data",
+      "why": "Google Drive documentation."
+    },
+    {
+      "text": "does not take back a key already given: only rotating the data key does",
+      "why": "The health check API, agent-grants module."
+    }
+  ],
+  "figures": [
+    {
+      "file": "da-n-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/da-n-doors.webp",
+      "caption": "Three doors into one room: a browser, a chat and a phone, one record behind them. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "da-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/da-doors.webp",
+      "caption": "One record in your own Google Drive, three doors: the website, an LLM session and an app.",
+      "kind": "1600"
+    },
+    {
+      "file": "da-handshake.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/da-handshake.webp",
+      "caption": "The agent shows its key, the person checks the fingerprint, the browser wraps the data key and signs.",
+      "kind": "1600"
+    },
+    {
+      "file": "da-n-court.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/da-n-court.webp",
+      "caption": "After the game: talk it through, and it lands in the record the website shows. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

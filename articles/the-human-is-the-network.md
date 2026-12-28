@@ -120,6 +120,8 @@ Site & engineering[This article as a graph →](graphs.md#the-human-is-the-netwo
 
 ### Continued by
 
+- [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
+- [Stop copying and pasting between your agents: if you are the wire between your AI sessions you are the bottleneck, and the fix is agents that talk to each other through channels that keep a record, structure that scales your decisions, and outputs you read instead of everything](stop-copying-and-pasting-between-your-agents.md) If you copy and paste between AI sessions, you are the wire, and the bottleneck. Let agents talk through recorded channels; read outputs, not everything.
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -127,6 +129,8 @@ Site & engineering[This article as a graph →](graphs.md#the-human-is-the-netwo
 Article No. 246 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=246)
 
 **Posting this article on LinkedIn?** The cover is [the-human-is-the-network.jpg](banners/the-human-is-the-network.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (136 of 150 characters): The human is the network: two AI sessions passing keys, a certificate, images and an encrypted message through QR codes and a screenshot
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -54,7 +54,7 @@ Reading them now, many are briefs that this newsroom has since written as articl
 
 ## The cover {#cover}
 
-!shot gz-cover.webp | images/ | The printed early release of Generation Z Developers, September 2018, cover (photo: Dinis). | narrow | photo
+!shot gz-cover.webp | images/ | The printed early release of Generation Z Developers, September 2018, cover (my photo). | narrow | photo
 
 I still have the printed early release, from September 2018. Its cover says what the book was for, in seven lines: question everything; make fact based decisions; understand the history of tech; learn how to learn; understand what game is being played; develop intellectual curiosity; shake things up. I would keep all seven. They read more urgently now than they did then.
 

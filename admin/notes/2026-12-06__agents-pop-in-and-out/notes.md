@@ -1,0 +1,3 @@
+# agents-pop-in-and-out
+
+Dinis Cruz's ask, 6 December 2026: an article on the latest conductor and maestro commits (account C), the licence to operate, the Factory's refactor into deliveries, winding down with nothing lost on archive, agents across accounts and providers, and diffs as the next step. Read-only clones of Site__Agent__Maestro, Site__Agent__Conductor, SovereignWeb-Site/Site__Factory and Site__Agent__Agile-Cells; commit counts from their git history; charts drawn with matplotlib; two diagrams made with an AI image model (Nano Banana 2.1 via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

@@ -113,6 +113,9 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#who-si
 
 ### Continued by
 
+- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
+- [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](the-first-licences-to-operate.md) Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.
+- [Selling less code: the economics of customised open source, where the customer pays for the features they use, the maker certifies what it ships, and the pipeline is finally tied to revenue](selling-less-code.md) The economics of customised open source: the customer pays for the features they use, the maker certifies it, and the pipeline is tied to revenue.
 - [The vendor's layer: what the companies that sell AI agents should cover themselves, row by row, when their contracts cap liability at a year's fees and Europe's new product rules treat software as a product](the-vendors-layer.md) Each row of an agent behaviour policy gets a vendor's share, carried when the vendor's conditions held; contracts cap at a year's fees, Europe moves the line.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -120,6 +123,8 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#who-si
 Article No. 277 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=277)
 
 **Posting this article on LinkedIn?** The cover is [who-signs-for-this.jpg](banners/who-signs-for-this.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (112 of 150 characters): Who signs for this? Accountability maps from the hardware to the business, what is measured and what is declared
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

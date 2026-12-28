@@ -1,0 +1,29 @@
+{
+ "slug": "sane-small-and-controlled",
+ "teaser": "A reply to Aditya K: his three rules for personal agents describe how our cells already work, and a written behaviour policy per agent makes them stick.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "Personal agents fail when they run on metered APIs, swarm for small tasks and act without approval; our cells run on the plans we pay for, are sized to the job with one router, keep a person at every door, and each agent has a written behaviour policy checked every run.",
+ "nodes": [
+  {"id": "rules", "label": "Aditya K's three rules", "kind": "claim", "summary": "Own plan, strict routing, approval doors."},
+  {"id": "plan", "label": "Your own AI plan", "kind": "method", "summary": "Claude and ChatGPT subscriptions."},
+  {"id": "cell", "label": "Small cells, one router", "kind": "method", "summary": "Sized to the job."},
+  {"id": "doors", "label": "A person at every door", "kind": "method", "summary": "Agents draft; a person sends."},
+  {"id": "abp", "label": "Agent Behaviour Policy", "kind": "concept", "summary": "Mandate, reach and the gap."},
+  {"id": "record", "label": "The record on riskmandate.ai", "kind": "example", "summary": "191 policies, 2,262 runs."}
+ ],
+ "edges": [
+  {"from": "plan", "to": "rules", "rel": "answers"},
+  {"from": "cell", "to": "rules", "rel": "answers"},
+  {"from": "doors", "to": "rules", "rel": "answers"},
+  {"from": "abp", "to": "rules", "rel": "extends"},
+  {"from": "record", "to": "abp", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["one-person-many-accounts", "the-cell-is-the-unit", "the-conductors-are-conducting", "stopping-a-hundred-agents", "feature-behaviour-policies", "introducing-sharness", "twenty-domains-one-link"],
+  "pages": [],
+  "sites": ["https://riskmandate.ai/", "https://sharness.ai/"]
+ },
+ "quotes": [
+  {"text": "Lock hard approval doors before any agent can post, email, or spend.", "why": "His third rule, which our agents already follow."}
+ ]
+}

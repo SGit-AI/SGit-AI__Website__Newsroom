@@ -1,0 +1,23 @@
+{
+ "slug": "hire-humans-not-replace-them",
+ "teaser": "Hire humans, not replace them: our health revenue goes on UK jobs for physios, doctors and experts, made effective by a brief.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "Agent teams do the building so that revenue can hire experts, and the brief a patient shares lets the expert start from the record rather than a blank page.",
+ "nodes": [
+  {"id": "uk", "label": "UK companies, UK jobs", "kind": "claim", "summary": "A new generation of startups."},
+  {"id": "agents", "label": "Agents build", "kind": "method", "summary": "Sites built in days."},
+  {"id": "brief", "label": "The brief", "kind": "concept", "summary": "The consultation starts before the patient enters the room."},
+  {"id": "std", "label": "Open standards", "kind": "claim", "summary": "Integrations, not closed copies."}
+ ],
+ "edges": [
+  {"from": "agents", "to": "uk", "rel": "leads-to"},
+  {"from": "brief", "to": "uk", "rel": "extends"},
+  {"from": "std", "to": "brief", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["knee-vr-in-a-day", "digital-me-free-and-open", "blood-tests-and-the-whole-person", "hire-people-to-lead-the-agents"]
+ },
+ "quotes": [
+  {"text": "The consultation starts before the patient enters the room.", "why": "The change for the expert."}
+ ]
+}

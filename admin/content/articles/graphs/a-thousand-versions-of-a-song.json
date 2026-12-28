@@ -1,0 +1,27 @@
+{
+ "slug": "a-thousand-versions-of-a-song",
+ "teaser": "The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.",
+ "topics": ["news-and-evidence", "startups-and-strategy"],
+ "core_idea": "Songs were always one of many versions shaped by many people, few paid by right; AI makes drafts a commodity, so the value moves to the version an artist chooses, re-records or plays live, and AI can also keep traditions alive.",
+ "nodes": [
+  {"id": "versions", "label": "One of many versions", "kind": "claim", "summary": "The song we love is one of many drafts, takes and mixes."},
+  {"id": "shaped", "label": "Unpaid shapers", "kind": "example", "summary": "Clare Torry, the Funk Brothers, producers and engineers."},
+  {"id": "control", "label": "Artists taking control", "kind": "example", "summary": "Marvin Gaye, Stevie Wonder, RAYE."},
+  {"id": "commodity", "label": "Drafts as a commodity", "kind": "claim", "summary": "AI makes each draft worth little."},
+  {"id": "rerecord", "label": "Re-record and play live", "kind": "method", "summary": "Explore with AI, choose, record with people."},
+  {"id": "tradition", "label": "Keeping traditions alive", "kind": "example", "summary": "Agents research Portuguese songs and stories."}
+ ],
+ "edges": [
+  {"from": "versions", "to": "shaped", "rel": "extends"},
+  {"from": "commodity", "to": "rerecord", "rel": "produces"},
+  {"from": "control", "to": "rerecord", "rel": "extends"},
+  {"from": "tradition", "to": "rerecord", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["it-was-not-ai-that-took-the-musicians-money", "natal-de-elvas-the-music-video", "a-library-of-songs-voices-and-accents", "every-hour-is-twenty-years"]
+ },
+ "quotes": [
+  {"text": "Anything that expands the pool of people who can create music is a good thing.", "why": "The key point."},
+  {"text": "The voice was always theirs. What changed was who chose the songs, the sound and the versions.", "why": "On creative control."}
+ ]
+}

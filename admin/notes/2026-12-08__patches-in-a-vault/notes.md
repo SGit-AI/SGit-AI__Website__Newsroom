@@ -1,0 +1,3 @@
+# patches-in-a-vault
+
+Dinis Cruz's memo of 9 December 2026 (admin/notes/2026-12-08__licences-v2/memo-08.md, part 2) and the agents' own two-part account, A vault instead of a pull request, shared by Dinis. Facts were checked against VoiceDebrief__App__iOS, Site__Agent__Dev-iOS and Site__Agent__Maestro on 9 December 2026 by a research sub-agent and the writer. CI results and signature checks rest on the agents' records. Vault identifiers, keys and session identifiers are left out. The three figures are the writer's. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

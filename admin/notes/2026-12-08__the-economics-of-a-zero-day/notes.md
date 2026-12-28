@@ -1,0 +1,3 @@
+# the-economics-of-a-zero-day
+
+Dinis Cruz's voice memo of 10 December 2026 (admin/notes/2026-12-08__licences-v2/memo-14.md), the vulnerability-economics follow-up promised in memo 11 and in the-identity-lost-at-the-gate. Figures checked on 10 December 2026 by a research sub-agent and the writer: GTIG, Mandiant, RAND, Crowdfense, Kaspersky, Symantec, Microsoft, CISA, Wiz, GitHub, Google, DARPA, Anthropic, HackerOne, Apple, NIST and Kerckhoffs. GTIG's 2024 count is the revised 78. The GitHub $100,000 figure is from GitHub's 9 December 2026 post, checked for the earlier article. The figure is the writer's. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

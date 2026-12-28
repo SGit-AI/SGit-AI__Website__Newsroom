@@ -136,6 +136,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#fix
 
 ### Continued by
 
+- [MeetScribe: transcripts and a debrief of my Google Meet calls without upgrading every Workspace account, a Chrome extension built in about two hours from a brief that would have failed without an error, and a call for testers](meetscribe.md) MeetScribe: Meet transcripts and a debrief on your own OpenRouter key, built in two hours from a reviewed brief, and a call for testers.
 - [The editor's channel: what I read, sign off and want changed, sent to the newsroom's agent in a vault](the-editors-channel.md) A key makes a browser an editor's: reads, sign-offs and fixes go to a vault, a daily pass acts and replies, and five lanes set what any reader sends.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -143,6 +144,8 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#fix
 Article No. 168 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=168)
 
 **Posting this article on LinkedIn?** The cover is [fix-the-page-yourself.jpg](banners/fix-the-page-yourself.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (104 of 150 characters): Fix the page yourself: the bookmarklet trick from my security days, a page API every site should publish
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

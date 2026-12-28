@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();
+const L=fs.readdirSync('.').filter(f=>/^x\d-(cover(100|150|200|240|340)|rot8|grey|cut|buttons|w180|w220)/.test(f)),R={};
+const one=async f=>{const c=await b.newContext({viewport:{width:1280,height:1000}});const p=await c.newPage();await p.goto('https://send.sgit.ai/open/',{waitUntil:'networkidle'}).catch(()=>{});await p.waitForTimeout(800);await p.locator('input[type=file]').first().setInputFiles(f);let t='',ok=0;for(let i=0;i<14&&!ok;i++){await p.waitForTimeout(600);try{t=(await p.evaluate(()=>document.querySelector('main').innerText)).replace(/\s+/g,' ')}catch(e){}ok=/It is open A message/.test(t)}
+const m=t.match(/A message for you (.*?) The sender/);R[f]=ok?'OPEN '+m[1].slice(0,24):'no: '+t.slice(118,480);await c.close()};
+const q=[...L];await Promise.all([0,1,2,3,4,5].map(async()=>{while(q.length){const f=q.shift();try{await one(f)}catch(e){R[f]='ERR '+e.message.slice(0,60)}}}));for(const f of L)console.log(f,R[f]);await b.close()})()

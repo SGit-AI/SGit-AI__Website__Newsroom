@@ -352,6 +352,8 @@ Article No. 38 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [the-behaviour-policy-is-the-business-logic.jpg](banners/the-behaviour-policy-is-the-business-logic.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (69 of 150 characters): Zoom into an agent's behaviour policy and you find the business logic
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

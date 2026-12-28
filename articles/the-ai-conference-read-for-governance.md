@@ -129,6 +129,8 @@ Article No. 160 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [the-ai-conference-read-for-governance.jpg](banners/the-ai-conference-read-for-governance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (143 of 150 characters): The AI Conference 2026, read for agent governance: six claims traced, five disagreements, and what the speaker notes say that the slides do not
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

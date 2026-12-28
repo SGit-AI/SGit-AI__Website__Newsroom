@@ -213,6 +213,8 @@ Article No. 68 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 **Posting this article on LinkedIn?** The cover is [authority-outside-the-model.jpg](banners/authority-outside-the-model.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (124 of 150 characters): Authority outside the model: an answer to Satya Nadella on models as insider risks, principle by principle, with what we run
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

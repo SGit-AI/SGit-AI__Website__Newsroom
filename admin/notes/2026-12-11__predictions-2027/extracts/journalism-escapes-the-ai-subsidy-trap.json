@@ -1,0 +1,88 @@
+{
+  "slug": "journalism-escapes-the-ai-subsidy-trap",
+  "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+  "headline": "Journalism escapes the AI subsidy trap",
+  "author": "Ståle Grut",
+  "author_role": "Ståle Grut is project lead for technology and freedom of expression at the Fritt Ord Foundation.",
+  "thesis": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration.",
+  "claims": [
+    "Flat-rate AI subscriptions charge heavy users a small fraction of list-price costs, which is unsustainable.",
+    "Donated credits and AI partnerships with newsrooms are time-limited and set on the companies' terms.",
+    "AI firms' priorities may change after IPOs, and pricing is already shifting to usage-based billing, as with GitHub Copilot.",
+    "Government export controls can abruptly cut access to models, as happened with Anthropic's models before access was restored on metered billing.",
+    "Open-weight models trail frontier models by only months and can run locally, protecting sources and data.",
+    "Independence means being able to pay one's own bills."
+  ],
+  "predictions": [
+    "Newsrooms will recognise they need a credible plan to move off subsidised AI rates and terms.",
+    "Journalism will begin escaping the AI subsidy trap in 2027.",
+    "Locally run open-weight models will become the main path to journalistic independence.",
+    "A shared AI-methods baseline will emerge and revive open-source tool collaboration."
+  ],
+  "recommendations": [
+    "Run open models on in-house hardware to protect data, sources and independence.",
+    "Build robust systems before a crisis rather than after.",
+    "Use local models for transcription, summarisation and document search.",
+    "Collaborate on and share open-source tools across the industry."
+  ],
+  "evidence": [
+    {
+      "figure": "as little as a few percent",
+      "measures": "what heavy flat-rate AI subscribers pay relative to list-price cost of their usage",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-costs-spike-as-subscriptions-hit-pricing-wall-firms-turn-towards-chinese-llms-open-source-models-to-extend-budget"
+    },
+    {
+      "figure": "a year or two at a time",
+      "measures": "typical duration of AI companies' donated credits and newsroom deals",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "figure": "mere months",
+      "measures": "how far open-weight models lag frontier models",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com/content/48588acb-8026-4c8e-aac7-8b5588294dbf"
+    }
+  ],
+  "organisations": [
+    {
+      "name": "GitHub",
+      "role_in_piece": "Moved Copilot to usage-based billing in June."
+    },
+    {
+      "name": "Anthropic",
+      "role_in_piece": "Cut worldwide access to new models after a US export-control directive, restoring it weeks later largely on metered billing."
+    },
+    {
+      "name": "Meta",
+      "role_in_piece": "Removed news in Canada; example of platform dependence."
+    },
+    {
+      "name": "Schibsted",
+      "role_in_piece": "Its late owner Tinius Nagell-Erichsen is cited on independence meaning paying one's bills."
+    },
+    {
+      "name": "iTromsø",
+      "role_in_piece": "Local Norwegian paper whose fully in-house AI assistant NicolAI won an innovation award."
+    },
+    {
+      "name": "Fritt Ord Foundation",
+      "role_in_piece": "Author's employer."
+    },
+    {
+      "name": "Ada Lovelace Institute",
+      "role_in_piece": "Cited on financial pressures from the AI boom."
+    }
+  ],
+  "quote": "Running open models on hardware inside the newsroom is key to journalistic independence.",
+  "tags": [
+    "open-models",
+    "ai-in-newsroom",
+    "funding-business-model",
+    "policy-politics",
+    "builders"
+  ],
+  "evidence_strength": "mixed",
+  "fetched": "2026-12-11"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "what-my-knee-score-can-see-in-your-google-account",
+ "teaser": "Saving a knee score asks Google for two narrow Drive permissions, both non-sensitive. What they reach, what they cannot, and how to take them back.",
+ "topics": ["site-and-engineering", "news-and-evidence"],
+ "core_idea": "My Knee Score asks Google only for identity and two non-sensitive Drive scopes, its own hidden folder and the files it creates, so it cannot reach email, photos or other files and needs no further Google verification; answers are encrypted in the browser into a spreadsheet the person owns, with the key in the same account, which protects against viewers of the file but not against Google.",
+ "nodes": [
+  {"id": "scopes", "label": "Two narrow Drive scopes", "kind": "concept", "summary": "drive.appdata and drive.file only."},
+  {"id": "tier", "label": "Non-sensitive tier", "kind": "example", "summary": "Google needs no further verification."},
+  {"id": "own", "label": "Data in your own Drive", "kind": "concept", "summary": "No server of ours; encrypted answers."},
+  {"id": "limit", "label": "Not secret from Google", "kind": "claim", "summary": "The key sits in the same account."},
+  {"id": "revoke", "label": "You can take it back", "kind": "concept", "summary": "Delete results, hidden data, access."}
+ ],
+ "edges": [
+  {"from": "scopes", "to": "tier", "rel": "produces"},
+  {"from": "scopes", "to": "own", "rel": "extends"},
+  {"from": "own", "to": "limit", "rel": "contrasts"},
+  {"from": "own", "to": "revoke", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["my-knee-score-online", "my-knee-score-next-steps", "fork-my-knee-score"]
+ },
+ "quotes": [
+  {"text": "Verification is not required since your app is not requesting any sensitive or restricted scopes.", "why": "Google Cloud verification centre."},
+  {"text": "This folder is only accessible by your app and its contents are hidden from the user and from other Google Drive apps.", "why": "Google Drive API guide."}
+ ]
+}

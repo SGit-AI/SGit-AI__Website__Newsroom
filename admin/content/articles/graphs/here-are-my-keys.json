@@ -1,0 +1,178 @@
+{
+ "slug": "here-are-my-keys",
+ "teaser": "A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.",
+ "topics": [
+  "vaults-and-method",
+  "agents-and-policy"
+ ],
+ "core_idea": "The owner publishes which keys are valid and for what, and the reader decides if that is enough for the use, so that security is added only when a use asks for it.",
+ "nodes": [
+  {
+   "id": "risk",
+   "label": "A copied key can't be taken back",
+   "kind": "claim",
+   "summary": "The risk that was left open."
+  },
+  {
+   "id": "page",
+   "label": "The key page",
+   "kind": "concept",
+   "summary": "Which keys, for what, until when."
+  },
+  {
+   "id": "known",
+   "label": "Known hosts",
+   "kind": "example",
+   "summary": "SSH remembers, and warns."
+  },
+  {
+   "id": "good",
+   "label": "A list of what is good",
+   "kind": "concept",
+   "summary": "Written by the owner."
+  },
+  {
+   "id": "use",
+   "label": "The reader decides by use",
+   "kind": "method",
+   "summary": "A photo is not a contract."
+  },
+  {
+   "id": "one",
+   "label": "A page for one reader",
+   "kind": "concept",
+   "summary": "Public file, encrypted for one key."
+  },
+  {
+   "id": "board",
+   "label": "Investors and boards",
+   "kind": "example",
+   "summary": "One page for each person."
+  },
+  {
+   "id": "easy",
+   "label": "Security step by step",
+   "kind": "method",
+   "summary": "Added when a use asks for it."
+  },
+  {
+   "id": "address",
+   "label": "Whose address is it?",
+   "kind": "question",
+   "summary": "A page adds nothing the first time."
+  },
+  {
+   "id": "list",
+   "label": "The list of what a key locked",
+   "kind": "artefact",
+   "summary": "What, for which key, where, until when."
+  },
+  {
+   "id": "relock",
+   "label": "Lock again, or delete",
+   "kind": "method",
+   "summary": "Each person cleans up their own side."
+  },
+  {
+   "id": "usable",
+   "label": "PKI that people can use",
+   "kind": "claim",
+   "summary": "Many small problems of workflow."
+  },
+  {
+   "id": "nhi",
+   "label": "Agents need it first",
+   "kind": "example",
+   "summary": "More than thirty identities for each person."
+  }
+ ],
+ "edges": [
+  {
+   "from": "risk",
+   "to": "page",
+   "rel": "leads-to"
+  },
+  {
+   "from": "known",
+   "to": "page",
+   "rel": "compared-with"
+  },
+  {
+   "from": "good",
+   "to": "page",
+   "rel": "extends"
+  },
+  {
+   "from": "page",
+   "to": "use",
+   "rel": "leads-to"
+  },
+  {
+   "from": "one",
+   "to": "page",
+   "rel": "extends"
+  },
+  {
+   "from": "one",
+   "to": "board",
+   "rel": "leads-to"
+  },
+  {
+   "from": "use",
+   "to": "easy",
+   "rel": "leads-to"
+  },
+  {
+   "from": "address",
+   "to": "page",
+   "rel": "extends"
+  },
+  {
+   "from": "page",
+   "to": "list",
+   "rel": "leads-to"
+  },
+  {
+   "from": "list",
+   "to": "relock",
+   "rel": "produces"
+  },
+  {
+   "from": "relock",
+   "to": "usable",
+   "rel": "leads-to"
+  },
+  {
+   "from": "nhi",
+   "to": "usable",
+   "rel": "example-of"
+  }
+ ],
+ "links": {
+  "articles": [
+   "one-person-many-identities",
+   "my-article-became-the-rules",
+   "two-people-start-with-a-picture",
+   "a-web-of-trust-for-careers",
+   "the-primitives-of-trust",
+   "dear-github-a-key-for-every-agent",
+   "agents-are-not-people",
+   "pki-everywhere",
+   "seven-iam-predictions-already-here"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "The list should say what is good, and the owner should write it.",
+   "why": "Against revocation lists."
+  },
+  {
+   "text": "A photo is not a contract.",
+   "why": "Why the use decides."
+  },
+  {
+   "text": "Each person cleans up their own side.",
+   "why": "Who does the work when a key ends."
+  }
+ ]
+}

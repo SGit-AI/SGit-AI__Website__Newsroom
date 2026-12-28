@@ -96,6 +96,10 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#softwa
 
 ### Continued by
 
+- [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](pay-the-project.md) Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.
+- [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](keep-exploring-while-we-rebuild.md) An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.
+- [Sell to the companies that already have the problem: how Algarve Evolution can match businesses adopting AI with the region's service providers, starting when the business has built its own first app](sell-to-the-companies-that-already-have-the-problem.md) Sell to the companies that already have the problem: matching Algarve businesses that built their own AI apps with the region's providers.
+- [Villager services for explorer coders: the founders with ten years of checklists will build the apps, and the business is everything behind them, sold in finite packs, never as rent](villager-services-for-explorer-coders.md) Villager services for explorer coders: founders with ten years of checklists build the apps; we sell everything behind them in finite packs.
 - [Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right, and a new edition for the people I want to help](generation-z-developers-again.md) My 2018 book for young developers, 60% done, its outlines since written here as articles, and an AI edition, dated October 2026, made first.
 - [A browser for one: an iPhone app that only reads my newsroom, why I am building it now, and why I will still pay someone to keep it working](a-browser-for-one.md) An iPhone app that only reads my newsroom: WebKit in the UK, a paid membership and a Mac to build it, one passkey test first, and someone else to maintain it.
 - [The code you do not ship: why the future of software is removing functionality, and who gets paid to keep it small](the-code-you-do-not-ship.md) Code is a liability, the worst bugs sit in features nobody needed, and models make removing it safe. The minimal viable code path, and who maintains it.
@@ -110,6 +114,8 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#softwa
 Article No. 145 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=145)
 
 **Posting this article on LinkedIn?** The cover is [software-vendors-as-villagers.jpg](banners/software-vendors-as-villagers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (145 of 150 characters): Software vendors should become villagers and town planners: let users explore on top of the product, sell them the maintenance of what they build
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

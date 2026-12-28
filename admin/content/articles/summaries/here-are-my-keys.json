@@ -1,0 +1,86 @@
+{
+ "slug": "here-are-my-keys",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "One small file says which keys are mine, and a list says what each key has locked.",
+   "para": "A key can end, its files can be locked again, and the goal is PKI that people and agents can use.",
+   "hash": "d2bce7119f45"
+  },
+  "risk": {
+   "line": "A contact can check that a key signed a message, but not that I still stand behind the key.",
+   "para": "There is no place to look, so the design makes one.",
+   "hash": "d511a6631d7a"
+  },
+  "known-hosts": {
+   "line": "SSH remembers the key of a server and warns when it changes, which is the reader's half.",
+   "para": "The owner's half is a list of what is good, in place of a list of what was revoked.",
+   "hash": "13ec349a718c"
+  },
+  "page": {
+   "line": "For each key the page says what it is for, from when, until when, and if it has ended.",
+   "para": "An ended key stays with its date, so that last year's signature can still be judged.",
+   "hash": "aaf39bab40c0"
+  },
+  "use": {
+   "line": "A photo asks for nothing, a bank detail asks for the page, and an agreement asks for a second place.",
+   "para": "The page says what it saw in words, and shows no score.",
+   "hash": "08a4944166ab"
+  },
+  "one-reader": {
+   "line": "The page can be a public file that is encrypted for the key of one person.",
+   "para": "It keeps identities apart in public, and it costs one page for each contact.",
+   "hash": "193241f7dc64"
+  },
+  "list": {
+   "line": "Each person keeps a list of what they locked, and for which key, so that a key can be cleaned up after.",
+   "para": "Copies that somebody has stay open, and with many small identities each list is short.",
+   "hash": "47f872d91315"
+  },
+  "governance": {
+   "line": "The list says who can open a file, what was given to a person, and what should be gone by now.",
+   "para": "It adds what each key protects to the inventory of keys, and it is itself encrypted.",
+   "hash": "29c84fd9b7fb"
+  },
+  "board": {
+   "line": "Each investor or board member gets a page that says which documents they can open, and until when.",
+   "para": "It can't take back what was opened, and it needs its own look by security, later.",
+   "hash": "a380b74d03bc"
+  },
+  "solves": {
+   "line": "Of the four risks, one is solved in good part, two get smaller, and one clearer.",
+   "para": "The address of the page has to come from the right person, which is a new thing to watch.",
+   "hash": "075657ce221f"
+  },
+  "easy": {
+   "line": "Start with nothing, then the same key as last time, then a page, then a second place.",
+   "para": "Google Drive comes first, because people already have it.",
+   "hash": "69fe569b205a"
+  },
+  "usable": {
+   "line": "The mathematics works, and what is left are many small problems of workflow.",
+   "para": "With fifty identities, making, using, ending and cleaning up after a key all have to be easy.",
+   "hash": "8e50bf36fd5e"
+  },
+  "agents": {
+   "line": "Agents have many identities already, and our research on nhi.sgit.ai says what is missing for them.",
+   "para": "On GitHub, an identity could end with its task, and its list would say what is left to lock again.",
+   "hash": "657ddf4a38a7"
+  },
+  "try": {
+   "line": "GitHub already lists the public SSH keys of each account for anyone.",
+   "para": "Look at yours, ask what each one is for, and what would stop working without it.",
+   "hash": "d7600675428f"
+  },
+  "limits": {
+   "line": "It is a design from today, it is not new, and a list does not reach everything.",
+   "para": "Whoever controls the place can delete the page, and an old copy can be shown to you.",
+   "hash": "f2ad0c4f387a"
+  },
+  "sources": {
+   "line": "My messages, the manual of ssh, the guide of NIST, our two sites on identity, and the public code of Send.",
+   "para": "The first illustration was made with an image model.",
+   "hash": "30fe12e79d71"
+  }
+ }
+}

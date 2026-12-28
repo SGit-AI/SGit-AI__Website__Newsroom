@@ -1,0 +1,28 @@
+{
+ "slug": "skydive-and-real-time-licences",
+ "teaser": "OpenAI's Skydive watches the screen as live video and acts at the speed of speech. Its real-time monitors are the idea our licences need.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "Skydive makes computer use fast enough that OpenAI had to put safety monitors in line with every action; the same pattern, applied to Licences to Operate and behaviour policies, moves security from reading logs to deciding before the action.",
+ "nodes": [
+  {"id": "skydive", "label": "Skydive", "kind": "example", "summary": "A live-stream computer-use agent, over ten times faster."},
+  {"id": "access", "label": "Accessibility and language", "kind": "claim", "summary": "A computer driven by speech opens software to many more people."},
+  {"id": "terra", "label": "Not the frontier model", "kind": "claim", "summary": "It runs on GPT-6.1 Terra, not GPT-6.3 Astra."},
+  {"id": "monitors", "label": "Monitors in line", "kind": "method", "summary": "Fast probes and a reasoning check before each action."},
+  {"id": "rtlto", "label": "Real-time licences", "kind": "method", "summary": "Licences and policies checked on every action."},
+  {"id": "market", "label": "Security market shift", "kind": "claim", "summary": "From logs after the event to decisions before it."}
+ ],
+ "edges": [
+  {"from": "skydive", "to": "access", "rel": "produces"},
+  {"from": "skydive", "to": "terra", "rel": "extends"},
+  {"from": "skydive", "to": "monitors", "rel": "produces"},
+  {"from": "monitors", "to": "rtlto", "rel": "produces"},
+  {"from": "rtlto", "to": "market", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["the-licence-agent", "give-your-agents-a-licence", "are-hooks-the-sweet-spot", "an-agent-that-may-only-chat"]
+ },
+ "quotes": [
+  {"text": "Remote Control moves the human away from the keyboard. Skydive moves the keyboard away from the human.", "why": "Lineage."},
+  {"text": "For work that runs in a loop, the model that answers in time beats the model that answers a little better, later.", "why": "Why Terra."}
+ ]
+}

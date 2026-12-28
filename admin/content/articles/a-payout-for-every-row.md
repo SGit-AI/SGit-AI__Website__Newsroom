@@ -14,7 +14,7 @@ status: published
 
 !trail insuring-agents
 
-> **What came next.** [Who carries the risk](/articles/who-carries-the-risk.html) maps who already insures AI agents and what a company that priced per row would need, starting as a managing agent on someone else's capital.
+> **What came next.** [Who carries the risk](/articles/who-carries-the-risk.html) maps who already insures AI agents and what a company that priced per row would need, starting as a managing agent on someone else's capital. [The record behind a rule](/articles/the-record-behind-a-rule.html) answers what an insurer would want to see in the approval of an editorial rule.
 
 ## In short {#in-short}
 

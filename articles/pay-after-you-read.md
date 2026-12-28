@@ -185,6 +185,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#pay-af
 
 ### Continued by
 
+- [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](the-top-up-came-after-the-value.md) I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.
 - [A section for publishers: where to send someone new to this newsroom, and a site that keeps itself current](a-section-for-publishers.md) Where to send a publisher new to the newsroom: a section placed by rule, with features as they ship, that keeps itself current as the site changes.
 - [Three companies, three LinkedIn pages: the brief, the drafts and the first posts, in the open](three-linkedin-pages.md) Three companies, no LinkedIn pages: the decisions, every drafted field with its count, thirty first posts already written, and a new profile, in the open.
 - [On the record: signed opinions from experts, paid when readers value them, and a share for the people whose ideas an article uses](on-the-record.md) Experts go on the record with signed opinions, readers pay for the ones they value, and the people whose ideas an article uses get a share.
@@ -209,6 +210,8 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#pay-af
 Article No. 65 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=65)
 
 **Posting this article on LinkedIn?** The cover is [pay-after-you-read.jpg](banners/pay-after-you-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (111 of 150 characters): Pay after you read: how a reading meter became a working business model in one afternoon, one release at a time
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

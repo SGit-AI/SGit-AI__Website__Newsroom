@@ -170,6 +170,11 @@ def main():
     src = Path(args.src).resolve()
     if not (src / "admin/build/build_pages.py").exists():
         sys.exit(f"publish: {src} is not a checkout of the sgit.ai website")
+    # Versions pages come from git history, sgit.ai's for its articles and this repo's for ours; a shallow clone of
+    # either silently drops old versions (13 December 2026). Refuse it here, before anything is rewritten.
+    for repo in (src, ROOT):
+        if run(["git", "rev-parse", "--is-shallow-repository"], repo, quiet=True).strip() == "true":
+            sys.exit(f"publish: {repo} is a shallow clone; run git -C {repo} fetch --unshallow first")
 
     files = sources()
     slugs = authored_slugs(files)

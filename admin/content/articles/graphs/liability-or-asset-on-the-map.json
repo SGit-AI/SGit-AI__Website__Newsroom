@@ -1,0 +1,38 @@
+{
+ "slug": "liability-or-asset-on-the-map",
+ "teaser": "Code is a liability, until it is not: vibe-coded code is a brief, villagers turn it, and town planners, removing what nobody uses, make it an asset.",
+ "topics": ["site-and-engineering", "startups-and-strategy"],
+ "core_idea": "Explorer (vibe-coded) code is a liability, a working brief like a spreadsheet; at the villager stage it is read, reused and given quality, the inversion point; at the town planner stage, read, refactored, with no models in line, unused code removed and the non-functional requirements met, it has more asset than liability; selling customised open source with less code is that work.",
+ "nodes": [
+  {"id": "thread", "label": "John Crickett, Ben Dickson, Jon Ayre", "kind": "question", "summary": "Code is a liability; does it depend on the map? How so?"},
+  {"id": "explorer", "label": "Explorer code is a working brief", "kind": "claim", "summary": "Vibe-coded, unread by design, a liability like a spreadsheet."},
+  {"id": "inversion", "label": "The inversion point", "kind": "concept", "summary": "At the villager stage the liability starts to turn into an asset."},
+  {"id": "villager", "label": "Villagers read and reuse it", "kind": "method", "summary": "Released, locked down, reviewed, tested; it gains users and quality."},
+  {"id": "townplanner", "label": "Town planner code is a net asset", "kind": "claim", "summary": "Read, refactored, fewer moving parts, no models in line."},
+  {"id": "remove", "label": "Removing what nobody uses", "kind": "method", "summary": "Live features and code nobody uses stay a liability; remove them."},
+  {"id": "sell", "label": "Customised open source", "kind": "artefact", "summary": "Less code and fewer features, exactly what a deployed use case needs."},
+  {"id": "nfrs", "label": "The non-functional requirements", "kind": "concept", "summary": "The more are met, the less liability and the more understanding."},
+  {"id": "measure", "label": "428 of 1,500 files", "kind": "example", "summary": "One use case of sgit ran 428 files."}
+ ],
+ "edges": [
+  {"from": "thread", "to": "explorer", "rel": "leads-to"},
+  {"from": "explorer", "to": "inversion", "rel": "leads-to"},
+  {"from": "villager", "to": "inversion", "rel": "example-of"},
+  {"from": "inversion", "to": "townplanner", "rel": "leads-to"},
+  {"from": "remove", "to": "townplanner", "rel": "extends"},
+  {"from": "sell", "to": "remove", "rel": "example-of"},
+  {"from": "measure", "to": "remove", "rel": "example-of"},
+  {"from": "nfrs", "to": "townplanner", "rel": "produces"},
+  {"from": "thread", "to": "nfrs", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["explorer-coding", "villager-services-for-explorer-coders", "town-planners-for-mission-critical-code", "the-code-you-do-not-ship"],
+  "pages": [],
+  "sites": ["https://blog.gardeviance.org/2023/12/how-to-organise-yourself-dangerous-path.html"]
+ },
+ "quotes": [
+  {"text": "The asset is the solution, not the code.", "why": "John Crickett's closing line."},
+  {"text": "They show you wonder but they fail a lot.", "why": "Wardley on explorers: why their code is a brief."},
+  {"text": "the more non-functional requirements a piece of code meets, the less liability it carries", "why": "The argument in one line."}
+ ]
+}

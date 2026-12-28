@@ -10,7 +10,7 @@ tags: ai, careers, paywalls, publishers, pay-as-you-read, wardley-maps, article
 status: published
 ---
 
-!shot tw-visit.webp | images/ | One visit, two models: what the visit to the essay gave, and what Dinis wanted instead. | comparison
+!shot tw-visit.webp | images/ | One visit, two models: what the visit to the essay gave, and what I wanted instead. | comparison
 
 ## In short {#in-short}
 

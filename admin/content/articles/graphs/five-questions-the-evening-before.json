@@ -1,0 +1,29 @@
+{
+ "slug": "five-questions-the-evening-before",
+ "teaser": "Cristian Tracci's five questions for our Black Hat session: delegation, OSCAL and OpenSCAP, policy, liability, the right problem.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "Governing AI and using AI for governance meet at the evidence: write an agent's mandate before it runs, hold the boundaries outside the model, and let the work produce signed evidence; OSCAL describes controls, OpenSCAP checks machines, and an Agent Behaviour Policy covers what an agent was allowed to do.",
+ "nodes": [
+  {"id": "spectrum", "label": "The delegation spectrum", "kind": "concept", "summary": "From a person approving every action to agents approving agents."},
+  {"id": "boundaries", "label": "Boundaries outside the model", "kind": "method", "summary": "Credentials, write access, sending, money, deletion and the rules."},
+  {"id": "oscal", "label": "OSCAL", "kind": "artefact", "summary": "Controls, implementation and assessment as data."},
+  {"id": "openscap", "label": "OpenSCAP", "kind": "artefact", "summary": "Checks a machine against a profile."},
+  {"id": "abp", "label": "Agent Behaviour Policy", "kind": "method", "summary": "Mandate against reach, and what holds the gap."},
+  {"id": "grant", "label": "The grant is the record", "kind": "claim", "summary": "Liability follows reach written down before the agent runs."}
+ ],
+ "edges": [
+  {"from": "boundaries", "to": "spectrum", "rel": "depends-on"},
+  {"from": "abp", "to": "oscal", "rel": "extends"},
+  {"from": "openscap", "to": "oscal", "rel": "extends"},
+  {"from": "grant", "to": "abp", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["regulation-is-europes-superpower", "documented-or-working", "governing-autonomous-agents", "classifying-our-own-control-incidents", "the-conductors-are-conducting", "a-talk-made-overnight", "the-debt-has-come-due", "assume-they-get-in"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "I should be approving less, right?", "why": "Dinis Cruz, 24 November 2026, on delegating routine decisions."},
+  {"text": "processed 100+ Rev5 authorizations without a single submission that used OSCAL", "why": "FedRAMP RFC-0024, on OSCAL adoption in 2025."}
+ ]
+}

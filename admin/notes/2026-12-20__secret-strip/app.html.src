@@ -1,0 +1,212 @@
+<style>
+:root{--ink:#0b1f33;--paper:#f6f2e9;--teal:#14b8a6;--amber:#f59e0b;--line:#dcd7cb;--body:#33414f}
+*{box-sizing:border-box}
+body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--body);background:#fff;margin:0;padding:16px}
+h2{font-size:18px;color:var(--ink);margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:860px){.grid{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fffdf8}
+label{display:block;font-size:13px;color:#5b6773;margin:8px 0 4px}
+textarea,input[type=text]{width:100%;font:13px/1.4 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;background:#fff}
+textarea{height:150px;resize:vertical}
+.styles{display:flex;flex-wrap:wrap;gap:6px}
+.styles button{flex:1 1 auto}
+button{font:inherit;font-size:14px;border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:6px;padding:7px 12px;cursor:pointer}
+button.on,button.go{background:var(--ink);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.row input[type=color]{width:38px;height:30px;border:1px solid var(--line);border-radius:6px;padding:0;background:#fff}
+.out{margin-top:14px;overflow-x:auto;border:1px dashed var(--line);border-radius:8px;padding:8px;background:#fff;text-align:center}
+.out canvas{max-width:100%;height:auto;image-rendering:pixelated}
+.facts{font-size:13px;margin-top:6px}
+.key{font:13px ui-monospace,Menlo,monospace;word-break:break-all;background:#0b1f33;color:#e6fffb;border-radius:6px;padding:8px;margin-top:6px}
+.drop{border:2px dashed var(--teal);border-radius:10px;padding:20px;text-align:center;color:#0f766e;background:#f0fdfa;min-height:90px;outline:none}
+.drop:focus{border-style:solid}
+.ok{color:#0f766e}.bad{color:#b91c1c}
+.hint{font-size:12px;color:#6b7280}
+pre.plain{white-space:pre-wrap;word-break:break-all;font:12px ui-monospace,Menlo,monospace;background:#f8fafc;border:1px solid var(--line);border-radius:6px;padding:8px;max-height:220px;overflow:auto}
+</style>
+
+<div class="grid">
+<div class="card">
+  <h2 style="margin-top:0">1. The secret</h2>
+  <label for="msg">Text to seal (a demo key is made fresh in your browser; nothing leaves the page)</label>
+  <textarea id="msg" spellcheck="false"></textarea>
+  <div class="row"><button id="newkey" type="button">New demo key</button><button id="bigkey" type="button">A 3.5 KB bundle (RSA 4096 and Ed25519)</button><span class="hint" id="msgsize"></span></div>
+
+  <h2>2. The style</h2>
+  <div class="styles" id="styles">
+    <button type="button" data-s="ribbon" class="on">Ribbon</button>
+    <button type="button" data-s="noise">Noise</button>
+    <button type="button" data-s="art">Art</button>
+    <button type="button" data-s="skyline">Skyline</button>
+    <button type="button" data-s="tower">Tower</button>
+  </div>
+  <p class="hint" id="stylehint"></p>
+
+  <h2>3. The brand</h2>
+  <div class="row">
+    <label style="margin:0">Mark <input id="mark" type="text" value="SG" maxlength="3" style="width:64px"></label>
+    <label style="margin:0">Ink <input id="cink" type="color" value="#0b1f33"></label>
+    <label style="margin:0">Accent <input id="cacc" type="color" value="#14b8a6"></label>
+    <label style="margin:0">Second <input id="csec" type="color" value="#f59e0b"></label>
+    <label style="margin:0">Paper <input id="cpap" type="color" value="#f6f2e9"></label>
+  </div>
+  <div class="row"><label style="margin:0">Logo image (optional) <input id="logo" type="file" accept="image/*"></label></div>
+
+  <div class="row"><button id="seal" class="go" type="button">Seal and draw</button></div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">4. The image</h2>
+  <div class="out"><canvas id="cv" width="10" height="10"></canvas></div>
+  <div class="facts" id="facts"></div>
+  <div class="row"><button id="copy" type="button" disabled>Copy image</button><button id="dl" type="button" disabled>Download PNG</button><button id="jpg" type="button" disabled>Test: recompress as JPEG 60 and read it back</button></div>
+  <div id="jpgres" class="facts"></div>
+  <label>The key, to send another way (not in the same chat as the image)</label>
+  <div class="key" id="key">&nbsp;</div>
+</div>
+</div>
+
+<h2>5. The other side: paste an image here</h2>
+<div class="grid">
+<div class="card">
+  <div class="drop" id="drop" tabindex="0">Click here and paste (Ctrl or Cmd + V), or drop an image file</div>
+  <div class="facts" id="rx"></div>
+</div>
+<div class="card">
+  <label for="rxkey">Key</label>
+  <input id="rxkey" type="text" spellcheck="false" placeholder="paste the key here">
+  <div class="row"><button id="open" type="button" class="go" disabled>Open</button></div>
+  <pre class="plain" id="plain" hidden></pre>
+</div>
+</div>
+
+<script>
+/*__SGSTRIP__*/
+</script>
+<script>
+(function () {
+  var S = window.SGStrip, $ = function (id) { return document.getElementById(id); };
+  var style = 'ribbon', lastKey = null, lastPayload = null, rxPayload = null, logoImg = null;
+  var HINTS = {
+    ribbon: 'Coloured cells in a framed strip, 2 bits a cell, a quarter of it Reed-Solomon parity. Survives JPEG and resizing in our tests. A few kilobytes.',
+    noise: 'One pixel carries three bytes. Looks like static. Hundreds of kilobytes, but only if the image travels as a PNG, byte for byte.',
+    art: 'The data sits in the two lowest bits of each colour of a branded picture. You see the picture. Lossless only.',
+    skyline: 'Mirrored bars, 3 bits a bar. Not for the secret: for a short public fingerprint both sides can compare by eye.',
+    tower: 'The skyline drawn as blocks in 3D. The reader measures only the front faces.'
+  };
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  var PEM = ['PRIVATE', 'KEY'].join(' '), BEGIN = '-----BEGIN ' + PEM + '-----\n', END = '\n-----END ' + PEM + '-----\n';
+  function b64u(a) { var s = ''; for (var i = 0; i < a.length; i++) s += String.fromCharCode(a[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function unb64u(s) { s = s.trim().replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var b = atob(s), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
+  function kb(n) { return n < 1024 ? n + ' bytes' : (n / 1024).toFixed(1) + ' KB'; }
+
+  async function demoKey() {
+    try {
+      var k = await crypto.subtle.generateKey({ name: 'Ed25519' }, true, ['sign', 'verify']);
+      var der = new Uint8Array(await crypto.subtle.exportKey('pkcs8', k.privateKey)), pub = new Uint8Array(await crypto.subtle.exportKey('raw', k.publicKey));
+      var b = btoa(String.fromCharCode.apply(null, der));
+      return '# demo only: made in this browser just now\n' + BEGIN + b + END + '# public key: ' + b64u(pub) + '\n';
+    } catch (e) { var r = crypto.getRandomValues(new Uint8Array(32)); return '# demo only: 32 random bytes\nsecret=' + b64u(r) + '\n'; }
+  }
+  async function seal(text) {            // AES-256-GCM with a fresh key; the image carries "S1" + iv + ciphertext
+    var raw = crypto.getRandomValues(new Uint8Array(32)), iv = crypto.getRandomValues(new Uint8Array(12));
+    var key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt']);
+    var ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, key, enc.encode(text)));
+    var out = new Uint8Array(2 + 12 + ct.length); out.set([0x53, 0x31]); out.set(iv, 2); out.set(ct, 14);
+    return { payload: out, key: b64u(raw) };
+  }
+  async function unseal(payload, k) {
+    var key = await crypto.subtle.importKey('raw', unb64u(k), 'AES-GCM', false, ['decrypt']);
+    return dec.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: payload.slice(2, 14) }, key, payload.slice(14)));
+  }
+  async function fingerprint(text) { var h = new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(text))); var p = new Uint8Array(18); p.set([0x46, 0x31]); p.set(h.slice(0, 16), 2); return p; }
+
+  function brand() { return { ink: $('cink').value, accent: $('cacc').value, second: $('csec').value, paper: $('cpap').value, mark: $('mark').value || 'SG' }; }
+  function toCanvas(im) { var cv = $('cv'); cv.width = im.w; cv.height = im.h; var ctx = cv.getContext('2d'); ctx.putImageData(new ImageData(im.data, im.w, im.h), 0, 0); return ctx; }
+  function drawMark(ctx, box, b) {       // the logo square: anything may go here; the reader skips it
+    var r = Math.max(4, box.w * 0.12), x = box.x, y = box.y, w = box.w, h = box.h;
+    ctx.save(); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+    ctx.fillStyle = b.ink; ctx.fill(); ctx.clip();
+    if (logoImg) { var s = Math.min(w / logoImg.width, h / logoImg.height) * 0.8; ctx.drawImage(logoImg, x + (w - logoImg.width * s) / 2, y + (h - logoImg.height * s) / 2, logoImg.width * s, logoImg.height * s); }
+    else {
+      ctx.fillStyle = b.accent; ctx.fillRect(x, y + h * 0.78, w, h * 0.22);
+      ctx.fillStyle = '#ffffff'; ctx.font = '700 ' + Math.round(h * (b.mark.length > 2 ? 0.3 : 0.38)) + 'px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(b.mark, x + w / 2, y + h * 0.42);
+      ctx.fillStyle = b.ink; ctx.font = '600 ' + Math.max(7, Math.round(h * 0.09)) + 'px system-ui,sans-serif'; ctx.fillText('SEALED', x + w / 2, y + h * 0.89);
+    }
+    ctx.restore();
+  }
+  function drawArtMark(ctx, im, b) {     // art: a mark in the corner, drawn before the data is written so it carries data too
+    var h = Math.round(im.h * 0.22), x = Math.round(im.h * 0.08), y = x;
+    ctx.fillStyle = 'rgba(255,255,255,0.92)'; ctx.font = '700 ' + h + 'px system-ui,sans-serif'; ctx.textBaseline = 'top'; ctx.fillText(b.mark, x, y);
+    ctx.font = '600 ' + Math.round(h * 0.32) + 'px system-ui,sans-serif'; ctx.fillText('a sealed message', x, y + h * 1.08);
+  }
+
+  async function draw() {
+    var text = $('msg').value, b = brand(), facts, sealed = null, im, ctx;
+    S.BRAND.ink = b.ink; S.BRAND.accent = b.accent; S.BRAND.paper = b.paper;
+    try {
+      if (style === 'skyline' || style === 'tower') {
+        var fp = await fingerprint(text), r = S.encodeSkyline(fp, { tower: style === 'tower', ink: b.ink, accent: b.accent, paper: b.paper });
+        im = r.image; toCanvas(im); lastKey = null; lastPayload = fp;
+        facts = 'A fingerprint, not the secret: the first 16 bytes of SHA-256 of the text, ' + r.bars + ' bars, ' + im.w + ' x ' + im.h + ' px.';
+      } else {
+        sealed = await seal(text); lastKey = sealed.key; lastPayload = sealed.payload;
+        if (style === 'art') {
+          var base = S.paintArt(1200, 360, { accent: b.accent }); ctx = toCanvas(base); drawArtMark(ctx, base, b);
+          var withMark = ctx.getImageData(0, 0, base.w, base.h); base = { w: base.w, h: base.h, data: withMark.data };
+          r = S.encodeArt(sealed.payload, { base: base }); im = r.image; toCanvas(im);
+          facts = 'Hidden in a 1200 x 360 picture: ' + kb(sealed.payload.length) + ' sealed, room for ' + kb(r.capacity) + '.';
+        } else {
+          var o = style === 'noise' ? { bits: 24 } : { bits: 2, cell: 5, palette: [b.ink, b.accent, b.second, b.paper] };
+          o.ink = b.ink; o.paper = b.paper;
+          r = S.encodeGrid(sealed.payload, o); im = r.image; ctx = toCanvas(im); drawMark(ctx, r.logo, b);
+          facts = r.C + ' x ' + r.R + ' cells' + (style === 'noise' ? ' of one pixel' : ' of ' + r.cell + ' px') + ', ' + im.w + ' x ' + im.h + ' px. Sealed ' + kb(sealed.payload.length) + ', room for ' + kb(r.capacity) + '.';
+        }
+      }
+      $('facts').innerHTML = facts; $('key').textContent = lastKey || '(none: a fingerprint is public)';
+      ['copy', 'dl', 'jpg'].forEach(function (i) { $(i).disabled = false; }); $('jpgres').textContent = '';
+    } catch (e) { $('facts').innerHTML = '<span class="bad">' + e.message + '</span> Try the noise or art style, or a shorter text.'; }
+  }
+  function readCanvas(cv) { var c = cv.getContext('2d'), d = c.getImageData(0, 0, cv.width, cv.height); return { w: cv.width, h: cv.height, data: d.data }; }
+  function readImage(src, cb) { var i = new Image(); i.onload = function () { var c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); cb(readCanvas(c)); }; i.src = src; }
+
+  function receive(im) {
+    var t0 = performance.now(), r = S.decode(im), ms = Math.round(performance.now() - t0);
+    rxPayload = null; $('plain').hidden = true;
+    if (!r) { $('rx').innerHTML = '<span class="bad">No code found in a ' + im.w + ' x ' + im.h + ' image.</span>'; $('open').disabled = true; return; }
+    var p = r.payload, kind = p[0] === 0x53 && p[1] === 0x31 ? 'sealed' : p[0] === 0x46 && p[1] === 0x31 ? 'fingerprint' : 'unknown';
+    var msg = '<span class="ok">Read a ' + r.style + ' code</span> (' + im.w + ' x ' + im.h + ' px, ' + ms + ' ms, ' + r.fixed + ' bytes repaired): ' + kb(p.length) + ', ' + kind + '.';
+    if (kind === 'fingerprint') msg += '<br>Fingerprint: <code>' + Array.from(p.slice(2)).map(function (x) { return ('0' + x.toString(16)).slice(-2); }).join(' ') + '</code>';
+    $('rx').innerHTML = msg; rxPayload = kind === 'sealed' ? p : null; $('open').disabled = !rxPayload;
+    return r;
+  }
+
+  $('styles').addEventListener('click', function (e) { var s = e.target.getAttribute('data-s'); if (!s) return; style = s; Array.prototype.forEach.call(this.children, function (c) { c.classList.toggle('on', c === e.target); }); $('stylehint').textContent = HINTS[s]; draw(); });
+  $('seal').onclick = draw;
+  $('newkey').onclick = async function () { $('msg').value = await demoKey(); $('msgsize').textContent = kb(enc.encode($('msg').value).length); draw(); };
+  $('bigkey').onclick = async function () {
+    this.disabled = true; var t = this.textContent; this.textContent = 'Making an RSA key...';
+    try {
+      var k = await crypto.subtle.generateKey({ name: 'RSA-PSS', modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign', 'verify']);
+      var der = new Uint8Array(await crypto.subtle.exportKey('pkcs8', k.privateKey)), b = btoa(String.fromCharCode.apply(null, der)).replace(/(.{64})/g, '$1\n');
+      $('msg').value = (await demoKey()) + BEGIN + b + END;
+    } catch (e) { $('msg').value = await demoKey(); }
+    this.textContent = t; this.disabled = false; $('msgsize').textContent = kb(enc.encode($('msg').value).length); draw();
+  };
+  $('msg').oninput = function () { $('msgsize').textContent = kb(enc.encode(this.value).length); };
+  $('logo').onchange = function () { var f = this.files[0]; if (!f) { logoImg = null; return; } var i = new Image(); i.onload = function () { logoImg = i; draw(); }; i.src = URL.createObjectURL(f); };
+  $('copy').onclick = function () { $('cv').toBlob(function (b) { navigator.clipboard.write([new ClipboardItem({ 'image/png': b })]).then(function () { $('copy').textContent = 'Copied'; setTimeout(function () { $('copy').textContent = 'Copy image'; }, 1500); }, function (e) { $('copy').textContent = 'Copy blocked: use Download'; }); }, 'image/png'); };
+  $('dl').onclick = function () { var a = document.createElement('a'); a.download = 'sealed-' + style + '.png'; a.href = $('cv').toDataURL('image/png'); a.click(); };
+  $('jpg').onclick = function () { readImage($('cv').toDataURL('image/jpeg', 0.6), function (im) { var r = S.decode(im); $('jpgres').innerHTML = r ? '<span class="ok">JPEG 60: read back, ' + r.fixed + ' bytes repaired.</span>' : '<span class="bad">JPEG 60: lost. This style needs a lossless copy.</span>'; }); };
+  $('drop').addEventListener('paste', function (e) { var it = Array.prototype.find.call(e.clipboardData.items, function (i) { return i.type.indexOf('image') === 0; }); if (!it) { $('rx').textContent = 'No image on the clipboard.'; return; } e.preventDefault(); readImage(URL.createObjectURL(it.getAsFile()), receive); });
+  $('drop').addEventListener('dragover', function (e) { e.preventDefault(); });
+  $('drop').addEventListener('drop', function (e) { e.preventDefault(); var f = e.dataTransfer.files[0]; if (f) readImage(URL.createObjectURL(f), receive); });
+  $('open').onclick = async function () { try { var t = await unseal(rxPayload, $('rxkey').value); $('plain').hidden = false; $('plain').textContent = t; } catch (e) { $('plain').hidden = false; $('plain').textContent = 'Wrong key, or the image was changed.'; } };
+  window.__strip = { draw: draw, receive: receive, readCanvas: readCanvas, readImage: readImage, setStyle: function (s) { document.querySelector('[data-s="' + s + '"]').click(); }, key: function () { return lastKey; } };
+  $('stylehint').textContent = HINTS.ribbon;
+  $('newkey').onclick();
+}());
+</script>

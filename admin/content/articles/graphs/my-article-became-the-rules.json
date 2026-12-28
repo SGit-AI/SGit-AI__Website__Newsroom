@@ -1,0 +1,34 @@
+{
+ "slug": "my-article-became-the-rules",
+ "teaser": "Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "A principle becomes useful for agents when it has a line that says what it means for the work, and a review of those rules makes the text that they came from better.",
+ "nodes": [
+  {"id": "article", "label": "The article with nine principles", "kind": "artefact", "summary": "Written for people."},
+  {"id": "rules", "label": "The principles of Send", "kind": "artefact", "summary": "Every agent reads them first."},
+  {"id": "line", "label": "The line for the work", "kind": "method", "summary": "What to do, and what not to do."},
+  {"id": "review", "label": "Security reads the page", "kind": "example", "summary": "Four more risks, minutes later."},
+  {"id": "design", "label": "A design in line with the nine", "kind": "example", "summary": "One by one, in a table."},
+  {"id": "promise", "label": "A sentence that was about to stop being true", "kind": "example", "summary": "Found with principle 7."},
+  {"id": "reasons", "label": "An article has the reasons", "kind": "claim", "summary": "For the case that no rule covers."},
+  {"id": "back", "label": "It goes in both directions", "kind": "claim", "summary": "The review made the article better."},
+  {"id": "checks", "label": "Can a rule check itself?", "kind": "question", "summary": "Some could be tests."}
+ ],
+ "edges": [
+  {"from": "article", "to": "rules", "rel": "leads-to"},
+  {"from": "line", "to": "rules", "rel": "extends"},
+  {"from": "rules", "to": "review", "rel": "leads-to"},
+  {"from": "design", "to": "rules", "rel": "example-of"},
+  {"from": "promise", "to": "rules", "rel": "example-of"},
+  {"from": "reasons", "to": "article", "rel": "extends"},
+  {"from": "review", "to": "back", "rel": "leads-to"},
+  {"from": "checks", "to": "rules", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["one-person-many-identities", "applications-with-no-back-end", "six-days-of-github-issues", "we-run-on-issues-now", "four-principles-in-one-file"]
+ },
+ "quotes": [
+  {"text": "If you can't write the line for the work, then it is only an opinion.", "why": "A test for a principle."},
+  {"text": "An article has the reasons in it.", "why": "Why not a specification."}
+ ]
+}

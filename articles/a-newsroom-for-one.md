@@ -125,6 +125,8 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-newsr
 
 ### Continued by
 
+- [Why would anyone pay for news that is free? A friend's fair question, answered from a graph of the evidence: free information is a commodity and strong brands do survive, but every story starts local, the first record of an event is proprietary content too, and the aggregators, AI included, need it](why-pay-for-news.md) Why pay for news that is free? A friend's fair question, answered from a graph: every story starts local, and the first record is proprietary.
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
 - [A pen and a key: a place on every page to mark it, comment on it and tell the newsroom, and a browser key that pki.sgit.ai vouches for, so a note can be checked as mine](a-pen-and-a-key.md) Every article now has a Pen to mark it, comment and tell the newsroom, and a browser key pki.sgit.ai vouches for signs each note as mine.
 - [Answering a draft: three and a half weeks of agent@riskmandate.ai, 178 emails, 47 decisions, and the drafts folder as a work queue](answering-a-draft.md) How email works now: the agent drafts and logs, I send, and a decision draft turns the drafts folder into a work queue.
 
@@ -133,6 +135,8 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-newsr
 Article No. 270 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=270)
 
 **Posting this article on LinkedIn?** The cover is [a-newsroom-for-one.jpg](banners/a-newsroom-for-one.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (144 of 150 characters): A newsroom for one: the reading list I send by email became the first page of this newsroom for the people I write to, so it now says what it is
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

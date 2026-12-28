@@ -1,0 +1,171 @@
+{
+  "slug": "the-paths-not-taken",
+  "teaser": "We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Going back to check the worries and the paths not taken is how we learn from a decision, and publishing in the open is a path that gives you the data to do it.",
+  "nodes": [
+    {
+      "id": "node",
+      "label": "A decision is a node",
+      "kind": "concept",
+      "summary": "Several paths, and reality carves one."
+    },
+    {
+      "id": "worries",
+      "label": "Did the worries come true?",
+      "kind": "question",
+      "summary": "The question that we can answer."
+    },
+    {
+      "id": "bias",
+      "label": "The result covers everything",
+      "kind": "claim",
+      "summary": "Good outcomes make decisions look better."
+    },
+    {
+      "id": "list",
+      "label": "The anti-portfolio",
+      "kind": "example",
+      "summary": "A public list of misses."
+    },
+    {
+      "id": "open",
+      "label": "Publishing gives you the data",
+      "kind": "claim",
+      "summary": "The worry gets an answer."
+    },
+    {
+      "id": "closed",
+      "label": "Did keeping it closed help?",
+      "kind": "question",
+      "summary": "Six months later."
+    },
+    {
+      "id": "elastic",
+      "label": "Elastic closed the licence",
+      "kind": "example",
+      "summary": "And created its own competitor."
+    },
+    {
+      "id": "nothing",
+      "label": "Usually, nothing happens",
+      "kind": "claim",
+      "summary": "The idea stays in a drawer."
+    },
+    {
+      "id": "fit",
+      "label": "Whether people want it",
+      "kind": "concept",
+      "summary": "Product-market fit decides, and not copying."
+    },
+    {
+      "id": "date",
+      "label": "Write it down, with a date",
+      "kind": "method",
+      "summary": "Then go back and look."
+    }
+  ],
+  "edges": [
+    {
+      "from": "node",
+      "to": "worries",
+      "rel": "leads-to"
+    },
+    {
+      "from": "bias",
+      "to": "worries",
+      "rel": "contrasts"
+    },
+    {
+      "from": "list",
+      "to": "node",
+      "rel": "example-of"
+    },
+    {
+      "from": "worries",
+      "to": "date",
+      "rel": "leads-to"
+    },
+    {
+      "from": "open",
+      "to": "worries",
+      "rel": "answers"
+    },
+    {
+      "from": "open",
+      "to": "closed",
+      "rel": "leads-to"
+    },
+    {
+      "from": "elastic",
+      "to": "worries",
+      "rel": "example-of"
+    },
+    {
+      "from": "open",
+      "to": "fit",
+      "rel": "leads-to"
+    },
+    {
+      "from": "nothing",
+      "to": "open",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "open-source-so-you-keep-it",
+      "the-venn-of-a-follow-up",
+      "raise-the-odds-for-your-idea",
+      "the-fork-next-door",
+      "the-cloud-is-the-message"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "publishing is the path that gives you the data.",
+      "why": "What openness is for."
+    },
+    {
+      "text": "Reality carves one path, and the others stay on paper.",
+      "why": "What a decision is."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pnt-paths.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pnt-paths.webp",
+      "caption": "One path has footprints. The others are still worth a look. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "pnt-graph.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pnt-graph.webp",
+      "caption": "One decision, one path taken, and the questions that we could ask six months later.",
+      "kind": "1600"
+    },
+    {
+      "file": "pnt-six.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pnt-six.webp",
+      "caption": "Six months later, what can each of the two paths tell you?",
+      "kind": "1600"
+    },
+    {
+      "file": "pnt-elastic.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pnt-elastic.webp",
+      "caption": "The path that Elastic took, and the one that we can only ask about.",
+      "kind": "1600"
+    },
+    {
+      "file": "pnt-ledger.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pnt-ledger.webp",
+      "caption": "What somebody said before, and what happened.",
+      "kind": "1600"
+    }
+  ]
+}

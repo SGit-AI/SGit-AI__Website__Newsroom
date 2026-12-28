@@ -110,6 +110,8 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#inside
 
 ### Continued by
 
+- ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md) A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](synthetic-users-are-qa.md) Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.
 - [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](the-attack-surface-you-do-not-have.md) Every CVE makes me smile: moving to the client side took my servers out of the news, and the constraint turned out to be speed.
 - [Can a key leak without breaking the policy? Told, checked, never given: three levels for secrets and personal data, and a hook we tested against nine leaks](a-leak-without-breaking-the-policy.md) A key can leak through an allowed action. Told, checked, never given: a hook tested on nine leaks, four experimental rules, and a real sweep.
 - [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](the-no-server-startup.md) A blueprint for products with no server and no database of yours: static files, the user's own AI key and storage, and agents to build them.
@@ -119,6 +121,8 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#inside
 Article No. 221 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=221)
 
 **Posting this article on LinkedIn?** The cover is [inside-the-no-server-studio.jpg](banners/inside-the-no-server-studio.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (116 of 150 characters): Inside the no-server studio: an infographic studio built to the no-server blueprint, what is real, what is simulated
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

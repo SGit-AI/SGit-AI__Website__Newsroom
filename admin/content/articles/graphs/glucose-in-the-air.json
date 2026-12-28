@@ -1,0 +1,28 @@
+{
+ "slug": "glucose-in-the-air",
+ "teaser": "Two of four glucose monitors at Black Hat could be read from nearby, one altered, and the vendors were slow to answer. Give researchers the code.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "Medical device vendors that ignore good-faith researchers show compliance still lacks consequences, and reverse engineering makes testing slow and inconclusive; a protocol that gives good-faith researchers code, documents and test units would apply the economics of research to devices patients depend on.",
+ "nodes": [
+  {"id": "researcher-access-protocol", "label": "An access protocol for researchers", "kind": "method", "summary": "Good-faith researchers get code, documents, test units and keys under a disclosure agreement."},
+  {"id": "vendor-silence", "label": "Vendor silence", "kind": "claim", "summary": "Vendors of vulnerable medical devices ignoring reports shows compliance lacks consequences."},
+  {"id": "glucose-talk", "label": "Glucose in the Air", "kind": "example", "summary": "Doyensec, Black Hat Europe 2026: four CGMs, two vulnerable to nearby attackers."},
+  {"id": "secure-or-unlucky", "label": "Secure or unlucky?", "kind": "concept", "summary": "A time-boxed external test cannot prove that a vulnerability is absent."},
+  {"id": "users-not-testers", "label": "Users are not the testers", "kind": "claim", "summary": "Patients should not carry the risk of untested devices; luck is not a defence."}
+ ],
+ "edges": [
+  {"from": "researcher-access-protocol", "to": "secure-or-unlucky", "rel": "depends-on"},
+  {"from": "vendor-silence", "to": "glucose-talk", "rel": "extends"},
+  {"from": "secure-or-unlucky", "to": "glucose-talk", "rel": "extends"},
+  {"from": "users-not-testers", "to": "vendor-silence", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-economics-of-a-zero-day", "accountable-all-the-way-up", "the-identity-lost-at-the-gate"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "the same secret lives in both the mobile app and the sensor firmware", "why": "Górkiewicz and Ouad, Black Hat Europe 2026 takeaways."},
+  {"text": "none of us can do our job in a bubble.", "why": "Chris Tyberg, Abbott, 21 August 2019."}
+ ]
+}

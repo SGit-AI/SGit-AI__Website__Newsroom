@@ -1,0 +1,3 @@
+# sealed-on-send
+
+Dinis Cruz's ask, 6 December 2026: a brief, an analysis and an implementation workflow for sharing secrets with public keys from static files and no server, with a name, the controls, the key sources and pay-per-use voluntary billing. External facts gathered by a research sub-agent from the sources listed; the hybrid v2 envelope size measured by the writer with pki.sgit.ai's keys.js (release v0.2.36); compact sizes estimated from their parts. Two charts drawn with matplotlib; the hero image made with an AI image model (Nano Banana 2.1 via OpenRouter) from a prompt with every label given. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

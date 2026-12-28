@@ -177,6 +177,8 @@ Vaults & method[This article as a graph →](graphs.md#aws-from-the-vault)
 
 ### Continued by
 
+- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](crowsnest-and-the-control-layer.md) Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.
+- [AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve](aws-from-a-browser.md) A progress report on our AWS site: Google sign-in, short-lived small roles, two accounts with different reach, and every change a plan you approve.
 - [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](the-attack-surface-you-do-not-have.md) Every CVE makes me smile: moving to the client side took my servers out of the news, and the constraint turned out to be speed.
 - [Plural for the family, singular for the site: why the AWS site is aws.twin.sgit.ai, the naming rule behind it, and what it changes on the twins and providers sites](plural-for-the-family-singular-for-the-site.md) Why the AWS site is aws.twin.sgit.ai: a twin first, and one naming rule for every family of sites.
 
@@ -185,6 +187,8 @@ Vaults & method[This article as a graph →](graphs.md#aws-from-the-vault)
 Article No. 234 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=234)
 
 **Posting this article on LinkedIn?** The cover is [aws-from-the-vault.jpg](banners/aws-from-the-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (131 of 150 characters): AWS from the vault: a proposed aws.twin.sgit.ai, where a temporary AWS session lives in the user's vault, the browser does the work
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

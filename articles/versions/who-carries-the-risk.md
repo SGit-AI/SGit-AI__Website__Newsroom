@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.4.0** | 2026-10-28 | minor | 3,406 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`5e50fc15a`](https://github.com/SGit-AI/SGit-AI__Website/commit/5e50fc15a48c52ffd2cc00cb427b8c17b2c3a73c) | [what changed](who-carries-the-risk/v1.4.0.md) · [current](../who-carries-the-risk.md) |
-| **v1.3.0** | 2026-10-28 | minor | 3,404 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`a1b5e3bf2`](https://github.com/SGit-AI/SGit-AI__Website/commit/a1b5e3bf210c660b76b39345983e47449417443e) | [what changed](who-carries-the-risk/v1.3.0.md) |
-| **v1.2.0** | 2026-10-28 | minor | 3,402 | +26 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`9743a435c`](https://github.com/SGit-AI/SGit-AI__Website/commit/9743a435cc09efd5a5e2a73f3d6a77c37edbd086) | [what changed](who-carries-the-risk/v1.2.0.md) |
-| **v1.1.0** | 2026-10-28 | minor | 3,376 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`bc99b7f68`](https://github.com/SGit-AI/SGit-AI__Website/commit/bc99b7f68cd66f11f1ef9bcfffc4f1d384cd311c) | [what changed](who-carries-the-risk/v1.1.0.md) |
+| **v1.4.0** | 2026-10-28 | minor | 3,406 | +2 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c32727cbe`](https://github.com/SGit-AI/SGit-AI__Website/commit/c32727cbe202225a7d35887378e4b2a11b13c7fd) | [what changed](who-carries-the-risk/v1.4.0.md) · [current](../who-carries-the-risk.md) |
+| **v1.3.0** | 2026-10-28 | minor | 3,404 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`9ed08a60a`](https://github.com/SGit-AI/SGit-AI__Website/commit/9ed08a60a6bebfc55e1d17131efb50d5efdfd99f) | [what changed](who-carries-the-risk/v1.3.0.md) |
+| **v1.2.0** | 2026-10-28 | minor | 3,402 | +26 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`e3b12d230`](https://github.com/SGit-AI/SGit-AI__Website/commit/e3b12d230ccf76ee20bbde5346dbf14dbc6ecc09) | [what changed](who-carries-the-risk/v1.2.0.md) |
+| **v1.1.0** | 2026-10-28 | minor | 3,376 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`3ad2cade4`](https://github.com/SGit-AI/SGit-AI__Website/commit/3ad2cade4ac1c48e544f0f8519997be56ebb2b06) | [what changed](who-carries-the-risk/v1.1.0.md) |
 | **v1.0.0** | 2026-10-28 | published | 3,362 | first published | [`7b80e2576`](https://github.com/SGit-AI/SGit-AI__Website/commit/7b80e2576576cac52fbffe015dbb38300956e57f) |  |
 
 [← Back to the article](../who-carries-the-risk.md) · [All articles](../index.md)

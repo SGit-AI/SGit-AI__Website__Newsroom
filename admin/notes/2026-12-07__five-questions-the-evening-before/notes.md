@@ -1,0 +1,3 @@
+# five-questions-the-evening-before
+
+Dinis Cruz's ask, 7 December 2026: look at Cristian Tracci's notes and questions ahead of their Black Hat Europe session on 8 December. Cristian's themes are paraphrased; the answers are Dinis's, drawn from earlier newsroom articles. OSCAL, OpenSCAP, ComplianceAsCode, FedRAMP, NIST COSAiS and ECSO facts were read on 7 December 2026 by a research sub-agent and checked by the writer (FedRAMP quote and ECSO page re-read directly). The two figures are diagrams drawn by the writer. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

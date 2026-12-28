@@ -1,0 +1,30 @@
+{
+ "slug": "a-wikipedia-for-careers",
+ "teaser": "Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.",
+ "topics": ["startups-and-strategy", "agents-and-policy"],
+ "core_idea": "Our picture of success hides the non-linear paths people took; an open, Creative Commons Wikipedia for careers, built from interviews and historical records with agents and signed provenance, would give people frames of reference, show where they are on a path, and widen what counts as success beyond financial return.",
+ "nodes": [
+  {"id": "bias", "label": "Success written by the victors", "kind": "claim", "summary": "Survivorship bias applied to careers."},
+  {"id": "forest", "label": "The forest hides its history", "kind": "concept", "summary": "Success overgrows the evidence of the path."},
+  {"id": "wfc", "label": "Wikipedia for careers", "kind": "artefact", "summary": "Open record of real career paths."},
+  {"id": "frames", "label": "Frames of reference", "kind": "concept", "summary": "See someone like you; see where you are."},
+  {"id": "wardley", "label": "Success pulls you to repeat", "kind": "claim", "summary": "Explorer to villager and town planner."},
+  {"id": "agents", "label": "Agent interviews at scale", "kind": "method", "summary": "Briefs, interviews, review, analysis."},
+  {"id": "prov", "label": "Signed provenance", "kind": "method", "summary": "Every interview, analysis and consent signed."}
+ ],
+ "edges": [
+  {"from": "forest", "to": "bias", "rel": "extends"},
+  {"from": "wfc", "to": "bias", "rel": "answers"},
+  {"from": "frames", "to": "wfc", "rel": "depends-on"},
+  {"from": "wardley", "to": "wfc", "rel": "leads-to"},
+  {"from": "agents", "to": "wfc", "rel": "produces"},
+  {"from": "prov", "to": "agents", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-junior-myth", "learning-is-not-a-passive-sport", "hierarchy-is-not-power", "a-web-of-trust-for-careers", "a-career-website-not-a-cv"]
+ },
+ "quotes": [
+  {"text": "The machine that made you successful does not want more exploring; it wants more of what made you successful in the first place.", "why": "From the memo."},
+  {"text": "Success is not pure financial return.", "why": "The wider definition."}
+ ]
+}

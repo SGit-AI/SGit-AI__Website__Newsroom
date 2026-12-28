@@ -102,13 +102,17 @@ My voice memo of 25 October 2026. The PHP story site at release v0.19.4, read on
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#sources-and-shadows)
 
-No other article links here yet.
+### Continued by
+
+- [Breaking the story down before the agents do: a reply to Ole Reissmann's session at the News Product Alliance Summit, and what this newsroom already ships to the machines that read it](breaking-the-story-down-before-the-agents-do.md) A reply to Ole Reissmann's session on breaking stories down for agents: what this newsroom already ships beside every article, and the allegation field to add.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 280 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=280)
 
 **Posting this article on LinkedIn?** The cover is [sources-and-shadows.jpg](banners/sources-and-shadows.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (95 of 150 characters): Sources and their shadows: the licence, the access, the links and the quotes of every reference
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

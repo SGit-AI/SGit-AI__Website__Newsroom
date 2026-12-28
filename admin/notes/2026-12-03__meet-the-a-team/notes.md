@@ -1,0 +1,3 @@
+# meet-the-a-team
+
+Dinis Cruz's ask, 5 December 2026: an article describing Jonathan Gan's agent team at Audr, a debrief of the visualisation in his film, a collage of stills, and a comparison with how we run our agent teams. Built from Jonathan Gan's public LinkedIn post and film of 3 December 2026 and Audr's public team page and 3D model, read and captured on 5 December 2026, and our published articles. Three illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

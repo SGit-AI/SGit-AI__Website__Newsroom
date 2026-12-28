@@ -140,6 +140,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#command
 
 ### Continued by
 
+- [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](humans-in-control-of-ai.md) A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 - [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](approved-business-mandates.md) Companies already have behaviour policies: RiskMandate's job is to turn approved business mandates into tested controls and keep them true.
 - [An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer](an-analysts-blueprint-for-riskmandate.md) An analyst's blueprint for RiskMandate from the WestCap CISO Summit, the vendors already moving, and our answer.
 - [Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it](approve-at-altitude.md) Models can draft two hundred decision policies; nobody can sign two hundred. Approve at altitude: each level may narrow the one above, never widen it.
@@ -151,6 +152,8 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#command
 Article No. 124 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=124)
 
 **Posting this article on LinkedIn?** The cover is [commanders-intent-is-a-behaviour-policy.jpg](banners/commanders-intent-is-a-behaviour-policy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (102 of 150 characters): Commander's intent is a behaviour policy: Sondera's argument in our words, the business layer above it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

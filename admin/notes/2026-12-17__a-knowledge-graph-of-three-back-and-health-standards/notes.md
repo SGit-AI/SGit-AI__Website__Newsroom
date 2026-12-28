@@ -1,0 +1,3 @@
+# a-knowledge-graph-of-three-back-and-health-standards
+
+Source: Dinis's voice memo of 17 Dec 2026 (part 1 of 3): a delivery for the Agile Cells to convert the three standards his doctor recommended into semantic graphs, a database and a published vault, with the intersection. Doctor not named or quoted, at Dinis's word; described as a clinician he works with. Research agent: NLM clinicaltables, tx.fhir.org, NCI EVS. Verified by curl: LOINC 97908-8 form and copyright line, 72514-3 display, NCIt C103479 and C113862 names, no Bournemouth LOINC hits. Lauridsen table columns and Sigl details unverified, so not used for claims. Six Nano Banana 3 images on Higgsfield (0.75 credits each; Venn redone once).

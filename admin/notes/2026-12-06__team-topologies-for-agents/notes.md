@@ -1,0 +1,3 @@
+# team-topologies-for-agents
+
+Dinis Cruz's ask, 6 December 2026: a debrief of Team Topologies and a map of what we do onto it, across accounts. Team Topologies facts from teamtopologies.com, the publisher's excerpt and Conway's 1968 paper, gathered by a research sub-agent; the 125 SovereignWebsite repositories classified by team type by the writer, a reading not a measurement; cognitive-load figures from the account C licence reviews. Three charts drawn with matplotlib; the hero image made with an AI image model (Nano Banana 2.1 via OpenRouter) from a prompt with every label given. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

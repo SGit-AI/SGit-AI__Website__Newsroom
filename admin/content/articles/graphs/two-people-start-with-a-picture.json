@@ -1,0 +1,32 @@
+{
+ "slug": "two-people-start-with-a-picture",
+ "teaser": "Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.",
+ "topics": ["vaults-and-method", "startups-and-strategy"],
+ "core_idea": "When the first message gives the other person something, the keys can travel with it, and two people get secure sharing and receipts without a server of ours and without learning what a key is.",
+ "nodes": [
+  {"id": "give", "label": "The first message gives something", "kind": "claim", "summary": "A photo, and not homework."},
+  {"id": "picture", "label": "The picture carries the key", "kind": "artefact", "summary": "And the answer brings the other one."},
+  {"id": "signs", "label": "The picture says what is inside", "kind": "concept", "summary": "A stamp, a seal, and a fourth sign."},
+  {"id": "outbox", "label": "Two outboxes", "kind": "method", "summary": "I write in mine, and I read yours."},
+  {"id": "receipt", "label": "The receipt", "kind": "artefact", "summary": "Opened with my key."},
+  {"id": "levels", "label": "As much security as you need", "kind": "concept", "summary": "The use decides."},
+  {"id": "stop", "label": "You can stop at any step", "kind": "claim", "summary": "Pictures go on working."},
+  {"id": "drive", "label": "What does Google Drive allow?", "kind": "question", "summary": "To be measured first."}
+ ],
+ "edges": [
+  {"from": "give", "to": "picture", "rel": "leads-to"},
+  {"from": "signs", "to": "picture", "rel": "extends"},
+  {"from": "picture", "to": "outbox", "rel": "leads-to"},
+  {"from": "outbox", "to": "receipt", "rel": "produces"},
+  {"from": "levels", "to": "outbox", "rel": "extends"},
+  {"from": "stop", "to": "give", "rel": "extends"},
+  {"from": "drive", "to": "outbox", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["here-are-my-keys", "one-person-many-identities", "the-cloud-is-the-message", "applications-with-no-back-end", "storage-you-sign-in-with"]
+ },
+ "quotes": [
+  {"text": "The first thing that you send is the thing that they want.", "why": "Turning it around."},
+  {"text": "The outbox is a faster way, and it is not a condition.", "why": "If one of them says no."}
+ ]
+}

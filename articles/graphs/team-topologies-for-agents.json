@@ -1,0 +1,145 @@
+{
+  "slug": "team-topologies-for-agents",
+  "teaser": "Team Topologies' four team types and three interaction modes, mapped onto our agents, cells and accounts, with tokens as cognitive load.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy",
+    "vaults-and-method"
+  ],
+  "core_idea": "Team Topologies frames teams by type and by how they interact; our conductors' teams and Agile Cells are stream-aligned, central specialists and licence reviewers enabling, vaults, keys, lanes and the Factory the platform, with a coordination layer the book lacks; cognitive load becomes tokens, and the gaps, unstable teams and isolated accounts, show where our own design lives.",
+  "nodes": [
+    {
+      "id": "model",
+      "label": "Four types, three modes",
+      "kind": "concept",
+      "summary": "Stream-aligned, enabling, complicated subsystem, platform."
+    },
+    {
+      "id": "map",
+      "label": "Our teams mapped",
+      "kind": "claim",
+      "summary": "Conductors and cells, specialists, vaults and keys."
+    },
+    {
+      "id": "coordination",
+      "label": "A coordination layer",
+      "kind": "claim",
+      "summary": "A maestro and a router per account."
+    },
+    {
+      "id": "load",
+      "label": "Cognitive load in tokens",
+      "kind": "method",
+      "summary": "75,000 to 15,000 with a learnings file."
+    },
+    {
+      "id": "api",
+      "label": "Team API in files",
+      "kind": "artefact",
+      "summary": "role.md, now.md, board.json, setup.json, a key."
+    },
+    {
+      "id": "gaps",
+      "label": "Where it does not fit",
+      "kind": "question",
+      "summary": "Unstable teams, isolated accounts, one person steering many."
+    }
+  ],
+  "edges": [
+    {
+      "from": "map",
+      "to": "model",
+      "rel": "example-of"
+    },
+    {
+      "from": "coordination",
+      "to": "model",
+      "rel": "extends"
+    },
+    {
+      "from": "load",
+      "to": "model",
+      "rel": "depends-on"
+    },
+    {
+      "from": "api",
+      "to": "map",
+      "rel": "produces"
+    },
+    {
+      "from": "gaps",
+      "to": "model",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "agents-pop-in-and-out",
+      "specialist-agents-for-every-team",
+      "one-person-many-accounts",
+      "types-seats-and-sessions",
+      "more-roles-not-fewer",
+      "the-cell-is-the-unit",
+      "the-conductors-are-conducting",
+      "the-board-without-a-server"
+    ],
+    "pages": [],
+    "sites": [
+      "https://teamtopologies.com/key-concepts"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Trust in teams and AI is founded on bounded agency that provides clarity.",
+      "why": "From the authors' keynote on AI."
+    },
+    {
+      "text": "Just as overloaded CPUs slow down computers, overloaded teams make poor decisions and move slowly.",
+      "why": "The book's case for cognitive load."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tg-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-hero.webp",
+      "caption": "Four team types, two ways of working together, and agents who join and leave.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-map.webp",
+      "caption": "Our teams as Team Topologies: stream-aligned, enabling, platform, complicated subsystem, and a coordination layer.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-repos.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-repos.webp",
+      "caption": "Of 125 repositories: 20 stream-aligned seats, 30 cells, 21 enabling, 25 platform, 5 subsystems, 24 coordination.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-modes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-modes.webp",
+      "caption": "Collaboration for a defined time, one team as a service to another, one team helping another.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-accounts.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-accounts.webp",
+      "caption": "Accounts as islands: only files in git, messages read as material and sealed keys cross between them.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-load.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-load.webp",
+      "caption": "For agents, cognitive load is tokens: a learnings file cut a review to a fifth; hand-over at 250k, recycle by 300k.",
+      "kind": "figure"
+    },
+    {
+      "file": "tg-seat.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tg-seat.webp",
+      "caption": "The seat keeps its repository, role and key; sessions take turns and hand over in files.",
+      "kind": "figure"
+    }
+  ]
+}

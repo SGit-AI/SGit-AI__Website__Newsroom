@@ -1,0 +1,28 @@
+{
+ "slug": "markdown-is-compression-you-control",
+ "teaser": "Markdown or raw text to save tokens? On our files the format moves the count by about 15%; what you choose to keep moves it 20 times.",
+ "topics": ["vaults-and-method", "site-and-engineering"],
+ "core_idea": "Token efficiency comes less from choosing Markdown over plain text than from choosing what to keep: Markdown, JSON, summaries, graphs and indexes are layers of compression you control, saved so a focused agent loads only what it needs and never relies on automatic compaction.",
+ "nodes": [
+  {"id": "compression-you-control", "label": "Compression you control", "kind": "concept", "summary": "Markdown and JSON files keep what you choose, unlike an automatic compaction."},
+  {"id": "format-vs-selection", "label": "Format versus selection", "kind": "claim", "summary": "Markdown, JSON and plain text differ by about 15%; keeping only what matters differs by 20 times."},
+  {"id": "librarian-index", "label": "Ask the librarian", "kind": "method", "summary": "An index points agents to the file they need instead of loading everything."},
+  {"id": "graph-meaning", "label": "Graphs keep the meaning", "kind": "concept", "summary": "Concepts and their connections carry meaning in fewer tokens than prose."},
+  {"id": "token-layers", "label": "Token layers on this site", "kind": "example", "summary": "511 articles: 7.0M tokens as HTML, 1.6M as Markdown, 431K as graphs, a 16K-token index."}
+ ],
+ "edges": [
+  {"from": "format-vs-selection", "to": "token-layers", "rel": "depends-on"},
+  {"from": "librarian-index", "to": "compression-you-control", "rel": "extends"},
+  {"from": "graph-meaning", "to": "compression-you-control", "rel": "extends"},
+  {"from": "compression-you-control", "to": "token-layers", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-librarian", "compaction-we-control", "a-film-about-refreshing-a-session", "any-data-with-any-data", "the-graphs-books", "the-identity-lost-at-the-gate"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "The format matters a little.", "why": "The article, In short."},
+  {"text": "you do not control what it keeps", "why": "The article, on compaction."}
+ ]
+}

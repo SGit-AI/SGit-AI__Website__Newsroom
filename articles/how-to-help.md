@@ -92,6 +92,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#how-to
 
 ### Continued by
 
+- [Synthetic users are QA acting as the user: personas that catch bugs, replay known ones, check the documentation and take its screenshots, each carrying its own signed key so we always know which traffic is ours](synthetic-users-are-qa.md) Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.
 - [An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer](an-analysts-blueprint-for-riskmandate.md) An analyst's blueprint for RiskMandate from the WestCap CISO Summit, the vendors already moving, and our answer.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -99,6 +100,8 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#how-to
 Article No. 250 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=250)
 
 **Posting this article on LinkedIn?** The cover is [how-to-help.jpg](banners/how-to-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (123 of 150 characters): How to help: six steps for anyone who wants to be involved with sgit, Risk Mandate or this newsroom, and what they get back
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

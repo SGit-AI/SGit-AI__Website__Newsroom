@@ -1,0 +1,61 @@
+{
+ "slug": "chatgpt-sessions-sharing-one-vault",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Four ChatGPT roles now share one encrypted, versioned SGit vault, with inboxes, manifests and receiver-written receipts.",
+   "para": "Each part exists elsewhere; we found no tool that combines them, so the next step is an open skill.",
+   "hash": "58b73f1ed836"
+  },
+  "pdf": {
+   "line": "A PDF would not open, because the only route to it was the chat that made it.",
+   "para": "The test: could a fresh session recover this exact version without asking me?",
+   "hash": "626565cca321"
+  },
+  "vault": {
+   "line": "One SGit vault, encrypted on the client and versioned, shared by four ChatGPT roles with their own folders and inboxes.",
+   "para": "Workspace is temporary, the vault carries files, GitHub accepts changes.",
+   "hash": "67a22470c380"
+  },
+  "stages": {
+   "line": "Created, archived, handed over, received, accepted, published, each with evidence.",
+   "para": "The receiver owns the receipt; changed bytes mean a new version and a new receipt.",
+   "hash": "dd8f9b793b56"
+  },
+  "sparse": {
+   "line": "A sparse checkout read three files, about 0.04% of the vault's working bytes.",
+   "para": "An offline pack test was about 28% smaller, with every object restored.",
+   "hash": "e1e13c97bca4"
+  },
+  "bridge": {
+   "line": "Role homes and cells live in GitHub; the vault carries files between them; Claude reviews and releases.",
+   "para": "Never a key or key-bearing link in Git.",
+   "hash": "5e2642107f34"
+  },
+  "landscape": {
+   "line": "Shared projects, cross-session messages, memory stores, A2A, Beads, MCP Agent Mail and encrypted memory each cover part.",
+   "para": "We found no tool combining all five for ChatGPT and Claude chat sessions.",
+   "hash": "291e638225c9"
+  },
+  "skill": {
+   "line": "Package the method as an open Agent Skill: join, send, deliver, receive, read sparsely, never leak keys.",
+   "para": "The vault is the shared filesystem; the skill is the protocol.",
+   "hash": "e8ec54810568"
+  },
+  "limits-open": {
+   "line": "A shared key cannot prove who acted; nothing wakes a session; the sandbox route depends on where it runs.",
+   "para": "The recovery drill is still to do.",
+   "hash": "c0fe328f6838"
+  },
+  "limits": {
+   "line": "Not the first; one team, one week; the skill is a proposal.",
+   "para": "Digests compare bytes, not identity or approval.",
+   "hash": "08acdbb08caf"
+  },
+  "sources": {
+   "line": "My memo and the ChatGPT team's field report of 15 December 2026.",
+   "para": "Vault identifiers, keys and private links are left out.",
+   "hash": "2e692389cedc"
+  }
+ }
+}

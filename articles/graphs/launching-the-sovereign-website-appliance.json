@@ -1,0 +1,106 @@
+{
+  "slug": "launching-the-sovereign-website-appliance",
+  "teaser": "The Kickstarter plan: a sovereign website on a Raspberry Pi or a tablet, five tiers from £50 to £1,000, local AI on the Pro tiers.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Launch Sovereign Website on Kickstarter as an appliance, a sovereign website on a Raspberry Pi or an Android tablet the owner holds, the Pro tiers running a local AI model that can build the site on the device and run other tasks, in five tiers from £50 to £1,000, the Pi cheaper than the tablet at each level, the UK as the base goal and countries as stretch goals, launching alone on open source.",
+  "nodes": [
+    {
+      "id": "appliance",
+      "label": "The appliance",
+      "kind": "concept",
+      "summary": "A site on a device you hold."
+    },
+    {
+      "id": "tiers",
+      "label": "Five tiers",
+      "kind": "artefact",
+      "summary": "£50 to £1,000."
+    },
+    {
+      "id": "ondevice",
+      "label": "Local AI on the Pro tiers",
+      "kind": "concept",
+      "summary": "Builds the site there."
+    },
+    {
+      "id": "pi",
+      "label": "A Raspberry Pi as a host",
+      "kind": "method",
+      "summary": "More than one host."
+    },
+    {
+      "id": "goals",
+      "label": "The UK first, then countries",
+      "kind": "method",
+      "summary": "All-or-nothing."
+    },
+    {
+      "id": "alone",
+      "label": "Launch alone",
+      "kind": "claim",
+      "summary": "Partner later."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tiers",
+      "to": "appliance",
+      "rel": "depends-on"
+    },
+    {
+      "from": "ondevice",
+      "to": "appliance",
+      "rel": "extends"
+    },
+    {
+      "from": "pi",
+      "to": "appliance",
+      "rel": "extends"
+    },
+    {
+      "from": "goals",
+      "to": "tiers",
+      "rel": "depends-on"
+    },
+    {
+      "from": "alone",
+      "to": "appliance",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-launch-plan-in-eleven-turns",
+      "what-is-a-sovereign-website",
+      "a-website-with-a-team-inside",
+      "your-website-from-a-vault",
+      "native-apps-by-agents",
+      "sovereign-websites-the-investment-case",
+      "watch-your-website-being-built"
+    ],
+    "pages": [],
+    "sites": [
+      "https://sovereignwebsite.ai/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "That changes what the device is. It is not only where the site lives; it is where the site can be made.",
+      "why": "Dinis."
+    },
+    {
+      "text": "So the honest design is that the Pi is a host, not the only host",
+      "why": "Dinis."
+    }
+  ],
+  "figures": [
+    {
+      "file": "lsa-tiers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lsa-tiers.webp",
+      "caption": "Five tiers: a £50 supporter, then a Raspberry Pi or a tablet, the Pro tiers with local AI models.",
+      "kind": "concept"
+    }
+  ]
+}

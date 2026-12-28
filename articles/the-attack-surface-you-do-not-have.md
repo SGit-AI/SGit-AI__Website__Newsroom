@@ -115,6 +115,9 @@ Site & engineering[This article as a graph →](graphs.md#the-attack-surface-you
 
 ### Continued by
 
+- [If I were a CISO today: security is the function at the intersection, the first responder with access to everyone, and now it has the energy and the budget to remap how the business works](if-i-were-a-ciso-today.md) First responder, access to everyone, aligned with the business, and the weather has changed: why a CISO should lead the remapping of how a business works.
+- [No tech stack to maintain: it is not that there is no backend, it is that the only code you own is HTML, CSS and JavaScript, with every other primitive rented as a commodity or run in the user's browser over encrypted vaults](no-tech-stack-to-maintain.md) Not no backend: no tech stack of your own. Only HTML, CSS and JavaScript; every other primitive rented or run in the browser over vaults.
+- [Selling less code: the economics of customised open source, where the customer pays for the features they use, the maker certifies what it ships, and the pipeline is finally tied to revenue](selling-less-code.md) The economics of customised open source: the customer pays for the features they use, the maker certifies it, and the pipeline is tied to revenue.
 - [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](the-key-is-not-the-risk.md) Credential injection for AI agents is a good pattern; the first question is still what an attacker can make the agent do.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -122,6 +125,8 @@ Site & engineering[This article as a graph →](graphs.md#the-attack-surface-you
 Article No. 243 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=243)
 
 **Posting this article on LinkedIn?** The cover is [the-attack-surface-you-do-not-have.jpg](banners/the-attack-surface-you-do-not-have.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (131 of 150 characters): The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

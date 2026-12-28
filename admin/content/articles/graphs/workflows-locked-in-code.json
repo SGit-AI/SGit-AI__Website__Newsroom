@@ -1,0 +1,91 @@
+{
+ "slug": "workflows-locked-in-code",
+ "teaser": "A CRM for every cell on the file system, CRMs of CRMs, and workflows locked in code, so an agent finds no path to send an email outside the flow.",
+ "topics": [
+  "agents-and-policy",
+  "site-and-engineering"
+ ],
+ "core_idea": "A CRM for every cell uses the file system as its database, sgit vaults with version control and behaviour policies; it is an issue tracker for a cell's traffic and hand-overs; it should be fractal, CRMs of CRMs; and its workflows must be state machines enforced by the component that holds the power, so a tricked or over-enthusiastic agent has no path outside the flow: assurance, not a guarantee, now cheap because agents write the code.",
+ "nodes": [
+  {
+   "id": "files",
+   "label": "The file system is the database",
+   "kind": "concept",
+   "summary": "Issues-FS, Email-FS and Messaging-FS in sgit vaults."
+  },
+  {
+   "id": "tracker",
+   "label": "A CRM is an issue tracker",
+   "kind": "claim",
+   "summary": "Contacts, issues, activities, logging, workflows."
+  },
+  {
+   "id": "fractal",
+   "label": "CRMs of CRMs",
+   "kind": "concept",
+   "summary": "A mini cell feeds a cell, a team, the organisation."
+  },
+  {
+   "id": "lanes",
+   "label": "Specific lanes and paths",
+   "kind": "claim",
+   "summary": "Agents have a wider range than people."
+  },
+  {
+   "id": "code",
+   "label": "Lock the workflow in code",
+   "kind": "method",
+   "summary": "The gateway enforces the state machine; the drafting agent holds no key."
+  },
+  {
+   "id": "assurance",
+   "label": "Assurance, not a guarantee",
+   "kind": "claim",
+   "summary": "A control outside the grant, not proof against every failure."
+  },
+  {
+   "id": "before",
+   "label": "Codifying used to be too costly",
+   "kind": "example",
+   "summary": "Generic platforms instead; now agents write the code."
+  },
+  {
+   "id": "view",
+   "label": "The view makes rules visible",
+   "kind": "claim",
+   "summary": "People see states, paths and who signs next."
+  }
+ ],
+ "edges": [
+  {
+   "from": "files",
+   "to": "tracker",
+   "rel": "produces"
+  },
+  {
+   "from": "tracker",
+   "to": "fractal",
+   "rel": "extends"
+  },
+  {
+   "from": "lanes",
+   "to": "code",
+   "rel": "leads-to"
+  },
+  {
+   "from": "code",
+   "to": "assurance",
+   "rel": "produces"
+  },
+  {
+   "from": "before",
+   "to": "code",
+   "rel": "example-of"
+  },
+  {
+   "from": "code",
+   "to": "view",
+   "rel": "leads-to"
+  }
+ ]
+}

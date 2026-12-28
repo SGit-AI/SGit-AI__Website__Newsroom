@@ -1,0 +1,223 @@
+{
+  "slug": "the-image-is-the-invitation",
+  "teaser": "ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.",
+  "topics": [
+    "vaults-and-method"
+  ],
+  "core_idea": "A picture that carries a secret also has to tell the person who receives it what it is, what to do and where to start; ChatGPT's offline SGit Send Studio designs that cover, with five recipient jobs, a Discreet label, 23 illustrated designs whose colours hold two bits a mark, an identification strip and honest limits, and it pairs with the newsroom's error-corrected ribbon as the channel underneath.",
+  "nodes": [
+    {
+      "id": "invite",
+      "label": "The image is the invitation",
+      "kind": "concept",
+      "summary": "What did I receive, what do I do, where do I start."
+    },
+    {
+      "id": "zones",
+      "label": "Five zones on every card",
+      "kind": "method",
+      "summary": "Brand, job, picture, instructions, strip."
+    },
+    {
+      "id": "jobs",
+      "label": "Five jobs and Discreet",
+      "kind": "example",
+      "summary": "Key, message, Gmail, reset, something for you."
+    },
+    {
+      "id": "bytes",
+      "label": "Four colours, two bits a mark",
+      "kind": "method",
+      "summary": "Byte 103 is 0xE4 in petals and rings."
+    },
+    {
+      "id": "strip",
+      "label": "The reading strip",
+      "kind": "artefact",
+      "summary": "32 marks, 8 public bytes, no error correction."
+    },
+    {
+      "id": "jpeg",
+      "label": "4 KiB breaks under JPEG",
+      "kind": "claim",
+      "summary": "Thousands of bytes lost after 60% and JPEG 70."
+    },
+    {
+      "id": "ribbon",
+      "label": "Our ribbon is the channel",
+      "kind": "artefact",
+      "summary": "Reed-Solomon through JPEG 50 and resizing."
+    },
+    {
+      "id": "both",
+      "label": "Cover on top, ribbon underneath",
+      "kind": "question",
+      "summary": "Two halves of one product."
+    }
+  ],
+  "edges": [
+    {
+      "from": "invite",
+      "to": "zones",
+      "rel": "produces"
+    },
+    {
+      "from": "zones",
+      "to": "jobs",
+      "rel": "depends-on"
+    },
+    {
+      "from": "zones",
+      "to": "bytes",
+      "rel": "depends-on"
+    },
+    {
+      "from": "bytes",
+      "to": "strip",
+      "rel": "leads-to"
+    },
+    {
+      "from": "bytes",
+      "to": "jpeg",
+      "rel": "leads-to"
+    },
+    {
+      "from": "jpeg",
+      "to": "ribbon",
+      "rel": "contrasts"
+    },
+    {
+      "from": "ribbon",
+      "to": "both",
+      "rel": "leads-to"
+    },
+    {
+      "from": "invite",
+      "to": "both",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-qr-code-for-copy-and-paste",
+      "move-the-qr-code-not-the-key",
+      "a-secret-is-a-qr-code"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Our ribbon is a channel: it gets the bytes across. It says nothing to the person holding it. ChatGPT designed the envelope.",
+      "why": "The difference between the two builds."
+    },
+    {
+      "text": "A picture cannot start an app on its own.",
+      "why": "Why the reader needs a known address."
+    }
+  ],
+  "figures": [
+    {
+      "file": "sst-cards.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-cards.webp",
+      "caption": "Five cards, five jobs: a key, a Gmail password, a message, a discreet card, a reset; bottom right, the web concept.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-studio.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-studio.webp",
+      "caption": "Studio: pick what the recipient should see, the artwork, theme, palette, sample size and where to open it.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-gmail.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-gmail.webp",
+      "caption": "Choose Gmail password and the Studio warns that anyone can see it is for Gmail, and suggests Discreet.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-where.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-where.webp",
+      "caption": "The same Saturn card twice: open it in the offline Studio, or a website concept marked not live.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-open.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-open.webp",
+      "caption": "Open: drop a Studio PNG or try a sample; when the sample bytes match, Preview message shows a fictional note.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-onebyte.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-onebyte.webp",
+      "caption": "Byte 103 is 0xE4 in both: four petals on Blossom, four tiles on Saturn's rings; the art changes, the value does not.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-lab.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-lab.webp",
+      "caption": "Lab: Saturn at 256 B reads back exactly; Blossom at 4 KiB after 60% and JPEG 70 loses 3,136 of 4,096 bytes.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-strip.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-strip.webp",
+      "caption": "32 marks in 4 colours are 8 public bytes: id, version, design, theme, palette, size, label and a checksum.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-collections.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-collections.webp",
+      "caption": "Nature, Life and Space: 18 designs, each carrying the same 256 test bytes in wing cells, petals, rings or stars.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-moods.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-moods.webp",
+      "caption": "One design, three moods: Monarch and Saturn in their own palette, Daylight and Night, with the same bytes.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-theme-pick.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-theme-pick.webp",
+      "caption": "Compare themes: Saturn in Signature, Daylight and Night, each at 256 B; choosing one resets the palette.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-gallery.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-gallery.webp",
+      "caption": "Gallery: all 23 designs, filtered by collection, each with its default palette; pick one to go back to Studio.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-demos.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-demos.webp",
+      "caption": "The four earlier studies: formats, themes, nature, and life and space, each with sample size and palette controls.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-formats.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-formats.webp",
+      "caption": "The first study: five layouts for a key, a wrapped key and a long message; denser data, finer marks.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-classic.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-classic.webp",
+      "caption": "The Classic five in Studio, Paper, Pulse and Terminal: one 256-byte sample in 20 framings.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-phone.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-phone.webp",
+      "caption": "At phone width: Studio, Open and Lab, one column each, with the tabs along the top.",
+      "kind": "1600"
+    },
+    {
+      "file": "sst-vs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sst-vs.webp",
+      "caption": "Our strip moves real bytes through JPEG; ChatGPT's Studio makes the picture explain itself. One product needs both.",
+      "kind": "1600"
+    }
+  ]
+}

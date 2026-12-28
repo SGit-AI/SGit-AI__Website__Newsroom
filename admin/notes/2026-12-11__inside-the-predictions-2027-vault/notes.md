@@ -1,0 +1,3 @@
+# inside-the-predictions-2027-vault
+
+Written from the Predictions 2027 cell's files on 11 December 2026: the vault's README.md and the cell's tools/build_vault.py (layout), the app's index.html (views), schema/vocabulary.json, graphs/all.ttl (14,451 triples, recounted with rdflib) and graphs/sparql/, analysis/README.md and the files it lists, now.md (rerun steps), cell.json (vault id, public read key, 107 image calls, about 4.25 US dollars), video/README.md, visuals/infographics/README.md, and the cell's brief (budget and copyright rules, admin/notes/2026-12-11__predictions-2027/brief.md). Only the public read key appears. The image is one of the cell's infographics. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

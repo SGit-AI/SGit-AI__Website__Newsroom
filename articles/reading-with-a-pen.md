@@ -100,6 +100,11 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#reading
 
 ### Continued by
 
+- [From squiggles to a book: I mark a printed copy of my book with a pen, agents read my notes and apply them to a book that is built as code, and that is what Agile Cells for authors look like](squiggles-to-a-book.md) From squiggles to a book: a pen on a printed copy, agents that apply the notes to a book built as code. Agile Cells for authors.
+- [AI slop is not journalism: a fair challenge to my Gen ZX journalists post, and my answer, that agents should change how journalists work and think, the way the laptop and the phone did, with the journalist in charge](slop-is-not-journalism.md) AI slop is not journalism. A fair challenge, answered: agents should change how journalists work and think, with the journalist in charge.
+- [143 notes in a day: how my pen on a printed release candidate became a record, decisions with their provenance, a review hub and a plan for the next candidate, read by agents](a-pen-on-a-release-candidate.md) 143 notes in a day: how a pen on a printed release candidate became a record, decisions with provenance and a review hub, read by agents.
+- [A composer's agent: a plan to read a piano score from a PDF into Sibelius, then the composer's own handwriting, with MusicXML in the middle and a check by rendering back](a-composers-agent.md) A composer's agent: a plan to read a piano PDF into Sibelius, then the composer's handwriting, with MusicXML in the middle and a check.
+- [The book of the talk by morning: RC1 of The Ultimate Insider, written from the record, read cold by a second team, with a companion PDF that turns reviews into tick boxes](the-book-of-the-talk-and-its-companion.md) Two agent teams, one night: RC1 of the book of The Ultimate Insider, a cold read by a team that knew only the record, and a companion PDF of tick boxes.
 - [A pen and a key: a place on every page to mark it, comment on it and tell the newsroom, and a browser key that pki.sgit.ai vouches for, so a note can be checked as mine](a-pen-and-a-key.md) Every article now has a Pen to mark it, comment and tell the newsroom, and a browser key pki.sgit.ai vouches for signs each note as mine.
 - [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](jobs-that-never-scaled.md) What never scaled is on-demand expertise: the before and after the meeting. Agents can now carry them, for any expert, anywhere.
 - [You are a developer, you just do not call it that: what every GenAI founder I know does all day, the sausage factory they never saw, and why the book may be called Generation ZX Founders](you-are-a-developer.md) Every GenAI founder I know is a developer and does not think so. They never saw the sausage factory. So the book may be Generation ZX Founders.
@@ -109,6 +114,8 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#reading
 Article No. 210 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=210)
 
 **Posting this article on LinkedIn?** The cover is [reading-with-a-pen.jpg](banners/reading-with-a-pen.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (117 of 150 characters): Reading with a pen again: I mark the printed page, photograph it, and an agent does the part that always made me stop
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

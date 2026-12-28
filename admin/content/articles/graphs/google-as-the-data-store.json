@@ -1,0 +1,25 @@
+{
+ "slug": "google-as-the-data-store",
+ "teaser": "Google as the data store: sign in with Google, keep data in the person's own Drive, run no backend, and state the limits plainly.",
+ "topics": ["site-and-engineering"],
+ "core_idea": "Google sign-in plus Drive app data and app-created files give a static site a login and private storage with no backend; for this case it does the vault's job for now.",
+ "nodes": [
+  {"id": "pat", "label": "The pattern", "kind": "method", "summary": "Static site, token in memory, two APIs."},
+  {"id": "scopes", "label": "Five scopes", "kind": "artefact", "summary": "Two narrow Drive scopes."},
+  {"id": "vault", "label": "Vaults, later", "kind": "claim", "summary": "A vault inside Drive is planned."},
+  {"id": "oss", "label": "Use what fits", "kind": "concept", "summary": "The open source lesson."},
+  {"id": "lim", "label": "The limits", "kind": "question", "summary": "Google can read the answers today."}
+ ],
+ "edges": [
+  {"from": "scopes", "to": "pat", "rel": "depends-on"},
+  {"from": "vault", "to": "pat", "rel": "extends"},
+  {"from": "oss", "to": "vault", "rel": "answers"},
+  {"from": "lim", "to": "pat", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["digital-me-free-and-open", "omkneehealth-go-to-market"]
+ },
+ "quotes": [
+  {"text": "You do not push the technology you are working on into every solution; you look for the approach that fits.", "why": "The open source lesson."}
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "open-ontologies-reviewed",
+ "teaser": "Open Ontologies brings plan, apply and rollback to ontologies, with proofs a separate checker verifies: where it meets our ideas, and how to integrate.",
+ "topics": [
+  "agents-and-policy",
+  "site-and-engineering"
+ ],
+ "core_idea": "Open Ontologies brings infrastructure-style change management to RDF and OWL ontologies and writes certificates a separate Lean 4 checker verifies without trusting the engine, our own test for a control; it is built and published with tests on its own words and an honest trusted computing base; its apply is not an enforced approval gate, so we would integrate its plan, certificate and checker as states in a workflow locked in code, with a signed approval, a gateway and a behaviour policy for its tools.",
+ "nodes": [
+  {
+   "id": "what",
+   "label": "A Terraform for ontologies",
+   "kind": "concept",
+   "summary": "Plan, apply, drift and rollback for RDF and OWL."
+  },
+  {
+   "id": "901",
+   "label": "One triple, 901 consequences",
+   "kind": "example",
+   "summary": "Blast radius zero, re-measured by a test."
+  },
+  {
+   "id": "proof",
+   "label": "A proof checked without trust",
+   "kind": "method",
+   "summary": "Certificates as files, a Lean 4 checker sharing no code."
+  },
+  {
+   "id": "honest",
+   "label": "Honest about its limits",
+   "kind": "claim",
+   "summary": "Almost none of the engine verified, and it says which pieces carry the weight."
+  },
+  {
+   "id": "published",
+   "label": "Its words are tested",
+   "kind": "method",
+   "summary": "README, tool reference, figures and CI gates checked by tests."
+  },
+  {
+   "id": "align",
+   "label": "Close to our ideas",
+   "kind": "claim",
+   "summary": "A control outside the grant, provenance, determinism, agents that propose."
+  },
+  {
+   "id": "gate",
+   "label": "The gap is the gate",
+   "kind": "claim",
+   "summary": "Apply is not an enforced approval step; force mode is the caller's choice."
+  },
+  {
+   "id": "integrate",
+   "label": "States in a locked workflow",
+   "kind": "method",
+   "summary": "Plan, certificate, checker, signed approval, gateway, vault."
+  }
+ ],
+ "edges": [
+  {
+   "from": "what",
+   "to": "901",
+   "rel": "example-of"
+  },
+  {
+   "from": "what",
+   "to": "proof",
+   "rel": "extends"
+  },
+  {
+   "from": "proof",
+   "to": "align",
+   "rel": "produces"
+  },
+  {
+   "from": "honest",
+   "to": "published",
+   "rel": "extends"
+  },
+  {
+   "from": "gate",
+   "to": "integrate",
+   "rel": "leads-to"
+  },
+  {
+   "from": "align",
+   "to": "integrate",
+   "rel": "leads-to"
+  }
+ ]
+}

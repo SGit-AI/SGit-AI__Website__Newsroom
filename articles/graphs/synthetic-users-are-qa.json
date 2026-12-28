@@ -1,0 +1,145 @@
+{
+  "slug": "synthetic-users-are-qa",
+  "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "Synthetic users are QA acting as the user: beyond running against a website they replay known bugs and vulnerabilities, check and illustrate documentation, guide readers and rehearse outreach, with personas defined by behaviour as well as role, each carrying a temporary key pair signed by its creator so synthetic traffic is identified and its origin known.",
+  "nodes": [
+    {
+      "id": "su",
+      "label": "Synthetic users",
+      "kind": "concept",
+      "summary": "Invented visitors driving a real browser."
+    },
+    {
+      "id": "qa",
+      "label": "QA writes the briefs",
+      "kind": "method",
+      "summary": "Personas checked against real users."
+    },
+    {
+      "id": "jobs",
+      "label": "Nine jobs",
+      "kind": "claim",
+      "summary": "From confusion to calibration."
+    },
+    {
+      "id": "axes",
+      "label": "Behaviour axes",
+      "kind": "concept",
+      "summary": "Technical, hurried, worried, usability first."
+    },
+    {
+      "id": "key",
+      "label": "A key per synthetic user",
+      "kind": "method",
+      "summary": "Temporary, signed by its creator."
+    },
+    {
+      "id": "free",
+      "label": "Free tier with Google sign-in",
+      "kind": "question",
+      "summary": "Mapped by synthetic users first."
+    }
+  ],
+  "edges": [
+    {
+      "from": "qa",
+      "to": "su",
+      "rel": "produces"
+    },
+    {
+      "from": "su",
+      "to": "jobs",
+      "rel": "leads-to"
+    },
+    {
+      "from": "axes",
+      "to": "su",
+      "rel": "extends"
+    },
+    {
+      "from": "key",
+      "to": "su",
+      "rel": "depends-on"
+    },
+    {
+      "from": "su",
+      "to": "free",
+      "rel": "answers"
+    }
+  ],
+  "links": {
+    "articles": [
+      "synthetic-users-for-your-website",
+      "agents-are-not-people",
+      "poppy-and-mizal",
+      "pki-everywhere",
+      "google-as-the-data-store",
+      "keys-after-payment"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Synthetic users test the product; a live check tests the place it runs.",
+      "why": "Inside the no-server studio."
+    },
+    {
+      "text": "They find what is broken; people find what is confusing",
+      "why": "How to help."
+    },
+    {
+      "text": "unique among all Google Accounts and never reused",
+      "why": "Google Identity documentation."
+    }
+  ],
+  "figures": [
+    {
+      "file": "su-n-queue.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-n-queue.webp",
+      "caption": "Six invented visitors queue at a shop door, each with a name badge and a small key. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "su-jobs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-jobs.webp",
+      "caption": "Nine jobs for a synthetic user; running against the website is only the first.",
+      "kind": "1600"
+    },
+    {
+      "file": "su-n-manual.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-n-manual.webp",
+      "caption": "A small tester walks a manual, photographing each step and flagging where the path breaks. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "su-axes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-axes.webp",
+      "caption": "Two of the axes a persona needs besides its role: how technical, and security against getting the file across.",
+      "kind": "1600"
+    },
+    {
+      "file": "su-keys.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-keys.webp",
+      "caption": "A creator signs each synthetic user's temporary key; the key says where it ran and whose it is.",
+      "kind": "1600"
+    },
+    {
+      "file": "su-n-seal.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-n-seal.webp",
+      "caption": "An inspector seals a card for each small tester before it leaves by one of three doors. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "su-free.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/su-free.webp",
+      "caption": "A free start behind Google sign-in, files in the user's own Drive, and the top-up when it feels fair.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "the-picture-is-the-label",
+ "teaser": "What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "A classification label helps when the person can see it, so draw it as a picture from the same signed data that the machine reads, and anybody can check that the two agree.",
+ "nodes": [
+  {"id": "names", "label": "Final, final revised", "kind": "example", "summary": "The file name carries the version."},
+  {"id": "meta", "label": "The label is in the metadata", "kind": "claim", "summary": "People do not see it."},
+  {"id": "paper", "label": "Cover sheets and traffic lights", "kind": "example", "summary": "Colours that people know."},
+  {"id": "label", "label": "The picture is the label", "kind": "concept", "summary": "What, which version, for whom, until when."},
+  {"id": "same", "label": "The person and the machine read the same", "kind": "claim", "summary": "The rule for every format."},
+  {"id": "redraw", "label": "Draw it again and compare", "kind": "method", "summary": "The check that anybody can do."},
+  {"id": "proto", "label": "The prototype", "kind": "artefact", "summary": "Make a label, change it, check it."},
+  {"id": "outside", "label": "What can be on the outside?", "kind": "question", "summary": "The front is public."},
+  {"id": "two", "label": "One label outside, one inside", "kind": "method", "summary": "For what is confidential."},
+  {"id": "agent", "label": "Instructions for an agent", "kind": "artefact", "summary": "Six steps to copy."}
+ ],
+ "edges": [
+  {"from": "names", "to": "label", "rel": "leads-to"},
+  {"from": "meta", "to": "label", "rel": "contrasts"},
+  {"from": "paper", "to": "label", "rel": "leads-to"},
+  {"from": "label", "to": "same", "rel": "leads-to"},
+  {"from": "same", "to": "redraw", "rel": "produces"},
+  {"from": "proto", "to": "redraw", "rel": "example-of"},
+  {"from": "label", "to": "outside", "rel": "leads-to"},
+  {"from": "two", "to": "outside", "rel": "answers"},
+  {"from": "agent", "to": "label", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["what-could-an-encrypted-picture-look-like", "here-are-my-keys", "two-people-start-with-a-picture"]
+ },
+ "quotes": [
+  {"text": "What the person sees and what the machine reads have to be the same thing.", "why": "The rule for every format."},
+  {"text": "A label in the metadata is for machines.", "why": "Why a picture."}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "two-loops-in-this-newsroom",
+ "teaser": "The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "This newsroom runs a work loop and a rule loop. Rules wired into the pipeline held; a rule that was only written broke in three days. Read as an insurer would, the record has gaps, starting with the editor's own approval.",
+ "nodes": [
+  {"id": "work-loop", "label": "The work loop", "kind": "method", "summary": "Draft, checks on the agent machine, checks on GitHub, repair, release."},
+  {"id": "rule-loop", "label": "The rule loop", "kind": "method", "summary": "A correction becomes a note, a script or a gate."},
+  {"id": "six", "label": "Six corrections that became rules", "kind": "example", "summary": "Captions, versions, one writer, full history, wording, commit on a pass."},
+  {"id": "alarm", "label": "An alarm is not a lock", "kind": "claim", "summary": "A check that warns lets the draft through."},
+  {"id": "december", "label": "181 pushes in December", "kind": "example", "summary": "156 went through, 14 were stopped before release, 11 failed at publishing."},
+  {"id": "override", "label": "A routine override", "kind": "example", "summary": "An exception used in 29 of 79 commits."},
+  {"id": "approval", "label": "The editor's unsigned approval", "kind": "claim", "summary": "Agents sign every commit; the approval is a note typed by the agent."},
+  {"id": "record", "label": "Our record against nine fields", "kind": "artefact", "summary": "Two yes, five partly, two no."}
+ ],
+ "edges": [
+  {"from": "six", "to": "rule-loop", "rel": "example-of"},
+  {"from": "december", "to": "work-loop", "rel": "example-of"},
+  {"from": "alarm", "to": "work-loop", "rel": "extends"},
+  {"from": "override", "to": "alarm", "rel": "example-of"},
+  {"from": "approval", "to": "record", "rel": "leads-to"},
+  {"from": "rule-loop", "to": "work-loop", "rel": "extends"},
+  {"from": "record", "to": "rule-loop", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-record-behind-a-rule", "one-writer-one-key", "how-a-memo-becomes-a-release", "every-rule-needs-a-control", "reviews-on-the-record", "how-a-journalist-agent-publishes-here"]
+ },
+ "quotes": [
+  {"text": "A written rule is a line in the prompt.", "why": "Our own newsroom as the test of our own claim."},
+  {"text": "A control whose exception is used that often is a manual check with a good label.", "why": "What an override rate shows."}
+ ]
+}

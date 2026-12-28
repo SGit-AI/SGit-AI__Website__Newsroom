@@ -1,0 +1,97 @@
+{
+  "slug": "government-the-school",
+  "teaser": "Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy"
+  ],
+  "core_idea": "Government cannot match private-sector pay but can offer mandate, access, responsibility and scale; with AI taking the mechanical part of entry work and agents making onboarding and handover cheap, government can hire more people earlier, give them real work, expect them to move on and keep their work, forming the next generation of leaders.",
+  "nodes": [
+    {
+      "id": "do-more-not-cut",
+      "label": "Do more, not cut",
+      "kind": "claim",
+      "summary": "In government the work never ends, so AI is a way to do more of it, not to cut people."
+    },
+    {
+      "id": "interesting-entry-jobs",
+      "label": "Interesting entry jobs",
+      "kind": "claim",
+      "summary": "AI takes the mechanical part of entry work; the person starts with the work that teaches."
+    },
+    {
+      "id": "government-as-school",
+      "label": "Government as the school",
+      "kind": "concept",
+      "summary": "Government forms the next generation by offering mandate, access, responsibility and scale instead of pay."
+    },
+    {
+      "id": "cheap-handover",
+      "label": "Cheap onboarding and handover",
+      "kind": "method",
+      "summary": "Work written down as it happens and handed over by debrief makes joining and leaving fast."
+    },
+    {
+      "id": "public-service-deal",
+      "label": "The public-service deal",
+      "kind": "concept",
+      "summary": "Hire more people earlier, with AI from day one, a mandate, and a handover that keeps their work."
+    }
+  ],
+  "edges": [
+    {
+      "from": "do-more-not-cut",
+      "to": "government-as-school",
+      "rel": "leads-to"
+    },
+    {
+      "from": "interesting-entry-jobs",
+      "to": "government-as-school",
+      "rel": "leads-to"
+    },
+    {
+      "from": "cheap-handover",
+      "to": "public-service-deal",
+      "rel": "depends-on"
+    },
+    {
+      "from": "government-as-school",
+      "to": "public-service-deal",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "more-roles-not-fewer",
+      "generation-zx",
+      "where-are-the-gen-zx-journalists",
+      "the-cell-is-the-unit",
+      "start-stop-slow-down",
+      "compaction-we-control",
+      "the-licence-agent"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.civilserviceworld.com/professions/article/uncompetitive-tech-salaries-hindering-recruitment-and-retention-and-missions",
+      "https://www.instituteforgovernment.org.uk/explainer/staff-turnover-civil-service"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "now stands about 19% below where it would be",
+      "why": "Stanford Digital Economy Lab, August 2026 update, quoted in the article."
+    },
+    {
+      "text": "We cannot pay you what the private sector can.",
+      "why": "The article, Government as the school."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gv-deal.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gv-deal.webp",
+      "caption": "What government cannot offer, what it can, and what agents change about joining and leaving.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+636 graphs, 5178 nodes, 4586 edges, 1527 quotes
+   0  ids are unique []
+   0  every edge joins two nodes that exist []
+   0  no edge from a node to itself []
+   0  no edge twice []
+   2  every node is on an edge ['fund-it-with-time', 'gemini-on-a-workspace-account']
+  82  the graph is in one piece ['a-crm-for-us-and-our-agents', 'a-desk-anyone-can-open', 'a-directory-of-people-and-keys', 'a-home-a-cell-and-a-workplace']
+   0  depends-on never goes in a circle []
+ 245  answers ends at a question ['a-belgium-of-new-emissions', 'a-briefing-for-the-ciso-summit', 'a-call-for-help', 'a-career-website-not-a-cv']
+ 121  example-of starts at an example ['a-brain-you-arrive-at', 'a-browser-for-one', 'a-credit-score-for-agents', 'a-crm-to-run-agile-cells']
+   0  every linked article exists []
+   4  every quote is in the article, word for word ['dark-mode-and-four-more', 'selling-capabilities-not-content', 'send-with-no-server-of-ours', 'storage-you-sign-in-with']
+   0  the graph belongs to an article []
+graphs meeting the ten contracts on structure: 550
+planted: a node is lost               caught 550 of 550
+planted: an edge points at itself     caught 550 of 550
+planted: an edge is lost              caught 498 of 550
+planted: an edge is turned round      caught 0 of 550
+planted: a relation is changed        caught 0 of 550
+planted: a quote loses a word         caught 417 of 542
+planted: a link to nowhere            caught 545 of 545
+planted: two summaries are swapped    caught 0 of 550
+answers ends at: {'method': 54, 'claim': 149, 'example': 40, 'question': 76, 'concept': 60, 'artefact': 28} 407
+example-of starts at: {'example': 380, 'method': 48, 'artefact': 57, 'concept': 26, 'claim': 28, 'question': 1} 540
+pieces: {1: 554, 2: 76, 3: 6}

@@ -1,0 +1,154 @@
+{
+  "slug": "from-capital-to-talent",
+  "teaser": "Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "Capital captured value because building required it first; agents let professionals who have the problem build first, open source, and raise after, moving the balance of power to talent and treating people as the asset.",
+  "nodes": [
+    {
+      "id": "capital",
+      "label": "Value went to capital",
+      "kind": "claim",
+      "summary": "Building needed money first, so capital took the value."
+    },
+    {
+      "id": "oss",
+      "label": "Open source captured by others",
+      "kind": "example",
+      "summary": "$8.8 trillion of value; OpenSSL on $2,000 a year."
+    },
+    {
+      "id": "talent",
+      "label": "Talent first",
+      "kind": "claim",
+      "summary": "Professionals with the problem build first with agents."
+    },
+    {
+      "id": "after",
+      "label": "Raise after",
+      "kind": "method",
+      "summary": "Investors as go-to-market specialists."
+    },
+    {
+      "id": "people",
+      "label": "People are the asset",
+      "kind": "claim",
+      "summary": "For talent, people are the asset, not a cost."
+    },
+    {
+      "id": "europe",
+      "label": "Europe of small firms",
+      "kind": "example",
+      "summary": "Micro and small firms: 99% of enterprises, 49% of jobs."
+    }
+  ],
+  "edges": [
+    {
+      "from": "oss",
+      "to": "capital",
+      "rel": "example-of"
+    },
+    {
+      "from": "talent",
+      "to": "after",
+      "rel": "produces"
+    },
+    {
+      "from": "talent",
+      "to": "people",
+      "rel": "extends"
+    },
+    {
+      "from": "europe",
+      "to": "talent",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-controllable-founder",
+      "the-expert-founders",
+      "generation-zx",
+      "the-fork-next-door",
+      "sell-dont-issue",
+      "fund-it-with-time",
+      "hire-people-to-lead-the-agents",
+      "it-was-not-ai-that-took-the-musicians-money"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "For capital, people are a cost. For talent, they are the asset.",
+      "why": "The argument in one line."
+    },
+    {
+      "text": "Do not get investment before; get it after.",
+      "why": "Build first, raise after."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ct-models.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ct-models.webp",
+      "caption": "From capital to talent: raise first and hire, against build first with agents and raise after.",
+      "kind": "figure"
+    },
+    {
+      "file": "fo-commodity.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fo-commodity.webp",
+      "caption": "Who is the commodity: the performer in music and the founder in venture. A sketch of the argument, not measured.",
+      "kind": "figure"
+    },
+    {
+      "file": "ct-value.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ct-value.webp",
+      "caption": "Where the value went: open source's value, OpenSSL's donations, Elastic and AWS, and Europe's small firms.",
+      "kind": "figure"
+    },
+    {
+      "file": "fk-triangle.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fk-triangle.webp",
+      "caption": "Three corners, one exit each: founders, investors and customers around the open code. Illustrative.",
+      "kind": "figure"
+    },
+    {
+      "file": "ef-playbooks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ef-playbooks.webp",
+      "caption": "Two playbooks: the outsider who finds a gap and hires the experts, and the expert who builds with agents.",
+      "kind": "figure"
+    },
+    {
+      "file": "ef-evidence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ef-evidence.webp",
+      "caption": "What the data says about founders with experience in an industry, European startups and premature scaling.",
+      "kind": "figure"
+    },
+    {
+      "file": "zx-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zx-phases.webp",
+      "caption": "Two generations at the start of something, the one in between in a different phase, and what agents change.",
+      "kind": "figure"
+    },
+    {
+      "file": "iv-roles.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iv-roles.webp",
+      "caption": "One person, one agent team, one area: the roles I want to hire, and work we have published that shows each one.",
+      "kind": "figure"
+    },
+    {
+      "file": "si-model.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/si-model.webp",
+      "caption": "The two-part model: the investor buys the founder's shares, and the founder lends part of the proceeds to the company.",
+      "kind": "figure"
+    },
+    {
+      "file": "ft-time.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ft-time.webp",
+      "caption": "Where a founder's time comes from: time you have, time inside the job, time you negotiate and time you buy.",
+      "kind": "figure"
+    }
+  ]
+}

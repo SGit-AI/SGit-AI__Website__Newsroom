@@ -1,0 +1,34 @@
+{
+ "slug": "types-seats-and-sessions",
+ "teaser": "PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "Counting agents means counting three things separately, the role type, the seat and the session; counted that way our repositories hold about 250 role types organised into teams and assembled into agile cells, and recycling sessions while keeping every seat's role, policy and hand-over in git keeps them stable across sessions and accounts.",
+ "nodes": [
+  {"id": "correction", "label": "19 to 49, not 77", "kind": "claim", "summary": "23 policy entries were one place agent split by town."},
+  {"id": "three", "label": "Type, seat, session", "kind": "concept", "summary": "Three different things to count."},
+  {"id": "census", "label": "The census", "kind": "artefact", "summary": "124 repositories, about 250 role types, 58 cells."},
+  {"id": "org", "label": "The org chart", "kind": "artefact", "summary": "People, maestros, conductors, teams, sub-agents."},
+  {"id": "cells", "label": "Agile cells", "kind": "concept", "summary": "A team formed for a piece of work and ended after it."},
+  {"id": "multi", "label": "Agents in several cells", "kind": "example", "summary": "Seventeen agents; two sit in eight cells each."},
+  {"id": "recycle", "label": "Recycle before 300k", "kind": "method", "summary": "A hand-over at 250k, a new session by 300k."},
+  {"id": "git", "label": "The seat is a repository", "kind": "claim", "summary": "Role, policy, hand-over and key live in git."}
+ ],
+ "edges": [
+  {"from": "three", "to": "correction", "rel": "answers"},
+  {"from": "census", "to": "three", "rel": "depends-on"},
+  {"from": "org", "to": "census", "rel": "produces"},
+  {"from": "cells", "to": "org", "rel": "extends"},
+  {"from": "multi", "to": "cells", "rel": "example-of"},
+  {"from": "recycle", "to": "git", "rel": "depends-on"},
+  {"from": "git", "to": "multi", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["more-roles-not-fewer", "the-cell-is-the-unit", "the-conductors-are-conducting", "compaction-we-control", "a-crm-to-run-agile-cells", "one-person-many-accounts"],
+  "pages": [],
+  "sites": ["https://agents.sovereignweb.site/", "https://github.com/SovereignWebsite/Site__Agents__Maestro", "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition"]
+ },
+ "quotes": [
+  {"text": "The cell asks; the agent answers from its own seat.", "why": "How an agent serves several cells without losing its focus."},
+  {"text": "the seat is a repository and not a conversation", "why": "Why sessions and accounts can change under a seat."}
+ ]
+}

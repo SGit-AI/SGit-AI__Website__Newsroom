@@ -85,13 +85,17 @@ Adelina Chalmers' post on LinkedIn and its table, "5 stages of a executive minds
 
 Startups & strategyNews & evidence[This article as a graph →](graphs.md#translate-the-assumption)
 
-No other article links here yet.
+### Continued by
+
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 292 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=292)
 
 **Posting this article on LinkedIn?** The cover is [translate-the-assumption.jpg](banners/translate-the-assumption.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (147 of 150 characters): Translate the assumption, not the vocabulary: Adelina Chalmers' five stages of a CTO's mindset, what they mean for how we brief boards on php2shell
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

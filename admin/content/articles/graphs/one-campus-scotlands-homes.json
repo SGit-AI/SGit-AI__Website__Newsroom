@@ -1,0 +1,74 @@
+{
+ "slug": "one-campus-scotlands-homes",
+ "teaser": "A planned 1 GW Scottish campus, flat out, could use about as much electricity as every home in Scotland; what a young viewer asked, and the jobs.",
+ "topics": [
+  "agents-and-policy",
+  "site-and-engineering"
+ ],
+ "core_idea": "A young viewer's memory that a planned Scottish data centre would match 2.5 million homes is close: the planned 1 GW Chapelcross campus, flat out, would use 8.76 TWh, against 8.8 TWh for all Scotland's homes in 2024; it is electricity, a ceiling and a plan; her answer, using existing energy and compute, is ours; and on jobs, AI does some junior work but a person answers for it, with no promises.",
+ "nodes": [
+  {
+   "id": "viewer",
+   "label": "A young viewer's worries",
+   "kind": "example",
+   "summary": "Jobs, and AI's energy."
+  },
+  {
+   "id": "check",
+   "label": "She was close",
+   "kind": "claim",
+   "summary": "8.76 TWh flat out against 8.8 TWh for all homes."
+  },
+  {
+   "id": "campus",
+   "label": "Chapelcross, planned",
+   "kind": "example",
+   "summary": "A 1 GW planning application, not a building."
+  },
+  {
+   "id": "conditions",
+   "label": "Three conditions",
+   "kind": "method",
+   "summary": "Flat out, electricity not energy, planned."
+  },
+  {
+   "id": "answer",
+   "label": "Use what we have",
+   "kind": "claim",
+   "summary": "Existing energy and compute; code, locally."
+  },
+  {
+   "id": "jobs",
+   "label": "The jobs, honestly",
+   "kind": "claim",
+   "summary": "AI does some junior work; a person answers for it."
+  }
+ ],
+ "edges": [
+  {
+   "from": "viewer",
+   "to": "check",
+   "rel": "leads-to"
+  },
+  {
+   "from": "campus",
+   "to": "check",
+   "rel": "example-of"
+  },
+  {
+   "from": "conditions",
+   "to": "check",
+   "rel": "extends"
+  },
+  {
+   "from": "viewer",
+   "to": "answer",
+   "rel": "produces"
+  },
+  {
+   "from": "viewer",
+   "to": "jobs",
+   "rel": "leads-to"
+  }
+ ]
+}

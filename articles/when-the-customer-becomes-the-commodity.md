@@ -100,6 +100,13 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#when-t
 
 ### Continued by
 
+- [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
+- [The maker holds the customer: why supply chains controlled the product because they owned the customer, why that was rational, and why agents now let farmers and craftsmen connect directly, as value moved from capital to talent](the-maker-holds-the-customer.md) Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.
+- [From the can to the table: mapping how a farmer in Portugal could sell 400 litres of olive oil straight to the people who want it, with the law, the costs, a prototype shop and an agent team](from-the-can-to-the-table.md) 400 litres of olive oil: bulk pays €1,200 to €1,540; bottles sold direct could leave up to €7,550. The law, the costs, four routes and a prototype shop.
+- [The room is part of the show: why the value of a live performance is that every one is unique, how AI can scale the change, rehearsal and craft that keep it so, and the logistics that keep a show from reaching everyone it touched](the-room-is-part-of-the-show.md) The value of a live show is that every performance is unique. AI can scale the change, rehearsal and craft that keep it so, and the logistics behind it.
+- [Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027, I agree with four of his five calls, and the one I would bet against is accountability, because in our newsroom it already has an arrow](five-predictions-on-a-wardley-map.md) Markus Franz's Wardley map of newsroom AI and five predictions for 2027: I agree with four, and bet against accountability staying in Genesis.
+- [The £20 fee: how a subscription I was happy to pay £300 a month for lost me with three small charges, why a fine should change behaviour and never make money, and the agent that should have been looking after me](the-twenty-pound-fee.md) £300 a month, about £15 a use, two years, and three £20-sized rules that lost me. A fine should change behaviour, not make money; an agent could have kept me.
+- [Decide, then buy: deciding what to buy and buying it are two different businesses, one for explorers and villagers and one for town planners, and an open path with a better deal beats locking the customer in](decide-then-buy.md) Deciding what to buy and buying it are two businesses: custom explorer work and commodity town planner work. Give an open path and a better deal.
 - [The graph companies: many of the most valuable companies in the world are graphs, of links, people, products, payments and ontologies, and the graphs never scaled for everyone else because they were built to lock in](the-graph-companies.md) Four of the ten most valuable companies are graph companies. Graphs never scaled for everyone else because they were built to lock in. Now they can.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -107,6 +114,8 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#when-t
 Article No. 213 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=213)
 
 **Posting this article on LinkedIn?** The cover is [when-the-customer-becomes-the-commodity.jpg](banners/when-the-customer-becomes-the-commodity.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (122 of 150 characters): When the customer becomes the commodity: where your customer sits on your Wardley map, why Google and Amazon lost my trust
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

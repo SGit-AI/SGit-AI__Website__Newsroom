@@ -1,0 +1,35 @@
+{
+ "slug": "rattle-debriefed",
+ "teaser": "What Anthropic's Rattle proves and what it only trusts, ten ideas for code, graphs and decisions, and two of them tried on our own.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "When agents can write proofs and a small program can check them, a person reads the contract and not the proof. The ideas work without the language: contracts on graphs, faults planted in the checks, and every state of a decision visited before it is built.",
+ "nodes": [
+  {"id": "rattle", "label": "Rattle", "kind": "artefact", "summary": "A Rust-like language whose build fails if the code is not proved to meet its contract."},
+  {"id": "contract", "label": "The contract", "kind": "concept", "summary": "What the caller must ensure and what the function promises, read by a person."},
+  {"id": "trusted", "label": "Proved, tested, trusted", "kind": "concept", "summary": "The three kinds of support under a green build, stated in the threat model."},
+  {"id": "wrong-yes", "label": "Count the wrong yeses", "kind": "method", "summary": "591 times since 31 August that the checker accepted something it should not have."},
+  {"id": "gate", "label": "Let it guess, check the result", "kind": "claim", "summary": "Free-form work passes through one narrow gate, and the gate is what is proved."},
+  {"id": "graphs", "label": "Contracts on 636 graphs", "kind": "example", "summary": "Five drifted quotes found, and one contract of ours shown to be wrong."},
+  {"id": "planted", "label": "Planted faults", "kind": "method", "summary": "Break the work on purpose and see whether the check notices."},
+  {"id": "states", "label": "Every state of a decision", "kind": "example", "summary": "1,820 states of the check-in design, two holes, three repairs."},
+  {"id": "meaning", "label": "Does the contract say what we meant?", "kind": "question", "summary": "The part no proof answers, and where a person is needed."}
+ ],
+ "edges": [
+  {"from": "contract", "to": "rattle", "rel": "extends"},
+  {"from": "trusted", "to": "rattle", "rel": "extends"},
+  {"from": "wrong-yes", "to": "trusted", "rel": "extends"},
+  {"from": "gate", "to": "contract", "rel": "depends-on"},
+  {"from": "graphs", "to": "contract", "rel": "example-of"},
+  {"from": "planted", "to": "graphs", "rel": "extends"},
+  {"from": "states", "to": "gate", "rel": "example-of"},
+  {"from": "graphs", "to": "meaning", "rel": "leads-to"},
+  {"from": "contract", "to": "meaning", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["two-loops-in-this-newsroom", "a-check-in-for-every-account", "open-ontologies-reviewed", "case-law-for-agents", "workflows-locked-in-code", "give-your-agents-a-licence"]
+ },
+ "quotes": [
+  {"text": "The model is the heuristic. It can be creative, it can be a cheap one, and it can be wrong.", "why": "Why the gate, and not the model, is what gets proved."},
+  {"text": "The graph still has the right shape, and it now says something false.", "why": "What a check on structure cannot see."}
+ ]
+}

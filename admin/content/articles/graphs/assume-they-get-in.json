@@ -1,0 +1,34 @@
+{
+ "slug": "assume-they-get-in",
+ "teaser": "If an AI agent's credentials were exposed, what could they unlock? How we design our agents so the answer is very little.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "The right question about an exposed agent credential is what an attacker can do with it and what they find next; for most AI rollouts the answer is everything; our layers (no token in the agent, a key per session, write-only tokens, sealed keys, behaviour policies, accounts as walls, one brake, a leak scan) make it very little, and finding the secrets already exposed is the other half.",
+ "nodes": [
+  {"id": "question", "label": "What could they unlock?", "kind": "question", "summary": "Assume they get in: what do they find next?"},
+  {"id": "worse", "label": "Agents make it worse", "kind": "claim", "summary": "Over-permissioned agents and data full of secrets."},
+  {"id": "proxy", "label": "No token in the agent", "kind": "method", "summary": "A proxy adds credentials on the way out."},
+  {"id": "keys", "label": "Keys that expire", "kind": "method", "summary": "A key per session, retired at hand-over."},
+  {"id": "writeonly", "label": "Write-only tokens", "kind": "method", "summary": "A leaked token reads nothing back."},
+  {"id": "policy", "label": "A behaviour policy", "kind": "method", "summary": "What an agent may reach; deny the rest."},
+  {"id": "walls", "label": "Walls, a brake, a scan", "kind": "method", "summary": "Accounts as walls, one stop file, a leak scan."},
+  {"id": "exposed", "label": "What is already exposed", "kind": "concept", "summary": "Finding and ranking secrets across the estate."},
+  {"id": "rollouts", "label": "Safer rollouts", "kind": "method", "summary": "Six steps before connecting an assistant."}
+ ],
+ "edges": [
+  {"from": "worse", "to": "question", "rel": "answers"},
+  {"from": "proxy", "to": "worse", "rel": "answers"},
+  {"from": "keys", "to": "proxy", "rel": "extends"},
+  {"from": "writeonly", "to": "keys", "rel": "extends"},
+  {"from": "policy", "to": "worse", "rel": "answers"},
+  {"from": "walls", "to": "policy", "rel": "extends"},
+  {"from": "exposed", "to": "question", "rel": "answers"},
+  {"from": "rollouts", "to": "exposed", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["the-key-is-not-the-risk", "the-grant-not-the-prompt", "agents-have-an-identity-now", "an-inbox-only-your-agents-can-write-to", "handing-secrets-to-agents", "what-can-your-agent-reach", "one-person-many-accounts", "stopping-a-hundred-agents", "the-next-generation-of-tools", "bigid-tech-debrief"]
+ },
+ "quotes": [
+  {"text": "Anything not listed here is not allowed", "why": "The last line of every Agent Behaviour Policy."},
+  {"text": "credentials and configuration files inadvertently published in code repositories", "why": "SIS, on what an automated attack tool looks for first."}
+ ]
+}

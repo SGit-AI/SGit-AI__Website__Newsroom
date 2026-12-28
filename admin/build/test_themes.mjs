@@ -144,7 +144,7 @@ try {
             check(!m.overflow, `${look} at ${w}: nothing wider than the viewport`)
             if (w === 768) {
                 await pg.click('.nav-toggle')
-                check(await pg.evaluate(() => getComputedStyle(document.querySelector('.nav-items')).display === 'flex' && document.querySelectorAll('.nav-items .ni').length === 8), `${look} at ${w}: Menu opens the eight groups`)
+                check(await pg.evaluate(() => getComputedStyle(document.querySelector('.nav-items')).display === 'flex' && document.querySelectorAll('.nav-items .ni').length === 6), `${look} at ${w}: Menu opens the six groups`)
             }
             await ctx.close()
         }

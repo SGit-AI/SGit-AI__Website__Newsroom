@@ -1,0 +1,119 @@
+{
+  "slug": "we-already-live-there",
+  "teaser": "A reply to Vijoy Pandey's 2027 wishes: our agent teams already coordinate across accounts, people and companies, by contract, not negotiation.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "The coordinated, heterogeneous, cross-owner agent societies Vijoy Pandey predicts and wishes for in 2027 already run in our agent teams, coordinated by contract rather than negotiation: written roles and workflows, keys before work, licences that separate grant from mandate, checks outside the model and a person at each boundary; collectives already make what one session cannot, for reasons of context, quality and time; 60,160 agent commits by at least 985 named agents since 13 October, with 101 sessions committing in one hour; what is missing is a controlled equal-budget test, theory of mind, model diversity and discovery between strangers.",
+  "nodes": [
+    {
+      "id": "coordination-by-contract",
+      "label": "Coordination by contract",
+      "kind": "concept",
+      "summary": "Intent written down before work and enforced by keys, licences, CI and people, not negotiated by agents."
+    },
+    {
+      "id": "semantic-coordination",
+      "label": "Semantic coordination",
+      "kind": "concept",
+      "summary": "Pandey: connected agents must also agree on meaning, intent and trade-offs."
+    },
+    {
+      "id": "cross-owner-agents",
+      "label": "Agents across owners",
+      "kind": "claim",
+      "summary": "Our agents already work across Claude accounts, people and, with Summit Cognitive, companies."
+    },
+    {
+      "id": "grant-vs-mandate",
+      "label": "Grant versus mandate",
+      "kind": "method",
+      "summary": "A licence separates what a session can reach from what it is for."
+    },
+    {
+      "id": "checks-outside-model",
+      "label": "Checks outside the model",
+      "kind": "method",
+      "summary": "Persuasion does not move a CI check, a missing signature or an unpassed licence."
+    },
+    {
+      "id": "collectives-deliver",
+      "label": "Collectives already deliver",
+      "kind": "example",
+      "summary": "A talk in 19 hours, a 2,000-page site overnight and a 61-agent newsroom, none possible in one session."
+    },
+    {
+      "id": "context-limit",
+      "label": "One session runs out of context",
+      "kind": "claim",
+      "summary": "A long session spent 99.4% of its tokens re-reading itself; teams keep each context small."
+    }
+  ],
+  "edges": [
+    {
+      "from": "coordination-by-contract",
+      "to": "semantic-coordination",
+      "rel": "answers"
+    },
+    {
+      "from": "grant-vs-mandate",
+      "to": "coordination-by-contract",
+      "rel": "example-of"
+    },
+    {
+      "from": "checks-outside-model",
+      "to": "coordination-by-contract",
+      "rel": "example-of"
+    },
+    {
+      "from": "cross-owner-agents",
+      "to": "coordination-by-contract",
+      "rel": "depends-on"
+    },
+    {
+      "from": "context-limit",
+      "to": "collectives-deliver",
+      "rel": "leads-to"
+    },
+    {
+      "from": "collectives-deliver",
+      "to": "coordination-by-contract",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "more-roles-not-fewer",
+      "patches-in-a-vault",
+      "the-refund-desk-proof",
+      "the-licence-agent",
+      "give-your-agents-a-licence",
+      "the-conductors-are-conducting",
+      "the-cell-borrows-its-experts",
+      "the-implied-mandate"
+    ],
+    "pages": [],
+    "sites": [
+      "https://outshift.cisco.com/blog/insights/making-intelligence-collective-predictions-wishes-2027"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "connectivity alone gets us only so far",
+      "why": "Vijoy Pandey, Outshift by Cisco, 7 December 2026, quoted in the article."
+    },
+    {
+      "text": "Persuasion does not move a CI check, a missing signature or a licence that four reviewers have not passed.",
+      "why": "The article, the lessons."
+    }
+  ],
+  "figures": [
+    {
+      "file": "vp-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/vp-map.webp",
+      "caption": "His two predictions and three wishes, against what our agent teams run on 10 December 2026.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "it-was-not-ai-that-took-the-musicians-money",
+ "teaser": "Drum machines replaced players in the 1980s, and payola and three labels took the money. Suno touches commodity work; it can make musicians producers.",
+ "topics": ["news-and-evidence", "startups-and-strategy"],
+ "core_idea": "AI is not the main cause of musicians being underpaid: technology replaced players for decades and capital took most of the value; AI music touches commodity work first, and can let musicians act as producers who choose, play and are paid.",
+ "nodes": [
+  {"id": "tech", "label": "Technology replaced players before", "kind": "claim", "summary": "Drum machines and synths in the 1980s; the 1982 Musicians' Union motion."},
+  {"id": "capital", "label": "The money went to capital", "kind": "claim", "summary": "Payola, label control, and three majors with about 70% of recorded music."},
+  {"id": "census", "label": "£20,700 average music income", "kind": "example", "summary": "UK Musicians' Census 2023; 43% under £14,000 from music."},
+  {"id": "commodity", "label": "Commodity work is exposed", "kind": "claim", "summary": "Session and library work, as in the 1980s."},
+  {"id": "producer", "label": "The musician as producer", "kind": "method", "summary": "Many versions, one chosen, played by people."},
+  {"id": "share", "label": "A fair share", "kind": "claim", "summary": "Pay by use, so money reaches the people who made it."}
+ ],
+ "edges": [
+  {"from": "tech", "to": "commodity", "rel": "produces"},
+  {"from": "capital", "to": "census", "rel": "produces"},
+  {"from": "producer", "to": "share", "rel": "produces"},
+  {"from": "commodity", "to": "producer", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-jobs-were-already-going", "natal-de-elvas-the-music-video", "every-hour-is-twenty-years", "separate-ways-explained", "sellable-units"]
+ },
+ "quotes": [
+  {"text": "streaming needs a complete reset", "why": "The UK DCMS Committee, July 2021, via Music Week."},
+  {"text": "What Suno does change is the cost of a draft.", "why": "The argument in one line."}
+ ]
+}

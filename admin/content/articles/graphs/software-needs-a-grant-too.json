@@ -1,0 +1,31 @@
+{
+ "slug": "software-needs-a-grant-too",
+ "teaser": "Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Software, like agents, should have its own identities by role, run each command with a grant for that moment rather than the sum of its privileges, and carry the caller's identity through every hop by delegation, not impersonation; the principles date from 1975 and 1988, containers nearly delivered them, and agents now make containment urgent on servers and desktops alike.",
+ "nodes": [
+  {"id": "reachgrant", "label": "Reach and grant for software", "kind": "concept", "summary": "The same split we use for agents."},
+  {"id": "identities", "label": "Several identities by role", "kind": "method", "summary": "Narrow identities instead of one powerful one."},
+  {"id": "deputy", "label": "The confused deputy", "kind": "example", "summary": "Hardy, 1988: two authorities, no way to keep them apart."},
+  {"id": "delegation", "label": "Delegation, not impersonation", "kind": "method", "summary": "RFC 8693 act claim; SPIFFE workload IDs."},
+  {"id": "desktop", "label": "The uncontained desktop", "kind": "claim", "summary": "Every program is the user."},
+  {"id": "docker", "label": "The container OS that did not arrive", "kind": "example", "summary": "LinuxKit, CoreOS, RancherOS."},
+  {"id": "agents", "label": "Agents force containment", "kind": "claim", "summary": "What we build for agents fits all software."}
+ ],
+ "edges": [
+  {"from": "reachgrant", "to": "identities", "rel": "produces"},
+  {"from": "deputy", "to": "identities", "rel": "example-of"},
+  {"from": "identities", "to": "delegation", "rel": "leads-to"},
+  {"from": "desktop", "to": "reachgrant", "rel": "example-of"},
+  {"from": "docker", "to": "desktop", "rel": "contrasts"},
+  {"from": "agents", "to": "reachgrant", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["what-can-your-agent-reach", "a-grant-is-not-an-identity", "give-your-agents-a-licence", "application-behaviour-policies", "the-identity-lost-at-the-gate", "a-container-per-user", "to-focus-an-agent-contain-it"]
+ },
+ "quotes": [
+  {"text": "The compiler serves two masters and carries some authority from each to perform its respective duties. It has no way to keep them apart.", "why": "Norm Hardy, The Confused Deputy, 1988."},
+  {"text": "Every access to every object must be checked for authority.", "why": "Saltzer and Schroeder, The Protection of Information in Computer Systems, 1975."},
+  {"text": "any actions taken are being taken by A representing B", "why": "RFC 8693, section 1.1."}
+ ]
+}

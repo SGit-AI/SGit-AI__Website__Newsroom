@@ -1,0 +1,34 @@
+{
+ "slug": "start-with-the-use-case",
+ "teaser": "People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.",
+ "topics": ["startups-and-strategy", "vaults-and-method"],
+ "core_idea": "The public demand is for receiving, so the thing to lead with is a drop box on any website, with a public key behind it.",
+ "nodes": [
+  {"id": "ask", "label": "People ask how to receive", "kind": "claim", "summary": "A client, with no account, has something sensitive to hand over."},
+  {"id": "box", "label": "A drop box on any website", "kind": "artefact", "summary": "One element, and a public key."},
+  {"id": "where", "label": "Where does the file land?", "kind": "question", "summary": "The visitor should need nothing."},
+  {"id": "lane", "label": "A write-only box", "kind": "example", "summary": "RiskMandate has one today, for messages."},
+  {"id": "drive", "label": "The owner's own Drive", "kind": "method", "summary": "Documented by Google, and not tried yet."},
+  {"id": "first", "label": "We go first", "kind": "method", "summary": "Our own ten websites."},
+  {"id": "ten", "label": "Ten jobs", "kind": "concept", "summary": "Logins, papers and weaknesses first."},
+  {"id": "copy", "label": "A copy is a lead", "kind": "claim", "summary": "Somebody who takes the code has the problem."},
+  {"id": "help", "label": "We sell the help", "kind": "claim", "summary": "Set it up, brand it and look after it."}
+ ],
+ "edges": [
+  {"from": "ask", "to": "box", "rel": "leads-to"},
+  {"from": "box", "to": "where", "rel": "leads-to"},
+  {"from": "lane", "to": "where", "rel": "answers"},
+  {"from": "drive", "to": "where", "rel": "answers"},
+  {"from": "box", "to": "first", "rel": "leads-to"},
+  {"from": "box", "to": "ten", "rel": "leads-to"},
+  {"from": "ten", "to": "copy", "rel": "leads-to"},
+  {"from": "copy", "to": "help", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["what-sealed-opens-up", "pay-the-project", "send-with-no-server-of-ours", "send-it-to-somebody"]
+ },
+ "quotes": [
+  {"text": "So turn it around. The business publishes a public key, and puts a box on its site.", "why": "The drop box."},
+  {"text": "Each person who takes a copy has shown that they have the problem, and that they are able to do something about it.", "why": "Why a copy is a lead."}
+ ]
+}

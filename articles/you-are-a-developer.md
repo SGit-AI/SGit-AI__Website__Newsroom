@@ -113,6 +113,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#you-ar
 
 ### Continued by
 
+- [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](before-there-were-computer-people.md) Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.
 - [Programming, taught upside down: what Lockhart said about maths applies to code, the tools that got the loop right, and why explorer coding finally starts at the right end](programming-taught-upside-down.md) We teach programming the way Lockhart says we teach maths: concepts first. Explorer coding starts where the hook is.
 - [Reading with a pen again: I mark the printed page, photograph it, and an agent does the part that always made me stop, which changes how I read every book](reading-with-a-pen.md) Mark the printed page, photograph it, and an agent does the processing that always made me stop highlighting. The book's new name is in its margins.
 
@@ -121,6 +122,8 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#you-ar
 Article No. 209 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=209)
 
 **Posting this article on LinkedIn?** The cover is [you-are-a-developer.jpg](banners/you-are-a-developer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (131 of 150 characters): You are a developer, you just do not call it that: what every GenAI founder I know does all day, the sausage factory they never saw
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -1,0 +1,28 @@
+{
+ "slug": "digital-me-in-3d",
+ "teaser": "Two days after the first article, Digital Me has a body you turn and tap to rate 0 to 10, each rating an encrypted entry in your own Drive.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "In two days an Agile Cell of Claude and ChatGPT agents turned the health check template into a rotating Digital Me where every rating is its own encrypted entry in the user's Drive, while writing down its own gaps.",
+ "nodes": [
+  {"id": "dm", "label": "Digital Me", "kind": "artefact", "summary": "The health check template, v0.1.204."},
+  {"id": "body", "label": "A body that turns", "kind": "concept", "summary": "Front, back, inside, 2D; shape and size chosen."},
+  {"id": "scale", "label": "One 0 to 10 scale", "kind": "method", "summary": "Weakness, stiffness, pain."},
+  {"id": "entry", "label": "Every rating an entry", "kind": "method", "summary": "Encrypted in the browser, appended in your Drive."},
+  {"id": "gaps", "label": "Written-down gaps", "kind": "claim", "summary": "Data key in clear in app data; doctor link not encrypted."},
+  {"id": "cell", "label": "An Agile Cell", "kind": "example", "summary": "ChatGPT proposes, Claude reviews, scans and lands."}
+ ],
+ "edges": [
+  {"from": "dm", "to": "body", "rel": "extends"},
+  {"from": "dm", "to": "scale", "rel": "extends"},
+  {"from": "scale", "to": "entry", "rel": "produces"},
+  {"from": "entry", "to": "gaps", "rel": "extends"},
+  {"from": "cell", "to": "dm", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["digital-me-free-and-open", "chatgpt-in-the-team"]
+ },
+ "quotes": [
+  {"text": "chosen explicitly and kept in memory, no inference, no profile field", "why": "Shape and size."},
+  {"text": "Whatever the agent decrypts goes to the agent's provider.", "why": "Agent access."}
+ ]
+}

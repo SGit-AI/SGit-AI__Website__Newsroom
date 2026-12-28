@@ -1,0 +1,28 @@
+{
+ "slug": "the-maker-holds-the-customer",
+ "teaser": "Supply chains controlled the product because they owned the customer. Agents let farmers and craftsmen hold the customer, and chains compete instead.",
+ "topics": ["startups-and-strategy", "agents-and-policy"],
+ "core_idea": "The supply chain controlled the product because it alone had access to the customers, and connecting customer to maker was never in its interest; as value moved from capital to talent, agents and on-demand production now let the maker hold the customer, with supply chains competing for the product instead of controlling it.",
+ "nodes": [
+  {"id": "chain", "label": "The chain held the customer", "kind": "claim", "summary": "So it set the price and terms."},
+  {"id": "model", "label": "A model, not a conspiracy", "kind": "concept", "summary": "No interest in connecting customer and maker."},
+  {"id": "squeeze", "label": "The squeeze", "kind": "example", "summary": "Six cents a kilo for Spanish olive growers."},
+  {"id": "talent", "label": "Capital to talent", "kind": "concept", "summary": "The same shift in another industry."},
+  {"id": "ondemand", "label": "On demand", "kind": "method", "summary": "No stock in advance, no bet."},
+  {"id": "compete", "label": "Chains that compete", "kind": "claim", "summary": "For the product, not control of it."}
+ ],
+ "edges": [
+  {"from": "model", "to": "chain", "rel": "extends"},
+  {"from": "squeeze", "to": "chain", "rel": "example-of"},
+  {"from": "talent", "to": "chain", "rel": "contrasts"},
+  {"from": "ondemand", "to": "compete", "rel": "leads-to"},
+  {"from": "compete", "to": "chain", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["from-the-can-to-the-table", "from-capital-to-talent", "the-product-is-the-experiment", "a-factory-for-makers", "when-the-customer-becomes-the-commodity"]
+ },
+ "quotes": [
+  {"text": "It is not in their interest, so they will not do it.", "why": "The model."},
+  {"text": "whoever holds the customer sets the terms", "why": "The thesis."}
+ ]
+}

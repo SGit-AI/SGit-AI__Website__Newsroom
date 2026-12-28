@@ -1,0 +1,101 @@
+{
+  "slug": "the-product-is-the-experiment",
+  "teaser": "Buying direct from a maker buys a connection. The story, pay-more transparency and products made on demand, from custom labels to gift sets, are the point.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "When you buy direct from a maker the connection and the story are the product, so prices can start at a premium, transparency lets buyers pay more and see what the maker gets, and on-demand production makes every order a custom experiment; what scales is the workflow, not the volume.",
+  "nodes": [
+    {
+      "id": "story",
+      "label": "The story is the product",
+      "kind": "claim",
+      "summary": "This place, this land, this farmer."
+    },
+    {
+      "id": "good",
+      "label": "The product is that good",
+      "kind": "claim",
+      "summary": "No narrative covering for it."
+    },
+    {
+      "id": "premium",
+      "label": "Premium and transparent",
+      "kind": "method",
+      "summary": "Pay more and see what the maker gets."
+    },
+    {
+      "id": "custom",
+      "label": "Every order can be custom",
+      "kind": "artefact",
+      "summary": "Labels, sets, themes, sizes."
+    },
+    {
+      "id": "ondemand",
+      "label": "Made on demand",
+      "kind": "method",
+      "summary": "No stock, no bet."
+    },
+    {
+      "id": "workflow",
+      "label": "Scale the workflow",
+      "kind": "concept",
+      "summary": "CRM, contacts, production steps."
+    }
+  ],
+  "edges": [
+    {
+      "from": "good",
+      "to": "story",
+      "rel": "depends-on"
+    },
+    {
+      "from": "premium",
+      "to": "story",
+      "rel": "depends-on"
+    },
+    {
+      "from": "ondemand",
+      "to": "custom",
+      "rel": "produces"
+    },
+    {
+      "from": "workflow",
+      "to": "custom",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-the-can-to-the-table",
+      "the-maker-holds-the-customer",
+      "a-factory-for-makers"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "what we scale is not the volume",
+      "why": "The scale argument."
+    },
+    {
+      "text": "That is a product a supermarket cannot sell.",
+      "why": "Personal gifts from a known farmer."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pe-options.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pe-options.webp",
+      "caption": "One farmer's oil, many products: sizes, sets, custom labels, gifts and pay-more pricing, all made on demand.",
+      "kind": "1600"
+    },
+    {
+      "file": "pe-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pe-loop.webp",
+      "caption": "The experiment loop: try a product, take the orders on demand, listen to the buyers, keep what works.",
+      "kind": "1600"
+    }
+  ]
+}

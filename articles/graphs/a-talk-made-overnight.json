@@ -1,0 +1,118 @@
+{
+  "slug": "a-talk-made-overnight",
+  "teaser": "Twenty agents made the clips, a city of 7,382 commits and the deck for a Black Hat talk in one night, checked and rebuilt.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method",
+    "news-and-evidence"
+  ],
+  "core_idea": "Request F-0021 asked for short clips to open a Black Hat Europe session; about twenty agents in two cells made a 17-slide deck, four clips, Factory City and a film of the night between 03:21 and 07:01 UTC, with a fact check against the newsroom's own articles, a critic that rebuilt every release candidate byte for byte, and media kept in a vault until the owner says yes.",
+  "nodes": [
+    {
+      "id": "request",
+      "label": "Request F-0021",
+      "kind": "claim",
+      "summary": "Short clips to open topics of a Black Hat talk."
+    },
+    {
+      "id": "cell",
+      "label": "A cell staffs itself",
+      "kind": "method",
+      "summary": "A lead, a maker, an editor, advisers and a critic."
+    },
+    {
+      "id": "factcheck",
+      "label": "A fact check against our articles",
+      "kind": "example",
+      "summary": "The 9 November stop was a message, not a file."
+    },
+    {
+      "id": "critic",
+      "label": "Rebuilt byte for byte",
+      "kind": "method",
+      "summary": "Each release candidate rebuilt independently."
+    },
+    {
+      "id": "city",
+      "label": "Factory City",
+      "kind": "artefact",
+      "summary": "7,382 agent commits drawn as a city."
+    },
+    {
+      "id": "vault",
+      "label": "Media in a vault",
+      "kind": "concept",
+      "summary": "Private until the owner says yes."
+    }
+  ],
+  "edges": [
+    {
+      "from": "cell",
+      "to": "request",
+      "rel": "produces"
+    },
+    {
+      "from": "factcheck",
+      "to": "cell",
+      "rel": "extends"
+    },
+    {
+      "from": "critic",
+      "to": "cell",
+      "rel": "depends-on"
+    },
+    {
+      "from": "city",
+      "to": "cell",
+      "rel": "produces"
+    },
+    {
+      "from": "vault",
+      "to": "critic",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "governing-autonomous-agents",
+      "regulation-is-europes-superpower",
+      "classifying-our-own-control-incidents",
+      "stopping-a-hundred-agents",
+      "the-first-licences-to-operate",
+      "the-cell-is-the-unit",
+      "ask-for-another-one"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A patch, because the maker owns the film and I only advise.",
+      "why": "The designer agent, on advising rather than ordering."
+    },
+    {
+      "text": "it is not true as worded",
+      "why": "The storyteller agent, refusing a closing line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "fq-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fq-hero.webp",
+      "caption": "Factory City at 03:55 UTC on 7 December: the Black Hat team lights up on its account, one tower per agent.",
+      "kind": "figure"
+    },
+    {
+      "file": "fq-night.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fq-night.webp",
+      "caption": "132 commits in the Black Hat folder from 03:21 to 07:01 UTC, and an hour with none while the account was at its limit.",
+      "kind": "chart"
+    },
+    {
+      "file": "fq-reviews.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/fq-reviews.webp",
+      "caption": "What the reviews changed, each a signed commit: the fact check's correction is the second card.",
+      "kind": "figure"
+    }
+  ]
+}

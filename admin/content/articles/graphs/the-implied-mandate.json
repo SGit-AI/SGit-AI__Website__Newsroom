@@ -1,0 +1,28 @@
+{
+ "slug": "the-implied-mandate",
+ "teaser": "When nobody has written an agent's mandate, its reach is its mandate: map it, react, limit it with primitives held outside the model.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "The implied mandate is the reach an environment grants when no mandate is written; users start by asking what their agents can do, react, and limit it, and each limit must be a primitive with an ID and parameters so that code outside the model can enforce it.",
+ "nodes": [
+  {"id": "implied", "label": "The implied mandate", "kind": "concept", "summary": "When no mandate is written, the reach is the mandate."},
+  {"id": "journey", "label": "What can my agents do?", "kind": "method", "summary": "Map, react, limit, enforce."},
+  {"id": "primitive", "label": "Primitives with IDs", "kind": "method", "summary": "An ID and typed parameters instead of a sentence."},
+  {"id": "outside", "label": "Enforced outside the model", "kind": "claim", "summary": "Hooks, proxies, permissions and CI read the primitives."},
+  {"id": "f0027", "label": "Request F-0027", "kind": "artefact", "summary": "The mapping, asked for on 7 December, waiting on the owner."}
+ ],
+ "edges": [
+  {"from": "journey", "to": "implied", "rel": "depends-on"},
+  {"from": "primitive", "to": "journey", "rel": "extends"},
+  {"from": "outside", "to": "primitive", "rel": "depends-on"},
+  {"from": "f0027", "to": "implied", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["the-licence-agent", "documented-or-working", "governing-autonomous-agents", "see-the-storm-coming", "where-assist-becomes-execute"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "Every policy or condition is a ref to a catalogue entry by id, with params as typed fields.", "why": "The licence agent's draft second schema."},
+  {"text": "what an agent can do when the mandate matches the reach", "why": "Factory request F-0027."}
+ ]
+}

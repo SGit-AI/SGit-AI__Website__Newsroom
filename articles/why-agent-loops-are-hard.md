@@ -113,13 +113,17 @@ My two voice memos of 25 October 2026. The PHP story site's [schedule](https://p
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#why-agent-loops-are-hard)
 
-No other article links here yet.
+### Continued by
+
+- [Always-on agents at team scale: Anthropic's five primitives for an agent that sleeps and wakes, set beside the around 250 named agents six of us ran at Web Summit, and the next problems once there are many](always-on-agents-at-team-scale.md) Anthropic's five primitives for always-on agents, set beside the around 250 named agents six of us ran at Web Summit, and the next problems once there are many.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 279 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=279)
 
 **Posting this article on LinkedIn?** The cover is [why-agent-loops-are-hard.jpg](banners/why-agent-loops-are-hard.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (98 of 150 characters): Why agent loops are hard: ten agents in sequence, a schedule that has to land in the right session
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

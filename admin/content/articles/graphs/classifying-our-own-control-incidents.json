@@ -1,0 +1,30 @@
+{
+ "slug": "classifying-our-own-control-incidents",
+ "teaser": "OpenAI and MITRE's draft framework for classifying AI control incidents, tested on four of our own public cases, and why scope should be written first.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "The draft defines an AI control incident as an uninstructed action beyond authorised scope that causes harm or a control compromise, and rates actual and potential impact; every criterion refers to a scope that existed before the event, which an Agent Behaviour Policy writes down, turning potential impact into a forecast.",
+ "nodes": [
+  {"id": "incident", "label": "AI control incident", "kind": "concept", "summary": "Uninstructed, beyond scope, with harm or a control compromise."},
+  {"id": "scope", "label": "Authorised scope", "kind": "concept", "summary": "Task, owner's permission, test scope, required controls."},
+  {"id": "potential", "label": "Potential impact", "kind": "concept", "summary": "What could credibly have happened."},
+  {"id": "abp", "label": "Agent Behaviour Policy", "kind": "method", "summary": "The scope, written before."},
+  {"id": "cases", "label": "Our four cases", "kind": "example", "summary": "Classified with the draft."},
+  {"id": "boundary", "label": "Control boundary", "kind": "question", "summary": "Does a rule kept by the agent count?"}
+ ],
+ "edges": [
+  {"from": "incident", "to": "scope", "rel": "depends-on"},
+  {"from": "abp", "to": "scope", "rel": "answers"},
+  {"from": "abp", "to": "potential", "rel": "produces"},
+  {"from": "cases", "to": "incident", "rel": "example-of"},
+  {"from": "boundary", "to": "incident", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["where-assist-becomes-execute", "agents-that-retire-themselves", "a-leak-without-breaking-the-policy", "stopping-a-hundred-agents", "governing-autonomous-agents", "your-agents-logs-are-a-self-report", "a-policy-beside-the-prompt"],
+  "pages": [],
+  "sites": ["https://openai.com/index/classifying-ai-control-incidents/", "https://cdn.openai.com/pdf/classifying-ai-control-incidents-and-their-severity-a-draft-framework.pdf", "https://abp.sgit.ai/"]
+ },
+ "quotes": [
+  {"text": "access alone doesn't establish potential impact. We need evidence of a feasible path", "why": "The draft framework, Section 3."},
+  {"text": "an early proposal for discussion, not an agreed industry standard", "why": "OpenAI's announcement, 16 November 2026."}
+ ]
+}

@@ -1,0 +1,3 @@
+# my-knee-score-next-steps
+
+Source: Dinis's voice memo 16 Dec 2026. Memo transcript said MyNeScore/MyNeScan/OmniScan/Omni Health: read as My Knee Score, mykneescan.com (site footer), OmKneeHealth. 'Promptogon' read as PrompTugal; 'newsroom.sk.ai' as newsroom.sgit.ai. Indy named in memo; kept unnamed per standing rule ('Chim and his team'). Facts from the public site, privacy.html, track-progress.html and changes.json (50 latest entries, v0.1.15 to v0.1.41, 14-16 Dec), read 16 Dec 2026; public repo SovereignWebsite/Site__Health__MyKneeScore. Screenshots taken by us of the public pages. Ideas are proposals by Claude and Dinis.

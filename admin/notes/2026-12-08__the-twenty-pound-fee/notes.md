@@ -1,0 +1,3 @@
+# the-twenty-pound-fee
+
+Dinis Cruz's voice note of 10 December 2026 (admin/notes/2026-12-08__licences-v2/memo-22.md); the service is left unnamed at his request, and the figures are his own. Retention and recommendation figures: HBR (Gallo, 2014), Reichheld and Kenny 1990 (25% to 80%), Nielsen Trust in Advertising 2021 (88%), checked by the writer on 10 December 2026. The bar chart is the writer's; the three infographics were generated with Google's Nano Banana 3 through OpenRouter from the writer's prompts (memo 23), and their numbers checked against the article. The cap pricing is an illustration, not a real price list. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

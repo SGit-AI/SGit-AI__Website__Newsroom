@@ -1,0 +1,131 @@
+{
+  "slug": "the-olive-oil-tour",
+  "teaser": "Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.",
+  "topics": [
+    "startups-and-strategy",
+    "vaults-and-method"
+  ],
+  "core_idea": "Ten articles tell one story, the maker holding the customer with agents behind them, and a one-page prompt lets any fresh chat start from that understanding.",
+  "nodes": [
+    {
+      "id": "case",
+      "label": "One farmer, one can",
+      "kind": "example",
+      "summary": "400 litres of olive oil with no good way to reach buyers."
+    },
+    {
+      "id": "maker-holds",
+      "label": "The maker holds the customer",
+      "kind": "claim",
+      "summary": "Control moves to the maker when the maker holds the customer relationship."
+    },
+    {
+      "id": "factory",
+      "label": "A factory for makers",
+      "kind": "concept",
+      "summary": "The workflows around the product, sold to many makers without holding their customers."
+    },
+    {
+      "id": "team",
+      "label": "A small team of agents",
+      "kind": "method",
+      "summary": "One job each, sharing files, with a person approving."
+    },
+    {
+      "id": "memory",
+      "label": "A memory made of files",
+      "kind": "concept",
+      "summary": "Short files people choose, read and correct, not a chat history."
+    },
+    {
+      "id": "prompt",
+      "label": "The prompt",
+      "kind": "artefact",
+      "summary": "One page with the idea, its status, ten links and the rules for a debate."
+    },
+    {
+      "id": "tensions",
+      "label": "Where they disagree",
+      "kind": "question",
+      "summary": "Six places where the ten articles pull against each other."
+    }
+  ],
+  "edges": [
+    {
+      "from": "case",
+      "to": "maker-holds",
+      "rel": "leads-to"
+    },
+    {
+      "from": "maker-holds",
+      "to": "factory",
+      "rel": "leads-to"
+    },
+    {
+      "from": "factory",
+      "to": "team",
+      "rel": "depends-on"
+    },
+    {
+      "from": "team",
+      "to": "memory",
+      "rel": "depends-on"
+    },
+    {
+      "from": "memory",
+      "to": "prompt",
+      "rel": "produces"
+    },
+    {
+      "from": "prompt",
+      "to": "tensions",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-the-can-to-the-table",
+      "the-maker-holds-the-customer",
+      "what-already-exists-for-the-farmer",
+      "the-product-is-the-experiment",
+      "the-shop-that-sells-time",
+      "a-factory-for-makers",
+      "one-chat-is-one-desk",
+      "markdown-is-compression-you-control",
+      "memory-is-a-lifecycle",
+      "give-claude-its-own-account"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The olive oil is the first customer of the idea, not the whole idea.",
+      "why": "The turn from one farmer to a business."
+    },
+    {
+      "text": "This is a memory you can read, correct, copy and hand to a friend.",
+      "why": "What the prompt is for."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ot-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ot-map.webp",
+      "caption": "Ten articles in three rows: the case, the business and how it runs, with what each idea hands to the next.",
+      "kind": "1600"
+    },
+    {
+      "file": "ot-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ot-layers.webp",
+      "caption": "The same ten articles, from 138,975 tokens as web pages to 780 for the prompt that carries the argument.",
+      "kind": "1600"
+    },
+    {
+      "file": "ot-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ot-loop.webp",
+      "caption": "Files feed the prompt, the prompt starts a fresh chat, and the wrap-up comes back into the files.",
+      "kind": "1600"
+    }
+  ]
+}

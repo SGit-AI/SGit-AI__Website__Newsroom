@@ -1,0 +1,171 @@
+{
+  "slug": "one-person-many-identities",
+  "teaser": "Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.",
+  "topics": [
+    "graphs-and-knowledge",
+    "vaults-and-method"
+  ],
+  "core_idea": "Which identity I am using and where its files are stored are two separate choices, and an identity that has its own keys and can move as a file is one that I own.",
+  "nodes": [
+    {
+      "id": "many",
+      "label": "One person, many identities",
+      "kind": "concept",
+      "summary": "Some for years, some for an hour."
+    },
+    {
+      "id": "two",
+      "label": "Two choices, and not one",
+      "kind": "claim",
+      "summary": "Who I am, and where it is kept."
+    },
+    {
+      "id": "places",
+      "label": "Places to keep it",
+      "kind": "concept",
+      "summary": "Browser, Drive, vault, others."
+    },
+    {
+      "id": "tab",
+      "label": "One identity in each tab",
+      "kind": "method",
+      "summary": "Two of them side by side."
+    },
+    {
+      "id": "view",
+      "label": "The site follows the identity",
+      "kind": "concept",
+      "summary": "Language, settings, how much it shows."
+    },
+    {
+      "id": "file",
+      "label": "The identity as one file",
+      "kind": "artefact",
+      "summary": "It goes to another place or site."
+    },
+    {
+      "id": "own",
+      "label": "Sovereignty is being able to move",
+      "kind": "claim",
+      "summary": "If it stays, I am locked in."
+    },
+    {
+      "id": "keys",
+      "label": "A pair of keys for each",
+      "kind": "concept",
+      "summary": "It pins, recognises and writes."
+    },
+    {
+      "id": "easy",
+      "label": "No passphrase, for now",
+      "kind": "claim",
+      "summary": "The alternative is no key."
+    },
+    {
+      "id": "risks",
+      "label": "The risks that we accept",
+      "kind": "artefact",
+      "summary": "Said where the choice is made."
+    }
+  ],
+  "edges": [
+    {
+      "from": "two",
+      "to": "many",
+      "rel": "extends"
+    },
+    {
+      "from": "two",
+      "to": "places",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tab",
+      "to": "many",
+      "rel": "example-of"
+    },
+    {
+      "from": "view",
+      "to": "many",
+      "rel": "extends"
+    },
+    {
+      "from": "two",
+      "to": "file",
+      "rel": "leads-to"
+    },
+    {
+      "from": "file",
+      "to": "own",
+      "rel": "leads-to"
+    },
+    {
+      "from": "keys",
+      "to": "many",
+      "rel": "extends"
+    },
+    {
+      "from": "easy",
+      "to": "keys",
+      "rel": "leads-to"
+    },
+    {
+      "from": "easy",
+      "to": "risks",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "applications-with-no-back-end",
+      "sovereignty-you-can-move",
+      "storage-you-sign-in-with",
+      "pki-everywhere",
+      "a-grant-is-not-an-identity"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "An identity is more than a name. It is an angle from which you see the site.",
+      "why": "The view follows the identity."
+    },
+    {
+      "text": "It is a person with no key,",
+      "why": "The alternative to an easy key."
+    }
+  ],
+  "figures": [
+    {
+      "file": "mi-coats.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mi-coats.webp",
+      "caption": "One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "mi-two.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mi-two.webp",
+      "caption": "Four identities of one person, and the place where each one is kept.",
+      "kind": "1600"
+    },
+    {
+      "file": "mi-tabs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mi-tabs.webp",
+      "caption": "A mock-up: two tabs of the same site, and two identities of the same person.",
+      "kind": "2000"
+    },
+    {
+      "file": "mi-move.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mi-move.webp",
+      "caption": "The identity as one file: from the browser to a Drive, and to another site.",
+      "kind": "1600"
+    },
+    {
+      "file": "mi-risks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mi-risks.webp",
+      "caption": "For each place: who could read it, how it can be lost, and what it is good for.",
+      "kind": "1600"
+    }
+  ]
+}

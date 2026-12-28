@@ -1,0 +1,30 @@
+{
+ "slug": "more-you-understand-the-more-you-enjoy",
+ "teaser": "Many more shots, good games at every level, and getting better by going back to basics: why padel works, and a brief for a journal I own.",
+ "topics": ["startups-and-strategy", "site-and-engineering", "news-and-evidence"],
+ "core_idea": "Padel gives many more shots and good moments than tennis, works across levels, and rewards first principles (slower, lower, cleaner); a player needs a journal they own, in their own Google Drive, for games, thinking, pains and learning, that coaches and physios can help with and an LLM can write to after a game.",
+ "nodes": [
+  {"id": "shots", "label": "Many more shots", "kind": "claim", "summary": "81 strokes a player per match against 46."},
+  {"id": "levels", "label": "Every level", "kind": "claim", "summary": "A good game with better, equal or weaker players."},
+  {"id": "basics", "label": "Back to basics", "kind": "concept", "summary": "First principles, as in the drum video."},
+  {"id": "slower", "label": "Slower and lower", "kind": "method", "summary": "A hard ball off the glass gives the defender time."},
+  {"id": "hurts", "label": "What hurts", "kind": "example", "summary": "Elbow and ankle, with evidence for exercises."},
+  {"id": "journal", "label": "Padel journal", "kind": "artefact", "summary": "Games, notes, pains, learning, in my own Drive."},
+  {"id": "playtomic", "label": "Playtomic import", "kind": "method", "summary": "Ask for my data and bring it home."}
+ ],
+ "edges": [
+  {"from": "shots", "to": "levels", "rel": "extends"},
+  {"from": "basics", "to": "slower", "rel": "leads-to"},
+  {"from": "hurts", "to": "journal", "rel": "leads-to"},
+  {"from": "playtomic", "to": "journal", "rel": "produces"},
+  {"from": "levels", "to": "journal", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["the-zen-of-knowing-the-rules", "three-doors-to-the-same-data"]
+ },
+ "quotes": [
+  {"text": "a lot of pace and power because it won't give you the time to get back in position.", "why": "LTA Padel on the bandeja."},
+  {"text": "slow, low ball", "why": "PadelUSA on the chiquita."},
+  {"text": "in a structured, commonly used and machine-readable format", "why": "GDPR Article 20."}
+ ]
+}

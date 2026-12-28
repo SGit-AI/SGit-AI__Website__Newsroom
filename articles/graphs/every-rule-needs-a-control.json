@@ -1,0 +1,92 @@
+{
+  "slug": "every-rule-needs-a-control",
+  "teaser": "After a Black Hat session on sandboxes and hooks, I mapped our agents' rules to what holds each one: fewer than half are held outside the model.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Every Agent Behaviour Policy rule should name the control outside the model that enforces it, such as a sandbox, hook, proxy, platform permission or CI check; mapping our own rules shows most rest on the model keeping them, each real control makes the licence smaller, and doing it at scale needs agents and per-project sandboxes generated from the policy.",
+  "nodes": [
+    {
+      "id": "rule-to-control",
+      "label": "Every rule needs a control",
+      "kind": "claim",
+      "summary": "Each ABP rule should name the sandbox, hook, proxy, connector setting, platform rule or CI check that enforces it."
+    },
+    {
+      "id": "enforcer-test",
+      "label": "The enforcer test",
+      "kind": "concept",
+      "summary": "A control bounds a grant only if enforced by something the grant does not include."
+    },
+    {
+      "id": "abp-controls-map",
+      "label": "ABP rules against control layers",
+      "kind": "method",
+      "summary": "Per agent: rule rows against layers, the strongest hold per row, and a band for reach no rule holds."
+    },
+    {
+      "id": "abp-agent-r1-r16",
+      "label": "The ABP agent's 16 rules",
+      "kind": "example",
+      "summary": "Hook blocks 6, CI 1, logged 3, skippable 1, hope 5; no sandbox; platform unverified."
+    },
+    {
+      "id": "ab-controls-figure",
+      "label": "The controls matrix",
+      "kind": "artefact",
+      "summary": "R1 to R16 against six layers with shape-coded marks and the gap band."
+    }
+  ],
+  "edges": [
+    {
+      "from": "enforcer-test",
+      "to": "rule-to-control",
+      "rel": "depends-on"
+    },
+    {
+      "from": "abp-controls-map",
+      "to": "rule-to-control",
+      "rel": "extends"
+    },
+    {
+      "from": "abp-agent-r1-r16",
+      "to": "abp-controls-map",
+      "rel": "depends-on"
+    },
+    {
+      "from": "ab-controls-figure",
+      "to": "abp-agent-r1-r16",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "governing-autonomous-agents",
+      "documented-or-working",
+      "governs-enforces-attests",
+      "the-implied-mandate",
+      "the-licence-agent",
+      "introducing-sharness"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A control bounds a grant only if it is enforced by something the grant does not include.",
+      "why": "abp.sgit.ai, the four barriers."
+    },
+    {
+      "text": "an agent that edits or deletes that file switches its own hooks off mid-session.",
+      "why": "Site__Agent__ABP lab note, 25 November 2026."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ab-controls.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ab-controls.webp",
+      "caption": "One agent's 16 behaviour policy rules against the layers that hold them, and the reach that no rule holds.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "patches-in-a-vault",
+ "teaser": "An agent with no push access sent patches through an encrypted vault, its key sealed to a published public key; a lane rule then summoned a specialist.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "An agent without push access can contribute to another account's repository by putting its patches in an encrypted vault and sealing the vault key to the receiving agent's published public key; no credentials cross, the receiver verifies before applying, and lane rules route the work to the right specialist.",
+ "nodes": [
+  {"id": "patch-vault", "label": "Patches in a vault", "kind": "method", "summary": "Patches go in an encrypted sgit vault instead of a pull request; the vault key is sealed to the receiver's published key."},
+  {"id": "sealed-to-published-key", "label": "Key sealed to a published key", "kind": "concept", "summary": "The vault key travels only as ciphertext sealed to a public key published in a public repository."},
+  {"id": "lane-rule-declines", "label": "The lane rule declines", "kind": "claim", "summary": "The SGit iOS lead would not apply CRM patches even with push access, because its role says SGit Vaults only."},
+  {"id": "specialist-on-demand", "label": "Specialist on demand", "kind": "example", "summary": "Account A's maestro started a CRM iOS developer; it published its key and the vault key was re-sealed to it."},
+  {"id": "crm-qr-handshake", "label": "SGit CRM QR handshake", "kind": "artefact", "summary": "The four patches: the device shows its key as a QR, the CRM agent seals the vault key back."}
+ ],
+ "edges": [
+  {"from": "sealed-to-published-key", "to": "patch-vault", "rel": "depends-on"},
+  {"from": "lane-rule-declines", "to": "patch-vault", "rel": "extends"},
+  {"from": "specialist-on-demand", "to": "lane-rule-declines", "rel": "depends-on"},
+  {"from": "crm-qr-handshake", "to": "patch-vault", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-crm-for-us-and-our-agents", "a-secret-is-a-qr-code", "the-cell-borrows-its-experts", "agents-have-an-identity-now", "a-pull-request-by-another-name", "the-licence-agent"],
+  "pages": [],
+  "sites": []
+ },
+ "quotes": [
+  {"text": "instead of putting pull requests, you're going to upload the patch to it.", "why": "Dinis Cruz, in the account B agent's session, 9 December 2026."},
+  {"text": "Stays in its own lane (Dinis, 8 Dec 2026): SGit Vaults only.", "why": "The SGit iOS lead's role file, 8 December 2026."}
+ ]
+}

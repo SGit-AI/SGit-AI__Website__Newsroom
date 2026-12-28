@@ -1,0 +1,131 @@
+{
+  "slug": "omkneehealth-go-to-market",
+  "teaser": "Our go-to-market with OmKneeHealth: a free Digital Me, My Knee Score, blood tests, a knee club and a 25% and 75% split, on open source.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "A free personal health record in the person's own Google account comes first; the knee score, blood tests and a club follow, on open source with no backend, and the revenue goes on people.",
+  "nodes": [
+    {
+      "id": "dm",
+      "label": "Digital Me, free",
+      "kind": "artefact",
+      "summary": "Phase one: a record in the person's own Google account."
+    },
+    {
+      "id": "mks",
+      "label": "My Knee Score",
+      "kind": "artefact",
+      "summary": "Questionnaire, 3D knee, daily record, follow-ups."
+    },
+    {
+      "id": "blood",
+      "label": "Blood tests",
+      "kind": "method",
+      "summary": "The whole person, tested again."
+    },
+    {
+      "id": "club",
+      "label": "The knee club",
+      "kind": "concept",
+      "summary": "A package for patients and referrers."
+    },
+    {
+      "id": "split",
+      "label": "25% and 75% of gross profit",
+      "kind": "claim",
+      "summary": "RiskMandate and OmKneeHealth, after LLM costs."
+    },
+    {
+      "id": "people",
+      "label": "Hire humans",
+      "kind": "claim",
+      "summary": "UK jobs for physios, doctors and experts."
+    },
+    {
+      "id": "gov",
+      "label": "Governance before real data",
+      "kind": "question",
+      "summary": "Special category data; Google can read answers today."
+    },
+    {
+      "id": "studio",
+      "label": "The studio model",
+      "kind": "concept",
+      "summary": "An expert's idea, built by agent teams."
+    }
+  ],
+  "edges": [
+    {
+      "from": "mks",
+      "to": "dm",
+      "rel": "depends-on"
+    },
+    {
+      "from": "blood",
+      "to": "dm",
+      "rel": "extends"
+    },
+    {
+      "from": "club",
+      "to": "mks",
+      "rel": "extends"
+    },
+    {
+      "from": "split",
+      "to": "club",
+      "rel": "depends-on"
+    },
+    {
+      "from": "people",
+      "to": "split",
+      "rel": "depends-on"
+    },
+    {
+      "from": "gov",
+      "to": "dm",
+      "rel": "depends-on"
+    },
+    {
+      "from": "dm",
+      "to": "studio",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "digital-me-free-and-open",
+      "my-knee-score-online",
+      "blood-tests-and-the-whole-person",
+      "the-economics-of-a-health-cell",
+      "hire-humans-not-replace-them",
+      "the-knee-club",
+      "outreach-for-the-health-cell",
+      "knee-vr-in-a-day",
+      "chatgpt-in-the-team",
+      "google-as-the-data-store",
+      "the-studio-for-creatives",
+      "the-expert-founders"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Phase one has no connection to a doctor.",
+      "why": "Keeps the first phase a personal record, not a clinical service."
+    },
+    {
+      "text": "Until then, the live sites use synthetic data only.",
+      "why": "States the condition before real health data."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gtm-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gtm-map.webp",
+      "caption": "The plan: Digital Me first, then My Knee Score and blood tests, packaged as a club, on the person's own record.",
+      "kind": "concept"
+    }
+  ]
+}

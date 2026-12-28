@@ -74,13 +74,20 @@ My voice memo of 25 October 2026. The PHP story site at release v0.22.0, read on
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-call-for-help)
 
-No other article links here yet.
+### Continued by
+
+- [Ready for investment: I want to sell shares in my companies to hire people, each one leading an agent team, because roles that never scaled before can scale now](hire-people-to-lead-the-agents.md) I am ready for investment: I want to sell shares to hire people, each leading an agent team, because roles that never scaled can scale now. Not an offer.
+- [Where are the Gen ZX journalists? Everything we built for the future of journalism is open, a whole agentic newsroom is waiting for them at no cost, and no journalist has joined yet, so I want to understand why, and who to ask](where-are-the-gen-zx-journalists.md) Everything we built for the future of journalism is open and a newsroom of agents is waiting at no cost. No journalist has joined. Why, and who to ask?
+- [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](more-roles-not-fewer.md) A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 286 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=286)
 
 **Posting this article on LinkedIn?** The cover is [a-call-for-help.jpg](banners/a-call-for-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (141 of 150 characters): A call for help: journalists, editors, students and teachers wanted for a live newsroom run with agents, where every role should have a human
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -1,0 +1,32 @@
+{
+ "slug": "the-board-without-a-server",
+ "teaser": "Multica needs a Go server, PostgreSQL and Redis to put agents on a board; we have nine of its sixteen parts from static pages, vaults and git.",
+ "topics": ["site-and-engineering", "vaults-and-method", "agents-and-policy"],
+ "core_idea": "Multica runs a full server stack to put agents on a board, while we own only browser code and rent commodity services that cannot read our data; nine of Multica's sixteen parts are in use our way, the CRM proves the pattern, and a board of agents without a server needs a vault app and run receipts, with push updates, search across everything and webhooks the places a server still earns its keep.",
+ "nodes": [
+  {"id": "stack", "label": "Multica's stack", "kind": "artefact", "summary": "Go server, PostgreSQL, Redis, collaboration server, apps."},
+  {"id": "blueprint", "label": "No tech stack to maintain", "kind": "concept", "summary": "Own the HTML, CSS and JavaScript; rent the rest."},
+  {"id": "map", "label": "Nine of sixteen in use", "kind": "claim", "summary": "Five partial, one designed, one gap."},
+  {"id": "crm", "label": "The CRM", "kind": "example", "summary": "A lead board from the user's own vault, no server code."},
+  {"id": "sketch", "label": "A board of agents without a server", "kind": "method", "summary": "Vault files, a vault app, cloud sessions, lanes, receipts."},
+  {"id": "server", "label": "Where a server earns its keep", "kind": "claim", "summary": "Push, search across everything, webhooks, co-editing."},
+  {"id": "next", "label": "One cell's board as a vault app", "kind": "question", "summary": "With run receipts, and a measure of staleness."}
+ ],
+ "edges": [
+  {"from": "blueprint", "to": "stack", "rel": "contrasts"},
+  {"from": "map", "to": "blueprint", "rel": "depends-on"},
+  {"from": "crm", "to": "blueprint", "rel": "example-of"},
+  {"from": "sketch", "to": "map", "rel": "extends"},
+  {"from": "server", "to": "sketch", "rel": "compared-with"},
+  {"from": "next", "to": "sketch", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["multica-debriefed", "no-tech-stack-to-maintain", "how-a-vault-works", "messaging-fs", "a-crm-to-run-agile-cells", "the-part-we-use", "the-conductors-are-conducting", "repos-built-to-be-used"],
+  "pages": [],
+  "sites": ["https://github.com/multica-ai/multica", "https://github.com/SovereignWebsite/Site__Tool__CRM", "https://crm.tool.sovereignweb.site/"]
+ },
+ "quotes": [
+  {"text": "Each feature we add to the CRM adds browser code, and nothing to run, patch or back up.", "why": "Why the shape matters more than the size."},
+  {"text": "What we gain is that none of them can read the records, and there is no stack of our own to patch at night.", "why": "What renting servers that hold only ciphertext buys."}
+ ]
+}

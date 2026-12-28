@@ -158,6 +158,8 @@ Article No. 110 · [start a reading list with it](https://newsroom.sgit.ai/for/m
 
 **Posting this article on LinkedIn?** The cover is [policy-as-code-needs-a-policy-first.jpg](banners/policy-as-code-needs-a-policy-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
+**LinkedIn title** (85 of 150 characters): R9: Never push to the sgit.ai repository. Why: sgit.ai is read-only for this session.
+
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
 [← All articles](index.md)

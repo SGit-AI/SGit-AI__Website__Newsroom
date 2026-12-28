@@ -1,0 +1,37 @@
+{
+ "slug": "route-the-reads",
+ "teaser": "A reply on Spotify's shunt plugin: hooks made its routing stick, ours enforce behaviour policies, CI gates check after, and refreshing sessions cuts re-reads.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Rules in a prompt are advisory; a hook before the tool call is what makes them stick, whether it steers a read to a cheaper model, as Spotify's shunt does, or guards an action against a behaviour policy, as ours does; hooks are one layer under commit gates, CI and the kernel, and on cost, refreshing sessions to cut re-reads stacks with routing reads.",
+ "nodes": [
+  {"id": "shunt", "label": "Spotify's shunt", "kind": "artefact", "summary": "Two hooks, two scripts, two skills, 51 tests."},
+  {"id": "advisory", "label": "Advisory, not enforced", "kind": "claim", "summary": "Rules in CLAUDE.md could be ignored."},
+  {"id": "ninety", "label": "The 90%", "kind": "example", "summary": "Mean saving on Claude's tokens for large reads, not a bill."},
+  {"id": "abp", "label": "Our policy hook", "kind": "artefact", "summary": "457 lines, every tool call, 77 roles."},
+  {"id": "after", "label": "Checks after the action", "kind": "method", "summary": "Leak scan, commit gate, CI, the estate check script."},
+  {"id": "kernel", "label": "Below the agent", "kind": "concept", "summary": "SHarness: the kernel enforces."},
+  {"id": "refresh", "label": "Refresh the session", "kind": "method", "summary": "86% less context to re-read in one hand-over."},
+  {"id": "failopen", "label": "Our hooks fail open", "kind": "claim", "summary": "A crashing hook lets the action through."},
+  {"id": "learn", "label": "What we will take", "kind": "method", "summary": "Evals for hooks, named arguments, a size gate."}
+ ],
+ "edges": [
+  {"from": "advisory", "to": "shunt", "rel": "leads-to"},
+  {"from": "ninety", "to": "shunt", "rel": "produces"},
+  {"from": "abp", "to": "advisory", "rel": "answers"},
+  {"from": "abp", "to": "shunt", "rel": "compared-with"},
+  {"from": "after", "to": "abp", "rel": "extends"},
+  {"from": "kernel", "to": "after", "rel": "extends"},
+  {"from": "refresh", "to": "ninety", "rel": "compared-with"},
+  {"from": "failopen", "to": "abp", "rel": "contrasts"},
+  {"from": "learn", "to": "shunt", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["are-hooks-the-sweet-spot", "agent-hooks-october-2026", "hooks-are-kernel-code", "the-tokens-hook", "behaviour-policies-from-the-checks", "where-a-check-runs", "ci-behaviour-policies", "introducing-sharness", "a-film-about-refreshing-a-session", "compaction-we-control", "spend-fewer-tokens"],
+  "pages": [],
+  "sites": ["https://github.com/spotify/portal-ai-plugins", "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90/", "https://abp.sgit.ai/", "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition"]
+ },
+ "quotes": [
+  {"text": "Shunt's hooks steer: they send a read somewhere cheaper. Ours guard: they stop an action that is outside the mandate.", "why": "The difference between the two uses of hooks."},
+  {"text": "Routing the reads and refreshing the session stack: read less, and re-read less.", "why": "The cost argument in one line."}
+ ]
+}

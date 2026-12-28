@@ -1,0 +1,30 @@
+{
+ "slug": "partners-sell-the-agents-build",
+ "teaser": "A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.",
+ "topics": ["startups-and-strategy", "site-and-engineering"],
+ "core_idea": "Sovereign Website is sold through partners: agencies, freelancers, consultancies and people earning on the side keep the clients and the creative work while we bring the open-source factory, behaviour policies, set-up and coaching; under the draft terms the build is split and everything after it is the partner's, and the Sovereign Web team's film shows the method on itself, made interactively by one person and one agent in about twenty rounds.",
+ "nodes": [
+  {"id": "film", "label": "The agencies film", "kind": "artefact", "summary": "129 seconds, drawn in code."},
+  {"id": "studio", "label": "A creative studio, only faster", "kind": "concept", "summary": "Say, make, look, change."},
+  {"id": "partners", "label": "Four kinds of partner", "kind": "concept", "summary": "Agencies to an evening a week."},
+  {"id": "split", "label": "You keep, we bring", "kind": "claim", "summary": "Clients and design stay with the partner."},
+  {"id": "money", "label": "The draft terms", "kind": "method", "summary": "Build split, after-build all the partner's."},
+  {"id": "made", "label": "How it was made", "kind": "example", "summary": "One person, one agent, about twenty rounds."}
+ ],
+ "edges": [
+  {"from": "film", "to": "studio", "rel": "example-of"},
+  {"from": "partners", "to": "split", "rel": "depends-on"},
+  {"from": "money", "to": "partners", "rel": "extends"},
+  {"from": "made", "to": "film", "rel": "produces"},
+  {"from": "made", "to": "studio", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["partners-sell-we-build", "ask-for-another-one", "the-sovereign-website", "a-career-website-not-a-cv"],
+  "pages": [],
+  "sites": ["https://sovereignwebsite.ai/partners.html", "https://sovereignwebsite.ai/pricing.html", "https://studio.agents.sovereignweb.site/productions/how-this-was-made/", "https://www.youtube.com/watch?v=qUkqhkOyIU0"]
+ },
+ "quotes": [
+  {"text": "You design brands and websites for small businesses. This is about doing more of that, faster, without losing what makes you good.", "why": "How this was made, the film."},
+  {"text": "The partner hosts, supports, changes and charges for it as they choose.", "why": "sovereignwebsite.ai, Partners."}
+ ]
+}

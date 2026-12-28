@@ -1,0 +1,56 @@
+{
+ "slug": "storage-you-sign-in-with",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Which cloud providers let a page sign in, store an encrypted file in the user's account and share it, with no server of ours.",
+   "para": "Google, Microsoft, Dropbox and Yandex pass; a public link is fine for an encrypted file; others have gaps or blockers.",
+   "hash": "540ddc26ee09"
+  },
+  "why": {
+   "line": "The new Send works only where a provider lets a web page sign in, upload and create a link by itself.",
+   "para": "The user grants the access; we use what each platform allows.",
+   "hash": "157c12f928e1"
+  },
+  "tests": {
+   "line": "Four tests: sign-in without a secret, CORS for a browser, a narrow permission, and a share link with limits.",
+   "para": "Our CORS checks were preflight requests, a strong signal, not proof.",
+   "hash": "abc22abf62a1"
+  },
+  "pass": {
+   "line": "Google Drive, OneDrive and Dropbox pass all four tests, each with its own catch.",
+   "para": "Google uses the implicit flow; OneDrive refresh lasts 24 hours; Dropbox expiry needs a paid account.",
+   "hash": "46e68b229b1d"
+  },
+  "gaps": {
+   "line": "Zoho WorkDrive has the implicit flow and no narrow permission; Yandex now passes, since public links suit encrypted files.",
+   "para": "Both work from a browser.",
+   "hash": "9e452eb3d113"
+  },
+  "blocked": {
+   "line": "Box and GitHub need a client secret; pCloud blocks link creation from web apps; Nextcloud blocks cross-site calls by default.",
+   "para": "A company running Nextcloud could still enable it.",
+   "hash": "5b6a8a0ede77"
+  },
+  "others": {
+   "line": "iCloud, Proton Drive and MEGA are not open to this today; Amazon S3 suits a company's own bucket.",
+   "para": "Cognito exchanges a login for short-lived AWS credentials.",
+   "hash": "379459c50062"
+  },
+  "plan": {
+   "line": "A proposed order: Google now, OneDrive and Dropbox next, Yandex and S3 as options.",
+   "para": "Each connector is a small adapter, tested end to end before it is offered.",
+   "hash": "0aef249bb835"
+  },
+  "limits": {
+   "line": "Read from documentation and preflight requests on 19 December 2026; only Google is built.",
+   "para": "Terms change; some items are unverified.",
+   "hash": "471d20317671"
+  },
+  "sources": {
+   "line": "RFC 10017 and each provider's developer documentation, plus our own preflight requests.",
+   "para": "Checked on 19 December 2026.",
+   "hash": "41c2087edbe4"
+  }
+ }
+}

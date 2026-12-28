@@ -1,0 +1,29 @@
+{
+ "slug": "show-me-the-delta",
+ "teaser": "My car asked me to accept 40,000 words of new terms. The change list named three features; the surprising changes were not on it. Show the delta.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "When terms change, companies should be required to show the delta first: what changed since the version the person accepted, with the changes they would not expect at the top and what refusing costs, in a machine-readable form an agent can read, instead of the full text and an Agree button; Kia Connect's November 2026 update is the worked example.",
+ "nodes": [
+  {"id": "wall", "label": "40,000 words on a car screen", "kind": "example", "summary": "Terms and privacy notice, Agree or Disagree."},
+  {"id": "list", "label": "A three-item change list", "kind": "claim", "summary": "Pet Mode, Pet Mode Monitoring, Dash Cam."},
+  {"id": "delta", "label": "The changes not listed", "kind": "claim", "summary": "Trips for a year, subscriptions at risk, new recipients."},
+  {"id": "rule", "label": "Show the delta, by rule", "kind": "method", "summary": "Delta first, unexpected flagged, what No costs."},
+  {"id": "law", "label": "Guidance already asks", "kind": "concept", "summary": "GDPR Article 12, WP260, ICO, Consumer Rights Act."},
+  {"id": "agent", "label": "An agent reads the delta", "kind": "method", "summary": "Machine-readable, signed changes."}
+ ],
+ "edges": [
+  {"from": "wall", "to": "delta", "rel": "contrasts"},
+  {"from": "list", "to": "delta", "rel": "contrasts"},
+  {"from": "delta", "to": "rule", "rel": "leads-to"},
+  {"from": "law", "to": "rule", "rel": "extends"},
+  {"from": "rule", "to": "agent", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-terms-analysis-engine", "meta-terms-and-the-news", "take-it-or-leave-it"]
+ },
+ "quotes": [
+  {"text": "permanently and irreversibly removed and cannot be reinstated", "why": "Kia Connect Terms of Use, November 2026."},
+  {"text": "considered not only insufficient but also unfair", "why": "WP260 transparency guidelines."},
+  {"text": "Do not be distracted by maps or screen-based information", "why": "Highway Code, rule 150."}
+ ]
+}

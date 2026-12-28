@@ -136,6 +136,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-sid
 
 ### Continued by
 
+- [Crowsnest and the control layer: a debrief on a security contract engine that sits outside the agent, turns policies into checks with evidence, maps them to fifteen frameworks and runs in the customer's own estate, and four places where we could try it with our agents](crowsnest-and-the-control-layer.md) Crowsnest works on the control layer outside the agent: policies as contracts, checked on every change, mapped to standards. Four places to start.
+- [Always-on agents at team scale: Anthropic's five primitives for an agent that sleeps and wakes, set beside the around 250 named agents six of us ran at Web Summit, and the next problems once there are many](always-on-agents-at-team-scale.md) Anthropic's five primitives for always-on agents, set beside the around 250 named agents six of us ran at Web Summit, and the next problems once there are many.
 - [The rules of the game: a policy for which files an agent may change, and the least GitHub can enforce today without a new tool](the-rules-of-the-game.md) A policy for which files an agent may change, and the least GitHub can enforce on a public repository today without a new tool.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -143,6 +145,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-sid
 Article No. 258 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=258)
 
 **Posting this article on LinkedIn?** The cover is [the-sidecar-repository.jpg](banners/the-sidecar-repository.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (116 of 150 characters): The sidecar repository: a second repository the agent cannot write to, which checks every release against the policy
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

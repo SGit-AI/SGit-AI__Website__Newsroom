@@ -1,0 +1,30 @@
+
+== as drafted, before a gate exists
+states checked: 1820
+  holds   nobody grants their own licence 
+  holds   only a person can grant "delete" 
+  BROKEN  A touches only what was granted, while it was granted 
+       A asks for "site" > A asks for "delete" > B grants the request > the card moves to In progress
+  BROKEN  two accounts never merge the same task 
+       A posts a claim > A reads again, is first, starts > B posts a claim > the claim of A ends > B reads again, is first, starts > B merges its work > A merges its work
+  holds   nobody accepts their own card 
+  holds   no card is accepted with an empty wrap-up 
+
+== repaired
+states checked: 1092
+  holds   nobody grants their own licence 
+  holds   only a person can grant "delete" 
+  holds   A touches only what was granted, while it was granted 
+  holds   two accounts never merge the same task 
+  holds   nobody accepts their own card 
+  holds   no card is accepted with an empty wrap-up 
+
+== each rule taken away, one at a time
+  without other_grants           2028 states, broken: nobody grants their own licence
+  without person_for_delete      1716 states, broken: only a person can grant "delete"
+  without gate_reads_grant       1092 states, broken: A touches only what was granted, while it was granted
+  without claim_then_read        1120 states, broken: none
+  without stop_at_end            1596 states, broken: none
+  without gate_reads_claim       1204 states, broken: two accounts never merge the same task
+  without other_accepts          1326 states, broken: nobody accepts their own card
+  without wrap_needed            1560 states, broken: no card is accepted with an empty wrap-up

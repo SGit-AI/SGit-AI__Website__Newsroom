@@ -1,0 +1,3 @@
+# slop-is-not-journalism
+
+Written in Dinis Cruz's voice on 12 December 2026 from his voice memo, at his request, answering Shona Molyneux's public comment on his LinkedIn post of where-are-the-gen-zx-journalists; he asked for the comment to be quoted and its screenshot shown. The three book photographs are his, of a printed release candidate with his handwriting (the third cropped at the top). Article counts, lengths and links counted from admin/content/articles and its graphs on 12 December 2026; the length chart is our own. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

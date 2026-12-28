@@ -1,0 +1,29 @@
+{
+ "slug": "synthetic-users-are-qa",
+ "teaser": "Synthetic users are QA acting as the user: they catch bugs, replay known ones, check the docs, and each carries a signed key so we know its traffic.",
+ "topics": ["agents-and-policy", "site-and-engineering", "vaults-and-method"],
+ "core_idea": "Synthetic users are QA acting as the user: beyond running against a website they replay known bugs and vulnerabilities, check and illustrate documentation, guide readers and rehearse outreach, with personas defined by behaviour as well as role, each carrying a temporary key pair signed by its creator so synthetic traffic is identified and its origin known.",
+ "nodes": [
+  {"id": "su", "label": "Synthetic users", "kind": "concept", "summary": "Invented visitors driving a real browser."},
+  {"id": "qa", "label": "QA writes the briefs", "kind": "method", "summary": "Personas checked against real users."},
+  {"id": "jobs", "label": "Nine jobs", "kind": "claim", "summary": "From confusion to calibration."},
+  {"id": "axes", "label": "Behaviour axes", "kind": "concept", "summary": "Technical, hurried, worried, usability first."},
+  {"id": "key", "label": "A key per synthetic user", "kind": "method", "summary": "Temporary, signed by its creator."},
+  {"id": "free", "label": "Free tier with Google sign-in", "kind": "question", "summary": "Mapped by synthetic users first."}
+ ],
+ "edges": [
+  {"from": "qa", "to": "su", "rel": "produces"},
+  {"from": "su", "to": "jobs", "rel": "leads-to"},
+  {"from": "axes", "to": "su", "rel": "extends"},
+  {"from": "key", "to": "su", "rel": "depends-on"},
+  {"from": "su", "to": "free", "rel": "answers"}
+ ],
+ "links": {
+  "articles": ["synthetic-users-for-your-website", "agents-are-not-people", "poppy-and-mizal", "pki-everywhere", "google-as-the-data-store", "keys-after-payment"]
+ },
+ "quotes": [
+  {"text": "Synthetic users test the product; a live check tests the place it runs.", "why": "Inside the no-server studio."},
+  {"text": "They find what is broken; people find what is confusing", "why": "How to help."},
+  {"text": "unique among all Google Accounts and never reused", "why": "Google Identity documentation."}
+ ]
+}

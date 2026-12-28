@@ -1,0 +1,27 @@
+{
+ "slug": "every-agent-on-the-map-needs-a-licence",
+ "teaser": "31 of 133 insurance startups are agent-native, on the calls and claim files. Every one makes decisions, so each needs a licence and a behaviour policy first.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "Every AI agent on Alan Lin's insurance map makes decisions, so each should have an Agent Behaviour Policy and a Licence to Operate with a signed record; that evidence is what AI cover and certification need, and it is missing from the map.",
+ "nodes": [
+  {"id": "map", "label": "Alan Lin's insurance map", "kind": "example", "summary": "133 startups, 31 agent-native, none in the core or AI cover."},
+  {"id": "edges", "label": "Agents at the edges", "kind": "claim", "summary": "Agents sit where a person talks or reads."},
+  {"id": "core", "label": "The core builds and buys", "kind": "example", "summary": "Duck Creek, Guidewire and adesso, selling agents on guardrails."},
+  {"id": "decisions", "label": "Every agent makes decisions", "kind": "claim", "summary": "Each decision needs a row in a behaviour policy."},
+  {"id": "licence", "label": "Licence to Operate", "kind": "concept", "summary": "Whether an agent may run, who said so, what it may not do."},
+  {"id": "cover", "label": "AI cover and certification", "kind": "concept", "summary": "Needs the record, policy and licence to price an agent."}
+ ],
+ "edges": [
+  {"from": "map", "to": "edges", "rel": "produces"},
+  {"from": "decisions", "to": "licence", "rel": "produces"},
+  {"from": "licence", "to": "cover", "rel": "produces"},
+  {"from": "core", "to": "decisions", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["give-your-agents-a-licence", "a-payout-for-every-row", "insuring-agents-from-the-record-up", "a-credit-score-for-agents", "who-carries-the-risk"]
+ },
+ "quotes": [
+  {"text": "Every one of those 31 agents is making decisions.", "why": "On the map."},
+  {"text": "But an insurer cannot price what nobody wrote down.", "why": "Before the insurance, the licence."}
+ ]
+}

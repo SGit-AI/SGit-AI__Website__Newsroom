@@ -38,6 +38,14 @@
 //      or a draft is at most 120 characters: what the image is, not the data or the argument.
 //      Long captions overflowed the page beside a figure and could not be carried into a LinkedIn
 //      article or newsletter (the editor's rule, 27 October 2026; admin/build/captions.py lists them).
+//  15. the writer register, admin/writer/register.json: one open writer per account (no cap since 28 November
+//      2026), keys never reused (retired keys included), and a writer's commit is signed by its open registration's
+//      key over its tree (the editor's rule, 31 October 2026, revised 28 November and 2 December 2026;
+//      admin/build/writer_register.js has the details).
+//  16. the article graphs keep their contracts, admin/build/graph_contracts.js: unique nodes, whole edges, no circle of
+//      dependencies, links to articles that exist, quotes that are still word for word. A graph in pieces or a node on
+//      no edge is a warning and does not stop a release (22 December 2026; admin/build/test_graph_contracts.mjs
+//      plants a fault for each and checks that it is caught).
 // Any failure exits 1: no tag, no publish.
 'use strict';
 const fs   = require('fs');
@@ -412,6 +420,11 @@ try {
       [/<nav class="aseries"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by series.py
       [/<section class="aseries-all"[^>]*>[\s\S]*?<\/section>\n/, ''],  // stamped by series.py
       [/<nav class="trail-end"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by trail_end.py
+      [/\n<!--archived-->[\s\S]*?<!--\/archived-->/, ''],  // stamped by archive.py
+      [/<nav class="asec"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by article_nav.py
+      [/<nav class="asec-more"[^>]*>[\s\S]*?<\/nav>\n/, ''],  // stamped by article_nav.py
+      [/<a class="crumb-sec" href="[^"]*">[^<]*<\/a>/, '<a href="index.html">Articles</a>'],  // article_nav.py
+      [/<a href="archive\/index.html" class="to-archive">/g, '<a href="index.html">'],  // article_nav.py
     ];
     let edited = 0;
     for (const [rel, entry] of Object.entries(record.files)) {
@@ -479,6 +492,40 @@ try {
   }
 }
 
+// --- 13b. page counting is the pinned sg-obs, and only on this host ----------------
+// assets/obs/sg-obs.js is client/sg-obs.js of Site__Template__Observability (client/v1.6.0, dev,
+// commit 9d7128d), byte for byte: a changed snippet is a new version, reviewed there first. Its config may only send
+// from newsroom.sgit.ai, to the vault host, and must be on, because the meter page says the site counts.
+{
+  const nodeCrypto = require('crypto');
+  const OBS_SHA = '489d40f89d71b2a8423a54479fb537fe5404d935832cf3268f3be7848cf579a2';
+  const snippet = path.join(ROOT, 'assets/obs/sg-obs.js'), cfgFile = path.join(ROOT, 'assets/obs/config.js');
+  if (!fs.existsSync(snippet)) errors.push('assets/obs/sg-obs.js is missing');
+  else if (nodeCrypto.createHash('sha256').update(fs.readFileSync(snippet)).digest('hex') !== OBS_SHA)
+    errors.push('assets/obs/sg-obs.js differs from sg-obs v1.6.0 (template 9d7128d); change it upstream, then the pin');
+  if (!fs.existsSync(cfgFile)) errors.push('assets/obs/config.js is missing');
+  else {
+    let cfg = null;
+    try { const sandbox = { window: {} }; require('vm').runInNewContext(fs.readFileSync(cfgFile, 'utf8'), sandbox); cfg = sandbox.window.SG_OBS_CONFIG; } catch (e) { /* reported below */ }
+    if (!cfg) errors.push('assets/obs/config.js does not set window.SG_OBS_CONFIG');
+    else {
+      if (cfg.enabled !== true) errors.push('assets/obs/config.js: enabled is not true, but the meter page says this site counts');
+      if (JSON.stringify(cfg.hosts) !== JSON.stringify(['newsroom.sgit.ai'])) errors.push('assets/obs/config.js: hosts must be exactly ["newsroom.sgit.ai"]');
+      if (cfg.visitor !== true || cfg.visitor_days !== 365) errors.push('assets/obs/config.js: the meter page says a random visitor ID is kept for up to 365 days; change both together');
+      if (cfg.country !== true) errors.push('assets/obs/config.js: the meter page says a two-letter country is in each note; change both together');
+      if (cfg.identity !== 'off') errors.push('assets/obs/config.js: identity must be off; the meter page says this site never asks who you are');
+      const meterPage = path.join(ROOT, 'meter/index.html');
+      if (fs.existsSync(meterPage)) {
+        const said = fs.readFileSync(meterPage, 'utf8');
+        for (const w of ['campaign tag', 'says that it is automated', 'joins the notes of that visit', 'for as long as this site runs', 'which links the notes from one browser']) if (!said.includes(w)) errors.push(`meter/index.html does not list everything that the notes carry ("${w}"); run sync_newsroom.py --reapply`);
+        if (!said.includes('works out a two-letter country')) errors.push('meter/index.html does not say that a two-letter country is sent; run sync_newsroom.py --reapply');
+        if (!said.includes('a random visitor ID') || said.includes('nothing links one visit to the next')) errors.push('meter/index.html does not say that this site keeps a random visitor ID; run sync_newsroom.py --reapply');
+      }
+      if (cfg.endpoint !== 'https://dev.send.sgraph.ai') errors.push('assets/obs/config.js: endpoint must be https://dev.send.sgraph.ai');
+    }
+  }
+}
+
 // --- 13. the vendored vault library is unedited -------------------------------
 // assets/vendor/sg-vault/v0.2.3 is the library that runs dev.vault.sgraph.ai, pinned at a commit and
 // never edited here (one code base: a fix goes upstream and the copy is refreshed). VENDOR.md records
@@ -519,6 +566,19 @@ try {
   }
 }
 
+// --- 15. one writer at a time ---------------------------------------------
+require('./writer_register').check(ROOT, errors);
+
+// --- 16. the article graphs keep their contracts ---------------------------
+const warnings = [];
+const graphCount = require('./graph_contracts').check(ROOT, errors, warnings);
+if (warnings.length) {
+  const files = new Set(warnings.map(w => w.split(': ')[0])).size;
+  console.log(`validate: ${warnings.length} warning(s) on ${files} of ${graphCount} article graphs, none stops a release` +
+              (process.env.VALIDATE_WARNINGS ? '' : ' (VALIDATE_WARNINGS=1 lists them)'));
+  if (process.env.VALIDATE_WARNINGS) for (const w of warnings) console.log('  ! ' + w);
+}
+
 // --- report ---------------------------------------------------------------
 if (errors.length) {
   console.error(`validate: ${errors.length} error(s)`);
@@ -528,4 +588,4 @@ if (errors.length) {
 console.log(`validate: OK — ${VERSION} on ${HOST}, ${htmlFiles.length} pages, ` +
             `${hubs.length} hubs in llms.txt, sitemap agrees, links resolve, blocks balanced, ` +
             `every page carries an agent block, provenance blocks sourced, no redacted material, ` +
-            `no key-shaped strings, the imported newsroom unedited, the article numbers hold, captions short`);
+            `no key-shaped strings, the imported newsroom unedited, the article numbers hold, captions short, one writer, ${graphCount} article graphs keep their contracts`);

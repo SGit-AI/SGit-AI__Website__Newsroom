@@ -75,13 +75,17 @@ So that is my practical answer to Nadzeya's question. Using third-party services
 
 Startups & strategySite & engineering[This article as a graph →](graphs.md#simplified-or-outsourced)
 
-No other article links here yet.
+### Continued by
+
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](the-debt-has-come-due.md) We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 290 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=290)
 
 **Posting this article on LinkedIn?** The cover is [simplified-or-outsourced.jpg](banners/simplified-or-outsourced.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (121 of 150 characters): Simplified, or outsourced? A reply to Nadzeya Stalbouskaya on removing servers and databases: the risk is real, so map it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

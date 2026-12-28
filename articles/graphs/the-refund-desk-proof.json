@@ -1,0 +1,98 @@
+{
+  "slug": "the-refund-desk-proof",
+  "teaser": "A joint proof of concept with Summit Cognitive: their signed decision receipts, our licences to operate and vaults, on made-up chat and voice refund desks.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "Capturing a customer-service agent's decisions needs both halves: who the agent is and what it may do (a licence, a key, private evidence), and what the rules decided (a signed, chained receipt), each checkable by the other side without shared code.",
+  "nodes": [
+    {
+      "id": "decision-receipt",
+      "label": "Decision Receipt",
+      "kind": "concept",
+      "summary": "Evidence, policy verdict, hashes and a signature, chained; deny by default."
+    },
+    {
+      "id": "refund-desk",
+      "label": "The Refund Desk",
+      "kind": "example",
+      "summary": "The payment system pays only against a signed yes for that exact call and amount."
+    },
+    {
+      "id": "licence-to-operate",
+      "label": "Licence to operate",
+      "kind": "concept",
+      "summary": "Who the agent is and what it may do, with a key the licence underpins."
+    },
+    {
+      "id": "evidence-vault",
+      "label": "Evidence vault",
+      "kind": "method",
+      "summary": "Transcripts and records kept encrypted; only their hashes go in the receipt."
+    },
+    {
+      "id": "refund-poc",
+      "label": "The refund proof of concept",
+      "kind": "method",
+      "summary": "Synthetic agents on made-up chat and voice desks, every decision captured and cross-checked."
+    }
+  ],
+  "edges": [
+    {
+      "from": "refund-poc",
+      "to": "decision-receipt",
+      "rel": "depends-on"
+    },
+    {
+      "from": "refund-poc",
+      "to": "licence-to-operate",
+      "rel": "depends-on"
+    },
+    {
+      "from": "refund-poc",
+      "to": "evidence-vault",
+      "rel": "depends-on"
+    },
+    {
+      "from": "refund-desk",
+      "to": "decision-receipt",
+      "rel": "extends"
+    },
+    {
+      "from": "refund-poc",
+      "to": "refund-desk",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "give-your-agents-a-licence",
+      "the-first-licences-to-operate",
+      "every-rule-needs-a-control"
+    ],
+    "pages": [],
+    "sites": [
+      "https://demo.summitcognitive.ai/",
+      "https://decrec.summitcognitive.ai/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "The payment system pays only against a signed yes, for that exact call and amount.",
+      "why": "The article, The Refund Desk."
+    },
+    {
+      "text": "Each side runs the other's offline checker on the other's records, with no shared code.",
+      "why": "The article, The proof of concept."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rd-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rd-flow.webp",
+      "caption": "One refund request, end to end: our licence and vault on one side, Summit's rules and receipt on the other.",
+      "kind": "figure"
+    }
+  ]
+}

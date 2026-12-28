@@ -1,0 +1,23 @@
+{
+ "slug": "the-studio-for-creatives",
+ "teaser": "The studio for creatives: the knee and the health check are the first worked example of experts bringing ideas to our agent teams.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "The technical engine becomes a studio when experts bring the idea and knowledge and agent teams build it; the knee work with OmKneeHealth is the first example.",
+ "nodes": [
+  {"id": "ilm", "label": "The studio analogy", "kind": "concept", "summary": "The go-to place for agent teams."},
+  {"id": "ex", "label": "The first worked example", "kind": "example", "summary": "Knee VR, the health check, a go-to-market."},
+  {"id": "any", "label": "Any expert, any body part", "kind": "claim", "summary": "The template is open."},
+  {"id": "beyond", "label": "Beyond health", "kind": "claim", "summary": "Any project needing an agent team."}
+ ],
+ "edges": [
+  {"from": "ex", "to": "ilm", "rel": "example-of"},
+  {"from": "any", "to": "ex", "rel": "extends"},
+  {"from": "beyond", "to": "ilm", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-technical-engine", "knee-vr-in-a-day", "digital-me-free-and-open", "chatgpt-in-the-team", "omkneehealth-go-to-market"]
+ },
+ "quotes": [
+  {"text": "None of that replaced Chim's expertise. It gave his expertise somewhere to go.", "why": "The relationship between expert and engine."}
+ ]
+}

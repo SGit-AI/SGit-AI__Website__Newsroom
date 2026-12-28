@@ -1,0 +1,33 @@
+{
+ "slug": "the-part-we-use",
+ "teaser": "Build with AI only the small share of the big work suites a team needs, on the vendors' APIs, then let it shrink until it is just code.",
+ "topics": ["startups-and-strategy", "site-and-engineering"],
+ "core_idea": "Each team uses a small part of each big work suite; with LLMs we can build exactly that part for one workflow, on the vendors' own APIs and sign-in, and then let the tool shrink, from screen to rule to plain code; the objection is maintenance, answered by shrinking, AI-assisted upkeep and one repository per tool, not yet proven at scale.",
+ "nodes": [
+  {"id": "part", "label": "The part we use", "kind": "claim", "summary": "1% to 10% of each suite, by estimate."},
+  {"id": "build", "label": "Build exactly that part", "kind": "method", "summary": "AI shapes screens and workflow for one use case."},
+  {"id": "shrink", "label": "Then it shrinks", "kind": "method", "summary": "Screen, rule, scheduled job, plain code."},
+  {"id": "films", "label": "Our films", "kind": "example", "summary": "AI writes the code once; the film is drawn by it."},
+  {"id": "tools", "label": "Our first tools", "kind": "artefact", "summary": "CRM, mail and calendar tools with public sites."},
+  {"id": "maint", "label": "Who maintains it?", "kind": "question", "summary": "Many small tools, many places to break."},
+  {"id": "suites", "label": "The big suites", "kind": "concept", "summary": "Built for everyone; the right choice for many teams."},
+  {"id": "aligned", "label": "Written direction", "kind": "claim", "summary": "Articles keep people and agents aligned."}
+ ],
+ "edges": [
+  {"from": "build", "to": "part", "rel": "answers"},
+  {"from": "shrink", "to": "build", "rel": "leads-to"},
+  {"from": "films", "to": "shrink", "rel": "example-of"},
+  {"from": "tools", "to": "build", "rel": "example-of"},
+  {"from": "maint", "to": "shrink", "rel": "depends-on"},
+  {"from": "suites", "to": "part", "rel": "contrasts"},
+  {"from": "aligned", "to": "part", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["the-code-you-do-not-ship", "selling-less-code", "we-use-ai-to-write-the-film", "a-crm-to-run-agile-cells", "patch-for-breakfast"]
+ },
+ "quotes": [
+  {"text": "we are creating the 1% to 10% of Atlassian, Slack, SalesForce, Gmail and GCalendar that is actually useful and we need", "why": "The line from a chat."},
+  {"text": "AI is how you get to the right shape quickly; code is what you keep.", "why": "The principle."},
+  {"text": "Many small CRMs, each in its own encrypted vault", "why": "The CRM's own site."}
+ ]
+}

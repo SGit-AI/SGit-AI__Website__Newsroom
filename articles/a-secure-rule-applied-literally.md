@@ -82,13 +82,19 @@ My voice memo of 25 October 2026. The PHP story site at release v0.22.2, read on
 
 Agents & policySite & engineering[This article as a graph →](graphs.md#a-secure-rule-applied-literally)
 
-No other article links here yet.
+### Continued by
+
+- [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](two-software-factories.md) A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
+- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 289 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=289)
 
 **Posting this article on LinkedIn?** The cover is [a-secure-rule-applied-literally.jpg](banners/a-secure-rule-applied-literally.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (146 of 150 characters): A secure rule, applied literally: how the PHP story's security agent's sound rule about scripts led the developer agent to copy the same code into
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

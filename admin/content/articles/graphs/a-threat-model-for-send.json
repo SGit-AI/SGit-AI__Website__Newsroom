@@ -1,0 +1,29 @@
+{
+ "slug": "a-threat-model-for-send",
+ "teaser": "With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "A browser-only file service removes the database and the stored files as targets and moves the risk to the served code, the in-page token, the key in the link and abuse; the controls are no third-party scripts, SRI, CSP, Trusted Types, signed reproducible releases with an external hash, narrow scopes, in-memory tokens and sign-in to send, with Google's implicit flow named as a gap.",
+ "nodes": [
+  {"id": "code", "label": "The served code", "kind": "concept", "summary": "Whoever changes it reads every file."},
+  {"id": "token", "label": "The token in the page", "kind": "concept", "summary": "Narrow scopes limit it."},
+  {"id": "link", "label": "The key in the link", "kind": "concept", "summary": "Not sent to servers; can leak elsewhere."},
+  {"id": "abuse", "label": "Abuse", "kind": "example", "summary": "Closed Firefox Send."},
+  {"id": "controls", "label": "Known controls", "kind": "method", "summary": "SRI, CSP, Trusted Types, signed releases."},
+  {"id": "gap", "label": "Implicit flow", "kind": "question", "summary": "Google's token model, advised against."}
+ ],
+ "edges": [
+  {"from": "controls", "to": "code", "rel": "answers"},
+  {"from": "controls", "to": "token", "rel": "answers"},
+  {"from": "gap", "to": "token", "rel": "depends-on"},
+  {"from": "abuse", "to": "controls", "rel": "leads-to"},
+  {"from": "link", "to": "controls", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["google-as-the-data-store", "storage-you-sign-in-with", "where-send-fits"]
+ },
+ "quotes": [
+  {"text": "Secure delivery of Javascript to browsers is a chicken-egg problem", "why": "Thomas Ptacek, 2011."},
+  {"text": "malicious JavaScript code has the same privileges as the legitimate application code", "why": "RFC 10017."},
+  {"text": "clients SHOULD NOT use the implicit grant", "why": "RFC 9700."}
+ ]
+}

@@ -10,7 +10,7 @@
 
 # Discovering the book: how a team of agents built gen-z-developers.sgit.ai in one evening, two release candidates, and a new positioning that only appeared after the first
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-19 · [article v1.2.0, 3 versions](versions/discovering-the-book.md) · [newsroom v0.12.126](https://newsroom.sgit.ai/admin/versions.html) · booksagentsworkflowsgen-z-bookcase-studyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-19 · [article v1.3.0, 4 versions](versions/discovering-the-book.md) · [newsroom v0.12.126](https://newsroom.sgit.ai/admin/versions.html) · booksagentsworkflowsgen-z-bookcase-studyarticle
 
 ***Abstract:** On the evening of 18 October the repository for the book's website was empty. By 04:33 the next morning it held thirty-seven releases. The first edition was rebuilt exactly as published in 2018, with its print PDF matched page by page. There were two release candidates of the new edition, the second of 41 chapters and 73,314 words, written from a register of 198 ideas, each traced to its source. Five synthetic readers had read it and said they would not buy it yet, and why. The site also had a graph of the book with 857 nodes, twelve storyboards drawn by code, 81 proposed infographics, three covers ready for Amazon, fifteen decisions recorded in my own words, and twenty-six articles. It was made by a team of agents with roles, a journalist, a librarian, an editor, a reviewer, a publisher, chapter writers, an illustrator, a designer, many of them working in parallel, from voice memos I recorded as I went. What I find most interesting is not the volume. It is that the book's real positioning, Generation ZX Developers, a startup edition for Generation Z and Generation X, only appeared after the first full draft existed. I am discovering the book by building it, and the workflow makes that cheap.*
 
@@ -80,7 +80,7 @@ The loop is simple, and it is the same loop as this newsroom's:
 
 This is step five, the morning after: I printed release candidate 2 and am reading it with a pen.
 
-Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by Dinis.The decisions page: fifteen decisions in two days, each with who decided, what was said and what it supersedes.
+Release candidate 2, printed and spiral-bound on a café table on 19 October 2026, photographed by me.The decisions page: fifteen decisions in two days, each with who decided, what was said and what it supersedes.
 
 And many of these run at the same time. While the journalist was writing articles from my memos, the storyboards were being drawn on another branch and the librarian was building the graph on a third; the release candidates were written by seven agents in parallel; the synthetic readers, the infographics and the covers each had a branch of their own. The timeline above shows it.
 
@@ -133,6 +133,8 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#discoverin
 
 ### Continued by
 
+- [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md) Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.
+- [A book told by its cast: how the nine agents of The Ultimate Insider became characters with moods, fears and running jokes, every trait from the record, and the editor as narrator](a-book-told-by-its-cast.md) A book told by its cast: the nine agents of The Ultimate Insider became characters with moods, fears and running jokes, every trait from the record.
 - [A pull request by another name: the book reviewed chapter by chapter, the principles it should follow, and seven patches in a vault](a-pull-request-by-another-name.md) The book reviewed chapter by chapter by six editors in parallel, thirteen principles behind the fixes, and seven patches delivered in a vault.
 - [Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right, and a new edition for the people I want to help](generation-z-developers-again.md) My 2018 book for young developers, 60% done, its outlines since written here as articles, and an AI edition, dated October 2026, made first.
 
@@ -141,6 +143,8 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#discoverin
 Article No. 205 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=205)
 
 **Posting this article on LinkedIn?** The cover is [discovering-the-book.jpg](banners/discovering-the-book.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (112 of 150 characters): Discovering the book: how a team of agents built gen-z-developers.sgit.ai in one evening, two release candidates
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

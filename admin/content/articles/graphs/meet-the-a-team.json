@@ -1,0 +1,30 @@
+{
+ "slug": "meet-the-a-team",
+ "teaser": "Jonathan Gan's 21-agent team at Audr as a 3D office: twelve visual ideas from his film, how his team compares with ours, and how we would draw ours.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "An agent team is mostly org design, and a told 3D picture, rooms as departments, beats with captions and camera moves, work as moving tokens, rules as plates, makes that design readable; our teams answer the same questions across many accounts, and drawing them the same way from live data would join his storytelling to our Galaxy.",
+ "nodes": [
+  {"id": "ateam", "label": "Audr's A Team", "kind": "example", "summary": "21 agents, 68 satellites, one human."},
+  {"id": "film", "label": "The 3D film", "kind": "artefact", "summary": "Ten beats from brief to Night Mode."},
+  {"id": "ideas", "label": "Twelve visual ideas", "kind": "method", "summary": "Rooms, colours, shapes, beats, tokens, plates."},
+  {"id": "orgdesign", "label": "Agent teams are org design", "kind": "claim", "summary": "Roles, handoffs, checks, human decisions."},
+  {"id": "ours", "label": "Our teams", "kind": "example", "summary": "Six people, many accounts, around 250 agents."},
+  {"id": "draw", "label": "Drawing ours his way", "kind": "method", "summary": "A building per account, beats from real days."}
+ ],
+ "edges": [
+  {"from": "film", "to": "ateam", "rel": "produces"},
+  {"from": "ideas", "to": "film", "rel": "example-of"},
+  {"from": "ateam", "to": "orgdesign", "rel": "example-of"},
+  {"from": "ours", "to": "ateam", "rel": "compared-with"},
+  {"from": "draw", "to": "ideas", "rel": "extends"},
+  {"from": "draw", "to": "ours", "rel": "depends-on"}
+ ],
+ "links": {
+  "articles": ["one-person-many-accounts", "the-conductors-are-conducting", "a-galaxy-of-agents", "stopping-a-hundred-agents", "reviews-on-the-record", "the-librarians-daily-brief", "agent-teams-and-ours", "partners-sell-the-agents-build"],
+  "pages": [],
+  "sites": ["https://www.audr.com/ai-agent-team", "https://www.audr.com/ai-agent-team/model.html"]
+ },
+ "quotes": [
+  {"text": "The surprise wasn't what the agents could do. It was how much of the work was org design.", "why": "Jonathan Gan, LinkedIn, 3 December 2026."}
+ ]
+}

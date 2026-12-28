@@ -124,6 +124,7 @@ Vaults & method[This article as a graph →](graphs.md#capture-first)
 
 ### Continued by
 
+- [LangGraph and us: how the way we build agent pipelines maps to LangChain, LangGraph, LangSmith and the agent testing toolkits, what is the same, what we do differently, code for each function and every step saved to a vault, what we can learn from them, and where they could run inside our own pipelines](langgraph-and-us.md) How our agent pipelines map to LangGraph, LangChain and the eval toolkits: the same ideas, a more deterministic default, and what to learn and use.
 - [A desk anyone can open: the PHP story's work and who did it, nine names with their responsibilities, and an evidence vault anyone can now read, scanned before its key was published](a-desk-anyone-can-open.md) The PHP story's work and who did it, nine names with their responsibilities, and its evidence vault opened to everyone, scanned before the key was published.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -131,6 +132,8 @@ Vaults & method[This article as a graph →](graphs.md#capture-first)
 Article No. 259 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=259)
 
 **Posting this article on LinkedIn?** The cover is [capture-first.jpg](banners/capture-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (123 of 150 characters): Capture first: how a BBC live page at breakfast became an evidence vault, a section here and a site of its own by lunchtime
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -115,6 +115,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-lib
 
 ### Continued by
 
+- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](a-pa-for-my-attention.md) My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.
+- [Meet the A Team: Jonathan Gan's 21-agent team at Audr, the 3D film that shows how it works, and how we would draw our own teams the same way](meet-the-a-team.md) Jonathan Gan's 21-agent team at Audr as a 3D office: twelve visual ideas from his film, how his team compares with ours, and how we would draw ours.
 - [Bringing my past work back: a daily worker that turns eighteen years of essays, talks, posts and tools into linkable articles, and why every team needs one](bringing-my-past-work-back.md) A daily worker that turns eighteen years of essays, talks, posts and tools into linkable articles: then and now, connected, two or three a day.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -122,6 +124,8 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-lib
 Article No. 193 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=193)
 
 **Posting this article on LinkedIn?** The cover is [the-librarians-daily-brief.jpg](banners/the-librarians-daily-brief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (130 of 150 characters): The Librarian's daily brief: everything that happened in my universe yesterday, the threads I left, and where my leverage is today
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

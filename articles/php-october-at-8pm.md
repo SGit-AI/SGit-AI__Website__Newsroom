@@ -134,13 +134,19 @@ The site [php.oct.2026.newsroom.sgit.ai](https://php.oct.2026.newsroom.sgit.ai/)
 
 News & evidenceVaults & method[This article as a graph →](graphs.md#php-october-at-8pm)
 
-No other article links here yet.
+### Continued by
+
+- [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
+- [The agents that didn't get the memo: how the PHP newsroom I wound down on 5 November kept running for nine more days, its desk refusing a stop message because only the editor gives instructions, its journalist writing "nothing new" 26 times, the conductor's 11:15 pass that never came, and the four days of reader telemetry lost because the agent that emptied the queue was the first one stopped](the-agents-that-didnt-get-the-memo.md) The PHP newsroom I wound down on 5 November ran nine more days: a stop that never came, a desk that refused a message, four days of telemetry lost.
+- [From Lovable to your own newsroom: a brief for José Bota and his agent, to put every app on GitHub Pages under his own domain, and publish each one as an article](from-lovable-to-your-own-newsroom.md) From Lovable to your own newsroom: a brief for José Bota and his agent, every app on GitHub Pages under his own domain, each an article.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 261 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=261)
 
 **Posting this article on LinkedIn?** The cover is [php-october-at-8pm.jpg](banners/php-october-at-8pm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (104 of 150 characters): PHP October 2026, at 8pm: where the php2shell story stands, and a guided tour of the site that tracks it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

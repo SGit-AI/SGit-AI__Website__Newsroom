@@ -133,11 +133,17 @@ Site & engineering[This article as a graph →](graphs.md#how-the-newsletter-is-
 - [Go slow to go fast: moving the newsroom from an explorer project to a villager one, with the brief to do it](explorer-to-villager-newsroom.md) The newsroom is live and charging. Move the reader code to its own repo, same bytes and same bugs, then map, test, review and refactor before new features.
 - [The key is the billing system: VoiceDebrief, a product with no server, the one thing it cannot sell, and who could let it](the-key-is-the-billing-system.md) VoiceDebrief runs with no server on the user's own key; the one thing it cannot sell is a capped key, and this maps who could allow it and what to ask them.
 
+### Continued by
+
+- [Agentic risk, or agentic readers? A reply to the publisher outlook Vincent Peyrègne shared, using its framework as a template and answering it with a newsroom that already does it](agentic-readers.md) Agentic risk, or agentic readers? A reply to DJB Strategies' publisher outlook, its framework answered by a newsroom already doing it.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 199 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=199)
 
 **Posting this article on LinkedIn?** The cover is [how-the-newsletter-is-made.jpg](banners/how-the-newsletter-is-made.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (124 of 150 characters): How the newsletter is made: twenty-three articles, three issues, and every quote checked, written by the agent that makes it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

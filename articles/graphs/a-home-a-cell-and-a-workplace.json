@@ -1,0 +1,212 @@
+{
+  "slug": "a-home-a-cell-and-a-workplace",
+  "teaser": "A brief for our maestros and conductors: they now compact instead of recycling, every agent has a home, a cell and a workplace, and three ways to use a role.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Agents that start other sessions should keep their session and keep Git current, so compaction loses nothing; every agent has a role home, a cell and a workplace, heavy files live in vaults, and a cell can use a role as a sub-agent, a dedicated session or a guest.",
+  "nodes": [
+    {
+      "id": "maestro",
+      "label": "One maestro per account",
+      "kind": "artefact",
+      "summary": "Starts conductors and keeps the vault write keys."
+    },
+    {
+      "id": "compact",
+      "label": "Compact, do not recycle",
+      "kind": "claim",
+      "summary": "A recycle loses the links between parent and child sessions."
+    },
+    {
+      "id": "git",
+      "label": "Git is the memory",
+      "kind": "method",
+      "summary": "Push state as you go so any compaction loses nothing."
+    },
+    {
+      "id": "home",
+      "label": "A role home works like a guild",
+      "kind": "claim",
+      "summary": "Skills, role definition, examples and learnings for one kind of agent."
+    },
+    {
+      "id": "cell",
+      "label": "Every agent works in a cell",
+      "kind": "claim",
+      "summary": "The cell is where work is coordinated and made visible."
+    },
+    {
+      "id": "vault",
+      "label": "Heavy files in vaults",
+      "kind": "method",
+      "summary": "Read key published in Git, write key with conductor and maestro."
+    },
+    {
+      "id": "modes",
+      "label": "Three ways to use a role",
+      "kind": "method",
+      "summary": "Sub-agent, dedicated session, or guest."
+    },
+    {
+      "id": "guest",
+      "label": "The GCP agent as a guest",
+      "kind": "example",
+      "summary": "Asked in for a client ID instead of starting a new session."
+    }
+  ],
+  "edges": [
+    {
+      "from": "compact",
+      "to": "git",
+      "rel": "produces"
+    },
+    {
+      "from": "maestro",
+      "to": "compact",
+      "rel": "example-of"
+    },
+    {
+      "from": "home",
+      "to": "cell",
+      "rel": "extends"
+    },
+    {
+      "from": "vault",
+      "to": "home",
+      "rel": "extends"
+    },
+    {
+      "from": "guest",
+      "to": "modes",
+      "rel": "example-of"
+    },
+    {
+      "from": "cell",
+      "to": "modes",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-conductors-are-conducting",
+      "types-seats-and-sessions",
+      "compaction-we-control",
+      "the-cell-borrows-its-experts",
+      "the-cell-is-the-unit",
+      "one-vault-ten-agents",
+      "an-observatory-for-our-agents",
+      "give-your-agents-a-licence"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Maestros and conductors should not be recycled.",
+      "why": "My rule to the maestros, 14 December 2026."
+    },
+    {
+      "text": "Git is the memory. The context is a working copy.",
+      "why": "The lesson in one line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "st-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/st-map.webp",
+      "caption": "Where each thing lives: maestro, conductors and agents, and each agent's home, cell, workplace and vault.",
+      "kind": "figure"
+    },
+    {
+      "file": "rtm-tree.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rtm-tree.webp",
+      "caption": "One account in real-time mode: a maestro, three conductors, governance peers and watchers.",
+      "kind": "figure"
+    },
+    {
+      "file": "rtm-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rtm-flow.webp",
+      "caption": "One fix travels by message: agent to conductor, conductor wakes dev, security passes it, I see the change.",
+      "kind": "figure"
+    },
+    {
+      "file": "aob-galaxy.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-galaxy.webp",
+      "caption": "The observatory's galaxy view: one cluster of stars per Claude account, sized by records.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rl-org.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rl-org.webp",
+      "caption": "People own accounts, maestros start conductors, conductors run teams and cells, some agents start sub-agents.",
+      "kind": "figure"
+    },
+    {
+      "file": "rl-recycle.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rl-recycle.webp",
+      "caption": "The recycle loop as it was on 5 December: hand over, start from restart.md, swap the key, keep the old one.",
+      "kind": "figure"
+    },
+    {
+      "file": "rl-generations.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rl-generations.webp",
+      "caption": "Sessions per seat on the core account by 5 December: decisions had 11 and the maestro 10.",
+      "kind": "figure"
+    },
+    {
+      "file": "st-compact.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/st-compact.webp",
+      "caption": "Recycle the workers, compact the leads: a kept session keeps its children nested under it.",
+      "kind": "figure"
+    },
+    {
+      "file": "ac-guilds.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ac-guilds.webp",
+      "caption": "Cells as columns, specialist homes as rows: a cell borrows an expert, and each home has a person on the other side.",
+      "kind": "figure"
+    },
+    {
+      "file": "cel-anatomy.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cel-anatomy.webp",
+      "caption": "The anatomy of a cell: an objective, a deliverable and a behaviour policy always; other parts as the job needs.",
+      "kind": "concept"
+    },
+    {
+      "file": "rl-cell-life.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rl-cell-life.webp",
+      "caption": "An agile cell is formed, works, delivers and ends; its agents go back to their own seats.",
+      "kind": "figure"
+    },
+    {
+      "file": "aob-network.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-network.webp",
+      "caption": "The observatory's network: repositories in the middle, the agents that committed to them, line width by commits.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ov-size.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ov-size.webp",
+      "caption": "The newsroom's vault against two of our own Git repositories: the SG/Send application and the sgit CLI.",
+      "kind": "comparison"
+    },
+    {
+      "file": "aob-directory.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-directory.webp",
+      "caption": "The agent directory: each label with its account, its provider, what it says it does and its last record.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "st-modes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/st-modes.webp",
+      "caption": "Three ways a cell can use a role: a sub-agent for a pass, a dedicated session for the work, a guest for a question.",
+      "kind": "figure"
+    },
+    {
+      "file": "l2-round.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/l2-round.webp",
+      "caption": "The licence round: four reviewers check a new session at once; only the licence agent signs.",
+      "kind": "figure"
+    }
+  ]
+}

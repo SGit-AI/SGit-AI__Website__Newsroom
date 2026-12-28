@@ -1,0 +1,161 @@
+{
+  "slug": "insurance-for-every-agent",
+  "teaser": "Craig A. Linton says agents are too many to underwrite one by one. My reply: that is why each one needs its own insurance.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "The size and quantity of agents are the reason to insure each one, with a limit for the fleet on top, and the same will hold for spreadsheets and apps once platforms make it possible.",
+  "nodes": [
+    {
+      "id": "objection",
+      "label": "Too many to insure one by one",
+      "kind": "claim",
+      "summary": "They change all the time and depend on each other."
+    },
+    {
+      "id": "fleet",
+      "label": "A fleet of agents",
+      "kind": "example",
+      "summary": "METR counted hundreds of thousands of ensembles active in a week."
+    },
+    {
+      "id": "each",
+      "label": "Insurance for each agent",
+      "kind": "claim",
+      "summary": "The size is the reason to do it."
+    },
+    {
+      "id": "platform",
+      "label": "A platform that knows",
+      "kind": "concept",
+      "summary": "Identity, permissions, controls, record, price and payout."
+    },
+    {
+      "id": "zhongan",
+      "label": "Billions of small policies",
+      "kind": "example",
+      "summary": "6,699 million in six months, with underwriting automated."
+    },
+    {
+      "id": "sheets",
+      "label": "Spreadsheets and apps",
+      "kind": "concept",
+      "summary": "They carry risk that nobody can see today."
+    },
+    {
+      "id": "limit",
+      "label": "A limit for the fleet",
+      "kind": "method",
+      "summary": "For what can fail together."
+    },
+    {
+      "id": "row",
+      "label": "A limit for each action",
+      "kind": "method",
+      "summary": "Each row of the behaviour policy."
+    },
+    {
+      "id": "together",
+      "label": "What if they all fail at once?",
+      "kind": "question",
+      "summary": "Then the price of one agent says little."
+    }
+  ],
+  "edges": [
+    {
+      "from": "fleet",
+      "to": "objection",
+      "rel": "leads-to"
+    },
+    {
+      "from": "objection",
+      "to": "each",
+      "rel": "contrasts"
+    },
+    {
+      "from": "each",
+      "to": "platform",
+      "rel": "depends-on"
+    },
+    {
+      "from": "zhongan",
+      "to": "platform",
+      "rel": "example-of"
+    },
+    {
+      "from": "each",
+      "to": "sheets",
+      "rel": "leads-to"
+    },
+    {
+      "from": "each",
+      "to": "row",
+      "rel": "depends-on"
+    },
+    {
+      "from": "limit",
+      "to": "each",
+      "rel": "extends"
+    },
+    {
+      "from": "together",
+      "to": "limit",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "insuring-agents-from-the-record-up",
+      "a-payout-for-every-row",
+      "who-carries-the-risk",
+      "redberry-debriefed",
+      "dear-github-a-key-for-every-agent",
+      "the-citizen-developer"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "What insurance for each agent asks for is what you need in any case to run that many of them.",
+      "why": "Why the size is the reason."
+    },
+    {
+      "text": "Imagine that we did. The sheet that decides the bonus pool has an owner, a list of what it feeds, a set of tests, and a limit.",
+      "why": "What it would look like for a spreadsheet."
+    }
+  ],
+  "figures": [
+    {
+      "file": "iea-harbour.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iea-harbour.webp",
+      "caption": "A life ring for every boat, and a sea wall for the harbour.",
+      "kind": "1600"
+    },
+    {
+      "file": "iea-scale.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iea-scale.webp",
+      "caption": "METR's numbers for one week in November, in the part of Anthropic that it could see.",
+      "kind": "1600"
+    },
+    {
+      "file": "iea-shoes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iea-shoes.webp",
+      "caption": "What makes cover for one parcel possible, and what would do the same for one agent.",
+      "kind": "1600"
+    },
+    {
+      "file": "iea-need.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iea-need.webp",
+      "caption": "Six things that cover for each agent needs, and how far each of them is.",
+      "kind": "1600"
+    },
+    {
+      "file": "iea-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/iea-layers.webp",
+      "caption": "A limit for each action, a policy for each agent, and a limit for what fails together.",
+      "kind": "1600"
+    }
+  ]
+}

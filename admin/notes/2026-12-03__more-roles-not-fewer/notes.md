@@ -1,0 +1,3 @@
+# more-roles-not-fewer
+
+Dinis Cruz's ask, 5 December 2026: a reply to Vijoy Pandey's LinkedIn post and his HBR sponsor content on tiny teams, with his own experience of Wardley phases and working at two altitudes. The post screenshot is Dinis's; the HBR piece read 5 December 2026. Role counts from board/abp/policies.json and the Agent trailers in PrompTugal/PrompTugal__News__Website__WebSumit-Edition, read that day; the chart drawn from them in code. Two illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

@@ -1,0 +1,3 @@
+# where-are-the-gen-zx-journalists
+
+Dinis Cruz's voice memo of 10 December 2026 (admin/notes/2026-12-08__licences-v2/memo-13.md), the second of two linked articles, after generation-zx. Figures checked on 10 December 2026 by a research sub-agent and the writer: Pew 2021, Reuters Institute DNR 2025 and 2026 and its 2024 crawler factsheet, Press Gazette January 2026, Nieman Lab 2023, The Register 2001, the European Commission and OpenAI. The robots.txt example is from PrompTugal.news desk handovers of 17 to 21 November 2026; the publisher is not named. No survey on paying per article was found, and the text says so. The figure is the writer's. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

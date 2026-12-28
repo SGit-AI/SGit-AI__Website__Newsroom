@@ -1,0 +1,144 @@
+{
+  "slug": "agents-are-not-people",
+  "teaser": "Agents are black boxes whose guardrails can be stripped, so their identity belongs with devices and software, each tied to someone accountable.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "An agent is unobservable software whose trained guardrails can be removed, so the controls belong at the edge (context in, action out, grants and signed records), and its identity belongs in the non-human class with devices and software licences, always linked to the accountable person or organisation, with oversight and activity logged as separate events.",
+  "nodes": [
+    {
+      "id": "black-box",
+      "label": "A black box",
+      "kind": "concept",
+      "summary": "Nobody yet reads how a model decides."
+    },
+    {
+      "id": "guardrails",
+      "label": "Removable guardrails",
+      "kind": "claim",
+      "summary": "One direction, or ten examples, undo them."
+    },
+    {
+      "id": "harness",
+      "label": "Controls at the edge",
+      "kind": "method",
+      "summary": "Context in, action out, grants, signatures."
+    },
+    {
+      "id": "class",
+      "label": "Non-human identity class",
+      "kind": "concept",
+      "summary": "With devices, software and licences."
+    },
+    {
+      "id": "behalf",
+      "label": "Acted on behalf of",
+      "kind": "artefact",
+      "summary": "The W3C PROV link to the accountable party."
+    },
+    {
+      "id": "logs",
+      "label": "Separate events",
+      "kind": "method",
+      "summary": "Approval and action, two identities."
+    },
+    {
+      "id": "semi",
+      "label": "Digital employees",
+      "kind": "example",
+      "summary": "Lattice dropped it after three days."
+    }
+  ],
+  "edges": [
+    {
+      "from": "black-box",
+      "to": "harness",
+      "rel": "leads-to"
+    },
+    {
+      "from": "guardrails",
+      "to": "harness",
+      "rel": "leads-to"
+    },
+    {
+      "from": "class",
+      "to": "behalf",
+      "rel": "depends-on"
+    },
+    {
+      "from": "behalf",
+      "to": "logs",
+      "rel": "produces"
+    },
+    {
+      "from": "semi",
+      "to": "class",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "five-identities-for-media-provenance",
+      "a-grant-is-not-an-identity",
+      "software-needs-a-grant-too",
+      "what-can-your-agent-reach",
+      "give-your-agents-a-licence",
+      "assume-they-get-in"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "we do not understand how our own AI creations work",
+      "why": "Dario Amodei, The Urgency of Interpretability."
+    },
+    {
+      "text": "Our findings underscore the brittleness of current safety fine-tuning methods",
+      "why": "Arditi et al., NeurIPS 2024."
+    },
+    {
+      "text": "creating a black hole for accountability and forensics",
+      "why": "OpenID Foundation, Identity Management for Agentic AI."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ap-n-drawer.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-n-drawer.webp",
+      "caption": "The agent goes in the drawer with the cameras and laptops, not the one with the people. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "ap-n-box.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-n-box.webp",
+      "caption": "A sealed box: you cannot see inside, but you choose what goes in and what comes out. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "ap-layers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-layers.webp",
+      "caption": "Inside the model the guardrails can be removed; outside it, context in and action out are yours to control.",
+      "kind": "1600"
+    },
+    {
+      "file": "ap-class.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-class.webp",
+      "caption": "Two classes: people, and everything else with a key. Every non-human identity links to someone accountable.",
+      "kind": "1600"
+    },
+    {
+      "file": "ap-log.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-log.webp",
+      "caption": "The same change, logged two ways: merged into the person, or as the agent acting on the person's behalf.",
+      "kind": "1600"
+    },
+    {
+      "file": "ap-n-thread.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ap-n-thread.webp",
+      "caption": "The agent goes where its task needs; the thread back to the person never breaks. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

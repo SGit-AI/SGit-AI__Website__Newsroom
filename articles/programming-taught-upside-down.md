@@ -106,6 +106,8 @@ Startups & strategy[This article as a graph →](graphs.md#programming-taught-up
 
 ### Continued by
 
+- [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](learning-is-not-a-passive-sport.md) AI can make learning more engaged, not passive: capture knowledge, shape training to each person, and build paths into hybrid roles.
+- [Before there were computer people: Bret Victor's talk set in 1973, the mathematicians, engineers, biologists and musicians who invented computing, what the cloud did to operations people, and why the poets, musicians, scientists and teachers who are allergic to AI need a voice in it now](before-there-were-computer-people.md) Computing was first built by people from everywhere else. Many are now allergic to AI, but if they stay out they will not have a voice in it, and they should.
 - [Connect your dots backwards: a look-back interview with your LLM, for founders, to find the non-linear path, the doors that were not what they seemed, and where a startup may be hiding](connect-your-dots-backwards.md) Let your LLM interview you about your path: find the side roads, the misread doors, what memory rewrote, and where a startup hides.
 
 [All articles](index.md) · [All graphs](graphs.md)
@@ -113,6 +115,8 @@ Startups & strategy[This article as a graph →](graphs.md#programming-taught-up
 Article No. 239 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=239)
 
 **Posting this article on LinkedIn?** The cover is [programming-taught-upside-down.jpg](banners/programming-taught-upside-down.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (114 of 150 characters): Programming, taught upside down: what Lockhart said about maths applies to code, the tools that got the loop right
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

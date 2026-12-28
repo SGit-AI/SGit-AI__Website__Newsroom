@@ -1,0 +1,37 @@
+{
+ "slug": "the-next-generation-of-tools",
+ "teaser": "From Code Red to ARTEX, each wave of attack tools cut the skill needed and raised the scale; most damage came from systems nobody paid to fix.",
+ "topics": ["news-and-evidence", "site-and-engineering"],
+ "core_idea": "Worms, Metasploit, exploit kits, ransomware as a service, botnets and leaked state tools each lowered the skill needed and raised the scale of attacks, mostly against known flaws and weak credentials; AI tools like ARTEX are the next generation, and the root cause is the lack of investment in engineering and non-functional requirements.",
+ "nodes": [
+  {"id": "question", "label": "Are we under attack?", "kind": "question", "summary": "Yes, for more than ten years."},
+  {"id": "artex", "label": "ARTEX", "kind": "example", "summary": "An AI tool: privileged access in under three hours."},
+  {"id": "worms", "label": "Worms", "kind": "example", "summary": "Code Red and Slammer used patched flaws."},
+  {"id": "metasploit", "label": "Metasploit", "kind": "artefact", "summary": "The exploit as a module."},
+  {"id": "services", "label": "Attacks as a service", "kind": "concept", "summary": "Exploit kits, ransomware as a service, booters."},
+  {"id": "botnets", "label": "Botnets", "kind": "example", "summary": "Mirai on default passwords."},
+  {"id": "leaked", "label": "Leaked state tools", "kind": "example", "summary": "EternalBlue and WannaCry."},
+  {"id": "pattern", "label": "The pattern", "kind": "claim", "summary": "Less skill, more scale, known weaknesses."},
+  {"id": "exceptions", "label": "The exceptions", "kind": "claim", "summary": "Zero-days and supply chains."},
+  {"id": "root", "label": "Investment, not tools", "kind": "claim", "summary": "Engineering and non-functional requirements."}
+ ],
+ "edges": [
+  {"from": "artex", "to": "question", "rel": "answers"},
+  {"from": "worms", "to": "pattern", "rel": "example-of"},
+  {"from": "metasploit", "to": "pattern", "rel": "example-of"},
+  {"from": "services", "to": "pattern", "rel": "example-of"},
+  {"from": "botnets", "to": "pattern", "rel": "example-of"},
+  {"from": "leaked", "to": "pattern", "rel": "example-of"},
+  {"from": "exceptions", "to": "pattern", "rel": "contrasts"},
+  {"from": "artex", "to": "pattern", "rel": "extends"},
+  {"from": "pattern", "to": "root", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["the-debt-has-come-due", "nobody-needs-to-break-the-maths", "patch-for-breakfast", "maintaining-the-core-platforms"]
+ },
+ "quotes": [
+  {"text": "ARTEX and similar tools do not create new forms of attack.", "why": "The SIS on what the AI tools change."},
+  {"text": "more than 359,000 machines were infected with Code-Red version 2 in just fourteen hours", "why": "The first wave."},
+  {"text": "Infected organisations had unpatched, or unsupported Windows operating systems", "why": "The NAO on WannaCry."}
+ ]
+}

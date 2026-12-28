@@ -1,0 +1,107 @@
+{
+  "slug": "skills-with-teams",
+  "teaser": "Skills with teams: a skill sold with an Agent Behaviour Policy and a team of agents that checks its outputs. An idea, in beta.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "A skill is instructions with no promise about its outputs; to deliver and sell one, it needs an Agent Behaviour Policy and a team of checking agents that enforce the non-functional requirements (security, review, tests, provenance) on every output.",
+  "nodes": [
+    {
+      "id": "skill",
+      "label": "A skill",
+      "kind": "artefact",
+      "summary": "Instructions a model loads, running with the reach of the agent that loads it."
+    },
+    {
+      "id": "skill-with-team",
+      "label": "Skill with a team",
+      "kind": "claim",
+      "summary": "The skill, its Agent Behaviour Policy and a team of checking agents, delivered together."
+    },
+    {
+      "id": "nfr-team",
+      "label": "The team is the non-functional requirements",
+      "kind": "claim",
+      "summary": "Security, review, tests and provenance, enforced on outputs from outside the skill."
+    },
+    {
+      "id": "abp",
+      "label": "Agent Behaviour Policy",
+      "kind": "method",
+      "summary": "What the skill may reach, and the undo class of each action."
+    },
+    {
+      "id": "cf-audit",
+      "label": "Cloudflare security audit",
+      "kind": "example",
+      "summary": "Read at commit b76cf16; findings are leads until review and tests confirm them."
+    },
+    {
+      "id": "buyer-gets",
+      "label": "What a buyer gets",
+      "kind": "claim",
+      "summary": "Checked outputs, a readable policy and a signed record."
+    }
+  ],
+  "edges": [
+    {
+      "from": "skill-with-team",
+      "to": "skill",
+      "rel": "extends"
+    },
+    {
+      "from": "skill-with-team",
+      "to": "nfr-team",
+      "rel": "depends-on"
+    },
+    {
+      "from": "skill-with-team",
+      "to": "abp",
+      "rel": "depends-on"
+    },
+    {
+      "from": "cf-audit",
+      "to": "skill-with-team",
+      "rel": "example-of"
+    },
+    {
+      "from": "skill-with-team",
+      "to": "buyer-gets",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "claude-skills-pyramid-mapped",
+      "skill-behaviour-policy",
+      "governing-autonomous-agents",
+      "where-assist-becomes-execute",
+      "what-can-your-agent-reach",
+      "specialist-agents-for-every-team",
+      "three-policies-for-an-agent"
+    ],
+    "pages": [],
+    "sites": [
+      "https://abp.sgit.ai/what-is-an-abp/index.html",
+      "https://github.com/cloudflare/security-audit-skill"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Findings are strong leads from reading the code, not proof",
+      "why": "cloudflare/security-audit-skill, README."
+    },
+    {
+      "text": "the one step that sends data out",
+      "why": "cloudflare/security-audit-skill, SKILL.md."
+    }
+  ],
+  "figures": [
+    {
+      "file": "swt-team.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/swt-team.webp",
+      "caption": "A skill on its own, and the same skill with its policy and a team of checking agents around its outputs.",
+      "kind": "concept"
+    }
+  ]
+}

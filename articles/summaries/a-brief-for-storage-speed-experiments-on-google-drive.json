@@ -1,0 +1,110 @@
+{
+ "slug": "a-brief-for-storage-speed-experiments-on-google-drive",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 119,
+   "line": "The health sites keep each person's answers in a…",
+   "para": "The health sites keep each person's answers in a Google Sheet they own, with small settings files in Drive's hidden app folder. It works, but loading feels slow. Reading the code shows why it might be: opening your data makes eight requests to Google one after another, and saving one answer makes ten.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 189,
+   "line": "The health sites store answers in a Google Sheet; opening data takes 8 serial requests, saving 10.",
+   "para": "A brief to measure Sheets, JSON files, an append lane, SQLite and a browser copy, and pick.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "today",
+   "label": "Where it stands",
+   "words": 309,
+   "line": "A Sheet per person, cells encrypted in the browser, config and key files in Drive's hidden app folder.",
+   "para": "The code searches for files by name, twice for the config, then reads every row, on every open and save.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why it might be slow",
+   "words": 159,
+   "line": "Hypotheses: serial round trips, searching not fetching, reading everything, one-cell-at-a-time decryption.",
+   "para": "Also the Sheets API itself; only measurement can separate them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What Google allows",
+   "words": 246,
+   "line": "Sheets allows 60 reads and 60 writes per user per minute; Drive counts quota units.",
+   "para": "Drive cannot batch file downloads; exports cap at 10 MB; Range reads work on plain files.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "designs",
+   "label": "The designs to compare",
+   "words": 543,
+   "line": "Seven designs, from the Sheet as today and a tuned Sheet to JSON, an append lane, SQLite and a browser copy.",
+   "para": "D2 first as the smallest change; D4, the append lane merged upwards, tested hardest.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "history",
+   "label": "Backups and version history",
+   "words": 187,
+   "line": "Sheets has version history; plain files get Drive revisions; the append lane is history by design.",
+   "para": "Only Keep Forever revisions can be downloaded; a vault can hold merged files as commits.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "experiments",
+   "label": "The experiments",
+   "words": 297,
+   "line": "Ten experiments: baseline, tuned Sheet, decryption, JSON, append lane, SQLite, range reads, cache, bursts, Docs and Slides.",
+   "para": "Synthetic data, a test account Dinis chooses, 20 runs each, broadband and phone profiles.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "who",
+   "label": "Who does what",
+   "words": 81,
+   "line": "The agent that keeps Sovereign Drive builds the harness and publishes results.",
+   "para": "The health sites change only afterwards; Dinis sets targets and picks the design.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "acceptance",
+   "label": "Acceptance",
+   "words": 109,
+   "line": "Done: every design run and published as JSON with charts, a history line each, a recommendation.",
+   "para": "No real health data used and nothing changed on the live sites.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "questions",
+   "label": "Questions for Dinis",
+   "words": 93,
+   "line": "Open: target times, whether a readable Sheet matters, the test account, vaults from the start.",
+   "para": "Proposed targets: under 1 second warm, under 3 seconds cold on a phone.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits-of-this-brief",
+   "label": "Limits",
+   "words": 77,
+   "line": "Nothing measured yet; counts from one version of the code, for one kind of account.",
+   "para": "Google's limits can change; range reads on Drive are untested.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 90,
+   "line": "Dinis's memo, the health sites' and Sovereign Drive's code, Google's API guides and limits.",
+   "para": "SQLite's WebAssembly docs, the 2021 range-request post, the LSM-tree paper, local-first software.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

@@ -152,6 +152,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#inside-the
 
 ### Continued by
 
+- [A CRM to run Agile Cells: six pieces, in use or designed, the CRM, email, digital twins, vaults, git and behaviour policies, and the workflows we will write in code above them](a-crm-to-run-agile-cells.md) Six pieces, in use or designed, CRM, email, twins, vaults, git and policies, and the Agile Cell management we can build above them, with workflows in code.
 - [Approved business mandates: companies already have behaviour policies, and RiskMandate's job is to turn them into tested controls and keep them true as the deployment changes](approved-business-mandates.md) Companies already have behaviour policies: RiskMandate's job is to turn approved business mandates into tested controls and keep them true.
 - [Allowed is not right: an answer to Ashish Rajan's Northstar, with three policies and a twin you can run](allowed-is-not-right.md) Ashish Rajan's Northstar refund: allowed to refund $200, owed $120, paid $150. His four questions mapped to three policies, and tested on a twin.
 
@@ -160,6 +161,8 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#inside-the
 Article No. 176 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=176)
 
 **Posting this article on LinkedIn?** The cover is [inside-the-northstar-twin.jpg](banners/inside-the-northstar-twin.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (89 of 150 characters): Inside the Northstar twin: thirteen refunds, four designs, and every decision played back
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

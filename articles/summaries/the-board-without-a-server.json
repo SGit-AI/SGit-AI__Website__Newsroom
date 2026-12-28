@@ -1,0 +1,94 @@
+{
+ "slug": "the-board-without-a-server",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 225,
+   "line": "The same board without a server: Multica's heavy stack against our static pages, vaults, git and cloud sessions.",
+   "para": "The same board without a server.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 183,
+   "line": "Multica runs seven layers; we own one; 9 of its 16 parts are in use our way, 5 partial, 1 designed, 1 a gap.",
+   "para": "In short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "theirs",
+   "label": "What Multica runs",
+   "words": 164,
+   "line": "A Go server, PostgreSQL with 757 migrations, Redis, a collaboration server, S3, KMS, email, three apps and a daemon.",
+   "para": "What Multica runs.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ours",
+   "label": "How we build",
+   "words": 140,
+   "line": "We own HTML, CSS and JavaScript; we rent a static host, a vault store and agents; the browser holds data and keys.",
+   "para": "How we build.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "map",
+   "label": "Part by part",
+   "words": 347,
+   "line": "In use: boards, records, uploads, log-in, logs, skills, schedules, gates, runtimes; partial: updates, cost, search, secrets.",
+   "para": "Part by part.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "crm",
+   "label": "The CRM is the proof",
+   "words": 156,
+   "line": "The CRM opens records from the user's own vault in the browser, in about 22,000 lines and no server code.",
+   "para": "The CRM is the proof.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sketch",
+   "label": "A board of agents without a server",
+   "words": 142,
+   "line": "Issues as vault files, the board as a vault app, agents as cloud sessions, lanes for comments, receipts per run.",
+   "para": "A board of agents without a server.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "server",
+   "label": "Where a server still earns its keep",
+   "words": 127,
+   "line": "Push to many viewers, search across everything, inbound webhooks and co-editing; and we rent servers too.",
+   "para": "Where a server still earns its keep.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What we will do",
+   "words": 54,
+   "line": "One cell's board as a vault app, run receipts in the vault, and a measure of how stale polling gets.",
+   "para": "What we will do.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 88,
+   "line": "Line counts include generated code; states are my reading; Multica not run; the sketch is a design.",
+   "para": "What is not claimed.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 77,
+   "line": "Multica's compose files, go.mod, migrations and README; our CRM repository; 36 board files; our articles.",
+   "para": "Sources.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

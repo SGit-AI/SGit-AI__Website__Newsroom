@@ -75,6 +75,17 @@ What changes on the way in, and nothing else:
      into LinkedIn works now, so the cover is the only file to upload. The paragraph and the box must each be
      on an issue page exactly once, or the import stops. When the generator moves here, this goes into
      issue_body() and linkedin_kit() and the rule is retired.
+  20. The old front page at articles/index.html, the page that listed every article until the archive by month
+     (admin/build/article_archive.py, 13 December 2026), is titled for what it is now: "Every article: the front
+     page as it stood on <its edition date>". archive.py puts a dated note on it.
+  21. Retired on 14 December 2026 at the author's request: an article's page keeps its "Posting this article on
+     LinkedIn?" box, with the cover and the LinkedIn title (items 17 and 19), at the foot of the page.
+  22. The meter page (meter/index.html and its twin) says what this site counts: the sentence "Nothing listens to these
+     on this site: there is no analytics" became untrue when page counting (assets/obs/sg-obs.js, chrome.py) went on,
+     so it names what listens, and the section "What this site counts" (Site__Template__Observability's
+     text/disclosure.md, with the Pause switch) goes before "What is stored".
+  Items 20 to 22 are also applied to the pages on disk by `--reapply`, which records their new hashes, so a rule
+  of this kind ships without a fresh import. A rule that `--reapply` runs must be idempotent on its own output.
 
 Scripts, styles, components and /.well-known/sgit-subscribe.json are copied byte for byte.
 The brief requires it twice: a published component path never changes, and the subscribe
@@ -88,9 +99,31 @@ a record about an artefact does not live inside it.
 The sync never overwrites a file this site wrote itself. It replaces only what the last
 sync wrote, plus the pages named in REPLACES, each of which must already have a dated copy
 in archive/ (archive.py makes it). Anything else in the way stops the run.
+  14. An article's `!video <vault card> <folder> | <caption>` line, which sgit.ai's renderer leaves as a paragraph,
+     becomes the player for a video streamed from a vault (admin/build/vault_video.py), in the page and every
+     version of it, and a caption with a link in the markdown twins.
+  15. An article's `!youtube <video id> <poster> | <caption>` line becomes a click-to-play figure
+     (admin/build/youtube_embed.py): our own poster and a play button, and nothing fetched from YouTube until the
+     reader presses play; in the markdown twins, a caption and a link.
+  16. An article's `!film <film id> <horizontal|vertical> | <caption>` line becomes the studio's own player
+     (admin/build/film_embed.py) in an iframe sandboxed with allow-scripts only, from studio.agents.sovereignweb.site
+     and no other host; in the markdown twins, a caption and a link.
+  17. The "Posting this article on LinkedIn?" box shows its cover, not only a link to it: the banner image
+     (articles/banners/<slug>.jpg) is drawn under the box's line, linked to the same download, lazy-loaded
+     and styled inline so sgit.ai's stylesheet stays byte for byte. Only a box that already links a cover
+     gets one; a page with no box is unchanged. When the generator moves here, this goes into linkedin_kit().
+  18. An article's `!films <film key> | <caption>` line becomes both cuts of one of our films, landscape and portrait,
+     side by side as click-to-play players, with a line naming every channel the film is on, from the catalogue
+     admin/content/videos/catalogue.json (admin/build/video_catalogue.py, which also writes videos/index.html); in the
+     markdown twins, a caption and the links.
+  19. The "Posting this article on LinkedIn?" box, in the page and its markdown twin, adds a line "LinkedIn title (N of
+     150 characters)" with a title LinkedIn will take: the one written for the slug in admin/content/linkedin/titles.json,
+     else the page title if it fits, else the title cut back at a clause. When the generator moves here, this goes into
+     linkedin_kit().
 """
 import argparse
 import hashlib
+import html as html_lib
 import json
 import posixpath
 import re
@@ -99,6 +132,12 @@ import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
+
+sys.path.insert(0, str(Path(__file__).parent))
+import vault_video  # noqa: E402  item 14: !video lines become players
+import youtube_embed  # noqa: E402  item 15: !youtube lines become click-to-play figures
+import film_embed  # noqa: E402  item 16: !film lines become the studio's sandboxed player
+import video_catalogue  # noqa: E402  item 18: !films lines become both cuts of a film, from the catalogue
 
 sys.path.insert(0, str(Path(__file__).parent))
 import ids  # noqa: E402
@@ -220,6 +259,38 @@ VERBATIM = re.compile(r"\.(js|css|tpl|mjs)$|^\.well-known/")
 TEXT     = re.compile(r"\.(html|md|xml|json|txt)$")
 FRONT    = ("articles/index.html", "articles/index.md")    # was also written to the root until v0.12.60; now admin/build/front.py writes the root
 
+# The "Every article" page lists every article with a thumbnail: 550 cards and about 14 MB of images when
+# read to the end (measured 1 December 2026). At the editor's word that evening (admin/notes/2026-12-01__b.journalist/
+# memo-09.md) it keeps thumbnails on the newest 12 cards only and shows the newest 48 until the reader searches,
+# picks a topic or asks for all; every card stays in the page, so search and the topic chips still cover them all.
+INDEX_THUMBS, INDEX_SHOWN = 12, 48
+
+def lighten_index(text):
+    n = [0]
+    def fig(m):
+        n[0] += 1
+        return m.group(0) if n[0] <= INDEX_THUMBS else ""
+    text = re.sub(r'<figure class="shot cardshot"[^>]*></figure>', fig, text)
+    total = text.count('<a class="acard"')
+    if total <= INDEX_SHOWN or 'id="agrid"' not in text:
+        return text
+    text = text.replace('<div class="agrid" id="agrid">', '<div class="agrid is-short" id="agrid">', 1)
+    more = (f'<p class="amore-p"><button type="button" class="amore" id="amore">Show all {total} articles</button> '
+            f'<span class="dim">The newest {INDEX_SHOWN} are shown; search and the topics cover every one.</span></p>'
+            '<style>.agrid.is-short .acard:nth-child(n+' + str(INDEX_SHOWN + 1) + '){display:none}.amore-p{margin:1.2rem 0}</style>'
+            '<script>(function(){var g=document.getElementById("agrid"),b=document.getElementById("amore");if(!g||!b)return;'
+            'function all(){g.classList.remove("is-short");if(b.parentNode)b.parentNode.hidden=true}'
+            'b.addEventListener("click",all);var q=document.querySelector(".asearch");if(q)q.addEventListener("input",all);'
+            '[].forEach.call(document.querySelectorAll(".achip"),function(c){c.addEventListener("click",all)})}());</script>')
+    i = text.find('<div class="agrid is-short" id="agrid">')
+    depth, j = 0, i
+    for m in re.finditer(r'<div\b|</div>', text[i:]):
+        depth += 1 if m.group(0).startswith('<div') else -1
+        if depth == 0:
+            j = i + m.end(); break
+    return text[:j] + more + text[j:]
+
+
 REAL_TAG = re.compile(r"<[a-zA-Z][^<>]*>")
 # data-dir and data-trail-img are read by assets/shots.js, which sets img.src from them at runtime
 # (sgit.ai's authoring contract forbids a declarative <img src>). They are URLs as much as href is,
@@ -255,6 +326,11 @@ NORMALISE = [
     (re.compile(r'<nav class="aseries"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by series.py
     (re.compile(r'<section class="aseries-all"[^>]*>[\s\S]*?</section>\n'), ''),  # stamped by series.py
     (re.compile(r'<nav class="trail-end"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by trail_end.py
+    (re.compile(r'\n<!--archived-->[\s\S]*?<!--/archived-->'), ''),  # stamped by archive.py
+    (re.compile(r'<nav class="asec"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by article_nav.py
+    (re.compile(r'<nav class="asec-more"[^>]*>[\s\S]*?</nav>\n'), ''),  # stamped by article_nav.py
+    (re.compile(r'<a class="crumb-sec" href="[^"]*">[^<]*</a>'), '<a href="index.html">Articles</a>'),  # article_nav.py
+    (re.compile(r'<a href="archive/index.html" class="to-archive">'), '<a href="index.html">', 0),  # article_nav.py
 ]
 
 
@@ -470,6 +546,75 @@ KIT_LIST = {
 KIT_LAST = "then select and copy the body from this page."
 
 
+# Item 17: the LinkedIn box shows the cover it names.
+KIT_BOX = re.compile(r'(<aside class="lkit" aria-label="For LinkedIn">.*?<a href="([^"]*banners/[^"]+\.jpg)" download>.*?)(</aside>)', re.S)
+COVER_STYLE = ("display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;"
+               "border-radius:8px;border:1px solid var(--line2)")
+
+
+def show_cover(text):
+    if 'class="lkit-cover"' in text:
+        return text
+    return KIT_BOX.sub(lambda m: (f'{m.group(1)}<a href="{m.group(2)}" download><img class="lkit-cover" src="{m.group(2)}" '
+                                  f'alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" '
+                                  f'width="1920" height="1080" style="{COVER_STYLE}"></a>{m.group(3)}'), text, count=1)
+
+
+# Item 19: the LinkedIn box offers a title LinkedIn will take (it allows about 150 characters).
+LI_MAX = 150
+LI_TITLES = ROOT / "admin" / "content" / "linkedin" / "titles.json"
+_li_titles = None
+
+
+def li_title(slug, title):
+    """The hand-written title for this slug, else the title if it fits, else the title cut back at a clause."""
+    global _li_titles
+    if _li_titles is None:
+        _li_titles = json.loads(LI_TITLES.read_text(encoding="utf-8")) if LI_TITLES.exists() else {}
+    own = _li_titles.get(slug)
+    if own:
+        if len(own) > LI_MAX:
+            sys.exit(f"sync: {LI_TITLES.name}: the LinkedIn title for {slug} is {len(own)} characters, over {LI_MAX}")
+        return own
+    if len(title) <= LI_MAX:
+        return title
+    head = title[:LI_MAX + 1]
+    cut = max(head.rfind(", "), head.rfind(": "), head.rfind("; "))
+    if cut < 60:
+        cut = head.rfind(" ")
+    return title[:cut].rstrip(" ,:;")
+
+
+KIT_TITLE_STYLE = "display:block;margin:.6rem 0 0"
+
+
+def kit_title(text, dest_file, kind):
+    m_slug = re.fullmatch(r"articles/([^/]+)\.(?:html|md)", dest_file)
+    if not m_slug or "lkit-title" in text or "LinkedIn title" in text or KIT_LAST not in text:
+        return text
+    if kind == "html":
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        if not h1:
+            return text
+        title = html_lib.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
+        t = li_title(m_slug.group(1), " ".join(title.split()))
+        add = (f'<span class="lkit-title" style="{KIT_TITLE_STYLE}"><b>LinkedIn title</b> ({len(t)} of {LI_MAX} '
+               f'characters): <span style="user-select:all">{html_lib.escape(t, quote=False)}</span></span>')
+        box = re.search(r'<aside class="lkit" aria-label="For LinkedIn">.*?</aside>', text, re.S)
+        if not box or KIT_LAST not in box.group(0):
+            return text
+        new = box.group(0).replace(KIT_LAST, KIT_LAST + add, 1)
+        return text[:box.start()] + new + text[box.end():]
+    heads = re.findall(r"^# (.+)$", text, re.M)   # the first is the twin's title line, the second the article's
+    if not heads:
+        return text
+    t = li_title(m_slug.group(1), heads[-1 if len(heads) > 1 else 0].strip())
+    line = next((ln for ln in text.split("\n") if ln.startswith("**Posting this article on LinkedIn?**")), None)
+    if not line or KIT_LAST not in line:
+        return text
+    return text.replace(line, line + f"\n\n**LinkedIn title** ({len(t)} of {LI_MAX} characters): {t}", 1)
+
+
 def issue_foot(text, dest_file, kind):
     if kind not in ("html", "md") or not ISSUE_PAGE.fullmatch(dest_file):
         return text
@@ -493,6 +638,228 @@ def issue_foot(text, dest_file, kind):
             sys.exit(f"sync: {dest_file}: the LinkedIn box no longer says {KIT_LAST!r}; item 15 is stale")
         return box.replace(KIT_LAST, KIT_LAST + " Its images copy with it.")
     return ISSUE_KIT[kind].sub(kit, text, count=1)
+
+
+# Item 20: a rule that --reapply can run again over the pages on disk (see the docstring).
+OLD_FRONT = "articles/index.html"
+OLD_FRONT_TITLE = "Every article: the front page as it stood on {}, SGit Newsroom"
+
+
+def old_front_title(text):
+    m = re.search(r"Edition of (\d{4}-\d\d-\d\d)", text)
+    if not m:
+        return text
+    y, mo, d = (int(x) for x in m.group(1).split("-"))
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December"]
+    title = OLD_FRONT_TITLE.format(f"{d} {months[mo - 1]} {y}")
+    text = re.sub(r"(<title>).*?(</title>)", lambda m: m.group(1) + title + m.group(2), text, count=1, flags=re.S)
+    return re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*(")',
+                  lambda m: m.group(1) + html_lib.escape(title) + m.group(2), text)
+
+
+# Item 22: what this site counts, on the meter page.
+METER_PAGE = {"html": "meter/index.html", "md": "meter/index.md"}
+NO_ANALYTICS = ("Nothing listens to these on this site: there is no analytics. They are there so a site that wants to count, "
+                "for example, how many readers decline and why, can do it in its own code and say so.")
+COUNTS_SENTENCE = {
+    "html": 'On this site, the page counting described in <a href="#what-this-site-counts">What this site counts</a> listens '
+            'to <code>sg:meter.rated</code> and <code>sg:meter.declined</code> only.',
+    "md": "On this site, the page counting described in [What this site counts](#what-this-site-counts) listens to "
+          "`sg:meter.rated` and `sg:meter.declined` only.",
+}
+COUNTS_P = [
+    "This is the privacy notice for our page counting. This site does track visits, and it does so anonymously. We carry no "
+    "adverts, and we do not follow you to other sites. The first time you open a page, your browser makes a random "
+    "visitor ID and keeps it in this site's local storage. It is not a cookie, and it is not made from anything about you "
+    "or your device. It lets us see that the same browser came back, so that we can understand how the newsroom is used, "
+    "without knowing who you are. It lasts for up to 365 days, and then your browser makes a new one. Pause deletes it, "
+    "and so does clearing the data of this site. We started this on 24 December 2026; before that, there was no visitor ID.",
+    "Your browser also works out a two-letter country, such as PT or GB, from its own time zone setting. No address is used "
+    "for it, and no other company is asked. It is a guess: a traveller, or a clock set to another place, gives another country. "
+    "It goes in each note, next to the visitor ID, and it helps us to see where our readers are. We started this on "
+    "26 December 2026.",
+    "When you open a page, your browser sends one note; when you leave it, one more. The notes carry the visitor ID and the "
+    "country, and they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
+    "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
+    "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
+    "paying. If the link that you followed has a campaign tag in its address (via, utm_campaign or utm_source), the notes "
+    "say which tag, and if your browser says that it is automated, or a search engine's robot, they say which kind. "
+    "A random number, new each time a page opens, joins the notes of that visit; your browser does not keep it, and it is "
+    "stored with the notes in our private vault. The notes never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
+    "kept in your browser.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. Your "
+    "IP address is not in the notes. The service that takes them, our own SG/Send at dev.send.sgraph.ai, sees it, as any "
+    "server your browser talks to does. No analytics company is involved.",
+]
+# 27 December 2026: how long the notes are kept, said by Dinis Cruz; the drain (tools/obs_drain.py, --retain 400) drops older rows.
+COUNTS_P_KEEP_27 = ("We keep the individual notes for up to 400 days, and then we delete them. The daily totals, which are counts and carry "
+                 "no visitor ID, stay for as long as this site runs.")
+# 28 December 2026: the history of the vault still holds what was deleted; clearing it is a separate process, later (Dinis Cruz).
+COUNTS_P_KEEP_28 = ("We keep the individual notes for up to 400 days, and then we delete them from our records. The vault keeps a history, "
+                 "so older versions of it still hold those notes, encrypted, and only we can open them. Clearing that history is work "
+                 "that we have not done yet. The daily totals, which are counts and carry no visitor ID, stay for as long as this site runs.")
+# 28 December 2026, later: the notes are kept while the site runs (Dinis Cruz); the drain no longer drops this site's rows. Shared identities: 400 days.
+COUNTS_P_KEEP = ("We keep the notes and the daily totals for as long as this site runs. The notes have no name and no e-mail, so we can't "
+                 "tell who a note is about. They do have the random visitor ID that your browser keeps, which links the notes from one "
+                 "browser. An email, account ID or name that you choose to share is kept for 400 days.")
+COUNTS_P_26B = COUNTS_P
+COUNTS_P = COUNTS_P_26B + [COUNTS_P_KEEP]
+# 26 December 2026, v0.14.399: without the campaign tag, the kind of robot and the number of each visit, which the notes did carry.
+COUNTS_P_26 = [
+    "This is the privacy notice for our page counting. This site does track visits, and it does so anonymously. We carry no "
+    "adverts, and we do not follow you to other sites. The first time you open a page, your browser makes a random "
+    "visitor ID and keeps it in this site's local storage. It is not a cookie, and it is not made from anything about you "
+    "or your device. It lets us see that the same browser came back, so that we can understand how the newsroom is used, "
+    "without knowing who you are. It lasts for up to 365 days, and then your browser makes a new one. Pause deletes it, "
+    "and so does clearing the data of this site. We started this on 24 December 2026; before that, there was no visitor ID.",
+    "Your browser also works out a two-letter country, such as PT or GB, from its own time zone setting. No address is used "
+    "for it, and no other company is asked. It is a guess: a traveller, or a clock set to another place, gives another country. "
+    "It goes in each note, next to the visitor ID, and it helps us to see where our readers are. We started this on "
+    "26 December 2026.",
+    "When you open a page, your browser sends one note; when you leave it, one more. The notes carry the visitor ID and the "
+    "country, and they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
+    "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
+    "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
+    "paying. They never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
+    "kept in your browser.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. We never see "
+    "your IP address (the vault host does, as any site your browser talks to does), and no other company is involved.",
+]
+# 24 to 26 December 2026: a visitor ID, and no country; a page that carries these paragraphs is brought up to date.
+COUNTS_P_24 = [
+    "This site does track visits, and it does so anonymously. The first time you open a page, your browser makes a random "
+    "visitor ID and keeps it in this site's local storage. It is not a cookie, and it is not made from anything about you "
+    "or your device. It lets us see that the same browser came back, so that we can understand how the newsroom is used, "
+    "without knowing who you are. It lasts for up to 365 days, and then your browser makes a new one. Pause deletes it, "
+    "and so does clearing the data of this site. We started this on 24 December 2026; before that, there was no visitor ID.",
+    "When you open a page, your browser sends one note; when you leave it, one more. The notes carry the visitor ID, and "
+    "they say which page, which site you came from (the site's name only, not the page), whether the screen is a phone, "
+    "tablet or desktop, how many seconds the page was in front of you, how far down you scrolled, and, if you use the "
+    "reading meter, the share you read, which sections you read, your usefulness rating and any reason you gave for not "
+    "paying. They never include your name, your e-mail, your balance, what you paid, your personas or the reading history "
+    "kept in your browser.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. We never see "
+    "your IP address (the vault host does, as any site your browser talks to does), and no other company is involved.",
+]
+# Before 24 December 2026 the site kept no visitor ID; a page that carries these paragraphs is brought up to date.
+COUNTS_P_OLD = [
+    "This site counts how its pages are read, without cookies and without knowing who you are. When you open a page, your "
+    "browser sends one note; when you leave it, one more. The notes say which page, which site you came from (the site's "
+    "name only, not the page), whether the screen is a phone, tablet or desktop, how many seconds the page was in front of "
+    "you, how far down you scrolled, and, if you use the reading meter, the share you read, which sections you read, your "
+    "usefulness rating and any reason you gave for not paying. They never include your balance, what you paid, your "
+    "personas or your reading history.",
+    "Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted "
+    "vault. Nobody but us can open it. A random number links the two notes of one page visit; it is never stored and is "
+    "gone when you leave the page, so nothing links one visit to the next. We never see your IP address (the vault host "
+    "does, as any site your browser talks to does), and no other company is involved.",
+]
+COUNTS_WHAT = ("What we do with it: a daily report, as counts, of page views, reading, new and returning visitors, countries, and the paths "
+               "that people take from page to page. No visitor ID is in the report. It is a private vault; Dinis Cruz and the "
+               "agents he names hold its key.")
+COUNTS_WHAT_24 = ("What we do with it: a daily report, as counts, of page views, reading, new and returning visitors, and the paths "
+               "that people take from page to page. No visitor ID is in the report. It is a private vault; Dinis Cruz and the "
+               "agents he names hold its key.")
+COUNTS_WHAT_OLD = ("What we do with it: a daily report of page views and reading, as counts, read by Dinis Cruz and the agents "
+               "he names. The daily report is a private vault; Dinis Cruz and the agents he names hold its key.")
+# The template's public repository (confirmed public by cl-1.observability, 14 December 2026).
+OBS_TEMPLATE = "https://github.com/SovereignWebsite/Site__Template__Observability"
+# Before that link, item 22 ended its section with the snippet's path alone; a page carrying that wording is brought up to date.
+CODE_OPEN_OLD = {"html": '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>.</p>',
+                 "md": "[assets/obs/sg-obs.js](../assets/obs/sg-obs.js).\n"}
+PAUSE_OLD = {
+    "html": "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on "
+            "this device: <span data-sg-obs-switch></span></p>\n",
+    "md": "If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this "
+          "device, with the switch in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n",
+}
+PAUSE = {
+    "html": "  <p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. "
+            "You can also pause it on this device: <span data-sg-obs-switch></span></p>\n"
+            "  <p>And you can see every note that this page has sent, as it was before it was sealed: "
+            "<span data-sg-obs-panel></span></p>\n",
+    "md": "If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. You can "
+          "also pause it on this device, and see every note that the page has sent, in this section of [the meter "
+          "page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).\n\n",
+}
+COUNTS_SECTION = {
+    "html": ('  <h2 id="what-this-site-counts">What this site counts</h2>\n'
+             + "".join(f"  <p>{html_lib.escape(x, quote=False)}</p>\n" for x in COUNTS_P)
+             + PAUSE["html"]
+             + f"  <p>{COUNTS_WHAT} The code is open, on this site: "
+               '<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is '
+               f'<a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>\n\n'),
+    "md": ("## What this site counts\n\n" + "".join(f"{x}\n\n" for x in COUNTS_P)
+           + PAUSE["md"]
+           + f"{COUNTS_WHAT} The code is open, on this site: [assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is "
+             f"[the template it comes from]({OBS_TEMPLATE}).\n\n"),
+}
+STORED_HEAD = {"html": '  <h2 id="storage">What is stored</h2>', "md": "## What is stored"}
+
+
+def what_this_site_counts(text, kind):
+    if "What this site counts" in text and NO_ANALYTICS not in text:
+        esc = (lambda x: html_lib.escape(x, quote=False)) if kind == "html" else (lambda x: x)
+        wrap = (lambda xs: "".join(f"  <p>{esc(x)}</p>\n" for x in xs)) if kind == "html" else (lambda xs: "".join(f"{x}\n\n" for x in xs))
+        if wrap(COUNTS_P_OLD) in text:                                                # applied before the visitor ID
+            text = text.replace(wrap(COUNTS_P_OLD), wrap(COUNTS_P), 1)
+            text = text.replace(PAUSE_OLD[kind], PAUSE[kind], 1)
+        text = text.replace(wrap(COUNTS_P_24), wrap(COUNTS_P), 1)                     # applied before the country
+        text = text.replace(wrap(COUNTS_P_26), wrap(COUNTS_P), 1)                     # applied before every field was listed
+        text = text.replace(wrap([COUNTS_P_KEEP_27]), wrap([COUNTS_P_KEEP]), 1)       # applied before it named the vault's history
+        text = text.replace(wrap([COUNTS_P_KEEP_28]), wrap([COUNTS_P_KEEP]), 1)       # applied before the notes were kept while the site runs
+        if wrap(COUNTS_P) not in text:
+            text = text.replace(wrap(COUNTS_P_26B), wrap(COUNTS_P), 1)                # applied before it said how long notes are kept
+        text = text.replace(COUNTS_WHAT_24, COUNTS_WHAT, 1)
+        text = text.replace(COUNTS_WHAT_OLD, COUNTS_WHAT, 1)                          # the report counts returning visitors too
+        if OBS_TEMPLATE not in text and text.count(CODE_OPEN_OLD[kind]) == 1:      # applied before the template link existed
+            new = {"html": f'<a href="../assets/obs/sg-obs.js">assets/obs/sg-obs.js</a>, and so is <a href="{OBS_TEMPLATE}">the template it comes from</a>.</p>',
+                   "md": f"[assets/obs/sg-obs.js](../assets/obs/sg-obs.js), and so is [the template it comes from]({OBS_TEMPLATE}).\n"}[kind]
+            text = text.replace(CODE_OPEN_OLD[kind], new, 1)
+        return text                                       # already applied
+    for what, n in (("the no-analytics sentence", text.count(NO_ANALYTICS)), ('"What is stored"', text.count(STORED_HEAD[kind]))):
+        if n != 1:
+            sys.exit(f"sync: {METER_PAGE[kind]}: {what} is in the page {n} times, not once; sgit.ai changed the meter page, "
+                     f"so item 22 is stale")
+    text = text.replace(NO_ANALYTICS, COUNTS_SENTENCE[kind], 1)
+    return text.replace(STORED_HEAD[kind], COUNTS_SECTION[kind] + STORED_HEAD[kind], 1)
+
+
+def local_rules(text, dest_file, kind):
+    if dest_file == METER_PAGE.get(kind):
+        return what_this_site_counts(text, kind)                                         # item 22
+    if kind != "html":
+        return text
+    if dest_file == OLD_FRONT:
+        return old_front_title(text)                                                     # item 20
+    return text
+
+
+def reapply():
+    """Run local_rules over the imported pages on disk and record their new hashes; touches nothing else."""
+    record = json.loads(RECORD.read_text())
+    n = 0
+    for d, f in record["files"].items():
+        kind = d.rsplit(".", 1)[-1]
+        if kind not in ("html", "md"):
+            continue
+        p = ROOT / d
+        if not p.exists():
+            continue
+        before = p.read_text(encoding="utf-8")
+        if content_sha(before.encode("utf-8"), d) != f["sha256"]:
+            sys.exit(f"sync --reapply: {d} differs from what the last import wrote; run validate.js and fix that first")
+        after = local_rules(before, d, kind)
+        if after != before:
+            p.write_text(after, encoding="utf-8")
+            f["sha256"] = content_sha(after.encode("utf-8"), d)
+            n += 1
+    RECORD.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
+    print(f"sync --reapply: {n} imported page(s) rewritten by items 20 to 22, and their hashes recorded")
 
 
 def transform(text, src_file, dest_file, kind):
@@ -551,12 +918,21 @@ def transform(text, src_file, dest_file, kind):
             text = re.sub(r'("topup": \{"amount": \d+, "link": )""', lambda m: m.group(1) + json.dumps(link), text)
         text = retitle(text, front=(src_file == "articles/index.html"))
         if src_file == "articles/index.html":
+            text = lighten_index(text)
             # One front page at two addresses names one canonical address: the root.
             text = re.sub(r'(<link rel="canonical" href=")[^"]*(")', rf'\1https://{HOST}/\2', text, count=1)
             text = re.sub(r'(<meta property="og:url" content=")[^"]*(")', rf'\1https://{HOST}/\2', text, count=1)
         text = numbered(text, dest_file, "html")
         text = apply_text_overrides(text, dest_file, "html")
         text = issue_foot(text, dest_file, "html")
+        text = show_cover(text)                                  # item 17
+        text = kit_title(text, dest_file, "html")                # item 19
+        text = local_rules(text, dest_file, "html")              # items 20 to 22
+        if dest_file.startswith("articles/"):
+            text = vault_video.html_text(text, dest_file)        # item 14
+            text = youtube_embed.html_text(text, dest_file)      # item 15
+            text = film_embed.html_text(text, dest_file)         # item 16
+            text = video_catalogue.html_text(text, dest_file)    # item 18
     elif kind == "md":
         text = MD_LINK.sub(lambda m: m.group(1) + rewrite_url(m.group(2), src_file, dest_file) + m.group(3), text)
         m_own = re.fullmatch(r"articles/([^/]+)\.md", dest_file)
@@ -572,6 +948,13 @@ def transform(text, src_file, dest_file, kind):
         text = numbered(text, dest_file, "md")
         text = apply_text_overrides(text, dest_file, "md")
         text = issue_foot(text, dest_file, "md")
+        text = kit_title(text, dest_file, "md")                  # item 19
+        text = local_rules(text, dest_file, "md")                # item 22
+        if dest_file.startswith("articles/"):
+            text = vault_video.md_text(text)                       # item 14
+            text = youtube_embed.md_text(text)                     # item 15
+            text = film_embed.md_text(text)                        # item 16
+            text = video_catalogue.md_text(text)                   # item 18
     return text
 
 
@@ -604,11 +987,16 @@ def plan(src):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--from", dest="src", required=True, help="a checkout of SGit-AI/SGit-AI__Website")
+    ap.add_argument("--from", dest="src", help="a checkout of SGit-AI/SGit-AI__Website")
+    ap.add_argument("--reapply", action="store_true", help="re-run items 20 to 22 over the pages on disk; no import")
     ap.add_argument("--check", action="store_true", help="report what would change, write nothing")
     ap.add_argument("--authored", default="", help="comma-separated slugs of articles written here (publish.py)")
     ap.add_argument("--source-meta", help="a JSON file that replaces the record's source (publish.py)")
     args = ap.parse_args()
+    if args.reapply:
+        return reapply()
+    if not args.src:
+        ap.error("--from is required")
     AUTHORED.update(x for x in args.authored.split(",") if x)
     src = Path(args.src).resolve()
     if not (src / "articles/index.html").exists() or not (src / "admin/build/build_pages.py").exists():

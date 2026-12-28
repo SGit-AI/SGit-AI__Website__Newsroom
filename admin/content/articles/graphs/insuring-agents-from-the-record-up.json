@@ -1,0 +1,30 @@
+{
+ "slug": "insuring-agents-from-the-record-up",
+ "teaser": "An insurer will want an agent's record. Our two months on insuring agents in one place: a price per row, the vendor's share, and an insurer to fund.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "An agent can be insured from its record and its behaviour policy: price each named row, count only enforced controls, give the vendor its share, and back it with capital raised once for the cover intended, starting as a managing agent in London.",
+ "nodes": [
+  {"id": "record", "label": "The agent's record", "kind": "claim", "summary": "Who signed off its work and how often it needed fixing, plus reach and controls."},
+  {"id": "rows", "label": "A payout for every row", "kind": "method", "summary": "A limit per named row; unnamed rows excluded; only enforced controls lower the premium."},
+  {"id": "market", "label": "Cover already sold", "kind": "example", "summary": "AIUC, Armilla, Testudo, Munich Re, Harbor and Redberry."},
+  {"id": "vendor", "label": "The vendor's layer", "kind": "claim", "summary": "The vendor carries a share of the rows its product decides."},
+  {"id": "licence", "label": "The Licence to Operate", "kind": "artefact", "summary": "The first step, and the question an insurer asks first."},
+  {"id": "fund", "label": "An insurer to fund", "kind": "claim", "summary": "A managing agent in London, raising once for the cover it means to sell."},
+  {"id": "capital", "label": "£10m backs £94m to £188m", "kind": "example", "summary": "Illustrative, from the capital model."}
+ ],
+ "edges": [
+  {"from": "record", "to": "rows", "rel": "produces"},
+  {"from": "rows", "to": "vendor", "rel": "extends"},
+  {"from": "licence", "to": "record", "rel": "produces"},
+  {"from": "market", "to": "fund", "rel": "extends"},
+  {"from": "capital", "to": "fund", "rel": "example-of"},
+  {"from": "rows", "to": "fund", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-payout-for-every-row", "who-carries-the-risk", "the-vendors-layer", "where-to-build-the-agent-insurer", "insuring-agents-the-whole-story", "underwriting-the-agent-economy-reviewed", "a-credit-score-for-agents", "redberry-debriefed", "give-your-agents-a-licence", "which-person-answers-for-it", "five-predictions-on-a-wardley-map", "the-riskmandate-roadmap"]
+ },
+ "quotes": [
+  {"text": "An insurer pricing the risk of an agent will want its record: who signed off its work and how often its texts needed fixing.", "why": "Markus Franz, on LinkedIn, 14 December 2026."},
+  {"text": "Decide the cover first, and raise for it in one go.", "why": "The proposal for an agent insurer."}
+ ]
+}

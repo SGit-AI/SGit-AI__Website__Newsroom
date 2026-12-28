@@ -121,13 +121,18 @@ My voice memo of 26 October 2026. Web Summit's [site](https://websummit.com/), f
 
 Startups & strategyAgents & policy[This article as a graph →](graphs.md#web-summit-2026-the-plan)
 
-No other article links here yet.
+### Continued by
+
+- [The Web Summit team, part two: seven people, each with their own agent, a designer with little time, and every voice memo turned into a follow-up within the hour](web-summit-humans-and-their-agents.md) The Web Summit team, part two: seven people each with an agent, personal CRMs kept in sync, and every memo turned into a follow-up within the hour.
+- [A brief for the Web Summit team: an event site run by an ephemeral agent team, built from this week's template, with a map of every company we should meet](web-summit-team-brief.md) A brief for the Web Summit team: an event site run by an ephemeral agent team, from a proven template, with a map of every company to meet.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 294 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=294)
 
 **Posting this article on LinkedIn?** The cover is [web-summit-2026-the-plan.jpg](banners/web-summit-2026-the-plan.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (129 of 150 characters): Web Summit 2026, the plan: a briefing for the team on usage first and the sale after, intelligence from public material, an asset
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -97,13 +97,17 @@ The PHP October 2026 newsroom's briefs: [moving a vault to pack mode](https://te
 
 Site & engineeringAgents & policy[This article as a graph →](graphs.md#you-can-feel-good-engineering)
 
-No other article links here yet.
+### Continued by
+
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](the-debt-has-come-due.md) We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 307 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=307)
 
 **Posting this article on LinkedIn?** The cover is [you-can-feel-good-engineering.jpg](banners/you-can-feel-good-engineering.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (150 of 150 characters): You can feel good engineering: the weight, the speed and the smoothness of it, why agent teams make the gaps show, and how to keep a constant velocity
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

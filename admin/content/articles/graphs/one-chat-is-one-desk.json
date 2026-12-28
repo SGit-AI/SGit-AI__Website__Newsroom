@@ -1,0 +1,30 @@
+{
+ "slug": "one-chat-is-one-desk",
+ "teaser": "For people new to ChatGPT and Claude: a chat is a desk of fixed size, an agent is a model with a role, and an olive oil team is a map of the work.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "A conversation is a context window of fixed size that the model rereads before every reply, so long chats mix topics and get summarised; one chat per job with a brief gives better answers, an agent is the same model with a role, a clean session and tools, a team of agents comes from mapping the work, and the more mature a process is the more of it becomes code instead of a model.",
+ "nodes": [
+  {"id": "desk", "label": "One chat is one desk", "kind": "concept", "summary": "A context window of fixed size, reread every reply."},
+  {"id": "drift", "label": "Topics mix, then squash", "kind": "claim", "summary": "Context rot before full, a summary after."},
+  {"id": "reset", "label": "One chat, one job", "kind": "method", "summary": "Start again with a brief."},
+  {"id": "agent", "label": "Model, role, session, tools", "kind": "concept", "summary": "What an agent is."},
+  {"id": "team", "label": "The olive oil team", "kind": "example", "summary": "Four desks sharing files, the farmer approving."},
+  {"id": "map", "label": "A map of the work", "kind": "method", "summary": "Steps, owners, briefs, then agents."},
+  {"id": "mature", "label": "Less AI as it matures", "kind": "claim", "summary": "Routine steps become code and small apps."}
+ ],
+ "edges": [
+  {"from": "desk", "to": "drift", "rel": "leads-to"},
+  {"from": "drift", "to": "reset", "rel": "answers"},
+  {"from": "reset", "to": "agent", "rel": "leads-to"},
+  {"from": "agent", "to": "team", "rel": "produces"},
+  {"from": "map", "to": "team", "rel": "produces"},
+  {"from": "team", "to": "mature", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["from-the-can-to-the-table", "compaction-we-control", "markdown-is-compression-you-control", "workflows-locked-in-code", "a-factory-for-makers"]
+ },
+ "quotes": [
+  {"text": "A step you cannot describe is a step no agent can do well.", "why": "Why the map comes first."},
+  {"text": "What you carry forward is then a choice you made, not whatever happened to stay on the desk.", "why": "Why a brief beats a long chat."}
+ ]
+}

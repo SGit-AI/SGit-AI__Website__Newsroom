@@ -1,0 +1,26 @@
+{
+ "slug": "replace-claude-with-a-colleague",
+ "teaser": "Take Verso's five rules for Claude Code, replace Claude with a colleague, and they still work. They were always good management; agents make us write it down.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "Verso's five rules for using Claude Code survive replacing Claude with a colleague, a boss or a meeting, because they are good management with older names; companies rarely wrote such protocols down because with people the practices were costly and skipping them was invisible, while agents make skipping them fail at once and doing them cheap.",
+ "nodes": [
+  {"id": "verso", "label": "Verso's Claude Code policy", "kind": "example", "summary": "Five rules for every employee."},
+  {"id": "swap", "label": "Replace Claude with a colleague", "kind": "method", "summary": "Every rule still reads as good management."},
+  {"id": "older", "label": "Older names", "kind": "example", "summary": "Truman, Amazon's memos, Fagan's inspections."},
+  {"id": "cost", "label": "Cost with people versus agents", "kind": "concept", "summary": "Skipping fails visibly; doing is cheap."},
+  {"id": "clarity", "label": "AI brings clarity and principles", "kind": "claim", "summary": "Agents need the protocol written down."}
+ ],
+ "edges": [
+  {"from": "verso", "to": "swap", "rel": "produces"},
+  {"from": "swap", "to": "older", "rel": "extends"},
+  {"from": "older", "to": "cost", "rel": "produces"},
+  {"from": "cost", "to": "clarity", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["compaction-we-control", "how-a-memo-becomes-a-release"]
+ },
+ "quotes": [
+  {"text": "Writing is thinking", "why": "Verso policy, via Camille Epitalon."},
+  {"text": "in a kind of 'study hall.'", "why": "Amazon 2017 letter to shareholders."}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "a-crm-in-nine-views",
+ "teaser": "Mockups of our CRM: one vault of files, nine views inspired by GitHub, Jira, Trello, Miro and Salesforce, and a send step that waits for a yes.",
+ "topics": ["agents-and-policy", "vaults-and-method", "startups-and-strategy"],
+ "core_idea": "A CRM whose data is a vault of files can offer many views over the same data, from issues and boards to a record, a canvas and a graph, with agents doing the legwork and sending locked behind a person's yes.",
+ "nodes": [
+  {"id": "vault", "label": "A vault of files", "kind": "concept", "summary": "People, orgs, events, issues, emails as files."},
+  {"id": "views", "label": "Nine views", "kind": "artefact", "summary": "Today, Issues, Ticket, Board, Record, Canvas, Graph, Inbox, Files."},
+  {"id": "record", "label": "The record", "kind": "method", "summary": "Everything known about a person, each fact sourced."},
+  {"id": "flow", "label": "The follow-up flow", "kind": "method", "summary": "Capture, enrich, draft, yes, send, reply, meeting."},
+  {"id": "lock", "label": "The lock on sending", "kind": "claim", "summary": "No send without a signed yes."},
+  {"id": "sell", "label": "Custom CRMs", "kind": "claim", "summary": "Cheap views per client on their own vault."}
+ ],
+ "edges": [
+  {"from": "vault", "to": "views", "rel": "produces"},
+  {"from": "views", "to": "record", "rel": "extends"},
+  {"from": "vault", "to": "flow", "rel": "extends"},
+  {"from": "flow", "to": "lock", "rel": "extends"},
+  {"from": "views", "to": "sell", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-crm-for-us-and-our-agents", "a-crm-to-run-agile-cells", "workflows-locked-in-code", "the-crm-we-use-ourselves", "the-part-we-use"]
+ },
+ "quotes": [
+  {"text": "The core is an sgit vault.", "why": "The idea."},
+  {"text": "An agent can fill in a lot. It must also say how it knows.", "why": "Sources on facts."}
+ ]
+}

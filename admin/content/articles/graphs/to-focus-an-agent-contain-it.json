@@ -1,0 +1,28 @@
+{
+ "slug": "to-focus-an-agent-contain-it",
+ "teaser": "To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "RiskMandate's larger market is agents that are productive in a safe environment where mistakes are expected, many of which are valid actions in the wrong session or moment; because models know a vast and contradictory amount, direction is constraint, and the Agent Behaviour Policy maps the paths while the Licence to Operate records who allowed them; pictures make it understood.",
+ "nodes": [
+  {"id": "markets", "label": "Two markets", "kind": "claim", "summary": "Locked-down, and productive in a safe place."},
+  {"id": "mistakes", "label": "Four kinds of mistake", "kind": "example", "summary": "Wrong, not now, not here, not to be done."},
+  {"id": "design", "label": "Direction is constraint", "kind": "concept", "summary": "Models know a vast, contradictory amount."},
+  {"id": "roles", "label": "A role is not enough", "kind": "concept", "summary": "Lane, guidelines and who signs off."},
+  {"id": "flow", "label": "Licence workflow", "kind": "method", "summary": "Four reviews, a licence, a ledger."},
+  {"id": "card", "label": "Licence on one card", "kind": "example", "summary": "Five rows filled by our licences."}
+ ],
+ "edges": [
+  {"from": "markets", "to": "mistakes", "rel": "produces"},
+  {"from": "mistakes", "to": "design", "rel": "extends"},
+  {"from": "design", "to": "roles", "rel": "produces"},
+  {"from": "roles", "to": "flow", "rel": "extends"},
+  {"from": "flow", "to": "card", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["a-riskmandate-demo", "the-first-licences-to-operate", "the-licence-agent", "give-your-agents-a-licence", "what-can-your-agent-reach", "drift-is-the-mandate-moving", "introducing-sharness"]
+ },
+ "quotes": [
+  {"text": "A licence with no expiry is not a decision", "why": "riskmandate.ai, Licence to Operate page."},
+  {"text": "drafting and queueing only", "why": "The social agent's licence, 6 December 2026."}
+ ]
+}

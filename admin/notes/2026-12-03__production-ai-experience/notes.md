@@ -1,0 +1,3 @@
+# production-ai-experience
+
+Dinis Cruz's ask, 5 December 2026: an article on how we can help, and be helped by, experienced engineers who are told they lack production AI experience, prompted by a public LinkedIn post. Dinis chose not to name the person (option B): the post is described, not quoted, and a private exchange is left out. Built from our published articles, Vicky Wang's site and the Sovereign Website hub, read 5 December 2026. Five illustrations made with an AI image model (Gemini 3 Pro Image via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

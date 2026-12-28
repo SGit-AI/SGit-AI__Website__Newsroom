@@ -1,0 +1,3 @@
+# pay-the-project
+
+Source: Dinis's voice memo 16 Dec 2026 on selling customised versions of open source (smaller, safer, signed, hashed, maintained) by projects with many users, paying the project not people on it, villagers and town planners, vibe-coded apps, sovereignty, and beyond code (skills, standards, CC, books, songs). Overlaps selling-less-code (30 Oct), which is from the vendor's side; this one is from the project's side, Dinis agreed. Docker DHI checked on its own release. EU EUR 2bn maintenance figure not quoted (OSI characterisation). Grimes Elf.Tech left out (quote unverified). Illustration: Nano Banana 3, take a (take b had a dash in its text).

@@ -1,0 +1,160 @@
+{
+  "slug": "the-debt-has-come-due",
+  "teaser": "We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.",
+  "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+  ],
+  "core_idea": "A reward system that paid for features and lock-in, not for non-functional requirements, left decades of under-engineered software; AI-assisted vulnerability hunting is now presenting the bill; the answer is to move functions off old systems one by one and to fund open source built with agent-made tests, pipelines and documentation, with money that reaches the maintainers.",
+  "nodes": [
+    {
+      "id": "reward",
+      "label": "A reward system that paid for features",
+      "kind": "claim",
+      "summary": "Lock-in and features won the seat at the table."
+    },
+    {
+      "id": "oss-money",
+      "label": "Open source without money",
+      "kind": "concept",
+      "summary": "Quality-minded, but no revenue to pay for it."
+    },
+    {
+      "id": "seat",
+      "label": "The seat at the table",
+      "kind": "claim",
+      "summary": "The people who knew the weak points lacked power."
+    },
+    {
+      "id": "due",
+      "label": "The debt has come due",
+      "kind": "example",
+      "summary": "More than 100,000 CVE identifiers in 2026 by 13 November."
+    },
+    {
+      "id": "faster",
+      "label": "Exploitation is faster",
+      "kind": "example",
+      "summary": "Median 120 days in 2025, 80 in the first half of 2026."
+    },
+    {
+      "id": "canaries",
+      "label": "Canaries and bugs",
+      "kind": "concept",
+      "summary": "Disclosure shows only what the rules make visible."
+    },
+    {
+      "id": "rewrites",
+      "label": "Big-bang rewrites fail",
+      "kind": "claim",
+      "summary": "456 functions on one system, moved off one by one."
+    },
+    {
+      "id": "agents",
+      "label": "Foundations not built for agents",
+      "kind": "concept",
+      "summary": "No version control, no rollback."
+    },
+    {
+      "id": "wayout",
+      "label": "Open source with agents",
+      "kind": "method",
+      "summary": "Affordable tests and pipelines, money for maintainers."
+    },
+    {
+      "id": "buyers",
+      "label": "Questions for buyers",
+      "kind": "question",
+      "summary": "Patch speed, testing, and a way out."
+    }
+  ],
+  "edges": [
+    {
+      "from": "reward",
+      "to": "seat",
+      "rel": "produces"
+    },
+    {
+      "from": "reward",
+      "to": "oss-money",
+      "rel": "compared-with"
+    },
+    {
+      "from": "reward",
+      "to": "due",
+      "rel": "leads-to"
+    },
+    {
+      "from": "due",
+      "to": "faster",
+      "rel": "leads-to"
+    },
+    {
+      "from": "due",
+      "to": "canaries",
+      "rel": "example-of"
+    },
+    {
+      "from": "reward",
+      "to": "rewrites",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agents",
+      "to": "due",
+      "rel": "extends"
+    },
+    {
+      "from": "wayout",
+      "to": "reward",
+      "rel": "answers"
+    },
+    {
+      "from": "wayout",
+      "to": "oss-money",
+      "rel": "answers"
+    },
+    {
+      "from": "buyers",
+      "to": "wayout",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-maintenance-deficit-with-evidence",
+      "who-maintains-the-php-you-run",
+      "patch-for-breakfast",
+      "simplified-or-outsourced",
+      "you-can-feel-good-engineering",
+      "selling-less-code",
+      "town-planners-for-mission-critical-code",
+      "maintaining-the-core-platforms",
+      "liability-or-asset-on-the-map"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "I blame the economic model, right? And the reward system.",
+      "why": "The thesis in his words."
+    },
+    {
+      "text": "there were 456 mission critical business functions that depend on it",
+      "why": "Why big-bang rewrites fail."
+    },
+    {
+      "text": "There's no denying the fact that vulnerability hunting with AI is driving a majority of what we're seeing.",
+      "why": "VulnCheck on the cause of the CVE rise."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tdcd-intersections.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tdcd-intersections.webp",
+      "caption": "The argument and the articles behind it: a reward system that paid for features, and the debt it left.",
+      "kind": "diagram"
+    }
+  ]
+}

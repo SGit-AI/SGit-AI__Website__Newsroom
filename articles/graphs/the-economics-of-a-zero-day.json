@@ -1,0 +1,89 @@
+{
+  "slug": "the-economics-of-a-zero-day",
+  "teaser": "Why we see so few zero-days: six tests before one pays an attacker, every exploit sent is a blueprint, and researchers are paid for just two.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence"
+  ],
+  "core_idea": "A zero-day pays an attacker only if it is reachable, exists, is found first, works reliably, stays silent and keeps value over time, and even then it is one step in a chain whose every use publishes its blueprint; researchers need only find it first, so bug bounties are where the economics are positive, and mission-critical systems should not rely on obscurity.",
+  "nodes": [
+    {
+      "id": "six-tests",
+      "label": "Six tests before a zero-day pays",
+      "kind": "method",
+      "summary": "Reachable, exists, first, reliable, silent, and valuable over time."
+    },
+    {
+      "id": "exploit-blueprint",
+      "label": "Every exploit is a blueprint",
+      "kind": "concept",
+      "summary": "Sending an exploit sends its instructions; once seen it can be copied and reused."
+    },
+    {
+      "id": "not-a-cloak",
+      "label": "Not an invisibility cloak",
+      "kind": "concept",
+      "summary": "A zero-day is one step in a chain; Stuxnet and Triangulation each used four."
+    },
+    {
+      "id": "researchers-positive",
+      "label": "Researchers: where the maths works",
+      "kind": "claim",
+      "summary": "A researcher needs only to find it first, and is paid in money, credibility and jobs."
+    },
+    {
+      "id": "no-obscurity",
+      "label": "No security by obscurity",
+      "kind": "claim",
+      "summary": "Mission-critical systems should not depend on secret implementations (Kerckhoffs, NIST)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "exploit-blueprint",
+      "to": "six-tests",
+      "rel": "extends"
+    },
+    {
+      "from": "not-a-cloak",
+      "to": "six-tests",
+      "rel": "extends"
+    },
+    {
+      "from": "researchers-positive",
+      "to": "six-tests",
+      "rel": "depends-on"
+    },
+    {
+      "from": "no-obscurity",
+      "to": "exploit-blueprint",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-identity-lost-at-the-gate",
+      "a-container-per-user"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "approximately 5.7 percent have been publicly discovered and disclosed by another entity",
+      "why": "Ablon and Bogart, RAND, 2017."
+    },
+    {
+      "text": "System security should not depend on the secrecy of the implementation or its components.",
+      "why": "NIST SP 800-123, 2008."
+    }
+  ],
+  "figures": [
+    {
+      "file": "zd-tests.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zd-tests.webp",
+      "caption": "Six tests before a zero-day pays an attacker, and the short path that pays a researcher.",
+      "kind": "figure"
+    }
+  ]
+}

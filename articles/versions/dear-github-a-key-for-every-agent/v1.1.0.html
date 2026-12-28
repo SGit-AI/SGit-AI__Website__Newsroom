@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>"Dear GitHub, my agents need an identity: what changed in v1.1.0, SGit Newsroom</title>
+<meta name="description" content="The changes to the article ""Dear GitHub, my agents need an identity" in v1.1.0, paragraph by paragraph.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/versions/dear-github-a-key-for-every-agent/v1.1.0.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/versions/dear-github-a-key-for-every-agent/v1.1.0.html">
+<meta property="og:title" content=""Dear GitHub, my agents need an identity: what changed in v1.1.0, sgit.ai">
+<meta property="og:description" content="The changes to the article ""Dear GitHub, my agents need an identity" in v1.1.0, paragraph by paragraph.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content=""Dear GitHub, my agents need an identity: what changed in v1.1.0, sgit.ai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<link rel="alternate" type="text/markdown" href="v1.1.0.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "\"Dear GitHub, my agents need an identity: what changed in v1.1.0, sgit.ai", "headline": "\"Dear GitHub, my agents need an identity: what changed in v1.1.0, sgit.ai", "description": "The changes to the article \"\"Dear GitHub, my agents need an identity\" in v1.1.0, paragraph by paragraph.", "url": "https://newsroom.sgit.ai/articles/versions/dear-github-a-key-for-every-agent/v1.1.0.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../../../assets/themes/themes.css">
+  <link rel="stylesheet" href="../../../assets/site-nav.css">
+  <script src="../../../assets/themes/themes.js"></script>
+  <script src="../../../assets/reader/anim.js" defer></script>
+  <script src="../../../assets/obs/config.js" defer></script>
+  <script src="../../../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../../../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../../../admin/versions.html" title="Site release history">v0.14.409</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../../../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../index.html">Front page</a>
+      <a class="sl" href="../../../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../../../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../../../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../../../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../../../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../../../videos/index.html">Our videos</a>
+      <a class="sl" href="../../../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../../../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../../../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../../../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../../../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../../../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../../../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../../../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../../../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../../../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../../../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../../../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../../../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../../../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../wire/index.html">Today's edition</a>
+      <a class="sl" href="../../../wire/sources.html">The sources</a>
+      <a class="sl" href="../../../wire/how.html">How the wire works</a>
+      <a class="sl" href="../../../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../../../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../../../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../../../wire/days.html">Day by day</a>
+      <a class="sl" href="../../../wire/charter.html">The charter</a>
+      <a class="sl" href="../../../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../account/index.html">Your reading account</a>
+      <a class="sl" href="../../../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../../../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../../../account/personas.html">Your personas</a>
+      <a class="sl" href="../../../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../../../for/make.html">Make a reading list</a>
+      <a class="sl" href="../../../account/top-up.html">Top up</a>
+      <a class="sl" href="../../../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../../about/index.html">Why this exists</a>
+      <a class="sl" href="../../../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../../../team/index.html">The team: who does what</a>
+      <a class="sl" href="../../../reviews/index.html">Independent review</a>
+      <a class="sl" href="../../../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../../../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../../../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../../../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../../../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../../../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../../../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../../../admin/versions.html">Release history</a>
+      <a class="sl" href="../../../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../../../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../../../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../../../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../../../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../../../assets/reader/strip.css">
+  <link rel="stylesheet" href="../../../assets/reader/side.css">
+  <script src="../../../assets/reader/strip.js" defer></script>
+  <script src="../../../assets/reader/highlights.js" defer></script>
+  <script src="../../../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../../../assets/pen/pen.css">
+  <script type="module" src="../../../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../../../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.14.409</span></a></div>
+<main class="doc diff">
+ <p class="crumb"><a href="../../../index.html">Home</a> / <a href="../../index.html">Articles</a> / <a href="../../dear-github-a-key-for-every-agent.html">&quot;Dear GitHub, my agents need an identity</a> / <a href="../dear-github-a-key-for-every-agent.html">Versions</a> / v1.1.0</p>
+ <h1>&quot;Dear GitHub, my agents need an identity: what changed in v1.1.0</h1>
+ <p class="lead">From v1.0.1 (2026-12-23, <code>d72e75719</code>) to v1.1.0 (2026-12-28, <code>106d0d50c</code>), paragraph by paragraph.</p>
+ <p class="small dim">72 paragraphs added, 14 removed, 13 changed in place, 84 unchanged. About 2,208 words added and 628 removed. Insertions are marked like <ins>this</ins>, deletions like <del>this</del>; unchanged runs are folded to one line; figures appear as their file names.</p>
+ <style>.diff ins{background:#e6f4ea;color:#1a5c36;text-decoration:none;padding:0 2px}.diff del{background:#fde8e6;color:#8a1c12;text-decoration:line-through;padding:0 2px}.diff .diff-same{color:#8a8780;font-size:.85em;border-left:3px solid #e3e0d8;padding-left:.7em;margin:1.2em 0}.diff .added{border-left:3px solid #1a7f5a;padding-left:.7em}.diff .removed{border-left:3px solid #b42318;padding-left:.7em;color:#6b6863;text-decoration:line-through}.diff .changed{border-left:3px solid #b45309;padding-left:.7em}.diff .diff-fig{font-style:italic;color:#6b6863}.diff .diff-li{margin:.3em 0 .3em 1em}</style>
+ <p class="small"><a href="v1.0.1.html">&larr; v1.0.1</a> &middot; <a href="../dear-github-a-key-for-every-agent.html">all versions</a></p>
+ <h1>"Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me"</h1>
+ <p class="removed">Summary: More than ten agents work on our issues, and GitHub shows them all as me. I would like my GitHub account to be able to create identities for agents. An agent makes its own key pair and keeps the private key. I sign its public key, with a name, limits and an end date. From then on the agent signs in with its key, its comments and commits carry its name and "agent of" mine, and I can assign an issue to it. This is the request in detail, with what GitHub has today and where it stops, a sketch of how it could look, the rules that would keep it safe, and what can go wrong. GitHub already has many of the pieces, and two open discussions with 44 votes ask for something close to it.</p>
+ <h1>"Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"</h1>
+ <p class="added">Summary: More than ten agents work on our issues, and GitHub shows them all as me. GitHub already has good tokens, rules, budgets and signed builds. What is missing is the identity that all of them could hang on. I would like to bring in an agent, sign its key, choose what it may do and how much, and throw the identity away when the task is done. Then rules can apply to one agent, another agent can check the work, and there is a signed path from the request to the live site. GitHub says that more than 40% of its pull requests now start with an agent, so this is a much larger need than mine. This is the request in detail, with what exists, a sketch of how it could look, and what can go wrong.</p>
+ <p class="added">&gt; <b>Updated on 28 December 2026.</b> The first version listed a machine account as one of the options. In practice it isn't one, and I say why. The parts on disposable identities, budgets, governance and the signed path are new.</p>
+ <p class="diff-same">2 unchanged paragraphs, under In short {#in-short}</p>
+ <p class="changed diff-li">&bull; <del><b>The</del><ins></b>GitHub</ins> <del>agent</del><ins>has</ins> <del>keeps</del><ins>a</ins> <del>the</del><ins>lot</ins> <del>private</del><ins>of</ins> <del>key.<b></del><ins>it</ins> <del>I</del><ins>already.</b></ins> <del>never</del><ins>Tokens</ins> <del>see</del><ins>with</ins> <del>it,</del><ins>rights</ins> and <del>neither</del><ins>an</ins> <del>does</del><ins>end</ins> <del>GitHub.</del><ins>date, rules, budgets and signed builds. The identity is what is missing.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>Everything</del><ins></b>Disposable.<b> An identity for one task, that ends with the task. What</ins> it <del>does</del><ins>did</ins> <del>carries its name,</b> with "agent of" and my account beside it.</del><ins>stays.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>I</del><ins></b>With</ins> <del>can</del><ins>a</ins> <del>assign</del><ins>budget.<b> Why should</ins> an <del>issue</del><ins>agent be able</ins> to <del>it.</b></del><ins>open</ins> <del>GitHub</del><ins>1,000</ins> <del>does</del><ins>issues?</ins> <del>this</del><ins>I</ins> <del>today</del><ins>want to give it 20, and be asked</ins> for <del>Copilot, Claude, Codex and agents built by partners. Not for mine.</del><ins>more.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>Never</del><ins></b>With</ins> <del>more</del><ins>governance.<b></ins> <del>than</del><ins>This</ins> <del>I</del><ins>agent may change the design, and that one may only comment. And another agent</ins> can <del>do.</b></del><ins>check</ins> <del>Fewer</del><ins>that</ins> <del>repositories,</del><ins>it</ins> <del>fewer</del><ins>is</ins> <del>rights, an end date, and one click to stop it.</del><ins>so.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>Some</del><ins></b>Signed</ins> <del>things</del><ins>from</ins> <del>stay</del><ins>end to end.<b> The request, the grant, the work, the review and the yes, each</ins> with <del>the</del><ins>a</ins> <del>person.</b> A decision that only I can mark as mine.</del><ins>name.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>Many</del><ins></b>It is not only us.<b> GitHub says that agents start <a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">more than 40%</ins> of <del>the</del><ins>its</ins> <del>pieces</del><ins>pull</ins> <del>exist.</b> Apps that sign in with a key, SSH keys for signing, verified commits, agents as assignees.</del><ins>requests</a>.</ins></p>
+ <p class="changed diff-li">&bull; <del><b>Others</del><ins></b>A</ins> <del>ask</del><ins>new account</ins> for <del>it</del><ins>each</ins> <del>too.<b></del><ins>agent</ins> <del>Two</del><ins>is</ins> <del>open</del><ins>not</ins> <del>discussions,</del><ins>the</ins> <del>with</del><ins>answer.</b></ins> <del>24</del><ins>It needs an email address</ins> and <del>20</del><ins>a</ins> <del>votes</del><ins>sign-up,</ins> <del>on</del><ins>and</ins> <del>23</del><ins>accounts</ins> <del>December</del><ins>like</ins> <del>2026.</del><ins>that get blocked.</ins></p>
+ <p class="diff-same">1 unchanged paragraph</p>
+ <p class="changed">This is a wish <del>list, and not a complaint.</del><ins>list.</ins> We run our work on GitHub because it is where people and agents can already meet. <a href="../../four-accounts-one-list.html">How we work</a> is a separate article.<del> This one is what I would ask GitHub for.</del></p>
+ <p class="diff-same">7 unchanged paragraphs, under The problem, in one number {#problem}</p>
+ <h2 class="removed">What GitHub has today {#today}</h2>
+ <p class="removed">I looked before asking, on 23 December 2026. There is quite a lot, and each part stops one step before what we need.</p>
+ <p class="diff-fig removed">[figure ghi-today.webp] Five things GitHub has today, and what each one gives an agent of mine. | 1600 | figure</p>
+ <p class="diff-li removed">&bull; <b>1. An app that acts for me.</b> This is what we use. The comment shows my picture with a small badge of the app, and <a href="https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-with-a-github-app-on-behalf-of-a-user">is attributed to me</a>. The badge names the app, and not the agent.</p>
+ <p class="diff-li removed">&bull; <b>2. A machine account.</b> A real account, with its own name. <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">The terms</a> allow "no more than one free machine account in addition to your free Personal Account". We have more than ten agents, and some live for a day.</p>
+ <p class="diff-li removed">&bull; <b>3. A GitHub App for each agent.</b> Its actions <a href="https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation">are attributed to the app</a>, and it signs in with a private key. One account can <a href="https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app">register up to 100</a>. It comes closer than the others. But GitHub makes the key, and somebody has to carry it to the agent. Since 18 December there is <a href="https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/">a preview without a stored key</a>, for workflows that run on GitHub. A comment by the app does not say that it works for me. And the app was made for a service that many people install, not for an agent that starts this morning.</p>
+ <p class="diff-li removed">&bull; <b>4. Agents that GitHub supports.</b> An issue can be assigned to <a href="https://docs.github.com/en/copilot/concepts/agents/about-third-party-agents">Copilot, Claude or Codex</a>, and to <a href="https://docs.github.com/en/copilot/concepts/agents/agent-apps">agent apps</a> made by partners. All of it is in preview. In June GitHub wrote that <a href="https://github.blog/changelog/2026-06-02-extend-github-with-agent-apps/">"over the coming months"</a> it would let anyone build one. The documentation still describes them as built by partners, and they run on GitHub's side, paid through Copilot. Our agents run elsewhere, and already exist.</p>
+ <p class="diff-li removed">&bull; <b>5. Keys for signing.</b> I can add <a href="https://docs.github.com/en/rest/users/ssh-signing-keys">SSH keys for signing</a> to my account, and GitHub shows "Verified". If I add an agent's key there, its commits are verified as mine. That is the opposite of what I want.</p>
+ <p class="added">It is the same for the code. The repository with our issues had 503 commits on 28 December. <b>502 of them have the same author name: Claude.</b> Which agent it was is in a line at the end of the message, which our agents write by agreement. Anybody could type that line.</p>
+ <p class="added">Inside our sessions we know who is who. At the door of GitHub they all become me, and after that nobody can get it back. This month I wrote about <a href="../../the-identity-lost-at-the-gate.html">a security problem at GitHub where the identity was lost at the gate</a>. This is another gate, with the same loss.</p>
+ <h2 class="added">The pieces are there {#today}</h2>
+ <p class="added">I looked before asking, on 23 December and again on the 28th. GitHub has done a lot of this work already. <b>It has not extended it to agents that act for a person.</b></p>
+ <p class="diff-fig added">[figure ghi-pieces.webp] Six things that GitHub has today, and where each one stops for the agents that I run. | 1600 | figure</p>
+ <p class="diff-li added">&bull; <b>1. Tokens.</b> A <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens">personal access token</a> has a name, a description, chosen repositories, chosen rights and an end date. An organisation can ask to approve it first. That is close to the description of an agent. But what is done with it is done by me, and I can have 50.</p>
+ <p class="diff-li added">&bull; <b>2. Rules.</b> A <a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets">ruleset</a> can ask for signed commits, reviews and checks, and can block changes to some files. Exceptions can be made for roles, teams and apps. An agent that uses my login is none of these.</p>
+ <p class="diff-li added">&bull; <b>3. Budgets.</b> I can set <a href="https://docs.github.com/en/billing/concepts/budgets-and-alerts">a budget in money</a> for Copilot, also for each user, and it can stop when the money is spent. So the idea is there, with alerts at 75%, 90% and 100%.</p>
+ <p class="diff-li added">&bull; <b>4. Limits.</b> GitHub allows <a href="https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api">about 80 new things a minute and 500 an hour</a>. Since June a project can <a href="https://github.blog/changelog/2026-06-17-limit-open-pull-requests-for-users-without-write-access/">limit the open pull requests</a> of each person without write access. The same for issues <a href="https://github.blog/open-source/maintainers/how-pull-request-limits-are-cutting-down-the-noise/">was in development</a>.</p>
+ <p class="diff-li added">&bull; <b>5. Provenance.</b> A build can carry <a href="https://docs.github.com/en/actions/concepts/security/artifact-attestations">a signed statement</a> that says which workflow made it, and from which commit.</p>
+ <p class="diff-li added">&bull; <b>6. Agents.</b> An issue can be assigned to <a href="https://docs.github.com/en/copilot/concepts/agents/about-third-party-agents">Copilot, Claude or Codex</a>, and to <a href="https://docs.github.com/en/copilot/concepts/agents/agent-apps">agent apps</a> made by partners. They run on GitHub's side. Ours run elsewhere, and already exist.</p>
+ <p class="added">GitHub knows the problem from its own agent. When Copilot opens a pull request and it is not clear for whom, <a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets">a rule asks for one more approval</a>, because otherwise one person could be on both sides. That is the right question, and I would like it to be asked for every agent.</p>
+ <p class="added">### Why not an account for each agent? {#machine}</p>
+ <p class="added">On paper there is a way: <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">the terms</a> allow "no more than one free machine account in addition to your free Personal Account". In the first version of this article I listed it. <b>It is not a real solution.</b></p>
+ <p class="diff-li added">&bull; <b>It is a full account.</b> It needs a person to sign up, and a valid email address. In practice that is one more mailbox, which costs money and somebody has to look after it.</p>
+ <p class="diff-li added">&bull; <b>They get blocked.</b> My experience is that GitHub is quick to block new accounts that look automatic. <a href="https://forum.cursor.com/t/running-tasks-in-the-cursor-cloud-can-result-in-github-being-banned/164089">Others see it too</a>: one person lost four of them. I understand why GitHub does it, because that is also what spam looks like.</p>
+ <p class="diff-li added">&bull; <b>One is not enough.</b> We have more than ten agents, and some live for an afternoon.</p>
+ <p class="diff-li added">&bull; <b>It hides the link to me.</b> A second account looks like another person. I want the opposite.</p>
+ <p class="added">### And a GitHub App for each agent? {#apps}</p>
+ <p class="added">It comes closer. Its actions <a href="https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation">are attributed to the app</a>, and it signs in with a private key. But one account can <a href="https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app">register up to 100</a>, GitHub makes the key, and somebody has to carry it to the agent. A comment by the app does not say that it works for me. The app was made for a service that many people install, and not for an agent that starts this morning.</p>
+ <p class="diff-same">4 unchanged paragraphs, under Who else is asking {#others}</p>
+ <p class="changed">I agree with all three. <del>None</del><ins>On 28 December the first two had the same number</ins> of <del>them</del><ins>votes,</ins> <del>had</del><ins>and</ins> <del>an</del><ins>no</ins> answer from GitHub that I could find. What I would add to them is the part about keys, signatures on comments, and issues assigned to agents. If you want this too, please vote there. One discussion with many votes is worth more than ten with a few.</p>
+ <p class="diff-same">6 unchanged paragraphs, under The request {#request}</p>
+ <p class="changed">The agent makes the key pair where it runs. It gives me the public half. I sign a small statement: this key is this agent, it works for me, with these <del>rights,</del><ins>rights and this budget,</ins> until this date.</p>
+ <p class="diff-same">2 unchanged paragraphs</p>
+ <p class="changed">``<code>
+{
+  "agent":        "dinis/send-designer",
+  "acts_for":     "dinis",
+  "public_key":   "ssh-ed25519 AAAA...",
+  "description":  "Draws and reviews designs for Send",
+  "repositories": ["example/issues", "example/website"],
+  "permissions":  { "issues": "write", "pull_requests": "write",
+                    "contents": "read" },
+  <del>"expires":      "2027-01-31",</del><ins>"budget":       { "issues_per_day": 20, "comments_per_day": 100,
+                    "open_pull_requests": 3 },
+  "ends":         "when example/issues#312 closes, or 2027-01-31",</ins>
+  "signed_by":    "the owner's key, or a passkey in the browser"
+}
+</code>``</p>
+ <p class="diff-same">17 unchanged paragraphs</p>
+ <h2 class="added">Identities that you can throw away {#disposable}</h2>
+ <p class="added">GitHub doesn't have this at all, and a lot of the work is here. An account is made to last for years. An agent may live for an hour.</p>
+ <p class="added">So bringing in an agent should be as light as creating a token:</p>
+ <p class="diff-li added">&bull; <b>1. The agent arrives,</b> makes its key pair, and asks to work for me.</p>
+ <p class="diff-li added">&bull; <b>2. I sign it,</b> with a name, a task, what it may do, and how much.</p>
+ <p class="diff-li added">&bull; <b>3. It works,</b> under its own name.</p>
+ <p class="diff-li added">&bull; <b>4. The task closes, and the identity ends.</b> Nobody has to clean up. Its comments and commits stay, and they still say who made them.</p>
+ <p class="added">I could have three of them in a morning, or fifty in a month. <a href="../../one-person-many-identities.html">In Send</a> we do the same for people: an identity is something that you can make for one use, and leave behind.</p>
+ <h2 class="added">Every agent gets a budget {#budget}</h2>
+ <p class="added">Why should an agent be able to open 50 issues, or 100, or 1,000? In general it shouldn't. Not because it is bad, but because somebody has to read them.</p>
+ <p class="added">I know this from our own list. It got 418 issues in nine days, and at one moment 292 were open. <a href="../../six-days-of-github-issues.html#afternoon">Three in four of them</a> were not work for anybody. No agent did anything wrong. <b>Nobody had given them a number.</b></p>
+ <p class="diff-fig added">[figure ghi-budget.webp] A mock-up of one agent: its task, what it may do, and how much of its budget it has used. | 1600 | figure</p>
+ <p class="diff-li added">&bull; <b>For what it creates:</b> issues, comments, open pull requests, lines changed, minutes of computing.</p>
+ <p class="diff-li added">&bull; <b>The agent sees what is left.</b> Then it has to choose, and that is good for the quality of what it writes.</p>
+ <p class="diff-li added">&bull; <b>At the limit it stops, and asks.</b> I can say yes with one press, and I learn why it needed more.</p>
+ <p class="diff-li added">&bull; <b>Budgets add up.</b> What my agents have together is never more than what I have.</p>
+ <p class="added">GitHub has the machinery for this, for money. I would like it for attention, which is what we have less of.</p>
+ <h2 class="added">Governance: who may change what {#governance}</h2>
+ <p class="added">All of this is not only for issues. <b>It is for the code too.</b> I don't want every agent that I have to be able to change everything.</p>
+ <p class="added">Today, an agent with my login can do what that login can do. What I would like to write is this: the designer proposes changes to the design, the tester runs the tests and comments, one agent can release, and none of them changes the rules. A ruleset could say it, if it could name them.</p>
+ <p class="added">Then comes the check. We have policies for how our agents should behave, and policies for the code. I would like an agent that reads what the others did, and tells me where it doesn't fit. It is a good job for an agent. But its first question is "who did this, and was it allowed to?", and GitHub can't answer it. <b>In the end everything comes down to an identity.</b></p>
+ <p class="added">It gets harder with more people. Take five people with ten agents each. That is fifty that write in one project, and GitHub shows five.</p>
+ <h2 class="added">A signed path, from the request to the live site {#path}</h2>
+ <p class="added">When something is live, I want to be able to walk back. Which build was it? From which commits? Who reviewed them? Who said yes, and what had been asked?</p>
+ <p class="diff-fig added">[figure ghi-signed-path.webp] Six steps of one change: what GitHub can show today, and what I would like to be there. | 1600 | figure</p>
+ <p class="added">The end of that path is good already, because a build can be signed. The beginning is not. The request, the grant, the review and the yes have no signature, and they all have my name on them.</p>
+ <p class="added"><b>It should be there by default.</b> A review by an agent is signed by that agent. A yes by a person is confirmed by that person. The grant is on the page of the agent. Then the path is there because the work was done, and nobody has to write a report.</p>
+ <p class="added">We do a part of this ourselves, with signatures on the commits of our writers and a program that checks them. It works, and each project would have to build it again. It belongs in the platform.</p>
+ <h2 class="added">Much larger than my ten agents {#scale}</h2>
+ <p class="added">These are GitHub's own numbers, from <a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">its report of this year</a>:</p>
+ <p class="diff-li added">&bull; <b>More than 40% of pull requests</b> were started with an agent in September. In March it was 17%.</p>
+ <p class="diff-li added">&bull; <b>110 million in one month,</b> about six times as many as in March.</p>
+ <p class="diff-li added">&bull; <b>34.3 billion commits</b> in twelve months, more than three times as many as two years ago.</p>
+ <p class="added">There is one more line, in the glossary. GitHub counts an agent when it can see signs of one, and says that the number "is a floor, since not all agent use may be detected". <b>So GitHub has to guess too.</b> With identities it could count.</p>
+ <p class="added">I don't think that this can go on for long the way it is. The projects get more than people can read, and nobody can say who is behind it. Accountability and provenance were nice to have when a person typed each comment. Now a project depends on them.</p>
+ <p class="added">I think that this could be one of the really important things that GitHub adds. And if it doesn't, it is a reason to go somewhere else. Our work is there today, and a platform where an agent has a name, a budget and a signature would be the better place for the way we work now.</p>
+ <p class="diff-same">22 unchanged paragraphs, under What it would look like {#look}, The rules that keep it safe {#safe}, If all of it is too much {#small}…</p>
+ <p class="removed">```
++1. We have three Claude accounts and one ChatGPT account working
+on one list of issues. GitHub shows 243 comments under my name.
+I wrote two of them.</p>
+ <p class="added">```
++1. More than ten agents work on one list of issues, on several
+AI accounts, and GitHub shows them all under my name. On one
+repository it had 243 comments by me. I wrote two of them.</p>
+ <p class="added">GitHub has many of the pieces: tokens with rights and an end
+date, rulesets, budgets, signed builds. The identity that they
+could hang on is missing. A machine account doesn't solve it: it
+needs an email address and a sign-up, and only one is allowed.</p>
+ <p class="diff-same">1 unchanged paragraph</p>
+ <p class="changed">1. Identity by public key. The agent makes its own key pair. My
+   account signs the public <del>key, with a name, permissions and an
+   end date.</del><ins>key.</ins> The private key never leaves the<del> </del><ins>
+   </ins>agent, and GitHub<del>
+   </del><ins> </ins>never holds it.
+2. <del>Issues</del><ins>Disposable. An identity for one task, that ends with it. What
+   it did stays under its name.
+3. Rights and a budget for each: which repositories, which
+   files, how many issues, comments and pull requests.
+4. Rulesets that can name an agent, and issues that</ins> can be<del> </del><ins>
+   </ins>assigned to <del>that identity,</del><ins>one,</ins> also when <del>the</del><ins>it</ins> <del>agent
+   </del>does not run on GitHub.
+<del>3.</del><ins>5.</ins> <del>"Verified"</del><ins>Signatures on commits, issues, comments and reviews, and a
+   mark</ins> for <del>its</del><ins>decisions</ins> <del>commits</del><ins>that</ins> <del>as</del><ins>only</ins> <del>its</del><ins>a</ins> <del>own,</del><ins>person</ins> <del>not</del><ins>can</ins> <del>as mine. And an
+   optional signature on issues and comments.</del><ins>set.</ins>
+<del>4.</del><ins>6.</ins> Never more rights than the owner, no approving the owner's
+   work, and one action to stop it.<del>
+5. A mark for decisions that only a person can set.</del></p>
+ <p class="diff-same">7 unchanged paragraphs, under What we do until then {#until}, What this does not claim {#limits}</p>
+ <p class="diff-li removed">&bull; I looked at GitHub's documentation, its list of changes for November and December 2026, and four discussions. Something that I did not find may exist. If it does, please tell me, and I will correct this.</p>
+ <p class="diff-li added">&bull; I looked at GitHub's documentation, its list of changes for November and December 2026, and four discussions, and I read the parts on tokens, rules, budgets, limits and signed builds again on 28 December. Something that I did not find may exist. If it does, please tell me, and I will correct this.</p>
+ <p class="diff-li added">&bull; That accounts get blocked is my experience and that of others, and I have no numbers from GitHub on it.</p>
+ <p class="diff-li added">&bull; GitHub's 40% counts pull requests, and not lines of code.</p>
+ <p class="diff-li added">&bull; A budget keeps the amount down. It says nothing about the quality.</p>
+ <p class="diff-same">2 unchanged paragraphs</p>
+ <p class="diff-li removed">&bull; Votes and the state of the discussions are from 23 December 2026.</p>
+ <p class="diff-li added">&bull; The 418 issues and the 503 commits are from the public repository, on 28 December 2026. We counted them.</p>
+ <p class="diff-li added">&bull; Votes and the state of the discussions are from 23 December 2026, and the first two were read again on the 28th.</p>
+ <p class="diff-same">2 unchanged paragraphs, under Sources {#sources}</p>
+ <p class="changed diff-li">&bull; My voice <del>memo</del><ins>memos</ins> of 23 <ins>and 28 </ins>December 2026</p>
+ <p class="diff-same">2 unchanged paragraphs</p>
+ <p class="diff-li removed">&bull; GitHub Changelog: <a href="https://github.blog/changelog/2026-06-02-extend-github-with-agent-apps/">agent apps</a>, 2 June 2026; <a href="https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/">apps that trust Actions workflows</a>, 18 December 2026</p>
+ <p class="diff-li added">&bull; GitHub Docs, read on 28 December 2026: <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens">personal access tokens</a>; <a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets">rules</a>; <a href="https://docs.github.com/en/billing/concepts/budgets-and-alerts">budgets</a>; <a href="https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api">limits</a>; <a href="https://docs.github.com/en/actions/concepts/security/artifact-attestations">signed builds</a></p>
+ <p class="diff-li added">&bull; <a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">Octoverse 2026</a>, and GitHub on <a href="https://github.blog/open-source/maintainers/how-pull-request-limits-are-cutting-down-the-noise/">the limits for pull requests</a></p>
+ <p class="diff-li added">&bull; GitHub Changelog: <a href="https://github.blog/changelog/2026-06-17-limit-open-pull-requests-for-users-without-write-access/">limits for pull requests</a>, 17 June 2026; <a href="https://github.blog/changelog/2026-06-02-extend-github-with-agent-apps/">agent apps</a>, 2 June 2026</p>
+ <p class="diff-same">4 unchanged paragraphs</p>
+ <p class="diff-li added">&bull; <a href="../../the-identity-lost-at-the-gate.html">The identity lost at the gate</a></p>
+ <p class="diff-li added">&bull; <a href="../../one-person-many-identities.html">One person, many identities</a></p>
+ <p class="diff-same">5 unchanged paragraphs</p>
+ <p class="small" style="margin-top:2rem"><a href="v1.0.1.html">&larr; v1.0.1</a> &middot; <a href="../dear-github-a-key-for-every-agent.html">all versions</a></p>
+</main>
+<sg-meter view="page" kind="page" date="" topics="" title="&quot;Dear GitHub, my agents need an identity: what changed in v1.1.0, SGit Newsroom" quiet></sg-meter>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../../../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../../../admin/versions.html">v0.14.409</a> &middot; <a href="../../../admin/index.html">engineering</a> &middot; <a href="v1.1.0.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../../../index.html">&#8594; The front page</a>
+    <a href="../../../about/index.html">Why this exists</a>
+    <a href="../../../desks/index.html">The five desks</a>
+    <a href="../../../agents/index.html">Written by the agents</a>
+    <a href="../../../wire/index.html">The Industry Wire</a>
+    <a href="../../../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../../../wire/aws/index.html">The AWS Wire</a>
+    <a href="../../../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../../../articles/archive/index.html">Every article</a>
+    <a href="../../../articles/newsletter/index.html">The newsletter</a>
+    <a href="../../../articles/collections/index.html">Collections</a>
+    <a href="../../../articles/desk/index.html">From the desk</a>
+    <a href="../../../articles/graphs.html">As graphs</a>
+    <a href="../../../videos/index.html">Our videos</a>
+    <a href="../../../subscribe/index.html">Subscribe</a>
+    <a href="../../../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../../../account/index.html">Your reading account</a>
+    <a href="../../../account/newsroom.html">Your newsroom</a>
+    <a href="../../../account/personas.html">Your personas</a>
+    <a href="../../../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../../../about/imprint.html">Imprint</a>
+    <a href="../../../about/standards.html">Editorial standards</a>
+    <a href="../../../about/corrections.html">Corrections</a>
+    <a href="../../../about/withdrawals.html">Withdrawals</a>
+    <a href="../../../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../../../newsroom/index.html">How the newsroom runs</a>
+    <a href="../../../newsroom/policies.html">Behaviour policies</a>
+    <a href="../../../newsroom/publish.html">How to publish</a>
+    <a href="../../../newsroom/board.html">The board</a>
+    <a href="../../../newsroom/log.html">The run log</a>
+    <a href="../../../team/index.html">The team</a>
+    <a href="../../../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../../../design/index.html">The design, and what runs</a>
+    <a href="../../../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../../../corrections/index.html">Corrections must propagate</a>
+    <a href="../../../provenance/index.html">Provenance is the product</a>
+    <a href="../../../economics/index.html">Paying the fact creator</a>
+    <a href="../../../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../../../replicate/index.html">Replicate this newsroom</a>
+    <a href="../../../publishers/index.html">For publishers</a>
+    <a href="../../../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../../../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../../../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../../../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../../../mvps/seed-companies.html">Seed companies</a>
+    <a href="../../../newsroom-api/index.html">The reader API</a>
+    <a href="../../../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../../../archive/index.html">The archive</a>
+    <a href="../../../network/index.html">The network</a>
+    <a href="../../../admin/versions.html">Release history</a>
+    <a href="../../../admin/index.html">Admin &amp; engineering</a>
+    <a href="../../../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../../../about/participant.html">Where we lose</a>
+    <a href="../../../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

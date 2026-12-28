@@ -1,0 +1,3 @@
+# memory-that-knows-what-changed
+
+Dinis Cruz's ask, 6 December 2026: a debrief of past.dev and ideas for integrating it and delivering services around it, prompted by an outreach message, which is not reproduced and whose sender is not named. Product, pricing, security and benchmark facts from past.dev's own pages, read on 6 December 2026 by a research sub-agent; credit figures computed by the writer from this repository's article files and their git history at past.dev's published rate. The chart drawn with matplotlib; the hero and services images made with an AI image model (Nano Banana 2.1 via OpenRouter) from prompts with every label given. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

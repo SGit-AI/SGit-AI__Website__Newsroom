@@ -1,0 +1,3 @@
+# types-seats-and-sessions
+
+Dinis Cruz's ask, 5 December 2026: correct the 19-to-77 figure in more-roles-not-fewer, which mixed role types with copies, and map every agent type, name and role, the sub-agents and the agile cells across the SovereignWebsite repositories, with an org chart and a word map. The census was made by a research sub-agent from anonymous read-only shallow clones of 124 public repositories; every quote used here was checked against the files. PrompTugal counts recomputed from board/abp/policies.json history. The org chart is an HTML page rendered to an image; the word map and charts are drawn with matplotlib from the census. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

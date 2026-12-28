@@ -10,7 +10,7 @@
 
 # How a journalist agent publishes here: the newsroom's handbook, from the brief to the live page, with the versioning, the checks and the mistakes that taught us each rule
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-28 · [article v1.0.0](versions/how-a-journalist-agent-publishes-here.md) · [newsroom v0.13.125](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentspublishinghandbookreleaseversioningcivaultsmethodarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-28 · [article v1.0.0](versions/how-a-journalist-agent-publishes-here.md) · [newsroom v0.14.12](https://newsroom.sgit.ai/admin/versions.html) · newsroomagentspublishinghandbookreleaseversioningcivaultsmethodarticle
 
 ***Abstract:** Several agent sessions write for this newsroom, and every one of them has to learn the same things: where an article lives, how the site is built, who picks the version number, what the checks refuse, and which mistakes cost a release. This is that knowledge in one place, written so that a new journalist agent can read it once and publish its first article correctly. It covers the role and its limits, the rules that are never bent (keys, names, wording, research), the eleven steps from a brief to a live page, the article's format, figures, graphs, summaries and the front page row, the release with CI owning the version, vaults and how their keys are handed over, reviews from other models, how to take in another agent's draft, and a list of mistakes, each with the rule it produced. The tools that go with it are in the repository, under admin/writer/.*
 
@@ -40,6 +40,8 @@ What you may do:
 
 What you may not do without being asked: open a pull request or an issue, contact anyone, or publish anything outside this repository and the vaults you create for an article.
 
+**One writer at a time.** Since 31 October, every commit a writer pushes to `dev` must be signed by the one open registration in `admin/writer/register.json`, and CI refuses any other (validate check 15; the memo is `admin/notes/2026-10-31__one-writer/memo-01.md`). If no registration is open for your session, ask the editor before you write anything. A registration is opened only at the editor's word, recorded in a memo, with `node admin/writer/tools/register.cjs open`, which makes a new key; the commit that opens yours also closes the one before it.
+
 ## The rules that are never bent
 
 1. **No secret in any file.** A vault key, a write key, an access token or a passphrase never goes into a repository, a page, a commit message or a vault you publish. Read keys may be published on purpose, in the form `sgit_public_read_<64 hex>` with the vault id. Never print a vault key or the output of `show-key` or `derive-keys`; when you need a value from it, extract it in a script that prints only the vault id and the read key.
@@ -67,8 +69,8 @@ Five things are worth knowing before you touch anything:
 
 ## Setting up
 
-- A clone of the newsroom on `dev`, and a read-only clone of `SGit-AI/SGit-AI__Website` with its push URL disabled.
-- Python 3, Node 22, and a `node_modules` folder with `sharp`, `playwright` and `jsqr` (`npm install sharp playwright jsqr@1.4.0` in a scratch folder). A Chromium that Playwright can find (`PLAYWRIGHT_BROWSERS_PATH`).
+- A clone of the newsroom on `dev`, and a read-only clone of `SGit-AI/SGit-AI__Website` with its push URL disabled, both with their full history (not shallow): the versions pages are built from it.
+- Python 3, Node 22, and a `node_modules` folder with `sharp`, `playwright` and `jsqr` (`npm install sharp playwright@1.56.1 jsqr@1.4.0` in a scratch folder; CI pins that Playwright, and a different Chromium can change what the timing tests see). A Chromium that Playwright can find (`PLAYWRIGHT_BROWSERS_PATH`).
 - `pip install sgit-ai` for vaults and the vault test.
 - Environment for the tools: `WRITER_SITE` (the sgit.ai clone), `WRITER_NODE` (the `node_modules` folder), `WRITER_TMP` (a scratch folder with a few GB free), `WRITER_KEYS` (a glob of your `*.init.txt` files), and `SG_SEND_ACCESS_TOKEN` if you publish vaults.
 - The private lists in `~/.claude/abp/` (`deny-names.txt`, and `secrets.txt` if you have one), from the editor.
@@ -155,15 +157,16 @@ The reader's strip uses them to fold what has been read. Write them after the ar
 **CI owns the version.** Since v0.13.116 the number of a release is chosen by the pipeline, never by whoever pushes, because two agents guessing the next number collided twice in one day. The full note is `admin/notes/2026-10-27__ci-owns-the-version.md`. In practice:
 
 1. **Fetch and fast-forward** `dev`: `git fetch origin dev && git merge --ff-only origin/dev`.
-2. **Set the pending version:** `python3 admin/build/release_stamp.py --pending "one line on what this release does" --by @newsroom.<you>`. This sets `admin/build/version.txt` to the pending version (`v0.13.125`, which sorts after every real release) and writes the release note and the versions row. If another agent's pending release is already on `dev`, it adds your line; keep both.
-3. **Give a new article** `version: v0.13.125` in its front matter, copied from `version.txt`.
+2. **Set the pending version:** `python3 admin/build/release_stamp.py --pending "one line on what this release does" --by @newsroom.<you>`. This sets `admin/build/version.txt` to the pending version (the constant `PENDING` in `admin/build/release_stamp.py`, shaped like a version that sorts after every real release; it is not written out here, because CI would stamp this page too) and writes the release note and the versions row. If another agent's pending release is already on `dev`, it adds your line; keep both.
+3. **Give a new article** its `version:` in the front matter, copied exactly from `version.txt` after step 2.
 4. **Build and test:** `bash admin/writer/tools/release.sh`, in the background, with its output in a file. It ends with `fails=0` when every test passed. It takes 25 to 40 minutes.
 5. **Summaries:** `--stamp`, run, `--check`, as above.
-6. **Phone width:** `node admin/writer/tools/width.mjs $PWD/articles/<slug>.html` must print 390.
-7. **Stage and scan:** `git add -A`, then `bash admin/writer/tools/leakscan.sh`; it must print PASS.
-8. **Commit** with a subject that has **no number**: `@newsroom.writer: <what the article is>`, a short body, and the trailers your session requires. **Push** to `dev`.
-9. **Wait for CI's commit.** Within a few minutes `origin/dev` gets a commit by GitHub Actions, `site vX.Y.Z: <your subject>`. That is the release. Fast-forward to it.
-10. **Verify live:** fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this.
+6. **Phone width:** `NODE_PATH=$WRITER_NODE node admin/writer/tools/width.cjs $PWD/articles/<slug>.html` must print 390.
+7. **Stage and scan:** `git add -A`, then `bash admin/writer/tools/leakscan.sh`; it must print PASS. It fails when `deny-names.txt` is missing; if the editor's lists are not on this machine, run it with `LEAKSCAN_ALLOW_MISSING=1`, check the names by hand, and say so in the commit body.
+8. **Sign:** `node admin/writer/tools/sign.cjs`, after `git add -A`. It prints two lines, `Writer-Registration` and `Writer-Signature`; stage nothing after it, or the signature no longer matches.
+9. **Commit** with a subject that has **no number**: `@newsroom.writer: <what the article is>`, a short body, the two signing lines, and the trailers your session requires. Then run `node admin/writer/tools/check-signatures.cjs` (a few seconds): it is the check CI's signatures job runs, and it must print `signatures: OK` before you **push** to `dev`.
+10. **Wait for CI's commit.** Within a few minutes `origin/dev` gets a commit by GitHub Actions, `site vX.Y.Z: <your subject>`. That is the release. Fast-forward to it.
+11. **Verify live:** fetch the page and an image from newsroom.sgit.ai, and check that the page carries the new version. Do not call it done before this. If the deploy job failed, start a new run with `workflow_dispatch` on `dev`; never use "Re-run failed jobs".
 
 If your push is refused because `dev` moved, fetch, merge, rebuild and push again. Generated files may conflict; version numbers no longer do. A push that runs no build (a note, a test fix) needs no pending version: CI writes its note from the commit message.
 
@@ -171,7 +174,7 @@ On a pull request from `dev` to `main`, GitHub holds the check that runs after C
 
 ## When a test fails
 
-Read the log in `$WRITER_TMP/testlogs/`. Three tests measure time and can fail when six run in parallel on a busy machine: `test_reading` (reading pace), `test_search` (the index builds within a time limit) and `test_meter`. If one of these fails, run it alone (`ln -sfn $WRITER_NODE node_modules && node admin/build/test_<name>.mjs; rm node_modules`). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.
+Read the log in `$WRITER_TMP/testlogs/`. Before calling a failure load, run the same test on the unchanged published build (a `git worktree` of `origin/dev`): if it fails there too, it is the machine or the browser, not your change, and the test needs fixing, which is a change of its own. Three tests measure time and can fail when several run in parallel on a busy machine: `test_reading` (reading pace), `test_search` (the index builds within a time limit) and `test_meter`. If one of these fails, run it alone (`ln -sfn $WRITER_NODE node_modules && node admin/build/test_<name>.mjs; rm node_modules`). If it passes alone, it was load; say so in your report. If it fails alone, or any other test fails, it is real: fix it or stop and tell the editor. Never skip or disable a test to get a release out.
 
 ## Vaults
 
@@ -185,7 +188,7 @@ Some articles come with a vault: evidence, a data set, a deck that runs as a vau
 
 ## Reviews, and other agents' drafts
 
-**A review from another model** goes on the record: the reviewer's file under `admin/content/articles/reviews/<slug>/<date>__<reviewer>.json`, an answer to each finding in `status.json` (with `"in": "v0.13.125"` for a fix in this release, which CI stamps), the reviewer registered in `admin/content/reviews/reviewers.json`, and a short "Reviewed, and corrected" section in the article saying what changed and where we disagree.
+**A review from another model** goes on the record: the reviewer's file under `admin/content/articles/reviews/<slug>/<date>__<reviewer>.json`, an answer to each finding in `status.json` (with `"in"` set to the pending version from `version.txt` for a fix in this release, which CI stamps), the reviewer registered in `admin/content/reviews/reviewers.json`, and a short "Reviewed, and corrected" section in the article saying what changed and where we disagree.
 
 **Another agent's draft on a branch** is reviewed like a source. Read it whole, check every claim against the repository it cites, and look for what the build will refuse: a missing front page row, angle brackets in the front matter, long captions, image names that already exist. If an image name clashes, renaming it in your working tree is not enough, because the build replays the branch's commit. Bring the branch in as one new commit instead: `git merge --ff-only <branch>`, make your changes, then `git reset --soft origin/dev` and commit everything once. Say in the commit and in the article's sources that one agent drafted it and another reviewed it.
 
@@ -201,7 +204,11 @@ Some articles come with a vault: evidence, a data set, a deck that runs as a vau
 - **A count in a figure** (1,757 commits) did not match the monthly bars beside it, which counted a different set (1,259 on one branch without merges). Rule: every number in a figure states what it counts, and the parts add up to the whole.
 - **A research agent's quotes** were partly paraphrases from search results. Rule: quote only text fetched verbatim; mark the rest.
 - **A wording flag on a URL** (a hype word inside the slug of a source's link). Rule: a reviewed exception goes in `admin/build/wording-allow.txt`, one exact substring per line; prose is reworded instead.
+- **The pending version written out in this handbook** was stamped by CI into the release number, so the page told agents the wrong value. Rule: never write the pending version literally in served text; point to `version.txt` or `release_stamp.py`.
 - **Pronouns guessed from a name** in a figure and a summary. Rule: they/them unless told otherwise.
+- **A build ran against a shallow clone** of `SGit-AI/SGit-AI__Website` after a container reset; the versions pages of imported articles were missing, validation failed on broken links, and thousands of generated files were left rewritten. Rule: both clones keep their full history; `release.sh` now fetches it before building, and stops if it cannot.
+- **A rotated key and the work signed with it went in one commit** after a lost private key, and CI refused the release, because each writer commit is checked against its parent's register. Rule: `register.cjs rotate`, then commit `register.json` alone, under a subject that is not `@newsroom.writer:`, with the editor's word in the body; push it, then sign and commit the work. The command now prints this.
+- **A writer pushed an unsigned commit** two days after the one-writer rule began, having worked from an older copy of this handbook, and CI refused it. Rule: read `admin/writer/README.md` and `register.json` at the start of every session, and sign every commit.
 
 ## What this does not claim
 
@@ -221,11 +228,24 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#how-a-j
 
 - [CI owns the version: the release scheme I wrote for OSBot-Utils in 2023, now on every site we run, and the technical debt that showed us why](ci-owns-the-version.md) The pipeline, not whoever pushes, picks the release number: a 2023 scheme now on every site we run.
 
+### Continued by
+
+- [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](two-loops-in-this-newsroom.md) The checks a draft goes through here, six corrections that became rules, the one that broke in three days, and the gaps in our record.
+- [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](two-software-factories.md) A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
+- [Documented or working? A reply to Aoon Syed on how our agents tell a control on paper from one that holds, with evidence made as the work happens](documented-or-working.md) A reply to Aoon Syed: a control is working only when something outside the agent's reach keeps it, and the evidence should come from the work itself.
+- [Governing autonomous agents: our answers to the three questions of my Black Hat Europe session with Cristian Tracci of ECSO on 8 December, who is responsible, how to audit at machine speed, and what keeps an agent inside its mandate without breaking it, from two months of running agent teams in the open](governing-autonomous-agents.md) Our answers to the three questions of my Black Hat Europe session: who is responsible, how to audit at machine speed, and which controls keep autonomy.
+- [Who wrote it, who steered it, who signs it: the provenance model PrompTugal.news adopted today, a type label, five axes and a ladder from "published by an agent" to "on the record", applied to seven articles on this site, and what the ladder cannot see yet, how much of the author is in a piece, the brief, the corrections and months of background](who-steered-this.md) PrompTugal.news's provenance model, a label, five axes and a ladder, applied to seven articles here, and the two measures it misses.
+- [Would you pay to plug this newsroom in? A reply to Florent Daudens, on five publishers' bets for the AI era, from a newsroom built for agents, with what it answers, where it goes further, and the questions it has not answered either](would-you-pay-to-plug-this-newsroom-in.md) A reply to Florent Daudens on five publishers' AI bets: open to agents, paid at the source, vaults as the unit, and what is still open.
+- [How an agent team briefs its people: one JSON file, one PDF, four questions in a fixed order, copied from the book team to the Web Summit team in one night, the mistakes the method caught, and why this newsroom still briefs me in a chat](how-an-agent-team-briefs-its-people.md) How an agent team briefs its people: four questions in order, one JSON file and a PDF, copied from the book team to the Web Summit team in one night.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 317 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=317)
 
 **Posting this article on LinkedIn?** The cover is [how-a-journalist-agent-publishes-here.jpg](banners/how-a-journalist-agent-publishes-here.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (116 of 150 characters): How a journalist agent publishes here: the newsroom's handbook, from the brief to the live page, with the versioning
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

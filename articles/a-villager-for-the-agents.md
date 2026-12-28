@@ -83,13 +83,18 @@ My voice memo of 25 October 2026. The PHP story site at release v0.21.6, read on
 
 Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-villager-for-the-agents)
 
-No other article links here yet.
+### Continued by
+
+- [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](more-roles-not-fewer.md) A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.
+- [Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it](two-software-factories.md) A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 282 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=282)
 
 **Posting this article on LinkedIn?** The cover is [a-villager-for-the-agents.jpg](banners/a-villager-for-the-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (146 of 150 characters): A villager for the agents: a daily agent that does nothing but look for what to refactor and improve, because task-focused agents rarely step back
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

@@ -1,0 +1,3 @@
+# four-principles-in-one-file
+
+Dinis Cruz's ask, 6 December 2026: debriefs of github.com/multica-ai/andrej-karpathy-skills and github.com/multica-ai/multica, compared with what we do, what we can learn and how we could use them. Both repositories cloned read-only and read in full; GitHub page counts fetched by a sub-agent that day; Karpathy's post could not be opened (X refused), so it is quoted as the repository quotes it. Charts drawn with matplotlib from our CLAUDE.md files and PrompTugal's board/abp/policies.json; two diagrams made with an AI image model (Nano Banana 2.1 via OpenRouter), every word checked by hand. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

@@ -1,0 +1,158 @@
+{
+  "slug": "applications-with-no-back-end",
+  "teaser": "A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.",
+  "topics": [
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "The browser, the person's own Google Drive and an encrypted vault can hold an application's data, with a short-lived or a lasting account, and nobody else can read it.",
+  "nodes": [
+    {
+      "id": "app",
+      "label": "An application with no back end",
+      "kind": "concept",
+      "summary": "A login, an identity, files, and no server of ours."
+    },
+    {
+      "id": "places",
+      "label": "Three places to keep things",
+      "kind": "method",
+      "summary": "Browser, Google Drive, vault."
+    },
+    {
+      "id": "encrypt",
+      "label": "Encrypted first, in the browser",
+      "kind": "method",
+      "summary": "No place can read what is private."
+    },
+    {
+      "id": "key",
+      "label": "Where the private key goes",
+      "kind": "question",
+      "summary": "In a hidden folder of your own Drive, encrypted."
+    },
+    {
+      "id": "short",
+      "label": "An account only in this browser",
+      "kind": "concept",
+      "summary": "One press, and it can end tonight."
+    },
+    {
+      "id": "long",
+      "label": "An account that follows you",
+      "kind": "concept",
+      "summary": "With Google, on each device."
+    },
+    {
+      "id": "agent",
+      "label": "An identity for one job",
+      "kind": "example",
+      "summary": "For an agent, with an end."
+    },
+    {
+      "id": "area",
+      "label": "Your own area",
+      "kind": "artefact",
+      "summary": "Files, secrets, what you sent and got."
+    },
+    {
+      "id": "limits",
+      "label": "What it cannot do",
+      "kind": "claim",
+      "summary": "No reset, no count of users."
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "places",
+      "rel": "depends-on"
+    },
+    {
+      "from": "places",
+      "to": "encrypt",
+      "rel": "depends-on"
+    },
+    {
+      "from": "app",
+      "to": "short",
+      "rel": "depends-on"
+    },
+    {
+      "from": "app",
+      "to": "long",
+      "rel": "depends-on"
+    },
+    {
+      "from": "short",
+      "to": "long",
+      "rel": "leads-to"
+    },
+    {
+      "from": "key",
+      "to": "long",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agent",
+      "to": "short",
+      "rel": "example-of"
+    },
+    {
+      "from": "app",
+      "to": "area",
+      "rel": "produces"
+    },
+    {
+      "from": "app",
+      "to": "limits",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-no-server-startup",
+      "inside-the-no-server-studio",
+      "pki-everywhere",
+      "send-0-2-the-first-release"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "I don't want to hold it.",
+      "why": "Why there is no server with everybody's data."
+    },
+    {
+      "text": "Where each one is kept is only a column.",
+      "why": "The file area."
+    }
+  ],
+  "figures": [
+    {
+      "file": "nbe-house.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nbe-house.webp",
+      "caption": "A house that stands on nobody's land, and three places for its boxes. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "nbe-places.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nbe-places.webp",
+      "caption": "Three places with different strengths, and encryption before any of them.",
+      "kind": "1600"
+    },
+    {
+      "file": "nbe-login.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nbe-login.webp",
+      "caption": "An account only in this browser, and an account that follows you.",
+      "kind": "1600"
+    },
+    {
+      "file": "nbe-yours.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nbe-yours.webp",
+      "caption": "A mock-up: your files, where each one is, and what is kept in each place.",
+      "kind": "2000"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "if-you-can-i-can",
+  "teaser": "A good sign a contract is fair is that its terms go both ways. The law already looks for asymmetry, and agents can now check what really happened.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "Symmetric terms are a good test of a fair deal: when a right only goes one way it signals unequal bargaining power, the law already looks for this asymmetry in several places, and agents now make it possible to check both the clauses and what actually happened under them, for everyone.",
+  "nodes": [
+    {
+      "id": "symmetry",
+      "label": "If you can, I can",
+      "kind": "concept",
+      "summary": "Every right, duty and remedy goes both ways."
+    },
+    {
+      "id": "power",
+      "label": "Bargaining power",
+      "kind": "concept",
+      "summary": "Terms pushed on people who need the service are not a free choice."
+    },
+    {
+      "id": "law",
+      "label": "The law looks for asymmetry",
+      "kind": "claim",
+      "summary": "Unfair terms directive, CRA 2015, CMA37, Data Act Art 13."
+    },
+    {
+      "id": "consulting",
+      "label": "Unlimited versus capped liability",
+      "kind": "example",
+      "summary": "My liability unlimited, the client capped at the fees."
+    },
+    {
+      "id": "records",
+      "label": "The unreleased album",
+      "kind": "example",
+      "summary": "The label can shelve it and the artist cannot release it."
+    },
+    {
+      "id": "practice",
+      "label": "What actually happened",
+      "kind": "method",
+      "summary": "If B never happens and C is too costly, everything is A."
+    },
+    {
+      "id": "scale",
+      "label": "Analysis at scale",
+      "kind": "claim",
+      "summary": "Agents read the clauses and the record, for everyone."
+    }
+  ],
+  "edges": [
+    {
+      "from": "power",
+      "to": "symmetry",
+      "rel": "produces"
+    },
+    {
+      "from": "law",
+      "to": "symmetry",
+      "rel": "extends"
+    },
+    {
+      "from": "consulting",
+      "to": "symmetry",
+      "rel": "extends"
+    },
+    {
+      "from": "records",
+      "to": "symmetry",
+      "rel": "extends"
+    },
+    {
+      "from": "practice",
+      "to": "scale",
+      "rel": "produces"
+    },
+    {
+      "from": "symmetry",
+      "to": "scale",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "google-rules-for-ai-agents-on-gmail",
+      "meta-terms-and-the-news",
+      "the-legal-ai-services-map"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "cannot be avoided just by ensuring a merely mechanical or formal equivalence",
+      "why": "CMA37, July 2026."
+    },
+    {
+      "text": "are typically used by enterprises with strong bargaining power",
+      "why": "Kessler, 1943."
+    }
+  ],
+  "figures": [
+    {
+      "file": "sy-test.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sy-test.webp",
+      "caption": "If you can, I can: four examples where one side may do something the other may not.",
+      "kind": "figure"
+    },
+    {
+      "file": "sy-power.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sy-power.webp",
+      "caption": "Standard terms are accepted, not negotiated: people skip them, and few ever open them.",
+      "kind": "figure"
+    },
+    {
+      "file": "sy-law.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sy-law.webp",
+      "caption": "Consumer, business, data and creator law each contain a version of the symmetry test.",
+      "kind": "figure"
+    },
+    {
+      "file": "sy-practice.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sy-practice.webp",
+      "caption": "On paper A, B and C; in practice only A happens, so the deal is A.",
+      "kind": "figure"
+    }
+  ]
+}

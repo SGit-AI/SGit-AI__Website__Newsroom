@@ -1,0 +1,27 @@
+{
+ "slug": "streaming-security-data",
+ "teaser": "Skydive points to the next security products: two live streams read by small, fast models. And one test for vendors: do you improve with each new model?",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "The next generation of security products reads a stream of actions against a stream of situational awareness with small, fast models that escalate, and a product that does not improve with each new model has a problem.",
+ "nodes": [
+  {"id": "streams", "label": "Two streams", "kind": "concept", "summary": "Situational awareness and actions."},
+  {"id": "semantic", "label": "A semantic screen", "kind": "claim", "summary": "My hypothesis: a compact view of the screen, worked on by changes."},
+  {"id": "tiers", "label": "Two tiers", "kind": "method", "summary": "Small probes on every event, a reasoning model on what they flag."},
+  {"id": "domains", "label": "Five domains", "kind": "example", "summary": "Email, network, agent actions, business activity, information."},
+  {"id": "test", "label": "The model test", "kind": "question", "summary": "Does your product get better when a new model ships?"},
+  {"id": "vendors", "label": "Advice to vendors", "kind": "claim", "summary": "Open source, the models, sector knowledge."}
+ ],
+ "edges": [
+  {"from": "semantic", "to": "streams", "rel": "produces"},
+  {"from": "streams", "to": "tiers", "rel": "extends"},
+  {"from": "streams", "to": "domains", "rel": "extends"},
+  {"from": "test", "to": "vendors", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["skydive-and-real-time-licences", "crowsnest-and-the-control-layer"]
+ },
+ "quotes": [
+  {"text": "Your product is competing with the models, not riding them, and each release makes the gap wider.", "why": "The test."},
+  {"text": "It is a large threat and a large opportunity, at the same time.", "why": "For vendors."}
+ ]
+}

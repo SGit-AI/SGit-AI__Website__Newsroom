@@ -82,13 +82,18 @@ My voice memo of 25 October 2026. The PHP story site at release v0.22.0, read on
 
 Agents & policySite & engineering[This article as a graph →](graphs.md#agents-need-direction)
 
-No other article links here yet.
+### Continued by
+
+- [A PA for my attention: why my newest agent keeps one list of what only I can answer, why the job is to pick the two or three things that matter today, and why a job is a bundle of roles that each need an owner](a-pa-for-my-attention.md) My newest agent is a PA: one list of what only I can answer. 37 asks on 12 December, three may close by themselves, and a job is a bundle of roles.
+- [Stop copying and pasting between your agents: if you are the wire between your AI sessions you are the bottleneck, and the fix is agents that talk to each other through channels that keep a record, structure that scales your decisions, and outputs you read instead of everything](stop-copying-and-pasting-between-your-agents.md) If you copy and paste between AI sessions, you are the wire, and the bottleneck. Let agents talk through recorded channels; read outputs, not everything.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 287 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=287)
 
 **Posting this article on LinkedIn?** The cover is [agents-need-direction.jpg](banners/agents-need-direction.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (141 of 150 characters): Agents need direction: how agent roles differ from human ones, why one focused agent can also be a developer, a designer and a data scientist
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

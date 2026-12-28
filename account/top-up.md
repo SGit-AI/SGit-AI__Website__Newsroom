@@ -14,7 +14,7 @@ SGit Newsroom · reading account
 
 £5 of reading credit, paid on Stripe’s page. It is one payment: there is no account and no subscription, and nothing renews.
 
-**Where your data is kept.** Your balance, history and receipts are kept in this browser’s storage, and your reading is not sent anywhere unless you choose to send it. There is no account. This is a client-side application: the pages are static files, with no server of ours behind them for now, and if encrypted vaults are added this page will say so. [Why it is built this way](../articles/no-server-by-design.md).
+**Where your data is kept.** Your balance, history and receipts are kept in this browser’s storage. The only thing sent without you choosing is the anonymous page counting described on [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts): two sealed notes per page, no cookies, off with Do Not Track or Global Privacy Control, and you can pause it there. There is no account. This is a client-side application: the pages are static files, with no server of ours behind them for now, and if encrypted vaults are added this page will say so. [Why it is built this way](../articles/no-server-by-design.md).
 
 A new browser, a private window or clearing site data starts again with £5.00 and no history. Credit can go below zero, and no page is blocked.
 

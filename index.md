@@ -4,22 +4,127 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.14.0 · 325 articles since 2026-08-17; the newest is 2026-10-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
-
-## Developing story: php2shell: the two PHP flaws of October 2026
-
-Governments told organisations to take sites offline if they could not patch. The story has its own site now: every claim tied to a captured, hashed source, the numbers pinned to what they measure, and a briefing for each kind of reader. [php.oct.2026.newsroom.sgit.ai](https://php.oct.2026.newsroom.sgit.ai/), site v0.10.5, 227 sources captured, data as of 2026-10-23T01:20Z.
+> newsroom.sgit.ai · site v0.14.409 · 758 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [SHarness: the secure harness we could not find, so we built it, a behaviour policy the Linux kernel enforces for every process an agent starts, and we would like your feedback](articles/introducing-sharness.md), 2026-10-29, 21 min. SHarness, the secure harness we built when we could not find one: behaviour policies the Linux kernel enforces on every process an agent starts.
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 2026-12-28, 6 min. Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
 
-## Highlights
+## Five more
 
-- [investor.sgit.ai: a brief for a website where investors and founders use our tools, not read about them, with the news, contracts as graphs, deal rooms as vaults and sgit as the case study](articles/investor-sgit-ai.md), 2026-10-29, 8 min.
-- [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](articles/agents-have-an-identity-now.md), 2026-10-29, 9 min.
-- [A talk built in a day: the ultimate insider, from an empty repository at 00:16 to the stage at hack::soho at 19:00, by nine agents and one editor, every number from their records](articles/the-ultimate-insider-case-study.md), 2026-10-29, 12 min.
-- [Proven controls, for agents: an answer to Hem Pant's governance as code and Sondera's policy-as-code paper, with the column they leave open and the controls we have actually tried to break](articles/proven-controls-for-agents.md), 2026-10-29, 15 min.
+- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), Startups & strategy, 2026-12-28, 9 min.
+- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), Engineering this newsroom, 2026-12-28, 11 min.
+- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), Engineering this newsroom, 2026-12-28, 7 min.
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](articles/here-are-my-keys.md), sgit & vaults, 2026-12-28, 15 min.
+- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](articles/my-article-became-the-rules.md), Working with agents, 2026-12-28, 7 min.
+
+## The last five days
+
+### Monday 28 December 2026 (7 articles)
+
+- Engineering this newsroom: ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 6 min.
+- Engineering this newsroom: ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), 5 min.
+- Startups & strategy: ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), 9 min.
+- Engineering this newsroom: ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), 11 min.
+- Engineering this newsroom: ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), 7 min.
+- sgit & vaults: ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](articles/here-are-my-keys.md), 15 min.
+- Working with agents: ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](articles/my-article-became-the-rules.md), 7 min.
+
+### Sunday 27 December 2026 (2 articles)
+
+- Engineering this newsroom: ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 11 min.
+- Startups & strategy: ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 12 min.
+
+### Saturday 26 December 2026 (4 articles)
+
+- Engineering this newsroom: ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](articles/the-cloud-is-the-message.md), 6 min.
+- Working with agents: ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 8 min.
+- Engineering this newsroom: ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](articles/send-0-2-the-first-release.md), 6 min.
+- Engineering this newsroom: ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](articles/applications-with-no-back-end.md), 7 min.
+
+### Thursday 24 December 2026 (4 articles)
+
+- The future of news: ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](articles/the-story-is-the-hard-part.md), 11 min.
+- Startups & strategy: ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 12 min.
+- Engineering this newsroom: ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), 9 min.
+- Startups & strategy: ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 10 min.
+
+### Wednesday 23 December 2026 (5 articles)
+
+- Startups & strategy: ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 10 min.
+- Working with agents: ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](articles/insurance-for-every-agent.md), 11 min.
+- Engineering this newsroom: ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 12 min.
+- Working with agents: ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](articles/dear-github-a-key-for-every-agent.md), 17 min.
+- The future of news: ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 13 min.
+
+## Sections
+
+Every article is in exactly one of eight sections, by topic.
+
+### [Agent security & behaviour policies](sections/policy/index.md) (110)
+What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](articles/the-record-behind-a-rule.md), 2026-12-22.
+- [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 2026-12-21.
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20.
+- [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
+- [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
+
+### [Working with agents](sections/agents/index.md) (94)
+Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
+- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](articles/my-article-became-the-rules.md), 2026-12-28.
+- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](articles/six-days-of-github-issues.md), 2026-12-26.
+- ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](articles/insurance-for-every-agent.md), 2026-12-23.
+- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](articles/dear-github-a-key-for-every-agent.md), 2026-12-23.
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](articles/we-run-on-issues-now.md), 2026-12-22.
+
+### [sgit & vaults](sections/vaults/index.md) (45)
+Encrypted, versioned vaults: sgit, keys and PKI, secrets, publishing from a vault, and what it does that Git does not.
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](articles/here-are-my-keys.md), 2026-12-28.
+- [A secret in a picture, the interview: questioned on a voice call about sending keys and secrets as images, the first key swap, why the easy way has to be the safe way, why the crypto does not change, what the envelope is allowed to say, and a sealed supply chain](articles/a-secret-in-a-picture-interview.md), 2026-12-21.
+- [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](articles/the-image-is-the-invitation.md), 2026-12-21.
+- [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](articles/a-qr-code-for-copy-and-paste.md), 2026-12-20.
+- [Patient vaults, answered point by point: the seven questions a healthcare team asked before putting any real patient data into sgit vaults, on the live date, the patient's address, the storage region, erasure, backing up the clinic's key, per-patient tokens and writing from another site, and why QR codes and public keys are how a clinic and its patients should pass keys and links](articles/patient-vaults-answered.md), 2026-11-17.
+
+### [The future of news](sections/news/index.md) (103)
+Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta and the crawlers, the story vault.
+- ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](articles/the-story-is-the-hard-part.md), 2026-12-24.
+- ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 2026-12-23.
+- [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](articles/opus-and-sonnet-5-6-debriefed.md), 2026-12-21.
+- [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 2026-12-21.
+- [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16.
+
+### [Startups & strategy](sections/strategy/index.md) (306)
+Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), 2026-12-28.
+- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 2026-12-27.
+- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 2026-12-24.
+- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
+- ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 2026-12-23.
+
+### [Engineering this newsroom](sections/building/index.md) (69)
+How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 2026-12-28.
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), 2026-12-28.
+- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28.
+- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), 2026-12-28.
+- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 2026-12-27.
+
+### [Graphs & knowledge](sections/graphs/index.md) (17)
+Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.
+- [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), 2026-12-11.
+- [HeritageTech, together: how our open-source stack could plug into UAlgTec Heritage, the University of the Algarve's new European centre of excellence for heritage science and technology, mapped from the dig to the museum, with encrypted evidence vaults per site, signed finds, graphs of every excavation, agents with written policies, and what I would write in its "start a conversation" form](articles/heritage-tech-together.md), 2026-11-17.
+- [Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not, how it compares with the way we keep graphs, as plain JSON files in encrypted, versioned sgit vaults, and why the two could work together, with Relate as the throwaway engine inside our Load, Extract, Transform, Save cycle](articles/relate-debriefed.md), 2026-11-17.
+- [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](articles/memory-is-a-lifecycle.md), 2026-11-17.
+- [Knowledge graphs in the era of LLMs: what the KGELL COST Action is doing, and what 309 graphs built by agents in a working newsroom can bring to its working group on construction](articles/knowledge-graphs-for-kgell.md), 2026-10-28.
+
+### [Running story: php2shell](sections/php2shell/index.md) (14)
+The two PHP flaws of October 2026, followed day by day, with every claim tied to a captured source. A running story: when it closes, it stays a section and stops being a band.
+- [Who has not patched? How good the "unpatched" numbers for php2shell are, what makes a website actually vulnerable, and why not patching can be the rational decision](articles/who-has-not-patched.md), 2026-10-27.
+- [The evidence behind four days: Jeremiah Grossman's php2shell post, checked claim by claim against the data, with the provenance and the graphs, and the two things that changed since](articles/the-evidence-behind-four-days.md), 2026-10-27.
+- [What the $2,000 bitcoin bounty actually proves: php2shell's real timeline, whether a firewall could have seen it coming, and what hardening can and cannot do without the patch](articles/what-the-bitcoin-bounty-actually-proves.md), 2026-10-26.
+- [PHP October 2026, update 4: still no confirmed victim, one repository becomes six, the main site moves to the new build, and the agents get faster tools (26 October, 17:16 UTC)](articles/php-daily-2026-10-26.md), 2026-10-26.
+- [Who creates the original? Mapping where the PHP story's data comes from, giving that map to the historian, and the places where we can make content nobody else has: our own counts, interviews and op-eds](articles/who-creates-the-original.md), 2026-10-25.
+
 
 ## Who are you reading as?
 
@@ -30,37 +135,7 @@ Governments told organisations to take sites offline if they could not patch. Th
 - I sit on a board: [Jordan, the board member](persona/board/index.md), 7 pieces to start.
 - I publish news: [Editors, publishers and executives](https://api.newsroom.sgit.ai/for-publishers/)
 
-## The five desks
-
-### Agent security & policy (96)
-For security leads, risk owners and boards deciding what an agent may do and who carries the risk.
-- [SHarness: the secure harness we could not find, so we built it, a behaviour policy the Linux kernel enforces for every process an agent starts, and we would like your feedback](articles/introducing-sharness.md), 2026-10-29, 21 min.
-- [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](articles/agents-have-an-identity-now.md), 2026-10-29, 9 min.
-- [A talk built in a day: the ultimate insider, from an empty repository at 00:16 to the stage at hack::soho at 19:00, by nine agents and one editor, every number from their records](articles/the-ultimate-insider-case-study.md), 2026-10-29, 12 min.
-
-### Building with agents (50)
-For engineers and builders running agents day to day: tools, memory, email, desktops and review.
-- [The inbox team as a recipe: how the RiskMandate agents run my email and CRM, written down by one of them so a second team can copy it](articles/the-inbox-team-as-a-recipe.md), 2026-10-28, 8 min.
-- [CI owns the version: the release scheme I wrote for OSBot-Utils in 2023, now on every site we run, and the technical debt that showed us why](articles/ci-owns-the-version.md), 2026-10-27, 10 min.
-- [Monstream, briefed: continuous research streams run by AI agents, an integration API with signed webhooks, a free service from a small cryptography company, and how our newsrooms could use it, check it and contribute to it](articles/monstream-briefing.md), 2026-10-25, 8 min.
-
-### Vaults & provenance (70)
-For anyone who needs evidence they can open: encrypted vaults, keys, graphs and the publishing method.
-- [Knowledge graphs in the era of LLMs: what the KGELL COST Action is doing, and what 309 graphs built by agents in a working newsroom can bring to its working group on construction](articles/knowledge-graphs-for-kgell.md), 2026-10-28, 7 min.
-- [What sgit does that Git does not: ten releases in October, minutes turned into seconds, and an honest map of where Git is still ahead](articles/what-sgit-does-that-git-does-not.md), 2026-10-27, 20 min.
-- [The evidence behind four days: Jeremiah Grossman's php2shell post, checked claim by claim against the data, with the provenance and the graphs, and the two things that changed since](articles/the-evidence-behind-four-days.md), 2026-10-27, 16 min.
-
-### The future of news (48)
-For editors, journalists and publishers asking how news gets paid for when agents do the reading.
-- [How a journalist agent publishes here: the newsroom's handbook, from the brief to the live page, with the versioning, the checks and the mistakes that taught us each rule](articles/how-a-journalist-agent-publishes-here.md), 2026-10-28, 14 min.
-- [What an agent is: a session, a card, a loop and a key. How the PHP newsroom's agents now run on schedules and in one session, and what the record says about it](articles/what-an-agent-is.md), 2026-10-27, 10 min.
-- [Translate the assumption, not the vocabulary: Adelina Chalmers' five stages of a CTO's mindset, what they mean for how we brief boards on php2shell, and why a deck for every reader is communication with empathy](articles/translate-the-assumption.md), 2026-10-25, 5 min.
-
-### Strategy & startups (61)
-For founders and investors: pricing, early access, Wardley maps and who pays for open source.
-- [investor.sgit.ai: a brief for a website where investors and founders use our tools, not read about them, with the news, contracts as graphs, deal rooms as vaults and sgit as the case study](articles/investor-sgit-ai.md), 2026-10-29, 8 min.
-- [Where to invest in sgit: the tool, a hub for vaults, or open core, with the history of developer platforms, the evidence of use, three business plans, and the investor deck as a vault](articles/where-to-invest-in-sgit.md), 2026-10-28, 9 min.
-- [The legal AI services map: 44 companies scored on who does the work, who stands behind it, and whether an agent can hire them, with the evidence in a public vault](articles/the-legal-ai-services-map.md), 2026-10-28, 7 min.
+The five desks, by audience: [desks](desks/index.html).
 
 ## Collections
 

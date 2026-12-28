@@ -26,7 +26,8 @@ const version = fs.readFileSync(path.join(ROOT, 'admin/build/version.txt'), 'utf
 const docs = docsFile.docs, arts = docs.filter(d => d.k === 'article')
 const ids = JSON.parse(fs.readFileSync(path.join(ROOT, 'articles/ids.json'), 'utf8'))
 check(docsFile.release === version && textFile.release === version, `the index is of this release (${docsFile.release})`)
-check(arts.length === ids.articles.length && arts.every(d => d.n && d.d && (d.tg || []).length && d.g && d.x), `every article is in it with its number, date, tags, graph and teaser (${arts.length})`)
+// withdrawn articles keep their number in ids.json (ids.py) but leave the site, so they are not in the index
+check(arts.length === ids.articles.filter(e => !e.withdrawn).length && arts.every(d => d.n && d.d && (d.tg || []).length && d.g && d.x), `every article is in it with its number, date, tags, graph and teaser (${arts.length})`)
 check(docs.filter(d => d.k === 'story').length >= 30 && docs.some(d => d.k === 'note') && docs.some(d => d.k === 'engineering'), 'the wire\'s stories, the notes and the engineering cards are in it')
 check(docs.every((d, i) => d.i === i && d.u && !d.u.startsWith('search/')) && docs.filter(d => !d.u.includes('#')).every(d => fs.existsSync(path.join(ROOT, d.u))), 'every entry points at a page that exists, and the search page is not in it')
 check(textFile.chunks.every(c => docs[c[0]] && typeof c[2] === 'string' && c[2].length), `every paragraph belongs to a page (${textFile.chunks.length})`)
@@ -50,8 +51,10 @@ check(r.length === 1 && r[0].byNumber && r[0].doc.u === 'articles/who-owns-the-w
 check(at('agent@riskmandate.ai', 'articles/who-owns-the-words.html', 8) >= 0, 'an address finds the article that answers its sender')
 check(at('passkey PRF door', 'articles/the-passkey-opens-the-vault.html', 1) === 0, 'passkey PRF door: the passkey article first')
 check(at('passk', 'articles/the-passkey-opens-the-vault.html', 1) === 0, 'a word being typed is read as a prefix: passk')
-check(at('sovereignty', 'articles/sovereignty-is-the-ability-to-move.html', 3) >= 0 && at('sovereignty', 'articles/move-the-cloud-not-the-code.html', 3) >= 0, 'sovereignty: both articles on it in the first three')
-check(at('Wardley map', 'articles/why-i-love-wardley-maps.html', 1) === 0, 'Wardley map: Why I love Wardley maps first')
+// in the top five, not three: sovereignty-you-can-move and the-sovereign-website (19 November 2026) are about it too and rank first
+check(at('sovereignty', 'articles/sovereignty-is-the-ability-to-move.html', 5) >= 0 && at('sovereignty', 'articles/move-the-cloud-not-the-code.html', 5) >= 0, 'sovereignty: both earlier articles on it in the first five')
+// in the top three, not first: five-predictions-on-a-wardley-map (13 December 2026) has the phrase in its title and can rank first
+check(at('Wardley map', 'articles/why-i-love-wardley-maps.html', 3) >= 0, 'Wardley map: Why I love Wardley maps in the first three')
 check(top('agents', { group: 'wire' }).every(x => ['story', 'wire'].includes(x.doc.k)) && top('agents', { group: 'articles' }).every(x => ['article', 'newsletter', 'desk', 'collection', 'deck', 'view'].includes(x.doc.k)), 'a filter keeps only its kinds of page')
 check(top('').length === 0 && top('   ').length === 0 && top('the of and').length > 0, 'an empty query finds nothing; a query of common words alone still searches them')
 const sn = S.snippet('with a digression I have not stopped thinking about. Paraphrasing: the setup', '"I have not stopped thinking about"')
@@ -98,7 +101,7 @@ try {
     check((await pg.evaluate(() => document.querySelectorAll('#search-results li.tips a').length)) >= 4, 'with no query, it offers examples')
     await pg.fill('#search-q', 'sovereignty'); await pg.waitForTimeout(500)
     let res = await results()
-    check(res.length >= 2 && res.slice(0, 3).some(x => x.u === 'articles/sovereignty-is-the-ability-to-move.html') && /q=sovereignty/.test(pg.url()), `results come as you type, and the query is in the address (${res.length})`)
+    check(res.length >= 2 && res.slice(0, 5).some(x => x.u === 'articles/sovereignty-is-the-ability-to-move.html') && /q=sovereignty/.test(pg.url()), `results come as you type, and the query is in the address (${res.length})`)
     const sov = res.find(x => x.u === 'articles/sovereignty-is-the-ability-to-move.html')
     check(!!sov && /Read · you/.test(sov.meta) && /No\. 94/.test(sov.meta), 'a result I have read says so, with its number')
     check(res.every(x => x.marks.length === 0 || x.marks.some(m => /sovereign/i.test(m))), 'the snippets mark the words found')

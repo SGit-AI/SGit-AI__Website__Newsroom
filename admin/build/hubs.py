@@ -327,7 +327,8 @@ def shipped(f):
     ]
     data_rows = [
         ('<b>Your reading</b>: the balance, history, personas, picks and receipts',
-         'Kept in this browser&rsquo;s storage, and gone if you clear it. It is not sent on its own.',
+         'Kept in this browser&rsquo;s storage, and gone if you clear it. It is not sent on its own; page counting, below, '
+         'sends a page&rsquo;s share read, its sections read and its meter rating, never the rest.',
          'Only if you choose to share it, below.'),
         ('<b>A reading share</b>', 'To the list agent, encrypted in your browser to that agent&rsquo;s key.',
          'When you press send. The page shows every word first, and you can copy it instead.'),
@@ -344,6 +345,13 @@ def shipped(f):
          'Stripe keeps the card number. The credit is then added in your browser.', 'When you pay.'),
         ('<b>The synthetic-readers study</b>', 'That one page embeds the vault viewer from dev.vault.sgraph.ai, so '
          'opening it contacts that service.', 'On that page.'),
+        ('<b>Page counting</b>', 'Two anonymous notes per page, one when you open it and one when you leave: which page, the '
+         'referring site&rsquo;s name, the screen class, seconds visible, scroll, and with the meter the share and sections read '
+         'and your rating. Sealed in your browser to our key and written to a write-only lane on the vault server '
+         '(dev.send.sgraph.ai). No cookies, nothing that links one visit to the next. '
+         '<a href="../meter/index.html#what-this-site-counts">What this site counts, and the switch to pause it</a>.',
+         'When you open and leave a page, on newsroom.sgit.ai only. Never with Do Not Track or Global Privacy Control, '
+         'or once you press Pause.'),
         ('<b>Any page</b>', 'Fetching a page tells its host, GitHub Pages, that you asked for it, as for any website.',
          'Whenever you open a page.'),
     ]

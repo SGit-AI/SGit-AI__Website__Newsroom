@@ -1,0 +1,166 @@
+{
+  "slug": "send-it-to-somebody",
+  "teaser": "We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.",
+  "topics": [
+    "vaults-and-method",
+    "site-and-engineering"
+  ],
+  "core_idea": "Sending is between two people, so the page should show both, ask who can open it, and let the keys travel with the files.",
+  "nodes": [
+    {
+      "id": "gap",
+      "label": "It does not connect yet",
+      "kind": "question",
+      "summary": "Ten designs, and in none can you drop a file to send."
+    },
+    {
+      "id": "box",
+      "label": "The box on the first screen",
+      "kind": "artefact",
+      "summary": "Issue 385, being built."
+    },
+    {
+      "id": "person",
+      "label": "Show the other person",
+      "kind": "claim",
+      "summary": "The one who receives is how Send grows."
+    },
+    {
+      "id": "proto",
+      "label": "A prototype with two people",
+      "kind": "artefact",
+      "summary": "Real encryption, with a chat between them."
+    },
+    {
+      "id": "back",
+      "label": "Send one back",
+      "kind": "method",
+      "summary": "The main button after opening."
+    },
+    {
+      "id": "keys",
+      "label": "Keys travel with the files",
+      "kind": "method",
+      "summary": "A contact is somebody you have sent something to."
+    },
+    {
+      "id": "who",
+      "label": "Ask who can open it",
+      "kind": "method",
+      "summary": "Where it is kept can wait."
+    },
+    {
+      "id": "test",
+      "label": "Five people, on their own phone",
+      "kind": "method",
+      "summary": "To find out if it connects."
+    }
+  ],
+  "edges": [
+    {
+      "from": "gap",
+      "to": "box",
+      "rel": "leads-to"
+    },
+    {
+      "from": "box",
+      "to": "person",
+      "rel": "leads-to"
+    },
+    {
+      "from": "person",
+      "to": "proto",
+      "rel": "produces"
+    },
+    {
+      "from": "proto",
+      "to": "back",
+      "rel": "depends-on"
+    },
+    {
+      "from": "back",
+      "to": "keys",
+      "rel": "produces"
+    },
+    {
+      "from": "proto",
+      "to": "who",
+      "rel": "depends-on"
+    },
+    {
+      "from": "proto",
+      "to": "test",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "where-send-fits",
+      "send-with-no-server-of-ours",
+      "the-image-is-the-invitation",
+      "start-with-the-use-case"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Sending is something that two people do. All our pages show one of them.",
+      "why": "What is missing."
+    },
+    {
+      "text": "A contact is then somebody that you have sent something to.",
+      "why": "How keys become contacts."
+    }
+  ],
+  "figures": [
+    {
+      "file": "sts-houses.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-houses.webp",
+      "caption": "Two people, and something on its way between them. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "sts-ten.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-ten.webp",
+      "caption": "The ten designs that anybody can switch between on send.sgit.ai, on 24 December 2026.",
+      "kind": "2000"
+    },
+    {
+      "file": "sts-mock.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-mock.webp",
+      "caption": "A mock-up of the home page: your box on the left, and what the other person sees on the right.",
+      "kind": "2000"
+    },
+    {
+      "file": "sts-open.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-open.webp",
+      "caption": "Maren opened the picture. In the middle, the chat that both of you use already.",
+      "kind": "2000"
+    },
+    {
+      "file": "sts-connected.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-connected.webp",
+      "caption": "After one answer the two are connected, and the chat can no longer read what they send.",
+      "kind": "2000"
+    },
+    {
+      "file": "sts-keys.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-keys.webp",
+      "caption": "How the keys travel: with the first file, and with the answer.",
+      "kind": "1600"
+    },
+    {
+      "file": "sts-numbers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-numbers.webp",
+      "caption": "Words, buttons and fields in the box, on a phone.",
+      "kind": "1600"
+    },
+    {
+      "file": "sts-changes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sts-changes.webp",
+      "caption": "Seven changes, with the public issue where there is one.",
+      "kind": "1600"
+    }
+  ]
+}

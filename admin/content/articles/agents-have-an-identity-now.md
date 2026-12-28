@@ -12,6 +12,8 @@ status: published
 
 !shot id-steps.webp | images/ | An agent's identity in five steps: a session, its own key pair, role and key published, a schedule, sealed secrets. | diagram
 
+> **What came next.** GitHub still shows the work of these agents as mine. I have written out [what I would ask GitHub for](/articles/dear-github-a-key-for-every-agent.html).
+
 ## In short {#in-short}
 
 - **Agents have a working identity now.** A key pair per session, published with the agent's role in a repository.

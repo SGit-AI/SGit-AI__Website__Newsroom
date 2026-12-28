@@ -311,6 +311,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#rfc-000
 
 ### Continued by
 
+- [Post-quantum in practice: what a quantum computer would break in an SG vault, why stacking algorithms is already how the web does it, and who will actually be able to run the attack](post-quantum-in-practice.md) A quantum computer would not break an SG vault's AES-256 files; it would break the RSA sealing and signatures. What replaces RSA, and who could run it.
 - [On the record: signed opinions from experts, paid when readers value them, and a share for the people whose ideas an article uses](on-the-record.md) Experts go on the record with signed opinions, readers pay for the ones they value, and the people whose ideas an article uses get a share.
 - [Agentic cost is an engineering problem: a business plan for a service that reads the logs a company already has and finds the money, then the engineering](agentic-cost-is-an-engineering-problem.md) A business plan: read the logs a company already has, draw each agent's footprint, twin and policy, and find the money first and the engineering second.
 - [The passkey opens the vault: a door per path, a master vault for every user, and no server of ours](the-passkey-opens-the-vault.md) Tested: a passkey's PRF bytes compute a door that holds the master's key, and a different path to the same passkey gives different bytes, so a door per path.
@@ -324,6 +325,8 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#rfc-000
 Article No. 53 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=53)
 
 **Posting this article on LinkedIn?** The cover is [rfc-0001-public-key-cryptography-for-sgit.jpg](banners/rfc-0001-public-key-cryptography-for-sgit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (78 of 150 characters): .sgit/seal   (committed; a change to it is itself a signed, reviewable commit)
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

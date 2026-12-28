@@ -1,0 +1,149 @@
+{
+  "slug": "a-credit-score-for-agents",
+  "teaser": "A reply to Max Niederhofer's credit score for AI: price an agent's mistake row by row from its behaviour policy, rate it in two halves, and record near misses.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "An agent's mistake can be priced today row by row from its behaviour policy, with only enforced controls lowering the rate; a credit score for agents needs what they can reach from outside and evidence their controls held from inside, and a loss corpus with near misses to fit the factors.",
+  "nodes": [
+    {
+      "id": "idea",
+      "label": "A credit score for AI",
+      "kind": "question",
+      "summary": "Max Niederhofer's startup idea."
+    },
+    {
+      "id": "rows",
+      "label": "Price row by row",
+      "kind": "method",
+      "summary": "A limit per row, unnamed rows excluded."
+    },
+    {
+      "id": "controls",
+      "label": "Only enforced controls count",
+      "kind": "claim",
+      "summary": "A line in the prompt earns nothing."
+    },
+    {
+      "id": "score",
+      "label": "A score in two halves",
+      "kind": "concept",
+      "summary": "Reach from outside, evidence from inside."
+    },
+    {
+      "id": "losses",
+      "label": "A loss corpus with near misses",
+      "kind": "method",
+      "summary": "One shared incident scale."
+    },
+    {
+      "id": "vendor",
+      "label": "The vendor's layer",
+      "kind": "concept",
+      "summary": "£1,816 of £6,720."
+    },
+    {
+      "id": "vaults",
+      "label": "Three insurance vaults",
+      "kind": "artefact",
+      "summary": "Calculator, simulation, conformance."
+    }
+  ],
+  "edges": [
+    {
+      "from": "rows",
+      "to": "idea",
+      "rel": "answers"
+    },
+    {
+      "from": "controls",
+      "to": "rows",
+      "rel": "depends-on"
+    },
+    {
+      "from": "score",
+      "to": "idea",
+      "rel": "answers"
+    },
+    {
+      "from": "losses",
+      "to": "rows",
+      "rel": "produces"
+    },
+    {
+      "from": "vendor",
+      "to": "rows",
+      "rel": "extends"
+    },
+    {
+      "from": "vaults",
+      "to": "rows",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "insuring-agents-the-whole-story",
+      "a-payout-for-every-row",
+      "who-carries-the-risk",
+      "the-vendors-layer",
+      "where-to-build-the-agent-insurer",
+      "underwriting-the-agent-economy-reviewed",
+      "agents-rating-agents",
+      "classifying-our-own-control-incidents",
+      "an-agent-that-may-only-chat"
+    ],
+    "pages": [],
+    "sites": [
+      "https://riskmandate.ai/",
+      "https://www.csis.org/analysis/insurance-industrys-retreat-ai-threatens-slow-innovation-and-adoption",
+      "https://sgit.ai/demos/vaults/licence-to-operate/index.html",
+      "https://sgit.ai/demos/vaults/aiuc-1-conformance/index.html"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "how would you price an agent's mistake today?",
+      "why": "Max's question, which the article answers."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ins-post.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-post.webp",
+      "caption": "Max Niederhofer's post: a credit score for AI, a loss corpus behind it, and a question for insurance and AI people.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ins-price.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-price.webp",
+      "caption": "A limit per row, unnamed rows excluded, enforced controls lower the price, the vendor carries its share.",
+      "kind": "figure"
+    },
+    {
+      "file": "ins-calc-open.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-calc-open.webp",
+      "caption": "The calculator, uncontrolled on an uncertified runtime: £69,850 a year for £80,000 of cover, 87%.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ins-calc-controlled.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-calc-controlled.webp",
+      "caption": "Five enforced controls on a certified runtime: £6,720 a year for the same £80,000 of cover, 8%.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ins-licence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-licence.webp",
+      "caption": "Licence to Operate: three replies, each with its cost in tokens and records before you choose.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "ins-aiuc.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ins-aiuc.webp",
+      "caption": "AIUC-1 as a graph you can cite, with a conformance layer that asks what would be insurable on a date.",
+      "kind": "screenshot"
+    }
+  ]
+}

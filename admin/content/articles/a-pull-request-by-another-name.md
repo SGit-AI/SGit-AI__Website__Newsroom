@@ -10,7 +10,7 @@ tags: books, gen-z-book, writing, review, vaults, article
 status: published
 ---
 
-!shot gb-printed.webp | images/ | Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by Dinis. | photo
+!shot gb-printed.webp | images/ | Release candidate 2 of Generation ZX Developers, printed and spiral-bound on a café table, photographed by me. | photo
 
 ## In short {#in-short}
 

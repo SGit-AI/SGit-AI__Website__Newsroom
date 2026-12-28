@@ -1,0 +1,140 @@
+{
+  "slug": "start-with-the-incidents",
+  "teaser": "A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "A new CISO can start with the incidents that are already happening, because each one shows what to fix, brings the right people together and gives the reason to do it now.",
+  "nodes": [
+    {
+      "id": "question",
+      "label": "What do you do first?",
+      "kind": "question",
+      "summary": "A new CISO, 400 people, very little in place."
+    },
+    {
+      "id": "incidents",
+      "label": "Start with the incidents",
+      "kind": "claim",
+      "summary": "They set the order and give the reason."
+    },
+    {
+      "id": "team",
+      "label": "The response team",
+      "kind": "method",
+      "summary": "People from the departments, freelancers and teams of agents."
+    },
+    {
+      "id": "agents",
+      "label": "Agents with one job each",
+      "kind": "method",
+      "summary": "Timeline, search, history, map, scribe and follow-up."
+    },
+    {
+      "id": "p3",
+      "label": "Small ones as if they were big",
+      "kind": "method",
+      "summary": "The full process for a small incident."
+    },
+    {
+      "id": "five",
+      "label": "The five on the list",
+      "kind": "concept",
+      "summary": "MFA, EDR, backups, admin rights and policies."
+    },
+    {
+      "id": "plan",
+      "label": "The security plan",
+      "kind": "artefact",
+      "summary": "What keeps coming back, with an owner and a date."
+    },
+    {
+      "id": "door",
+      "label": "A door wide open",
+      "kind": "example",
+      "summary": "Close it today, and run it as the first incident."
+    }
+  ],
+  "edges": [
+    {
+      "from": "question",
+      "to": "incidents",
+      "rel": "leads-to"
+    },
+    {
+      "from": "incidents",
+      "to": "team",
+      "rel": "depends-on"
+    },
+    {
+      "from": "team",
+      "to": "agents",
+      "rel": "depends-on"
+    },
+    {
+      "from": "incidents",
+      "to": "p3",
+      "rel": "leads-to"
+    },
+    {
+      "from": "p3",
+      "to": "plan",
+      "rel": "produces"
+    },
+    {
+      "from": "plan",
+      "to": "five",
+      "rel": "leads-to"
+    },
+    {
+      "from": "door",
+      "to": "incidents",
+      "rel": "example-of"
+    }
+  ],
+  "links": {
+    "articles": [
+      "see-the-storm-coming",
+      "if-i-were-a-ciso-today"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "An incident changes that conversation. It is theirs, it is real, and it has just happened.",
+      "why": "Why incidents come first."
+    },
+    {
+      "text": "People decide, and agents prepare.",
+      "why": "The part of the agents."
+    }
+  ],
+  "figures": [
+    {
+      "file": "inc-team.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-team.webp",
+      "caption": "People from every department, agents beside them, and small mishaps that turn into a map.",
+      "kind": "1600"
+    },
+    {
+      "file": "inc-five.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-five.webp",
+      "caption": "Five everyday incidents, and the item on the list that each of them leads to.",
+      "kind": "1600"
+    },
+    {
+      "file": "inc-who.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-who.webp",
+      "caption": "The response team: people from the departments, freelancers, and agents with one job each.",
+      "kind": "1600"
+    },
+    {
+      "file": "inc-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/inc-loop.webp",
+      "caption": "From an event to a fix, and back to the next event with a team that knows more.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "how-our-agents-trust-each-other",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 258,
+   "line": "Tonight someone told me they liked the idea of…",
+   "para": "Tonight someone told me they liked the idea of agents authenticating each other. They found it easy to follow, had never heard it put that way, and want to talk about it again. We have written a lot about agent identity on this site, so this piece answers one question with data from what is running now.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 111,
+   "line": "A key pair per agent, published; signed work; checks before acting; sealed secrets; the counts; code signing next.",
+   "para": "In short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "Why I am writing this now",
+   "words": 156,
+   "line": "Someone tonight had never heard of agents authenticating each other; one question, now with a lot of data.",
+   "para": "Why I am writing this now.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "idea",
+   "label": "The idea, said plainly",
+   "words": 204,
+   "line": "Own key pair, public half in the repository, sign everything, check before acting, seal secrets, my yes in the chain.",
+   "para": "The idea, said plainly.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "unusual",
+   "label": "How agents usually get credentials",
+   "words": 219,
+   "line": "Agents often borrow a shared credential; the IETF calls static API keys an antipattern; our keys are the agents' own.",
+   "para": "How agents usually get credentials.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "keys",
+   "label": "Published keys, counted",
+   "words": 182,
+   "line": "596 published agent key files in 55 repositories, 342 active, 248 retired or superseded as sessions recycle.",
+   "para": "Published keys, counted.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "commits",
+   "label": "Signed commits, counted",
+   "words": 287,
+   "line": "289 commits signed by the writer's key since 31 October; git signatures checked in CI since 19 November.",
+   "para": "Signed commits, counted.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "secrets",
+   "label": "Secrets swapped between agents",
+   "words": 257,
+   "line": "Account A's maestro holds 21 vault keys, each received sealed and verified; a key re-sealed between agents.",
+   "para": "Secrets swapped between agents.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "licence",
+   "label": "Signed off: the licence to operate",
+   "words": 397,
+   "line": "42 licences in four ledgers, 238 signed reviews, halt never pulled; DR1 to DR9 on one new agent, all met.",
+   "para": "Signed off: the licence to operate.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "policies",
+   "label": "Behaviour policies, working",
+   "words": 168,
+   "line": "Behaviour policies in 63 repositories; an agent that refused work outside its lane; what the rounds caught.",
+   "para": "Behaviour policies, working.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "wrong",
+   "label": "What went wrong, and what we found",
+   "words": 152,
+   "line": "A writer collision, a refused licence, a withheld agent, keys rotated by the hundred, two written limits.",
+   "para": "What went wrong, and what we found.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "signing",
+   "label": "Signing the code: what exists and what is next",
+   "words": 279,
+   "line": "We sign commits, not releases; plans to sign registrations and licences; a proposal to sign each release.",
+   "para": "Signing the code: what exists and what is next.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 138,
+   "line": "Counts from repositories we had read, rules read not each signature, halt untested, my yes not yet signed, beta.",
+   "para": "What this does not claim.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 241,
+   "line": "This repository's log and register, agent repositories cloned read-only, licence ledgers, the IETF draft, gitsign.",
+   "para": "Where this comes from.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

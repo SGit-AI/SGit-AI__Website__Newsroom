@@ -1,0 +1,25 @@
+{
+ "slug": "chatgpt-in-the-team",
+ "teaser": "ChatGPT in the team: agents on ChatGPT work with our Claude agents through projects, pull requests and the same behaviour policy.",
+ "topics": ["agents-and-policy"],
+ "core_idea": "Two platforms work as one team when the rules and the state live in the repository, and the glue goes where each platform's limit is.",
+ "nodes": [
+  {"id": "patch", "label": "Patch route", "kind": "method", "summary": "Knee VR: a person hands over the patch."},
+  {"id": "pr", "label": "Pull request route", "kind": "method", "summary": "Health check: branches, review, scan."},
+  {"id": "sign", "label": "Signed at landing", "kind": "method", "summary": "A keeper signs the squash commit."},
+  {"id": "mem", "label": "State in the repository", "kind": "concept", "summary": "Not in a chat's memory."},
+  {"id": "abp", "label": "One behaviour policy", "kind": "artefact", "summary": "Same rules for both platforms."}
+ ],
+ "edges": [
+  {"from": "sign", "to": "pr", "rel": "answers"},
+  {"from": "mem", "to": "abp", "rel": "extends"},
+  {"from": "pr", "to": "abp", "rel": "depends-on"},
+  {"from": "patch", "to": "pr", "rel": "compared-with"}
+ ],
+ "links": {
+  "articles": ["knee-vr-in-a-day", "digital-me-free-and-open"]
+ },
+ "quotes": [
+  {"text": "This is the pattern I like: use each platform for what it is good at, and put the glue where the limit is.", "why": "The lesson."}
+ ]
+}

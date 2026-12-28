@@ -32,7 +32,9 @@ if [ -f ~/.claude/abp/deny-names.txt ]; then
     done < <(git diff --cached --name-only --diff-filter=AM)
     [ $fail = 0 ] && echo "note: names on the list appear in re-emitted lines only, no file gains one"
   fi
-else echo "WARN no ~/.claude/abp/deny-names.txt: names not checked"; fi
+elif [ "${LEAKSCAN_ALLOW_MISSING:-}" = 1 ]; then echo "WARN no ~/.claude/abp/deny-names.txt: names not checked (LEAKSCAN_ALLOW_MISSING=1); check them by hand and say so in the commit"
+else echo "FAIL no ~/.claude/abp/deny-names.txt: names cannot be checked; get it from the editor, or set LEAKSCAN_ALLOW_MISSING=1 and check names by hand"; fail=1; fi
+[ -f ~/.claude/abp/secrets.txt ] || echo "WARN no ~/.claude/abp/secrets.txt: listed secrets not checked"
 grep -n 'claude-[a-z]*-[0-9]' "$D" | grep -v 'agent@riskmandate.ai' | grep -q . && { echo "FAIL model id outside the byline"; fail=1; }
 em=$(git diff --cached -U0 -- admin/content | grep '^+' | grep -c $'\xe2\x80\x94'); [ "$em" != 0 ] && { echo "FAIL em-dash in admin/content: $em"; fail=1; }
 [ -f admin/build/wording.py ] && { python3 admin/build/wording.py --staged || { echo "FAIL wording: superlative self-claim or overstatement added (fix it, or list a reviewed phrase in admin/build/wording-allow.txt)"; fail=1; }; }

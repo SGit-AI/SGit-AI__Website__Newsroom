@@ -1,0 +1,139 @@
+{
+  "slug": "the-economics-of-attack-and-defence",
+  "teaser": "AI cut the cost of attacking, the bill lands on legacy code nobody paid to fix, and the same AI can read that code and fix it.",
+  "topics": [
+    "agents-and-policy",
+    "news-and-evidence",
+    "startups-and-strategy"
+  ],
+  "core_idea": "AI tools like ARTEX cut the attacker's cost per attempt without new techniques, so years of technical debt in legacy code become worth exploiting; the same models make finding, mapping and fixing old code cheap, so the remaining constraint is the decision and budget to fix.",
+  "nodes": [
+    {
+      "id": "artex",
+      "label": "ARTEX",
+      "kind": "example",
+      "summary": "Open source AI intrusion tool, no new techniques."
+    },
+    {
+      "id": "cheap",
+      "label": "Cheaper attacks",
+      "kind": "claim",
+      "summary": "Dozens of intrusions per operator."
+    },
+    {
+      "id": "debt",
+      "label": "Legacy and technical debt",
+      "kind": "concept",
+      "summary": "Weaknesses nobody paid to fix."
+    },
+    {
+      "id": "wave",
+      "label": "The December wave",
+      "kind": "example",
+      "summary": "Patched Tuesday, 3,374 servers by Friday."
+    },
+    {
+      "id": "defence",
+      "label": "Cheaper defence",
+      "kind": "claim",
+      "summary": "AI finds, maps, patches and migrates."
+    },
+    {
+      "id": "pay",
+      "label": "Who pays",
+      "kind": "question",
+      "summary": "Fixing is a budget decision."
+    }
+  ],
+  "edges": [
+    {
+      "from": "artex",
+      "to": "cheap",
+      "rel": "example-of"
+    },
+    {
+      "from": "cheap",
+      "to": "debt",
+      "rel": "depends-on"
+    },
+    {
+      "from": "wave",
+      "to": "debt",
+      "rel": "example-of"
+    },
+    {
+      "from": "defence",
+      "to": "debt",
+      "rel": "answers"
+    },
+    {
+      "from": "debt",
+      "to": "pay",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-next-generation-of-tools",
+      "agents-are-not-people",
+      "who-will-fix-your-mess",
+      "patch-for-breakfast",
+      "maintaining-the-core-platforms",
+      "assume-they-get-in"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "unmitigated weaknesses that are often the result of years of technical debt",
+      "why": "NCSC, 24 November 2026."
+    },
+    {
+      "text": "the cost of unfound vulnerabilities was largely externalised onto users",
+      "why": "CERT-EU."
+    },
+    {
+      "text": "patching within a day or less",
+      "why": "CERT-EU, close the doors before the break."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ae-n-fortress.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-n-fortress.webp",
+      "caption": "An old fortress patched for decades, and small drones testing every crack at once. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "ae-wave.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-wave.webp",
+      "caption": "One flaw in classic ASP.NET: patched Tuesday, attacked within hours, 3,374 servers by Friday.",
+      "kind": "1600"
+    },
+    {
+      "file": "ae-tte.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-tte.webp",
+      "caption": "Average days from disclosure to exploitation, as measured by Mandiant; the last figure is an estimate.",
+      "kind": "1600"
+    },
+    {
+      "file": "ae-n-scale.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-n-scale.webp",
+      "caption": "One coin against a stack of old files, disks and servers: the scale tips toward the stack. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "ae-model.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-model.webp",
+      "caption": "Both sides got cheaper; the gap that remains is the time and budget to fix what is found.",
+      "kind": "1600"
+    },
+    {
+      "file": "ae-n-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ae-n-map.webp",
+      "caption": "People and small robots reading an old tangled machine and drawing a clean map of it. Made with Nano Banana 3.",
+      "kind": "figure"
+    }
+  ]
+}

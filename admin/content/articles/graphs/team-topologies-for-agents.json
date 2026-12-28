@@ -1,0 +1,30 @@
+{
+ "slug": "team-topologies-for-agents",
+ "teaser": "Team Topologies' four team types and three interaction modes, mapped onto our agents, cells and accounts, with tokens as cognitive load.",
+ "topics": ["agents-and-policy", "startups-and-strategy", "vaults-and-method"],
+ "core_idea": "Team Topologies frames teams by type and by how they interact; our conductors' teams and Agile Cells are stream-aligned, central specialists and licence reviewers enabling, vaults, keys, lanes and the Factory the platform, with a coordination layer the book lacks; cognitive load becomes tokens, and the gaps, unstable teams and isolated accounts, show where our own design lives.",
+ "nodes": [
+  {"id": "model", "label": "Four types, three modes", "kind": "concept", "summary": "Stream-aligned, enabling, complicated subsystem, platform."},
+  {"id": "map", "label": "Our teams mapped", "kind": "claim", "summary": "Conductors and cells, specialists, vaults and keys."},
+  {"id": "coordination", "label": "A coordination layer", "kind": "claim", "summary": "A maestro and a router per account."},
+  {"id": "load", "label": "Cognitive load in tokens", "kind": "method", "summary": "75,000 to 15,000 with a learnings file."},
+  {"id": "api", "label": "Team API in files", "kind": "artefact", "summary": "role.md, now.md, board.json, setup.json, a key."},
+  {"id": "gaps", "label": "Where it does not fit", "kind": "question", "summary": "Unstable teams, isolated accounts, one person steering many."}
+ ],
+ "edges": [
+  {"from": "map", "to": "model", "rel": "example-of"},
+  {"from": "coordination", "to": "model", "rel": "extends"},
+  {"from": "load", "to": "model", "rel": "depends-on"},
+  {"from": "api", "to": "map", "rel": "produces"},
+  {"from": "gaps", "to": "model", "rel": "contrasts"}
+ ],
+ "links": {
+  "articles": ["agents-pop-in-and-out", "specialist-agents-for-every-team", "one-person-many-accounts", "types-seats-and-sessions", "more-roles-not-fewer", "the-cell-is-the-unit", "the-conductors-are-conducting", "the-board-without-a-server"],
+  "pages": [],
+  "sites": ["https://teamtopologies.com/key-concepts"]
+ },
+ "quotes": [
+  {"text": "Trust in teams and AI is founded on bounded agency that provides clarity.", "why": "From the authors' keynote on AI."},
+  {"text": "Just as overloaded CPUs slow down computers, overloaded teams make poor decisions and move slowly.", "why": "The book's case for cognitive load."}
+ ]
+}

@@ -10,7 +10,7 @@
 
 # Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right, and a new edition for the people I want to help
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-18 · [article v1.5.0, 7 versions](versions/generation-z-developers-again.md) · [newsroom v0.12.116](https://newsroom.sgit.ai/admin/versions.html) · booksgeneration-zcareersdevelopersleanpubback-cataloguearticlegen-z-book
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-10-18 · [article v1.6.0, 8 versions](versions/generation-z-developers-again.md) · [newsroom v0.12.116](https://newsroom.sgit.ai/admin/versions.html) · booksgeneration-zcareersdevelopersleanpubback-cataloguearticlegen-z-book
 
 ***Abstract:** In 2018 I wrote a book called Generation Z Developers, key concepts and ideas for the next generation of developers. It is on Leanpub, 60% complete, last updated on 8 October 2018, read by 465 people, and it is also on Amazon. It was a decent book, full of spelling mistakes, and a lot of what I write about now is already in it, as chapter outlines: pioneers, settlers and town planners, graphs, your future self, publishing, GitHub as your CV; and, in a finished chapter, the advice to act like you are part of the company you want to work for. Of its 138 files, 90 are still outlines. I think the time is right for a new edition, Generation Z Developers (AI edition), because the outlines have since been written, as articles on this site. This is the plan. Keep the name, because the people it is for are still Generation Z and they all have to be developers now, with (AI edition) in brackets, and date it October 2026. Frame it with Wardley's explorers, villagers and town planners. Do it first, before the other books: a thorough review, an agent that interviews me as its editor, quick iterations in public, my handwritten notes, and then Amazon, where I already publish, with a launch in Portugal. It is the book I would most like to hand to the people I am trying to help: here is the manual for getting into development, and here is the manual for getting a job.*
 
@@ -58,7 +58,7 @@ Reading them now, many are briefs that this newsroom has since written as articl
 
 ## The cover
 
-The printed early release of Generation Z Developers, September 2018, cover (photo: Dinis).
+The printed early release of Generation Z Developers, September 2018, cover (my photo).
 
 I still have the printed early release, from September 2018. Its cover says what the book was for, in seven lines: question everything; make fact based decisions; understand the history of tech; learn how to learn; understand what game is being played; develop intellectual curiosity; shake things up. I would keep all seven. They read more urgently now than they did then.
 
@@ -139,6 +139,8 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#genera
 
 ### Continued by
 
+- [143 notes in a day: how my pen on a printed release candidate became a record, decisions with their provenance, a review hub and a plan for the next candidate, read by agents](a-pen-on-a-release-candidate.md) 143 notes in a day: how a pen on a printed release candidate became a record, decisions with provenance and a review hub, read by agents.
+- [Running an AI build event where everyone ships something someone else can use: guidance on the primitives, from a browser-only workspace to synthetic users testing the day before it happens](running-an-ai-build-event.md) Running an AI build event where everyone ships something someone else can use: guidance on the primitives, from browser-only to synthetic users.
 - [You are a developer, you just do not call it that: what every GenAI founder I know does all day, the sausage factory they never saw, and why the book may be called Generation ZX Founders](you-are-a-developer.md) Every GenAI founder I know is a developer and does not think so. They never saw the sausage factory. So the book may be Generation ZX Founders.
 - [A pull request by another name: the book reviewed chapter by chapter, the principles it should follow, and seven patches in a vault](a-pull-request-by-another-name.md) The book reviewed chapter by chapter by six editors in parallel, thirteen principles behind the fixes, and seven patches delivered in a vault.
 - [Discovering the book: how a team of agents built gen-z-developers.sgit.ai in one evening, two release candidates, and a new positioning that only appeared after the first](discovering-the-book.md) How a team of agents built gen-z-developers.sgit.ai in one evening: 37 releases, two release candidates, and a positioning found after the first.
@@ -153,6 +155,8 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#genera
 Article No. 198 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=198)
 
 **Posting this article on LinkedIn?** The cover is [generation-z-developers-again.jpg](banners/generation-z-developers-again.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (117 of 150 characters): Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

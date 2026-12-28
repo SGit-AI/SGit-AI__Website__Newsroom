@@ -154,6 +154,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#a-trust
 
 ### Continued by
 
+- [Who owns the record: an answer to Nitin Pandya's question about AI kill switches in Indian banks, why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate for every change that can move money, checked outside the workflow](who-owns-the-record.md) An answer to Nitin Pandya: a kill switch cannot stop a valid workflow acting on a tampered record; a signed mandate checked outside it can.
 - [A briefing for the WestCap CISO Summit: what RiskMandate and Agent Behaviour Policies are, said for each kind of person in the room, where we add value, and what to read next](a-briefing-for-the-ciso-summit.md) A briefing for the WestCap CISO Summit: Agent Behaviour Policies and RiskMandate, said for six kinds of person in the room, with what to read next.
 - [Inside the Pellbridge agents: six behaviour policies with the FCA's four elements filled in, one day of their work replayed through the gate, and the files that make it](inside-the-pellbridge-agents.md) Six invented bank agents with the FCA's four elements filled in, one day replayed through the gate: every incident came from a gap row.
 
@@ -162,6 +163,8 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#a-trust
 Article No. 218 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=218)
 
 **Posting this article on LinkedIn?** The cover is [a-trusted-framework-for-agentic-finance.jpg](banners/a-trusted-framework-for-agentic-finance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (123 of 150 characters): A trusted framework for agentic finance: a reply to the FCA's Jessica Rusu, how our open behaviour policies line up with it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

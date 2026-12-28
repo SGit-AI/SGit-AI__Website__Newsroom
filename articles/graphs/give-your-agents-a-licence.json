@@ -1,0 +1,93 @@
+{
+  "slug": "give-your-agents-a-licence",
+  "teaser": "Start agent governance with one artefact: a licence that says whether an agent may run, who said so and what it may not do. Four phases, and a proposed starter.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "A Licence to Operate, one per agent, recording whether it may run, who issued that and what it may not do, is the entry point to RiskMandate and Agent Behaviour Policies; who issues it can grow through four phases, and a public starter kit is proposed so anyone can begin at phase 0.",
+  "nodes": [
+    {
+      "id": "licence-to-operate",
+      "label": "Licence to Operate",
+      "kind": "artefact",
+      "summary": "One per agent: may it run, who said so, and what it may not do."
+    },
+    {
+      "id": "four-phases",
+      "label": "Four phases of issuing",
+      "kind": "method",
+      "summary": "The agent drafts and a person accepts; a person issues; agents review and a licence agent issues; an outside party issues."
+    },
+    {
+      "id": "account-b-phase-2",
+      "label": "Account B at phase 2",
+      "kind": "example",
+      "summary": "27 licences in the ledger, four reviewers each time, one issuer, a halt never pulled."
+    },
+    {
+      "id": "landscape-gap",
+      "label": "The missing licence",
+      "kind": "claim",
+      "summary": "Identity, access and certification exist; a per-agent licence anyone can read does not."
+    },
+    {
+      "id": "starter-brief",
+      "label": "Proposed starter kit",
+      "kind": "concept",
+      "summary": "A public beta starter that begins at phase 0, written as a brief for agents; not built yet."
+    }
+  ],
+  "edges": [
+    {
+      "from": "four-phases",
+      "to": "licence-to-operate",
+      "rel": "extends"
+    },
+    {
+      "from": "account-b-phase-2",
+      "to": "four-phases",
+      "rel": "depends-on"
+    },
+    {
+      "from": "landscape-gap",
+      "to": "licence-to-operate",
+      "rel": "extends"
+    },
+    {
+      "from": "starter-brief",
+      "to": "four-phases",
+      "rel": "depends-on"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-first-licences-to-operate",
+      "the-licence-agent",
+      "the-implied-mandate",
+      "every-rule-needs-a-control",
+      "governing-autonomous-agents",
+      "documented-or-working"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Not a pivot, a focus: \"give your agents a licence to operate\" is the place to start.",
+      "why": "The article, The landscape."
+    },
+    {
+      "text": "This is a proposal, not a product: we want to build it.",
+      "why": "The article, The brief."
+    }
+  ],
+  "figures": [
+    {
+      "file": "lz-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lz-phases.webp",
+      "caption": "Four phases of who issues a licence, from the agent itself to an outside party; account B runs phase 2.",
+      "kind": "figure"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "slug": "which-person-answers-for-it",
+  "teaser": "Markus Franz split my Wardley dot in two. The technical half heads to product; the human half is fractal risk, acceptance, insurance and decisions.",
+  "topics": [
+    "agents-and-policy"
+  ],
+  "core_idea": "Agent accountability splits in two: which agent wrote this is technical and moving to product, while which person answers for it stays custom-built in each organisation, but rests on repeatable pieces: fractal risk registers, risk acceptance with a name and an interval, insurance tied to the Licence to Operate, and fact-based decisions powered by OODA loops, situational awareness and Wardley maps.",
+  "nodes": [
+    {
+      "id": "split",
+      "label": "The dot split in two",
+      "kind": "claim",
+      "summary": "Which agent wrote this, and which person answers for it."
+    },
+    {
+      "id": "fractal",
+      "label": "Fractal risk management",
+      "kind": "method",
+      "summary": "Registers from operator to board, narrowing never widening."
+    },
+    {
+      "id": "accept",
+      "label": "Risk acceptance",
+      "kind": "method",
+      "summary": "A named person accepts for an interval, funds the fix, or fixes it."
+    },
+    {
+      "id": "ins",
+      "label": "Insurance tied to the licence",
+      "kind": "method",
+      "summary": "Policy rows with limits, priced from the Licence to Operate record."
+    },
+    {
+      "id": "ooda",
+      "label": "OODA, awareness and maps",
+      "kind": "method",
+      "summary": "Observe signed facts, orient with maps, decide by name, act in a licence."
+    },
+    {
+      "id": "bet",
+      "label": "The December 2027 bet",
+      "kind": "claim",
+      "summary": "Some newsrooms pick agent identity as a product."
+    }
+  ],
+  "edges": [
+    {
+      "from": "fractal",
+      "to": "split",
+      "rel": "extends"
+    },
+    {
+      "from": "accept",
+      "to": "split",
+      "rel": "extends"
+    },
+    {
+      "from": "ins",
+      "to": "accept",
+      "rel": "extends"
+    },
+    {
+      "from": "ooda",
+      "to": "accept",
+      "rel": "produces"
+    },
+    {
+      "from": "split",
+      "to": "bet",
+      "rel": "produces"
+    }
+  ],
+  "links": {
+    "articles": [
+      "five-predictions-on-a-wardley-map",
+      "accountable-all-the-way-up",
+      "approve-at-altitude",
+      "the-licence-agent",
+      "insuring-agents-the-whole-story",
+      "a-payout-for-every-row",
+      "newsroom-for-decisions",
+      "an-observatory-for-our-agents"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "sits in each newsroom's own rules and legal liability",
+      "why": "Markus Franz, LinkedIn, 14 December 2026."
+    },
+    {
+      "text": "In December 2027 we check whether some newsrooms picked agent identity as a product.",
+      "why": "Markus Franz takes the bet."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wm-split.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wm-split.webp",
+      "caption": "Markus's split on the map: which agent wrote this moves to product; which person answers for it stays custom-built.",
+      "kind": "wardley-map"
+    },
+    {
+      "file": "l2-round.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/l2-round.webp",
+      "caption": "The licence round: four reviewers check a new agent at once; only the licence agent signs; a ledger keeps them all.",
+      "kind": "figure"
+    },
+    {
+      "file": "l2-badge.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/l2-badge.webp",
+      "caption": "A Licence to Operate as a badge: state, four reviews, conditions, and what the agent can reach but may not do."
+    },
+    {
+      "file": "lz-phases.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lz-phases.webp",
+      "caption": "Who issues a Licence to Operate: self-issued, person-issued, peer-reviewed, and from outside. We run phase 2.",
+      "kind": "figure"
+    },
+    {
+      "file": "rsk-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-hero.webp",
+      "caption": "Accountable all the way up: one risk, signed for on every floor, from the agent's run to the board.",
+      "kind": "figure"
+    },
+    {
+      "file": "rsk-altitudes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-altitudes.webp",
+      "caption": "One risk at every altitude: the board, C-level, CISO and CTO, business owner, operator, and the agent's run.",
+      "kind": "figure"
+    },
+    {
+      "file": "dn-altitude.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/dn-altitude.webp",
+      "caption": "Approve at altitude: one envelope, automatic refunds, followed from the board's risk appetite down to one agent's run.",
+      "kind": "concept"
+    },
+    {
+      "file": "rsk-role-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-role-map.webp",
+      "caption": "The Risk Graph Explorer vault: every risk assigned to somebody, and every risk reaching the board.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rsk-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-doors.webp",
+      "caption": "There is no deny button: accept for an interval, fund the work, or fix it. Silence escalates to the next level up.",
+      "kind": "figure"
+    },
+    {
+      "file": "rsk-ladder.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-ladder.webp",
+      "caption": "The interval is the decision: an hour to get data, four hours for an incident, a month by default, six months to wait.",
+      "kind": "figure"
+    },
+    {
+      "file": "rsk-escalated.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rsk-escalated.webp",
+      "caption": "The Risk Acceptance Office vault, day 15: an acceptance expired with its action undone, so the risk moved up.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "pr-rows.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pr-rows.webp",
+      "caption": "A behaviour policy read as an insurance policy: each row a risk, with a limit, its controls and a premium. Illustrative.",
+      "kind": "comparison"
+    },
+    {
+      "file": "pr-walk.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pr-walk.webp",
+      "caption": "The annual premium for £80,000 of cover as enforced controls are added one at a time. Illustrative figures.",
+      "kind": "comparison"
+    },
+    {
+      "file": "is-lto-simulation.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/is-lto-simulation.webp",
+      "caption": "The Licence to Operate simulation vault mid-conversation: licence held, a reply's cost, the grant against the mandate.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "is-vaults.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/is-vaults.webp",
+      "caption": "The vaults behind the insurance series: the simulation, the calculator, the decks, and AIUC-1 as a graph.",
+      "kind": "collage"
+    },
+    {
+      "file": "lq-timeline.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/lq-timeline.webp",
+      "caption": "Nine Licences to Operate to six agents in about twelve and a half hours, each a signed commit, and one withheld.",
+      "kind": "figure"
+    },
+    {
+      "file": "corp-ooda.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/corp-ooda.webp",
+      "caption": "The decision loop inside a company: reporters observe, the record orients, the decision owner decides, teams act.",
+      "kind": "process"
+    },
+    {
+      "file": "wm-ooda.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wm-ooda.webp",
+      "caption": "The four topics on the OODA loop: signed facts, awareness, a named person deciding, agents acting inside a licence.",
+      "kind": "concept"
+    },
+    {
+      "file": "aob-galaxy.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/aob-galaxy.webp",
+      "caption": "The Agent Observatory: one cluster of stars per account, sized by records, with a replay bar along the bottom.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "corp-wardley.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/corp-wardley.webp",
+      "caption": "A decision newsroom, mapped: extraction and the record stay custom; summarising and storage are commodity.",
+      "kind": "chart"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "testing-past-dev-on-our-vaults",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "A plan to test past.dev, a memory API for agents, on our vaults: a PoC, a benchmark, a bug hunt and joint use cases.",
+   "para": "Five test cases fit in the free tier; findings go to past.dev first; nothing is agreed.",
+   "hash": "055d211aa88c"
+  },
+  "why": {
+   "line": "past.dev asked for joint go-to-market use cases and a benchmark of its platform, bugs included.",
+   "para": "This follows the debrief of 6 December, and answers both requests as a plan.",
+   "hash": "8a7ca2c0ed82"
+  },
+  "changed": {
+   "line": "The free tier fell from 50,000 credits to 10,000, or 40,000 with a work email.",
+   "para": "Bought credits are $0.70 per 1,000, and the /answer endpoint is retired.",
+   "hash": "5644b7878318"
+  },
+  "api": {
+   "line": "Every past.dev feature is an API call: ingest, recall, forget, audiences, trace and usage.",
+   "para": "That makes it easy to drive from a vault, with a project key in a Bearer header.",
+   "hash": "2247eac453c5"
+  },
+  "ours": {
+   "line": "SGit vaults are the record; ABPs, Licences to Operate and RiskMandate are the governance.",
+   "para": "A memory service is one more thing an agent does, so it belongs in the same rows.",
+   "hash": "97b9b5b07353"
+  },
+  "integration": {
+   "line": "Seven points where a vault and past.dev meet: five in code, two in governance.",
+   "para": "past.dev does the remembering; we supply the record and the rules about who may use it.",
+   "hash": "3cc50897f33a"
+  },
+  "poc": {
+   "line": "A connector turns each revision of each vault file into a past.dev data point.",
+   "para": "The docs say a changed fact is a new id and a correction keeps the id, so it appends by default.",
+   "hash": "233d47406831"
+  },
+  "tests": {
+   "line": "Five test cases built as vaults: changed values, real corrections, two readers, forgetting, late facts.",
+   "para": "TC1 and TC2 are built and dry-run; nothing has been sent to past.dev yet.",
+   "hash": "9a011e918166"
+  },
+  "benchmark": {
+   "line": "The benchmark aims at past.dev's own weaker spots: contradiction and multi-session reasoning.",
+   "para": "Four ways to answer, scored on current and as-of values, tokens and time, published in a vault.",
+   "hash": "e8c2c4cd69a4"
+  },
+  "bugs": {
+   "line": "The test cases double as a bug hunt, and the SDKs and docs are checked against the API.",
+   "para": "Anything found goes to past.dev first and is published only once fixed or agreed.",
+   "hash": "6a585f69b3be"
+  },
+  "gtm": {
+   "line": "Six joint use cases, from memory an insurer can read to a fact desk for publishers.",
+   "para": "All are proposals, with nothing agreed and no customer.",
+   "hash": "d94b28468a35"
+  },
+  "next": {
+   "line": "Running it needs a past.dev account and a project key, held by the environment.",
+   "para": "Then TC1 and TC2, results in a vault, the rest, and the notes to past.dev.",
+   "hash": "f80dfdd5e976"
+  },
+  "limits": {
+   "line": "Nothing has been run against past.dev; the BEAM scores are its own.",
+   "para": "Credit costs are estimates, and everything of ours is in beta.",
+   "hash": "fa47a337fbcb"
+  },
+  "sources": {
+   "line": "My memo of 16 December, and past.dev's pricing, privacy, schema and docs read that day.",
+   "para": "Plus its leaderboard post and our own connector and test vaults.",
+   "hash": "d68845beefcc"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "send-it-to-somebody",
+ "teaser": "We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.",
+ "topics": ["vaults-and-method", "site-and-engineering"],
+ "core_idea": "Sending is between two people, so the page should show both, ask who can open it, and let the keys travel with the files.",
+ "nodes": [
+  {"id": "gap", "label": "It does not connect yet", "kind": "question", "summary": "Ten designs, and in none can you drop a file to send."},
+  {"id": "box", "label": "The box on the first screen", "kind": "artefact", "summary": "Issue 385, being built."},
+  {"id": "person", "label": "Show the other person", "kind": "claim", "summary": "The one who receives is how Send grows."},
+  {"id": "proto", "label": "A prototype with two people", "kind": "artefact", "summary": "Real encryption, with a chat between them."},
+  {"id": "back", "label": "Send one back", "kind": "method", "summary": "The main button after opening."},
+  {"id": "keys", "label": "Keys travel with the files", "kind": "method", "summary": "A contact is somebody you have sent something to."},
+  {"id": "who", "label": "Ask who can open it", "kind": "method", "summary": "Where it is kept can wait."},
+  {"id": "test", "label": "Five people, on their own phone", "kind": "method", "summary": "To find out if it connects."}
+ ],
+ "edges": [
+  {"from": "gap", "to": "box", "rel": "leads-to"},
+  {"from": "box", "to": "person", "rel": "leads-to"},
+  {"from": "person", "to": "proto", "rel": "produces"},
+  {"from": "proto", "to": "back", "rel": "depends-on"},
+  {"from": "back", "to": "keys", "rel": "produces"},
+  {"from": "proto", "to": "who", "rel": "depends-on"},
+  {"from": "proto", "to": "test", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["where-send-fits", "send-with-no-server-of-ours", "the-image-is-the-invitation", "start-with-the-use-case"]
+ },
+ "quotes": [
+  {"text": "Sending is something that two people do. All our pages show one of them.", "why": "What is missing."},
+  {"text": "A contact is then somebody that you have sent something to.", "why": "How keys become contacts."}
+ ]
+}

@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:1280,height:1000}});
+const L=fs.readdirSync('.').filter(f=>/^x\d-/.test(f)),R={};
+const one=async f=>{const p=await c.newPage();await p.goto('https://send.sgit.ai/open/');await p.waitForTimeout(1200);await p.locator('input[type=file]').first().setInputFiles(f);let t='';for(let i=0;i<8;i++){await p.waitForTimeout(700);t=(await p.evaluate(()=>document.querySelector('main').innerText)).replace(/\s+/g,' ');if(/It is open A message/.test(t))break}
+R[f]=/It is open A message/.test(t)?'OPEN':'no: '+t.replace('Open what you got Somebody sent you a picture, a link or a text? Give it to this page. Free. No account.','').slice(0,150);await p.close()};
+const q=[...L];await Promise.all([0,1,2,3,4].map(async()=>{while(q.length){const f=q.shift();try{await one(f)}catch(e){R[f]='ERR '+e.message.slice(0,60)}}}));for(const f of L)console.log(f,R[f]);await b.close()})()

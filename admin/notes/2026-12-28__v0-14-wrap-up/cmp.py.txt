@@ -1,0 +1,15 @@
+import subprocess as sp,re,statistics as S
+g=lambda *a:sp.run(['git','-C','/home/user/SGit-AI__Website__Newsroom',*a],capture_output=True,text=True).stdout
+A='admin/content/articles/'
+ls=lambda r:{x for x in g('ls-tree','--name-only',r,A).split('\n') if x.endswith('.md')}
+def tag(v):
+    return v if g('rev-parse','-q','--verify',v+'^{commit}') else (g('log','origin/dev','--format=%H','--grep','^site '+v+'\\b','-1').strip() or g('log','origin/dev','--format=%H','--grep','^'+v+'\\b','-1').strip())
+for a,b in (('v0.12.0','v0.13.0'),('v0.13.0','v0.14.0'),('v0.14.0','origin/dev')):
+    ra,rb=tag(a),(b if b[0]=='o' else tag(b))
+    if not ra or not rb:print(a,b,'no',ra,rb);continue
+    W=[];F=0
+    for f in ls(rb)-ls(ra):
+        t=g('show',rb+':'+f);b2=t.split('\n---\n',1)[-1];F+=len(re.findall(r'^!shot ',b2,re.M))
+        c=re.sub(r'```.*?```','',b2,flags=re.S);c=re.sub(r'^!shot .*$','',c,flags=re.M);c=re.sub(r'\{#[^}]+\}','',c);c=re.sub(r'\]\([^)]*\)',']',c)
+        W.append(len(re.findall(r"[A-Za-z0-9][\w'’.,-]*",c)))
+    print(a,b,len(W),sum(W),round(S.mean(W)),S.median(W),F,round(F/len(W),2),g('log','-1','--format=%cI',ra).strip(),g('log','-1','--format=%cI',rb).strip(),g('rev-list','--count',ra+'..'+rb).strip())

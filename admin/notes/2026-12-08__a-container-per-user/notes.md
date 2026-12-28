@@ -1,0 +1,3 @@
+# a-container-per-user
+
+Dinis Cruz's memo of 10 December 2026 (admin/notes/2026-12-08__licences-v2/memo-12.md), the first architecture follow-up to the GitHub article. Precedents checked on 10 December 2026 by a research sub-agent and the writer: Joe Beda's 2014 slides, the Google Cloud blog, the Borg paper, the Firecracker paper, Cloudflare and AWS documentation and RFC 9421. The per-user container memory was not supported and is corrected in the text. The design is proposed, not built. The figure is the writer's. Published by writer-15 (newsroom.a, account a). Sources are in the article's last section.

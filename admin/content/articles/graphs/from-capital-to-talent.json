@@ -1,0 +1,27 @@
+{
+ "slug": "from-capital-to-talent",
+ "teaser": "Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.",
+ "topics": ["startups-and-strategy"],
+ "core_idea": "Capital captured value because building required it first; agents let professionals who have the problem build first, open source, and raise after, moving the balance of power to talent and treating people as the asset.",
+ "nodes": [
+  {"id": "capital", "label": "Value went to capital", "kind": "claim", "summary": "Building needed money first, so capital took the value."},
+  {"id": "oss", "label": "Open source captured by others", "kind": "example", "summary": "$8.8 trillion of value; OpenSSL on $2,000 a year."},
+  {"id": "talent", "label": "Talent first", "kind": "claim", "summary": "Professionals with the problem build first with agents."},
+  {"id": "after", "label": "Raise after", "kind": "method", "summary": "Investors as go-to-market specialists."},
+  {"id": "people", "label": "People are the asset", "kind": "claim", "summary": "For talent, people are the asset, not a cost."},
+  {"id": "europe", "label": "Europe of small firms", "kind": "example", "summary": "Micro and small firms: 99% of enterprises, 49% of jobs."}
+ ],
+ "edges": [
+  {"from": "oss", "to": "capital", "rel": "example-of"},
+  {"from": "talent", "to": "after", "rel": "produces"},
+  {"from": "talent", "to": "people", "rel": "extends"},
+  {"from": "europe", "to": "talent", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["the-controllable-founder", "the-expert-founders", "generation-zx", "the-fork-next-door", "sell-dont-issue", "fund-it-with-time", "hire-people-to-lead-the-agents", "it-was-not-ai-that-took-the-musicians-money"]
+ },
+ "quotes": [
+  {"text": "For capital, people are a cost. For talent, they are the asset.", "why": "The argument in one line."},
+  {"text": "Do not get investment before; get it after.", "why": "Build first, raise after."}
+ ]
+}

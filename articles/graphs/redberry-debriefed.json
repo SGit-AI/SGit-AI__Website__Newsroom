@@ -1,0 +1,184 @@
+{
+  "slug": "redberry-debriefed",
+  "teaser": "Redberry insures AI agents one at a time, credits only controls the system enforces and watches for drift; where that meets our behaviour policies.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "Redberry prices each AI agent from its configuration, credits only controls enforced at the system level and watches for drift; our behaviour policies, hooks and public run reports produce the evidence such an insurer needs, so the builder writes, enforces and evidences the policy, and the insurer reads, prices and carries it.",
+  "nodes": [
+    {
+      "id": "redberry",
+      "label": "Redberry",
+      "kind": "artefact",
+      "summary": "Insurance for AI agents, an MGA on a reinsurer's capacity."
+    },
+    {
+      "id": "peragent",
+      "label": "Priced per agent",
+      "kind": "method",
+      "summary": "Each agent scored, priced and scheduled onto a base policy."
+    },
+    {
+      "id": "system",
+      "label": "Enforced at the system level",
+      "kind": "claim",
+      "summary": "An approval gate in the prompt does not count."
+    },
+    {
+      "id": "living",
+      "label": "A living risk score",
+      "kind": "method",
+      "summary": "An SDK flags drift in model, tools, prompt and permissions."
+    },
+    {
+      "id": "rows",
+      "label": "Priced per row",
+      "kind": "method",
+      "summary": "Each capability in the behaviour policy has its own limit."
+    },
+    {
+      "id": "evidence",
+      "label": "Public run reports",
+      "kind": "artefact",
+      "summary": "191 policies, 2,262 runs, 2,980 actions outside a grant."
+    },
+    {
+      "id": "halves",
+      "label": "Two halves of one answer",
+      "kind": "concept",
+      "summary": "Builders evidence the policy; insurers price and carry it."
+    },
+    {
+      "id": "together",
+      "label": "Five ways to work together",
+      "kind": "question",
+      "summary": "Policy as disclosure, reports as evidence, a test book, vaults, cells."
+    },
+    {
+      "id": "boop",
+      "label": "Boop",
+      "kind": "example",
+      "summary": "Recording what robots do so they can be insured."
+    }
+  ],
+  "edges": [
+    {
+      "from": "peragent",
+      "to": "redberry",
+      "rel": "example-of"
+    },
+    {
+      "from": "system",
+      "to": "peragent",
+      "rel": "depends-on"
+    },
+    {
+      "from": "living",
+      "to": "peragent",
+      "rel": "extends"
+    },
+    {
+      "from": "rows",
+      "to": "peragent",
+      "rel": "compared-with"
+    },
+    {
+      "from": "evidence",
+      "to": "system",
+      "rel": "answers"
+    },
+    {
+      "from": "halves",
+      "to": "evidence",
+      "rel": "depends-on"
+    },
+    {
+      "from": "together",
+      "to": "halves",
+      "rel": "leads-to"
+    },
+    {
+      "from": "boop",
+      "to": "redberry",
+      "rel": "compared-with"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-credit-score-for-agents",
+      "insuring-agents-the-whole-story",
+      "a-payout-for-every-row",
+      "who-carries-the-risk",
+      "the-vendors-layer",
+      "where-to-build-the-agent-insurer",
+      "are-hooks-the-sweet-spot",
+      "introducing-sharness",
+      "assume-they-get-in",
+      "more-roles-not-fewer",
+      "bigid-tech-debrief",
+      "the-cell-is-the-unit"
+    ],
+    "pages": [],
+    "sites": [
+      "https://www.redberrylabs.com/",
+      "https://redberrylabs.com/docs/risk/controls.md",
+      "https://www.trustboop.com/",
+      "https://riskmandate.ai/"
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Two teams working separately reached the same rule, which makes me trust it more.",
+      "why": "Redberry and we both refuse credit for a control written only in the prompt."
+    },
+    {
+      "text": "A policy priced on the day an agent was assessed goes stale the day someone edits the prompt.",
+      "why": "Why the score has to keep living."
+    }
+  ],
+  "figures": [
+    {
+      "file": "rb-comment.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-comment.webp",
+      "caption": "Chris Murphy's comment: Redberry for AI agents, Boop for robots, both on the data that makes them insurable.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rb-site.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-site.webp",
+      "caption": "Redberry's homepage: insurance for AI agents, sold with and through the platforms that build them.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rb-dims.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-dims.webp",
+      "caption": "Redberry's five risk dimensions, each a question about how an agent can fail and what it would cost.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rb-controls.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-controls.webp",
+      "caption": "Redberry's controls evaluation: build practices checked before an agent is priced.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rb-living.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-living.webp",
+      "caption": "The living risk score: a model change and a new refund tool flagged, and the risk profile redrawn.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "rb-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-map.webp",
+      "caption": "Two halves of one answer: we write, enforce and evidence the policy; an insurer reads, prices and carries it.",
+      "kind": "figure"
+    },
+    {
+      "file": "rb-together.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rb-together.webp",
+      "caption": "Five ways to work together, from reading the behaviour policy to cover built into an agent cell.",
+      "kind": "figure"
+    }
+  ]
+}

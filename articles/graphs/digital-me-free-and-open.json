@@ -1,0 +1,109 @@
+{
+  "slug": "digital-me-free-and-open",
+  "teaser": "Digital Me: a free, open source personal health record in your own Google account, built in two days, the first thing we take to market.",
+  "topics": [
+    "startups-and-strategy"
+  ],
+  "core_idea": "A health record whose data lives in the person's own Google account can be free, open source and cheap to run, and it is the base layer everything else sits on.",
+  "nodes": [
+    {
+      "id": "rec",
+      "label": "A record in your own account",
+      "kind": "concept",
+      "summary": "Answers in your Drive, key in a hidden folder."
+    },
+    {
+      "id": "tpl",
+      "label": "The health check template",
+      "kind": "artefact",
+      "summary": "18 questions in five areas."
+    },
+    {
+      "id": "two",
+      "label": "Two days, one cell",
+      "kind": "example",
+      "summary": "108 commits and 58 versions by 13 December."
+    },
+    {
+      "id": "notes",
+      "label": "Eight notes in a morning",
+      "kind": "example",
+      "summary": "Body map within about half an hour."
+    },
+    {
+      "id": "free",
+      "label": "Free, sponsored, with a way to pay",
+      "kind": "claim",
+      "summary": "OmKneeHealth and RiskMandate sponsor it."
+    },
+    {
+      "id": "limit",
+      "label": "Not for real data yet",
+      "kind": "question",
+      "summary": "Google can read the answers today."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tpl",
+      "to": "rec",
+      "rel": "produces"
+    },
+    {
+      "from": "two",
+      "to": "tpl",
+      "rel": "example-of"
+    },
+    {
+      "from": "notes",
+      "to": "two",
+      "rel": "extends"
+    },
+    {
+      "from": "free",
+      "to": "rec",
+      "rel": "depends-on"
+    },
+    {
+      "from": "limit",
+      "to": "rec",
+      "rel": "contrasts"
+    }
+  ],
+  "links": {
+    "articles": [
+      "omkneehealth-go-to-market",
+      "google-as-the-data-store",
+      "chatgpt-in-the-team",
+      "my-knee-score-online"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "That is the sovereignty point: the data is in the person's own account, and they can see it, export it, share a part of it, or delete it.",
+      "why": "The core of the design."
+    }
+  ],
+  "figures": [
+    {
+      "file": "hck-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hck-home.webp",
+      "caption": "The health check behind Digital Me: sign in with Google, and your answers go to your own Drive.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "hck-check.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hck-check.webp",
+      "caption": "The full check: 18 questions on one page, and a choice of where the answers go, demo or your own Google account.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "hck-demo.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/hck-demo.webp",
+      "caption": "The storage demo: five synthetic people, their answers encrypted in a simulated sheet, nothing sent anywhere.",
+      "kind": "screenshot"
+    }
+  ]
+}

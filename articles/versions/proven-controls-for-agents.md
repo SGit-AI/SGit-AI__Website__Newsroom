@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-10-30 | published | 3,797 | first published | this release | [current](../proven-controls-for-agents.md) |
+| **v1.0.0** | 2026-10-30 | published | 3,797 | first published | [`f4f307277`](https://github.com/SGit-AI/SGit-AI__Website/commit/f4f3072779e6c6bc7b1f9317e78e9c8502c56f42) | [current](../proven-controls-for-agents.md) |
 
 [← Back to the article](../proven-controls-for-agents.md) · [All articles](../index.md)
 

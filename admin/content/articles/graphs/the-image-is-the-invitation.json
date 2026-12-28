@@ -1,0 +1,33 @@
+{
+ "slug": "the-image-is-the-invitation",
+ "teaser": "ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.",
+ "topics": ["vaults-and-method"],
+ "core_idea": "A picture that carries a secret also has to tell the person who receives it what it is, what to do and where to start; ChatGPT's offline SGit Send Studio designs that cover, with five recipient jobs, a Discreet label, 23 illustrated designs whose colours hold two bits a mark, an identification strip and honest limits, and it pairs with the newsroom's error-corrected ribbon as the channel underneath.",
+ "nodes": [
+  {"id": "invite", "label": "The image is the invitation", "kind": "concept", "summary": "What did I receive, what do I do, where do I start."},
+  {"id": "zones", "label": "Five zones on every card", "kind": "method", "summary": "Brand, job, picture, instructions, strip."},
+  {"id": "jobs", "label": "Five jobs and Discreet", "kind": "example", "summary": "Key, message, Gmail, reset, something for you."},
+  {"id": "bytes", "label": "Four colours, two bits a mark", "kind": "method", "summary": "Byte 103 is 0xE4 in petals and rings."},
+  {"id": "strip", "label": "The reading strip", "kind": "artefact", "summary": "32 marks, 8 public bytes, no error correction."},
+  {"id": "jpeg", "label": "4 KiB breaks under JPEG", "kind": "claim", "summary": "Thousands of bytes lost after 60% and JPEG 70."},
+  {"id": "ribbon", "label": "Our ribbon is the channel", "kind": "artefact", "summary": "Reed-Solomon through JPEG 50 and resizing."},
+  {"id": "both", "label": "Cover on top, ribbon underneath", "kind": "question", "summary": "Two halves of one product."}
+ ],
+ "edges": [
+  {"from": "invite", "to": "zones", "rel": "produces"},
+  {"from": "zones", "to": "jobs", "rel": "depends-on"},
+  {"from": "zones", "to": "bytes", "rel": "depends-on"},
+  {"from": "bytes", "to": "strip", "rel": "leads-to"},
+  {"from": "bytes", "to": "jpeg", "rel": "leads-to"},
+  {"from": "jpeg", "to": "ribbon", "rel": "contrasts"},
+  {"from": "ribbon", "to": "both", "rel": "leads-to"},
+  {"from": "invite", "to": "both", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-qr-code-for-copy-and-paste", "move-the-qr-code-not-the-key", "a-secret-is-a-qr-code"]
+ },
+ "quotes": [
+  {"text": "Our ribbon is a channel: it gets the bytes across. It says nothing to the person holding it. ChatGPT designed the envelope.", "why": "The difference between the two builds."},
+  {"text": "A picture cannot start an app on its own.", "why": "Why the reader needs a known address."}
+ ]
+}

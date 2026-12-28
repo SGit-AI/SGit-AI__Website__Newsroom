@@ -1,0 +1,102 @@
+{
+ "slug": "chatgpt-sessions-sharing-one-vault",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 247,
+   "line": "I went back to a ChatGPT conversation to review…",
+   "para": "I went back to a ChatGPT conversation to review a PDF, and the PDF would no longer open. The only route to a deliverable was the chat that made it.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 137,
+   "line": "Four ChatGPT roles now share one encrypted, versioned SGit vault, with inboxes, manifests and receiver-written receipts.",
+   "para": "Each part exists elsewhere; we found no tool that combines them, so the next step is an open skill.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pdf",
+   "label": "The PDF that would not open",
+   "words": 202,
+   "line": "A PDF would not open, because the only route to it was the chat that made it.",
+   "para": "The test: could a fresh session recover this exact version without asking me?",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "vault",
+   "label": "One vault as a shared filesystem",
+   "words": 206,
+   "line": "One SGit vault, encrypted on the client and versioned, shared by four ChatGPT roles with their own folders and inboxes.",
+   "para": "Workspace is temporary, the vault carries files, GitHub accepts changes.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "stages",
+   "label": "How a file becomes a message",
+   "words": 235,
+   "line": "Created, archived, handed over, received, accepted, published, each with evidence.",
+   "para": "The receiver owns the receipt; changed bytes mean a new version and a new receipt.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sparse",
+   "label": "Read a little from a lot",
+   "words": 136,
+   "line": "A sparse checkout read three files, about 0.04% of the vault's working bytes.",
+   "para": "An offline pack test was about 28% smaller, with every object restored.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "bridge",
+   "label": "Where Claude and GitHub fit",
+   "words": 131,
+   "line": "Role homes and cells live in GitHub; the vault carries files between them; Claude reviews and releases.",
+   "para": "Never a key or key-bearing link in Git.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "landscape",
+   "label": "Has someone already built this?",
+   "words": 328,
+   "line": "Shared projects, cross-session messages, memory stores, A2A, Beads, MCP Agent Mail and encrypted memory each cover part.",
+   "para": "We found no tool combining all five for ChatGPT and Claude chat sessions.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "skill",
+   "label": "The opportunity: a skill",
+   "words": 179,
+   "line": "Package the method as an open Agent Skill: join, send, deliver, receive, read sparsely, never leak keys.",
+   "para": "The vault is the shared filesystem; the skill is the protocol.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits-open",
+   "label": "What is not solved yet",
+   "words": 200,
+   "line": "A shared key cannot prove who acted; nothing wakes a session; the sandbox route depends on where it runs.",
+   "para": "The recovery drill is still to do.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What this does not claim",
+   "words": 64,
+   "line": "Not the first; one team, one week; the skill is a proposal.",
+   "para": "Digests compare bytes, not identity or approval.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 101,
+   "line": "My memo and the ChatGPT team's field report of 15 December 2026.",
+   "para": "Vault identifiers, keys and private links are left out.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

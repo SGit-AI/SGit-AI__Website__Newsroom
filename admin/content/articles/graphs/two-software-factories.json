@@ -1,0 +1,30 @@
+{
+ "slug": "two-software-factories",
+ "teaser": "A review of Ryzing Star Labs' software factory: scripts over models, the day that merged nothing, and how each lesson maps to our agents.",
+ "topics": ["agents-and-policy", "site-and-engineering"],
+ "core_idea": "Ryzing Star Labs' software factory and ours converge on small bounded work, a reporting tree of agents, deliberate context hand-overs and independent review; their deterministic runner, blind tests, hash-bound approvals, output checks and the test that a control must stop a defect reaching the application are lessons to take, while isolated accounts, a policy that says where each rule is kept, narrow-never-widen layering and vaults as the delivery are what we can offer back.",
+ "nodes": [
+  {"id": "scripts", "label": "Scripts over models", "kind": "method", "summary": "Code decides if the rules were followed."},
+  {"id": "nothing", "label": "22.4 hours, nothing merged", "kind": "example", "summary": "Control confused with reliability."},
+  {"id": "converge", "label": "Converging practice", "kind": "claim", "summary": "The same problems, the same answers."},
+  {"id": "take", "label": "What we will take", "kind": "method", "summary": "Blind tests, hash-bound approvals, output checks."},
+  {"id": "defect", "label": "Could it reach the application?", "kind": "question", "summary": "8 of 35 issues passed the test."},
+  {"id": "offer", "label": "What we offer back", "kind": "concept", "summary": "Accounts, policies, narrow never widen, vaults."}
+ ],
+ "edges": [
+  {"from": "nothing", "to": "scripts", "rel": "leads-to"},
+  {"from": "scripts", "to": "converge", "rel": "example-of"},
+  {"from": "take", "to": "scripts", "rel": "extends"},
+  {"from": "defect", "to": "take", "rel": "extends"},
+  {"from": "offer", "to": "converge", "rel": "compared-with"}
+ ],
+ "links": {
+  "articles": ["documented-or-working", "behaviour-policies-from-the-checks", "the-checks-measured", "compaction-we-control", "one-person-many-accounts", "approve-at-altitude", "ask-for-another-one", "a-secure-rule-applied-literally"],
+  "pages": [],
+  "sites": ["https://ryzingstar.com/insights/from-ai-assistants-to-a-software-factory/", "https://ryzingstar.com/insights/software-factory-playbook/"]
+ },
+ "quotes": [
+  {"text": "Do not ask a model to remember a rule that a script can enforce.", "why": "Ryzing Star Labs, Building an AI Software Factory."},
+  {"text": "We had confused control with reliability.", "why": "Alfred, From AI Assistants to a Software Factory."}
+ ]
+}

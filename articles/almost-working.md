@@ -111,13 +111,17 @@ My voice memo of 23 October 2026; the PHP story site's briefs, all of 22 and 23 
 
 Agents & policyVaults & method[This article as a graph →](graphs.md#almost-working)
 
-No other article links here yet.
+### Continued by
+
+- [LangGraph and us: how the way we build agent pipelines maps to LangChain, LangGraph, LangSmith and the agent testing toolkits, what is the same, what we do differently, code for each function and every step saved to a vault, what we can learn from them, and where they could run inside our own pipelines](langgraph-and-us.md) How our agent pipelines map to LangGraph, LangChain and the eval toolkits: the same ideas, a more deterministic default, and what to learn and use.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 267 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=267)
 
 **Posting this article on LinkedIn?** The cover is [almost-working.jpg](banners/almost-working.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (118 of 150 characters): Almost working: a researcher, a curator and a journalist on a schedule, the QR handshake that gives each agent its key
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 

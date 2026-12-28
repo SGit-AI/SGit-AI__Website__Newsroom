@@ -1,0 +1,121 @@
+{
+  "slug": "the-top-up-came-after-the-value",
+  "teaser": "I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "A meter that charges by depth, lets the balance go below zero and never blocks puts the ask after the value, with the value in view; the same history makes the reading personal.",
+  "nodes": [
+    {
+      "id": "credit",
+      "label": "Credit first",
+      "kind": "method",
+      "summary": "£5 to start, nothing blocked."
+    },
+    {
+      "id": "meter",
+      "label": "Charge by depth",
+      "kind": "method",
+      "summary": "Price times share read, never less than a tenth."
+    },
+    {
+      "id": "below",
+      "label": "Below zero is a nudge",
+      "kind": "claim",
+      "summary": "A small orange number that grows only with use."
+    },
+    {
+      "id": "topup",
+      "label": "Top-up after the value",
+      "kind": "example",
+      "summary": "£5 after 308 pages; balance £4.73."
+    },
+    {
+      "id": "personal",
+      "label": "Personal from the same history",
+      "kind": "claim",
+      "summary": "Graph and personas from the reader's own history."
+    }
+  ],
+  "edges": [
+    {
+      "from": "credit",
+      "to": "meter",
+      "rel": "produces"
+    },
+    {
+      "from": "meter",
+      "to": "below",
+      "rel": "produces"
+    },
+    {
+      "from": "below",
+      "to": "topup",
+      "rel": "produces"
+    },
+    {
+      "from": "meter",
+      "to": "personal",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "paying-after-the-value",
+      "the-reading-account-as-built",
+      "the-user-keeps-the-meter",
+      "how-wikipedia-could-pay-its-way"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "By then the question was not \"will this be worth it?\" but \"was it?\", and I could answer it by scrolling.",
+      "why": "The argument in one line."
+    },
+    {
+      "text": "It is not debt. No one will ever collect it.",
+      "why": "On the negative balance."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tu-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-flow.webp",
+      "caption": "Credit first, reading, a balance below zero with nothing blocked, then a top-up when it felt fair.",
+      "kind": "figure"
+    },
+    {
+      "file": "tu-below-zero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-below-zero.webp",
+      "caption": "My balance at minus 27p, after 308 pages and £5.27 of reading, with nothing blocked.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tu-graph.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-graph.webp",
+      "caption": "My reading graph on this phone: 48 articles, six topics, 53 citations between them.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tu-history.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-history.webp",
+      "caption": "My history: the same article at 4p when I read 40% of it, and 1p when I opened it and left.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tu-prices.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-prices.webp",
+      "caption": "What things cost, read to the end: 10p for a new article, 5p for an older one, less for other pages.",
+      "kind": "screenshot"
+    },
+    {
+      "file": "tu-topped-up.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tu-topped-up.webp",
+      "caption": "The page the payment returns to: £5 added, balance £4.73, and a plain note that it cannot verify the payment.",
+      "kind": "screenshot"
+    }
+  ]
+}

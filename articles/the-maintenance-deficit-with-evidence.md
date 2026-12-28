@@ -106,13 +106,18 @@ Dion Wiggins' [post](https://lnkd.in/p/eYFQfRRn) and [article](https://www.linke
 
 Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-maintenance-deficit-with-evidence)
 
-No other article links here yet.
+### Continued by
+
+- [The debt has come due: we rewarded features and lock-in over non-functional requirements for decades, AI is now finding what nobody paid to fix, and big-bang rewrites will not save us](the-debt-has-come-due.md) We rewarded features and lock-in over non-functional requirements for decades; AI is now finding what nobody paid to fix. Big-bang rewrites will not save us.
+- [Maintaining the core platforms as a cost item in every project: a line sized to the project, delivering something every month, and what four weeks of php2shell data say happens without it](maintaining-the-core-platforms.md) Every project should budget for maintaining the platforms it runs on, sized to it and visible monthly; a month of php2shell data shows the gap.
 
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 264 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=264)
 
 **Posting this article on LinkedIn?** The cover is [the-maintenance-deficit-with-evidence.jpg](banners/the-maintenance-deficit-with-evidence.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+
+**LinkedIn title** (136 of 150 characters): The maintenance deficit, with evidence: a follow-up to Dion Wiggins on why open source's business model fails the people who maintain it
 
 **Want the next issue by email.** One issue a week or so: what was published, what it adds up to, and what is worth your time. [Subscribe to the SGit Newsroom →](../subscribe/index.md)
 
