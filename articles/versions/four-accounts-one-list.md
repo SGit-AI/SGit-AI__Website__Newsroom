@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-26 | minor | 2,966 | +17 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`bf8462204`](https://github.com/SGit-AI/SGit-AI__Website/commit/bf84622044342e7bca66ce81d2e5d4428df584fc) | [what changed](four-accounts-one-list/v1.2.0.md) · [current](../four-accounts-one-list.md) |
-| **v1.1.0** | 2026-12-24 | minor | 2,949 | +266 / −0 words; 2 changed, 9 added, 0 removed paragraphs | [`c3c8f78b6`](https://github.com/SGit-AI/SGit-AI__Website/commit/c3c8f78b6f3733abee2a5b0f1ac7235d07fd981d) | [what changed](four-accounts-one-list/v1.1.0.md) |
-| **v1.0.0** | 2026-12-23 | published | 2,683 | first published | [`0e570fff1`](https://github.com/SGit-AI/SGit-AI__Website/commit/0e570fff1f9f93a8386f2365af304c312510fa7c) |  |
+| **v1.2.0** | 2026-12-26 | minor | 2,966 | +17 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`175cd2300`](https://github.com/SGit-AI/SGit-AI__Website/commit/175cd23006561d2504fc7ee812e1733e7f721664) | [what changed](four-accounts-one-list/v1.2.0.md) · [current](../four-accounts-one-list.md) |
+| **v1.1.0** | 2026-12-24 | minor | 2,949 | +266 / −0 words; 2 changed, 9 added, 0 removed paragraphs | [`f1b8223f4`](https://github.com/SGit-AI/SGit-AI__Website/commit/f1b8223f48fa6e5853289d6465e07f400c6a87f5) | [what changed](four-accounts-one-list/v1.1.0.md) |
+| **v1.0.0** | 2026-12-23 | published | 2,683 | first published | [`6cb874faa`](https://github.com/SGit-AI/SGit-AI__Website/commit/6cb874faa706594363f59fd39c6c5d1d7b0b6783) |  |
 
 [← Back to the article](../four-accounts-one-list.md) · [All articles](../index.md)
 

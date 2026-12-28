@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-21 | minor | 4,320 | +107 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`39483d459`](https://github.com/SGit-AI/SGit-AI__Website/commit/39483d4598735ed29d8bbeb3de9693e73d2d5fa5) | [what changed](from-the-can-to-the-table/v1.3.0.md) · [current](../from-the-can-to-the-table.md) |
-| **v1.2.0** | 2026-12-21 | minor | 4,213 | +25 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`d1777dd1c`](https://github.com/SGit-AI/SGit-AI__Website/commit/d1777dd1cf6a30776b2a55508b46967baf2e1a29) | [what changed](from-the-can-to-the-table/v1.2.0.md) |
-| **v1.1.0** | 2026-12-20 | minor | 4,188 | +27 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`1857974c9`](https://github.com/SGit-AI/SGit-AI__Website/commit/1857974c9dbb59391569203dd0367f0a040efd94) | [what changed](from-the-can-to-the-table/v1.1.0.md) |
-| **v1.0.0** | 2026-12-20 | published | 4,161 | first published | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) |  |
+| **v1.3.0** | 2026-12-21 | minor | 4,320 | +107 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`f91acd07e`](https://github.com/SGit-AI/SGit-AI__Website/commit/f91acd07e15fe3192a1b85a097fd5d95aba924d7) | [what changed](from-the-can-to-the-table/v1.3.0.md) · [current](../from-the-can-to-the-table.md) |
+| **v1.2.0** | 2026-12-21 | minor | 4,213 | +25 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`717688f0a`](https://github.com/SGit-AI/SGit-AI__Website/commit/717688f0a150a1e6776f7618cf7ea1cede32d54d) | [what changed](from-the-can-to-the-table/v1.2.0.md) |
+| **v1.1.0** | 2026-12-20 | minor | 4,188 | +27 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`2b421bb32`](https://github.com/SGit-AI/SGit-AI__Website/commit/2b421bb325ff543ec0e117d783372b654226ff79) | [what changed](from-the-can-to-the-table/v1.1.0.md) |
+| **v1.0.0** | 2026-12-20 | published | 4,161 | first published | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) |  |
 
 [← Back to the article](../from-the-can-to-the-table.md) · [All articles](../index.md)
 

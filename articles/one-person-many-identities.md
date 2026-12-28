@@ -10,11 +10,11 @@
 
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.3.0, 7 versions](versions/one-person-many-identities.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.4.0, 9 versions](versions/one-person-many-identities.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
 
 ***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In SGit Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
 
-One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.
+One person, a few identities, and more than one place to keep them. Made with Nano Banana Pro.
 
 **Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). [What works today](#today) is up to date with SGit Send v0.2.34, and there is a design for [a key that has to end](here-are-my-keys.md). How that happened is [an article of its own](my-article-became-the-rules.md).
 

@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Version 0.14 of this newsroom ran from 30 October to 28 December 2026. In sixty days it published 430 new articles, about 680,000 words, in 408 releases. This is the map of what they were about, in five parts: a book and a conference, sites that people own, how agents are governed, health and work, and a way to send encrypted files that ends in keys and identities. It gives a few articles to start with in each part, and then the numbers: when we published, how long the articles are, how they connect, and how v0.14 compares with the two versions before it. What we learned on the way is in a second article.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: newsroom, releases, data, agents, reading-list, article
 status: published
 ---
 
-!shot v14-map.webp | images/ | Sixty days of articles as a landscape, from a conference hall to a picture with a key. Made with Nano Banana 3. | figure
+!shot v14-map.webp | images/ | Sixty days of articles as a landscape, from a conference hall to a picture with a key. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 

@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.2</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,14 +137,14 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.2</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"</p>
  <h1>"A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-28 &middot; <a href="versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.2</a> &middot; <span class="chip">brief</span><span class="chip">skills</span><span class="chip">agents</span><span class="chip">repositories</span><span class="chip">pictures</span><span class="chip">encryption</span><span class="chip">sharing</span><span class="chip">open-format</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-28 &middot; <a href="versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.html" title="Every published version of this article, and what changed">article v1.1.0, 3 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">brief</span><span class="chip">skills</span><span class="chip">agents</span><span class="chip">repositories</span><span class="chip">pictures</span><span class="chip">encryption</span><span class="chip">sharing</span><span class="chip">open-format</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">70 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.</em></p>
-<figure class="shot" data-shot="sk-hero.webp" data-dir="images/" data-alt="A kit that you can take with you, for people and for agents. Made with Nano Banana 3." data-kind="figure"><figcaption>A kit that you can take with you, for people and for agents. Made with Nano Banana 3.</figcaption></figure>
+<figure class="shot" data-shot="sk-workflow.webp" data-dir="images/" data-alt="The kit, the four steps to use it, and the eight kinds of picture. Made with Nano Banana Pro." data-kind="figure"><figcaption>The kit, the four steps to use it, and the eight kinds of picture. Made with Nano Banana Pro.</figcaption></figure>
 <h2 id="in-short">In short</h2>
 <ul>
 <li><b>The goal:</b> somebody clones one repository, and their agent can send and read pictures that carry information.</li>
@@ -152,6 +152,7 @@
 <li><b>Two repositories.</b> The kit is public, and the same for everybody. The post box is a template, and each group has its own.</li>
 <li><b>Normal data too.</b> A signed picture that everybody can read is as useful as a locked one.</li>
 <li><b>We use it ourselves first,</b> and then we share it.</li>
+<li><b>The repository is open:</b> <a href="https://github.com/SGit-AI/SGit-AI__Skill__Send-as-Picture">SGit-AI__Skill__Send-as-Picture</a>. The first tools are on their way.</li>
 <li><b>It can be done.</b> A small program already reads the pictures of our prototypes, with no browser.</li>
 </ul>
 <h2 id="why">Why a repo and a skill</h2>
@@ -255,22 +256,31 @@ description: Make, read and check pictures that carry information, such
 <ul>
 <li><b>A new person</b> with no help makes a picture with their key, sends it, and gets a file back, in ten minutes.</li>
 <li><b>An agent</b> that only has the skill makes and reads all eight kinds.</li>
-<li><b>Two different agents,</b> from two companies, can send to each other.</li>
+<li><b>Two different agents,</b> from two companies, can send to each other. I want our other accounts, ChatGPT first, to help with the development and the tests. They start with only the public repository, so where they get stuck shows us what to explain better.</li>
 <li><b>A small JPEG</b> of each example can still be read, and so can one that went through three real chats.</li>
 <li><b>The wrong examples</b> are all found, and no agent follows the text in the last one.</li>
 <li><b>SGit Send opens a picture from the kit,</b> and the kit opens one from SGit Send.</li>
 <li><b>We use it for a week,</b> for normal things and for private ones, before we ask others to.</li>
 </ul>
 <p>The first day is enough for make, read and check, with three kinds: hello, label and knowledge. The prototypes have the code for a large part of that. Lock and open come next, and they need a security review before anybody uses them with real data.</p>
+<h2 id="changed">What changed when the building started</h2>
+<p>The agent that builds the kit read this brief on the same day, and agreed some things with the team of <a href="https://send.sgit.ai/">SGit Send</a> and with our security agent. They improve what I wrote above:</p>
+<ul>
+<li><b>There isn't one new format for the eight kinds.</b> The pictures use the coloured strip that SGit Send already has. A hello is its key card, as it is today. The label and the knowledge picture are a new kind of signed message.</li>
+<li><b>The tools are in JavaScript,</b> so the same code works in the browser and on a computer. The Python reader in our notes reads the pictures of our prototypes, and not the ones of the kit.</li>
+<li><b>Read and check are one command.</b> It never says that the front is right. It warns when the front is clearly another one, because a change as small as a comma can pass.</li>
+<li><b>The first three kinds are built: hello, label and knowledge.</b> An agent for security read the code by hand, which is not an audit. A hello is only to try for now, because nothing can open yet what is locked for it. The code of SGit Send opened a hello from the kit. The other way round doesn't work yet.</li>
+</ul>
+<p>I leave the brief as it was, so you can see both.</p>
 <h2 id="open">What is still open</h2>
 <ul>
-<li><b>The name.</b> In this brief it is "the kit" and "the post box", and the skill is called <code>send-as-picture</code>. These are working names.</li>
+<li><b>The name.</b> The repository of the kit is called Send-as-Picture. "The post box" is still a working name.</li>
 <li><b>Where the private key lives</b> when an agent works on a computer. In the browser it can be stored so that it can't be copied out by the page. For a command line, the key store of the system is a good first answer, and it has to be designed.</li>
 <li><b>One repository for the page, or the same one.</b> I would start with the same one.</li>
 </ul>
 <h2 id="limits">What this does not claim</h2>
 <ul>
-<li><b>It is a brief.</b> When I wrote it, the two repositories and the skill didn't exist. The work on the kit started on the same day, and it will be public.</li>
+<li><b>It is a brief.</b> When I wrote it, the two repositories and the skill didn't exist. <a href="https://github.com/SGit-AI/SGit-AI__Skill__Send-as-Picture">The repository of the kit</a> was opened on the same day. The tools and the skill are still to come.</li>
 <li><b>The reader of 24 lines only reads.</b> It checks the signature. It doesn't draw the front again, and it doesn't open anything that is encrypted.</li>
 <li><b>The prototypes have had no security review,</b> and the format will change.</li>
 <li><b>The skill above has not been tested with an agent.</b> The list of how we know that it works is the test.</li>
@@ -322,7 +332,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.2</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="a-brief-for-a-repo-and-a-skill-to-send-pictures.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="a-brief-for-a-repo-and-a-skill-to-send-pictures.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

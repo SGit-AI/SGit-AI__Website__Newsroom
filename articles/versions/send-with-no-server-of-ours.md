@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 1,966 | +9 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`f220a14bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/f220a14bd1643460b5840ec0183049fdaa4f5754) | [what changed](send-with-no-server-of-ours/v1.1.0.md) · [current](../send-with-no-server-of-ours.md) |
-| **v1.0.0** | 2026-12-19 | published | 1,957 | first published | [`f91b08731`](https://github.com/SGit-AI/SGit-AI__Website/commit/f91b08731ef9f918f693b4c49dd5442ee4a5e255) |  |
+| **v1.1.0** | 2026-12-20 | minor | 1,966 | +9 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`c6ce98d91`](https://github.com/SGit-AI/SGit-AI__Website/commit/c6ce98d915cebc5eb1f9b0111845f3ca93430072) | [what changed](send-with-no-server-of-ours/v1.1.0.md) · [current](../send-with-no-server-of-ours.md) |
+| **v1.0.0** | 2026-12-19 | published | 1,957 | first published | [`ee395cdd4`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee395cdd47888f30f00e1c94a60747cd2534a337) |  |
 
 [← Back to the article](../send-with-no-server-of-ours.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-22 | minor | 1,795 | +30 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`3d945f718`](https://github.com/SGit-AI/SGit-AI__Website/commit/3d945f7188dec9712ae239bfef7a1cce6ed2e8fa) | [what changed](one-writer-one-key/v1.1.0.md) · [current](../one-writer-one-key.md) |
+| **v1.1.0** | 2026-12-22 | minor | 1,795 | +30 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c4d278bd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/c4d278bd730bddf798b07f9d6953cbb691bfcd39) | [what changed](one-writer-one-key/v1.1.0.md) · [current](../one-writer-one-key.md) |
 | **v1.0.0** | 2026-10-31 | published | 1,765 | first published | [`7a9e25b3b`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a9e25b3b2073f0efc41aecb5d8f5aba4ff72002) |  |
 
 [← Back to the article](../one-writer-one-key.md) · [All articles](../index.md)

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 4,327 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](an-agentic-cell-for-leaving-a-land-project/v1.1.0.md) · [current](../an-agentic-cell-for-leaving-a-land-project.md) |
+| **v1.1.0** | 2026-12-20 | minor | 4,327 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](an-agentic-cell-for-leaving-a-land-project/v1.1.0.md) · [current](../an-agentic-cell-for-leaving-a-land-project.md) |
 | **v1.0.0** | 2026-12-18 | published | 4,325 | first published | [`a1b4edd86`](https://github.com/SGit-AI/SGit-AI__Website/commit/a1b4edd869be1374876966fb1360bbc578011a73) |  |
 
 [← Back to the article](../an-agentic-cell-for-leaving-a-land-project.md) · [All articles](../index.md)

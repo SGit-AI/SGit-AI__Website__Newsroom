@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 3,310 | +1 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-image-is-the-invitation/v1.2.0.md) · [current](../the-image-is-the-invitation.md) |
-| **v1.1.0** | 2026-12-21 | minor | 3,309 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`ccbddcc94`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccbddcc949036da4597f2fd4da8d0cec012ea1c7) | [what changed](the-image-is-the-invitation/v1.1.0.md) |
-| **v1.0.0** | 2026-12-21 | published | 3,286 | first published | [`111a4f3d6`](https://github.com/SGit-AI/SGit-AI__Website/commit/111a4f3d69e851aa141b804262e2659f587a8e07) |  |
+| **v1.2.0** | 2026-12-28 | minor | 3,310 | +1 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](the-image-is-the-invitation/v1.2.0.md) · [current](../the-image-is-the-invitation.md) |
+| **v1.1.0** | 2026-12-21 | minor | 3,309 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c7a32f2bf`](https://github.com/SGit-AI/SGit-AI__Website/commit/c7a32f2bf9a3288aac7ae670029fa1fc49bc6ae6) | [what changed](the-image-is-the-invitation/v1.1.0.md) |
+| **v1.0.0** | 2026-12-21 | published | 3,286 | first published | [`ae2a2dc82`](https://github.com/SGit-AI/SGit-AI__Website/commit/ae2a2dc8229eb8dc76033b51b44f19cd220d3841) |  |
 
 [← Back to the article](../the-image-is-the-invitation.md) · [All articles](../index.md)
 

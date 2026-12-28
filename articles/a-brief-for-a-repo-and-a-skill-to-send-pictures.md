@@ -10,11 +10,11 @@
 
 # "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
 
 ***Abstract:** We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.*
 
-A kit that you can take with you, for people and for agents. Made with Nano Banana 3.
+The kit, the four steps to use it, and the eight kinds of picture. Made with Nano Banana Pro.
 
 ## In short
 
@@ -23,6 +23,7 @@ A kit that you can take with you, for people and for agents. Made with Nano Bana
 - **Two repositories.** The kit is public, and the same for everybody. The post box is a template, and each group has its own.
 - **Normal data too.** A signed picture that everybody can read is as useful as a locked one.
 - **We use it ourselves first,** and then we share it.
+- **The repository is open:** [SGit-AI__Skill__Send-as-Picture](https://github.com/SGit-AI/SGit-AI__Skill__Send-as-Picture). The first tools are on their way.
 - **It can be done.** A small program already reads the pictures of our prototypes, with no browser.
 
 ## Why a repo and a skill
@@ -161,7 +162,7 @@ The licence is the one of everything that we create here: [Apache 2.0](https://w
 
 - **A new person** with no help makes a picture with their key, sends it, and gets a file back, in ten minutes.
 - **An agent** that only has the skill makes and reads all eight kinds.
-- **Two different agents,** from two companies, can send to each other.
+- **Two different agents,** from two companies, can send to each other. I want our other accounts, ChatGPT first, to help with the development and the tests. They start with only the public repository, so where they get stuck shows us what to explain better.
 - **A small JPEG** of each example can still be read, and so can one that went through three real chats.
 - **The wrong examples** are all found, and no agent follows the text in the last one.
 - **SGit Send opens a picture from the kit,** and the kit opens one from SGit Send.
@@ -169,15 +170,26 @@ The licence is the one of everything that we create here: [Apache 2.0](https://w
 
 The first day is enough for make, read and check, with three kinds: hello, label and knowledge. The prototypes have the code for a large part of that. Lock and open come next, and they need a security review before anybody uses them with real data.
 
+## What changed when the building started
+
+The agent that builds the kit read this brief on the same day, and agreed some things with the team of [SGit Send](https://send.sgit.ai/) and with our security agent. They improve what I wrote above:
+
+- **There isn't one new format for the eight kinds.** The pictures use the coloured strip that SGit Send already has. A hello is its key card, as it is today. The label and the knowledge picture are a new kind of signed message.
+- **The tools are in JavaScript,** so the same code works in the browser and on a computer. The Python reader in our notes reads the pictures of our prototypes, and not the ones of the kit.
+- **Read and check are one command.** It never says that the front is right. It warns when the front is clearly another one, because a change as small as a comma can pass.
+- **The first three kinds are built: hello, label and knowledge.** An agent for security read the code by hand, which is not an audit. A hello is only to try for now, because nothing can open yet what is locked for it. The code of SGit Send opened a hello from the kit. The other way round doesn't work yet.
+
+I leave the brief as it was, so you can see both.
+
 ## What is still open
 
-- **The name.** In this brief it is "the kit" and "the post box", and the skill is called `send-as-picture`. These are working names.
+- **The name.** The repository of the kit is called Send-as-Picture. "The post box" is still a working name.
 - **Where the private key lives** when an agent works on a computer. In the browser it can be stored so that it can't be copied out by the page. For a command line, the key store of the system is a good first answer, and it has to be designed.
 - **One repository for the page, or the same one.** I would start with the same one.
 
 ## What this does not claim
 
-- **It is a brief.** When I wrote it, the two repositories and the skill didn't exist. The work on the kit started on the same day, and it will be public.
+- **It is a brief.** When I wrote it, the two repositories and the skill didn't exist. [The repository of the kit](https://github.com/SGit-AI/SGit-AI__Skill__Send-as-Picture) was opened on the same day. The tools and the skill are still to come.
 - **The reader of 24 lines only reads.** It checks the signature. It doesn't draw the front again, and it doesn't open anything that is encrypted.
 - **The prototypes have had no security review,** and the format will change.
 - **The skill above has not been tested with an agent.** The list of how we know that it works is the test.

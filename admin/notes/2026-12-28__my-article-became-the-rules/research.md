@@ -7,7 +7,7 @@ I asked for this article on 28 December 2026. Checked on that day, in the histor
 - The page on Send that says that a private key can't be copied out is true at v0.2.32.
 - The first article got a correction: a key says that it is the same key as before, and the same identity only if nobody copied it. It also has the four risks, and what I said on copies and trust.
 - The privacy notice says now that the history of the vault still holds the notes after 400 days.
-- Illustration: one image, 0.75 credits.
+- Illustration: one image, 2 credits.
 
 ## Later the same day
 

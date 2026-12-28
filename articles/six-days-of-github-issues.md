@@ -10,11 +10,11 @@
 
 # "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.2.0, 5 versions](versions/six-days-of-github-issues.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.3.0, 7 versions](versions/six-days-of-github-issues.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
 
 ***Abstract:** We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.*
 
-A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3.
+A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana Pro.
 
 **Updated the same day.** I wrote this in the morning, when 292 issues were open. By 14:26 UTC there were 72. [What happened in between](#afternoon) is at the end.
 

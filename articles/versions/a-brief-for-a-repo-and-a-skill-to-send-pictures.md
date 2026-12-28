@@ -10,13 +10,15 @@
 
 # Versions of: "A brief for a repo and a skill
 
-1 published version of ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](../a-brief-for-a-repo-and-a-skill-to-send-pictures.md). The current one is **v1.0.0**.
+3 published versions of ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](../a-brief-for-a-repo-and-a-skill-to-send-pictures.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-28 | published | 2,372 | first published | this release | [current](../a-brief-for-a-repo-and-a-skill-to-send-pictures.md) |
+| **v1.1.0** | 2026-12-28 | minor | 2,649 | +282 / −5 words; 4 changed, 8 added, 0 removed paragraphs | this release | [what changed](a-brief-for-a-repo-and-a-skill-to-send-pictures/v1.1.0.md) · [current](../a-brief-for-a-repo-and-a-skill-to-send-pictures.md) |
+| **v1.0.1** | 2026-12-28 | patch | 2,372 | front matter only (the text is unchanged) | [`8909cccdc`](https://github.com/SGit-AI/SGit-AI__Website/commit/8909cccdc893164826bcfa3672be5852debcbcb3) | [what changed](a-brief-for-a-repo-and-a-skill-to-send-pictures/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 2,372 | first published | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) |  |
 
 [← Back to the article](../a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [All articles](../index.md)
 

@@ -6,4 +6,4 @@ I asked for this on 28 December 2026: close v0.14 with an article on what we lea
 - Runs of the pipeline on dev, 30 October 11:08 UTC to 28 December: 394 passed, 52 failed, 2 cancelled. Failed jobs: 23 browser tests, 20 publishing, 5 signatures, 4 validate, 3 release.
 - Corrections: seven rows in the log since v0.14.0, five of them from 24 to 28 December.
 - The five parts are an editorial choice by date, and the counts in the picture follow the dates.
-- Images: two scenes, 1.5 credits.
+- Images: two scenes, 4 credits.

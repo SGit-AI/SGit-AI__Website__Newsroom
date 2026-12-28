@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates SGit Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line "for the work" is the important one, and how you can do the same with something that you already wrote.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, principles, specification, github, send, identity, security, way-of-working, threat-model, article
 status: published
 ---
 
-!shot ar-plan.webp | images/ | The article as the plan on the wall, with notes from those who build. Made with Nano Banana 3. | figure
+!shot ar-plan.webp | images/ | The article as the plan on the wall, with notes from those who build. Made with Nano Banana Pro. | figure
 
 > **Corrected on 28 December.** This article said that the new user area was only a design. It had gone live about half an hour before, and I had not checked again. What changed is in [what changed that evening](#changed) and in [the limits](#limits).
 

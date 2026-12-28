@@ -4,13 +4,13 @@ date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
 summary: While we built SGit Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after SGit Send.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: architecture, no-back-end, send, identity, public-keys, passkeys, google-drive, vaults, local-storage, agents, cli, article
 status: published
 ---
 
-!shot nbe-house.webp | images/ | A house that stands on nobody's land, and three places for its boxes. Made with Nano Banana 3. | figure
+!shot nbe-house.webp | images/ | A house that stands on nobody's land, and three places for its boxes. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 

@@ -7,4 +7,4 @@ From my messages of 28 December 2026. Checked on that day:
 - A file in a picture is lost when a chat sends it as a photo (issue 280). A letter is made to survive that.
 - The sign-in to Google is kept in the memory of the page, so writing a receipt on another day needs a new sign-in.
 - Outboxes, key pages and receipts are not built.
-- Illustration: one image, 0.75 credits.
+- Illustration: one image, 2 credits.

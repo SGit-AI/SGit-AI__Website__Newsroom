@@ -8,4 +8,4 @@ I asked for this in a voice memo of 28 December 2026: pictures that say what a f
 - FIRST, TLP: four labels, with colours in RGB, CMYK and hex, and a note on low vision.
 - The prototype: 1600 by 1080, a front of 760 and a band of 200 by 40 squares of 8 pixels, 1,000 bytes; ECDSA P-256; the front is compared in cells of 10 pixels.
 - Tests in Chromium: the untouched picture, a changed class, a changed version, JPEG at 1600, 1280, 1080 and 800 pixels wide, an older version, an ended date, the print of a file, and a second browser with no history. No real chat was tried, and no test with people.
-- Images: one scene, 0.75 credits.
+- Images: one scene, 2 credits.

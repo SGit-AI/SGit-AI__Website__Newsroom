@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,403 | +0 / −2 words; 1 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](route-the-reads/v1.1.0.md) · [current](../route-the-reads.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,403 | +0 / −2 words; 1 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](route-the-reads/v1.1.0.md) · [current](../route-the-reads.md) |
 | **v1.0.0** | 2026-12-05 | published | 2,405 | first published | [`7a19d8eaa`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a19d8eaa163aab05b32b06b575c63d2873da0f4) |  |
 
 [← Back to the article](../route-the-reads.md) · [All articles](../index.md)

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-20 | minor | 2,262 | +0 / −2 words; 2 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](hire-people-to-lead-the-agents/v1.2.0.md) · [current](../hire-people-to-lead-the-agents.md) |
+| **v1.2.0** | 2026-12-20 | minor | 2,262 | +0 / −2 words; 2 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](hire-people-to-lead-the-agents/v1.2.0.md) · [current](../hire-people-to-lead-the-agents.md) |
 | **v1.1.0** | 2026-12-11 | minor | 2,264 | +495 / −23 words; 2 changed, 10 added, 1 removed paragraphs | [`b7767758a`](https://github.com/SGit-AI/SGit-AI__Website/commit/b7767758a09e896f23268644423dace8b0811cd7) | [what changed](hire-people-to-lead-the-agents/v1.1.0.md) |
 | **v1.0.0** | 2026-12-11 | published | 1,792 | first published | [`70345b435`](https://github.com/SGit-AI/SGit-AI__Website/commit/70345b4352ade9a9b80edf4dd0eb1d57cee1b51e) |  |
 

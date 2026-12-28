@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 2,851 | +3 / −0 words; 3 changed, 0 added, 0 removed paragraphs | this release | [what changed](start-with-the-use-case/v1.2.0.md) · [current](../start-with-the-use-case.md) |
-| **v1.1.0** | 2026-12-26 | minor | 2,848 | +19 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`bf8462204`](https://github.com/SGit-AI/SGit-AI__Website/commit/bf84622044342e7bca66ce81d2e5d4428df584fc) | [what changed](start-with-the-use-case/v1.1.0.md) |
-| **v1.0.1** | 2026-12-24 | patch | 2,829 | front matter only (the text is unchanged) | [`66512a9f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/66512a9f0fa5cc2286cbf724792a592a7f2672f8) | [what changed](start-with-the-use-case/v1.0.1.md) |
-| **v1.0.0** | 2026-12-24 | published | 2,829 | first published | [`7e857413c`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e857413c2e46c9329cad0f05f02b2901a112aba) |  |
+| **v1.2.0** | 2026-12-28 | minor | 2,851 | +3 / −0 words; 3 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](start-with-the-use-case/v1.2.0.md) · [current](../start-with-the-use-case.md) |
+| **v1.1.0** | 2026-12-26 | minor | 2,848 | +19 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`175cd2300`](https://github.com/SGit-AI/SGit-AI__Website/commit/175cd23006561d2504fc7ee812e1733e7f721664) | [what changed](start-with-the-use-case/v1.1.0.md) |
+| **v1.0.1** | 2026-12-24 | patch | 2,829 | front matter only (the text is unchanged) | [`49fc5847f`](https://github.com/SGit-AI/SGit-AI__Website/commit/49fc5847f4e3c520d616fbf83f2b4dd8ac1c705c) | [what changed](start-with-the-use-case/v1.0.1.md) |
+| **v1.0.0** | 2026-12-24 | published | 2,829 | first published | [`ccb0f7d5f`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccb0f7d5f24323f85f18be6d84466a3bcec86f15) |  |
 
 [← Back to the article](../start-with-the-use-case.md) · [All articles](../index.md)
 

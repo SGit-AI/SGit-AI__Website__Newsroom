@@ -10,11 +10,11 @@
 
 # "Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/here-are-my-keys.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · identitynon-human-identitypkiusable-securitykeystrustrevocationrekeyingdata-governanceagentsknown-hostsgoogle-drivesendthreat-modelarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.3.0, 7 versions](versions/here-are-my-keys.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitynon-human-identitypkiusable-securitykeystrustrevocationrekeyingdata-governanceagentsknown-hostsgoogle-drivesendthreat-modelarticle
 
 ***Abstract:** When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in SGit Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in SGit Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.*
 
-The owner says which keys are in use. Whoever has a key in their hand can compare. Made with Nano Banana 3.
+The owner says which keys are in use. Whoever has a key in their hand can compare. Made with Nano Banana Pro.
 
 **Updated on 28 December 2026.** New today: [the list of what each key has locked](#list), [what that gives you](#governance), [PKI that people can use](#usable), and [the link to agents](#agents) and to our work on non-human identities.
 

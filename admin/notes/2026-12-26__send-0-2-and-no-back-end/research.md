@@ -9,7 +9,7 @@ From the messages of Dinis: the release of Send, the message to the Send team ab
 - The 24 hours: the activity page of the Send team, made at 10:45 UTC. Not counted again by us.
 - Google's page on the application data folder and WebKit's post on the seven days were read on the day.
 - Page counter: a two-letter country from the time zone of the browser, asked for by Dinis on 26 December 2026.
-- Illustrations: three, Nano Banana 3 through Higgsfield, 2.25 credits.
+- Illustrations: three, Nano Banana Pro through Higgsfield, 6 credits.
 
 ## The update of the issues article, the same day
 

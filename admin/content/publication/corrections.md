@@ -16,6 +16,7 @@ agent: The corrections log of newsroom.sgit.ai and its policy: errors are correc
 
 | Date | Article | Version | What was wrong | What changed |
 |---|---|---|---|---|
+| 28 December 2026 | Sixteen articles from 24 to 28 December, from [The story is the hard part](../articles/the-story-is-the-hard-part.html) to [A brief for a repo and a skill](../articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.html) | v0.15.3 | The credit of their illustrations named Nano Banana 3 as the image model | It names Nano Banana Pro, which is what the account of the service shows |
 | 28 December 2026 | [My article became the rules of the project](../articles/my-article-became-the-rules.html) | v0.14.407 | It said that the new user area of Send was a design and not live, and that an account still asked for eight words | It says that the user area went live in the same night, with no words, and with an identity that can leave as one file |
 | 28 December 2026 | [What this site counts](../meter/index.html#what-this-site-counts), our privacy notice | v0.14.406 | It said that we delete the individual notes after 400 days, and not that older versions of the vault still hold them | It says that the history of the vault still holds them, and that clearing it is work that we have not done yet |
 | 28 December 2026 | [One person, many identities](../articles/one-person-many-identities.html) | v0.14.406 | It said that a key shows that this is the same identity as before | It says that it is the same key as before, and the same identity unless somebody copied the key |

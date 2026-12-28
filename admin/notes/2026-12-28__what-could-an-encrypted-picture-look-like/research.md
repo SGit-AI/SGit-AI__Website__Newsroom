@@ -8,4 +8,4 @@ I asked for this on 28 December 2026: other designs and brands for the picture, 
 - Later the same day I asked for the two steps of the keys, and for business files whose picture says what they are and who can read them.
 - No reader was written, nothing was encrypted, and nothing was sent through a chat.
 - The companies are made up, and their addresses end in .example.
-- Images: three scenes, 2.25 credits.
+- Images: three scenes, 6 credits.

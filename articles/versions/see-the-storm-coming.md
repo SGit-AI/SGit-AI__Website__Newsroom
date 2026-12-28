@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-23 | minor | 2,033 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7a6a813e8`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a6a813e8570779603866497750f453f6bcc6371) | [what changed](see-the-storm-coming/v1.2.0.md) · [current](../see-the-storm-coming.md) |
-| **v1.1.0** | 2026-12-23 | minor | 2,011 | +38 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`3ccad34b4`](https://github.com/SGit-AI/SGit-AI__Website/commit/3ccad34b40da3c3242ab95f0d71fdd709ac826bc) | [what changed](see-the-storm-coming/v1.1.0.md) |
+| **v1.2.0** | 2026-12-23 | minor | 2,033 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`19a527835`](https://github.com/SGit-AI/SGit-AI__Website/commit/19a52783540890b606ec8bbe313e96ad2b09017e) | [what changed](see-the-storm-coming/v1.2.0.md) · [current](../see-the-storm-coming.md) |
+| **v1.1.0** | 2026-12-23 | minor | 2,011 | +38 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a77abf633`](https://github.com/SGit-AI/SGit-AI__Website/commit/a77abf633c2ad4f7be59475ce341714d8f12dd8e) | [what changed](see-the-storm-coming/v1.1.0.md) |
 | **v1.0.0** | 2026-12-04 | published | 1,973 | first published | [`e7c38df4d`](https://github.com/SGit-AI/SGit-AI__Website/commit/e7c38df4d4b1a073bd76fa7f9d97afb4a4bcf492) |  |
 
 [← Back to the article](../see-the-storm-coming.md) · [All articles](../index.md)

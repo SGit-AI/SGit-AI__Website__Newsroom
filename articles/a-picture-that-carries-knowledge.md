@@ -10,11 +10,11 @@
 
 # "A picture that carries knowledge: the graph, the meaning of the words, and every version before it"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/a-picture-that-carries-knowledge.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · semantic-graphsprovenancepicturesontologyversionsgitsignaturesprototypearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/a-picture-that-carries-knowledge.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · semantic-graphsprovenancepicturesontologyversionsgitsignaturesprototypearticle
 
 ***Abstract:** We have put keys, files and labels inside pictures. The next step is knowledge. A picture can draw a small graph, and the same graph can be inside it, signed, with the meaning of the words that it uses. It can have the hash of the version before it, and of other pictures, so you can follow where something comes from. There is a prototype to try, a test of how git keeps the versions, and the picture of where this article comes from.*
 
-A card with a graph on it, and the versions that came before. Made with Nano Banana 3.
+The whole workflow, from a few statements to a chain of versions. Made with Nano Banana Pro.
 
 ## In short
 

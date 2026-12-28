@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 1,647 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](assume-they-get-in/v1.1.0.md) · [current](../assume-they-get-in.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,647 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](assume-they-get-in/v1.1.0.md) · [current](../assume-they-get-in.md) |
 | **v1.0.0** | 2026-12-02 | published | 1,648 | first published | [`36d488ba5`](https://github.com/SGit-AI/SGit-AI__Website/commit/36d488ba559c29d39645e8edd18e046d3a273bd8) |  |
 
 [← Back to the article](../assume-they-get-in.md) · [All articles](../index.md)

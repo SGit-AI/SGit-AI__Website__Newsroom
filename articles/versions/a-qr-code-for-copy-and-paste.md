@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-22 | minor | 2,714 | +84 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`e6e55f18c`](https://github.com/SGit-AI/SGit-AI__Website/commit/e6e55f18c97e7f97a6123203d04f4af60e089e02) | [what changed](a-qr-code-for-copy-and-paste/v1.2.0.md) · [current](../a-qr-code-for-copy-and-paste.md) |
-| **v1.1.0** | 2026-12-21 | minor | 2,630 | +40 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`111a4f3d6`](https://github.com/SGit-AI/SGit-AI__Website/commit/111a4f3d69e851aa141b804262e2659f587a8e07) | [what changed](a-qr-code-for-copy-and-paste/v1.1.0.md) |
-| **v1.0.0** | 2026-12-20 | published | 2,590 | first published | [`b1b6c844e`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1b6c844e75650e34b7b4db9b9335d73ec853934) |  |
+| **v1.2.0** | 2026-12-22 | minor | 2,714 | +84 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`acb1f62dd`](https://github.com/SGit-AI/SGit-AI__Website/commit/acb1f62dd9cce9baac62c5d2df6eae4538be022c) | [what changed](a-qr-code-for-copy-and-paste/v1.2.0.md) · [current](../a-qr-code-for-copy-and-paste.md) |
+| **v1.1.0** | 2026-12-21 | minor | 2,630 | +40 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`ae2a2dc82`](https://github.com/SGit-AI/SGit-AI__Website/commit/ae2a2dc8229eb8dc76033b51b44f19cd220d3841) | [what changed](a-qr-code-for-copy-and-paste/v1.1.0.md) |
+| **v1.0.0** | 2026-12-20 | published | 2,590 | first published | [`f1b43cb17`](https://github.com/SGit-AI/SGit-AI__Website/commit/f1b43cb174a9e95a4b44f8e693f91e69b117ecdf) |  |
 
 [← Back to the article](../a-qr-code-for-copy-and-paste.md) · [All articles](../index.md)
 

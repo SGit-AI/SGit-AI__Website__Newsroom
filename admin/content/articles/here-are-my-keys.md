@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in SGit Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in SGit Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: identity, non-human-identity, pki, usable-security, keys, trust, revocation, rekeying, data-governance, agents, known-hosts, google-drive, send, threat-model, article
 status: published
 ---
 
-!shot ka-board.webp | images/ | The owner says which keys are in use. Whoever has a key in their hand can compare. Made with Nano Banana 3. | figure
+!shot ka-board.webp | images/ | The owner says which keys are in use. Whoever has a key in their hand can compare. Made with Nano Banana Pro. | figure
 
 > **Updated on 28 December 2026.** New today: [the list of what each key has locked](#list), [what that gives you](#governance), [PKI that people can use](#usable), and [the link to agents](#agents) and to our work on non-human identities.
 

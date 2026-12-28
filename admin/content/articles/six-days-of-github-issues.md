@@ -4,13 +4,13 @@ date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, issues, agents, workflow, send, metrics, dashboards, open-source, human-in-the-loop, article
 status: published
 ---
 
-!shot ghi-wall.webp | images/ | A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3. | figure
+!shot ghi-wall.webp | images/ | A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana Pro. | figure
 
 > **Updated the same day.** I wrote this in the morning, when 292 issues were open. By 14:26 UTC there were 72. [What happened in between](#afternoon) is at the end.
 

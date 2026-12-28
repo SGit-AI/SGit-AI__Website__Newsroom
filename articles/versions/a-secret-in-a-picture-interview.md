@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-22 | minor | 2,634 | +210 / −2 words; 1 changed, 8 added, 0 removed paragraphs | [`3d945f718`](https://github.com/SGit-AI/SGit-AI__Website/commit/3d945f7188dec9712ae239bfef7a1cce6ed2e8fa) | [what changed](a-secret-in-a-picture-interview/v1.2.0.md) · [current](../a-secret-in-a-picture-interview.md) |
-| **v1.1.0** | 2026-12-21 | minor | 2,426 | +18 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`72288ad6c`](https://github.com/SGit-AI/SGit-AI__Website/commit/72288ad6c9227163a4a30fecab7197869a26fb6b) | [what changed](a-secret-in-a-picture-interview/v1.1.0.md) |
-| **v1.0.0** | 2026-12-21 | published | 2,408 | first published | [`ccbddcc94`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccbddcc949036da4597f2fd4da8d0cec012ea1c7) |  |
+| **v1.2.0** | 2026-12-22 | minor | 2,634 | +210 / −2 words; 1 changed, 8 added, 0 removed paragraphs | [`c4d278bd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/c4d278bd730bddf798b07f9d6953cbb691bfcd39) | [what changed](a-secret-in-a-picture-interview/v1.2.0.md) · [current](../a-secret-in-a-picture-interview.md) |
+| **v1.1.0** | 2026-12-21 | minor | 2,426 | +18 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`13c638dfd`](https://github.com/SGit-AI/SGit-AI__Website/commit/13c638dfd5ca5e0c91b9bb5e2303e29f8a32f542) | [what changed](a-secret-in-a-picture-interview/v1.1.0.md) |
+| **v1.0.0** | 2026-12-21 | published | 2,408 | first published | [`c7a32f2bf`](https://github.com/SGit-AI/SGit-AI__Website/commit/c7a32f2bf9a3288aac7ae670029fa1fc49bc6ae6) |  |
 
 [← Back to the article](../a-secret-in-a-picture-interview.md) · [All articles](../index.md)
 

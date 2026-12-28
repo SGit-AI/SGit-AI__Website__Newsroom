@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We have put keys, files and labels inside pictures. The next step is knowledge. A picture can draw a small graph, and the same graph can be inside it, signed, with the meaning of the words that it uses. It can have the hash of the version before it, and of other pictures, so you can follow where something comes from. There is a prototype to try, a test of how git keeps the versions, and the picture of where this article comes from.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: semantic-graphs, provenance, pictures, ontology, versions, git, signatures, prototype, article
 status: published
 ---
 
-!shot kn-hero.webp | images/ | A card with a graph on it, and the versions that came before. Made with Nano Banana 3. | figure
+!shot kn-workflow.webp | images/ | The whole workflow, from a few statements to a chain of versions. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 

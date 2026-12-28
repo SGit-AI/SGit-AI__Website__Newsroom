@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-21 | minor | 1,212 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`39483d459`](https://github.com/SGit-AI/SGit-AI__Website/commit/39483d4598735ed29d8bbeb3de9693e73d2d5fa5) | [what changed](the-product-is-the-experiment/v1.2.0.md) · [current](../the-product-is-the-experiment.md) |
-| **v1.1.0** | 2026-12-20 | minor | 1,188 | +7 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`1857974c9`](https://github.com/SGit-AI/SGit-AI__Website/commit/1857974c9dbb59391569203dd0367f0a040efd94) | [what changed](the-product-is-the-experiment/v1.1.0.md) |
-| **v1.0.0** | 2026-12-20 | published | 1,181 | first published | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) |  |
+| **v1.2.0** | 2026-12-21 | minor | 1,212 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`f91acd07e`](https://github.com/SGit-AI/SGit-AI__Website/commit/f91acd07e15fe3192a1b85a097fd5d95aba924d7) | [what changed](the-product-is-the-experiment/v1.2.0.md) · [current](../the-product-is-the-experiment.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,188 | +7 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`2b421bb32`](https://github.com/SGit-AI/SGit-AI__Website/commit/2b421bb325ff543ec0e117d783372b654226ff79) | [what changed](the-product-is-the-experiment/v1.1.0.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,181 | first published | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) |  |
 
 [← Back to the article](../the-product-is-the-experiment.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-23 | minor | 2,443 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`0e570fff1`](https://github.com/SGit-AI/SGit-AI__Website/commit/0e570fff1f9f93a8386f2365af304c312510fa7c) | [what changed](agents-have-an-identity-now/v1.1.0.md) · [current](../agents-have-an-identity-now.md) |
+| **v1.1.0** | 2026-12-23 | minor | 2,443 | +24 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`6cb874faa`](https://github.com/SGit-AI/SGit-AI__Website/commit/6cb874faa706594363f59fd39c6c5d1d7b0b6783) | [what changed](agents-have-an-identity-now/v1.1.0.md) · [current](../agents-have-an-identity-now.md) |
 | **v1.0.0** | 2026-10-29 | published | 2,419 | first published | [`e2cc7987b`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2cc7987be7a4d099fa5de72211634b5415e00f3) |  |
 
 [← Back to the article](../agents-have-an-identity-now.md) · [All articles](../index.md)

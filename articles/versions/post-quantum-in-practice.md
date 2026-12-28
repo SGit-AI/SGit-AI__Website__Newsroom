@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-21 | minor | 3,300 | +39 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`c140e881a`](https://github.com/SGit-AI/SGit-AI__Website/commit/c140e881aa6c394e4a525276dbce226633d5496f) | [what changed](post-quantum-in-practice/v1.2.0.md) · [current](../post-quantum-in-practice.md) |
-| **v1.1.0** | 2026-12-20 | minor | 3,261 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](post-quantum-in-practice/v1.1.0.md) |
+| **v1.2.0** | 2026-12-21 | minor | 3,300 | +39 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`fe624968f`](https://github.com/SGit-AI/SGit-AI__Website/commit/fe624968f299c3c58a5833d93dc65a184f3dcdfc) | [what changed](post-quantum-in-practice/v1.2.0.md) · [current](../post-quantum-in-practice.md) |
+| **v1.1.0** | 2026-12-20 | minor | 3,261 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](post-quantum-in-practice/v1.1.0.md) |
 | **v1.0.0** | 2026-12-19 | published | 3,261 | first published | [`2f961e3da`](https://github.com/SGit-AI/SGit-AI__Website/commit/2f961e3dad0a37ef72364cc7d70919b3b933eb1d) |  |
 
 [← Back to the article](../post-quantum-in-practice.md) · [All articles](../index.md)

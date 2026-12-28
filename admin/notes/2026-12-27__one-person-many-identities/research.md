@@ -9,4 +9,4 @@ From my voice memo of 27 December 2026. Checked on that day:
 - The file with a whole identity, and a view that changes with what it has, do not exist.
 - This changes the article of 26 December, which said that a passkey or six words open the key.
 - The article on the cards had a link to a repository that we do not link. It is taken out in this release.
-- Illustration: one image, 0.75 credits.
+- Illustration: one image, 2 credits.

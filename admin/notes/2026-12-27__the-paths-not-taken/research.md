@@ -10,4 +10,4 @@ From my three voice memos of 27 December 2026. Checked on that day:
 - RedMonk, August 2024: MongoDB, Elastic, HashiCorp and Confluent. No notable change in the rate of revenue growth. No control group.
 - OpenSearch: 700 million downloads in September 2024, more than 2.4 billion in September 2026, by its own count.
 - Not found: a study that measures how often published ideas are copied, against ideas that were kept closed.
-- Illustration: one image, 0.75 credits.
+- Illustration: one image, 2 credits.

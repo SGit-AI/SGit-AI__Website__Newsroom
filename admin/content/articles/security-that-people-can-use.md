@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: usability, security, design, ciso, pictures, send, research, article
 status: published
 ---
 
-!shot us-hero.webp | images/ | Two doors. People walk around one of them. Made with Nano Banana 3. | figure
+!shot us-workflow.webp | images/ | The same person, with a design that helps and without it, and the loop to get there. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 

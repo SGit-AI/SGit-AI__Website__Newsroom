@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 1,876 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](the-refund-desk-proof/v1.1.0.md) · [current](../the-refund-desk-proof.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,876 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`ee63a7d8a`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee63a7d8aa87dc44d755a0f756ee2f26eb159647) | [what changed](the-refund-desk-proof/v1.1.0.md) · [current](../the-refund-desk-proof.md) |
 | **v1.0.0** | 2026-12-10 | published | 1,877 | first published | [`d9dc157fb`](https://github.com/SGit-AI/SGit-AI__Website/commit/d9dc157fb1a5f9db25b2dc7f89b43373f536b127) |  |
 
 [← Back to the article](../the-refund-desk-proof.md) · [All articles](../index.md)

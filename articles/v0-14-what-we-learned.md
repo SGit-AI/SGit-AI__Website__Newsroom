@@ -10,11 +10,11 @@
 
 # "What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/v0-14-what-we-learned.md) · [newsroom v0.15.2](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleaseslessonsagentsdataidentityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/v0-14-what-we-learned.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleaseslessonsagentsdataidentityarticle
 
 ***Abstract:** Version 0.14 closes after sixty days, 430 articles and 408 releases. This is what we learned, with what happened, what we changed, and where you can read more. A rule that is only written down breaks. A session ends, and what was not in a file is lost. Fix the pipeline, and not the release. An article can start a project. The easy mistakes are the ones about our own work. And under many of these there is one question, which is where the next version starts, of who did this and who allowed it.*
 
-The notes on the wall, after sixty days. Made with Nano Banana 3.
+The notes on the wall, after sixty days. Made with Nano Banana Pro.
 
 ## In short
 

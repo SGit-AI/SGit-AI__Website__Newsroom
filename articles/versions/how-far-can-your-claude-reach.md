@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,208 | +57 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`74ec83475`](https://github.com/SGit-AI/SGit-AI__Website/commit/74ec83475774b7ba34f32ed9ebb6c50f270c53b6) | [what changed](how-far-can-your-claude-reach/v1.1.0.md) · [current](../how-far-can-your-claude-reach.md) |
-| **v1.0.0** | 2026-12-20 | published | 2,151 | first published | [`9809a6a77`](https://github.com/SGit-AI/SGit-AI__Website/commit/9809a6a778e73236e2bd276fd1e27d6ff7edbbc6) |  |
+| **v1.1.0** | 2026-12-20 | minor | 2,208 | +57 / −0 words; 0 changed, 2 added, 0 removed paragraphs | [`234a8d7dc`](https://github.com/SGit-AI/SGit-AI__Website/commit/234a8d7dc4deecb271c73a3aeaffe9bf77c014bd) | [what changed](how-far-can-your-claude-reach/v1.1.0.md) · [current](../how-far-can-your-claude-reach.md) |
+| **v1.0.0** | 2026-12-20 | published | 2,151 | first published | [`238406251`](https://github.com/SGit-AI/SGit-AI__Website/commit/238406251e6cab542da85ca3c89b723511cb2faf) |  |
 
 [← Back to the article](../how-far-can-your-claude-reach.md) · [All articles](../index.md)
 

@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-22 | minor | 2,584 | +35 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`98e14146c`](https://github.com/SGit-AI/SGit-AI__Website/commit/98e14146ced6c5596a8d4a7b67a8989f07f8c416) | [what changed](two-loops-in-this-newsroom/v1.1.0.md) · [current](../two-loops-in-this-newsroom.md) |
-| **v1.0.0** | 2026-12-22 | published | 2,549 | first published | [`3d945f718`](https://github.com/SGit-AI/SGit-AI__Website/commit/3d945f7188dec9712ae239bfef7a1cce6ed2e8fa) |  |
+| **v1.1.0** | 2026-12-22 | minor | 2,584 | +35 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`472fc1d82`](https://github.com/SGit-AI/SGit-AI__Website/commit/472fc1d824e6ceaa40639580c9b1874d663a91c4) | [what changed](two-loops-in-this-newsroom/v1.1.0.md) · [current](../two-loops-in-this-newsroom.md) |
+| **v1.0.0** | 2026-12-22 | published | 2,549 | first published | [`c4d278bd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/c4d278bd730bddf798b07f9d6953cbb691bfcd39) |  |
 
 [← Back to the article](../two-loops-in-this-newsroom.md) · [All articles](../index.md)
 

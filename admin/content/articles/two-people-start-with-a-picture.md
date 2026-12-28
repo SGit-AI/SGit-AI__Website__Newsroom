@@ -4,13 +4,13 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in SGit Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, identity, sharing, google-drive, onboarding, usability, receipts, use-case, article
 status: published
 ---
 
-!shot pp-windows.webp | images/ | Each one keeps their own shelf, and what travels between them is sealed. Made with Nano Banana 3. | figure
+!shot pp-windows.webp | images/ | Each one keeps their own shelf, and what travels between them is sealed. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 

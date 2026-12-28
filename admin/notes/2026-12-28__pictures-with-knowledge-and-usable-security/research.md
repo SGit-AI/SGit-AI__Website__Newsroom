@@ -16,4 +16,6 @@ I asked for both in a voice memo and a message of 28 December 2026: images that 
 - Herley 2009 (paper). Felt and others 2012 (technical report): 308 and 25 people, 17%, 3%. Akhawe and Felt 2013 (paper): more than 25 million impressions, a third for Firefox SSL, 70.2% for Chrome SSL. Thompson and others 2019 (abstract and part of the paper).
 - Tan and others 2017: abstract only, 661 people, 6% and 72%.
 - No study was found of how people mislabel documents, so the article does not claim one.
-- Images: two scenes, 1.5 credits.
+- Images: two scenes, 4 credits.
+- The workflow infographic, added later on the same day: two tries at 4k, 8 credits, one used.
+- The infographic for the security article: one try at 4k, 4 credits. One arrow pointed the wrong way, and was turned by hand.

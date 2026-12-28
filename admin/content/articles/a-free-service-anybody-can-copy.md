@@ -4,13 +4,13 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We have a way to send and receive files that is free, open source and encrypted before anything leaves the browser. Our version may charge for some things. Somebody else can copy it and run one with no billing at all, and I would like them to. So we looked at who could use it for the public or for their members, in the UK and in Portugal, and at what they have today. The gap is smaller than I thought, and clearer. Governments built good free tools for themselves, and those tools leave out charities, small newsrooms and small offices. This is who I would talk to first in each country, the two small repositories that would make copying easy, what startups could do with it, and what has to be ready before we knock on a door.
-version: v0.15.2
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, outreach, open-source, forks, public-service, uk, portugal, charities, journalism, portuguese, article
 status: published
 ---
 
-!shot fsc-square.webp | images/ | The same letterbox for everybody, and each one painted by its owner. Made with Nano Banana 3. | figure
+!shot fsc-square.webp | images/ | The same letterbox for everybody, and each one painted by its owner. Made with Nano Banana Pro. | figure
 
 ## In short {#in-short}
 
