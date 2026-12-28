@@ -55,6 +55,408 @@
   ],
   "articles": [
     {
+      "slug": "security-that-people-can-use",
+      "title": "\"Security that people can use: a secret looks just like the lunch menu, and that is a design problem\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/security-that-people-can-use.html",
+      "markdown": "https://newsroom.sgit.ai/articles/security-that-people-can-use.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/security-that-people-can-use.webp",
+      "teaser": "A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "usability",
+        "security",
+        "design",
+        "ciso",
+        "pictures",
+        "send",
+        "research",
+        "article"
+      ],
+      "links_out": [
+        "the-picture-is-the-label"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "us-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/us-hero.webp",
+          "caption": "Two doors. People walk around one of them. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "us-files.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/us-files.webp",
+          "caption": "On the left, you have to know what each name means. On the right, it says what to do.",
+          "kind": "1600"
+        },
+        {
+          "file": "us-studies.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/us-studies.webp",
+          "caption": "Green: the way it is shown made a difference. Orange: people didn't see it, or couldn't use it.",
+          "kind": "1600"
+        },
+        {
+          "file": "us-rules.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/us-rules.webp",
+          "caption": "What we do, and the study or the reason behind it.",
+          "kind": "1600"
+        },
+        {
+          "file": "us-lane.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/us-lane.webp",
+          "caption": "Two pictures went through the chat, and that was the whole setup.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "security-that-people-can-use",
+        "teaser": "A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "Security works when the thing in front of a person helps them to decide well, so it has to be designed for the action, tried quickly, and measured by what people do.",
+        "nodes": [
+          {
+            "id": "happens",
+            "label": "What happens is what counts",
+            "kind": "claim",
+            "summary": "And not what we wish."
+          },
+          {
+            "id": "works",
+            "label": "Design is how it works",
+            "kind": "concept",
+            "summary": "You design for the action."
+          },
+          {
+            "id": "loop",
+            "label": "A short loop",
+            "kind": "method",
+            "summary": "Idea, change, use, and again."
+          },
+          {
+            "id": "same",
+            "label": "A secret looks like any other file",
+            "kind": "claim",
+            "summary": "So the decision is hard."
+          },
+          {
+            "id": "studies",
+            "label": "Five studies, 1999 to 2019",
+            "kind": "example",
+            "summary": "The way it is shown matters."
+          },
+          {
+            "id": "rational",
+            "label": "Can it be rational to ignore us?",
+            "kind": "question",
+            "summary": "When the advice costs more."
+          },
+          {
+            "id": "icons",
+            "label": "Icons can mislead",
+            "kind": "claim",
+            "summary": "The quill pen of 1999."
+          },
+          {
+            "id": "pics",
+            "label": "Pictures as an experiment",
+            "kind": "concept",
+            "summary": "The thing, and not a sign next to it."
+          },
+          {
+            "id": "lane",
+            "label": "Two pictures and an append lane",
+            "kind": "example",
+            "summary": "My key out, a place to write back."
+          },
+          {
+            "id": "test",
+            "label": "The test that is missing",
+            "kind": "method",
+            "summary": "Twelve people, two folders."
+          }
+        ],
+        "edges": [
+          {
+            "from": "happens",
+            "to": "works",
+            "rel": "leads-to"
+          },
+          {
+            "from": "works",
+            "to": "loop",
+            "rel": "depends-on"
+          },
+          {
+            "from": "same",
+            "to": "pics",
+            "rel": "leads-to"
+          },
+          {
+            "from": "studies",
+            "to": "happens",
+            "rel": "example-of"
+          },
+          {
+            "from": "rational",
+            "to": "happens",
+            "rel": "leads-to"
+          },
+          {
+            "from": "icons",
+            "to": "pics",
+            "rel": "contrasts"
+          },
+          {
+            "from": "lane",
+            "to": "pics",
+            "rel": "example-of"
+          },
+          {
+            "from": "test",
+            "to": "pics",
+            "rel": "leads-to"
+          },
+          {
+            "from": "studies",
+            "to": "icons",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-picture-is-the-label",
+            "what-sealed-opens-up",
+            "here-are-my-keys"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So we ask for a good decision, and we hide what is needed to make it.",
+            "why": "The problem in a line."
+          },
+          {
+            "text": "You can't have good design without a good CI pipeline.",
+            "why": "Why the loop has to be short."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-picture-that-carries-knowledge",
+      "title": "\"A picture that carries knowledge: the graph, the meaning of the words, and every version before it\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-picture-that-carries-knowledge.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-picture-that-carries-knowledge.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-picture-that-carries-knowledge.webp",
+      "teaser": "A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.",
+      "topics": [
+        "graphs-and-knowledge",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "semantic-graphs",
+        "provenance",
+        "pictures",
+        "ontology",
+        "versions",
+        "git",
+        "signatures",
+        "prototype",
+        "article"
+      ],
+      "links_out": [
+        "the-picture-is-the-label",
+        "here-are-my-keys"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "kn-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-hero.webp",
+          "caption": "A card with a graph on it, and the versions that came before. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "kn-this.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-this.webp",
+          "caption": "A real one, made with the prototype. Save it, and drop it in the page to read the graph inside.",
+          "kind": "1600"
+        },
+        {
+          "file": "kn-words.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-words.webp",
+          "caption": "A small vocabulary as a picture. The green pattern is the hash of another picture that goes with it.",
+          "kind": "1600"
+        },
+        {
+          "file": "kn-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-chain.webp",
+          "caption": "Three versions. Drop all of them in the page and it follows the line back to the first one.",
+          "kind": "1600"
+        },
+        {
+          "file": "kn-git.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-git.webp",
+          "caption": "When the drawing stays the same, ten versions take about the space of one.",
+          "kind": "1600"
+        },
+        {
+          "file": "kn-when.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/kn-when.webp",
+          "caption": "Use a picture where a person is part of the work, and data where programs talk to each other.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-picture-that-carries-knowledge",
+        "teaser": "A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.",
+        "topics": [
+          "graphs-and-knowledge",
+          "vaults-and-method"
+        ],
+        "core_idea": "A picture can send knowledge: the front draws a graph, the inside has the same graph signed, with the meaning of its words and the hash of the version before.",
+        "nodes": [
+          {
+            "id": "graph",
+            "label": "A picture that draws a graph",
+            "kind": "concept",
+            "summary": "And has the same graph inside."
+          },
+          {
+            "id": "words",
+            "label": "The words come with it",
+            "kind": "concept",
+            "summary": "Their meaning, or the address."
+          },
+          {
+            "id": "chain",
+            "label": "The hash of the version before",
+            "kind": "method",
+            "summary": "You can walk back to the start."
+          },
+          {
+            "id": "content",
+            "label": "Hash the content, not the file",
+            "kind": "claim",
+            "summary": "A chat makes a new JPEG."
+          },
+          {
+            "id": "git",
+            "label": "Ten versions in git",
+            "kind": "example",
+            "summary": "Keep the art, change the data."
+          },
+          {
+            "id": "others",
+            "label": "Point to other pictures",
+            "kind": "method",
+            "summary": "A graph of pictures."
+          },
+          {
+            "id": "prov",
+            "label": "Provenance that a person sees",
+            "kind": "concept",
+            "summary": "C2PA, PROV and nanopublications help."
+          },
+          {
+            "id": "work",
+            "label": "A step in the work",
+            "kind": "claim",
+            "summary": "Each picture answers another."
+          },
+          {
+            "id": "json",
+            "label": "When is it JSON?",
+            "kind": "question",
+            "summary": "When programs talk to programs."
+          },
+          {
+            "id": "proto",
+            "label": "The prototype",
+            "kind": "artefact",
+            "summary": "Write, sign, follow the versions."
+          }
+        ],
+        "edges": [
+          {
+            "from": "words",
+            "to": "graph",
+            "rel": "extends"
+          },
+          {
+            "from": "graph",
+            "to": "prov",
+            "rel": "leads-to"
+          },
+          {
+            "from": "chain",
+            "to": "prov",
+            "rel": "produces"
+          },
+          {
+            "from": "chain",
+            "to": "content",
+            "rel": "depends-on"
+          },
+          {
+            "from": "git",
+            "to": "chain",
+            "rel": "compared-with"
+          },
+          {
+            "from": "others",
+            "to": "chain",
+            "rel": "extends"
+          },
+          {
+            "from": "graph",
+            "to": "work",
+            "rel": "leads-to"
+          },
+          {
+            "from": "json",
+            "to": "graph",
+            "rel": "compared-with"
+          },
+          {
+            "from": "proto",
+            "to": "graph",
+            "rel": "example-of"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-picture-is-the-label",
+            "here-are-my-keys",
+            "what-could-an-encrypted-picture-look-like"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So for many years photos have carried small graphs, and nobody saw them.",
+            "why": "What changes with a front."
+          },
+          {
+            "text": "The hash is of the content, and not of the image file.",
+            "why": "Why the chain survives a chat."
+          }
+        ]
+      }
+    },
+    {
       "slug": "v0-14-what-we-learned",
       "title": "\"What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run\"",
       "date": "2026-12-28",
@@ -492,6 +894,8 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "security-that-people-can-use",
+        "a-picture-that-carries-knowledge",
         "what-could-an-encrypted-picture-look-like"
       ],
       "figures": [
@@ -1133,6 +1537,7 @@
         "two-people-start-with-a-picture"
       ],
       "links_in": [
+        "a-picture-that-carries-knowledge",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "the-picture-is-the-label",

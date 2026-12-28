@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 2,707 | +17 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](what-could-an-encrypted-picture-look-like/v1.1.0.md) · [current](../what-could-an-encrypted-picture-look-like.md) |
-| **v1.0.1** | 2026-12-28 | patch | 2,690 | front matter only (the text is unchanged) | [`6435ed645`](https://github.com/SGit-AI/SGit-AI__Website/commit/6435ed645e91dc9274898324d735fced7b2085be) | [what changed](what-could-an-encrypted-picture-look-like/v1.0.1.md) |
-| **v1.0.0** | 2026-12-28 | published | 2,690 | first published | [`106d0d50c`](https://github.com/SGit-AI/SGit-AI__Website/commit/106d0d50c7c37fbd0ef13e07422332a888b1b043) |  |
+| **v1.1.0** | 2026-12-28 | minor | 2,707 | +17 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`546129bb9`](https://github.com/SGit-AI/SGit-AI__Website/commit/546129bb9fa409068f00cac44b5b260fc0c919a6) | [what changed](what-could-an-encrypted-picture-look-like/v1.1.0.md) · [current](../what-could-an-encrypted-picture-look-like.md) |
+| **v1.0.1** | 2026-12-28 | patch | 2,690 | front matter only (the text is unchanged) | [`0e6127e63`](https://github.com/SGit-AI/SGit-AI__Website/commit/0e6127e6368ff4766504f25c3111a481ae2a1c66) | [what changed](what-could-an-encrypted-picture-look-like/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 2,690 | first published | [`3afddfda2`](https://github.com/SGit-AI/SGit-AI__Website/commit/3afddfda29cc607079c141dadeb6b47e5420f608) |  |
 
 [← Back to the article](../what-could-an-encrypted-picture-look-like.md) · [All articles](../index.md)
 

@@ -1,0 +1,36 @@
+{
+ "slug": "a-picture-that-carries-knowledge",
+ "teaser": "A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.",
+ "topics": ["graphs-and-knowledge", "vaults-and-method"],
+ "core_idea": "A picture can send knowledge: the front draws a graph, the inside has the same graph signed, with the meaning of its words and the hash of the version before.",
+ "nodes": [
+  {"id": "graph", "label": "A picture that draws a graph", "kind": "concept", "summary": "And has the same graph inside."},
+  {"id": "words", "label": "The words come with it", "kind": "concept", "summary": "Their meaning, or the address."},
+  {"id": "chain", "label": "The hash of the version before", "kind": "method", "summary": "You can walk back to the start."},
+  {"id": "content", "label": "Hash the content, not the file", "kind": "claim", "summary": "A chat makes a new JPEG."},
+  {"id": "git", "label": "Ten versions in git", "kind": "example", "summary": "Keep the art, change the data."},
+  {"id": "others", "label": "Point to other pictures", "kind": "method", "summary": "A graph of pictures."},
+  {"id": "prov", "label": "Provenance that a person sees", "kind": "concept", "summary": "C2PA, PROV and nanopublications help."},
+  {"id": "work", "label": "A step in the work", "kind": "claim", "summary": "Each picture answers another."},
+  {"id": "json", "label": "When is it JSON?", "kind": "question", "summary": "When programs talk to programs."},
+  {"id": "proto", "label": "The prototype", "kind": "artefact", "summary": "Write, sign, follow the versions."}
+ ],
+ "edges": [
+  {"from": "words", "to": "graph", "rel": "extends"},
+  {"from": "graph", "to": "prov", "rel": "leads-to"},
+  {"from": "chain", "to": "prov", "rel": "produces"},
+  {"from": "chain", "to": "content", "rel": "depends-on"},
+  {"from": "git", "to": "chain", "rel": "compared-with"},
+  {"from": "others", "to": "chain", "rel": "extends"},
+  {"from": "graph", "to": "work", "rel": "leads-to"},
+  {"from": "json", "to": "graph", "rel": "compared-with"},
+  {"from": "proto", "to": "graph", "rel": "example-of"}
+ ],
+ "links": {
+  "articles": ["the-picture-is-the-label", "here-are-my-keys", "what-could-an-encrypted-picture-look-like"]
+ },
+ "quotes": [
+  {"text": "So for many years photos have carried small graphs, and nobody saw them.", "why": "What changes with a front."},
+  {"text": "The hash is of the content, and not of the image file.", "why": "Why the chain survives a chat."}
+ ]
+}

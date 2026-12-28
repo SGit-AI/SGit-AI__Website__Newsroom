@@ -242,6 +242,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#here-are-m
 
 ### Continued by
 
+- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.

@@ -200,6 +200,8 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-pi
 
 ### Continued by
 
+- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
+- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
 
 [All articles](index.md) · [All graphs](graphs.md)

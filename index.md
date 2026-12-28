@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.0 · 758 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 760 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 2026-12-28, 6 min. Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
+- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), 2026-12-28, 10 min. A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
 
 ## Five more
 
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), Engineering this newsroom, 2026-12-28, 6 min.
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), Engineering this newsroom, 2026-12-28, 5 min.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), Startups & strategy, 2026-12-28, 9 min.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), Engineering this newsroom, 2026-12-28, 11 min.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), Engineering this newsroom, 2026-12-28, 7 min.
-- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](articles/here-are-my-keys.md), sgit & vaults, 2026-12-28, 15 min.
-- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](articles/my-article-became-the-rules.md), Working with agents, 2026-12-28, 7 min.
 
 ## The last five days
 
-### Monday 28 December 2026 (7 articles)
+### Monday 28 December 2026 (9 articles)
 
+- Startups & strategy: ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), 10 min.
+- Graphs & knowledge: ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](articles/a-picture-that-carries-knowledge.md), 9 min.
 - Engineering this newsroom: ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 6 min.
 - Engineering this newsroom: ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), 5 min.
 - Startups & strategy: ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), 9 min.
@@ -93,13 +95,13 @@ Publishers, AI and who gets paid: the reading meter, local news, licensing, Meta
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](articles/a-newsroom-to-think-in-interview.md), 2026-12-21.
 - [Google's new rules for AI agents on Gmail: what the Workspace AI Tools Addendum actually says, what it means for a digital twin of my own mailbox, the law around it, Google's own record on data and on publishers, and whether the terms go both ways](articles/google-rules-for-ai-agents-on-gmail.md), 2026-12-16.
 
-### [Startups & strategy](sections/strategy/index.md) (306)
+### [Startups & strategy](sections/strategy/index.md) (307)
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
+- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), 2026-12-28.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), 2026-12-28.
 - ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](articles/the-paths-not-taken.md), 2026-12-27.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 2026-12-24.
 - ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
-- ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 2026-12-23.
 
 ### [Engineering this newsroom](sections/building/index.md) (69)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
@@ -109,13 +111,13 @@ How the site is built and released: the pipeline, the checks, no-server design, 
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), 2026-12-28.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 2026-12-27.
 
-### [Graphs & knowledge](sections/graphs/index.md) (17)
+### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.
+- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](articles/a-picture-that-carries-knowledge.md), 2026-12-28.
 - [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](articles/inside-the-predictions-2027-vault.md), 2026-12-11.
 - [HeritageTech, together: how our open-source stack could plug into UAlgTec Heritage, the University of the Algarve's new European centre of excellence for heritage science and technology, mapped from the dig to the museum, with encrypted evidence vaults per site, signed finds, graphs of every excavation, agents with written policies, and what I would write in its "start a conversation" form](articles/heritage-tech-together.md), 2026-11-17.
 - [Relate, debriefed: what Neo4j's new agent-native graph database does, where its own documentation says it fits and where it does not, how it compares with the way we keep graphs, as plain JSON files in encrypted, versioned sgit vaults, and why the two could work together, with Relate as the throwaway engine inside our Load, Extract, Transform, Save cycle](articles/relate-debriefed.md), 2026-11-17.
 - [Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory, and showing how we answer his four questions, what gets written, trusted, merged and forgotten, with append lanes, signed commits, git-like graph merges and new versions instead of edits, all in encrypted vaults rather than a database](articles/memory-is-a-lifecycle.md), 2026-11-17.
-- [Knowledge graphs in the era of LLMs: what the KGELL COST Action is doing, and what 309 graphs built by agents in a working newsroom can bring to its working group on construction](articles/knowledge-graphs-for-kgell.md), 2026-10-28.
 
 ### [Running story: php2shell](sections/php2shell/index.md) (14)
 The two PHP flaws of October 2026, followed day by day, with every claim tied to a captured source. A running story: when it closes, it stays a section and stops being a band.

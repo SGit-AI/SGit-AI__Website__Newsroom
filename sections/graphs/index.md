@@ -2,10 +2,11 @@
 
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.
 
-17 articles, newest first.
+18 articles, newest first.
 
 ## December 2026
 
+- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](../../articles/a-picture-that-carries-knowledge.md), 2026-12-28, 9 min.
 - [Inside the Predictions 2027 vault: what each folder holds, what the app's views show, the graphs as JSON, Turtle and SPARQL, how to clone it and rerun it as Nieman Lab adds pieces, what it cost, and the copyright rules it keeps](../../articles/inside-the-predictions-2027-vault.md), 2026-12-11, 7 min.
 
 ## November 2026

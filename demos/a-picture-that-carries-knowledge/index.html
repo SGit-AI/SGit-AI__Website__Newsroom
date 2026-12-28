@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A picture that carries knowledge: a prototype &middot; newsroom.sgit.ai</title>
+<meta name="description" content="A working prototype: write a few statements, and the page draws them as a graph with the same graph inside the picture, signed, and linked to the version before it.">
+<link rel="canonical" href="https://newsroom.sgit.ai/demos/a-picture-that-carries-knowledge/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="newsroom.sgit.ai">
+<meta property="og:url" content="https://newsroom.sgit.ai/demos/a-picture-that-carries-knowledge/index.html">
+<meta property="og:title" content="A picture that carries knowledge: a prototype">
+<meta property="og:description" content="A working prototype: write a few statements, and the page draws them as a graph with the same graph inside the picture, signed, and linked to the version before it.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/newsroom.css">
+</head>
+<body>
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../../assets/themes/themes.css">
+  <link rel="stylesheet" href="../../assets/site-nav.css">
+  <script src="../../assets/themes/themes.js"></script>
+  <script src="../../assets/reader/anim.js" defer></script>
+  <script src="../../assets/obs/config.js" defer></script>
+  <script src="../../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl" href="../../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../index.html">Front page</a>
+      <a class="sl" href="../../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../../videos/index.html">Our videos</a>
+      <a class="sl" href="../../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../wire/index.html">Today's edition</a>
+      <a class="sl" href="../../wire/sources.html">The sources</a>
+      <a class="sl" href="../../wire/how.html">How the wire works</a>
+      <a class="sl" href="../../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../../wire/days.html">Day by day</a>
+      <a class="sl" href="../../wire/charter.html">The charter</a>
+      <a class="sl" href="../../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../account/index.html">Your reading account</a>
+      <a class="sl" href="../../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../../account/personas.html">Your personas</a>
+      <a class="sl" href="../../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../../for/make.html">Make a reading list</a>
+      <a class="sl" href="../../account/top-up.html">Top up</a>
+      <a class="sl" href="../../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../../about/index.html">Why this exists</a>
+      <a class="sl" href="../../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../../team/index.html">The team: who does what</a>
+      <a class="sl" href="../../reviews/index.html">Independent review</a>
+      <a class="sl" href="../../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../../admin/versions.html">Release history</a>
+      <a class="sl" href="../../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../../assets/search/search-nav.css">
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+
+<style>
+.pc{--ink:#14212B;--soft:#51626E;--line:#D5DEE2;--teal:#0F766E;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.45;max-width:1240px;margin:0 auto;padding:22px 18px 50px}
+.pc *{box-sizing:border-box}
+.pc h1{font-size:clamp(30px,4.6vw,50px);line-height:1.05;letter-spacing:-.03em;margin:6px 0 10px;font-family:inherit;font-weight:800}
+.pc .lead{font-size:18px;max-width:62ch;margin:0 0 8px}.pc .note{font-size:14px;color:var(--soft);max-width:86ch;margin:0 0 16px}
+.pc button{font:inherit;font-weight:700;border-radius:12px;padding:11px 16px;min-height:46px;cursor:pointer;border:1.5px solid var(--teal);background:#fff;color:var(--teal);margin:0}
+.pc button.go{background:var(--teal);color:#fff}
+.pc button:focus-visible,.pc textarea:focus-visible{outline:3px solid #F3A65A;outline-offset:2px}
+.pc .two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.pc .two>*{min-width:0;margin:0!important}
+.pc .panel{border:1.5px solid var(--line);border-radius:18px;padding:18px;background:#fff}.pc .panel h2{margin:0 0 10px;font-size:23px;font-family:inherit;border:0;padding:0}
+.pc .zone{border:2px dashed var(--teal);border-radius:15px;background:#F0FAF8;padding:18px;text-align:center}.pc .zone.over{background:#CFEFE9}.pc .zone p{margin:0 0 10px;font-weight:700;font-size:18px}
+.pc label.l,.pc .q{display:block;font-weight:700;margin:14px 0 6px;font-size:16px}
+.pc input[type=text],.pc textarea{font:inherit;font-size:16px;width:100%;border:1.5px solid #9FB1BA;border-radius:12px;padding:10px;color:var(--ink);background:#fff}.pc textarea{font:13px/1.4 ui-monospace,Menlo,monospace;min-height:62px}
+.pc .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 0}.pc .row button{min-height:40px;padding:7px 12px;font-size:15px}
+.pc .pick button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.pc .out img{max-width:100%;max-height:420px;display:block;border-radius:12px;margin:12px 0;border:1px solid var(--line)}
+.pc .f{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px;display:flex;gap:10px;justify-content:space-between;align-items:center;overflow-wrap:anywhere}.pc .f button{min-height:40px;padding:6px 12px;flex:none}
+.pc .say{font-size:15px;margin:10px 0 0;min-height:22px}.pc .bad{color:#9B1C1C;font-weight:700}.pc .good{color:#0F766E;font-weight:700}.pc .small{font-size:14px;color:var(--soft);margin:8px 0 0}
+.pc input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+@media(max-width:900px){.pc{padding:16px 12px 40px}.pc .two{grid-template-columns:minmax(0,1fr)}.pc .panel{padding:14px}}
+.pc textarea{font-size:14px}#got ul{margin:6px 0;padding-left:20px}.ck{list-style:none;padding:0;margin:10px 0}.ck li{padding:8px 12px 8px 40px;margin:6px 0;border-radius:8px;position:relative;border:1px solid currentColor}.ck li:before{position:absolute;left:14px;font-weight:700}.ck .yes:before{content:"\2713"}.ck .no:before{content:"\2715"}.ck .ask:before{content:"?"}.ck .no{font-weight:700}
+</style>
+<main class="pc" id="pc">
+<h1>A picture that carries knowledge</h1>
+<p class="lead">Write a few statements. The page draws them as a graph and puts the same graph inside the picture, signed. Each version points to the one before it.</p>
+<p class="note"><b>A prototype, with no security review. Please use made-up things, or public ones.</b> Everything happens in this page, and nothing leaves it. The graph is signed and not encrypted, so anybody who has the picture can read it.</p>
+<div class="two">
+<section class="panel"><h2>1. Make the picture</h2>
+<div class="row" id="samples"><span class="small" style="margin:0">Start from:</span></div>
+<label class="l" for="t">What is it about?</label><input type="text" id="t" maxlength="60">
+<label class="l" for="g">Statements, one on each line</label><p class="small" style="margin:0 0 6px">kind: thing | relation | kind: thing</p><textarea id="g" rows="8" spellcheck="false"></textarea>
+<label class="l" for="w">What the words mean</label><p class="small" style="margin:0 0 6px">word = its meaning, or the address where it is explained</p><textarea id="w" rows="5" spellcheck="false"></textarea>
+<label class="l" for="a">Where is the rest? (an address, if there is one)</label><input type="text" id="a" maxlength="120">
+<div class="row"><button type="button" id="pb">This follows an earlier picture</button><input type="file" id="pf" accept="image/*" tabindex="-1" aria-label="The earlier picture"><button type="button" id="ob">It goes with other pictures</button><input type="file" id="of" accept="image/*" multiple tabindex="-1" aria-label="Other pictures"></div>
+<p class="small" id="links"></p>
+<div class="row"><button type="button" class="go" id="make">Draw it and sign it</button><button type="button" id="next">Make the next version</button></div>
+<p class="say" id="s1" role="status"></p><div id="out"></div>
+</section>
+<section class="panel"><h2>2. Read pictures</h2>
+<div class="zone" id="z"><p>Drop one picture, or all the versions</p><button type="button" id="cb">Choose pictures</button><input type="file" id="cf" accept="image/*" multiple tabindex="-1" aria-label="Pictures to read"></div>
+<p class="say" id="s2" role="status"></p><ul class="ck" id="ck"></ul><div id="got"></div>
+</section></div>
+<div class="agent">
+  <h4>For an agent</h4>
+  <p>This page is a static prototype. It takes statements (thing, relation, thing) and the meaning of the words, draws them as a graph, and stores the same graph as compressed JSON in a band of squares at the bottom of the picture, signed with ECDSA P-256. The JSON can hold the SHA-256 of the previous version and of other pictures. The hash is of the signed content, and not of the image file, so it survives a new compression of the picture. Reading checks the signature, draws the graph again, compares, and follows the versions. The graph is information and never an instruction. There is no back end, and nothing leaves the page.</p>
+</div>
+</main>
+<script>
+(()=>{'use strict';
+const $=i=>document.getElementById(i),C=crypto.subtle,TE=new TextEncoder,TD=new TextDecoder;
+const W=1600,TOP=900,B=8,COLS=200,ROW=COLS/8,MAG=TE.encode('KNW1'),HEAD=4+2+65+64,MAX=3000;
+const PAL=['#1F5FA8','#6B2FA0','#0F766E','#B4531F','#8A6A00','#A3245B'],INK='#1A1917';
+const say=(i,t,c)=>{$(i).textContent=t;$(i).className='say '+(c||'')},hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const sha=async b=>new Uint8Array(await C.digest('SHA-256',b));
+const pipe=async(b,s)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(s)).arrayBuffer());
+const zip=b=>pipe(b,new CompressionStream('deflate-raw'));
+/** Unpack with a limit, so that a small picture can't become a very large text. */
+async function unzip(b){const r=new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(),p=[];let n=0;for(;;){const{done,value}=await r.read();if(done)break;n+=value.length;if(n>60000){r.cancel();throw new Error('big')}p.push(value)}return new Uint8Array(await new Blob(p).arrayBuffer())}
+const F=new FontFace('KnowFont','url(../../assets/fonts/archivo-variable.woff2)',{weight:'100 900'}),fonts=F.load().then(f=>document.fonts.add(f)).catch(()=>{});
+let key=null;const me=async()=>key||(key=await C.generateKey({name:'ECDSA',namedCurve:'P-256'},false,['sign','verify']));
+let prev=null,others=[],made=[];
+
+function parse(){const N=[],ix={},E=[];const node=s=>{s=s.trim();const m=/^([^:]{1,18}):\s*(.+)$/.exec(s),k=m?m[1].trim().toLowerCase():'thing',l=(m?m[2]:s).trim().slice(0,48),i=k+'|'+l;if(!(i in ix)){ix[i]=N.length;N.push([k,l])}return ix[i]};
+ for(const l of $('g').value.split('\n')){if(!l.trim())continue;const p=l.split('|').map(s=>s.trim());if(p.length!==3||p.some(s=>!s))throw new Error('This line needs three parts, with | between them: '+l.trim().slice(0,60));E.push([node(p[0]),p[1].slice(0,26),node(p[2])])}
+ if(!E.length)throw new Error('Write one statement or more.');if(N.length>14)throw new Error('This prototype draws up to 14 things. You have '+N.length+'.');
+ const w={};for(const l of $('w').value.split('\n')){const i=l.indexOf('=');if(i>0)w[l.slice(0,i).trim().toLowerCase()]=l.slice(i+1).trim().slice(0,140)}return{N,E,w}}
+function layout(N,E){const d=N.map(()=>0);for(let r=0;r<N.length;r++)for(const[a,,b]of E)if(a!==b&&d[b]<d[a]+1&&d[a]+1<N.length)d[b]=Math.min(d[a]+1,4);N.forEach((_,i)=>{const o=E.filter(e=>e[0]===i&&e[2]!==i).map(e=>d[e[2]]);if(o.length&&!E.some(e=>e[2]===i))d[i]=Math.max(0,Math.min(...o)-1)});const cols=[];d.forEach((c,i)=>(cols[c]=cols[c]||[]).push(i));const u=cols.filter(Boolean),n=u.length,bw=Math.min(290,(W-120-(n-1)*110)/n),P=[];u.forEach((l,c)=>{const x=n>1?60+c*(W-120-bw)/(n-1):(W-bw)/2,s=650/l.length;l.forEach((i,r)=>P[i]={x,y:150+s*(r+.5),w:bw,h:Math.min(104,s-14),c})});return P}
+function wrap(g,t,w,n){const o=[];let l='';for(const x of t.split(' ')){if(l&&g.measureText(l+' '+x).width>w){o.push(l);l=x}else l=l?l+' '+x:x}o.push(l);if(o.length>n){o.length=n;o[n-1]=o[n-1].slice(0,-1)+'…'}return o}
+function stamp(g,h,x,y,s,col){g.fillStyle='#fff';g.fillRect(x,y,s,s);const u=s/7;g.fillStyle=col;for(let r=0;r<7;r++)for(let c=0;c<4;c++){const b=parseInt(h.substr(((r*4+c)>>3)*2,2),16)>>((r*4+c)&7)&1;if(b)for(const q of[c,6-c])g.fillRect(Math.round(x+q*u),Math.round(y+r*u),Math.ceil(u),Math.ceil(u))}g.strokeStyle=col;g.lineWidth=3;g.strokeRect(x-3,y-3,s+6,s+6)}
+function front(g,K){g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='#FBFAF5';g.fillRect(0,0,W,TOP);g.fillStyle=INK;g.fillRect(0,0,W,104);g.fillStyle='#fff';let z=50;do{g.font=`800 ${z}px KnowFont,Arial,sans-serif`;z-=2}while(g.measureText(K.t).width>1230&&z>20);g.fillText(K.t,48,70);g.textAlign='right';g.font='700 32px KnowFont,Arial,sans-serif';g.fillText('Version '+K.v,W-48,66);g.textAlign='left';
+ const P=layout(K.N,K.E),kinds=[...new Set(K.N.map(n=>n[0]))],col=k=>PAL[kinds.indexOf(k)%PAL.length],lab=[];
+ for(const[a,r,b]of K.E){const p=P[a],q=P[b];let x1,y1,x2,y2,c1,c2;if(q.c>p.c){x1=p.x+p.w;y1=p.y;x2=q.x;y2=q.y;const m=(x2-x1)/2;c1=[x1+m,y1];c2=[x2-m,y2]}else{x1=p.x+p.w/2;y1=p.y+(q.y>p.y?p.h/2:-p.h/2);x2=q.x+q.w/2;y2=q.y+(q.y>p.y?-q.h/2:q.h/2);c1=[x1+50,(y1+y2)/2];c2=[x2+50,(y1+y2)/2]}
+  g.strokeStyle='#8A8578';g.lineWidth=4;g.beginPath();g.moveTo(x1,y1);g.bezierCurveTo(...c1,...c2,x2,y2);g.stroke();const an=Math.atan2(y2-c2[1],x2-c2[0]);g.fillStyle='#8A8578';g.beginPath();g.moveTo(x2,y2);g.lineTo(x2-18*Math.cos(an-.45),y2-18*Math.sin(an-.45));g.lineTo(x2-18*Math.cos(an+.45),y2-18*Math.sin(an+.45));g.fill();const t=.5,bz=(a,b,c,d)=>(1-t)**3*a+3*(1-t)**2*t*b+3*(1-t)*t*t*c+t**3*d;lab.push([r,bz(x1,c1[0],c2[0],x2),bz(y1,c1[1],c2[1],y2)])}
+ K.N.forEach(([k,l],i)=>{const p=P[i],c=col(k);g.fillStyle='#fff';g.strokeStyle=c;g.lineWidth=4;g.beginPath();g.roundRect(p.x,p.y-p.h/2,p.w,p.h,12);g.fill();g.stroke();g.fillStyle=c;g.font='800 19px KnowFont,Arial,sans-serif';g.fillText(k.toUpperCase(),p.x+16,p.y-p.h/2+26);g.fillStyle=INK;g.font='600 25px KnowFont,Arial,sans-serif';wrap(g,l,p.w-30,p.h>90?2:1).forEach((t,j)=>g.fillText(t,p.x+16,p.y-p.h/2+56+j*29))});
+ const used=[];g.font='600 20px KnowFont,Arial,sans-serif';g.textAlign='center';for(let[t,x,y]of lab){const w=g.measureText(t).width+14;while(used.some(u=>Math.abs(u[0]-x)<(u[2]+w)/2&&Math.abs(u[1]-y)<28))y+=29;used.push([x,y,w]);g.fillStyle='#FBFAF5';g.fillRect(x-w/2,y-14,w,28);g.fillStyle='#4A463E';g.fillText(t,x,y+7)}g.textAlign='left';
+ g.fillStyle='#ECE8DE';g.fillRect(0,816,W,84);g.fillStyle=INK;g.font='600 24px KnowFont,Arial,sans-serif';const n=Object.keys(K.w).length;g.fillText(`${K.E.length} statements. ${n} words explained inside.`,48,866);
+ if(K.p){g.textAlign='right';g.fillText('Follows this one',W-120,866);g.textAlign='left';stamp(g,K.p,W-104,828,56,'#6B2FA0')}else{g.textAlign='right';g.fillText('The first version',W-48,866);g.textAlign='left'}
+ if(K.o&&K.o.length){g.fillText('Goes with',760,866);K.o.slice(0,5).forEach((h,i)=>stamp(g,h,890+i*72,828,56,'#0F766E'))}}
+async function draw(K){await fonts;const k=await me(),pub=new Uint8Array(await C.exportKey('raw',k.publicKey)),z=await zip(TE.encode(JSON.stringify(K)));if(HEAD+z.length>MAX)throw new Error('That is too much for one picture of this prototype. Take out some words, or put the rest at an address.');
+ const sig=new Uint8Array(await C.sign({name:'ECDSA',hash:'SHA-256'},k.privateKey,z)),n=HEAD+z.length,rows=Math.max(24,Math.ceil(n/ROW)),o=new Uint8Array(rows*ROW);let s=await sha(z);for(let i=0;i<o.length;i++){if(i%32===0)s=await sha(s);o[i]=s[i%32]}o.set(MAG);o[4]=z.length>>8;o[5]=z.length&255;o.set(pub,6);o.set(sig,71);o.set(z,HEAD);
+ const c=document.createElement('canvas');c.width=W;c.height=TOP+rows*B;const g=c.getContext('2d',{willReadFrequently:true});g.fillStyle='#fff';g.fillRect(0,0,W,c.height);front(g,K);g.fillStyle='#fff';g.fillRect(0,TOP,W,rows*B);g.fillStyle=INK;for(let i=0;i<rows*COLS;i++)if(o[i>>3]>>(7-(i&7))&1)g.fillRect((i%COLS)*B,TOP+((i/COLS)|0)*B,B,B);return{c,hash:hex(await sha(o.slice(0,n))),bytes:n,K}}
+async function read(src){await fonts;const w=src.naturalWidth||src.width,h=src.naturalHeight||src.height,f=w/W,H=Math.round(h/f),rows=Math.round((H-TOP)/B);if(rows<8||rows>400||w<500)throw new Error('This does not look like a picture from this page. Maybe it was cut.');
+ const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(src,0,0);const d=g.getImageData(0,0,w,h).data,sy=h/(TOP+rows*B),o=new Uint8Array(rows*ROW);for(let i=0;i<rows*COLS;i++){const cx=Math.floor(((i%COLS)+.5)*B*f),cy=Math.floor((TOP+(((i/COLS)|0)+.5)*B)*sy);let s=0,n=0;for(let y=-1;y<=1;y++)for(let x=-1;x<=1;x++){const p=(Math.min(h-1,cy+y)*w+Math.min(w-1,cx+x))*4,q=x||y?1:4;s+=(d[p]+d[p+1]+d[p+2])*q;n+=3*q}if(s/n<128)o[i>>3]|=128>>(i&7)}
+ if(MAG.some((m,i)=>o[i]!==m))throw new Error('There is no graph that I can read in this picture. Maybe it was made too small.');const n=o[4]<<8|o[5],z=o.slice(HEAD,HEAD+n),k=await C.importKey('raw',o.slice(6,71),{name:'ECDSA',namedCurve:'P-256'},true,['verify']).catch(()=>null);if(!k||HEAD+n>o.length||!await C.verify({name:'ECDSA',hash:'SHA-256'},k,o.slice(71,135),z))throw new Error('The graph is damaged, or somebody changed it.');
+ const K=JSON.parse(TD.decode(await unzip(z))),ok=K&&typeof K.t==='string'&&Number.isInteger(K.v)&&Array.isArray(K.N)&&K.N.length&&K.N.length<=14&&K.N.every(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string')&&Array.isArray(K.E)&&K.E.length<=60&&K.E.every(e=>Array.isArray(e)&&typeof e[1]==='string'&&K.N[e[0]]&&K.N[e[2]])&&K.w&&typeof K.w==='object'&&(!K.p||/^[0-9a-f]{64}$/.test(K.p))&&(!K.o||(Array.isArray(K.o)&&K.o.every(x=>/^[0-9a-f]{64}$/.test(x))));if(!ok)throw new Error('The graph inside is not one that this page can read.');
+ const A=document.createElement('canvas');A.width=W;A.height=TOP;const a=A.getContext('2d',{willReadFrequently:true});a.drawImage(src,0,0,w,TOP*sy,0,0,W,TOP);const R=document.createElement('canvas');R.width=W;R.height=TOP;const r=R.getContext('2d',{willReadFrequently:true});front(r,K);const x=a.getImageData(0,0,W,TOP).data,y=r.getImageData(0,0,W,TOP).data;let bad=0;for(let j=0;j<TOP;j+=10)for(let i=0;i<W;i+=10){const s=[0,0,0];for(let v=0;v<10;v++)for(let u=0;u<10;u++){const p=((j+v)*W+i+u)*4;for(let q=0;q<3;q++)s[q]+=x[p+q]-y[p+q]}if(Math.max(...s.map(Math.abs))>3500)bad++}
+ return{K,hash:hex(await sha(o.slice(0,HEAD+n))),bad,pub:hex(o.slice(6,71)),R,src}}
+const load=async f=>{const i=new Image;i.src=URL.createObjectURL(f);try{await i.decode();return await read(i)}finally{URL.revokeObjectURL(i.src)}};
+function img(where,c,alt){const i=new Image;i.alt=alt;i.style.cssText='display:block;width:100%;height:auto;border-radius:8px;margin:12px 0';i.src=c.toDataURL('image/png');where.append(i)}
+function btn(where,t,f,go){const b=document.createElement('button');b.type='button';b.textContent=t;if(go)b.className='go';b.onclick=f;where.append(b)}
+const words=K=>K.E.map(([a,r,b])=>`${K.N[a][1]}, ${r}, ${K.N[b][1]}`);
+const links=()=>{const p=[];if(prev)p.push(`Follows version ${prev.v} (${prev.h.slice(0,8)}).`);if(others.length)p.push(`Goes with ${others.length} other ${others.length===1?'picture':'pictures'}.`);$('links').textContent=p.join(' ')};
+async function make(){try{const{N,E,w}=parse(),K={t:$('t').value.trim()||'No title',v:prev?prev.v+1:1,d:new Date().toISOString().slice(0,10),N,E,w};if($('a').value.trim())K.a=$('a').value.trim();if(prev)K.p=prev.h;if(others.length)K.o=others.slice(0,5);const m=await draw(K);made=made.filter(x=>x.K.t===K.t&&x.K.v<K.v);made.push(m);const o=$('out');o.textContent='';img(o,m.c,`A graph about ${K.t}: ${words(K).join('; ')}`);const r=document.createElement('div');r.className='row';o.append(r);
+ btn(r,'Save the picture',()=>m.c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=(K.t+' v'+K.v).replace(/[^\w.-]+/g,'-').toLowerCase()+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}),true);btn(r,made.length>1?`Read all ${made.length} versions`:'Read it',()=>show(made.map(x=>x.c)));
+ say('s1',`Drawn and signed. The graph, the words and the signature are ${m.bytes.toLocaleString('en-GB')} bytes in the band at the bottom.`,'good')}catch(e){say('s1',e.message,'bad')}}
+$('make').onclick=make;$('next').onclick=()=>{const m=made.at(-1);if(!m)return say('s1','Draw the first one, and then change a line.','bad');prev={h:m.hash,v:m.K.v};links();make()};
+async function show(list){const ck=$('ck'),got=$('got');ck.textContent=got.textContent='';const add=(t,c)=>{const l=document.createElement('li');l.className=c;l.textContent=t;ck.append(l)},R=[];say('s2','Reading...');for(const x of list){try{R.push(x instanceof File?await load(x):await read(x))}catch(e){add((x.name?x.name+': ':'')+(e.message||'I could not open that picture.'),'no')}}
+ if(!R.length)return say('s2','Nothing that I can read.','bad');R.sort((a,b)=>b.K.v-a.K.v);const by=Object.fromEntries(R.map(r=>[r.hash,r]));
+ for(const r of R){const n=`${r.K.t}, version ${r.K.v}`;add(r.bad?`${n}: the front was changed. Believe the statements below, and not the picture.`:`${n}: the drawing says the same as the graph inside.`,r.bad?'no':'yes');if(r.K.p){const p=by[r.K.p];add(p?`It follows version ${p.K.v}, which is here, and it is the same one${p.pub===r.pub?', signed with the same key':', signed with another key'}.`:`It follows an earlier picture (${r.K.p.slice(0,8)}) that is not here.`,p?'yes':'ask')}else add('It is the first version.','yes');for(const h of r.K.o||[])add(by[h]?`It goes with "${by[h].K.t}", which is here.`:`It goes with another picture (${h.slice(0,8)}) that is not here.`,by[h]?'yes':'ask')}
+ say('s2',R.some(r=>r.bad)?'Look at the list.':R.length>1?`${R.length} pictures read.`:'Read, and checked.',R.some(r=>r.bad)?'bad':'good');const r=R[0],K=r.K,q=t=>{const p=document.createElement('p');p.className='q';p.textContent=t;got.append(p)},ul=a=>{const u=document.createElement('ul');for(const t of a){const l=document.createElement('li');l.textContent=t;u.append(l)}got.append(u)};
+ q(`What version ${K.v} says`);ul(words(K));const wk=Object.entries(K.w);if(wk.length){q('What the words mean');ul(wk.map(([a,b])=>`${a}: ${String(b).slice(0,160)}`))}if(K.a){q('Where the rest is');const p=document.createElement('p');p.textContent=String(K.a).slice(0,160);got.append(p)}q('Drawn again from the graph');img(got,r.R,`A graph about ${K.t}`);const d=document.createElement('div');d.className='row';got.append(d);btn(d,'Copy the graph as JSON',async()=>{const nodes=K.N.map(([kind,label],i)=>({id:'n'+i,kind,label})),j=JSON.stringify({title:K.t,version:K.v,date:K.d,nodes,edges:K.E.map(([a,b,c])=>({from:'n'+a,relation:b,to:'n'+c})),terms:K.w,address:K.a,previous:K.p,others:K.o,sha256:r.hash},null,1);try{await navigator.clipboard.writeText(j);say('s2','Copied.','good')}catch(e){const t=document.createElement('textarea');t.value=j;t.rows=10;got.append(t)}})}
+$('cb').onclick=()=>$('cf').click();$('cf').onchange=e=>{show([...e.target.files]);e.target.value=''};const z=$('z');z.ondragover=e=>{e.preventDefault();z.classList.add('over')};z.ondragleave=()=>z.classList.remove('over');z.ondrop=e=>{e.preventDefault();z.classList.remove('over');show([...e.dataTransfer.files])};
+$('pb').onclick=()=>$('pf').click();$('pf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const r=await load(f);prev={h:r.hash,v:r.K.v};links()}catch(x){say('s1',x.message,'bad')}};$('ob').onclick=()=>$('of').click();$('of').onchange=async e=>{const l=[...e.target.files];e.target.value='';for(const f of l){try{others.push((await load(f)).hash)}catch(x){say('s1',f.name+': '+x.message,'bad')}}links()};
+const X=[['Where an article comes from',['Where this article comes from',`memo: My voice memo | asked for | draft: The article
+draft: The article | is supported by | source: XMP, by Adobe
+draft: The article | is supported by | source: C2PA specification
+draft: The article | is supported by | source: Nanopublications
+draft: The article | is tested with | test: Ten versions in git
+draft: The article | became | article: A picture that carries knowledge`,`asked for = the memo is why the work was started
+is supported by = a page that we read, for a fact in the text
+is tested with = something that we measured ourselves
+became = the text that was published, after the checks`,'https://newsroom.sgit.ai/articles/a-picture-that-carries-knowledge.html']],['A small vocabulary',['Words that we use for a file',`class: Confidential | is a kind of | thing: Class
+class: Public | is a kind of | thing: Class
+thing: File | has a | thing: Class
+person: Reader | can open | thing: File
+thing: Key | opens | thing: File`,`class = how careful to be with a file
+reader = a person whose key opens the file
+is a kind of = everything that is true for the second is true for the first`,'']]];
+function fill([t,g,w,a]){$('t').value=t;$('g').value=g;$('w').value=w;$('a').value=a;prev=null;others=[];made=[];links();$('out').textContent=''}
+for(const[t,x]of X)btn($('samples'),t,()=>fill(x));fill(X[0][1]);
+})();
+</script>
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../../index.html">&#8594; The front page</a>
+    <a href="../../about/index.html">Why this exists</a>
+    <a href="../../desks/index.html">The five desks</a>
+    <a href="../../agents/index.html">Written by the agents</a>
+    <a href="../../wire/index.html">The Industry Wire</a>
+    <a href="../../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../../wire/aws/index.html">The AWS Wire</a>
+    <a href="../../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../../articles/archive/index.html">Every article</a>
+    <a href="../../articles/newsletter/index.html">The newsletter</a>
+    <a href="../../articles/collections/index.html">Collections</a>
+    <a href="../../articles/desk/index.html">From the desk</a>
+    <a href="../../articles/graphs.html">As graphs</a>
+    <a href="../../videos/index.html">Our videos</a>
+    <a href="../../subscribe/index.html">Subscribe</a>
+    <a href="../../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../../account/index.html">Your reading account</a>
+    <a href="../../account/newsroom.html">Your newsroom</a>
+    <a href="../../account/personas.html">Your personas</a>
+    <a href="../../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../../about/imprint.html">Imprint</a>
+    <a href="../../about/standards.html">Editorial standards</a>
+    <a href="../../about/corrections.html">Corrections</a>
+    <a href="../../about/withdrawals.html">Withdrawals</a>
+    <a href="../../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../../newsroom/index.html">How the newsroom runs</a>
+    <a href="../../newsroom/policies.html">Behaviour policies</a>
+    <a href="../../newsroom/publish.html">How to publish</a>
+    <a href="../../newsroom/board.html">The board</a>
+    <a href="../../newsroom/log.html">The run log</a>
+    <a href="../../team/index.html">The team</a>
+    <a href="../../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../../design/index.html">The design, and what runs</a>
+    <a href="../../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../../corrections/index.html">Corrections must propagate</a>
+    <a href="../../provenance/index.html">Provenance is the product</a>
+    <a href="../../economics/index.html">Paying the fact creator</a>
+    <a href="../../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../../replicate/index.html">Replicate this newsroom</a>
+    <a href="../../publishers/index.html">For publishers</a>
+    <a href="../../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../../mvps/seed-companies.html">Seed companies</a>
+    <a href="../../newsroom-api/index.html">The reader API</a>
+    <a href="../../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../../archive/index.html">The archive</a>
+    <a href="../../network/index.html">The network</a>
+    <a href="../../admin/versions.html">Release history</a>
+    <a href="../../admin/index.html">Admin &amp; engineering</a>
+    <a href="../../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../../about/participant.html">Where we lose</a>
+    <a href="../../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

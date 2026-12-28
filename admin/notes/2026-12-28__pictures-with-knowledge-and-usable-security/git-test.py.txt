@@ -1,0 +1,29 @@
+import subprocess as sp,os,json,random,io,zlib,hashlib,shutil
+from PIL import Image,ImageDraw
+from PIL.PngImagePlugin import PngInfo
+random.seed(4)
+# ten versions of one graph; each adds one statement. Real photo as the front.
+src=Image.open('../lb/desk.png').convert('RGB').resize((1600,900))
+def graph(n,prev): return {'v':n,'previous':prev,'nodes':[{'id':f'n{i}','label':f'Statement number {i} in this graph','kind':'claim'} for i in range(20+n)],'edges':[[f'n{i}',f'n{i+1}','leads-to'] for i in range(19+n)]}
+def run(name,make,ext):
+    d=f'git/{name}';shutil.rmtree(d,ignore_errors=True);os.makedirs(d);sp.run(['git','init','-q',d]);tot=0;prev=None
+    for n in range(1,11):
+        g=json.dumps(graph(n,prev),indent=1).encode();prev=hashlib.sha256(g).hexdigest();b=make(g,n);tot+=len(b);open(f'{d}/a.{ext}','wb').write(b)
+        sp.run(['git','-C',d,'add','-A']);sp.run(['git','-C',d,'-c','user.name=t','-c','user.email=t@t','-c','commit.gpgsign=false','commit','-qm',str(n)])
+    sp.run(['git','-C',d,'gc','-q','--aggressive','--prune=now']);k=[l for l in sp.run(['git','-C',d,'count-objects','-v'],capture_output=True,text=True).stdout.split('\n') if 'size-pack' in l][0]
+    print(name,'one',round(tot/10/1024),'KB; ten',round(tot/1024),'KB; git',k)
+def band(im,g):
+    im=im.copy();b=g+bytes(9000-len(g)) if len(g)<9000 else g;p=im.load()
+    for i in range(min(len(b)*8,200*110)):
+        v=255 if b[i>>3]>>(7-(i&7))&1 else 0;x=(i%200)*8;y=900+(i//200)*4
+        for dx in range(8):
+            for dy in range(4): p[x+dx,y+dy]=(v,v,v)
+    return im
+base=Image.new('RGB',(1600,1340),'white');base.paste(src,(0,0))
+def png(im,**k): o=io.BytesIO();im.save(o,'PNG',**k);return o.getvalue()
+def chunk(g,n): i=PngInfo();i.add_itxt('graph',g.decode());return png(src,pnginfo=i)
+run('json',lambda g,n:g,'json');run('png-with-graph-as-text-chunk',chunk,'png');run('png-graph-drawn-in-band',lambda g,n:png(band(base,g)),'png')
+run('encrypted',lambda g,n:os.urandom(len(g)+300000),'bin')
+def redraw(g,n):
+    im=src.copy();ImageDraw.Draw(im).rectangle((100,60,900,160),fill=(255,255,255));ImageDraw.Draw(im).text((120,90),f'version {n}',fill=0);return png(im)
+run('png-front-redrawn',redraw,'png')

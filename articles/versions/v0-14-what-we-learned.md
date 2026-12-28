@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-28 | published | 1,515 | first published | this release | [current](../v0-14-what-we-learned.md) |
+| **v1.0.0** | 2026-12-28 | published | 1,515 | first published | [`546129bb9`](https://github.com/SGit-AI/SGit-AI__Website/commit/546129bb9fa409068f00cac44b5b260fc0c919a6) | [current](../v0-14-what-we-learned.md) |
 
 [← Back to the article](../v0-14-what-we-learned.md) · [All articles](../index.md)
 

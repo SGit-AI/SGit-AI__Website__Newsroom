@@ -1,0 +1,20 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');const S=__dirname+'/',U='http://localhost:8793/demos/a-picture-that-carries-knowledge/index.html';
+(async()=>{const srv=http.createServer((q,r)=>{try{r.setHeader('content-type',{'.html':'text/html','.css':'text/css','.js':'text/javascript','.woff2':'font/woff2'}[path.extname(q.url)]||'x/y');r.end(fs.readFileSync(S+'site'+q.url.split('?')[0]))}catch(e){r.statusCode=404;r.end()}}).listen(8793);
+const b=await chromium.launch(),p=await b.newPage({viewport:{width:1300,height:1000}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto(U);
+const w=()=>p.waitForTimeout(700),st=async(t,q=p)=>console.log('#',t,'|',await q.textContent('#s2'),'|',await q.$$eval('#ck li',l=>l.map(x=>x.className+':'+x.textContent).join(' / ')));
+const save=async f=>{const s=await p.getAttribute('#out img','src');fs.writeFileSync(S+f,Buffer.from(s.split(',')[1],'base64'))};
+await p.click('#make');await w();console.log(await p.textContent('#s1'));await save('v1.png');
+await p.fill('#g',(await p.inputValue('#g'))+'\nperson: A reader | corrected | article: A picture that carries knowledge');await p.click('#next');await w();await save('v2.png');
+await p.fill('#g',(await p.inputValue('#g'))+'\ndraft: The article | is supported by | source: PROV, by the W3C');await p.click('#next');await w();await save('v3.png');await p.click('#out button:has-text("Read all")');await w();await st('chain');await p.screenshot({path:S+'page.png',fullPage:true});
+const fr=async(...f)=>{await p.setInputFiles('#cf',f.map(x=>S+x));await p.waitForTimeout(900)};
+await fr('v3.png','v1.png');await st('gap');
+const {execSync}=require('child_process');execSync(`python3 -c "
+from PIL import Image
+i=Image.open('v2.png').convert('RGB')
+i.save('v2.jpg',quality=80);i.resize((1080,round(i.height*1080/1600)),Image.LANCZOS).save('v2s.jpg',quality=75);i.save('v2.webp',quality=82)
+i.paste((255,255,255),(1000,300,1150,360));i.save('v2f.png')"`,{cwd:S});
+for(const f of ['v2.jpg','v2s.jpg','v2.webp','v2f.png']){await fr(f,'v1.png');await st(f)}
+await p.click('button:has-text("A small vocabulary")');await p.setInputFiles('#of',S+'v3.png');await w();await p.click('#make');await w();await save('voc.png');await fr('voc.png','v3.png');await st('others');
+await p.fill('#g','a | b');await p.click('#make');console.log(await p.textContent('#s1'));
+const m=await(await b.newContext({viewport:{width:390,height:800}})).newPage();await m.goto(U);await m.setInputFiles('#cf',S+'v2.png');await m.waitForTimeout(1000);await st('phone',m);console.log(await m.evaluate(()=>document.documentElement.scrollWidth));
+await b.close();srv.close()})()

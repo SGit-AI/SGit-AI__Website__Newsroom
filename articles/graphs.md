@@ -14,13 +14,69 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-758 of 758 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+760 of 760 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-758 articles, 4303 links between them (6827 mentions in all). 687 articles cite an earlier one; 259 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: ["v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+760 articles, 4306 links between them (6831 mentions in all). 689 articles cite an earlier one; 259 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: ["v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md)
+
+2026-12-28 · Agents & policyNews & evidence
+
+Security works when the thing in front of a person helps them to decide well, so it has to be designed for the action, tried quickly, and measured by what people do.
+
+*[diagram]*
+**concept**claim**method**example**question
+
+**10 nodes, 9 edges**
+
+- **What happens is what counts** (claim) And not what we wish.
+- **Design is how it works** (concept) You design for the action.
+- **A short loop** (method) Idea, change, use, and again.
+- **A secret looks like any other file** (claim) So the decision is hard.
+- **Five studies, 1999 to 2019** (example) The way it is shown matters.
+- **Can it be rational to ignore us?** (question) When the advice costs more.
+- **Icons can mislead** (claim) The quill pen of 1999.
+- **Pictures as an experiment** (concept) The thing, and not a sign next to it.
+- **Two pictures and an append lane** (example) My key out, a place to write back.
+- **The test that is missing** (method) Twelve people, two folders.
+
+> So we ask for a good decision, and we hide what is needed to make it. The problem in a line.
+
+> You can't have good design without a good CI pipeline. Why the loop has to be short.
+
+builds on ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](#the-picture-is-the-label).
+
+## ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md)
+
+2026-12-28 · Graphs & knowledgeVaults & method
+
+A picture can send knowledge: the front draws a graph, the inside has the same graph signed, with the meaning of its words and the hash of the version before.
+
+*[diagram]*
+**concept**claim**method**artefact**example**question
+
+**10 nodes, 9 edges**
+
+- **A picture that draws a graph** (concept) And has the same graph inside.
+- **The words come with it** (concept) Their meaning, or the address.
+- **The hash of the version before** (method) You can walk back to the start.
+- **Hash the content, not the file** (claim) A chat makes a new JPEG.
+- **Ten versions in git** (example) Keep the art, change the data.
+- **Point to other pictures** (method) A graph of pictures.
+- **Provenance that a person sees** (concept) C2PA, PROV and nanopublications help.
+- **A step in the work** (claim) Each picture answers another.
+- **When is it JSON?** (question) When programs talk to programs.
+- **The prototype** (artefact) Write, sign, follow the versions.
+
+> So for many years photos have carried small graphs, and nobody saw them. What changes with a front.
+
+> The hash is of the content, and not of the image file. Why the chain survives a chat.
+
+builds on ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](#the-picture-is-the-label), ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](#here-are-my-keys).
 
 ## ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md)
 
@@ -102,7 +158,7 @@ A classification label helps when the person can see it, so draw it as a picture
 
 > A label in the metadata is for machines. Why a picture.
 
-builds on ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](#what-could-an-encrypted-picture-look-like), ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](#here-are-my-keys); continued by ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](#what-could-an-encrypted-picture-look-like).
+builds on ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](#what-could-an-encrypted-picture-look-like), ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](#here-are-my-keys); continued by ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](#security-that-people-can-use), ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](#a-picture-that-carries-knowledge), ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](#what-could-an-encrypted-picture-look-like).
 
 ## ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md)
 
@@ -188,7 +244,7 @@ The owner publishes which keys are valid and for what, and the reader decides if
 
 > A photo is not a contract. Why the use decides.
 
-builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities), [A web of trust for careers: everyone with their own keys and their own repository, links that count only when both sides sign them, companies and universities countersigning who worked and studied where, link lists instead of revocation lists, an agent that checks any of it by following the graph, a business that somebody should build, and names for it, with Europe in mind](#a-web-of-trust-for-careers), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), [Seven IAM predictions for 2027, checked against an agent team that runs today: where we already are, where we agree, and the two where I would bet the other way](#seven-iam-predictions-already-here), [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](#agents-are-not-people), [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](#software-needs-a-grant-too), [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](#agents-have-an-identity-now), [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](#pki-everywhere), [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](#a-grant-is-not-an-identity), [Identity for AI agents, layer by layer: how our agent teams answer every row of Maya Dotan's map of 190 projects, with a key per agent, a name that says who it acts for, and a behaviour policy that sets its limits](#identity-for-agents-layer-by-layer), [secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes](#secrets-on-public-keys), [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](#a-container-per-user), ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](#dear-github-a-key-for-every-agent), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture); continued by ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](#v0-14-what-we-learned), ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](#v0-14-in-numbers), ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](#the-picture-is-the-label), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
+builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities), [A web of trust for careers: everyone with their own keys and their own repository, links that count only when both sides sign them, companies and universities countersigning who worked and studied where, link lists instead of revocation lists, an agent that checks any of it by following the graph, a business that somebody should build, and names for it, with Europe in mind](#a-web-of-trust-for-careers), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), [Seven IAM predictions for 2027, checked against an agent team that runs today: where we already are, where we agree, and the two where I would bet the other way](#seven-iam-predictions-already-here), [Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to the person or organisation accountable for it, with the controls at the point where it meets your systems](#agents-are-not-people), [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](#software-needs-a-grant-too), [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](#agents-have-an-identity-now), [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](#pki-everywhere), [A grant is not an identity: a debrief on the Workload Authorization Grant that Claude now issues to agents, what our agent teams already run, and a brief for our maestros, conductors, ABP and licence agents on how to adopt it](#a-grant-is-not-an-identity), [Identity for AI agents, layer by layer: how our agent teams answer every row of Maya Dotan's map of 190 projects, with a key per agent, a name that says who it acts for, and a behaviour policy that sets its limits](#identity-for-agents-layer-by-layer), [secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes](#secrets-on-public-keys), [A container per user, keys per user: the architecture I would use for a server-side sgit, where authorisation is done by encryption instead of code, so a tricked process still cannot read anyone else's data](#a-container-per-user), ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](#dear-github-a-key-for-every-agent), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture); continued by ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](#a-picture-that-carries-knowledge), ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](#v0-14-what-we-learned), ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](#v0-14-in-numbers), ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](#the-picture-is-the-label), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
 
 ## ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md)
 

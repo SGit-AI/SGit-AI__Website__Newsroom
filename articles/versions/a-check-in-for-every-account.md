@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-28 | minor | 3,983 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`106d0d50c`](https://github.com/SGit-AI/SGit-AI__Website/commit/106d0d50c7c37fbd0ef13e07422332a888b1b043) | [what changed](a-check-in-for-every-account/v1.3.0.md) · [current](../a-check-in-for-every-account.md) |
+| **v1.3.0** | 2026-12-28 | minor | 3,983 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`3afddfda2`](https://github.com/SGit-AI/SGit-AI__Website/commit/3afddfda29cc607079c141dadeb6b47e5420f608) | [what changed](a-check-in-for-every-account/v1.3.0.md) · [current](../a-check-in-for-every-account.md) |
 | **v1.2.0** | 2026-12-23 | minor | 3,969 | +460 / −47 words; 10 changed, 16 added, 3 removed paragraphs | [`73691a704`](https://github.com/SGit-AI/SGit-AI__Website/commit/73691a704f45e3317854bc61f09dbf1144c9c904) | [what changed](a-check-in-for-every-account/v1.2.0.md) |
 | **v1.1.0** | 2026-12-22 | minor | 3,556 | +36 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`9b2f36cc8`](https://github.com/SGit-AI/SGit-AI__Website/commit/9b2f36cc82bb6782387e705884f00107f4b3e629) | [what changed](a-check-in-for-every-account/v1.1.0.md) |
 | **v1.0.1** | 2026-12-22 | patch | 3,520 | front matter only (the text is unchanged) | [`805a4e65d`](https://github.com/SGit-AI/SGit-AI__Website/commit/805a4e65ddc4fd0d9266a3fe63ca436c480f94c0) | [what changed](a-check-in-for-every-account/v1.0.1.md) |

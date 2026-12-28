@@ -2,10 +2,11 @@
 
 Founders, funding, open source economics, Wardley maps, Portugal and Europe, legal and go-to-market.
 
-306 articles, newest first.
+307 articles, newest first.
 
 ## December 2026
 
+- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](../../articles/security-that-people-can-use.md), 2026-12-28, 10 min.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](../../articles/the-picture-is-the-label.md), 2026-12-28, 9 min.
 - ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](../../articles/the-paths-not-taken.md), 2026-12-27, 12 min.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](../../articles/start-with-the-use-case.md), 2026-12-24, 12 min.

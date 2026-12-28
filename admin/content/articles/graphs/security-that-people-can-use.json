@@ -1,0 +1,36 @@
+{
+ "slug": "security-that-people-can-use",
+ "teaser": "A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.",
+ "topics": ["agents-and-policy", "news-and-evidence"],
+ "core_idea": "Security works when the thing in front of a person helps them to decide well, so it has to be designed for the action, tried quickly, and measured by what people do.",
+ "nodes": [
+  {"id": "happens", "label": "What happens is what counts", "kind": "claim", "summary": "And not what we wish."},
+  {"id": "works", "label": "Design is how it works", "kind": "concept", "summary": "You design for the action."},
+  {"id": "loop", "label": "A short loop", "kind": "method", "summary": "Idea, change, use, and again."},
+  {"id": "same", "label": "A secret looks like any other file", "kind": "claim", "summary": "So the decision is hard."},
+  {"id": "studies", "label": "Five studies, 1999 to 2019", "kind": "example", "summary": "The way it is shown matters."},
+  {"id": "rational", "label": "Can it be rational to ignore us?", "kind": "question", "summary": "When the advice costs more."},
+  {"id": "icons", "label": "Icons can mislead", "kind": "claim", "summary": "The quill pen of 1999."},
+  {"id": "pics", "label": "Pictures as an experiment", "kind": "concept", "summary": "The thing, and not a sign next to it."},
+  {"id": "lane", "label": "Two pictures and an append lane", "kind": "example", "summary": "My key out, a place to write back."},
+  {"id": "test", "label": "The test that is missing", "kind": "method", "summary": "Twelve people, two folders."}
+ ],
+ "edges": [
+  {"from": "happens", "to": "works", "rel": "leads-to"},
+  {"from": "works", "to": "loop", "rel": "depends-on"},
+  {"from": "same", "to": "pics", "rel": "leads-to"},
+  {"from": "studies", "to": "happens", "rel": "example-of"},
+  {"from": "rational", "to": "happens", "rel": "leads-to"},
+  {"from": "icons", "to": "pics", "rel": "contrasts"},
+  {"from": "lane", "to": "pics", "rel": "example-of"},
+  {"from": "test", "to": "pics", "rel": "leads-to"},
+  {"from": "studies", "to": "icons", "rel": "produces"}
+ ],
+ "links": {
+  "articles": ["the-picture-is-the-label", "what-sealed-opens-up", "here-are-my-keys"]
+ },
+ "quotes": [
+  {"text": "So we ask for a good decision, and we hide what is needed to make it.", "why": "The problem in a line."},
+  {"text": "You can't have good design without a good CI pipeline.", "why": "Why the loop has to be short."}
+ ]
+}

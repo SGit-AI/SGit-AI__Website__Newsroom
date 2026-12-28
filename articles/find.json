@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 247,
+   "count": 248,
    "secondary_count": 191,
    "series": [
     "nadella-answer",
@@ -75,7 +75,7 @@
     }
    ],
    "count": 118,
-   "secondary_count": 155,
+   "secondary_count": 156,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 125,
+   "count": 126,
    "secondary_count": 140,
    "series": [
     "homepage-rebuild",
@@ -186,11 +186,11 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 460,
-  "vaults-and-method": 174,
-  "news-and-evidence": 130,
+  "agents-and-policy": 461,
+  "vaults-and-method": 175,
+  "news-and-evidence": 131,
   "startups-and-strategy": 324,
-  "graphs-and-knowledge": 59,
+  "graphs-and-knowledge": 60,
   "site-and-engineering": 213
  },
  "vocabulary": [
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     69
+     70
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 75
+   "count": 76
   },
   {
    "id": "ai-governance",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     7
+     8
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "client-side",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     10
+     11
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 87
+   "count": 88
   },
   {
    "id": "provenance",
@@ -1214,7 +1214,7 @@
    "absorbs": [
     [
      "provenance",
-     51
+     52
     ],
     [
      "evidence",
@@ -1237,7 +1237,7 @@
      7
     ]
    ],
-   "count": 72
+   "count": 73
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1255,14 +1255,14 @@
     ],
     [
      "semantic-graphs",
-     5
+     6
     ],
     [
      "ontology",
-     6
+     7
     ]
    ],
-   "count": 64
+   "count": 65
   },
   {
    "id": "vault-design",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   750,
+   752,
    "format"
   ],
   [
@@ -2769,7 +2769,7 @@
   ],
   [
    "ciso",
-   7
+   8
   ],
   [
    "citizen-developer",
@@ -3353,7 +3353,7 @@
   ],
   [
    "design",
-   19
+   20
   ],
   [
    "design-agent",
@@ -3909,7 +3909,7 @@
   ],
   [
    "git",
-   5
+   6
   ],
   [
    "github-actions",
@@ -5273,7 +5273,7 @@
   ],
   [
    "pictures",
-   3
+   5
   ],
   [
    "pilates",
@@ -5485,7 +5485,7 @@
   ],
   [
    "prototype",
-   5
+   6
   ],
   [
    "prov",
@@ -5757,7 +5757,7 @@
   ],
   [
    "research",
-   14
+   15
   ],
   [
    "researchers",
@@ -5969,7 +5969,7 @@
   ],
   [
    "send",
-   19
+   20
   ],
   [
    "send-sgit-ai",
@@ -6653,7 +6653,7 @@
   ],
   [
    "versions",
-   3
+   4
   ],
   [
    "vex",
@@ -7255,7 +7255,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 656,
+   "analysis": 658,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7266,10 +7266,77 @@
  },
  "raw_tags": {
   "distinct": 1569,
-  "uses": 6946,
+  "uses": 6963,
   "singletons": 868
  },
  "articles": {
+  "security-that-people-can-use": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Building with agents 3",
+   "tags": [
+    "synthetic-users",
+    "threat-modelling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2299,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "What happens, and not what you wish",
+    "Design is how it works",
+    "You need a short loop",
+    "A secret looks like any other file",
+    "What the studies say",
+    "It can be rational to ignore us",
+    "What this means for the pictures",
+    "We already use it",
+    "The test that is missing",
+    "For a security team",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "a-picture-that-carries-knowledge": {
+   "desk": "vaults",
+   "desk2": null,
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 8",
+   "tags": [
+    "fractal-semantic-graphs",
+    "provenance",
+    "encryption-and-keys"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1962,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "Where this article comes from",
+    "Pictures can hold a lot",
+    "The words come with it",
+    "What you see is what is there",
+    "Each version points to the one before it",
+    "Can git keep them?",
+    "It can carry a workflow",
+    "Provenance that travels",
+    "When it is not a picture",
+    "Try it",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "v0-14-what-we-learned": {
    "desk": "security",
    "desk2": "news",
