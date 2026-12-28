@@ -10,7 +10,7 @@
 
 # "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
 
 ***Abstract:** We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.*
 

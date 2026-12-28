@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.
-version: v999.0.0
+version: v0.15.3
 license: https://creativecommons.org/licenses/by/4.0/
 tags: brief, skills, agents, repositories, pictures, encryption, sharing, open-format, article
 status: published
