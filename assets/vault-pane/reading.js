@@ -20,9 +20,9 @@ const r1 = x => Math.round(x * 10) / 10
 /** How far, in words. */
 export const depthWords = d => d >= 0.9 ? 'read it all' : d >= 0.6 ? 'read most of it' : d >= 0.3 ? 'read a third of it' : d > 0.05 ? 'glanced at it' : 'opened it'
 
-/** One page: its reads summed up, or null when it was never read here. */
-export function summary(path) {
-    const rs = reads().filter(e => e.path === path).sort((a, b) => String(a.at).localeCompare(String(b.at)))
+/** One page: its reads summed up, or null when it was never read here. With `before` (ms), only the reads that began before then. */
+export function summary(path, before = Infinity) {
+    const rs = reads().filter(e => e.path === path && !(Date.parse(e.at) >= before)).sort((a, b) => String(a.at).localeCompare(String(b.at)))
     if (!rs.length) return null
     const last = rs[rs.length - 1]
     const rated = rs.filter(e => e.rating).pop()

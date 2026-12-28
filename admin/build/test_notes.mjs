@@ -128,7 +128,12 @@ try {
     check((await notes())[0].kind === 'done' && !(await listed('/articles/the-site-is-an-inbox.html')), 'Done from the Reading tab folds the page away')
     await pg.click('#vault-tab-page'); await wait(100); await pg.click('#notes-here li.note[data-kind=done] .x'); await wait(200)
     // the pane stays open from page to page (001)
+    // the pane comes late here, after the meter has logged this visit: the visit itself is not a read before now
+    const slow = r => setTimeout(() => r.continue().catch(() => {}), 2500)
+    await pg.route('**/assets/vault-pane/reading.js*', slow)
     await pg.goto(B + 'articles/the-vault-is-live.html'); await pg.waitForSelector('#sgit-vault-pane', { timeout: 20000 }); await wait(600)
+    await pg.unroute('**/assets/vault-pane/reading.js*', slow)
+    check(await pg.evaluate(() => (JSON.parse(localStorage.getItem('sgit.meter.v1') || '{"log":[]}').log || []).some(e => e.path === location.pathname)), 'the meter has this visit in its log before the pane is drawn')
     check(await pg.evaluate(() => document.documentElement.classList.contains('vault-open') && document.getElementById('vault-tab-page').getAttribute('aria-selected') === 'true'), 'the pane stays open on the next page, on the same tab')
     check(/Not read in this browser/.test(await text('#page-known')) && (await pg.evaluate(() => document.querySelectorAll('#notes-here li.note').length)) === 0, 'the next page shows its own record: not read here, no notes')
     await pg.click('#sgit-vault-pane .close'); await pg.goto(B + 'articles/the-site-is-an-inbox.html'); await pg.waitForSelector('#sgit-vault-pane', { timeout: 20000 }); await wait(400)

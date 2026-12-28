@@ -413,7 +413,8 @@ export function mount() {
     }
     /** What this browser knows about the page: its reads from the meter, and the decision at it. */
     function renderKnown() {
-        const s = R.summary(location.pathname), d = N.decisionFor(location.pathname)
+        // the meter logs this visit while the page loads, sometimes before the pane is drawn: it is not a read before now
+        const s = R.summary(location.pathname, performance.timeOrigin), d = N.decisionFor(location.pathname)
         const when = at => String(at || '').slice(0, 16).replace('T', ' ')
         put(lists.known,
             d ? h('span', { class: 'decision' }, N.kindLabel(d.kind)) : null,
