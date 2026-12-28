@@ -3,8 +3,8 @@ title: "My article became the rules of the project: nine principles, what each o
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line "for the work" is the important one, and how you can do the same with something that you already wrote.
-version: v0.14.407
+summary: Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates SGit Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line "for the work" is the important one, and how you can do the same with something that you already wrote.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, principles, specification, github, send, identity, security, way-of-working, threat-model, article
 status: published
@@ -16,7 +16,7 @@ status: published
 
 ## In short {#in-short}
 
-- **An article became the rules.** It took eleven minutes, and every agent on Send now reads them first.
+- **An article became the rules.** It took eleven minutes, and every agent on SGit Send now reads them first.
 - **Each principle got a second line,** "for the work". It says what to do, and what not to do.
 - **The page came back better.** The security agent found what was not quite true, and named four more risks.
 - **It is already used.** A design was measured against the nine, and a sentence on the live site was found that was about to stop being true.
@@ -26,11 +26,11 @@ status: published
 
 [One person, many identities](/articles/one-person-many-identities.html) was released at 16:45 UTC on 27 December. It has nine principles, and I wrote it for people.
 
-Then I asked the agent that coordinates the work on [Send](https://send.sgit.ai/) to read the article in detail, and to put its core ideas at the top of the principles of the project.
+Then I asked the agent that coordinates the work on [SGit Send](https://send.sgit.ai/) to read the article in detail, and to put its core ideas at the top of the principles of the project.
 
 !shot ar-evening.webp | images/ | Two hours: from an article to rules, to a review, to a design that follows them. | 1600 | figure
 
-By 16:57 there was a page, [the principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). It starts with an instruction: "Every agent that works on Send reads this page before it takes a task, on any account." And it says what to do with a disagreement. If a plan goes against a principle, you say so on the issue before you build.
+By 16:57 there was a page, [the principles of SGit Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). It starts with an instruction: "Every agent that works on Send reads this page before it takes a task, on any account." And it says what to do with a disagreement. If a plan goes against a principle, you say so on the issue before you build.
 
 It is a file in the same place as the work. So it has a history, it has an address, and an agent that starts tomorrow with no memory of yesterday reads it too.
 
@@ -67,7 +67,7 @@ The second one was the start of something. Hours later there was a design for it
 
 Rules are interesting when something is different because of them. Here is what I could find in the files:
 
-- **The user area.** A design was there already, made before the page. It was [brought in line](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-605/work/cl-2.send.conductor/README.md) with the principles, one by one, in a table. It now has "Take it with me, as one file". Somebody with many files sees a search, and somebody new doesn't. And it says what is still open: there is no place yet for the language of each identity. In the same night [Send v0.2.33 and v0.2.34](https://send.sgit.ai/versions/) went live, with no words to remember, and with an identity that you can take with you as one file.
+- **The user area.** A design was there already, made before the page. It was [brought in line](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-605/work/cl-2.send.conductor/README.md) with the principles, one by one, in a table. It now has "Take it with me, as one file". Somebody with many files sees a search, and somebody new doesn't. And it says what is still open: there is no place yet for the language of each identity. In the same night [SGit Send v0.2.33 and v0.2.34](https://send.sgit.ai/versions/) went live, with no words to remember, and with an identity that you can take with you as one file.
 - **A sentence that was about to stop being true.** On 27 December our site said that your private key is kept in a form that no page can copy out. It was true then. For an identity that can leave as a file it is not, and that came hours later. An agent that was only translating pages into Portuguese [found that](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-581/work/cl-2.send.conductor/bounty/README.md), because it compared the page with the code and with principle 7.
 - **A new piece of work.** [Issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605) got one more part, for the identity that leaves as one file, with its boxes to tick.
 - **The next plan.** The one for [films, pictures and documents to sign](https://github.com/SovereignWebsite/Issues__Send/issues/611) starts by saying that it follows the principles, and it uses number 9 to decide what stands beside a button.

@@ -4,7 +4,7 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We now have a way to send files and secrets that is free, open source and has no lock-in, so it is time to take it to market. I wanted to start from the end, with the people who have the problem, and we looked for them. What we found changes the plan. In public forums, people ask how to receive something safely from a client more than they ask how to send it. So the thing to lead with is a drop box that any website can have, with a public key behind it. There is a working prototype with five sites, ours included. This is also a map of ten use cases, the four ways that a file can reach the owner, what I would not go after, and how somebody who takes a copy becomes a customer.
-version: v0.14.398
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, use-cases, go-to-market, drop-box, public-keys, msp, subject-access-request, security-txt, forks, open-source, article
 status: published
@@ -81,7 +81,7 @@ If the third one works, a small company can have its own drop box with no server
 
 There is another way to carry files, and it needs no storage at all: the picture itself.
 
-Send already puts a password in a picture. With public keys we can go a lot further, because the picture no longer has to survive everything that a chat does to it. It only has to arrive as it was sent. So we tried it: **30 MB of files, encrypted, in one picture.** It took about a second to make, and the files came back bit for bit.
+SGit Send already puts a password in a picture. With public keys we can go a lot further, because the picture no longer has to survive everything that a chat does to it. It only has to arrive as it was sent. So we tried it: **30 MB of files, encrypted, in one picture.** It took about a second to make, and the files came back bit for bit.
 
 !shot sfu-picture.webp | images/ | A photo on top, and under it the files, encrypted. This one carries 3 MB. | medium | figure
 
@@ -98,7 +98,7 @@ And each time that somebody uses it, one more person has a public key. That is w
 
 We should be using this everywhere, and we are closer than I thought. **[The contact page of RiskMandate](https://riskmandate.ai/contact.html) already does it for messages.** What you type is encrypted in your browser to a public key, and goes into a write-only box in an encrypted vault.
 
-Then we checked ten of our websites. One of them, Send, has a [security.txt](https://send.sgit.ai/.well-known/security.txt), the standard file that says where to report a weakness. The other nine do not, and that includes RiskMandate and this newsroom. None of the ten lets a visitor drop a file for us.
+Then we checked ten of our websites. One of them, SGit Send, has a [security.txt](https://send.sgit.ai/.well-known/security.txt), the standard file that says where to report a weakness. The other nine do not, and that includes RiskMandate and this newsroom. None of the ten lets a visitor drop a file for us.
 
 So this is the order that I would like:
 
@@ -169,7 +169,7 @@ These are three first messages, for me to change and send:
 
 ## What this does not claim {#limits}
 
-- **It is not ready for real papers.** Send is a beta, and [its own site](https://send.sgit.ai/) is careful about what to use it for. The security review comes before accountants do.
+- **It is not ready for real papers.** SGit Send is a beta, and [its own site](https://send.sgit.ai/) is careful about what to use it for. The security review comes before accountants do.
 - **A box on a website trusts that website.** Whoever controls the page can read what you type in it. That is true of every form.
 - **This is not legal advice.** The US rule has exceptions, and a company with duties needs its own answer.
 - **We could not read everything.** Reddit, AccountingWeb and the UK's data regulator did not open for our agents. One evening of searches is a start.

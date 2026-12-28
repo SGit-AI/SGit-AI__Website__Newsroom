@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-27 | minor | 1,494 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`6fd664556`](https://github.com/SGit-AI/SGit-AI__Website/commit/6fd664556f4a829abddce5c648072ba29ce5937b) | [what changed](the-cloud-is-the-message/v1.1.0.md) · [current](../the-cloud-is-the-message.md) |
-| **v1.0.1** | 2026-12-26 | patch | 1,494 | front matter only (the text is unchanged) | [`f6c94422d`](https://github.com/SGit-AI/SGit-AI__Website/commit/f6c94422d54cb85e11b3475c3764b87a9e0cd616) | [what changed](the-cloud-is-the-message/v1.0.1.md) |
-| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | [`e52beee67`](https://github.com/SGit-AI/SGit-AI__Website/commit/e52beee676df2af27081f046eed76a4ee6232f0e) |  |
+| **v1.1.0** | 2026-12-27 | minor | 1,494 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`5978ca09d`](https://github.com/SGit-AI/SGit-AI__Website/commit/5978ca09db5823de93e9576277dbe53e566074b0) | [what changed](the-cloud-is-the-message/v1.1.0.md) · [current](../the-cloud-is-the-message.md) |
+| **v1.0.1** | 2026-12-26 | patch | 1,494 | front matter only (the text is unchanged) | [`2be4e46f9`](https://github.com/SGit-AI/SGit-AI__Website/commit/2be4e46f9456af0350d73a520447018caa957556) | [what changed](the-cloud-is-the-message/v1.0.1.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,494 | first published | [`ee336c841`](https://github.com/SGit-AI/SGit-AI__Website/commit/ee336c841d40fe39334385861bcf89ce1d8ce01e) |  |
 
 [← Back to the article](../the-cloud-is-the-message.md) · [All articles](../index.md)
 

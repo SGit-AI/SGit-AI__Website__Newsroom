@@ -1,6 +1,6 @@
 # "Security that people can use: a secret looks just like the lunch menu, and that is a design problem", sgit.ai
 
-> As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
+> As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
 
 *Source: <https://newsroom.sgit.ai/articles/security-that-people-can-use.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,9 +10,9 @@
 
 # "Security that people can use: a secret looks just like the lunch menu, and that is a design problem"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/security-that-people-can-use.md) · [newsroom v0.15.1](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/security-that-people-can-use.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
 
-***Abstract:** As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.*
+***Abstract:** As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.*
 
 Two doors. People walk around one of them. Made with Nano Banana 3.
 
@@ -101,7 +101,7 @@ The third one is a rule for us. We draw a small pattern for each key, and it is 
 
 ## We already use it
 
-This is not only an idea. In the Send project I wanted a place where I could write to an agent, which we call an append lane. Normally that is a page of instructions, with a long key to copy and an address to paste.
+This is not only an idea. In the [SGit Send](https://send.sgit.ai/) project I wanted a place where I could write to an agent, which we call an append lane. Normally that is a page of instructions, with a long key to copy and an address to paste.
 
 Two pictures went through the chat, and that was the whole setup.
 
@@ -161,6 +161,10 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#security-t
 ### Builds on
 
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
+
+### Continued by
+
+- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

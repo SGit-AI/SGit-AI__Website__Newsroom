@@ -10,16 +10,18 @@
 
 # Versions of: Where Send fits
 
-4 published versions of [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../where-send-fits.md). The current one is **v1.3.0**.
+6 published versions of [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](../where-send-fits.md). The current one is **v1.4.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-24 | minor | 2,498 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`19dd989c1`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd989c1068218fd31ddfc8669b0961f7f108c2) | [what changed](where-send-fits/v1.3.0.md) · [current](../where-send-fits.md) |
-| **v1.2.0** | 2026-12-20 | minor | 2,476 | +624 / −6 words; 4 changed, 22 added, 1 removed paragraphs | [`eac9ef4a8`](https://github.com/SGit-AI/SGit-AI__Website/commit/eac9ef4a84b415b0669b2a6dac6e28384bc905c0) | [what changed](where-send-fits/v1.2.0.md) |
-| **v1.1.0** | 2026-12-20 | minor | 1,858 | +48 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`153e26c94`](https://github.com/SGit-AI/SGit-AI__Website/commit/153e26c949d3aeebc2b9aaee0cfabbf05d504f3f) | [what changed](where-send-fits/v1.1.0.md) |
-| **v1.0.0** | 2026-12-19 | published | 1,810 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) |  |
+| **v1.4.0** | 2026-12-28 | minor | 2,500 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | this release | [what changed](where-send-fits/v1.4.0.md) · [current](../where-send-fits.md) |
+| **v1.3.0** | 2026-12-24 | minor | 2,498 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7e857413c`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e857413c2e46c9329cad0f05f02b2901a112aba) | [what changed](where-send-fits/v1.3.0.md) |
+| **v1.2.0** | 2026-12-20 | minor | 2,476 | +624 / −6 words; 4 changed, 22 added, 1 removed paragraphs | [`5fa26130f`](https://github.com/SGit-AI/SGit-AI__Website/commit/5fa26130ffddd98b2c3eed5addac31156fe7b058) | [what changed](where-send-fits/v1.2.0.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,858 | +48 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`f220a14bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/f220a14bd1643460b5840ec0183049fdaa4f5754) | [what changed](where-send-fits/v1.1.0.md) |
+| **v1.0.1** | 2026-12-19 | patch | 1,810 | front matter only (the text is unchanged) | [`9d4ce171a`](https://github.com/SGit-AI/SGit-AI__Website/commit/9d4ce171a62be4bfb1aecde2fd123d7248c7260b) | [what changed](where-send-fits/v1.0.1.md) |
+| **v1.0.0** | 2026-12-19 | published | 1,810 | first published | [`f91b08731`](https://github.com/SGit-AI/SGit-AI__Website/commit/f91b08731ef9f918f693b4c49dd5442ee4a5e255) |  |
 
 [← Back to the article](../where-send-fits.md) · [All articles](../index.md)
 

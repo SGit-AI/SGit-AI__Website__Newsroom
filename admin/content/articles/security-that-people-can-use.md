@@ -3,8 +3,8 @@ title: "Security that people can use: a secret looks just like the lunch menu, a
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
-summary: As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
-version: v0.15.1
+summary: As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: usability, security, design, ciso, pictures, send, research, article
 status: published
@@ -97,7 +97,7 @@ The third one is a rule for us. We draw a small pattern for each key, and it is 
 
 ## We already use it {#lane}
 
-This is not only an idea. In the Send project I wanted a place where I could write to an agent, which we call an append lane. Normally that is a page of instructions, with a long key to copy and an address to paste.
+This is not only an idea. In the [SGit Send](https://send.sgit.ai/) project I wanted a place where I could write to an agent, which we call an append lane. Normally that is a page of instructions, with a long key to copy and an address to paste.
 
 !shot us-lane.webp | images/ | Two pictures went through the chat, and that was the whole setup. | 1600 | figure
 

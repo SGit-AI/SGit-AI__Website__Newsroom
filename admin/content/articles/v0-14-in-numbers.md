@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Version 0.14 of this newsroom ran from 30 October to 28 December 2026. In sixty days it published 430 new articles, about 680,000 words, in 408 releases. This is the map of what they were about, in five parts: a book and a conference, sites that people own, how agents are governed, health and work, and a way to send encrypted files that ends in keys and identities. It gives a few articles to start with in each part, and then the numbers: when we published, how long the articles are, how they connect, and how v0.14 compares with the two versions before it. What we learned on the way is in a second article.
-version: v0.14.409
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: newsroom, releases, data, agents, reading-list, article
 status: published
@@ -15,7 +15,7 @@ status: published
 ## In short {#in-short}
 
 - **430 new articles in sixty days,** about 680,000 words, in 408 releases.
-- **Five parts:** a book and a conference, sites that you own, governing agents, health and work, and Send with its keys.
+- **Five parts:** a book and a conference, sites that you own, governing agents, health and work, and SGit Send with its keys.
 - **Shorter than before.** The median article has 1,475 words. In v0.12 it had 1,824.
 - **1,663 figures,** and every article has a graph of its argument.
 - **If you have ten minutes,** each part below has a place to start.
@@ -73,7 +73,7 @@ This part is about people. It is the same work, used for something that is not a
 
 ## Part 5: a picture, a key, and who you are {#send}
 
-The end of December went to one product, [Send](https://send.sgit.ai/). It began as a question about QR codes, and it ended with identities.
+The end of December went to one product, [SGit Send](https://send.sgit.ai/). It began as a question about QR codes, and it ended with identities.
 
 - **Start with** [Send has its first release](/articles/send-0-2-the-first-release.html).
 - [The rocket's cloud is the message](/articles/the-cloud-is-the-message.html): four greetings that you can open from a screenshot.

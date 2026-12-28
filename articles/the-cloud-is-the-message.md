@@ -123,7 +123,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 ### Builds on
 
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 ### Continued by
 

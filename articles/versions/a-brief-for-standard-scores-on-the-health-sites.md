@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,210 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`827b58d8d`](https://github.com/SGit-AI/SGit-AI__Website/commit/827b58d8d76ab42253a8670d89c853a32bfce319) | [what changed](a-brief-for-standard-scores-on-the-health-sites/v1.1.0.md) · [current](../a-brief-for-standard-scores-on-the-health-sites.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,210 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`5c33f05cd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5c33f05cda79683f7ea106e4b29d3b7dd62d2a79) | [what changed](a-brief-for-standard-scores-on-the-health-sites/v1.1.0.md) · [current](../a-brief-for-standard-scores-on-the-health-sites.md) |
 | **v1.0.0** | 2026-12-17 | published | 2,210 | first published | [`2473eb9f3`](https://github.com/SGit-AI/SGit-AI__Website/commit/2473eb9f3ff7accc5e2d06422d1e878621c3480c) |  |
 
 [← Back to the article](../a-brief-for-standard-scores-on-the-health-sites.md) · [All articles](../index.md)

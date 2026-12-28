@@ -4,7 +4,7 @@ date: 2026-12-21
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Yesterday the newsroom built a strip that carries a secret through JPEG and resizing. Today ChatGPT took that article and answered a different question. Not how the bytes survive, but how the person who receives the picture knows what it is and what to do. It sent back a package of 134 files: an offline app with four views, a guide, an eight-page article, a nine-slide deck, ten cards, 74 artworks in 23 designs, four earlier studies and a test record. Each card has a title, one line of next action, an illustration whose colours carry bytes, opening instructions and a small reading strip. There are five jobs a card can do, a Discreet label that hides the purpose, and two ways to open it, offline or through a website concept that is not live. It uses sample data only, no encryption, and no error correction. Here is what it made, shown screen by screen, and how it fits with our strip.
-version: v0.14.386
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sg-send, qr-codes, design, images, chatgpt, ux, secrets, prototype, data-visualisation, article
 status: published
@@ -234,7 +234,7 @@ Later the same day I was questioned about all of this on a voice call, in [a sec
 - My message of 21 December 2026, with the SG/Send transfer of the package (the transfer link is not published).
 - The package itself: SGit-Send-Guide.md, Checks/Results.md, the cards, artwork, boards, the four studies, the PDF article and the deck, by ChatGPT, 21 December 2026.
 - [A QR code for copy and paste](/articles/a-qr-code-for-copy-and-paste.html): the newsroom's secret strip and its tests, which the package names as its starting point.
-- [Move the QR code, not the key](/articles/move-the-qr-code-not-the-key.html) and [a secret is a QR code](/articles/a-secret-is-a-qr-code.html): the earlier pieces on QR codes in Send.
+- [Move the QR code, not the key](/articles/move-the-qr-code-not-the-key.html) and [a secret is a QR code](/articles/a-secret-is-a-qr-code.html): the earlier pieces on QR codes in SGit Send.
 - [Gmail: delegate access to your account](https://support.google.com/mail/answer/138350?hl=en), cited in the guide.
 - [Google Account recovery](https://support.google.com/accounts/answer/41078?hl=en), cited in the guide.
 - [OWASP Forgot Password Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html), cited in the guide.

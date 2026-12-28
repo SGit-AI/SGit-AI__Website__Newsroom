@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.
-version: v0.14.409
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: data-classification, usable-security, pictures, governance, signatures, send, prototype, agents, article
 status: published
@@ -167,7 +167,7 @@ The first three steps are useful without any of the others. A folder where each 
 
 - **It is a prototype, and nobody has reviewed its security.** Please use made-up files and names.
 - **The label is signed, and not encrypted.** The prototype doesn't carry the file, and it doesn't lock anything.
-- **It is not part of Send today.** Send can lock a file for a person. These two would have to be joined.
+- **It is not part of SGit Send today.** SGit Send can lock a file for a person. These two would have to be joined.
 - **A label doesn't stop anybody.** It helps a person who wants to do the right thing. The lock is what stops the others.
 - **"A newer version" is what your browser has seen.** The address where everybody can look is a design.
 - **It checks if the front was changed, and not if it is true.** Somebody can choose the wrong class and sign it.

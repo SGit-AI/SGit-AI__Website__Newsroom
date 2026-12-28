@@ -5,7 +5,7 @@
   {
    "id": "top",
    "label": "The opening",
-   "words": 319,
+   "words": 320,
    "line": "I want Send to share QR codes on a known site, not links with the key after the #.",
    "para": "I want Send to move away from the # in its links: the key there reaches history, chats and screenshots. Instead, give someone the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
    "by": "newsroom.writer"
@@ -13,7 +13,7 @@
   {
    "id": "in-short",
    "label": "In short",
-   "words": 167,
+   "words": 171,
    "line": "Move QR codes, not keys: seal to public keys, drop the code on a site.",
    "para": "The # keeps the key from the server and nothing else. A QR code can carry a public key, an ID or a sealed secret; with PKI no key travels. It works on pki.sgit.ai, it fits, and it is a brand.",
    "by": "newsroom.writer"
@@ -21,7 +21,7 @@
   {
    "id": "fragment",
    "label": "What the # protects, and what it does not",
-   "words": 248,
+   "words": 249,
    "line": "The # keeps the key from the server, not from history, chats or extensions.",
    "para": "The URI standard keeps the fragment in the browser, so the key never reaches the server. But the whole link sits in history, chat logs that previews crawl, screenshots, extensions with the tabs permission and page scripts. There, the key is the file.",
    "by": "newsroom.writer"
@@ -29,9 +29,9 @@
   {
    "id": "visibility",
    "label": "The visibility problem",
-   "words": 133,
+   "words": 134,
    "line": "Long, opaque links are messy and teach people to click them.",
-   "para": "A Send link is a long line of random characters that breaks in chats and says nothing about what it is. A QR code is honest about being an object you move and open on a short, known site.",
+   "para": "A SGit Send link is a long line of random characters that breaks in chats and says nothing about what it is. A QR code is honest about being an object you move and open on a short, known site.",
    "by": "newsroom.writer"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "flow",
    "label": "The site, plus a QR code",
-   "words": 170,
+   "words": 171,
    "line": "Publish a key, seal to it, send the site and the code, drop it, open it.",
    "para": "Instead of a link, send two things: the website and the QR code. Any channel in between sees an address anyone may know and ciphertext sealed to one key, so any channel can carry it.",
    "by": "newsroom.writer"
@@ -61,9 +61,9 @@
   {
    "id": "works",
    "label": "What already works",
-   "words": 274,
+   "words": 275,
    "line": "pki.sgit.ai already opens QR images you drop or paste, and handed our CRM a key.",
-   "para": "Its QR desk reads dropped, pasted or chosen images, zips and text; messages carry signed expiries and sealed access keys. It still offers a link with the sealed message after the #, which I would make the fallback on Send.",
+   "para": "Its QR desk reads dropped, pasted or chosen images, zips and text; messages carry signed expiries and sealed access keys. It still offers a link with the sealed message after the #, which I would make the fallback on SGit Send.",
    "by": "newsroom.writer"
   },
   {
@@ -77,9 +77,9 @@
   {
    "id": "brand",
    "label": "Brand and usability",
-   "words": 157,
-   "line": "Make the QR code the thing you share on Send, every time.",
-   "para": "Services that move keys in QR codes use them for one step. Send could use them for every key, file and secret, with a label, a frame and a mark: a visual identity and a better experience than random characters.",
+   "words": 158,
+   "line": "Make the QR code the thing you share on SGit Send, every time.",
+   "para": "Services that move keys in QR codes use them for one step. SGit Send could use them for every key, file and secret, with a label, a frame and a mark: a visual identity and a better experience than random characters.",
    "by": "newsroom.writer"
   },
   {
@@ -93,16 +93,16 @@
   {
    "id": "build",
    "label": "What I would like built",
-   "words": 170,
+   "words": 172,
    "line": "QR first, drop and paste, seal to keys, compact envelope, retire keys in links.",
-   "para": "Five steps in order: QR as the default share; the QR desk on Send; sealing file keys to public keys; the compact envelope; keys in links kept only as a marked fallback. All beta, a wish, not dated.",
+   "para": "Five steps in order: QR as the default share; the QR desk on SGit Send; sealing file keys to public keys; the compact envelope; keys in links kept only as a marked fallback. All beta, a wish, not dated.",
    "by": "newsroom.writer"
   },
   {
    "id": "limits",
    "label": "What this does not claim",
-   "words": 104,
-   "line": "A brief: Send does not share by QR code yet; sizes partly estimated.",
+   "words": 105,
+   "line": "A brief: SGit Send does not share by QR code yet; sizes partly estimated.",
    "para": "What works runs on pki.sgit.ai. Compact envelope sizes are estimates; capacities are maximums; browser behaviours come from documentation; sealing moves the risk to the recipient's private key.",
    "by": "newsroom.writer"
   },
@@ -111,7 +111,7 @@
    "label": "Where this comes from",
    "words": 131,
    "line": "My memo, the URI standard, MDN, Slack, Chrome, Thonky, NCSC, pki.sgit.ai.",
-   "para": "My voice memo of 20 December 2026, the standards and browser documentation, QR capacity tables, the NCSC on quishing, pki.sgit.ai's pages and code, and our earlier articles on QR codes, Sealed and Send. Ours now opens with the follow-up, a QR code for copy and paste.",
+   "para": "My voice memo of 20 December 2026, the standards and browser documentation, QR capacity tables, the NCSC on quishing, pki.sgit.ai's pages and code, and our earlier articles on QR codes, Sealed and SGit Send. Ours now opens with the follow-up, a QR code for copy and paste.",
    "by": "newsroom.writer"
   }
  ]

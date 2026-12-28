@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Version 0.14 closes after sixty days, 430 articles and 408 releases. This is what we learned, with what happened, what we changed, and where you can read more. A rule that is only written down breaks. A session ends, and what was not in a file is lost. Fix the pipeline, and not the release. An article can start a project. The easy mistakes are the ones about our own work. And under many of these there is one question, which is where the next version starts, of who did this and who allowed it.
-version: v0.14.409
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: newsroom, releases, lessons, agents, data, identity, article
 status: published
@@ -69,7 +69,7 @@ A check that is red for the wrong reason has a second cost. People and agents le
 An article can look like the end of something. In December it was the start, several times:
 
 - I wrote about [a QR code for copy and paste](/articles/a-qr-code-for-copy-and-paste.html), and ChatGPT [built it from the article](/articles/the-image-is-the-invitation.html).
-- Four articles about Send came before [its first release](/articles/send-0-2-the-first-release.html).
+- Four articles about SGit Send came before [its first release](/articles/send-0-2-the-first-release.html).
 - [One person, many identities](/articles/one-person-many-identities.html) became [the rules of the project](/articles/my-article-became-the-rules.html) in eleven minutes, and an agent found four risks in it.
 
 **What we do now:** write the idea so that a person enjoys it and an agent can build it. It is the same text.
@@ -90,7 +90,7 @@ Articles became shorter too. The median went from 1,824 words in v0.12 to 1,475,
 
 ## 9. Output is not use {#use}
 
-430 articles and 408 releases are numbers about us. The same was true for Send. In six days it had [368 tasks and 146 pull requests](/articles/six-days-of-github-issues.html), and the numbers of people were still small. **Those are the ones that matter.**
+430 articles and 408 releases are numbers about us. The same was true for SGit Send. In six days it had [368 tasks and 146 pull requests](/articles/six-days-of-github-issues.html), and the numbers of people were still small. **Those are the ones that matter.**
 
 The other limit is me. Agents can make more than one person can read and decide. The answer can't be that I read faster. Part of it is that the decision goes to somebody else, with a clear limit, and with a record that I can check.
 

@@ -10,7 +10,7 @@
 
 # "Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.0.0](versions/send-0-2-the-first-release.md) · [newsroom v0.14.399](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.1.0, 3 versions](versions/send-0-2-the-first-release.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
 
 ***Abstract:** Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.*
 
@@ -18,7 +18,7 @@ A file, some photos and a key, folded into one paper bird. Made with Nano Banana
 
 ## In short
 
-- **The first release of Send is live:** v0.2.0, on 25 December. Today it is at v0.2.5.
+- **The first release of SGit Send is live:** v0.2.0, on 25 December. Today it is at v0.2.5.
 - **You drop something, and you get a picture.** The picture opens what you sent.
 - **A file of up to 20 MB goes inside the picture itself,** with no account and no server.
 - **Photos lose their hidden data on the way,** such as the place where they were taken.
@@ -62,7 +62,7 @@ This is a small thing in the release, and it matters. A photo from a phone can s
 
 A test photo, and what it says about you. The place in it is a square in Lisbon.
 
-When you send a photo with Send, that is taken off before the photo is encrypted, and you see what is taken off. You can also [use the tool alone](https://send.sgit.ai/tools/photo-data/), for any photo. It does not load a map, because a map would tell somebody else the place.
+When you send a photo with SGit Send, that is taken off before the photo is encrypted, and you see what is taken off. You can also [use the tool alone](https://send.sgit.ai/tools/photo-data/), for any photo. It does not load a map, because a map would tell somebody else the place.
 
 ## What arrives is shown, and does not run
 
@@ -81,7 +81,7 @@ And there is a rule on that page that I would like to see in more places: what y
 
 ## What the site says about itself
 
-Send has a public list of [what works and what does not](https://send.sgit.ai/about/reality/), with the test behind each line.
+SGit Send has a public list of [what works and what does not](https://send.sgit.ai/about/reality/), with the test behind each line.
 
 40 things work, 73 are on trial, 22 are planned and 9 are not there.
 
@@ -96,14 +96,14 @@ The site began in October, and then it waited. Its version history has 6 version
 
 ## What comes next
 
-Today you send something, and then what? That was always the weak part of Send. You close the page, and it is gone from your view.
+Today you send something, and then what? That was always the weak part of SGit Send. You close the page, and it is gone from your view.
 
 So next is a place of your own: you sign in, and you have your files, your secrets, what you sent and what you got. With no back end of ours behind it. I wrote down [how that works, and why I think that it is a new way to build applications](applications-with-no-back-end.md).
 
 ## What this does not claim
 
 - **One try is one try.** It was one browser, on a computer, with small files.
-- **The picture is encrypted, and it is not hidden.** Anybody can see that it is a picture from Send.
+- **The picture is encrypted, and it is not hidden.** Anybody can see that it is a picture from SGit Send.
 - **If you lose the six words, nobody can help.** We don't have them.
 - **The limits are the ones of today,** 26 December 2026, and they change often.
 
@@ -123,7 +123,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sen
 
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md) A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 
 ### Continued by

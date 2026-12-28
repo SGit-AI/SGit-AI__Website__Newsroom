@@ -10,7 +10,7 @@
 
 # "Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.1.0, 2 versions](versions/start-with-the-use-case.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · senduse-casesgo-to-marketdrop-boxpublic-keysmspsubject-access-requestsecurity-txtforksopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.2.0, 4 versions](versions/start-with-the-use-case.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · senduse-casesgo-to-marketdrop-boxpublic-keysmspsubject-access-requestsecurity-txtforksopen-sourcearticle
 
 ***Abstract:** We now have a way to send files and secrets that is free, open source and has no lock-in, so it is time to take it to market. I wanted to start from the end, with the people who have the problem, and we looked for them. What we found changes the plan. In public forums, people ask how to receive something safely from a client more than they ask how to send it. So the thing to lead with is a drop box that any website can have, with a public key behind it. There is a working prototype with five sites, ours included. This is also a map of ten use cases, the four ways that a file can reach the owner, what I would not go after, and how somebody who takes a copy becomes a customer.*
 
@@ -87,7 +87,7 @@ If the third one works, a small company can have its own drop box with no server
 
 There is another way to carry files, and it needs no storage at all: the picture itself.
 
-Send already puts a password in a picture. With public keys we can go a lot further, because the picture no longer has to survive everything that a chat does to it. It only has to arrive as it was sent. So we tried it: **30 MB of files, encrypted, in one picture.** It took about a second to make, and the files came back bit for bit.
+SGit Send already puts a password in a picture. With public keys we can go a lot further, because the picture no longer has to survive everything that a chat does to it. It only has to arrive as it was sent. So we tried it: **30 MB of files, encrypted, in one picture.** It took about a second to make, and the files came back bit for bit.
 
 A photo on top, and under it the files, encrypted. This one carries 3 MB.
 
@@ -104,7 +104,7 @@ And each time that somebody uses it, one more person has a public key. That is w
 
 We should be using this everywhere, and we are closer than I thought. **[The contact page of RiskMandate](https://riskmandate.ai/contact.html) already does it for messages.** What you type is encrypted in your browser to a public key, and goes into a write-only box in an encrypted vault.
 
-Then we checked ten of our websites. One of them, Send, has a [security.txt](https://send.sgit.ai/.well-known/security.txt), the standard file that says where to report a weakness. The other nine do not, and that includes RiskMandate and this newsroom. None of the ten lets a visitor drop a file for us.
+Then we checked ten of our websites. One of them, SGit Send, has a [security.txt](https://send.sgit.ai/.well-known/security.txt), the standard file that says where to report a weakness. The other nine do not, and that includes RiskMandate and this newsroom. None of the ten lets a visitor drop a file for us.
 
 So this is the order that I would like:
 
@@ -175,7 +175,7 @@ These are three first messages, for me to change and send:
 
 ## What this does not claim
 
-- **It is not ready for real papers.** Send is a beta, and [its own site](https://send.sgit.ai/) is careful about what to use it for. The security review comes before accountants do.
+- **It is not ready for real papers.** SGit Send is a beta, and [its own site](https://send.sgit.ai/) is careful about what to use it for. The security review comes before accountants do.
 - **A box on a website trusts that website.** Whoever controls the page can read what you type in it. That is true of every form.
 - **This is not legal advice.** The US rule has exceptions, and a company with duties needs its own answer.
 - **We could not read everything.** Reddit, AccountingWeb and the UK's data regulator did not open for our agents. One evening of searches is a start.
@@ -203,17 +203,17 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#start-
 
 ### Builds on
 
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
-- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
+- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) SGit Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
 - [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](what-sealed-opens-up.md) Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.
 - [Pay the project: why open source projects with millions of users should sell smaller, signed and maintained versions of themselves, why companies pay people to work on open source instead of paying the project, and how the same model reaches skills, standards, books and songs](pay-the-project.md) Companies pay people to work on open source instead of paying the project. Popular projects should sell smaller, signed, maintained builds of themselves.
 
 ### Continued by
 
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
-- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
+- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) SGit Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
 - [What Sealed opens up: once anyone can seal a secret to a public key from a web page, a company can publish one and be reached safely, for vulnerability reports, whistleblowing and messages to public bodies, as a white-label service on its own domain, or from a repository anyone can clone and host](what-sealed-opens-up.md) Once anyone can seal to a public key from a web page, a company can be reached safely: reports, whistleblowing, white label, a clone.
 
 [All articles](index.md) · [All graphs](graphs.md)

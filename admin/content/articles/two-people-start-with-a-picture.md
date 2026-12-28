@@ -3,8 +3,8 @@ title: "Two people start with a picture: how to share files with no server of ou
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.
-version: v0.14.408
+summary: Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in SGit Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, identity, sharing, google-drive, onboarding, usability, receipts, use-case, article
 status: published
@@ -33,7 +33,7 @@ I want to turn this around. **The first thing that you send is the thing that th
 
 !shot pp-story.webp | images/ | On the left what they see, on the right what happens underneath. Ana and Rui are made up. | 1600 | figure
 
-Ana drops a photo on Send and gets a picture, which she sends in the chat that they use. Rui drops that picture on Send, and he sees the photo. There is no account, and no question.
+Ana drops a photo on SGit Send and gets a picture, which she sends in the chat that they use. Rui drops that picture on SGit Send, and he sees the photo. There is no account, and no question.
 
 He wants to answer. He drops a file, and the page asks him one thing: keep this conversation going? He says yes, and sends his picture back. When Ana opens it, she says yes too, and sends one last picture.
 
@@ -47,7 +47,7 @@ If Ana has done this before with somebody else, the last picture is not needed. 
 
 We have been making pictures that carry encrypted data for some days now, and I wrote about [the cards](/articles/the-cloud-is-the-message.html). The one for letters has a detail that I really like. You can see what is in it.
 
-!shot pp-signs.webp | images/ | Send draws the stamp and the seal today. The fourth sign, for the key page, is a proposal. | 1600 | figure
+!shot pp-signs.webp | images/ | SGit Send draws the stamp and the seal today. The fourth sign, for the key page, is a proposal. | 1600 | figure
 
 - **The stamp is the public key** of the person who wrote it. The same key always has the same pattern.
 - **The red seal is the signature.** If there is no seal, it was not signed.
@@ -98,7 +98,7 @@ I think this is important for anything that we want people to adopt. Each step h
 
 You can do the beginning of this today, for free and with no account:
 
-- **1. Send somebody a photo,** with [Send](https://send.sgit.ai/), as a picture. Use one that you don't mind sharing, because whoever has that picture can open it. In the chat, attach it as a file: when a chat makes a photo smaller, what is inside is lost.
+- **1. Send somebody a photo,** with [SGit Send](https://send.sgit.ai/), as a picture. Use one that you don't mind sharing, because whoever has that picture can open it. In the chat, attach it as a file: when a chat makes a photo smaller, what is inside is lost.
 - **2. Swap cards.** [Write to each other](https://send.sgit.ai/use-cases/write-to-each-other/) starts with your card. Send it, and get theirs back.
 - **3. Write a letter.** Only the browser where their card was made opens it.
 - **4. Compare the number, once, on a call.** That is when you know that there is nobody in between.
@@ -119,12 +119,12 @@ There is one hard point already. When Rui comes back tomorrow, his page can read
 - **A swap in a chat doesn't prove who is there.** Comparing the number does, and the page has to offer it at a good moment.
 - **Google sees something:** that files exist, how large they are, and when they change.
 - **It is for two people.** Groups are another problem.
-- **Send is in beta.**
+- **SGit Send is in beta.**
 
 ## Sources {#sources}
 
 - My messages of 28 December 2026, and the design that came out of them on the same day.
-- Send at v0.2.34: [Write to each other](https://send.sgit.ai/use-cases/write-to-each-other/), [what a letter is and what it proves](https://send.sgit.ai/learn/what-a-letter-proves/), and its [public code](https://github.com/SGit-AI/SGit-AI__Website__Send), with the drawing of the stamp and the seal.
+- SGit Send at v0.2.34: [Write to each other](https://send.sgit.ai/use-cases/write-to-each-other/), [what a letter is and what it proves](https://send.sgit.ai/learn/what-a-letter-proves/), and its [public code](https://github.com/SGit-AI/SGit-AI__Website__Send), with the drawing of the stamp and the seal.
 - The public issues [574](https://github.com/SovereignWebsite/Issues__Send/issues/574), on letters, and [605](https://github.com/SovereignWebsite/Issues__Send/issues/605), on identities.
 - Google, [notifications for changes in Drive](https://developers.google.com/workspace/drive/api/guides/push), which need a web server. That is why the page looks when it is open.
 - The first illustration was made with an image model.

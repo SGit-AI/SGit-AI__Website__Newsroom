@@ -10,7 +10,7 @@
 
 # "v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/v0-14-in-numbers.md) · [newsroom v0.14.409](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleasesdataagentsreading-listarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/v0-14-in-numbers.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleasesdataagentsreading-listarticle
 
 ***Abstract:** Version 0.14 of this newsroom ran from 30 October to 28 December 2026. In sixty days it published 430 new articles, about 680,000 words, in 408 releases. This is the map of what they were about, in five parts: a book and a conference, sites that people own, how agents are governed, health and work, and a way to send encrypted files that ends in keys and identities. It gives a few articles to start with in each part, and then the numbers: when we published, how long the articles are, how they connect, and how v0.14 compares with the two versions before it. What we learned on the way is in a second article.*
 
@@ -19,7 +19,7 @@ Sixty days of articles as a landscape, from a conference hall to a picture with 
 ## In short
 
 - **430 new articles in sixty days,** about 680,000 words, in 408 releases.
-- **Five parts:** a book and a conference, sites that you own, governing agents, health and work, and Send with its keys.
+- **Five parts:** a book and a conference, sites that you own, governing agents, health and work, and SGit Send with its keys.
 - **Shorter than before.** The median article has 1,475 words. In v0.12 it had 1,824.
 - **1,663 figures,** and every article has a graph of its argument.
 - **If you have ten minutes,** each part below has a place to start.
@@ -77,7 +77,7 @@ This part is about people. It is the same work, used for something that is not a
 
 ## Part 5: a picture, a key, and who you are
 
-The end of December went to one product, [Send](https://send.sgit.ai/). It began as a question about QR codes, and it ended with identities.
+The end of December went to one product, [SGit Send](https://send.sgit.ai/). It began as a question about QR codes, and it ended with identities.
 
 - **Start with** [Send has its first release](send-0-2-the-first-release.md).
 - [The rocket's cloud is the message](the-cloud-is-the-message.md): four greetings that you can open from a screenshot.
@@ -154,7 +154,7 @@ Site & engineeringNews & evidence[This article as a graph →](graphs.md#v0-14-i
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](a-thousand-versions-of-a-song.md) The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.
 - [Natal de Elvas: a traditional Portuguese Christmas carol, sung as a fado and painted in gouache, made into a portrait music video by one Claude agent through Suno's connector, with the method written down so the next one can be made the same way](natal-de-elvas-the-music-video.md) Natal de Elvas, a Portuguese Christmas carol sung as a fado, made into a hand-painted portrait music video by one Claude agent through Suno, with its method.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.

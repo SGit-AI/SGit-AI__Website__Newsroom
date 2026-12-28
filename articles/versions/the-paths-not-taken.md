@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-27 | published | 2,719 | first published | [`af28faa9f`](https://github.com/SGit-AI/SGit-AI__Website/commit/af28faa9f0d23dce6efc0b52f5cd06b7a7900ee8) | [current](../the-paths-not-taken.md) |
+| **v1.0.0** | 2026-12-27 | published | 2,719 | first published | [`f240f027f`](https://github.com/SGit-AI/SGit-AI__Website/commit/f240f027f96005a7c8317f9101b682ed261f0d48) | [current](../the-paths-not-taken.md) |
 
 [← Back to the article](../the-paths-not-taken.md) · [All articles](../index.md)
 

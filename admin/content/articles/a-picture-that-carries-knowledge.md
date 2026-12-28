@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We have put keys, files and labels inside pictures. The next step is knowledge. A picture can draw a small graph, and the same graph can be inside it, signed, with the meaning of the words that it uses. It can have the hash of the version before it, and of other pictures, so you can follow where something comes from. There is a prototype to try, a test of how git keeps the versions, and the picture of where this article comes from.
-version: v0.15.1
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: semantic-graphs, provenance, pictures, ontology, versions, git, signatures, prototype, article
 status: published
@@ -133,7 +133,7 @@ Two programs that talk to each other don't need a drawing. For large data, the p
 - **A chain says that nothing was swapped, and not that it is true.** Somebody can sign a wrong statement.
 - **The picture of this article has only the first steps.** The [notes and the full history](https://github.com/SGit-AI/SGit-AI__Website__Newsroom) of each article are in our repository.
 - **The numbers for git are from one test,** with one photo saved as PNG. Other pictures will give other numbers.
-- **It is not part of Send,** and it doesn't use the formats of C2PA, PROV or nanopublications today.
+- **It is not part of [SGit Send](https://send.sgit.ai/),** and it doesn't use the formats of C2PA, PROV or nanopublications today.
 - **We tested new compression on our own machine,** and not in real chats.
 
 ## Sources {#sources}

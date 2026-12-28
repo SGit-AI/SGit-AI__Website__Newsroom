@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We can put an encrypted message inside a picture, and send it in any chat. Until now we asked if it works. This time I asked if it is beautiful, and if somebody would want to open it. So here is a set of designs where the windows of a city, the petals of a garden or the stitches of a jumper are the message. There are colour schemes for different moments, pictures inside the picture, and the same system with the brand of a law firm, a clinic and a festival. Then I follow two people in a business, from the two pictures that swap their keys to the board report whose cover says who can read it. And there is one idea that I think is powerful, a picture that has nothing to say except how to read the pictures that come after it. All of them are mock-ups, and I left out on purpose how to build them.
-version: v0.14.409
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: design, send, encryption, storytelling, branding, white-label, usability, cards, images, article
 status: published
@@ -25,7 +25,7 @@ status: published
 
 ## The picture is the first thing that they see {#first}
 
-In [Two people start with a picture](/articles/two-people-start-with-a-picture.html), everything starts when somebody gets a picture in a chat. They don't know what Send is. They have a second to decide if they are curious.
+In [Two people start with a picture](/articles/two-people-start-with-a-picture.html), everything starts when somebody gets a picture in a chat. They don't know what SGit Send is. They have a second to decide if they are curious.
 
 [The cards](/articles/the-cloud-is-the-message.html) showed me that this works. A rocket whose cloud is the message is more interesting than a square full of dots. The letters have a stamp and a seal, and you can see what is inside.
 
@@ -35,9 +35,9 @@ But a letter still looks a bit like a machine made it for another machine. What 
 
 The easy step is to change the colours, because the moment changes too. A birthday and an agreement should not look the same.
 
-!shot ds-colour.webp | images/ | Six colour schemes for the letter of Send, for six different moments. | 1600 | figure
+!shot ds-colour.webp | images/ | Six colour schemes for the letter of SGit Send, for six different moments. | 1600 | figure
 
-Send does some of this already. There are seven drawings to choose from, and each has three colour schemes. The letter has one. I would let the page suggest a scheme from what you are sending, and let you change it with one press.
+SGit Send does some of this already. There are seven drawings to choose from, and each has three colour schemes. The letter has one. I would let the page suggest a scheme from what you are sending, and let you change it with one press.
 
 ## The windows are the message {#data}
 
@@ -99,7 +99,7 @@ Before a picture can be locked for you, I need your public key. So the first two
 
 **These two carry the trust for everything that comes later.** Only the public keys travel. The private keys stay where they were made.
 
-After that, when a picture says that it is from Ana, the page can check it with the key that Rui already has. What the first picture can't prove alone is that the key is really Ana's. That comes from where it arrived: a chat with somebody that you know. If a lot depends on it, you call and compare. [Send does this already](https://send.sgit.ai/contacts/): it shows a longer text for each contact, you both read it, and it notes the day when you compared it. In my drawing the text is four words, which are easier to say. The page has to work them out from the key itself, because anybody can print words on a picture, and four may be too few.
+After that, when a picture says that it is from Ana, the page can check it with the key that Rui already has. What the first picture can't prove alone is that the key is really Ana's. That comes from where it arrived: a chat with somebody that you know. If a lot depends on it, you call and compare. [SGit Send does this already](https://send.sgit.ai/contacts/): it shows a longer text for each contact, you both read it, and it notes the day when you compared it. In my drawing the text is four words, which are easier to say. The page has to work them out from the key itself, because anybody can print words on a picture, and four may be too few.
 
 So I would make these two look like an event, and different from all the others. You do it once with each person.
 
@@ -176,7 +176,7 @@ You can try the first two today. Send one of the pictures of this article to a f
 - **Nothing here opens.** The pictures are mock-ups with made-up bytes. No reader was written for them, and none was sent through a chat.
 - **I didn't look at how much fits,** or how large the files get.
 - **A drawing that hides data is not a hiding place.** Somebody who looks for it can find that there is something. The encryption is what protects it.
-- **The covers show more than Send does today.** One file for several readers, a signed cover and the four words are designs.
+- **The covers show more than SGit Send does today.** One file for several readers, a signed cover and the four words are designs.
 - **A date on a cover is a request.** Somebody who has opened a file can keep it.
 - **The companies and the people are made up.**
 - **What people like is a guess,** until we ask them.
@@ -184,6 +184,6 @@ You can try the first two today. Send one of the pictures of this article to a f
 ## Sources {#sources}
 
 - My messages of 28 December 2026.
-- The [public code of Send](https://github.com/SGit-AI/SGit-AI__Website__Send) at v0.2.34. The figure with the colour schemes was made with it, and with a small change.
+- The [public code of SGit Send](https://github.com/SGit-AI/SGit-AI__Website__Send) at v0.2.34. The figure with the colour schemes was made with it, and with a small change.
 - [The cloud is the message](/articles/the-cloud-is-the-message.html), on the cards that exist, and [try one yourself](https://send.sgit.ai/tools/cards/).
 - The drawings were made by code. The three scenes in the postcard, the invitation and the house were made with an image model.

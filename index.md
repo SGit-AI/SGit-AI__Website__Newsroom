@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.1 · 760 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 761 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), 2026-12-28, 10 min. A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
+- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28, 8 min. What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 
 ## Five more
 
+- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](articles/a-picture-that-carries-knowledge.md), Graphs & knowledge, 2026-12-28, 9 min.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), Engineering this newsroom, 2026-12-28, 6 min.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), Engineering this newsroom, 2026-12-28, 5 min.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), Startups & strategy, 2026-12-28, 9 min.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), Engineering this newsroom, 2026-12-28, 11 min.
-- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), Engineering this newsroom, 2026-12-28, 7 min.
 
 ## The last five days
 
-### Monday 28 December 2026 (9 articles)
+### Monday 28 December 2026 (10 articles)
 
+- Engineering this newsroom: ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 8 min.
 - Startups & strategy: ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), 10 min.
 - Graphs & knowledge: ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](articles/a-picture-that-carries-knowledge.md), 9 min.
 - Engineering this newsroom: ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 6 min.
@@ -103,13 +104,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 2026-12-24.
 - ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (69)
+### [Engineering this newsroom](sections/building/index.md) (70)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 2026-12-28.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), 2026-12-28.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), 2026-12-28.
-- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](articles/one-person-many-identities.md), 2026-12-27.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

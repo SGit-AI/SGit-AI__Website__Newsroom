@@ -1,0 +1,25 @@
+"""Read the pictures of our two prototypes with no browser: find the band, check the signature, print the JSON."""
+import sys,json,zlib,hashlib
+from PIL import Image
+from cryptography.hazmat.primitives.asymmetric import ec,utils
+from cryptography.hazmat.primitives import hashes
+from cryptography.exceptions import InvalidSignature
+
+def read(path):
+    im=Image.open(path).convert('L');w,h=im.size;f=w/1600;px=im.load()
+    for magic,top,packed in ((b'LBL1',760,False),(b'KNW1',900,True)):
+        rows=round((h/f-top)/8)
+        if not 8<=rows<=400: continue
+        sy=h/(top+rows*8);o=bytearray(rows*25)
+        for i in range(rows*200):
+            x=int((i%200+.5)*8*f);y=int((top+(i//200+.5)*8)*sy)
+            if px[min(w-1,x),min(h-1,y)]<128: o[i>>3]|=128>>(i&7)
+        if o[:4]!=magic: continue
+        n=int.from_bytes(o[4:6],'big');pub,sig,data=bytes(o[6:71]),bytes(o[71:135]),bytes(o[135:135+n])
+        try: ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(),pub).verify(utils.encode_dss_signature(int.from_bytes(sig[:32],'big'),int.from_bytes(sig[32:],'big')),data,ec.ECDSA(hashes.SHA256()))
+        except (InvalidSignature,ValueError): return {'ok':False,'why':'the data was changed'}
+        d=zlib.decompressobj(-15).decompress(data,60000) if packed else data
+        return {'ok':True,'kind':magic.decode(),'content_hash':hashlib.sha256(bytes(o[:135+n])).hexdigest(),'data':json.loads(d)}
+    return {'ok':False,'why':'no band that I can read'}
+if __name__=='__main__':
+    for p in sys.argv[1:]: print(p.split('/')[-1],json.dumps(read(p),ensure_ascii=False)[:330])

@@ -16,10 +16,10 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-22 | minor | 2,118 | +47 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`21014b711`](https://github.com/SGit-AI/SGit-AI__Website/commit/21014b7116e23ca61da491ddb5d55602891e4600) | [what changed](github-issues-as-our-coordination-layer/v1.3.0.md) · [current](../github-issues-as-our-coordination-layer.md) |
-| **v1.2.0** | 2026-12-20 | minor | 2,071 | +58 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`6b7956ae7`](https://github.com/SGit-AI/SGit-AI__Website/commit/6b7956ae7205ca4b23866006e405b8c6639430d9) | [what changed](github-issues-as-our-coordination-layer/v1.2.0.md) |
-| **v1.1.0** | 2026-12-20 | minor | 2,013 | +234 / −0 words; 4 changed, 2 added, 0 removed paragraphs | [`94b0d5b5e`](https://github.com/SGit-AI/SGit-AI__Website/commit/94b0d5b5edad6b755fa3aabde5968c7a2f24ed2c) | [what changed](github-issues-as-our-coordination-layer/v1.1.0.md) |
-| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | [`e796071f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/e796071f0d62e92169cdc46813ae51a6f31aa911) |  |
+| **v1.3.0** | 2026-12-22 | minor | 2,118 | +47 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`98e14146c`](https://github.com/SGit-AI/SGit-AI__Website/commit/98e14146ced6c5596a8d4a7b67a8989f07f8c416) | [what changed](github-issues-as-our-coordination-layer/v1.3.0.md) · [current](../github-issues-as-our-coordination-layer.md) |
+| **v1.2.0** | 2026-12-20 | minor | 2,071 | +58 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`9809a6a77`](https://github.com/SGit-AI/SGit-AI__Website/commit/9809a6a778e73236e2bd276fd1e27d6ff7edbbc6) | [what changed](github-issues-as-our-coordination-layer/v1.2.0.md) |
+| **v1.1.0** | 2026-12-20 | minor | 2,013 | +234 / −0 words; 4 changed, 2 added, 0 removed paragraphs | [`1857974c9`](https://github.com/SGit-AI/SGit-AI__Website/commit/1857974c9dbb59391569203dd0367f0a040efd94) | [what changed](github-issues-as-our-coordination-layer/v1.1.0.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,779 | first published | [`2522ae460`](https://github.com/SGit-AI/SGit-AI__Website/commit/2522ae460be541f191c54e8b02f656edf28c8868) |  |
 
 [← Back to the article](../github-issues-as-our-coordination-layer.md) · [All articles](../index.md)
 

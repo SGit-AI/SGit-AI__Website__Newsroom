@@ -1,6 +1,6 @@
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want", sgit.ai
 
-> You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.
+> You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In SGit Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.
 
 *Source: <https://newsroom.sgit.ai/articles/one-person-many-identities.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,13 +10,13 @@
 
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.2.0, 5 versions](versions/one-person-many-identities.md) · [newsroom v0.14.407](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.3.0, 7 versions](versions/one-person-many-identities.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
 
-***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
+***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In SGit Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
 
 One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.
 
-**Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). [What works today](#today) is up to date with Send v0.2.34, and there is a design for [a key that has to end](here-are-my-keys.md). How that happened is [an article of its own](my-article-became-the-rules.md).
+**Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). [What works today](#today) is up to date with SGit Send v0.2.34, and there is a design for [a key that has to end](here-are-my-keys.md). How that happened is [an article of its own](my-article-became-the-rules.md).
 
 ## In short
 
@@ -83,7 +83,7 @@ The site doesn't have to ask what kind of user you are. It looks at what the ide
 
 This is the part that I care about.
 
-I should be able to move an identity from my browser to my Drive, and back. I should be able to save it as a file, a JSON or a zip, and drag it into another place. **And that place can be another site.** Somebody else can run their own copy of Send, because the code is open. I drop my file there, and I am the same person, with the same keys, contacts and files.
+I should be able to move an identity from my browser to my Drive, and back. I should be able to save it as a file, a JSON or a zip, and drag it into another place. **And that place can be another site.** Somebody else can run their own copy of SGit Send, because the code is open. I drop my file there, and I am the same person, with the same keys, contacts and files.
 
 The identity as one file: from the browser to a Drive, and to another site.
 
@@ -139,7 +139,7 @@ For each place: who could read it, how it can be lost, and what it is good for.
 
 **We accept these four, for now.** What we have to do in exchange is say them, in plain words, at the place where you make the identity.
 
-When these became [the principles of the Send project](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md), the agent that does security read them and named four more. They come from a key that can travel, and from signing:
+When these became [the principles of the SGit Send project](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md), the agent that does security read them and named four more. They come from a key that can travel, and from signing:
 
 - **The file of an identity is not encrypted.** Whoever gets it is you.
 - **A copied key can't be taken back.** Your contacts go on trusting it until you tell them.
@@ -171,7 +171,7 @@ On [send.sgit.ai](https://send.sgit.ai/), at v0.2.34, on 28 December 2026:
 - **Live:** your keys, contacts, a key that is good for one exchange and one day, and letters that are signed and encrypted.
 - **In the code:** one module that talks to the browser, Google Drive and a vault in the same way.
 - **Being built:** Google Drive as a place for an identity. It is all in [issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605), and you can follow it.
-- **Not tried yet, as far as I know:** the same file on somebody else's copy of Send. And a view that changes with what the identity has is not there yet.
+- **Not tried yet, as far as I know:** the same file on somebody else's copy of SGit Send. And a view that changes with what the identity has is not there yet.
 
 If you think that one of the risks is not acceptable, or that a principle is missing, tell me. This is the right moment, because it is being built now.
 

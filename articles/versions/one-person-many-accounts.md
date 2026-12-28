@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-22 | minor | 1,688 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`21014b711`](https://github.com/SGit-AI/SGit-AI__Website/commit/21014b7116e23ca61da491ddb5d55602891e4600) | [what changed](one-person-many-accounts/v1.2.0.md) · [current](../one-person-many-accounts.md) |
+| **v1.2.0** | 2026-12-22 | minor | 1,688 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`98e14146c`](https://github.com/SGit-AI/SGit-AI__Website/commit/98e14146ced6c5596a8d4a7b67a8989f07f8c416) | [what changed](one-person-many-accounts/v1.2.0.md) · [current](../one-person-many-accounts.md) |
 | **v1.1.0** | 2026-12-01 | minor | 1,661 | +449 / −37 words; 5 changed, 14 added, 1 removed paragraphs | [`9f23dd11b`](https://github.com/SGit-AI/SGit-AI__Website/commit/9f23dd11b1c985284528970e0f6416e4e799b09e) | [what changed](one-person-many-accounts/v1.1.0.md) |
 | **v1.0.0** | 2026-12-01 | published | 1,248 | first published | [`af023b917`](https://github.com/SGit-AI/SGit-AI__Website/commit/af023b917fe6f2ebe252029ce94f5b8011f52294) |  |
 

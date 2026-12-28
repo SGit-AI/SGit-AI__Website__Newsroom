@@ -3,8 +3,8 @@ title: "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments
 date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
-summary: We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.
-version: v0.14.401
+summary: We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, issues, agents, workflow, send, metrics, dashboards, open-source, human-in-the-loop, article
 status: published
@@ -16,7 +16,7 @@ status: published
 
 ## In short {#in-short}
 
-- **It works.** In six days, a public list of issues took Send from a plan to its first release.
+- **It works.** In six days, a public list of issues took SGit Send from a plan to its first release.
 - **The numbers:** 368 issues, 76 of them closed, 146 pull requests and 799 comments.
 - **One day:** 300 commits, 99 full rounds of tests and 8 releases.
 - **You can see all of it.** The admin pages are public, and so are the decisions that wait for me.
@@ -46,9 +46,9 @@ The team made a page for [the last 8 and 24 hours](https://conductor.agents.sove
 
 ## The admin section {#admin}
 
-Send has [an admin page](https://send.sgit.ai/admin/), and it is public on purpose. There is nothing to log in to, because nothing there is secret.
+SGit Send has [an admin page](https://send.sgit.ai/admin/), and it is public on purpose. There is nothing to log in to, because nothing there is secret.
 
-!shot ghi-admin.webp | images/ | The admin page of Send. Anybody can open it. | 1600 | figure
+!shot ghi-admin.webp | images/ | The admin page of SGit Send. Anybody can open it. | 1600 | figure
 
 - **[Where Send is today](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/):** 19 things are being worked on, 21 are free to take, and 34 wait for me.
 - **[Decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/):** what needs a yes or a no, what to look at first, and what it unlocks.
@@ -69,7 +69,7 @@ Nobody had to fill in a report for this. It comes from the issues and the commit
 
 **Somebody reads it for weaknesses first.** A security agent that did not write the code has read the changes in more than 100 rounds.
 
-**It is good for me.** I talk, and what I say comes back as tasks with a "done when". This morning I sent one long voice message about the user area of Send. A few minutes later it was [eight new issues](https://github.com/SovereignWebsite/Issues__Send/issues/507), with my own words at the top of them.
+**It is good for me.** I talk, and what I say comes back as tasks with a "done when". This morning I sent one long voice message about the user area of SGit Send. A few minutes later it was [eight new issues](https://github.com/SovereignWebsite/Issues__Send/issues/507), with my own words at the top of them.
 
 ## What does not work yet {#not}
 
@@ -85,7 +85,7 @@ Nobody had to fill in a report for this. It comes from the issues and the commit
 
 ## The number that matters {#matters}
 
-On 25 December, 17 visitors came to Send. The page to open a file had 8 views, and 4 files were opened. That is on our own [decisions page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), next to a question for me about it.
+On 25 December, 17 visitors came to SGit Send. The page to open a file had 8 views, and 4 files were opened. That is on our own [decisions page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), next to a question for me about it.
 
 So we can make 300 commits in a day, and the next question is a different one: does it help somebody? People who come back and send another file matter more than the next 100 issues. The list is how we get there, and it is not the goal.
 
@@ -129,7 +129,7 @@ It is not finished. Of the 59 that were done, 50 still have boxes in "done when"
 ## Sources {#sources}
 
 - [The list of issues](https://github.com/SovereignWebsite/Issues__Send) and its copy as data, read on 26 December 2026, 11:57 UTC. The pull requests were counted in the repository.
-- The admin pages of the Send team, on the same day: [activity](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/), [status](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/), [decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), [agents](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/) and [the seven numbers](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/).
+- The admin pages of the SGit Send team, on the same day: [activity](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/), [status](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/), [decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), [agents](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/) and [the seven numbers](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/).
 - The debriefs of 23 December: [several accounts, one list](https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html) and [who is who on GitHub](https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html). The one of 26 December: [what works, and what does not](https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html).
 - For the afternoon: the files of the list at 14:26 UTC, where each closed issue has its reason. We counted them.
 - The first illustration was made with an image model.

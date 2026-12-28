@@ -10,7 +10,7 @@
 
 # "What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/v0-14-what-we-learned.md) · [newsroom v0.14.409](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleaseslessonsagentsdataidentityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/v0-14-what-we-learned.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · newsroomreleaseslessonsagentsdataidentityarticle
 
 ***Abstract:** Version 0.14 closes after sixty days, 430 articles and 408 releases. This is what we learned, with what happened, what we changed, and where you can read more. A rule that is only written down breaks. A session ends, and what was not in a file is lost. Fix the pipeline, and not the release. An article can start a project. The easy mistakes are the ones about our own work. And under many of these there is one question, which is where the next version starts, of who did this and who allowed it.*
 
@@ -72,7 +72,7 @@ A check that is red for the wrong reason has a second cost. People and agents le
 An article can look like the end of something. In December it was the start, several times:
 
 - I wrote about [a QR code for copy and paste](a-qr-code-for-copy-and-paste.md), and ChatGPT [built it from the article](the-image-is-the-invitation.md).
-- Four articles about Send came before [its first release](send-0-2-the-first-release.md).
+- Four articles about SGit Send came before [its first release](send-0-2-the-first-release.md).
 - [One person, many identities](one-person-many-identities.md) became [the rules of the project](my-article-became-the-rules.md) in eleven minutes, and an agent found four risks in it.
 
 **What we do now:** write the idea so that a person enjoys it and an agent can build it. It is the same text.
@@ -93,7 +93,7 @@ Articles became shorter too. The median went from 1,824 words in v0.12 to 1,475,
 
 ## 9. Output is not use
 
-430 articles and 408 releases are numbers about us. The same was true for Send. In six days it had [368 tasks and 146 pull requests](six-days-of-github-issues.md), and the numbers of people were still small. **Those are the ones that matter.**
+430 articles and 408 releases are numbers about us. The same was true for SGit Send. In six days it had [368 tasks and 146 pull requests](six-days-of-github-issues.md), and the numbers of people were still small. **Those are the ones that matter.**
 
 The other limit is me. Agents can make more than one person can read and decide. The answer can't be that I read faster. Part of it is that the decision goes to somebody else, with a clear limit, and with a record that I can check.
 
@@ -139,7 +139,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#v0-14-w
 - [Stopping a hundred agents: the Big Stop, the hand brake and the final hold at Web Summit, why pausing took seconds but hearing the order took up to an hour, what kept running anyway, and why a stop has to be a file every agent reads first](stopping-a-hundred-agents.md) Stopping a hundred agents at Web Summit: pausing took seconds, hearing the order took up to an hour, and a stop has to be a file every agent reads first.
 - [A QR code for copy and paste: what I would use to send a key or a secret between environments as a picture in a chat, a wide branded strip with error correction that survives JPEG, and four other designs, built and tested as a prototype](a-qr-code-for-copy-and-paste.md) QR codes are built for cameras. For a secret pasted between chats, a wide branded strip with error correction carried 4 KB through JPEG in our tests.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 - ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
 - [The second run: a forensic look at why a release of this newsroom takes about 24 minutes, measured stage by stage over two timed releases and 437 CI runs since 18 October, what each check protects, what runs twice, what can run side by side, and why, if nothing changed, the second run should do almost no work at all](the-second-run.md) Why a release takes 24 minutes, measured stage by stage, and why a second run with nothing changed should do almost no work.

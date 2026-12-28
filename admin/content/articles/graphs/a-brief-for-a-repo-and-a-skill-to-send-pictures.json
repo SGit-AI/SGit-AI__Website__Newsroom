@@ -1,0 +1,34 @@
+{
+ "slug": "a-brief-for-a-repo-and-a-skill-to-send-pictures",
+ "teaser": "What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.",
+ "topics": ["agents-and-policy", "vaults-and-method"],
+ "core_idea": "Put the ideas in a repository with a skill, so that a person says what to send, the agent makes a picture that is open or locked, and the person looks at it and sends it.",
+ "nodes": [
+  {"id": "skill", "label": "A skill is the way in", "kind": "concept", "summary": "You say it, the agent knows the rest."},
+  {"id": "kit", "label": "The kit", "kind": "artefact", "summary": "Skill, tools, page, format, examples."},
+  {"id": "box", "label": "The post box", "kind": "artefact", "summary": "A template for each group."},
+  {"id": "kinds", "label": "Eight kinds of picture", "kind": "concept", "summary": "From hello to the end."},
+  {"id": "open", "label": "Normal data too", "kind": "claim", "summary": "Signed, and everybody can read it."},
+  {"id": "reader", "label": "24 lines of Python", "kind": "example", "summary": "Read and checked with no browser."},
+  {"id": "format", "label": "One small format", "kind": "method", "summary": "So that others can make tools."},
+  {"id": "person", "label": "The person sends it", "kind": "method", "summary": "The agent only makes it."},
+  {"id": "done", "label": "How do we know that it works?", "kind": "question", "summary": "Ten minutes for a new person."}
+ ],
+ "edges": [
+  {"from": "skill", "to": "kit", "rel": "depends-on"},
+  {"from": "kit", "to": "box", "rel": "leads-to"},
+  {"from": "kinds", "to": "skill", "rel": "extends"},
+  {"from": "open", "to": "kinds", "rel": "extends"},
+  {"from": "reader", "to": "format", "rel": "example-of"},
+  {"from": "format", "to": "kit", "rel": "extends"},
+  {"from": "person", "to": "skill", "rel": "depends-on"},
+  {"from": "kit", "to": "done", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["the-picture-is-the-label", "a-picture-that-carries-knowledge", "repos-built-to-be-used", "skill-behaviour-policy"]
+ },
+ "quotes": [
+  {"text": "The front is public, also when the rest is locked.", "why": "A step in the skill."},
+  {"text": "If the format is written down, somebody else can make a tool in another language.", "why": "Why the format comes with the kit."}
+ ]
+}

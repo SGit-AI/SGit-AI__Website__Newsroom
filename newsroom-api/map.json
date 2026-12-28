@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.15.1",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -36,7 +36,7 @@
   "meter_on_sgit_ai": "1.3.1"
  },
  "counts": {
-  "reader_code_lines": 11389,
+  "reader_code_lines": 11390,
   "reader_files": 68,
   "pages": 30,
   "views": 12,
@@ -45,7 +45,7 @@
   "outputs": 9,
   "contracts": 14,
   "findings": 18,
-  "tests": 528,
+  "tests": 529,
   "frozen_files": 28,
   "frozen_lines": 8735,
   "pages_with_csp": 0
@@ -579,9 +579,9 @@
    "path": "articles/ids.json",
    "what": "A number for every article: the contract reading lists are built on",
    "from": "this site, generated",
-   "lines": 10666,
-   "bytes": 493509,
-   "sha256": "8dd36bc1803700e26a0041e6da9ba12733dc51bcc8a8b306591b734f35b6330e",
+   "lines": 10680,
+   "bytes": 494115,
+   "sha256": "de0f4bfc26c5b788217c50c83840440ad89fa46e4aca052480581e75634dff3e",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -611,9 +611,9 @@
    "path": "articles/graphs.json",
    "what": "The feed the picks and the graph read: every article with topics, tags and citations",
    "from": "sgit.ai, imported",
-   "lines": 149610,
-   "bytes": 5529886,
-   "sha256": "4d8aa6f6f6107bfd7113d1c63a791e32fcb44ed022552e3715d3da8824b8a1da",
+   "lines": 149807,
+   "bytes": 5536529,
+   "sha256": "06f7bf0b604c2bed2d82bf0625336ebcdbe84f65104b73b2579a6f3fe17e3f55",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -661,9 +661,9 @@
    "path": "assets/vault-pane/vault-pane.js",
    "what": "The vault pane on every page with the meter, in four tabs: this page (the three steps, what the browser knows about the page, the notes, write to the newsroom, send to the newsroom, the lane's read key), reading (every page read here, with its decision), the vault (enable with the passkey, create or join, update the vault, the table across devices, bring their activity here), the keys (every vault of the account); above the tabs, what is only in this browser",
    "from": "this site",
-   "lines": 1132,
-   "bytes": 103495,
-   "sha256": "b9f86fc6be357144d32c11713b58a59498381c4fd3ff303190ce7ec6fa938db7",
+   "lines": 1133,
+   "bytes": 103642,
+   "sha256": "822ab8c9b68ccc9f745ad568f08a6cd4d798ff37521e6f713171b3fd7e34fb26",
    "hosts": [
     "dev.send.sgraph.ai",
     "dev.vault.sgraph.ai"
@@ -950,8 +950,8 @@
    "what": "What this browser knows about what it has read, from the meter's records: one page summed up (times, when, how far, cost, rating) and the reading history",
    "from": "this site",
    "lines": 41,
-   "bytes": 2194,
-   "sha256": "e8f2b778f2b2eec00aecdc1c532c488e0ebd0c36e08caf353b557b0e00845b79",
+   "bytes": 2305,
+   "sha256": "2491eb8637e78ba748d7c2ab8c48ee055631b691500059304e4d0e934138145a",
    "hosts": [],
    "fetch": 0,
    "storage": [
@@ -1533,8 +1533,8 @@
   {
    "path": "admin/build/test_notes.mjs",
    "what": "the feedback loop in Chromium: notes on an article and at a wire story, carried by the vault, sent to the lane, read by the sgit CLI and lane.py with the read key alone, brought into a second device",
-   "lines": 329,
-   "checks": 77
+   "lines": 334,
+   "checks": 78
   },
   {
    "path": "admin/build/vault-mock.mjs",
@@ -1549,7 +1549,7 @@
  "loader": {
   "lines": 17,
   "sha256": "f114004ba2928d82754ef83afff66b889bed92db083064323e78440d488e1e91",
-  "pages_that_eval": 2380
+  "pages_that_eval": 2422
  },
  "frozen": [
   {
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 3291,
+  "page": 3334,
   "personas": 1,
   "share": 1,
   "topped-up": 1,

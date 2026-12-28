@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-20 | minor | 2,305 | +564 / −249 words; 8 changed, 11 added, 7 removed paragraphs | [`153e26c94`](https://github.com/SGit-AI/SGit-AI__Website/commit/153e26c949d3aeebc2b9aaee0cfabbf05d504f3f) | [what changed](storage-you-sign-in-with/v1.1.0.md) · [current](../storage-you-sign-in-with.md) |
-| **v1.0.0** | 2026-12-19 | published | 1,990 | first published | [`728c0cb6d`](https://github.com/SGit-AI/SGit-AI__Website/commit/728c0cb6d81c4e20c147de443da639245c22c5e4) |  |
+| **v1.1.0** | 2026-12-20 | minor | 2,305 | +564 / −249 words; 8 changed, 11 added, 7 removed paragraphs | [`f220a14bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/f220a14bd1643460b5840ec0183049fdaa4f5754) | [what changed](storage-you-sign-in-with/v1.1.0.md) · [current](../storage-you-sign-in-with.md) |
+| **v1.0.0** | 2026-12-19 | published | 1,990 | first published | [`f91b08731`](https://github.com/SGit-AI/SGit-AI__Website/commit/f91b08731ef9f918f693b4c49dd5442ee4a5e255) |  |
 
 [← Back to the article](../storage-you-sign-in-with.md) · [All articles](../index.md)
 

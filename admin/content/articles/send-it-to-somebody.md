@@ -4,7 +4,7 @@ date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We want to compete on usability with send.sgit.ai, and I still feel that the message does not connect. We have ten designs of the home page, and a version being built today that puts the drop box on the first screen, which is right. What I miss in all of them is the other person. Sending is between two people, and every page shows one of them. So here is my choice, and a working prototype with two people and their own chat between them. You drop a file, it is encrypted in your browser, the other person opens it with one press, and the main button they see is "Send one back". The keys travel with the files, so after one answer you are connected, and nobody had to learn what a key is.
-version: v0.14.398
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, usability, design, prototype, encryption, file-sharing, public-keys, google-drive, user-experience, article
 status: published
@@ -24,7 +24,7 @@ status: published
 
 ## It does not connect yet {#problem}
 
-[Send](https://send.sgit.ai/) can do a lot now. A password goes inside a picture. A file goes out as a link, or for one person only. And sending through your own Google Drive, with no server of ours, is built and waits for the next release.
+[SGit Send](https://send.sgit.ai/) can do a lot now. A password goes inside a picture. A file goes out as a link, or for one person only. And sending through your own Google Drive, with no server of ours, is built and waits for the next release.
 
 I still feel that the message is not getting through. I looked at the live home page the way that somebody new would, on a phone:
 
@@ -56,7 +56,7 @@ That is changing as I write. [Issue 385](https://sovereignwebsite.github.io/Issu
 
 Sending is something that two people do. All our pages show one of them.
 
-The person who receives is also how Send grows. They did not choose us, they have never heard of us, and what they see in the first five seconds is our introduction. For each file that is sent, somebody new arrives.
+The person who receives is also how SGit Send grows. They did not choose us, they have never heard of us, and what they see in the first five seconds is our introduction. For each file that is sent, somebody new arrives.
 
 So this is the home page that I would like:
 
@@ -108,7 +108,7 @@ The version being built today is short at the start: 30 words in the box, and th
 
 !shot sts-numbers.webp | images/ | Words, buttons and fields in the box, on a phone. | 1600 | figure
 
-It is not a fair race, because a prototype has less to do: no real Google, no access key, and no settings. The difference is still useful, because of the question behind it. The version being built asks **how it goes**: your own Google Drive, or a link through Send. That is our question. The person has another one: **who can open it?**
+It is not a fair race, because a prototype has less to do: no real Google, no access key, and no settings. The difference is still useful, because of the question behind it. The version being built asks **how it goes**: your own Google Drive, or a link through SGit Send. That is our question. The person has another one: **who can open it?**
 
 I would ask that one, with a good answer chosen already:
 

@@ -10,13 +10,15 @@
 
 # Versions of: "A free service that anybody can copy
 
-1 published version of ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](../a-free-service-anybody-can-copy.md). The current one is **v1.0.0**.
+3 published versions of ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](../a-free-service-anybody-can-copy.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-24 | published | 2,394 | first published | [`19dd989c1`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd989c1068218fd31ddfc8669b0961f7f108c2) | [current](../a-free-service-anybody-can-copy.md) |
+| **v1.1.0** | 2026-12-28 | minor | 2,396 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-free-service-anybody-can-copy/v1.1.0.md) · [current](../a-free-service-anybody-can-copy.md) |
+| **v1.0.1** | 2026-12-24 | patch | 2,394 | front matter only (the text is unchanged) | [`66512a9f0`](https://github.com/SGit-AI/SGit-AI__Website/commit/66512a9f0fa5cc2286cbf724792a592a7f2672f8) | [what changed](a-free-service-anybody-can-copy/v1.0.1.md) |
+| **v1.0.0** | 2026-12-24 | published | 2,394 | first published | [`7e857413c`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e857413c2e46c9329cad0f05f02b2901a112aba) |  |
 
 [← Back to the article](../a-free-service-anybody-can-copy.md) · [All articles](../index.md)
 

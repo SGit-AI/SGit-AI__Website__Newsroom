@@ -3,8 +3,8 @@ title: "Here are my keys, what each one is for, and what it has locked: how to e
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
-summary: When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.
-version: v0.14.409
+summary: When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in SGit Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in SGit Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: identity, non-human-identity, pki, usable-security, keys, trust, revocation, rekeying, data-governance, agents, known-hosts, google-drive, send, threat-model, article
 status: published
@@ -91,7 +91,7 @@ Ending a key solves the future. Nobody locks a new file for it. But what about t
 
 **I can't take back the ability to decrypt.** Whoever has the old key and the old file can open it. What I can do is go to every place where that key was used, and lock the file again for the new key, or delete it. For that I have to know where the places are. So let's write it down.
 
-Each time that Send locks something, it can add a line to a list: what it was, for which key, where it is, and until when. The list belongs to the person who locked it.
+Each time that SGit Send locks something, it can add a line to a list: what it was, for which key, where it is, and until when. The list belongs to the person who locked it.
 
 !shot ka-list.webp | images/ | A mock-up. Rui ends a key, and Ana's page finds what she had locked for it. | 1600 | figure
 
@@ -101,7 +101,7 @@ This sounds like a lot of work, and for a large company with one big key it is. 
 
 But we go the other way. **With many small identities, each key has locked only a few things.** For a person it is not thousands of files, and I don't expect it to be hundreds very often. For a key that I made for one deal, it may be seven. Seven is a list on a screen, with one button.
 
-A part of this exists. Send has a page with [what you sent](https://send.sgit.ai/sent/). It is a list on your device, and we can't see it. It says the name, who it was for, when, and until when. You can find the files for one person, choose several, and stop them for everybody. What is missing is to see it by key, to lock again, and to have it with you on another device.
+A part of this exists. SGit Send has a page with [what you sent](https://send.sgit.ai/sent/). It is a list on your device, and we can't see it. It says the name, who it was for, when, and until when. You can find the files for one person, choose several, and stop them for everybody. What is missing is to see it by key, to lock again, and to have it with you on another device.
 
 ## Now you can govern your data {#governance}
 
@@ -151,7 +151,7 @@ I want it the other way around. Security is something that you add, step by step
 
 Nobody goes to step four to send a photo of a cat.
 
-The first place for the page is Google Drive, because people already have it, and nobody has to learn a new thing. Send can already open a public file from a Drive without an account. Later it can be on GitHub, on your own site, or in a vault.
+The first place for the page is Google Drive, because people already have it, and nobody has to learn a new thing. SGit Send can already open a public file from a Drive without an account. Later it can be on GitHub, on your own site, or in a vault.
 
 ## What we are trying to do is make PKI usable {#usable}
 
@@ -212,5 +212,5 @@ The use case where all of this disappears behind a photo is in [Two people start
 - [ssh, the manual page of OpenBSD](https://man.openbsd.org/ssh), on known hosts. [RFC 5280](https://www.rfc-editor.org/rfc/rfc5280), on revocation lists. [did:web](https://w3c-ccg.github.io/did-method-web/). GitHub, [the public keys of a user](https://docs.github.com/en/rest/users/keys).
 - [NIST SP 800-57, part 1, revision 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf), sections 5.3.3 on the cost of changing keys and 9.2 on the inventory.
 - [nhi.sgit.ai](https://nhi.sgit.ai/) and [pki.sgit.ai](https://pki.sgit.ai/), our own sites. The research on shared drives is from 16 August 2026, and we didn't repeat it for this article.
-- [The principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md), with the four risks. The [public code of Send](https://github.com/SGit-AI/SGit-AI__Website__Send) at v0.2.34, for what it does with Google Drive.
+- [The principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md), with the four risks. The [public code of SGit Send](https://github.com/SGit-AI/SGit-AI__Website__Send) at v0.2.34, for what it does with Google Drive.
 - The first illustration was made with an image model.

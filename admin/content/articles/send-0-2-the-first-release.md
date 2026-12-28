@@ -4,7 +4,7 @@ date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.
-version: v0.14.399
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, release, encryption, pictures, files, passwords, public-keys, google-drive, privacy, article
 status: published
@@ -14,7 +14,7 @@ status: published
 
 ## In short {#in-short}
 
-- **The first release of Send is live:** v0.2.0, on 25 December. Today it is at v0.2.5.
+- **The first release of SGit Send is live:** v0.2.0, on 25 December. Today it is at v0.2.5.
 - **You drop something, and you get a picture.** The picture opens what you sent.
 - **A file of up to 20 MB goes inside the picture itself,** with no account and no server.
 - **Photos lose their hidden data on the way,** such as the place where they were taken.
@@ -58,7 +58,7 @@ This is a small thing in the release, and it matters. A photo from a phone can s
 
 !shot s02-photo.webp | images/ | A test photo, and what it says about you. The place in it is a square in Lisbon. | 1600 | figure
 
-When you send a photo with Send, that is taken off before the photo is encrypted, and you see what is taken off. You can also [use the tool alone](https://send.sgit.ai/tools/photo-data/), for any photo. It does not load a map, because a map would tell somebody else the place.
+When you send a photo with SGit Send, that is taken off before the photo is encrypted, and you see what is taken off. You can also [use the tool alone](https://send.sgit.ai/tools/photo-data/), for any photo. It does not load a map, because a map would tell somebody else the place.
 
 ## What arrives is shown, and does not run {#open}
 
@@ -77,7 +77,7 @@ And there is a rule on that page that I would like to see in more places: what y
 
 ## What the site says about itself {#honest}
 
-Send has a public list of [what works and what does not](https://send.sgit.ai/about/reality/), with the test behind each line.
+SGit Send has a public list of [what works and what does not](https://send.sgit.ai/about/reality/), with the test behind each line.
 
 !shot s02-list.webp | images/ | 40 things work, 73 are on trial, 22 are planned and 9 are not there. | 1600 | figure
 
@@ -92,14 +92,14 @@ The site began in October, and then it waited. Its version history has 6 version
 
 ## What comes next {#next}
 
-Today you send something, and then what? That was always the weak part of Send. You close the page, and it is gone from your view.
+Today you send something, and then what? That was always the weak part of SGit Send. You close the page, and it is gone from your view.
 
 So next is a place of your own: you sign in, and you have your files, your secrets, what you sent and what you got. With no back end of ours behind it. I wrote down [how that works, and why I think that it is a new way to build applications](/articles/applications-with-no-back-end.html).
 
 ## What this does not claim {#limits}
 
 - **One try is one try.** It was one browser, on a computer, with small files.
-- **The picture is encrypted, and it is not hidden.** Anybody can see that it is a picture from Send.
+- **The picture is encrypted, and it is not hidden.** Anybody can see that it is a picture from SGit Send.
 - **If you lose the six words, nobody can help.** We don't have them.
 - **The limits are the ones of today,** 26 December 2026, and they change often.
 

@@ -1,8 +1,8 @@
 {
  "slug": "move-the-qr-code-not-the-key",
- "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+ "teaser": "Take the key out of the # in SGit Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
  "topics": ["vaults-and-method", "startups-and-strategy", "site-and-engineering"],
- "core_idea": "The # in a share link keeps the key from the server but not from history, chats, screenshots, extensions or page scripts; Send should share QR codes on a known site instead, carrying public keys, IDs and secrets sealed to public keys, so no decryption key travels.",
+ "core_idea": "The # in a share link keeps the key from the server but not from history, chats, screenshots, extensions or page scripts; SGit Send should share QR codes on a known site instead, carrying public keys, IDs and secrets sealed to public keys, so no decryption key travels.",
  "nodes": [
   {"id": "fragment", "label": "The key after the #", "kind": "claim", "summary": "Hidden from the server, visible everywhere else."},
   {"id": "visibility", "label": "Opaque links", "kind": "claim", "summary": "Messy, and they teach people to click."},

@@ -10,7 +10,7 @@
 
 # Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.3.0, 4 versions](versions/where-send-fits.md) · [newsroom v0.14.370](https://newsroom.sgit.ai/admin/versions.html) · sendfile-sharingsecret-sharingcompetitive-analysiswetransferswisstransferwormholeprotonbitwardenend-to-end-encryptionagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-19 · [article v1.4.0, 6 versions](versions/where-send-fits.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendfile-sharingsecret-sharingcompetitive-analysiswetransferswisstransferwormholeprotonbitwardenend-to-end-encryptionagentsarticle
 
 ***Abstract:** Before we relaunch send.sgit.ai, I wanted to see where it fits: what the others offer on file size, encryption, storage and experience, and where there is room for something different. This is that map, from each service's own pages, read on 19 December 2026, starting with what we already have: SG/Send, live at send.sgraph.ai since February, already sends many files and whole folders, up to 10 GB, with a gallery, a folder view and secrets, and keeps files in vaults. What it does not do yet is keep the ciphertext off our servers. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap I think the new send.sgit.ai can take: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.*
 
@@ -32,7 +32,7 @@ A small boat with one crate leaves the user's own jetty while container ships qu
 
 For the relaunch described in [Send, with no server of ours](send-with-no-server-of-ours.md), I wanted a competitive analysis: how the others compare on file sizes, on documents and on the experience of sending and opening. We read each service's own pages on 19 December 2026 and noted five things: the free size limit, how long a link lasts, whether the service describes end-to-end encryption, where the file is stored, and what it costs to send. Paid prices change often and several pages showed them only after a click, so we give prices only where the page stated them.
 
-## What Send already does
+## What SGit Send already does
 
 Before comparing, I would like to be clear about what we already have, because the relaunch builds on it rather than starting again. SG/Send went live at send.sgraph.ai in February 2026, and its development version at dev.send.sgraph.ai shows where it has got to. It is a lot more than a one-file service.
 
@@ -112,7 +112,7 @@ A few tools now exist for one job: getting a secret to or from an AI assistant w
 - **passwd.page** says the "key never leaves your device" and offers an MCP server, with files up to 1 MB.
 - **CredenShare** and **Shhhs** offer encrypted, expiring links with pages for agents.
 
-This is where my idea for Send fits. I would like an agent to be able to go to send.sgit.ai, read the instructions, create a public key, and off it goes. An agent that can read a page and run Web Crypto can make a key pair, publish the public key, and receive a secret sealed to it. The difference from the tools above is the same as for files: the sealed message sits in the user's own storage, not on our server.
+This is where my idea for SGit Send fits. I would like an agent to be able to go to send.sgit.ai, read the instructions, create a public key, and off it goes. An agent that can read a page and run Web Crypto can make a key pair, publish the public key, and receive a secret sealed to it. The difference from the tools above is the same as for files: the sealed message sits in the user's own storage, not on our server.
 
 ## The experience
 
@@ -157,14 +157,14 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#where-
 
 ### Builds on
 
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](send-with-no-server-of-ours.md) The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.
 - [A threat model for Send: when there is no server and no data of ours, the thing to protect is the code the browser runs, plus the token, the key in the link, the abuse problem and a few encrypted statistics](a-threat-model-for-send.md) With no server and no data of ours, the risks move to the code the browser runs, the token in the page, the key in the link and abuse.
 
 ### Continued by
 
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
-- [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
+- [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in SGit Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](send-with-no-server-of-ours.md) The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.
 
 [All articles](index.md) · [All graphs](graphs.md)

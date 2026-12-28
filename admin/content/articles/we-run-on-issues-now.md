@@ -3,8 +3,8 @@ title: We run our work on issues now: how a day of talking became 209 public tas
 date: 2026-12-22
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.
-version: v0.14.393
+summary: Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to SGit Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, issues, issues-fs, github, agents, voice, workflow, secrets, qr-code, privacy, synthetic-users, open-source, article
 status: published
@@ -26,11 +26,11 @@ status: published
 
 ## A day of talking {#day}
 
-Today I talked, by voice and often while driving. I talked about what Send should do, who it is for, how the work should be shared, and what annoyed me. An agent listened, asked, and wrote issues.
+Today I talked, by voice and often while driving. I talked about what SGit Send should do, who it is for, how the work should be shared, and what annoyed me. An agent listened, asked, and wrote issues.
 
 By the evening there was [a website with all of them](https://sovereignwebsite.github.io/Issues__Send/). I could read back what I had said, sorted, linked and cut into pieces small enough for one agent to finish. And agents had already started finishing them.
 
-[Send](https://send.sgit.ai) is our tool for sending a file that the server cannot read. It is in beta. We are getting it ready for many more people, and there is far too much to do for one person to carry in their head, or for one agent to carry in its session.
+[SGit Send](https://send.sgit.ai) is our tool for sending a file that the server cannot read. It is in beta. We are getting it ready for many more people, and there is far too much to do for one person to carry in their head, or for one agent to carry in its session.
 
 ## Issues as files {#files}
 
@@ -119,11 +119,11 @@ The task was [issue 166](https://sovereignwebsite.github.io/Issues__Send/issues/
 
 All nine were repaired the same afternoon. Next come real people, on real phones.
 
-## Coming to Send {#coming}
+## Coming to SGit Send {#coming}
 
 Nothing in this section is on send.sgit.ai today. I checked on 22 December, and I have no dates to give.
 
-!shot iss-coming.webp | images/ | Four things that are coming to Send, where each one is today, and what has to come first. | 1600 | figure
+!shot iss-coming.webp | images/ | Four things that are coming to SGit Send, where each one is today, and what has to come first. | 1600 | figure
 
 ### A secret, as a picture {#picture}
 
@@ -173,7 +173,7 @@ Two things to know first. Everything there is public, so never write a secret, a
 - One day is not a track record. I will know more when several accounts have worked this way for a few weeks.
 - The costs are the numbers that the agents reported, in tokens. I have not checked them against a bill.
 - The numbers of issues are from 22 December 2026, and they change by the hour.
-- Nothing under "Coming to Send" has a date.
+- Nothing under "Coming to SGit Send" has a date.
 
 ## Sources {#sources}
 

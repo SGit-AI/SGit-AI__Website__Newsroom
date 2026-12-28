@@ -8,6 +8,7 @@ An article says something a reader cannot check from its page, its links or its 
 
 ## Rules it works by
 
+- The product at send.sgit.ai is called "SGit Send" in articles, and not "Send" alone, with a link to the site where the text introduces it (the editor's word, 28 December 2026). Quotes and names of other pages stay as they are.
 - Written in the editor's voice: first person, honest about where he stands, the memo's order, plain words, public sources named and dated, private people never named. No em-dashes, British spelling, no superlative self-claims, no naming of the model that wrote the article.
 - A leak scan before every commit. Secrets come from the environment and never into a file.
 - An article that answers a post shows the post. A figure's caption is at most 120 characters and says what the image is.

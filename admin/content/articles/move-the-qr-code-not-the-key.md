@@ -3,8 +3,8 @@ title: Move the QR code, not the key: a brief for taking the key out of the # in
 date: 2026-12-20
 author: Dinis Cruz
 author_url: about/index.html
-summary: I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.
-version: v0.14.375
+summary: I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and SGit Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send-sgit-ai, sg-send, qr-codes, pki, secrets, url-fragment, web-crypto, usability, brand, brief, article
 status: published
@@ -12,20 +12,20 @@ status: published
 
 ## In short {#in-short}
 
-- **I want to move away from the # in Send's links.** For two reasons: security, and visibility.
+- **I want to move away from the # in the links of [SGit Send](https://send.sgit.ai/).** For two reasons: security, and visibility.
 - **The # keeps the key from the server, and nothing else.** History, chat previews, screenshots, extensions and page scripts can all see it.
 - **Move QR codes instead.** Give someone the site and a QR code; what they have set up decides what it opens.
 - **A QR code can carry five things.** A public key, a file or object ID, a sealed secret, data sealed to a shared key, or a decryption key.
 - **PKI first.** Seal to the recipient's public key, and no key to decrypt travels at all.
 - **It already works.** pki.sgit.ai opens a QR image you drop or paste, and we used it to give our CRM a vault key.
 - **It fits.** A sealed password needs about 240 characters; one QR code holds up to 2,953 bytes.
-- **It is a brand.** A QR code is an object people can see and move, and Send is where it opens.
+- **It is a brand.** A QR code is an object people can see and move, and SGit Send is where it opens.
 
 !shot qr-hero.webp | images/ | A QR code slides across the desk; the link with the key in it is left behind. Made with Nano Banana 3. | figure
 
 ## What the # protects, and what it does not {#fragment}
 
-Every Send link I share today has the key after the #. On send.sgit.ai, the decryption key travels after the # in the link, and SG/Send offers a combined link with the key in it, or the link and the key sent separately. The # is there for a good reason: the part after it stays in the browser. The URI standard says "the fragment identifier is separated from the rest of the URI prior to a dereference", and MDN says the fragment is not sent to the server. So the key never reaches us, or Google, or whoever hosts the file.
+Every SGit Send link I share today has the key after the #. On send.sgit.ai, the decryption key travels after the # in the link, and SG/Send offers a combined link with the key in it, or the link and the key sent separately. The # is there for a good reason: the part after it stays in the browser. The URI standard says "the fragment identifier is separated from the rest of the URI prior to a dereference", and MDN says the fragment is not sent to the server. So the key never reaches us, or Google, or whoever hosts the file.
 
 But that is all it protects against. The link with the key in it is still a whole link, and a link goes everywhere:
 
@@ -41,7 +41,7 @@ In every one of those places, the key is the file. That is the problem I want to
 
 ## The visibility problem {#visibility}
 
-The second problem is that nobody can read these links. A Send link is a long line of random characters, it wraps badly in an email, it breaks when a chat app cuts it, and nothing in it tells the person holding it what it is, who it is for, or whether it is safe to click. It looks messy, and it trains people to click long, opaque links, which is the opposite of what we want them to do.
+The second problem is that nobody can read these links. An SGit Send link is a long line of random characters, it wraps badly in an email, it breaks when a chat app cuts it, and nothing in it tells the person holding it what it is, who it is for, or whether it is safe to click. It looks messy, and it trains people to click long, opaque links, which is the opposite of what we want them to do.
 
 A QR code is not easier to read, but it is honest about what it is: an object, which you move from one place to another and open in a place you chose. The address of the site is short, known and the same every time, and the QR code carries the rest.
 
@@ -71,7 +71,7 @@ So instead of giving someone a link, I give them two things: the website, and th
 
 !shot qr-flow.webp | images/ | Publish a key, seal to it, send the site and the QR code, drop it, open it: no key in the link. | 1600 | figure
 
-What any channel in between sees is an address anyone may know, and a QR code of ciphertext sealed to my key. That is why it can go by any channel. I wrote the same flow up for secrets in [a secret is a QR code](/articles/a-secret-is-a-qr-code.html) and for the service in [Sealed, on send.sgit.ai](/articles/sealed-on-send.html); this brief applies it to Send's files as well.
+What any channel in between sees is an address anyone may know, and a QR code of ciphertext sealed to my key. That is why it can go by any channel. I wrote the same flow up for secrets in [a secret is a QR code](/articles/a-secret-is-a-qr-code.html) and for the service in [Sealed, on send.sgit.ai](/articles/sealed-on-send.html); this brief applies it to SGit Send's files as well.
 
 ## PKI first, so no key travels {#pki}
 
@@ -93,7 +93,7 @@ This is not new for us. pki.sgit.ai already works this way, and I use it:
 
 And the drag and drop and the copy and paste are, honestly, the part that feels good. You see the code, you move it, it opens.
 
-There is one thing pki.sgit.ai still does that I would change: it also offers a link, with the sealed message after the #. That is much safer than a key after the #, because the fragment holds ciphertext for one person's key, but the link has the same visibility problem. On Send, I would make the QR code the default and the link the fallback.
+There is one thing pki.sgit.ai still does that I would change: it also offers a link, with the sealed message after the #. That is much safer than a key after the #, because the fragment holds ciphertext for one person's key, but the link has the same visibility problem. On SGit Send, I would make the QR code the default and the link the fallback.
 
 ## How much fits {#size}
 
@@ -105,7 +105,7 @@ So a secret fits in a small code that a phone reads from a screen or a printout.
 
 ## Brand and usability {#brand}
 
-I think this is a lot more interesting way of communicating information, and something we can make our own. Everyone shares links. The services I found that move keys in QR codes use them for one step, such as linking a new device to Signal or signing in with a passkey on another device. Send could be the place where the QR code is the thing you share, every time, for a key, a file or a secret.
+I think this is a lot more interesting way of communicating information, and something we can make our own. Everyone shares links. The services I found that move keys in QR codes use them for one step, such as linking a new device to Signal or signing in with a passkey on another device. SGit Send could be the place where the QR code is the thing you share, every time, for a key, a file or a secret.
 
 It also looks like what it is. A QR code is an object you can see on a page, drop on a desk, print, or hand over in person. A sealed one can carry its own small label, who it is from and what it is, outside the ciphertext. That is a better experience than a line of random characters, and it is a visual identity: our QR codes, with a frame and a mark, opened on our site.
 
@@ -123,8 +123,8 @@ It also looks like what it is. A QR code is an object you can see on a page, dro
 
 I would like Send to change in this order:
 
-- **1. QR as the default share.** Every share on Send gives a QR code first, with the site's address, and the link as a fallback.
-- **2. Drop and paste on Send.** The same QR desk as pki.sgit.ai, on send.sgit.ai and SG/Send, reading images, text and zips of them.
+- **1. QR as the default share.** Every share on SGit Send gives a QR code first, with the site's address, and the link as a fallback.
+- **2. Drop and paste on SGit Send.** The same QR desk as pki.sgit.ai, on send.sgit.ai and SG/Send, reading images, text and zips of them.
 - **3. Seal to a key.** When the recipient has a public key, published or shared as a QR code, seal the file key to it, and put only the ID and the sealed key in the code.
 - **4. The compact envelope.** So a sealed secret stays in a small, scannable code, readable by `sgit pki` and the vault library as well.
 - **5. Retire keys in links.** Keep them for people with no key yet, marked as the weaker option, and offer to make a key instead.
@@ -133,7 +133,7 @@ All of it is beta, as every service of ours is, and the order is a wish, not a p
 
 ## What this does not claim {#limits}
 
-- This is a brief. Send does not share by QR code yet; the parts listed under what already works run today on pki.sgit.ai.
+- This is a brief. SGit Send does not share by QR code yet; the parts listed under what already works run today on pki.sgit.ai.
 - The compact envelope sizes are estimates from the sizes of their parts, from the Sealed brief; only the hybrid v2 size was measured.
 - The QR capacities are the standard's maximums; a printed or photographed code needs margins and good light.
 - I did not test every browser's history sync, link preview or extension; the risks are those their documentation describes.

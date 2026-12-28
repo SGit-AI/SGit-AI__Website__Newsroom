@@ -10,7 +10,7 @@
 
 # "A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/a-free-service-anybody-can-copy.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · sendoutreachopen-sourceforkspublic-serviceukportugalcharitiesjournalismportuguesearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.1.0, 3 versions](versions/a-free-service-anybody-can-copy.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendoutreachopen-sourceforkspublic-serviceukportugalcharitiesjournalismportuguesearticle
 
 ***Abstract:** We have a way to send and receive files that is free, open source and encrypted before anything leaves the browser. Our version may charge for some things. Somebody else can copy it and run one with no billing at all, and I would like them to. So we looked at who could use it for the public or for their members, in the UK and in Portugal, and at what they have today. The gap is smaller than I thought, and clearer. Governments built good free tools for themselves, and those tools leave out charities, small newsrooms and small offices. This is who I would talk to first in each country, the two small repositories that would make copying easy, what startups could do with it, and what has to be ready before we knock on a door.*
 
@@ -28,7 +28,7 @@ The same letterbox for everybody, and each one painted by its owner. Made with N
 
 ## Free, and free to copy
 
-Send is a service that we run, and we have to pay for what we run. So there can be a bill for some of it. The code has no such problem. With your own Google Drive, or with [a picture that carries the files](start-with-the-use-case.md#picture), there is no server of ours in the middle, and nothing for us to charge for.
+[SGit Send](https://send.sgit.ai/) is a service that we run, and we have to pay for what we run. So there can be a bill for some of it. The code has no such problem. With your own Google Drive, or with [a picture that carries the files](start-with-the-use-case.md#picture), there is no server of ours in the middle, and nothing for us to charge for.
 
 That means that somebody can take a copy, put their own name on it, and offer it to people for nothing. A union could do it for its members. A city could do it for its schools. I would be delighted. **I would like there to be versions of this with no billing in them,** and our own one can live next to them.
 
@@ -97,7 +97,7 @@ E-mail is a horrible way to do all four. A startup can put a box on its site in 
 
 ## In Portuguese, from Portugal
 
-Send should have its own Portuguese site, written in Portuguese from the start, and not translated at the end.
+SGit Send should have its own Portuguese site, written in Portuguese from the start, and not translated at the end.
 
 The same home page in European Portuguese. A mock-up.
 
@@ -171,7 +171,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#a-free
 ### Builds on
 
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.
+- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
 
 ### Continued by
 

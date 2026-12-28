@@ -1,6 +1,6 @@
 # "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not", sgit.ai
 
-> We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.
+> We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.
 
 *Source: <https://newsroom.sgit.ai/articles/six-days-of-github-issues.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,9 +10,9 @@
 
 # "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.1.0, 3 versions](versions/six-days-of-github-issues.md) · [newsroom v0.14.401](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.2.0, 5 versions](versions/six-days-of-github-issues.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · githubissuesagentsworkflowsendmetricsdashboardsopen-sourcehuman-in-the-looparticle
 
-***Abstract:** We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.*
+***Abstract:** We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.*
 
 A wall of tasks, agents that take them, and one person with a pile to answer. Made with Nano Banana 3.
 
@@ -20,7 +20,7 @@ A wall of tasks, agents that take them, and one person with a pile to answer. Ma
 
 ## In short
 
-- **It works.** In six days, a public list of issues took Send from a plan to its first release.
+- **It works.** In six days, a public list of issues took SGit Send from a plan to its first release.
 - **The numbers:** 368 issues, 76 of them closed, 146 pull requests and 799 comments.
 - **One day:** 300 commits, 99 full rounds of tests and 8 releases.
 - **You can see all of it.** The admin pages are public, and so are the decisions that wait for me.
@@ -49,9 +49,9 @@ The commits in each hour of that day, from the page itself.
 
 ## The admin section
 
-Send has [an admin page](https://send.sgit.ai/admin/), and it is public on purpose. There is nothing to log in to, because nothing there is secret.
+SGit Send has [an admin page](https://send.sgit.ai/admin/), and it is public on purpose. There is nothing to log in to, because nothing there is secret.
 
-The admin page of Send. Anybody can open it.
+The admin page of SGit Send. Anybody can open it.
 
 - **[Where Send is today](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/):** 19 things are being worked on, 21 are free to take, and 34 wait for me.
 - **[Decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/):** what needs a yes or a no, what to look at first, and what it unlocks.
@@ -72,7 +72,7 @@ My reading of it, after six days.
 
 **Somebody reads it for weaknesses first.** A security agent that did not write the code has read the changes in more than 100 rounds.
 
-**It is good for me.** I talk, and what I say comes back as tasks with a "done when". This morning I sent one long voice message about the user area of Send. A few minutes later it was [eight new issues](https://github.com/SovereignWebsite/Issues__Send/issues/507), with my own words at the top of them.
+**It is good for me.** I talk, and what I say comes back as tasks with a "done when". This morning I sent one long voice message about the user area of SGit Send. A few minutes later it was [eight new issues](https://github.com/SovereignWebsite/Issues__Send/issues/507), with my own words at the top of them.
 
 ## What does not work yet
 
@@ -88,7 +88,7 @@ My reading of it, after six days.
 
 ## The number that matters
 
-On 25 December, 17 visitors came to Send. The page to open a file had 8 views, and 4 files were opened. That is on our own [decisions page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), next to a question for me about it.
+On 25 December, 17 visitors came to SGit Send. The page to open a file had 8 views, and 4 files were opened. That is on our own [decisions page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), next to a question for me about it.
 
 So we can make 300 commits in a day, and the next question is a different one: does it help somebody? People who come back and send another file matter more than the next 100 issues. The list is how we get there, and it is not the goal.
 
@@ -132,7 +132,7 @@ It is not finished. Of the 59 that were done, 50 still have boxes in "done when"
 ## Sources
 
 - [The list of issues](https://github.com/SovereignWebsite/Issues__Send) and its copy as data, read on 26 December 2026, 11:57 UTC. The pull requests were counted in the repository.
-- The admin pages of the Send team, on the same day: [activity](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/), [status](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/), [decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), [agents](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/) and [the seven numbers](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/).
+- The admin pages of the SGit Send team, on the same day: [activity](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/activity/), [status](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/status/), [decisions](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/decisions/), [agents](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/agents/) and [the seven numbers](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/kpis/).
 - The debriefs of 23 December: [several accounts, one list](https://send.sgit.ai/admin/debriefs/several-accounts-one-list.html) and [who is who on GitHub](https://send.sgit.ai/admin/debriefs/who-is-who-on-github.html). The one of 26 December: [what works, and what does not](https://send.sgit.ai/admin/debriefs/what-works-with-github-issues.html).
 - For the afternoon: the files of the list at 14:26 UTC, where each closed issue has its reason. We counted them.
 - The first illustration was made with an image model.
@@ -143,16 +143,16 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#six
 
 ### Builds on
 
-- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.
+- [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](we-run-on-issues-now.md) How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to SGit Send.
 - ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](four-accounts-one-list.md) Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 ### Continued by
 
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](four-accounts-one-list.md) Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.
 - ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
 

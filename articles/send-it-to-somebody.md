@@ -10,7 +10,7 @@
 
 # "Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.0.0](versions/send-it-to-somebody.md) · [newsroom v0.14.398](https://newsroom.sgit.ai/admin/versions.html) · sendusabilitydesignprototypeencryptionfile-sharingpublic-keysgoogle-driveuser-experiencearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.1.0, 3 versions](versions/send-it-to-somebody.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendusabilitydesignprototypeencryptionfile-sharingpublic-keysgoogle-driveuser-experiencearticle
 
 ***Abstract:** We want to compete on usability with send.sgit.ai, and I still feel that the message does not connect. We have ten designs of the home page, and a version being built today that puts the drop box on the first screen, which is right. What I miss in all of them is the other person. Sending is between two people, and every page shows one of them. So here is my choice, and a working prototype with two people and their own chat between them. You drop a file, it is encrypted in your browser, the other person opens it with one press, and the main button they see is "Send one back". The keys travel with the files, so after one answer you are connected, and nobody had to learn what a key is.*
 
@@ -28,7 +28,7 @@ Two people, and something on its way between them. Made with Nano Banana 3.
 
 ## It does not connect yet
 
-[Send](https://send.sgit.ai/) can do a lot now. A password goes inside a picture. A file goes out as a link, or for one person only. And sending through your own Google Drive, with no server of ours, is built and waits for the next release.
+[SGit Send](https://send.sgit.ai/) can do a lot now. A password goes inside a picture. A file goes out as a link, or for one person only. And sending through your own Google Drive, with no server of ours, is built and waits for the next release.
 
 I still feel that the message is not getting through. I looked at the live home page the way that somebody new would, on a phone:
 
@@ -60,7 +60,7 @@ That is changing as I write. [Issue 385](https://sovereignwebsite.github.io/Issu
 
 Sending is something that two people do. All our pages show one of them.
 
-The person who receives is also how Send grows. They did not choose us, they have never heard of us, and what they see in the first five seconds is our introduction. For each file that is sent, somebody new arrives.
+The person who receives is also how SGit Send grows. They did not choose us, they have never heard of us, and what they see in the first five seconds is our introduction. For each file that is sent, somebody new arrives.
 
 So this is the home page that I would like:
 
@@ -112,7 +112,7 @@ The version being built today is short at the start: 30 words in the box, and th
 
 Words, buttons and fields in the box, on a phone.
 
-It is not a fair race, because a prototype has less to do: no real Google, no access key, and no settings. The difference is still useful, because of the question behind it. The version being built asks **how it goes**: your own Google Drive, or a link through Send. That is our question. The person has another one: **who can open it?**
+It is not a fair race, because a prototype has less to do: no real Google, no access key, and no settings. The difference is still useful, because of the question behind it. The version being built asks **how it goes**: your own Google Drive, or a link through SGit Send. That is our question. The person has another one: **who can open it?**
 
 I would ask that one, with a good answer chosen already:
 
@@ -168,16 +168,16 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#send-it
 ### Builds on
 
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
-- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.
+- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new SGit Send takes.
 - [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](send-with-no-server-of-ours.md) The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.
 - [The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view](the-image-is-the-invitation.md) ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.
 
 ### Continued by
 
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
-- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
-- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.
+- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](a-free-service-anybody-can-copy.md) SGit Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.
+- [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](where-send-fits.md) Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new SGit Send takes.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

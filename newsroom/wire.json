@@ -73,6 +73,37 @@
   ],
   "articles": [
     {
+      "slug": "a-brief-for-a-repo-and-a-skill-to-send-pictures",
+      "title": "\"A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-brief-for-a-repo-and-a-skill-to-send-pictures.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/a-brief-for-a-repo-and-a-skill-to-send-pictures.json",
+      "teaser": "What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.",
+      "summary": "We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "brief",
+        "skills",
+        "agents",
+        "repositories",
+        "pictures",
+        "encryption",
+        "sharing",
+        "open-format",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "security-that-people-can-use",
       "title": "\"Security that people can use: a secret looks just like the lunch menu, and that is a design problem\"",
       "date": "2026-12-28",
@@ -83,7 +114,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/security-that-people-can-use.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/security-that-people-can-use.json",
       "teaser": "A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.",
-      "summary": "As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.",
+      "summary": "As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.",
       "topics": [
         "agents-and-policy",
         "news-and-evidence"
@@ -264,7 +295,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/two-people-start-with-a-picture.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/two-people-start-with-a-picture.json",
       "teaser": "Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.",
-      "summary": "Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.",
+      "summary": "Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in SGit Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.",
       "topics": [
         "vaults-and-method",
         "startups-and-strategy"
@@ -296,7 +327,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/here-are-my-keys.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/here-are-my-keys.json",
       "teaser": "A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.",
-      "summary": "When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.",
+      "summary": "When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in SGit Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in SGit Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.",
       "topics": [
         "vaults-and-method",
         "agents-and-policy"
@@ -333,7 +364,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/my-article-became-the-rules.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/my-article-became-the-rules.json",
       "teaser": "Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.",
-      "summary": "Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line \"for the work\" is the important one, and how you can do the same with something that you already wrote.",
+      "summary": "Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates SGit Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line \"for the work\" is the important one, and how you can do the same with something that you already wrote.",
       "topics": [
         "agents-and-policy",
         "vaults-and-method"
@@ -365,7 +396,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/one-person-many-identities.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/one-person-many-identities.json",
       "teaser": "Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.",
-      "summary": "You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.",
+      "summary": "You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In SGit Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.",
       "topics": [
         "graphs-and-knowledge",
         "vaults-and-method"
@@ -461,7 +492,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/six-days-of-github-issues.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/six-days-of-github-issues.json",
       "teaser": "Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.",
-      "summary": "We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.",
+      "summary": "We moved the work on Send to a public list of GitHub issues on 20 December, and agents of several AI accounts work from it. Six days later it has 368 issues, 146 pull requests and 799 comments, and SGit Send has its first release. The team also built admin pages that anybody can open, with what went live, who worked, what is being done and what waits for me. I think that this way of working is proving itself. These are the numbers, what works, and what does not work yet, which includes me.",
       "topics": [
         "site-and-engineering",
         "startups-and-strategy"
@@ -492,7 +523,7 @@
       "markdown": "https://newsroom.sgit.ai/articles/send-0-2-the-first-release.md",
       "card": "https://newsroom.sgit.ai/articles/cards/send-0-2-the-first-release.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/send-0-2-the-first-release.json",
-      "teaser": "The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.",
+      "teaser": "The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.",
       "summary": "Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.",
       "topics": [
         "site-and-engineering",
@@ -525,7 +556,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/applications-with-no-back-end.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/applications-with-no-back-end.json",
       "teaser": "A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.",
-      "summary": "While we built Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after Send.",
+      "summary": "While we built SGit Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after SGit Send.",
       "topics": [
         "site-and-engineering",
         "vaults-and-method"
@@ -623,7 +654,7 @@
       "markdown": "https://newsroom.sgit.ai/articles/send-it-to-somebody.md",
       "card": "https://newsroom.sgit.ai/articles/cards/send-it-to-somebody.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/send-it-to-somebody.json",
-      "teaser": "We compete on usability, and every page of Send shows one person. A prototype with both, where one answer connects them.",
+      "teaser": "We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.",
       "summary": "We want to compete on usability with send.sgit.ai, and I still feel that the message does not connect. We have ten designs of the home page, and a version being built today that puts the drop box on the first screen, which is right. What I miss in all of them is the other person. Sending is between two people, and every page shows one of them. So here is my choice, and a working prototype with two people and their own chat between them. You drop a file, it is encrypted in your browser, the other person opens it with one press, and the main button they see is \"Send one back\". The keys travel with the files, so after one answer you are connected, and nobody had to learn what a key is.",
       "topics": [
         "vaults-and-method",
@@ -655,7 +686,7 @@
       "markdown": "https://newsroom.sgit.ai/articles/a-free-service-anybody-can-copy.md",
       "card": "https://newsroom.sgit.ai/articles/cards/a-free-service-anybody-can-copy.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/a-free-service-anybody-can-copy.json",
-      "teaser": "Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.",
+      "teaser": "SGit Send can be copied and run for free. Who in the UK and Portugal could use it, who to talk to first, and what has to be ready.",
       "summary": "We have a way to send and receive files that is free, open source and encrypted before anything leaves the browser. Our version may charge for some things. Somebody else can copy it and run one with no billing at all, and I would like them to. So we looked at who could use it for the public or for their members, in the UK and in Portugal, and at what they have today. The gap is smaller than I thought, and clearer. Governments built good free tools for themselves, and those tools leave out charities, small newsrooms and small offices. This is who I would talk to first in each country, the two small repositories that would make copying easy, what startups could do with it, and what has to be ready before we knock on a door.",
       "topics": [
         "startups-and-strategy",
@@ -854,8 +885,8 @@
       "markdown": "https://newsroom.sgit.ai/articles/we-run-on-issues-now.md",
       "card": "https://newsroom.sgit.ai/articles/cards/we-run-on-issues-now.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/we-run-on-issues-now.json",
-      "teaser": "How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to Send.",
-      "summary": "Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.",
+      "teaser": "How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to SGit Send.",
+      "summary": "Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to SGit Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.",
       "topics": [
         "agents-and-policy",
         "site-and-engineering"
@@ -1605,8 +1636,8 @@
       "markdown": "https://newsroom.sgit.ai/articles/move-the-qr-code-not-the-key.md",
       "card": "https://newsroom.sgit.ai/articles/cards/move-the-qr-code-not-the-key.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/move-the-qr-code-not-the-key.json",
-      "teaser": "Take the key out of the # in Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
-      "summary": "I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.",
+      "teaser": "Take the key out of the # in SGit Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.",
+      "summary": "I want Send to move away from the # in its links. Today the key that opens a file travels after the #, which keeps it away from the server and from very little else: it sits in browser history, in chat logs where previews crawl the link, in screenshots, and in reach of extensions and of any script on the page. And the links are long, opaque and messy, so people cannot tell what they are holding. I would rather we moved QR codes. You give someone the address of a site they can trust and a QR code, and depending on what they have set up, they open the file or the secret. The QR code can carry a public key, a file or object ID, a secret sealed to one person's key, or data they decrypt with a key we already share. It can carry a decryption key too, but that is the thing I want to retire: with PKI the secret is sealed to the recipient's public key, so no key to decrypt is in transit at all, and whoever copies the QR code gets ciphertext. This already works on pki.sgit.ai, where you can drop, paste or choose a QR image, and where we have used it to hand a vault key to our CRM. One QR code holds up to 2,953 bytes, and a compact envelope puts a sealed password near 240 characters, so a secret fits in a small code and a file stays where it is, with only its ID and its sealed key in the code. There is a brand in this too: a QR code is an object people can see and move, and SGit Send would be the place where you open it. This brief sets out the case, the payloads, what works today, the sizes, the risks, from QR phishing to accessibility, and what I would like built.",
       "topics": [
         "vaults-and-method",
         "startups-and-strategy",
@@ -1674,7 +1705,7 @@
       "markdown": "https://newsroom.sgit.ai/articles/where-send-fits.md",
       "card": "https://newsroom.sgit.ai/articles/cards/where-send-fits.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/where-send-fits.json",
-      "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new Send takes.",
+      "teaser": "Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new SGit Send takes.",
       "summary": "Before we relaunch send.sgit.ai, I wanted to see where it fits: what the others offer on file size, encryption, storage and experience, and where there is room for something different. This is that map, from each service's own pages, read on 19 December 2026, starting with what we already have: SG/Send, live at send.sgraph.ai since February, already sends many files and whole folders, up to 10 GB, with a gallery, a folder view and secrets, and keeps files in vaults. What it does not do yet is keep the ciphertext off our servers. On size, the free tiers range from 2 GB (Dropbox Transfer on a Basic account) to 50 GB (SwissTransfer), and links last from a day to 30 days. On encryption, the large transfer services describe encryption in transit and at rest, which they hold the keys for; SwissTransfer says plainly that it is not end-to-end. Wormhole, Proton Drive, Tresorit Send, Internxt and Bitwarden Send are end-to-end encrypted, and so are the one-time secret tools Yopass, PrivateBin, 1Password's item sharing and Doppler Share; OneTimeSecret encrypts on its server. A new group of tools exists for agents, with MCP servers for passing a secret to or from an AI assistant. What none of them does is store the encrypted file in the sender's own cloud account. That is the gap I think the new send.sgit.ai can take: end-to-end encryption in the browser, storage in your own Google Drive, no server of ours, and a page of instructions for agents. Two lessons from the market come with it: Firefox Send was closed after malware abuse, and WeTransfer reverted a terms change about machine learning after a public reaction.",
       "topics": [
         "startups-and-strategy",

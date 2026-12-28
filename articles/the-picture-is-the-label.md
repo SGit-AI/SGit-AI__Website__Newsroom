@@ -10,7 +10,7 @@
 
 # "The picture is the label: data classification that you can see, compare and check, with a prototype to try"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/the-picture-is-the-label.md) · [newsroom v0.14.409](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/the-picture-is-the-label.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
 
 ***Abstract:** Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.*
 
@@ -173,7 +173,7 @@ The first three steps are useful without any of the others. A folder where each 
 
 - **It is a prototype, and nobody has reviewed its security.** Please use made-up files and names.
 - **The label is signed, and not encrypted.** The prototype doesn't carry the file, and it doesn't lock anything.
-- **It is not part of Send today.** Send can lock a file for a person. These two would have to be joined.
+- **It is not part of SGit Send today.** SGit Send can lock a file for a person. These two would have to be joined.
 - **A label doesn't stop anybody.** It helps a person who wants to do the right thing. The lock is what stops the others.
 - **"A newer version" is what your browser has seen.** The address where everybody can look is a design.
 - **It checks if the front was changed, and not if it is true.** Somebody can choose the wrong class and sign it.
@@ -200,6 +200,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-pi
 
 ### Continued by
 
+- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 - ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
 - ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.

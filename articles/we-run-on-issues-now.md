@@ -1,6 +1,6 @@
 # We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai, sgit.ai
 
-> Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.
+> Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to SGit Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.
 
 *Source: <https://newsroom.sgit.ai/articles/we-run-on-issues-now.html> · sgit.ai v0.7.87 · this file is generated from the same content as the page, so the two cannot drift. Every page on this site has a `.md` twin; internal links below point at them.*
 
@@ -10,9 +10,9 @@
 
 # We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.1.0, 2 versions](versions/we-run-on-issues-now.md) · [newsroom v0.14.393](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-22 · [article v1.2.0, 4 versions](versions/we-run-on-issues-now.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendissuesissues-fsgithubagentsvoiceworkflowsecretsqr-codeprivacysynthetic-usersopen-sourcearticle
 
-***Abstract:** Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.*
+***Abstract:** Today I talked, by voice and often while driving, and an agent turned it into issues that anyone can read and any agent can pick up. Each issue is a folder in git with its text, data and pictures, and GitHub is where people comment. The same afternoon agents started taking those issues, saying what they would do, finishing them and closing them with what they cost. This is how it works, two of the first results, and three things that went wrong and how we found them. It is also what is coming to SGit Send, and not live yet: a secret shared as a picture, your own Google Drive as the storage, privacy in five short sentences, and paying only if you like it.*
 
 **What came next.** A day later, four AI accounts work from this list. [How we work now](four-accounts-one-list.md), step by step, and what gets in the way.
 
@@ -29,11 +29,11 @@ From my voice to an issue, to an agent that takes it, to a closed issue with its
 
 ## A day of talking
 
-Today I talked, by voice and often while driving. I talked about what Send should do, who it is for, how the work should be shared, and what annoyed me. An agent listened, asked, and wrote issues.
+Today I talked, by voice and often while driving. I talked about what SGit Send should do, who it is for, how the work should be shared, and what annoyed me. An agent listened, asked, and wrote issues.
 
 By the evening there was [a website with all of them](https://sovereignwebsite.github.io/Issues__Send/). I could read back what I had said, sorted, linked and cut into pieces small enough for one agent to finish. And agents had already started finishing them.
 
-[Send](https://send.sgit.ai) is our tool for sending a file that the server cannot read. It is in beta. We are getting it ready for many more people, and there is far too much to do for one person to carry in their head, or for one agent to carry in its session.
+[SGit Send](https://send.sgit.ai) is our tool for sending a file that the server cannot read. It is in beta. We are getting it ready for many more people, and there is far too much to do for one person to carry in their head, or for one agent to carry in its session.
 
 ## Issues as files
 
@@ -122,11 +122,11 @@ The task was [issue 166](https://sovereignwebsite.github.io/Issues__Send/issues/
 
 All nine were repaired the same afternoon. Next come real people, on real phones.
 
-## Coming to Send
+## Coming to SGit Send
 
 Nothing in this section is on send.sgit.ai today. I checked on 22 December, and I have no dates to give.
 
-Four things that are coming to Send, where each one is today, and what has to come first.
+Four things that are coming to SGit Send, where each one is today, and what has to come first.
 
 ### A secret, as a picture
 
@@ -176,7 +176,7 @@ Two things to know first. Everything there is public, so never write a secret, a
 - One day is not a track record. I will know more when several accounts have worked this way for a few weeks.
 - The costs are the numbers that the agents reported, in tokens. I have not checked them against a bill.
 - The numbers of issues are from 22 December 2026, and they change by the hour.
-- Nothing under "Coming to Send" has a date.
+- Nothing under "Coming to SGit Send" has a date.
 
 ## Sources
 

@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-21 | minor | 2,013 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`a9529b0c6`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9529b0c66cec091776c7407707ce92fa107e30b) | [what changed](give-claude-its-own-account/v1.2.0.md) · [current](../give-claude-its-own-account.md) |
-| **v1.1.0** | 2026-12-20 | minor | 1,990 | +434 / −0 words; 0 changed, 18 added, 0 removed paragraphs | [`1f721cb97`](https://github.com/SGit-AI/SGit-AI__Website/commit/1f721cb97a7b06e86e1a46d46a5c04407e40886c) | [what changed](give-claude-its-own-account/v1.1.0.md) |
-| **v1.0.0** | 2026-12-20 | published | 1,556 | first published | [`6b7956ae7`](https://github.com/SGit-AI/SGit-AI__Website/commit/6b7956ae7205ca4b23866006e405b8c6639430d9) |  |
+| **v1.2.0** | 2026-12-21 | minor | 2,013 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`39483d459`](https://github.com/SGit-AI/SGit-AI__Website/commit/39483d4598735ed29d8bbeb3de9693e73d2d5fa5) | [what changed](give-claude-its-own-account/v1.2.0.md) · [current](../give-claude-its-own-account.md) |
+| **v1.1.0** | 2026-12-20 | minor | 1,990 | +434 / −0 words; 0 changed, 18 added, 0 removed paragraphs | [`74ec83475`](https://github.com/SGit-AI/SGit-AI__Website/commit/74ec83475774b7ba34f32ed9ebb6c50f270c53b6) | [what changed](give-claude-its-own-account/v1.1.0.md) |
+| **v1.0.0** | 2026-12-20 | published | 1,556 | first published | [`9809a6a77`](https://github.com/SGit-AI/SGit-AI__Website/commit/9809a6a778e73236e2bd276fd1e27d6ff7edbbc6) |  |
 
 [← Back to the article](../give-claude-its-own-account.md) · [All articles](../index.md)
 

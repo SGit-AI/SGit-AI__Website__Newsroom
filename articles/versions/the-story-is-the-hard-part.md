@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-24 | published | 2,514 | first published | [`19dd989c1`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd989c1068218fd31ddfc8669b0961f7f108c2) | [current](../the-story-is-the-hard-part.md) |
+| **v1.0.0** | 2026-12-24 | published | 2,514 | first published | [`7e857413c`](https://github.com/SGit-AI/SGit-AI__Website/commit/7e857413c2e46c9329cad0f05f02b2901a112aba) | [current](../the-story-is-the-hard-part.md) |
 
 [← Back to the article](../the-story-is-the-hard-part.md) · [All articles](../index.md)
 

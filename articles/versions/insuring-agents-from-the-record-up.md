@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-23 | minor | 3,048 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`11d0d9473`](https://github.com/SGit-AI/SGit-AI__Website/commit/11d0d947387f4ee6d4bfc21d14eb06fb68a1de8d) | [what changed](insuring-agents-from-the-record-up/v1.2.0.md) · [current](../insuring-agents-from-the-record-up.md) |
-| **v1.1.0** | 2026-12-22 | minor | 3,025 | +42 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`b73091cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/b73091cd7feef9974ce97574a5baec19231ba127) | [what changed](insuring-agents-from-the-record-up/v1.1.0.md) |
+| **v1.2.0** | 2026-12-23 | minor | 3,048 | +23 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`7a6a813e8`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a6a813e8570779603866497750f453f6bcc6371) | [what changed](insuring-agents-from-the-record-up/v1.2.0.md) · [current](../insuring-agents-from-the-record-up.md) |
+| **v1.1.0** | 2026-12-22 | minor | 3,025 | +42 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`3d945f718`](https://github.com/SGit-AI/SGit-AI__Website/commit/3d945f7188dec9712ae239bfef7a1cce6ed2e8fa) | [what changed](insuring-agents-from-the-record-up/v1.1.0.md) |
 | **v1.0.0** | 2026-12-14 | published | 2,983 | first published | [`63db43b44`](https://github.com/SGit-AI/SGit-AI__Website/commit/63db43b441097d0244fdcf5dc5845743f8f08a75) |  |
 
 [← Back to the article](../insuring-agents-from-the-record-up.md) · [All articles](../index.md)
