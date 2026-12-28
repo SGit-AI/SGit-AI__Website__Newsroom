@@ -5,49 +5,89 @@
   {
    "id": "top",
    "label": "The opening",
-   "words": 137,
+   "words": 177,
    "line": "More than ten agents work on our issues, and…",
-   "para": "More than ten agents work on our issues, and GitHub shows them all as me. I would like my GitHub account to be able to create identities for agents. An agent makes its own key pair and keeps the private key. I sign its public key, with a name, limits and an end date.",
+   "para": "More than ten agents work on our issues, and GitHub shows them all as me. GitHub already has good tokens, rules, budgets and signed builds. What is missing is the identity that all of them could hang on.",
    "by": "extract"
   },
   {
    "id": "in-short",
    "label": "In short",
-   "words": 186,
-   "line": "Let my GitHub account create an identity for each agent, by signing the agent's public key.",
-   "para": "The agent keeps the private key, its work carries its name, and I can assign an issue to it.",
+   "words": 199,
+   "line": "GitHub has many of the pieces, and the identity of the agent is what is missing.",
+   "para": "Let an account sign a key for each agent, give it rights and a budget, and end it with the task.",
    "by": "newsroom.writer"
   },
   {
    "id": "problem",
    "label": "The problem, in one number",
-   "words": 116,
-   "line": "243 comments under my name, and I wrote two.",
-   "para": "Nobody can tell who said what, and I cannot give a task to an agent.",
+   "words": 219,
+   "line": "243 comments under my name, and I wrote two; 502 of 503 commits have one author name.",
+   "para": "Inside our sessions we know who is who, and at the door of GitHub they all become me.",
    "by": "newsroom.writer"
   },
   {
    "id": "today",
-   "label": "What GitHub has today",
-   "words": 307,
-   "line": "Five things GitHub has today, and where each one stops for an agent of mine.",
-   "para": "Apps, a machine account, supported agents and signing keys: many of the pieces are there.",
+   "label": "The pieces are there",
+   "words": 530,
+   "line": "Tokens, rules, budgets, limits, signed builds and assigned agents exist, and each one stops at the same place.",
+   "para": "A machine account needs an email address and a sign-up, only one is allowed, and accounts like that get blocked.",
    "by": "newsroom.writer"
   },
   {
    "id": "others",
    "label": "Who else is asking",
-   "words": 135,
-   "line": "Three discussions ask for something close; two are open, with 24 and 20 votes.",
-   "para": "What I would add is keys, signatures on comments, and issues assigned to agents.",
+   "words": 144,
+   "line": "Two open discussions ask for something close, with 24 and 20 votes, and no answer that I could find.",
+   "para": "One discussion with many votes is worth more than ten with a few.",
    "by": "newsroom.writer"
   },
   {
    "id": "request",
    "label": "The request",
-   "words": 562,
+   "words": 584,
    "line": "Eight parts, from creating an agent to a mark that only a person can make.",
    "para": "I sign a statement: this key is this agent, it works for me, with these rights, until this date.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "disposable",
+   "label": "Identities that you can throw away",
+   "words": 140,
+   "line": "An identity for one task that ends with the task, while its comments and commits stay.",
+   "para": "Bringing in an agent should be as light as creating a token.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "budget",
+   "label": "Every agent gets a budget",
+   "words": 166,
+   "line": "Each agent gets a number of issues, comments and pull requests, and asks when it needs more.",
+   "para": "Our own list got 418 issues in nine days, because nobody had given the agents a number.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "governance",
+   "label": "Governance: who may change what",
+   "words": 180,
+   "line": "Rules should name an agent, for issues and for code, and another agent should check the work.",
+   "para": "The first question of that check is who did it and if it was allowed, which GitHub can't answer today.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "path",
+   "label": "A signed path, from the request to the live site",
+   "words": 157,
+   "line": "The request, the grant, the work, the review, the yes and the build, each one signed.",
+   "para": "The end of the path is good today, and the beginning has no signature and one name.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "scale",
+   "label": "Much larger than my ten agents",
+   "words": 211,
+   "line": "GitHub says that more than 40% of its pull requests start with an agent, and that this is a floor.",
+   "para": "So GitHub has to guess, and without identities the platform becomes a reason to go somewhere else.",
    "by": "newsroom.writer"
   },
   {
@@ -69,9 +109,9 @@
   {
    "id": "paste",
    "label": "The version to paste",
-   "words": 193,
-   "line": "A short version to add to the open discussion.",
-   "para": "One discussion with many votes is worth more than ten with a few.",
+   "words": 270,
+   "line": "A comment for the open discussion, with six points and one first step.",
+   "para": "It now says why a machine account is not the answer, and asks for budgets and disposable identities.",
    "by": "newsroom.writer"
   },
   {
@@ -85,7 +125,7 @@
   {
    "id": "limits",
    "label": "What this does not claim",
-   "words": 105,
+   "words": 193,
    "line": "Nothing here was built against GitHub, and something that I did not find may exist.",
    "para": "I have not sent this to GitHub.",
    "by": "newsroom.writer"
@@ -93,7 +133,7 @@
   {
    "id": "sources",
    "label": "Sources",
-   "words": 136,
+   "words": 172,
    "line": "GitHub's documentation and changelog, three discussions, and a debrief by my conductor.",
    "para": "The illustration was made with an image model.",
    "by": "newsroom.writer"

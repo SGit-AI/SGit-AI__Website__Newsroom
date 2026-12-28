@@ -10,7 +10,7 @@
 
 # "Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/two-people-start-with-a-picture.md) · [newsroom v0.14.407](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionidentitysharinggoogle-driveonboardingusabilityreceiptsuse-casearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/two-people-start-with-a-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionidentitysharinggoogle-driveonboardingusabilityreceiptsuse-casearticle
 
 ***Abstract:** Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.*
 
@@ -59,7 +59,7 @@ Send draws the stamp and the seal today. The fourth sign, for the key page, is a
 
 Now we want to add one more sign, for the [key page](here-are-my-keys.md). That is the file where Ana says which keys are hers and what they are for. The sign says if there is one, if everybody can read it or one person can, and it shows the name of the file and the start of its id.
 
-What is printed is a help, and not a proof. Anybody can draw a stamp. The page that opens the picture checks what is inside it.
+What is printed is a help, and not a proof. Anybody can draw a stamp. The page that opens the picture checks what is inside it. How these pictures could look, with other colours, other drawings and the brand of a company, is in [an article of its own](what-could-an-encrypted-picture-look-like.md).
 
 ## I write in mine, and I read yours
 
@@ -141,10 +141,12 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#two-pe
 
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 - ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 
 ### Continued by
 
+- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
 - ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 

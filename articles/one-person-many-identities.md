@@ -202,6 +202,7 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#one-per
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
+- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

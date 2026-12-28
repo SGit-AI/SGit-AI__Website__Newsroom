@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,460 | first published | [`f1f71bb95`](https://github.com/SGit-AI/SGit-AI__Website/commit/f1f71bb95248100c9851244cb9fc2130d595b7ea) | [current](../send-0-2-the-first-release.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,460 | first published | [`109982bde`](https://github.com/SGit-AI/SGit-AI__Website/commit/109982bde55bd51b5280d1f28355712938cf305f) | [current](../send-0-2-the-first-release.md) |
 
 [← Back to the article](../send-0-2-the-first-release.md) · [All articles](../index.md)
 

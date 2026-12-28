@@ -75,7 +75,7 @@
     }
    ],
    "count": 118,
-   "secondary_count": 153,
+   "secondary_count": 154,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 124,
+   "count": 125,
    "secondary_count": 139,
    "series": [
     "homepage-rebuild",
@@ -187,9 +187,9 @@
  ],
  "topics_today": {
   "agents-and-policy": 458,
-  "vaults-and-method": 173,
+  "vaults-and-method": 174,
   "news-and-evidence": 129,
-  "startups-and-strategy": 322,
+  "startups-and-strategy": 323,
   "graphs-and-knowledge": 59,
   "site-and-engineering": 211
  },
@@ -465,7 +465,7 @@
     ],
     [
      "governance",
-     43
+     44
     ],
     [
      "ai-bcf",
@@ -492,7 +492,7 @@
      1
     ]
    ],
-   "count": 51
+   "count": 52
   },
   {
    "id": "regulation",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     6
+     7
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 35
+   "count": 36
   },
   {
    "id": "client-side",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     24
+     25
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 85
+   "count": 86
   },
   {
    "id": "provenance",
@@ -1214,7 +1214,7 @@
    "absorbs": [
     [
      "provenance",
-     50
+     51
     ],
     [
      "evidence",
@@ -1237,7 +1237,7 @@
      7
     ]
    ],
-   "count": 71
+   "count": 72
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   746,
+   747,
    "format"
   ],
   [
@@ -2573,7 +2573,7 @@
   ],
   [
    "branding",
-   1
+   2
   ],
   [
    "brands",
@@ -2613,7 +2613,7 @@
   ],
   [
    "budgets",
-   2
+   3
   ],
   [
    "bug-bounty",
@@ -2681,6 +2681,10 @@
   ],
   [
    "capital-to-talent",
+   1
+  ],
+  [
+   "cards",
    1
   ],
   [
@@ -3341,7 +3345,7 @@
   ],
   [
    "design",
-   18
+   19
   ],
   [
    "design-agent",
@@ -4133,7 +4137,7 @@
   ],
   [
    "images",
-   4
+   5
   ],
   [
    "inboxes",
@@ -5949,7 +5953,7 @@
   ],
   [
    "send",
-   17
+   18
   ],
   [
    "send-sgit-ai",
@@ -6249,7 +6253,7 @@
   ],
   [
    "storytelling",
-   3
+   4
   ],
   [
    "strategy]",
@@ -6749,7 +6753,7 @@
   ],
   [
    "white-label",
-   1
+   2
   ],
   [
    "wikimedia",
@@ -7231,7 +7235,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 652,
+   "analysis": 653,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7241,11 +7245,46 @@
   }
  },
  "raw_tags": {
-  "distinct": 1563,
-  "uses": 6906,
-  "singletons": 865
+  "distinct": 1564,
+  "uses": 6919,
+  "singletons": 864
  },
  "articles": {
+  "what-could-an-encrypted-picture-look-like": {
+   "desk": "vaults",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next Building with agents 2",
+   "tags": [
+    "encryption-and-keys",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2431,
+   "minutes": 11,
+   "headings": [
+    "In short",
+    "The picture is the first thing that they see",
+    "Start with the colours",
+    "The windows are the message",
+    "Put a picture inside",
+    "Two families",
+    "With your own brand",
+    "The first two pictures do the hard part",
+    "Now make it a business",
+    "Who can read it",
+    "The formula",
+    "Opening it is part of the story",
+    "What is a good one?",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "two-people-start-with-a-picture": {
    "desk": "vaults",
    "desk2": "security",
@@ -7263,7 +7302,7 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 1553,
+   "words": 1578,
    "minutes": 7,
    "headings": [
     "In short",
@@ -7762,10 +7801,12 @@
    "desk2": "vaults",
    "debatable": false,
    "desk_by": "rule",
-   "desk_why": "Highest score: Agent security & policy 6, next Vaults & provenance 3",
+   "desk_why": "Highest score: Agent security & policy 7, next Vaults & provenance 4",
    "tags": [
     "identity-and-secrets",
     "encryption-and-keys",
+    "ai-governance",
+    "provenance",
     "human-in-the-loop"
    ],
    "products": [],
@@ -7773,14 +7814,19 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2470,
-   "minutes": 11,
+   "words": 4015,
+   "minutes": 17,
    "headings": [
     "In short",
     "The problem, in one number",
-    "What GitHub has today",
+    "The pieces are there",
     "Who else is asking",
     "The request",
+    "Identities that you can throw away",
+    "Every agent gets a budget",
+    "Governance: who may change what",
+    "A signed path, from the request to the live site",
+    "Much larger than my ten agents",
     "What it would look like",
     "The rules that keep it safe",
     "If all of it is too much",
@@ -7901,7 +7947,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 3635,
+   "words": 3652,
    "minutes": 16,
    "headings": [
     "In short",

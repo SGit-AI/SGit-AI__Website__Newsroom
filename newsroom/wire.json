@@ -73,6 +73,38 @@
   ],
   "articles": [
     {
+      "slug": "what-could-an-encrypted-picture-look-like",
+      "title": "\"What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/what-could-an-encrypted-picture-look-like.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-could-an-encrypted-picture-look-like.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-could-an-encrypted-picture-look-like.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/what-could-an-encrypted-picture-look-like.json",
+      "teaser": "Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.",
+      "summary": "We can put an encrypted message inside a picture, and send it in any chat. Until now we asked if it works. This time I asked if it is beautiful, and if somebody would want to open it. So here is a set of designs where the windows of a city, the petals of a garden or the stitches of a jumper are the message. There are colour schemes for different moments, pictures inside the picture, and the same system with the brand of a law firm, a clinic and a festival. Then I follow two people in a business, from the two pictures that swap their keys to the board report whose cover says who can read it. And there is one idea that I think is powerful, a picture that has nothing to say except how to read the pictures that come after it. All of them are mock-ups, and I left out on purpose how to build them.",
+      "topics": [
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "design",
+        "send",
+        "encryption",
+        "storytelling",
+        "branding",
+        "white-label",
+        "usability",
+        "cards",
+        "images",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "two-people-start-with-a-picture",
       "title": "\"Two people start with a picture: how to share files with no server of ours, and keep the security out of sight\"",
       "date": "2026-12-28",
@@ -591,7 +623,7 @@
     },
     {
       "slug": "dear-github-a-key-for-every-agent",
-      "title": "\"Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me\"",
+      "title": "\"Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site\"",
       "date": "2026-12-23",
       "updated": "",
       "author": "Dinis Cruz",
@@ -599,8 +631,8 @@
       "markdown": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.md",
       "card": "https://newsroom.sgit.ai/articles/cards/dear-github-a-key-for-every-agent.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/dear-github-a-key-for-every-agent.json",
-      "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
-      "summary": "More than ten agents work on our issues, and GitHub shows them all as me. I would like my GitHub account to be able to create identities for agents. An agent makes its own key pair and keeps the private key. I sign its public key, with a name, limits and an end date. From then on the agent signs in with its key, its comments and commits carry its name and \"agent of\" mine, and I can assign an issue to it. This is the request in detail, with what GitHub has today and where it stops, a sketch of how it could look, the rules that would keep it safe, and what can go wrong. GitHub already has many of the pieces, and two open discussions with 44 votes ask for something close to it.",
+      "teaser": "GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.",
+      "summary": "More than ten agents work on our issues, and GitHub shows them all as me. GitHub already has good tokens, rules, budgets and signed builds. What is missing is the identity that all of them could hang on. I would like to bring in an agent, sign its key, choose what it may do and how much, and throw the identity away when the task is done. Then rules can apply to one agent, another agent can check the work, and there is a signed path from the request to the live site. GitHub says that more than 40% of its pull requests now start with an agent, so this is a much larger need than mine. This is the request in detail, with what exists, a sketch of how it could look, and what can go wrong.",
       "topics": [
         "agents-and-policy",
         "vaults-and-method"
@@ -612,6 +644,9 @@
         "pki",
         "public-keys",
         "delegation",
+        "governance",
+        "budgets",
+        "provenance",
         "feature-request",
         "issues",
         "signatures",

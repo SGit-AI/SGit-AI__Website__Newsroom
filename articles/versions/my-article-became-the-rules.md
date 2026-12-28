@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 1,681 | +154 / −0 words; 5 changed, 2 added, 0 removed paragraphs | this release | [what changed](my-article-became-the-rules/v1.1.0.md) · [current](../my-article-became-the-rules.md) |
-| **v1.0.1** | 2026-12-28 | patch | 1,527 | front matter only (the text is unchanged) | [`ceb4d7e31`](https://github.com/SGit-AI/SGit-AI__Website/commit/ceb4d7e31fe074c5ff9b395ef95a34336d2d5d39) | [what changed](my-article-became-the-rules/v1.0.1.md) |
-| **v1.0.0** | 2026-12-28 | published | 1,527 | first published | [`13e0d9131`](https://github.com/SGit-AI/SGit-AI__Website/commit/13e0d9131a0568a5574687b67530659f749302b5) |  |
+| **v1.1.0** | 2026-12-28 | minor | 1,681 | +154 / −0 words; 5 changed, 2 added, 0 removed paragraphs | [`d08d4b9bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/d08d4b9bd9add4fb6c63d77392b8ae4d5657335f) | [what changed](my-article-became-the-rules/v1.1.0.md) · [current](../my-article-became-the-rules.md) |
+| **v1.0.1** | 2026-12-28 | patch | 1,527 | front matter only (the text is unchanged) | [`fc79a01fb`](https://github.com/SGit-AI/SGit-AI__Website/commit/fc79a01fb1a169ab081ce73d2b5b64358b689b61) | [what changed](my-article-became-the-rules/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 1,527 | first published | [`7f6c93e16`](https://github.com/SGit-AI/SGit-AI__Website/commit/7f6c93e16d8f333dc8f15f8616726c7facd5aabf) |  |
 
 [← Back to the article](../my-article-became-the-rules.md) · [All articles](../index.md)
 

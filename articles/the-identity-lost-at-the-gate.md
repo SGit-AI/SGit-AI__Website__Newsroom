@@ -148,6 +148,7 @@ News & evidenceSite & engineering[This article as a graph →](graphs.md#the-ide
 
 ### Continued by
 
+- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](software-needs-a-grant-too.md) Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.
 - [Markdown or raw text to save tokens? A friend's question, and my answer that the format matters far less than what you choose to keep, because Markdown, JSON and graphs are compression you control, measured on this newsroom's own files](markdown-is-compression-you-control.md) Markdown or raw text to save tokens? On our files the format moves the count by about 15%; what you choose to keep moves it 20 times.
 - [The economics of a zero-day: why we see so few, the six tests a vulnerability must pass before it pays an attacker, why every exploit you send is a blueprint, and why researchers are the ones for whom the maths works](the-economics-of-a-zero-day.md) Why we see so few zero-days: six tests before one pays an attacker, every exploit sent is a blueprint, and researchers are paid for just two.

@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Ana drops a photo on a page, gets a picture, and sends it in the chat that she already uses. Rui drops the picture on the page, sees the photo, and answers with a file. From there they can go on for years, with large files, signatures and receipts, and nobody had to learn what a key is. This is the design for how two people will talk to each other in Send. Each one has an outbox in their own Google Drive, writes only there, and reads the other one. Pictures, cards and letters work today, and the outboxes are what we want to try next. It starts by giving something to the other person, and the security arrives when it is needed.
-version: v0.14.407
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, identity, sharing, google-drive, onboarding, usability, receipts, use-case, article
 status: published
@@ -55,7 +55,7 @@ We have been making pictures that carry encrypted data for some days now, and I 
 
 Now we want to add one more sign, for the [key page](/articles/here-are-my-keys.html). That is the file where Ana says which keys are hers and what they are for. The sign says if there is one, if everybody can read it or one person can, and it shows the name of the file and the start of its id.
 
-What is printed is a help, and not a proof. Anybody can draw a stamp. The page that opens the picture checks what is inside it.
+What is printed is a help, and not a proof. Anybody can draw a stamp. The page that opens the picture checks what is inside it. How these pictures could look, with other colours, other drawings and the brand of a company, is in [an article of its own](/articles/what-could-an-encrypted-picture-look-like.html).
 
 ## I write in mine, and I read yours {#outboxes}
 

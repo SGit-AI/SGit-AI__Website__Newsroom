@@ -55,6 +55,244 @@
   ],
   "articles": [
     {
+      "slug": "what-could-an-encrypted-picture-look-like",
+      "title": "\"What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-could-an-encrypted-picture-look-like.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-could-an-encrypted-picture-look-like.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-could-an-encrypted-picture-look-like.webp",
+      "teaser": "Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.",
+      "topics": [
+        "startups-and-strategy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "design",
+        "send",
+        "encryption",
+        "storytelling",
+        "branding",
+        "white-label",
+        "usability",
+        "cards",
+        "images",
+        "article"
+      ],
+      "links_out": [
+        "two-people-start-with-a-picture",
+        "the-cloud-is-the-message"
+      ],
+      "links_in": [
+        "two-people-start-with-a-picture"
+      ],
+      "figures": [
+        {
+          "file": "ds-six.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-six.webp",
+          "caption": "Six mock-ups, drawn by code from the same made-up bytes. The decoration is the data.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-colour.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-colour.webp",
+          "caption": "Six colour schemes for the letter of Send, for six different moments.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-photo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-photo.webp",
+          "caption": "A postcard, an invitation and a house. From a frame that carries the data, to a photo where you see nothing.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-brand.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-brand.webp",
+          "caption": "The same system for a law firm, a clinic and a festival. All three are made up.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-keys.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-keys.webp",
+          "caption": "Ana sends a public key, Rui answers with one, and after that they can send anything.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-covers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-covers.webp",
+          "caption": "Six business files. Each cover says what it is, what is inside, and who can read it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-views.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-views.webp",
+          "caption": "The same picture on two devices. A board member reads the report, and somebody else sees the cover.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-formula.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-formula.webp",
+          "caption": "The first picture is the formula. The other three follow it, with more and more in them.",
+          "kind": "1600"
+        },
+        {
+          "file": "ds-open.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ds-open.webp",
+          "caption": "It arrives, it is read, it opens, and you answer with a picture of your own.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-could-an-encrypted-picture-look-like",
+        "teaser": "Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.",
+        "topics": [
+          "startups-and-strategy",
+          "vaults-and-method"
+        ],
+        "core_idea": "If the picture is what makes somebody open an encrypted message, then its design should start from what a person is happy to receive, and a formula sent once lets every later picture be only a picture.",
+        "nodes": [
+          {
+            "id": "curious",
+            "label": "The picture has a second",
+            "kind": "claim",
+            "summary": "To make somebody curious."
+          },
+          {
+            "id": "data",
+            "label": "The decoration is the data",
+            "kind": "concept",
+            "summary": "Windows, petals, stitches."
+          },
+          {
+            "id": "second",
+            "label": "The second look",
+            "kind": "claim",
+            "summary": "What makes you show it to others."
+          },
+          {
+            "id": "families",
+            "label": "Two families",
+            "kind": "concept",
+            "summary": "For a chat, or as a file."
+          },
+          {
+            "id": "photo",
+            "label": "A picture inside",
+            "kind": "example",
+            "summary": "A frame, a strip, or the pixels."
+          },
+          {
+            "id": "brand",
+            "label": "Your own brand",
+            "kind": "method",
+            "summary": "And four signs that stay."
+          },
+          {
+            "id": "formula",
+            "label": "The formula",
+            "kind": "artefact",
+            "summary": "How to read the next pictures."
+          },
+          {
+            "id": "two",
+            "label": "The first two pictures",
+            "kind": "method",
+            "summary": "They swap the public keys."
+          },
+          {
+            "id": "cover",
+            "label": "The cover says who can read it",
+            "kind": "concept",
+            "summary": "And nothing confidential."
+          },
+          {
+            "id": "lock",
+            "label": "The formula is not the lock",
+            "kind": "claim",
+            "summary": "The bytes are still encrypted."
+          },
+          {
+            "id": "good",
+            "label": "What is a good one?",
+            "kind": "question",
+            "summary": "Six questions for a design."
+          }
+        ],
+        "edges": [
+          {
+            "from": "curious",
+            "to": "data",
+            "rel": "leads-to"
+          },
+          {
+            "from": "data",
+            "to": "second",
+            "rel": "produces"
+          },
+          {
+            "from": "families",
+            "to": "photo",
+            "rel": "leads-to"
+          },
+          {
+            "from": "data",
+            "to": "families",
+            "rel": "leads-to"
+          },
+          {
+            "from": "brand",
+            "to": "data",
+            "rel": "extends"
+          },
+          {
+            "from": "curious",
+            "to": "two",
+            "rel": "leads-to"
+          },
+          {
+            "from": "two",
+            "to": "cover",
+            "rel": "leads-to"
+          },
+          {
+            "from": "formula",
+            "to": "data",
+            "rel": "extends"
+          },
+          {
+            "from": "lock",
+            "to": "formula",
+            "rel": "extends"
+          },
+          {
+            "from": "good",
+            "to": "curious",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "two-people-start-with-a-picture",
+            "the-cloud-is-the-message",
+            "here-are-my-keys",
+            "one-person-many-identities"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "What would you be happy to receive?",
+            "why": "Where the design starts."
+          },
+          {
+            "text": "That second look is what I am after.",
+            "why": "Why the data is the decoration."
+          }
+        ]
+      }
+    },
+    {
       "slug": "two-people-start-with-a-picture",
       "title": "\"Two people start with a picture: how to share files with no server of ours, and keep the security out of sight\"",
       "date": "2026-12-28",
@@ -82,9 +320,11 @@
       "links_out": [
         "the-cloud-is-the-message",
         "here-are-my-keys",
+        "what-could-an-encrypted-picture-look-like",
         "one-person-many-identities"
       ],
       "links_in": [
+        "what-could-an-encrypted-picture-look-like",
         "here-are-my-keys",
         "one-person-many-identities"
       ],
@@ -636,7 +876,8 @@
       "links_in": [
         "two-people-start-with-a-picture",
         "here-are-my-keys",
-        "my-article-became-the-rules"
+        "my-article-became-the-rules",
+        "dear-github-a-key-for-every-agent"
       ],
       "figures": [
         {
@@ -1044,6 +1285,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "what-could-an-encrypted-picture-look-like",
         "two-people-start-with-a-picture",
         "the-paths-not-taken"
       ],
@@ -1240,7 +1482,8 @@
       "links_in": [
         "the-cloud-is-the-message",
         "send-0-2-the-first-release",
-        "four-accounts-one-list"
+        "four-accounts-one-list",
+        "dear-github-a-key-for-every-agent"
       ],
       "figures": [
         {
@@ -3159,13 +3402,13 @@
     },
     {
       "slug": "dear-github-a-key-for-every-agent",
-      "title": "\"Dear GitHub, please let my account sign a key for each of my agents: sub-identities with their own public key, that can comment, commit and be assigned an issue, and that always lead back to me\"",
+      "title": "\"Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site\"",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.html",
       "markdown": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.md",
       "card": "https://newsroom.sgit.ai/articles/cards/dear-github-a-key-for-every-agent.webp",
-      "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+      "teaser": "GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.",
       "topics": [
         "agents-and-policy",
         "vaults-and-method"
@@ -3177,6 +3420,9 @@
         "pki",
         "public-keys",
         "delegation",
+        "governance",
+        "budgets",
+        "provenance",
         "feature-request",
         "issues",
         "signatures",
@@ -3185,6 +3431,9 @@
       ],
       "links_out": [
         "four-accounts-one-list",
+        "the-identity-lost-at-the-gate",
+        "one-person-many-identities",
+        "six-days-of-github-issues",
         "agents-have-an-identity-now",
         "a-grant-is-not-an-identity",
         "identity-for-agents-layer-by-layer",
@@ -3194,6 +3443,7 @@
       "links_in": [
         "insurance-for-every-agent",
         "four-accounts-one-list",
+        "a-check-in-for-every-account",
         "agents-have-an-identity-now"
       ],
       "figures": [
@@ -3204,15 +3454,27 @@
           "kind": "1600"
         },
         {
-          "file": "ghi-today.webp",
-          "url": "https://newsroom.sgit.ai/articles/images/ghi-today.webp",
-          "caption": "Five things GitHub has today, and what each one gives an agent of mine.",
+          "file": "ghi-pieces.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-pieces.webp",
+          "caption": "Six things that GitHub has today, and where each one stops for the agents that I run.",
           "kind": "1600"
         },
         {
           "file": "ghi-flow.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ghi-flow.webp",
           "caption": "How an agent would get its identity, and what happens when it uses it. A proposal.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-budget.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-budget.webp",
+          "caption": "A mock-up of one agent: its task, what it may do, and how much of its budget it has used.",
+          "kind": "1600"
+        },
+        {
+          "file": "ghi-signed-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ghi-signed-path.webp",
+          "caption": "Six steps of one change: what GitHub can show today, and what I would like to be there.",
           "kind": "1600"
         },
         {
@@ -3224,12 +3486,12 @@
       ],
       "graph": {
         "slug": "dear-github-a-key-for-every-agent",
-        "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+        "teaser": "GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.",
         "topics": [
           "agents-and-policy",
           "vaults-and-method"
         ],
-        "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps, signed by the person it works for, and never with more rights than that person.",
+        "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps and signed by the person it works for, so that rights, budgets, rules and signatures have something to hang on.",
         "nodes": [
           {
             "id": "one-face",
@@ -3239,9 +3501,9 @@
           },
           {
             "id": "today",
-            "label": "What GitHub has",
+            "label": "The pieces that exist",
             "kind": "concept",
-            "summary": "Apps, one machine account, supported agents, signing keys."
+            "summary": "Tokens, rules, budgets, limits, signed builds."
           },
           {
             "id": "sub-identity",
@@ -3290,6 +3552,30 @@
             "label": "Would GitHub add it?",
             "kind": "question",
             "summary": "Two open discussions ask for something close, with no answer found."
+          },
+          {
+            "id": "disposable",
+            "label": "Disposable identities",
+            "kind": "concept",
+            "summary": "One task, and then it ends."
+          },
+          {
+            "id": "budget",
+            "label": "A budget for each agent",
+            "kind": "method",
+            "summary": "Issues, comments, pull requests and lines."
+          },
+          {
+            "id": "governance",
+            "label": "Rules that name an agent",
+            "kind": "concept",
+            "summary": "And another agent that checks."
+          },
+          {
+            "id": "path",
+            "label": "A signed path",
+            "kind": "concept",
+            "summary": "From the request to the live site."
           }
         ],
         "edges": [
@@ -3342,6 +3628,31 @@
             "from": "small-steps",
             "to": "will-github",
             "rel": "leads-to"
+          },
+          {
+            "from": "disposable",
+            "to": "sub-identity",
+            "rel": "extends"
+          },
+          {
+            "from": "budget",
+            "to": "sub-identity",
+            "rel": "depends-on"
+          },
+          {
+            "from": "governance",
+            "to": "sub-identity",
+            "rel": "depends-on"
+          },
+          {
+            "from": "signatures",
+            "to": "path",
+            "rel": "produces"
+          },
+          {
+            "from": "governance",
+            "to": "path",
+            "rel": "leads-to"
           }
         ],
         "links": {
@@ -3351,7 +3662,10 @@
             "a-grant-is-not-an-identity",
             "identity-for-agents-layer-by-layer",
             "agents-are-not-people",
-            "who-signs-for-this"
+            "who-signs-for-this",
+            "the-identity-lost-at-the-gate",
+            "one-person-many-identities",
+            "six-days-of-github-issues"
           ],
           "pages": [],
           "sites": []
@@ -4054,6 +4368,7 @@
         "who-hands-out-the-work",
         "rattle-debriefed",
         "give-your-agents-a-licence",
+        "dear-github-a-key-for-every-agent",
         "one-writer-one-key",
         "reviews-on-the-record",
         "the-record-behind-a-rule",
@@ -26445,6 +26760,7 @@
         "the-debt-has-come-due"
       ],
       "links_in": [
+        "dear-github-a-key-for-every-agent",
         "software-needs-a-grant-too",
         "markdown-is-compression-you-control",
         "the-economics-of-a-zero-day",

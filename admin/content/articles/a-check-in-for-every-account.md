@@ -4,7 +4,7 @@ date: 2026-12-22
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The challenge now is to coordinate several accounts, each with several agents, on different platforms and with a different focus. I have done a version of this before in Jira, where one ticket followed a person through the day, from what they planned in the morning to a wrap-up and a handover at the end. So the idea is to do it again with GitHub Issues and GitHub Projects. Each account's conductor opens one issue in the morning and checks in: here is what I see, here is what I plan to do, here is what I ask to touch. It works in four blocks of two hours, with a comment for each, and wraps up with everything done, not done and handed over. A board shows every account's card in one view. GitHub has two features that make this easier, and that I missed in my brief of 20 December: issues have their own statuses, in preview, that a board can follow, and Projects has a REST API, which corrects what I wrote. The card is also where the Licence to Operate belongs, for an account as well as for an agent: one account asks, another grants, and a gate outside both checks. It is for the teams that build send.sgit.ai, who already take each task in this way; the daily card and the board are still a design, with a one-week pilot I would like to run.
-version: v0.14.392
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, github-issues, github-projects, kanban, coordination, multi-account, agents, conductors, licence-to-operate, handover, workflow, article
 status: published
@@ -196,7 +196,7 @@ A yes in a comment is a record. An agent that ignores it can still push. For the
 - **A job that waits.** A workflow can use an environment with [required reviewers](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments), and can prevent the person who started it from approving it. On the Free, Pro and Team plans that works for public repositories, and the ones we coordinate in are public.
 - **A protected branch,** where the merge needs a review from somebody other than the author.
 
-All three depend on GitHub being able to tell the accounts apart. If two accounts act through the same GitHub user, then for GitHub it is one person approving their own work. GitHub's [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow one free machine account in addition to a free personal one, so for several accounts I would look at a GitHub App for each. Until then, each account signs its grants with its own key, as [our writers sign their commits](/articles/one-writer-one-key.html), and a workflow checks the signature before the card moves.
+All three depend on GitHub being able to tell the accounts apart. If two accounts act through the same GitHub user, then for GitHub it is one person approving their own work. GitHub's [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow one free machine account in addition to a free personal one, so for several accounts I would look at a GitHub App for each. (Added on 28 December: a machine account [is not a real solution](/articles/dear-github-a-key-for-every-agent.html#machine) in practice.) Until then, each account signs its grants with its own key, as [our writers sign their commits](/articles/one-writer-one-key.html), and a workflow checks the signature before the card moves.
 
 ## Choosing the player {#players}
 

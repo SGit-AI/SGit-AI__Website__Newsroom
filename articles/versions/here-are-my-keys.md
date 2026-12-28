@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-28 | published | 2,002 | first published | this release | [current](../here-are-my-keys.md) |
+| **v1.0.0** | 2026-12-28 | published | 2,002 | first published | [`d08d4b9bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/d08d4b9bd9add4fb6c63d77392b8ae4d5657335f) | [current](../here-are-my-keys.md) |
 
 [← Back to the article](../here-are-my-keys.md) · [All articles](../index.md)
 

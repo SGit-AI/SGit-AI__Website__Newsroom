@@ -1,11 +1,11 @@
 {
   "slug": "dear-github-a-key-for-every-agent",
-  "teaser": "Let an account sign a public key for each of its agents, so that they can comment, commit and be assigned issues as themselves.",
+  "teaser": "GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.",
   "topics": [
     "agents-and-policy",
     "vaults-and-method"
   ],
-  "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps, signed by the person it works for, and never with more rights than that person.",
+  "core_idea": "An agent should have an identity of its own on GitHub, proved by a key that it keeps and signed by the person it works for, so that rights, budgets, rules and signatures have something to hang on.",
   "nodes": [
     {
       "id": "one-face",
@@ -15,9 +15,9 @@
     },
     {
       "id": "today",
-      "label": "What GitHub has",
+      "label": "The pieces that exist",
       "kind": "concept",
-      "summary": "Apps, one machine account, supported agents, signing keys."
+      "summary": "Tokens, rules, budgets, limits, signed builds."
     },
     {
       "id": "sub-identity",
@@ -66,6 +66,30 @@
       "label": "Would GitHub add it?",
       "kind": "question",
       "summary": "Two open discussions ask for something close, with no answer found."
+    },
+    {
+      "id": "disposable",
+      "label": "Disposable identities",
+      "kind": "concept",
+      "summary": "One task, and then it ends."
+    },
+    {
+      "id": "budget",
+      "label": "A budget for each agent",
+      "kind": "method",
+      "summary": "Issues, comments, pull requests and lines."
+    },
+    {
+      "id": "governance",
+      "label": "Rules that name an agent",
+      "kind": "concept",
+      "summary": "And another agent that checks."
+    },
+    {
+      "id": "path",
+      "label": "A signed path",
+      "kind": "concept",
+      "summary": "From the request to the live site."
     }
   ],
   "edges": [
@@ -118,6 +142,31 @@
       "from": "small-steps",
       "to": "will-github",
       "rel": "leads-to"
+    },
+    {
+      "from": "disposable",
+      "to": "sub-identity",
+      "rel": "extends"
+    },
+    {
+      "from": "budget",
+      "to": "sub-identity",
+      "rel": "depends-on"
+    },
+    {
+      "from": "governance",
+      "to": "sub-identity",
+      "rel": "depends-on"
+    },
+    {
+      "from": "signatures",
+      "to": "path",
+      "rel": "produces"
+    },
+    {
+      "from": "governance",
+      "to": "path",
+      "rel": "leads-to"
     }
   ],
   "links": {
@@ -127,7 +176,10 @@
       "a-grant-is-not-an-identity",
       "identity-for-agents-layer-by-layer",
       "agents-are-not-people",
-      "who-signs-for-this"
+      "who-signs-for-this",
+      "the-identity-lost-at-the-gate",
+      "one-person-many-identities",
+      "six-days-of-github-issues"
     ],
     "pages": [],
     "sites": []
@@ -150,15 +202,27 @@
       "kind": "1600"
     },
     {
-      "file": "ghi-today.webp",
-      "url": "https://newsroom.sgit.ai/articles/images/ghi-today.webp",
-      "caption": "Five things GitHub has today, and what each one gives an agent of mine.",
+      "file": "ghi-pieces.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ghi-pieces.webp",
+      "caption": "Six things that GitHub has today, and where each one stops for the agents that I run.",
       "kind": "1600"
     },
     {
       "file": "ghi-flow.webp",
       "url": "https://newsroom.sgit.ai/articles/images/ghi-flow.webp",
       "caption": "How an agent would get its identity, and what happens when it uses it. A proposal.",
+      "kind": "1600"
+    },
+    {
+      "file": "ghi-budget.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ghi-budget.webp",
+      "caption": "A mock-up of one agent: its task, what it may do, and how much of its budget it has used.",
+      "kind": "1600"
+    },
+    {
+      "file": "ghi-signed-path.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ghi-signed-path.webp",
+      "caption": "Six steps of one change: what GitHub can show today, and what I would like to be there.",
       "kind": "1600"
     },
     {

@@ -10,13 +10,15 @@
 
 # Versions of: "Two people start with a picture
 
-1 published version of ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](../two-people-start-with-a-picture.md). The current one is **v1.0.0**.
+3 published versions of ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](../two-people-start-with-a-picture.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-28 | published | 1,689 | first published | this release | [current](../two-people-start-with-a-picture.md) |
+| **v1.1.0** | 2026-12-28 | minor | 1,712 | +23 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](two-people-start-with-a-picture/v1.1.0.md) · [current](../two-people-start-with-a-picture.md) |
+| **v1.0.1** | 2026-12-28 | patch | 1,689 | front matter only (the text is unchanged) | [`d1335634e`](https://github.com/SGit-AI/SGit-AI__Website/commit/d1335634e6314be3e7f48ad0ed856d1390ec5ee6) | [what changed](two-people-start-with-a-picture/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 1,689 | first published | [`d08d4b9bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/d08d4b9bd9add4fb6c63d77392b8ae4d5657335f) |  |
 
 [← Back to the article](../two-people-start-with-a-picture.md) · [All articles](../index.md)
 

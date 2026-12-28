@@ -1,0 +1,38 @@
+{
+ "slug": "what-could-an-encrypted-picture-look-like",
+ "teaser": "Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.",
+ "topics": ["startups-and-strategy", "vaults-and-method"],
+ "core_idea": "If the picture is what makes somebody open an encrypted message, then its design should start from what a person is happy to receive, and a formula sent once lets every later picture be only a picture.",
+ "nodes": [
+  {"id": "curious", "label": "The picture has a second", "kind": "claim", "summary": "To make somebody curious."},
+  {"id": "data", "label": "The decoration is the data", "kind": "concept", "summary": "Windows, petals, stitches."},
+  {"id": "second", "label": "The second look", "kind": "claim", "summary": "What makes you show it to others."},
+  {"id": "families", "label": "Two families", "kind": "concept", "summary": "For a chat, or as a file."},
+  {"id": "photo", "label": "A picture inside", "kind": "example", "summary": "A frame, a strip, or the pixels."},
+  {"id": "brand", "label": "Your own brand", "kind": "method", "summary": "And four signs that stay."},
+  {"id": "formula", "label": "The formula", "kind": "artefact", "summary": "How to read the next pictures."},
+  {"id": "two", "label": "The first two pictures", "kind": "method", "summary": "They swap the public keys."},
+  {"id": "cover", "label": "The cover says who can read it", "kind": "concept", "summary": "And nothing confidential."},
+  {"id": "lock", "label": "The formula is not the lock", "kind": "claim", "summary": "The bytes are still encrypted."},
+  {"id": "good", "label": "What is a good one?", "kind": "question", "summary": "Six questions for a design."}
+ ],
+ "edges": [
+  {"from": "curious", "to": "data", "rel": "leads-to"},
+  {"from": "data", "to": "second", "rel": "produces"},
+  {"from": "families", "to": "photo", "rel": "leads-to"},
+  {"from": "data", "to": "families", "rel": "leads-to"},
+  {"from": "brand", "to": "data", "rel": "extends"},
+  {"from": "curious", "to": "two", "rel": "leads-to"},
+  {"from": "two", "to": "cover", "rel": "leads-to"},
+  {"from": "formula", "to": "data", "rel": "extends"},
+  {"from": "lock", "to": "formula", "rel": "extends"},
+  {"from": "good", "to": "curious", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["two-people-start-with-a-picture", "the-cloud-is-the-message", "here-are-my-keys", "one-person-many-identities"]
+ },
+ "quotes": [
+  {"text": "What would you be happy to receive?", "why": "Where the design starts."},
+  {"text": "That second look is what I am after.", "why": "Why the data is the decoration."}
+ ]
+}

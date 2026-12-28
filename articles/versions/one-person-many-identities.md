@@ -16,11 +16,11 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 2,656 | +145 / −40 words; 5 changed, 4 added, 2 removed paragraphs | this release | [what changed](one-person-many-identities/v1.2.0.md) · [current](../one-person-many-identities.md) |
-| **v1.1.1** | 2026-12-28 | patch | 2,551 | front matter only (the text is unchanged) | [`ceb4d7e31`](https://github.com/SGit-AI/SGit-AI__Website/commit/ceb4d7e31fe074c5ff9b395ef95a34336d2d5d39) | [what changed](one-person-many-identities/v1.1.1.md) |
-| **v1.1.0** | 2026-12-28 | minor | 2,551 | +343 / −0 words; 3 changed, 11 added, 0 removed paragraphs | [`13e0d9131`](https://github.com/SGit-AI/SGit-AI__Website/commit/13e0d9131a0568a5574687b67530659f749302b5) | [what changed](one-person-many-identities/v1.1.0.md) |
-| **v1.0.1** | 2026-12-27 | patch | 2,208 | front matter only (the text is unchanged) | [`1ffd44391`](https://github.com/SGit-AI/SGit-AI__Website/commit/1ffd4439194e05592278cd9f9106d282f66abe10) | [what changed](one-person-many-identities/v1.0.1.md) |
-| **v1.0.0** | 2026-12-27 | published | 2,208 | first published | [`37243474a`](https://github.com/SGit-AI/SGit-AI__Website/commit/37243474ae29acb39c3854c2df4789d06eee6316) |  |
+| **v1.2.0** | 2026-12-28 | minor | 2,656 | +145 / −40 words; 5 changed, 4 added, 2 removed paragraphs | [`d08d4b9bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/d08d4b9bd9add4fb6c63d77392b8ae4d5657335f) | [what changed](one-person-many-identities/v1.2.0.md) · [current](../one-person-many-identities.md) |
+| **v1.1.1** | 2026-12-28 | patch | 2,551 | front matter only (the text is unchanged) | [`fc79a01fb`](https://github.com/SGit-AI/SGit-AI__Website/commit/fc79a01fb1a169ab081ce73d2b5b64358b689b61) | [what changed](one-person-many-identities/v1.1.1.md) |
+| **v1.1.0** | 2026-12-28 | minor | 2,551 | +343 / −0 words; 3 changed, 11 added, 0 removed paragraphs | [`7f6c93e16`](https://github.com/SGit-AI/SGit-AI__Website/commit/7f6c93e16d8f333dc8f15f8616726c7facd5aabf) | [what changed](one-person-many-identities/v1.1.0.md) |
+| **v1.0.1** | 2026-12-27 | patch | 2,208 | front matter only (the text is unchanged) | [`ff8822e37`](https://github.com/SGit-AI/SGit-AI__Website/commit/ff8822e378dd6049ca9adf864055c0d7b285f2c3) | [what changed](one-person-many-identities/v1.0.1.md) |
+| **v1.0.0** | 2026-12-27 | published | 2,208 | first published | [`aaaef445f`](https://github.com/SGit-AI/SGit-AI__Website/commit/aaaef445fde5ba1eb5f1c546a2d951c9a30bb8d2) |  |
 
 [← Back to the article](../one-person-many-identities.md) · [All articles](../index.md)
 

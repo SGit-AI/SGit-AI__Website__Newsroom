@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-66 articles, newest first.
+67 articles, newest first.
 
 ## December 2026
 
+- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](../../articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28, 11 min.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](../../articles/two-people-start-with-a-picture.md), 2026-12-28, 7 min.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](../../articles/one-person-many-identities.md), 2026-12-27, 11 min.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](../../articles/the-cloud-is-the-message.md), 2026-12-26, 6 min.

@@ -1,0 +1,33 @@
+// Each drawing turns the same bytes into a picture. Mock-ups: nothing here is encrypted, and nothing was tested in a chat.
+const text='Mock-up. The same made-up bytes in every picture. ';let q=20261228;const rnd=()=>(q=(q*48271)%2147483647)/2147483647;
+const BYTES=Uint8Array.from({length:6000},()=>Math.floor(rnd()*256));
+const two=i=>BYTES[(i>>2)%6000]>>(6-2*(i%4))&3, four=i=>BYTES[(i>>1)%6000]>>(4-4*(i%2))&15;
+const TAU=Math.PI*2;
+const dot=(c,x,y,r,f)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,TAU);c.fill()};
+const ART={
+ tiles(c,w,h,p){const n=p.n||9,s=w/n,m=Math.round(h/s);c.scale(1,h/(m*s));let i=0;for(let r=0;r<m;r++)for(let k=0;k<n;k++){const v=four(i++),sh=v>>2,ro=v&3;c.save();c.translate(k*s+s/2,r*s+s/2);c.rotate(ro*Math.PI/2);const a=s/2;c.fillStyle=p.g;c.fillRect(-a,-a,s,s);
+   c.beginPath();c.rect(-a,-a,s,s);c.clip();
+   if(sh==0){dot(c,-a,-a,s*.72,p.a);dot(c,-a,-a,s*.56,p.g);dot(c,-a,-a,s*.42,p.b);dot(c,-a,-a,s*.2,p.y);dot(c,a,a,s*.26,p.a)}
+   if(sh==1){c.fillStyle=p.a;c.beginPath();c.moveTo(-a,-a);c.quadraticCurveTo(a*.7,-a*.7,a,a);c.quadraticCurveTo(-a*.7,a*.7,-a,-a);c.fill();c.fillStyle=p.b;c.beginPath();c.moveTo(-a*.6,-a*.6);c.quadraticCurveTo(a*.35,-a*.35,a*.6,a*.6);c.quadraticCurveTo(-a*.35,a*.35,-a*.6,-a*.6);c.fill();dot(c,a,-a,s*.2,p.y)}
+   if(sh==2){for(const[x,y]of[[-a,-a],[a,a]]){dot(c,x,y,s*.62,p.b);dot(c,x,y,s*.46,p.g);dot(c,x,y,s*.3,p.a)}}
+   if(sh==3){c.fillStyle=p.a;c.beginPath();c.moveTo(-a,-a);c.lineTo(a,-a);c.lineTo(-a,a);c.fill();dot(c,-a*.35,-a*.35,s*.2,p.y);dot(c,a*.42,a*.42,s*.17,p.b)}
+   c.restore();c.strokeStyle=p.l;c.lineWidth=1.5;c.strokeRect(k*s,r*s,s,s)}},
+ city(c,w,h,p){const g=c.createLinearGradient(0,0,0,h);p.sky.forEach((x,i)=>g.addColorStop(i/(p.sky.length-1),x));c.fillStyle=g;c.fillRect(0,0,w,h);dot(c,w*.78,h*.17,w*.075,p.moon);let i=0,x=0,b=0;
+   for(let k=0;k<14;k++)c.fillStyle='#ffffff'+'22',c.fillRect(0,0,0,0);
+   const W=[4,6,3,5,4,7,4,5],H=[.52,.72,.44,.86,.6,.5,.78,.56],u=w/ (W.reduce((a,z)=>a+z,0)+W.length);W.forEach((nw,j)=>{const bw=(nw+1)*u,bh=h*H[j]*.86,y=h-bh;c.fillStyle=p.wall[j%2];c.fillRect(x,y,bw+1,bh);c.fillRect(x+bw*.42,y-h*.035,bw*.07,h*.04);const ws=u*.62,hs=u*.86,st=u*1.28;for(let yy=y+u*.7;yy+hs<h-4;yy+=st)for(let k=0;k<nw;k++){c.fillStyle=p.c[two(i++)];c.fillRect(x+u*.5+k*u+(u-ws)/2,yy,ws,hs)}x+=bw})},
+ flower(c,x,y,r,n,col,p){c.save();c.translate(x,y);c.rotate(-Math.PI/2);for(let k=0;k<n;k++){c.save();c.rotate(k*TAU/n);c.fillStyle=col;c.beginPath();c.ellipse(r*.56,0,r*.46,r*(n<5?.36:n<6?.3:n<7?.25:.2),0,0,TAU);c.fill();c.restore()}dot(c,0,0,r*.24,p.eye);c.restore()},
+ garden(c,w,h,p){c.fillStyle=p.bg;c.fillRect(0,0,w,h);const n=p.n||9,s=w/n,m=Math.floor(h/(s*.92));let i=0;for(let r=0;r<m;r++)for(let k=0;k<n-(r%2);k++){const v=four(i++),x=k*s+s/2+(r%2?s/2:0),y=r*s*.92+s*.52;c.fillStyle=p.leaf;for(const a of[.6,2.4,4.1]){c.save();c.translate(x,y);c.rotate(a+r+k);c.beginPath();c.ellipse(s*.42,0,s*.15,s*.065,0,0,TAU);c.fill();c.restore()}ART.flower(c,x,y,s*.43,4+(v>>2),p.c[v&3],p)}},
+ vinyl(c,w,h,p){c.fillStyle=p.bg;c.fillRect(0,0,w,h);const X=w/2,Y=h/2,R=Math.min(w,h)*.47;dot(c,X,Y,R+6,p.edge);let i=0;const rings=p.r||15,r0=R*.4,st=(R-r0)/rings;for(let r=0;r<rings;r++){const a=r0+r*st,n=Math.floor(TAU*a/(st*2.1));for(let k=0;k<n;k++){c.strokeStyle=p.c[two(i++)];c.lineWidth=st*.72;c.beginPath();c.arc(X,Y,a+st/2,k*TAU/n+.004,(k+1)*TAU/n-.022);c.stroke()}}dot(c,X,Y,r0*.92,p.label);dot(c,X,Y,r0*.8,p.label2);dot(c,X,Y,r0*.08,p.bg)},
+ knit(c,w,h,p){const n=p.n||30,s=w/n,sh=s*.82;c.fillStyle=p.c[0];c.fillRect(0,0,w,h);let i=0;const st=(x,y,f)=>{c.fillStyle=f;for(const m of[-1,1]){c.beginPath();c.moveTo(x+s/2,y+sh*1.15);c.quadraticCurveTo(x+s/2+m*s*.52,y+sh*.75,x+s/2+m*s*.46,y);c.quadraticCurveTo(x+s/2+m*s*.12,y+sh*.12,x+s/2,y+sh*1.15);c.fill()}};
+   const band=p.band;for(let r=0,y=0;y<h;r++,y+=sh)for(let k=0;k<n;k++){const z=r%14;let f;if(z==0||z==13)f=p.c[3];else if(z==1||z==12)f=p.c[(k%4<2)?1:0];else f=p.c[two(i++)];st(k*s,y,f)}},
+ guilloche(c,w,h,p){c.fillStyle=p.bg;c.fillRect(0,0,w,h);let i=0;const rows=p.rows||40,s=h/rows;for(let r=0;r<rows;r++){const y=r*s+s/2;c.lineWidth=s*.16;for(let x=0;x<w;x+=s*1.5){const v=two(i++);const wv=yy=>yy+Math.sin((x+yy*1.4)/w*TAU*2)*s*1.1;c.strokeStyle=p.c[v];c.lineWidth=s*(.14+.17*v);c.beginPath();c.moveTo(x,wv(y));c.quadraticCurveTo(x+s*.7,wv(y)-s*.55,x+s*1.4,y+Math.sin((x+s*1.4+y*1.4)/w*TAU*2)*s*1.1);c.stroke()}}},
+ bubbles(c,w,h,p){c.fillStyle=p.bg;c.fillRect(0,0,w,h);const n=p.n||22,s=w/n;let i=0;for(let r=0;r*s*.88<h+s;r++)for(let k=0;k<n+1;k++){const v=two(i++),x=k*s+(r%2?s/2:0),y=r*s*.88+s/2+Math.sin(k/n*TAU+r*.25)*s*.7;dot(c,x,y,s*(.2+.085*v),p.c[v])}},
+ rays(c,w,h,p){c.fillStyle=p.bg;c.fillRect(0,0,w,h);const X=w/2,Y=h*.98,n=p.n||26,rings=16;let i=0;for(let r=rings;r>=1;r--){const R=(h*1.02)*(r/rings),R0=(h*1.02)*((r-1)/rings);for(let k=0;k<n;k++){const a=Math.PI+k*Math.PI/n,b=a+Math.PI/n;c.fillStyle=p.c[two(i++)];c.beginPath();c.arc(X,Y,R-1.5,a+.006,b-.006);c.arc(X,Y,R0+1.5,b-.006,a+.006,true);c.fill()}}dot(c,X,Y,h*.13,p.sun)},
+ frame(c,w,h,p){const s=p.s||14,t=p.t||4;let i=0;c.fillStyle=p.bg;c.fillRect(0,0,w,h);const nx=Math.round(w/s),ny=Math.round(h/s);for(let y=0;y<ny;y++)for(let x=0;x<nx;x++)if(x<t||y<t||x>=nx-t||y>=ny-t){c.fillStyle=p.c[two(i++)];c.fillRect(x*w/nx+.7,y*h/ny+.7,w/nx-1.4,h/ny-1.4)}},
+ stamp(c,w,h,p){c.fillStyle=p.l;c.fillRect(0,0,w,h);const s=w/8;for(let i=0;i<64;i++){c.fillStyle=p.c[two(4000+i)];c.fillRect((i%8)*s,(i>>3)*s,s+.4,s+.4)}}
+};
+const I={msg:'<path d="M3 6h18v12H3zM3 7l9 7 9-7"/>',key:'<circle cx="8" cy="12" r="4"/><path d="M12 12h9v4M17 12v3"/>',seal:'<path d="M3 15c3-9 5-9 5-3s3 5 5 0 3-5 4-1 2 3 4 1"/>',page:'<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>',file:'<path d="M4 17l5-6 4 4 3-3 4 5M4 5h16v14H4z"/>'};
+const sign=(k,t)=>`<span class=sg><svg viewBox="0 0 24 24">${I[k]}</svg>${t}</span>`;
+function paint(){document.querySelectorAll('canvas[data-a]').forEach(e=>{const r=e.getBoundingClientRect(),z=2;e.width=r.width*z;e.height=r.height*z;const c=e.getContext('2d');c.scale(z,z);ART[e.dataset.a](c,r.width,r.height,JSON.parse(e.dataset.p))})}
+const cv=(a,p,st='')=>`<canvas data-a=${a} data-p='${JSON.stringify(p)}' style="${st}"></canvas>`;
+const ST={c:['#0A1F33','#0F857E','#5CD6C4','#F6F1E8'],l:'#fff'};
