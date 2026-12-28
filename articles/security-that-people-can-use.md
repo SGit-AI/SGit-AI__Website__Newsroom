@@ -10,7 +10,7 @@
 
 # "Security that people can use: a secret looks just like the lunch menu, and that is a design problem"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/security-that-people-can-use.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/security-that-people-can-use.md) · [newsroom v0.15.1](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
 
 ***Abstract:** As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.*
 
