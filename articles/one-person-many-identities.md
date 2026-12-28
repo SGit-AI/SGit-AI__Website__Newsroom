@@ -10,13 +10,13 @@
 
 # "One person, many identities: choose who you are in each tab, and keep each identity where you want"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.1.0, 3 versions](versions/one-person-many-identities.md) · [newsroom v0.14.406](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.2.0, 5 versions](versions/one-person-many-identities.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · identitypkisovereigntysendstoragepersonasephemeralthreat-modelbrowserprinciplesarticle
 
 ***Abstract:** You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.*
 
 One person, a few identities, and more than one place to keep them. Made with Nano Banana 3.
 
-**Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). How that happened is [an article of its own](my-article-became-the-rules.md).
+**Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). [What works today](#today) is up to date with Send v0.2.34, and there is a design for [a key that has to end](here-are-my-keys.md). How that happened is [an article of its own](my-article-became-the-rules.md).
 
 ## In short
 
@@ -65,7 +65,7 @@ A mock-up: two tabs of the same site, and two identities of the same person.
 
 In one tab I am the person who runs a company, and in the next one I am somebody who arrived five minutes ago. Each tab has its name at the top, so that I always know who I am there.
 
-**And then I can write to myself.** One identity sends a message to the other, encrypted for its key. The other one opens it, and sees who it is from. It is a great way to test the system, because you see both sides at once. It is also a good way to learn it. You understand what a key does when you are on both ends.
+**And then I can write to myself.** One identity sends a message to the other, encrypted for its key. The other one opens it, and sees who it is from. It is a great way to test the system, because you see both sides at once. It is also a good way to learn it. You understand what a key does when you are on both ends. How two different people get there, starting with a photo, is in [Two people start with a picture](two-people-start-with-a-picture.md).
 
 ## The site follows the identity
 
@@ -118,7 +118,7 @@ And it leaves the first question open, on purpose. A key says that this is the s
 
 Security people won't like this part, so let me explain it.
 
-The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. **So we are taking it out.** It also changes what I wrote yesterday, that [a passkey or six words](applications-with-no-back-end.md#key) would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.
+The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. **So we took it out.** It also changes what I wrote yesterday, that [a passkey or six words](applications-with-no-back-end.md#key) would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.
 
 "But then somebody could read the key!" Yes. And what is the alternative? It is not a person with a well protected key. **It is a person with no key,** who sends the password of the bank in an e-mail.
 
@@ -146,6 +146,8 @@ When these became [the principles of the Send project](https://github.com/Sovere
 - **A key that is taken opens the past too,** with all that was sent to it before. For one exchange, use a key that ends.
 - **What you sign can be shown to others.** You can't say later that it was not your key.
 
+The one about the copied key has a design now: a page where I say [which keys are mine, and what each one is for](here-are-my-keys.md). It is not built yet.
+
 There is one more to keep in mind. **Two identities are not two strangers.** The same browser and the same contact can link them. This helps you to keep things apart. It doesn't hide you.
 
 ## The principles
@@ -162,13 +164,14 @@ There is one more to keep in mind. **Two identities are not two strangers.** The
 
 ## What works today
 
-On [send.sgit.ai](https://send.sgit.ai/), at v0.2.32, on 27 December 2026:
+On [send.sgit.ai](https://send.sgit.ai/), at v0.2.34, on 28 December 2026:
 
-- **Live, on trial:** [an account in this browser](https://send.sgit.ai/login/) with one press. It still has the eight words.
+- **Live, on trial:** [an identity in this browser](https://send.sgit.ai/login/) with one press. The eight words are gone, it has a name that you can change, and each tab says which identity it uses.
+- **Live, on trial:** one file that takes an identity with you, with its keys, contacts and what it sent, and that another browser can open.
 - **Live:** your keys, contacts, a key that is good for one exchange and one day, and letters that are signed and encrypted.
 - **In the code:** one module that talks to the browser, Google Drive and a vault in the same way.
-- **Being built:** no words, many identities with a name, a different one in each tab, and Google Drive as a place for them. It is all in [issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605), and you can follow it.
-- **Not there yet:** one file that takes the whole identity to another site, and a view that changes with what the identity has.
+- **Being built:** Google Drive as a place for an identity. It is all in [issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605), and you can follow it.
+- **Not tried yet, as far as I know:** the same file on somebody else's copy of Send. And a view that changes with what the identity has is not there yet.
 
 If you think that one of the risks is not acceptable, or that a principle is missing, tell me. This is the right moment, because it is being built now.
 
@@ -187,13 +190,17 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#one-per
 
 ### Builds on
 
+- ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md) A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.
 - [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](storage-you-sign-in-with.md) Google Drive, OneDrive and Dropbox let a web page sign in, store and share with no server of ours; Box, GitHub, pCloud and Nextcloud each have a blocker.
+- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](sovereignty-you-can-move.md) Sovereignty is being able to move your site, data and schema, not where it is hosted; the website cell as a sovereign competitor.
 
 ### Continued by
 
+- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
+- ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md) Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.
 
 [All articles](index.md) · [All graphs](graphs.md)

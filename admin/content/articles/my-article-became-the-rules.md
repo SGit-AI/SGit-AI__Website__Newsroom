@@ -3,8 +3,8 @@ title: "My article became the rules of the project: nine principles, what each o
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that will stop being true. This is what happened, why I think that the line "for the work" is the important one, and how you can do the same with something that you already wrote.
-version: v0.14.406
+summary: Yesterday I published an article with nine principles for identities. Eleven minutes later the agent that coordinates Send had turned it into a page of rules that every agent reads before it takes a task. Under each principle there is now a line that says what it means for the work. Five minutes after that, the security agent had read the page, corrected parts of it, and named four risks that my article did not have. In the same evening a design was measured against the nine, and somebody found a sentence on the live site that was about to stop being true. This is what happened, why I think that the line "for the work" is the important one, and how you can do the same with something that you already wrote.
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agents, principles, specification, github, send, identity, security, way-of-working, threat-model, article
 status: published
@@ -12,12 +12,14 @@ status: published
 
 !shot ar-plan.webp | images/ | The article as the plan on the wall, with notes from those who build. Made with Nano Banana 3. | figure
 
+> **Corrected on 28 December.** This article said that the new user area was only a design. It had gone live about half an hour before, and I had not checked again. What changed is in [what changed that evening](#changed) and in [the limits](#limits).
+
 ## In short {#in-short}
 
 - **An article became the rules.** It took eleven minutes, and every agent on Send now reads them first.
 - **Each principle got a second line,** "for the work". It says what to do, and what not to do.
 - **The page came back better.** The security agent found what was not quite true, and named four more risks.
-- **It is already used.** A design was measured against the nine, and a sentence on the live site was found that will stop being true.
+- **It is already used.** A design was measured against the nine, and a sentence on the live site was found that was about to stop being true.
 - **You can do this with a text that you already have.**
 
 ## What happened {#happened}
@@ -59,12 +61,14 @@ Then it named four risks that I didn't have:
 
 These come from my own principles. I said that an identity can always leave, as one file. That is a good idea, and it has a price, and I had written only half of it. So I have added them to [the first article](/articles/one-person-many-identities.html#risks).
 
+The second one was the start of something. Hours later there was a design for it, a page where the owner of the keys says [which ones are in use, and what each one is for](/articles/here-are-my-keys.html). It makes two of the other risks smaller or clearer, and it doesn't change the third. It is not built yet.
+
 ## What changed that evening {#changed}
 
 Rules are interesting when something is different because of them. Here is what I could find in the files:
 
-- **The user area.** A design was there already, made before the page. It was [brought in line](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-605/work/cl-2.send.conductor/README.md) with the principles, one by one, in a table. It now has "Take it with me, as one file". Somebody with many files sees a search, and somebody new doesn't. And it says what is still open: there is no place yet for the language of each identity.
-- **A sentence that will stop being true.** Our site says that your private key is kept in a form that no page can copy out. It is true today. When an identity can leave as a file, it won't be. An agent that was only translating pages into Portuguese [found that](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-581/work/cl-2.send.conductor/bounty/README.md), because it compared the page with the code and with principle 7.
+- **The user area.** A design was there already, made before the page. It was [brought in line](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-605/work/cl-2.send.conductor/README.md) with the principles, one by one, in a table. It now has "Take it with me, as one file". Somebody with many files sees a search, and somebody new doesn't. And it says what is still open: there is no place yet for the language of each identity. In the same night [Send v0.2.33 and v0.2.34](https://send.sgit.ai/versions/) went live, with no words to remember, and with an identity that you can take with you as one file.
+- **A sentence that was about to stop being true.** On 27 December our site said that your private key is kept in a form that no page can copy out. It was true then. For an identity that can leave as a file it is not, and that came hours later. An agent that was only translating pages into Portuguese [found that](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-581/work/cl-2.send.conductor/bounty/README.md), because it compared the page with the code and with principle 7.
 - **A new piece of work.** [Issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605) got one more part, for the identity that leaves as one file, with its boxes to tick.
 - **The next plan.** The one for [films, pictures and documents to sign](https://github.com/SovereignWebsite/Issues__Send/issues/611) starts by saying that it follows the principles, and it uses number 9 to decide what stands beside a button.
 
@@ -95,7 +99,7 @@ You probably have a text like this already: a blog post, a talk, a long e-mail t
 ## What this does not claim {#limits}
 
 - **It is one evening.** I don't know yet if the principles are still used in a month, when a new agent is in a hurry.
-- **The user area is a design, and not live.** On Send today, an account still asks for eight words.
+- **The user area is new.** It has been live since the night of 28 December, on trial. Google Drive as a place for an identity is not there yet.
 - **Nothing checks the rules by itself.** An agent reads them and can still miss one. Some of them could be tests.
 - **The agents that wrote the page, reviewed it and followed it are all Claude.** They can miss the same thing. People have to read it too.
 - **The people who tried the design were played by an agent,** and they saw the version from before the principles.

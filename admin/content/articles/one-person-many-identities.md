@@ -4,7 +4,7 @@ date: 2026-12-27
 author: Dinis Cruz
 author_url: /about/index.html
 summary: You are not one person online. You have a work side, a family side, a try-something side, and an identity that only has to live until tonight. In Send we are building for that. You can have many identities, and even two at the same time, one in each tab. The idea underneath is to separate two things that always come together. One is which identity I am using. The other is where the files of that identity are stored, in this browser, in my Google Drive, in a vault, or somewhere else later. Each identity has its own keys, its own contacts and its own view of the site, and I can take it with me as a file. These are the principles, what works today, and the risks that we accept so that people have keys at all.
-version: v0.14.406
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: identity, pki, sovereignty, send, storage, personas, ephemeral, threat-model, browser, principles, article
 status: published
@@ -12,7 +12,7 @@ status: published
 
 !shot mi-coats.webp | images/ | One person, a few identities, and more than one place to keep them. Made with Nano Banana 3. | figure
 
-> **Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). How that happened is [an article of its own](/articles/my-article-became-the-rules.html).
+> **Updated on 28 December.** I corrected what a key says about who you are, and I added [four more risks](#risks) that our security agent found, and [why copies are fine](#copies). [What works today](#today) is up to date with Send v0.2.34, and there is a design for [a key that has to end](/articles/here-are-my-keys.html). How that happened is [an article of its own](/articles/my-article-became-the-rules.html).
 
 ## In short {#in-short}
 
@@ -62,7 +62,7 @@ If choosing an identity is a click, why only one at a time?
 
 In one tab I am the person who runs a company, and in the next one I am somebody who arrived five minutes ago. Each tab has its name at the top, so that I always know who I am there.
 
-**And then I can write to myself.** One identity sends a message to the other, encrypted for its key. The other one opens it, and sees who it is from. It is a great way to test the system, because you see both sides at once. It is also a good way to learn it. You understand what a key does when you are on both ends.
+**And then I can write to myself.** One identity sends a message to the other, encrypted for its key. The other one opens it, and sees who it is from. It is a great way to test the system, because you see both sides at once. It is also a good way to learn it. You understand what a key does when you are on both ends. How two different people get there, starting with a photo, is in [Two people start with a picture](/articles/two-people-start-with-a-picture.html).
 
 ## The site follows the identity {#view}
 
@@ -115,7 +115,7 @@ And it leaves the first question open, on purpose. A key says that this is the s
 
 Security people won't like this part, so let me explain it.
 
-The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. **So we are taking it out.** It also changes what I wrote yesterday, that [a passkey or six words](/articles/applications-with-no-back-end.html#key) would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.
+The first version of the user area asked for eight words, a recovery code or a passkey, to protect the key. I tried it and I got stuck, on my own product. **So we took it out.** It also changes what I wrote yesterday, that [a passkey or six words](/articles/applications-with-no-back-end.html#key) would open the key. When you create an identity, you get a key. There is nothing to write down and nothing to remember.
 
 "But then somebody could read the key!" Yes. And what is the alternative? It is not a person with a well protected key. **It is a person with no key,** who sends the password of the bank in an e-mail.
 
@@ -143,6 +143,8 @@ When these became [the principles of the Send project](https://github.com/Sovere
 - **A key that is taken opens the past too,** with all that was sent to it before. For one exchange, use a key that ends.
 - **What you sign can be shown to others.** You can't say later that it was not your key.
 
+The one about the copied key has a design now: a page where I say [which keys are mine, and what each one is for](/articles/here-are-my-keys.html). It is not built yet.
+
 There is one more to keep in mind. **Two identities are not two strangers.** The same browser and the same contact can link them. This helps you to keep things apart. It doesn't hide you.
 
 ## The principles {#principles}
@@ -159,13 +161,14 @@ There is one more to keep in mind. **Two identities are not two strangers.** The
 
 ## What works today {#today}
 
-On [send.sgit.ai](https://send.sgit.ai/), at v0.2.32, on 27 December 2026:
+On [send.sgit.ai](https://send.sgit.ai/), at v0.2.34, on 28 December 2026:
 
-- **Live, on trial:** [an account in this browser](https://send.sgit.ai/login/) with one press. It still has the eight words.
+- **Live, on trial:** [an identity in this browser](https://send.sgit.ai/login/) with one press. The eight words are gone, it has a name that you can change, and each tab says which identity it uses.
+- **Live, on trial:** one file that takes an identity with you, with its keys, contacts and what it sent, and that another browser can open.
 - **Live:** your keys, contacts, a key that is good for one exchange and one day, and letters that are signed and encrypted.
 - **In the code:** one module that talks to the browser, Google Drive and a vault in the same way.
-- **Being built:** no words, many identities with a name, a different one in each tab, and Google Drive as a place for them. It is all in [issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605), and you can follow it.
-- **Not there yet:** one file that takes the whole identity to another site, and a view that changes with what the identity has.
+- **Being built:** Google Drive as a place for an identity. It is all in [issue 605](https://github.com/SovereignWebsite/Issues__Send/issues/605), and you can follow it.
+- **Not tried yet, as far as I know:** the same file on somebody else's copy of Send. And a view that changes with what the identity has is not there yet.
 
 If you think that one of the risks is not acceptable, or that a principle is missing, tell me. This is the right moment, because it is being built now.
 

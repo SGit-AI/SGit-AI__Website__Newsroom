@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><style>*{box-sizing:border-box;margin:0}body{font-family:Inter,Arial;background:#F7F6F2;width:1500px;padding:40px 44px;color:#1A1917}h2{font:400 38px Georgia,serif}.s{font-size:19px;color:#3C3A36;margin:8px 0 22px}
+table{border-collapse:separate;border-spacing:0 10px;width:100%;font-size:18px;line-height:1.4}th{text-align:left;font-size:19px;padding:0 20px}td{vertical-align:middle;padding:16px 20px}td.n{width:60px;padding:0}.n i{display:flex;width:46px;height:46px;border-radius:50%;background:#1A1917;color:#fff;align-items:center;justify-content:center;font-style:normal;font-weight:700;font-size:20px}
+td.a{background:#fff;border:2px solid #D9D5CC;border-radius:14px;width:690px}td.a b{font-size:21px}td.u{background:#12222f;color:#eef3f5;border-radius:14px;font-size:16.5px}td.g{width:16px;padding:0}.w{font-size:14px;font-weight:700;color:#fff;border-radius:99px;padding:4px 12px;margin-right:9px;vertical-align:3px}.f{text-align:right;color:#77736B;font-size:14px;margin-top:12px}</style>
+<h2>Two people start with a picture, and the rest happens underneath</h2><p class=s>Nobody has to know the words key, outbox or receipt.</p>
+<table><tr><th></th><th>What they see</th><th></th><th>What happens underneath</th></tr><script>
+const A='<span class=w style="background:#0F766E">Ana</span>',R='<span class=w style="background:#C2410C">Rui</span>';
+[[A+'<b>Drops a photo and gets a picture</b><br>She sends the picture in the chat that they use.','The photo is encrypted inside. With it goes her card: her name and her keys. If she uses Drive already, the address of an empty file too.'],
+[R+'<b>Drops the picture on Send, and sees the photo</b><br>No account and no question.','The card is read and checked. Nothing is fetched and nothing is kept yet.'],
+[R+'<b>Presses "Answer" and drops his own file</b><br>"Keep this conversation going?" Yes. He sends his picture back.','Rui gets his keys. In his own Google Drive: an outbox and a key page that only Ana can read. The answer brings her their addresses.'],
+[A+'<b>Drops the answer: "Rui sent you a file"</b><br>She says yes too, and sends one last picture.','Ana gets an outbox and a key page that only Rui can read. The last picture brings him the addresses, if step 1 did not.'],
+[A+'<b>Drops a large file on Rui\'s name</b><br>No picture this time.','It goes in her outbox, encrypted for Rui and signed. A line is added to her list.'],
+[R+'<b>Opens Send: "1 new from Ana"</b><br>He opens it. Ana sees "opened".','His page checks her key page, as much as this use needs, and writes the receipt in his own outbox.'],
+[A+'<b>Lost a laptop: "Stop using this key"</b><br>One press.','Her key page says that the key has ended. Rui\'s page sees it before the next file, and tells him.']
+].forEach((x,i)=>document.write(`<tr><td class=n><i>${i+1}</i></td><td class=a>${x[0]}</td><td class=g></td><td class=u>${x[1]}</td></tr>`))</script></table>
+<p class=f>A proposal, 28 December 2026. Made-up people. Pictures, cards and answers work today. Outboxes, key pages and receipts are not built.</p>

@@ -127,6 +127,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 ### Continued by
 
+- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
 
 [All articles](index.md) · [All graphs](graphs.md)

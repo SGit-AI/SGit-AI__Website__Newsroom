@@ -14,13 +14,66 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-752 of 752 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+754 of 754 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-752 articles, 4222 links between them (6737 mentions in all). 681 articles cite an earlier one; 249 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+754 articles, 4232 links between them (6750 mentions in all). 683 articles cite an earlier one; 253 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (53 articles link to it). Most linking: [Governing autonomous agents](#governing-autonomous-agents) (29 links out). 12 articles not yet linked either way.
+
+## ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md)
+
+2026-12-28 · Vaults & methodStartups & strategy
+
+When the first message gives the other person something, the keys can travel with it, and two people get secure sharing and receipts without a server of ours and without learning what a key is.
+
+*[diagram]*
+**concept**claim**method**artefact**question
+
+**8 nodes, 7 edges**
+
+- **The first message gives something** (claim) A photo, and not homework.
+- **The picture carries the key** (artefact) And the answer brings the other one.
+- **The picture says what is inside** (concept) A stamp, a seal, and a fourth sign.
+- **Two outboxes** (method) I write in mine, and I read yours.
+- **The receipt** (artefact) Opened with my key.
+- **As much security as you need** (concept) The use decides.
+- **You can stop at any step** (claim) Pictures go on working.
+- **What does Google Drive allow?** (question) To be measured first.
+
+> The first thing that you send is the thing that they want. Turning it around.
+
+> The outbox is a faster way, and it is not a condition. If one of them says no.
+
+builds on ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](#the-cloud-is-the-message), ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities); continued by ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
+
+## ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md)
+
+2026-12-28 · Vaults & methodAgents & policy
+
+The owner publishes which keys are valid and for what, and the reader decides if that is enough for the use, so that security is added only when a use asks for it.
+
+*[diagram]*
+**concept**claim**method**example**question
+
+**9 nodes, 8 edges**
+
+- **A copied key can't be taken back** (claim) The risk that was left open.
+- **The key page** (concept) Which keys, for what, until when.
+- **Known hosts** (example) SSH remembers, and warns.
+- **A list of what is good** (concept) Written by the owner.
+- **The reader decides by use** (method) A photo is not a contract.
+- **A page for one reader** (concept) Public file, encrypted for one key.
+- **Investors and boards** (example) One page for each person.
+- **Security step by step** (method) Added when a use asks for it.
+- **Whose address is it?** (question) A page adds nothing the first time.
+
+> The list should say what is good, and the owner should write it. Against revocation lists.
+
+> A photo is not a contract. Why the use decides.
+
+builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities), [A web of trust for careers: everyone with their own keys and their own repository, links that count only when both sides sign them, companies and universities countersigning who worked and studied where, link lists instead of revocation lists, an agent that checks any of it by following the graph, a business that somebody should build, and names for it, with Europe in mind](#a-web-of-trust-for-careers), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture); continued by ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
 
 ## ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](my-article-became-the-rules.md)
 
@@ -38,7 +91,7 @@ A principle becomes useful for agents when it has a line that says what it means
 - **The line for the work** (method) What to do, and what not to do.
 - **Security reads the page** (example) Four more risks, minutes later.
 - **A design in line with the nine** (example) One by one, in a table.
-- **A sentence that will stop being true** (example) Found with principle 7.
+- **A sentence that was about to stop being true** (example) Found with principle 7.
 - **An article has the reasons** (claim) For the case that no rule covers.
 - **It goes in both directions** (claim) The review made the article better.
 - **Can a rule check itself?** (question) Some could be tests.
@@ -47,7 +100,7 @@ A principle becomes useful for agents when it has a line that says what it means
 
 > An article has the reasons in it. Why not a specification.
 
-builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities); continued by ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
+builds on ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities), ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys); continued by ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](#one-person-many-identities).
 
 ## ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md)
 
@@ -75,7 +128,7 @@ Which identity I am using and where its files are stored are two separate choice
 
 > It is a person with no key, The alternative to an easy key.
 
-builds on ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](#storage-you-sign-in-with), [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](#sovereignty-you-can-move); continued by ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules).
+builds on ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules), ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](#applications-with-no-back-end), [Storage you sign in with: which cloud providers let a browser app log in, store an encrypted file in the user's own account and create a share link, with no server of ours, and what each one allows](#storage-you-sign-in-with), ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), [Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is, why that makes the website cell a direct competitor to Wix, Squarespace and Fliplet with a proper sovereign offer, European-aligned, multilingual and privacy-first, and the business that other companies can build on it](#sovereignty-you-can-move); continued by ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](#my-article-became-the-rules).
 
 ## ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md)
 
@@ -129,7 +182,7 @@ An encrypted message can be the drawing itself, sturdy enough to survive LinkedI
 
 > Everybody sees it, and one person can read it. What this is for.
 
-builds on ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release); continued by ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](#the-paths-not-taken).
+builds on ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](#six-days-of-github-issues), ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](#send-0-2-the-first-release); continued by ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](#two-people-start-with-a-picture), ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](#the-paths-not-taken).
 
 ## ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md)
 
@@ -5627,7 +5680,7 @@ Building on pki.sgit.ai, people publish keys and signed links in repositories th
 
 > No recommendations, only connections. Dinis.
 
-builds on [A directory of people and their keys: pki.sgit.ai for the people I work with, verified by me first, then by each other, and a link that only counts when it goes both ways](#a-directory-of-people-and-keys), [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](#agents-have-an-identity-now), [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](#a-secret-is-a-qr-code), [The showroom: what the Sovereign Website hub shows after its first days, 33 live sites from one pipeline, people's portfolios with five designs each, independent brochures for our startups, a provider guide, tools that run on the owner's own key, made-up businesses, a family of news sites, and the theme that is emerging across all of them, a site that is yours, says how it was made and can be worked on by your own AI](#the-showroom), [Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource, so that a feature's policy is also its description, what changed is the difference between two policies, the gap between what a resource can do and what a feature needs is where the vulnerabilities live, and signed policies travelling with each request make a bug or an attack a path that was never supposed to exist](#feature-behaviour-policies), [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](#pki-everywhere), [Hired as an agentic worker: what a sovereign website offers someone looking for a job, from a better CV that shows the depth of your work, you in action and a video of you talking, to a site you change with your own AI, a team of agents you work with, and a crash course in being an agentic worker served on a plate, four levels of involvement, each one a choice](#hired-as-an-agentic-worker); continued by [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](#a-wikipedia-for-careers), [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](#production-ai-experience), [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](#our-work-and-ycs-requests), [The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person, keys made in browsers and in agent sessions, signing and following links done by an engine the user never sees, links that only count from the other side, kinds and provenance that can be confirmed, schemas each owner defines, and why it is easy to game one node and hard to game them all](#the-primitives-of-trust), [Person Graph: one picture of what we have been building, people and their agents with their own keys and repositories, links that count only both ways, kinds of link from "real" to "vouch to hire", groups as centres of gravity, countersigned claims, anonymous personas, a check for re-identification, all done through each person's own Claude, with mock-ups of the site and a simulation of 150 people and 40 fake accounts that shows why two-way links make bad actors cheap to spot](#person-graph), [An anonymous profile, vouched for: how someone who needs to leave their job without going public can publish a persona that shows the depth of their work but not their name, how the web of trust lets people who know them vouch for it, with different kinds of connection from "this is a real person" to "I would hire them", how an employer reaches them, and the one risk to test, triangulation](#an-anonymous-profile-vouched-for).
+builds on [A directory of people and their keys: pki.sgit.ai for the people I work with, verified by me first, then by each other, and a link that only counts when it goes both ways](#a-directory-of-people-and-keys), [Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it, and the piece the cloud providers could add](#agents-have-an-identity-now), [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](#a-secret-is-a-qr-code), [The showroom: what the Sovereign Website hub shows after its first days, 33 live sites from one pipeline, people's portfolios with five designs each, independent brochures for our startups, a provider guide, tools that run on the owner's own key, made-up businesses, a family of news sites, and the theme that is emerging across all of them, a site that is yours, says how it was made and can be worked on by your own AI](#the-showroom), [Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource, so that a feature's policy is also its description, what changed is the difference between two policies, the gap between what a resource can do and what a feature needs is where the vulnerabilities live, and signed policies travelling with each request make a bug or an attack a path that was never supposed to exist](#feature-behaviour-policies), [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](#pki-everywhere), [Hired as an agentic worker: what a sovereign website offers someone looking for a job, from a better CV that shows the depth of your work, you in action and a video of you talking, to a site you change with your own AI, a team of agents you work with, and a crash course in being an agentic worker served on a plate, four levels of involvement, each one a choice](#hired-as-an-agentic-worker); continued by ["Here are my keys, and what each one is for: how to end a key by changing one file"](#here-are-my-keys), [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](#a-wikipedia-for-careers), [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](#production-ai-experience), [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](#our-work-and-ycs-requests), [The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person, keys made in browsers and in agent sessions, signing and following links done by an engine the user never sees, links that only count from the other side, kinds and provenance that can be confirmed, schemas each owner defines, and why it is easy to game one node and hard to game them all](#the-primitives-of-trust), [Person Graph: one picture of what we have been building, people and their agents with their own keys and repositories, links that count only both ways, kinds of link from "real" to "vouch to hire", groups as centres of gravity, countersigned claims, anonymous personas, a check for re-identification, all done through each person's own Claude, with mock-ups of the site and a simulation of 150 people and 40 fake accounts that shows why two-way links make bad actors cheap to spot](#person-graph), [An anonymous profile, vouched for: how someone who needs to leave their job without going public can publish a persona that shows the depth of their work but not their name, how the web of trust lets people who know them vouch for it, with different kinds of connection from "this is a real person" to "I would hire them", how an employer reaches them, and the one risk to test, triangulation](#an-anonymous-profile-vouched-for).
 
 ## [DeepSeek in our workflows and on sovereign websites: what DeepSeek offers today, open weights under MIT, an API that answers calls from the browser and speaks both OpenAI's and Anthropic's formats, at a fraction of the price, where its data goes and where else it can run, and a proposal for a sovereign website that loads Wikipedia articles and draws them as graphs, with DeepSeek doing the reading and code doing the checking](deepseek-in-our-workflows.md)
 

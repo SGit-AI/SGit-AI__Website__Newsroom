@@ -1,0 +1,66 @@
+{
+ "slug": "here-are-my-keys",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "One small file says which keys are mine, what each one is for, and until when.",
+   "para": "The reader decides if that is enough for the use, and the file can be encrypted for one reader.",
+   "hash": "23c4f2882855"
+  },
+  "risk": {
+   "line": "A contact can check that a key signed a message, but not that I still stand behind the key.",
+   "para": "There is no place to look, so the design makes one.",
+   "hash": "d511a6631d7a"
+  },
+  "known-hosts": {
+   "line": "SSH remembers the key of a server and warns when it changes, which is the reader's half.",
+   "para": "The owner's half is a list of what is good, in place of a list of what was revoked.",
+   "hash": "13ec349a718c"
+  },
+  "page": {
+   "line": "For each key the page says what it is for, from when, until when, and if it has ended.",
+   "para": "An ended key stays with its date, so that last year's signature can still be judged.",
+   "hash": "aaf39bab40c0"
+  },
+  "use": {
+   "line": "A photo asks for nothing, a bank detail asks for the page, and an agreement asks for a second place.",
+   "para": "The page says what it saw in words, and shows no score.",
+   "hash": "08a4944166ab"
+  },
+  "one-reader": {
+   "line": "The page can be a public file that is encrypted for the key of one person.",
+   "para": "It keeps identities apart in public, and it costs one page for each contact.",
+   "hash": "193241f7dc64"
+  },
+  "board": {
+   "line": "Each investor or board member gets a page that says which documents they can open, and until when.",
+   "para": "It can't take back what was opened, and it needs its own look by security, later.",
+   "hash": "a380b74d03bc"
+  },
+  "solves": {
+   "line": "Of the four risks, one is solved in good part, one gets smaller, one clearer, and one stays.",
+   "para": "The address of the page has to come from the right person, which is a new thing to watch.",
+   "hash": "871c23e8e98e"
+  },
+  "easy": {
+   "line": "Start with nothing, then the same key as last time, then a page, then a second place.",
+   "para": "Google Drive comes first, because people already have it.",
+   "hash": "69fe569b205a"
+  },
+  "try": {
+   "line": "GitHub already lists the public SSH keys of each account for anyone.",
+   "para": "Look at yours, and ask what each one is for.",
+   "hash": "7ca19e8efdc0"
+  },
+  "limits": {
+   "line": "It is a design from today, it is not new, and it does not say who somebody is.",
+   "para": "Whoever controls the place can delete the page, and an old copy can be shown to you.",
+   "hash": "e31627d69196"
+  },
+  "sources": {
+   "line": "My messages, the manual of ssh, three specifications, and the public principles and code of Send.",
+   "para": "The first illustration was made with an image model.",
+   "hash": "01f306349fdd"
+  }
+ }
+}

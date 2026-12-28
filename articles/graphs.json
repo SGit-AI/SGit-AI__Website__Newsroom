@@ -55,6 +55,369 @@
   ],
   "articles": [
     {
+      "slug": "two-people-start-with-a-picture",
+      "title": "\"Two people start with a picture: how to share files with no server of ours, and keep the security out of sight\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/two-people-start-with-a-picture.html",
+      "markdown": "https://newsroom.sgit.ai/articles/two-people-start-with-a-picture.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/two-people-start-with-a-picture.webp",
+      "teaser": "Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.",
+      "topics": [
+        "vaults-and-method",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "send",
+        "encryption",
+        "identity",
+        "sharing",
+        "google-drive",
+        "onboarding",
+        "usability",
+        "receipts",
+        "use-case",
+        "article"
+      ],
+      "links_out": [
+        "the-cloud-is-the-message",
+        "here-are-my-keys",
+        "one-person-many-identities"
+      ],
+      "links_in": [
+        "here-are-my-keys",
+        "one-person-many-identities"
+      ],
+      "figures": [
+        {
+          "file": "pp-windows.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pp-windows.webp",
+          "caption": "Each one keeps their own shelf, and what travels between them is sealed. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "pp-story.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pp-story.webp",
+          "caption": "On the left what they see, on the right what happens underneath. Ana and Rui are made up.",
+          "kind": "1600"
+        },
+        {
+          "file": "pp-signs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pp-signs.webp",
+          "caption": "Send draws the stamp and the seal today. The fourth sign, for the key page, is a proposal.",
+          "kind": "1600"
+        },
+        {
+          "file": "pp-outboxes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pp-outboxes.webp",
+          "caption": "Two outboxes. Each person writes in one place, which is their own.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "two-people-start-with-a-picture",
+        "teaser": "Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.",
+        "topics": [
+          "vaults-and-method",
+          "startups-and-strategy"
+        ],
+        "core_idea": "When the first message gives the other person something, the keys can travel with it, and two people get secure sharing and receipts without a server of ours and without learning what a key is.",
+        "nodes": [
+          {
+            "id": "give",
+            "label": "The first message gives something",
+            "kind": "claim",
+            "summary": "A photo, and not homework."
+          },
+          {
+            "id": "picture",
+            "label": "The picture carries the key",
+            "kind": "artefact",
+            "summary": "And the answer brings the other one."
+          },
+          {
+            "id": "signs",
+            "label": "The picture says what is inside",
+            "kind": "concept",
+            "summary": "A stamp, a seal, and a fourth sign."
+          },
+          {
+            "id": "outbox",
+            "label": "Two outboxes",
+            "kind": "method",
+            "summary": "I write in mine, and I read yours."
+          },
+          {
+            "id": "receipt",
+            "label": "The receipt",
+            "kind": "artefact",
+            "summary": "Opened with my key."
+          },
+          {
+            "id": "levels",
+            "label": "As much security as you need",
+            "kind": "concept",
+            "summary": "The use decides."
+          },
+          {
+            "id": "stop",
+            "label": "You can stop at any step",
+            "kind": "claim",
+            "summary": "Pictures go on working."
+          },
+          {
+            "id": "drive",
+            "label": "What does Google Drive allow?",
+            "kind": "question",
+            "summary": "To be measured first."
+          }
+        ],
+        "edges": [
+          {
+            "from": "give",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "signs",
+            "to": "picture",
+            "rel": "extends"
+          },
+          {
+            "from": "picture",
+            "to": "outbox",
+            "rel": "leads-to"
+          },
+          {
+            "from": "outbox",
+            "to": "receipt",
+            "rel": "produces"
+          },
+          {
+            "from": "levels",
+            "to": "outbox",
+            "rel": "extends"
+          },
+          {
+            "from": "stop",
+            "to": "give",
+            "rel": "extends"
+          },
+          {
+            "from": "drive",
+            "to": "outbox",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "here-are-my-keys",
+            "one-person-many-identities",
+            "the-cloud-is-the-message",
+            "applications-with-no-back-end",
+            "storage-you-sign-in-with"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The first thing that you send is the thing that they want.",
+            "why": "Turning it around."
+          },
+          {
+            "text": "The outbox is a faster way, and it is not a condition.",
+            "why": "If one of them says no."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "here-are-my-keys",
+      "title": "\"Here are my keys, and what each one is for: how to end a key by changing one file\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/here-are-my-keys.html",
+      "markdown": "https://newsroom.sgit.ai/articles/here-are-my-keys.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/here-are-my-keys.webp",
+      "teaser": "A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.",
+      "topics": [
+        "vaults-and-method",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "identity",
+        "pki",
+        "keys",
+        "trust",
+        "revocation",
+        "known-hosts",
+        "google-drive",
+        "send",
+        "threat-model",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-identities",
+        "a-web-of-trust-for-careers",
+        "my-article-became-the-rules",
+        "two-people-start-with-a-picture"
+      ],
+      "links_in": [
+        "two-people-start-with-a-picture",
+        "my-article-became-the-rules",
+        "one-person-many-identities"
+      ],
+      "figures": [
+        {
+          "file": "ka-board.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ka-board.webp",
+          "caption": "The owner says which keys are in use. Whoever has a key in their hand can compare. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "ka-uses.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ka-uses.webp",
+          "caption": "Four uses of a key. What the reader looks at depends on the use.",
+          "kind": "1600"
+        },
+        {
+          "file": "ka-two.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ka-two.webp",
+          "caption": "Two kinds of key page. Both are files that can be downloaded, and the second one opens for one key.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "here-are-my-keys",
+        "teaser": "A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.",
+        "topics": [
+          "vaults-and-method",
+          "agents-and-policy"
+        ],
+        "core_idea": "The owner publishes which keys are valid and for what, and the reader decides if that is enough for the use, so that security is added only when a use asks for it.",
+        "nodes": [
+          {
+            "id": "risk",
+            "label": "A copied key can't be taken back",
+            "kind": "claim",
+            "summary": "The risk that was left open."
+          },
+          {
+            "id": "page",
+            "label": "The key page",
+            "kind": "concept",
+            "summary": "Which keys, for what, until when."
+          },
+          {
+            "id": "known",
+            "label": "Known hosts",
+            "kind": "example",
+            "summary": "SSH remembers, and warns."
+          },
+          {
+            "id": "good",
+            "label": "A list of what is good",
+            "kind": "concept",
+            "summary": "Written by the owner."
+          },
+          {
+            "id": "use",
+            "label": "The reader decides by use",
+            "kind": "method",
+            "summary": "A photo is not a contract."
+          },
+          {
+            "id": "one",
+            "label": "A page for one reader",
+            "kind": "concept",
+            "summary": "Public file, encrypted for one key."
+          },
+          {
+            "id": "board",
+            "label": "Investors and boards",
+            "kind": "example",
+            "summary": "One page for each person."
+          },
+          {
+            "id": "easy",
+            "label": "Security step by step",
+            "kind": "method",
+            "summary": "Added when a use asks for it."
+          },
+          {
+            "id": "address",
+            "label": "Whose address is it?",
+            "kind": "question",
+            "summary": "A page adds nothing the first time."
+          }
+        ],
+        "edges": [
+          {
+            "from": "risk",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "known",
+            "to": "page",
+            "rel": "compared-with"
+          },
+          {
+            "from": "good",
+            "to": "page",
+            "rel": "extends"
+          },
+          {
+            "from": "page",
+            "to": "use",
+            "rel": "leads-to"
+          },
+          {
+            "from": "one",
+            "to": "page",
+            "rel": "extends"
+          },
+          {
+            "from": "one",
+            "to": "board",
+            "rel": "leads-to"
+          },
+          {
+            "from": "use",
+            "to": "easy",
+            "rel": "leads-to"
+          },
+          {
+            "from": "address",
+            "to": "page",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-identities",
+            "my-article-became-the-rules",
+            "two-people-start-with-a-picture",
+            "a-web-of-trust-for-careers",
+            "the-primitives-of-trust"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The list should say what is good, and the owner should write it.",
+            "why": "Against revocation lists."
+          },
+          {
+            "text": "A photo is not a contract.",
+            "why": "Why the use decides."
+          }
+        ]
+      }
+    },
+    {
       "slug": "my-article-became-the-rules",
       "title": "\"My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found\"",
       "date": "2026-12-28",
@@ -80,9 +443,11 @@
         "article"
       ],
       "links_out": [
-        "one-person-many-identities"
+        "one-person-many-identities",
+        "here-are-my-keys"
       ],
       "links_in": [
+        "here-are-my-keys",
         "one-person-many-identities"
       ],
       "figures": [
@@ -146,7 +511,7 @@
           },
           {
             "id": "promise",
-            "label": "A sentence that will stop being true",
+            "label": "A sentence that was about to stop being true",
             "kind": "example",
             "summary": "Found with principle 7."
           },
@@ -261,12 +626,16 @@
         "article"
       ],
       "links_out": [
+        "here-are-my-keys",
         "my-article-became-the-rules",
         "applications-with-no-back-end",
         "storage-you-sign-in-with",
+        "two-people-start-with-a-picture",
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "two-people-start-with-a-picture",
+        "here-are-my-keys",
         "my-article-became-the-rules"
       ],
       "figures": [
@@ -675,6 +1044,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "two-people-start-with-a-picture",
         "the-paths-not-taken"
       ],
       "figures": [
@@ -40399,6 +40769,7 @@
         "hired-as-an-agentic-worker"
       ],
       "links_in": [
+        "here-are-my-keys",
         "a-wikipedia-for-careers",
         "production-ai-experience",
         "our-work-and-ycs-requests",

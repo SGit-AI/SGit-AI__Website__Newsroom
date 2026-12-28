@@ -141,7 +141,7 @@ When you open a page, your browser sends one note; when you leave it, one more. 
 
 Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted vault. Nobody but us can open it. The visitor ID links the notes from one browser, on this site only. Your IP address is not in the notes. The service that takes them, our own SG/Send at dev.send.sgraph.ai, sees it, as any server your browser talks to does. No analytics company is involved.
 
-We keep the individual notes for up to 400 days, and then we delete them from our records. The vault keeps a history, so older versions of it still hold those notes, encrypted, and only we can open them. Clearing that history is work that we have not done yet. The daily totals, which are counts and carry no visitor ID, stay for as long as this site runs.
+We keep the notes and the daily totals for as long as this site runs. The notes have no name and no e-mail, so we can't tell who a note is about. They do have the random visitor ID that your browser keeps, which links the notes from one browser. An email, account ID or name that you choose to share is kept for 400 days.
 
 If your browser sends Do Not Track or Global Privacy Control, nothing is sent and no visitor ID is kept. You can also pause it on this device, and see every note that the page has sent, in this section of [the meter page](https://newsroom.sgit.ai/meter/index.html#what-this-site-counts).
 

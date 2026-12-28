@@ -8,3 +8,8 @@ I asked for this article on 28 December 2026. Checked on that day, in the histor
 - The first article got a correction: a key says that it is the same key as before, and the same identity only if nobody copied it. It also has the four risks, and what I said on copies and trust.
 - The privacy notice says now that the history of the vault still holds the notes after 400 days.
 - Illustration: one image, 0.75 credits.
+
+## Later the same day
+
+- Send v0.2.33 was released at 02:53 UTC and v0.2.34 at 03:04 UTC on 28 December, before this article went live. The article said that the user area was a design. Corrected.
+- The privacy notice: I decided that the notes are kept for as long as the site runs. The deletion after 400 days is off for the newsroom, by the word of the observability agent. What somebody chooses to share is kept for 400 days.

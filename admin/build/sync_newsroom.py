@@ -697,9 +697,13 @@ COUNTS_P = [
 COUNTS_P_KEEP_27 = ("We keep the individual notes for up to 400 days, and then we delete them. The daily totals, which are counts and carry "
                  "no visitor ID, stay for as long as this site runs.")
 # 28 December 2026: the history of the vault still holds what was deleted; clearing it is a separate process, later (Dinis Cruz).
-COUNTS_P_KEEP = ("We keep the individual notes for up to 400 days, and then we delete them from our records. The vault keeps a history, "
+COUNTS_P_KEEP_28 = ("We keep the individual notes for up to 400 days, and then we delete them from our records. The vault keeps a history, "
                  "so older versions of it still hold those notes, encrypted, and only we can open them. Clearing that history is work "
                  "that we have not done yet. The daily totals, which are counts and carry no visitor ID, stay for as long as this site runs.")
+# 28 December 2026, later: the notes are kept while the site runs (Dinis Cruz); the drain no longer drops this site's rows. Shared identities: 400 days.
+COUNTS_P_KEEP = ("We keep the notes and the daily totals for as long as this site runs. The notes have no name and no e-mail, so we can't "
+                 "tell who a note is about. They do have the random visitor ID that your browser keeps, which links the notes from one "
+                 "browser. An email, account ID or name that you choose to share is kept for 400 days.")
 COUNTS_P_26B = COUNTS_P
 COUNTS_P = COUNTS_P_26B + [COUNTS_P_KEEP]
 # 26 December 2026, v0.14.399: without the campaign tag, the kind of robot and the number of each visit, which the notes did carry.
@@ -807,6 +811,7 @@ def what_this_site_counts(text, kind):
         text = text.replace(wrap(COUNTS_P_24), wrap(COUNTS_P), 1)                     # applied before the country
         text = text.replace(wrap(COUNTS_P_26), wrap(COUNTS_P), 1)                     # applied before every field was listed
         text = text.replace(wrap([COUNTS_P_KEEP_27]), wrap([COUNTS_P_KEEP]), 1)       # applied before it named the vault's history
+        text = text.replace(wrap([COUNTS_P_KEEP_28]), wrap([COUNTS_P_KEEP]), 1)       # applied before the notes were kept while the site runs
         if wrap(COUNTS_P) not in text:
             text = text.replace(wrap(COUNTS_P_26B), wrap(COUNTS_P), 1)                # applied before it said how long notes are kept
         text = text.replace(COUNTS_WHAT_24, COUNTS_WHAT, 1)

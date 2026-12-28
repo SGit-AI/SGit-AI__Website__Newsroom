@@ -40,8 +40,8 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 244,
-   "secondary_count": 190,
+   "count": 245,
+   "secondary_count": 191,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,8 +109,8 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 123,
-   "secondary_count": 138,
+   "count": 124,
+   "secondary_count": 139,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,10 +186,10 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 457,
-  "vaults-and-method": 171,
+  "agents-and-policy": 458,
+  "vaults-and-method": 173,
   "news-and-evidence": 129,
-  "startups-and-strategy": 321,
+  "startups-and-strategy": 322,
   "graphs-and-knowledge": 59,
   "site-and-engineering": 211
  },
@@ -420,7 +420,7 @@
     ],
     [
      "threat-model",
-     5
+     6
     ],
     [
      "threat-models",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 74
+   "count": 75
   },
   {
    "id": "ai-governance",
@@ -572,7 +572,7 @@
    "absorbs": [
     [
      "identity",
-     32
+     34
     ],
     [
      "identity-platform",
@@ -607,7 +607,7 @@
      2
     ]
    ],
-   "count": 55
+   "count": 57
   },
   {
    "id": "agent-tooling",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     5
+     6
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "client-side",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     23
+     24
     ],
     [
      "zero-knowledge",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     61
+     62
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 83
+   "count": 85
   },
   {
    "id": "provenance",
@@ -1396,10 +1396,10 @@
     ],
     [
      "onboarding",
-     12
+     13
     ]
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "story-vault",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   744,
+   746,
    "format"
   ],
   [
@@ -3937,7 +3937,7 @@
   ],
   [
    "google-drive",
-   13
+   15
   ],
   [
    "google-meet",
@@ -4289,7 +4289,7 @@
   ],
   [
    "keys",
-   14
+   15
   ],
   [
    "kgell",
@@ -4326,6 +4326,10 @@
   [
    "knowledge-management",
    2
+  ],
+  [
+   "known-hosts",
+   1
   ],
   [
    "kosmoy",
@@ -5629,7 +5633,7 @@
   ],
   [
    "receipts",
-   1
+   2
   ],
   [
    "record-labels",
@@ -5762,6 +5766,10 @@
   [
    "reviews",
    5
+  ],
+  [
+   "revocation",
+   1
   ],
   [
    "right-of-reply",
@@ -5941,7 +5949,7 @@
   ],
   [
    "send",
-   15
+   17
   ],
   [
    "send-sgit-ai",
@@ -5993,7 +6001,7 @@
   ],
   [
    "sharing",
-   2
+   3
   ],
   [
    "sharness",
@@ -6505,7 +6513,7 @@
   ],
   [
    "trust",
-   8
+   9
   ],
   [
    "twin",
@@ -6561,6 +6569,10 @@
   ],
   [
    "usage-based-pricing",
+   1
+  ],
+  [
+   "use-case",
    1
   ],
   [
@@ -7223,17 +7235,84 @@
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
-   "how-to": 24,
+   "how-to": 26,
    "interview": 3,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1560,
-  "uses": 6886,
-  "singletons": 863
+  "distinct": 1563,
+  "uses": 6906,
+  "singletons": 865
  },
  "articles": {
+  "two-people-start-with-a-picture": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Agent security & policy 2",
+   "tags": [
+    "encryption-and-keys",
+    "identity-and-secrets",
+    "personas",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 1553,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "Security asks first, and that is the problem",
+    "The story",
+    "The picture says what is inside",
+    "I write in mine, and I read yours",
+    "The receipt comes for free",
+    "As much security as you need",
+    "If one of them says no",
+    "Try the part that exists",
+    "What we try first",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "here-are-my-keys": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 5, next Vaults & provenance 4",
+   "tags": [
+    "identity-and-secrets",
+    "encryption-and-keys",
+    "threat-modelling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 1875,
+   "minutes": 8,
+   "headings": [
+    "In short",
+    "The risk that we left open",
+    "We do half of this already",
+    "The key page",
+    "The reader decides",
+    "A public file that one person can read",
+    "Investors, or the members of a board",
+    "What it solves, and what it doesn't",
+    "Easy first",
+    "Try it on what you have",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "my-article-became-the-rules": {
    "desk": "security",
    "desk2": "vaults",
@@ -7249,8 +7328,8 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1441,
-   "minutes": 6,
+   "words": 1560,
+   "minutes": 7,
    "headings": [
     "In short",
     "What happened",
@@ -7281,8 +7360,8 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2407,
-   "minutes": 10,
+   "words": 2494,
+   "minutes": 11,
    "headings": [
     "In short",
     "What is an identity?",
