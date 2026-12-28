@@ -98,6 +98,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-teams-
 
 ### Continued by
 
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom](where-journalists-start.md) For journalists who read Yonatan Greenbaum's newsletter: the scale of what we ran, Vicky Wang's newsroom, the bridge, my writing, repositories and prompts.
 - [One person, many accounts, and room for many people: how we organise agents across isolated subscriptions and platforms, with maestros, a conductor per project, and only files, messages and sealed keys crossing](one-person-many-accounts.md) Why we run agents across isolated accounts, who does what, and the three things that may cross between them.
 - [The RiskMandate X-ray: type a company's name and see what its AI helpers can reach, what they were asked to do and where the two do not match, how four search agents and a collector built it for the stand at Web Summit, why only facts whose sources were read reach the page, what it cost, about 1.13 dollars for thirteen companies, and how the four models compared on accuracy](the-riskmandate-x-ray.md) The RiskMandate X-ray: type a company, see its AI helpers' reach, mandate and gap, built by four search agents for about a dime a company.

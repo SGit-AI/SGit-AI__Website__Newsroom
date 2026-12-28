@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 1,712 | +23 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](two-people-start-with-a-picture/v1.1.0.md) · [current](../two-people-start-with-a-picture.md) |
-| **v1.0.1** | 2026-12-28 | patch | 1,689 | front matter only (the text is unchanged) | [`d1335634e`](https://github.com/SGit-AI/SGit-AI__Website/commit/d1335634e6314be3e7f48ad0ed856d1390ec5ee6) | [what changed](two-people-start-with-a-picture/v1.0.1.md) |
-| **v1.0.0** | 2026-12-28 | published | 1,689 | first published | [`d08d4b9bd`](https://github.com/SGit-AI/SGit-AI__Website/commit/d08d4b9bd9add4fb6c63d77392b8ae4d5657335f) |  |
+| **v1.1.0** | 2026-12-28 | minor | 1,712 | +23 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`106d0d50c`](https://github.com/SGit-AI/SGit-AI__Website/commit/106d0d50c7c37fbd0ef13e07422332a888b1b043) | [what changed](two-people-start-with-a-picture/v1.1.0.md) · [current](../two-people-start-with-a-picture.md) |
+| **v1.0.1** | 2026-12-28 | patch | 1,689 | front matter only (the text is unchanged) | [`8ef4148f6`](https://github.com/SGit-AI/SGit-AI__Website/commit/8ef4148f635abb5eee5a78d046b93c486ad7c703) | [what changed](two-people-start-with-a-picture/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 1,689 | first published | [`7f6ddb7b0`](https://github.com/SGit-AI/SGit-AI__Website/commit/7f6ddb7b01273cb9712efd9fbc8fc20e4dd2389b) |  |
 
 [← Back to the article](../two-people-start-with-a-picture.md) · [All articles](../index.md)
 

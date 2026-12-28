@@ -5,7 +5,7 @@
   {
    "id": "top",
    "label": "The opening",
-   "words": 139,
+   "words": 229,
    "line": "When a private key is copied, you can't take…",
    "para": "When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file.",
    "by": "extract"
@@ -13,9 +13,9 @@
   {
    "id": "in-short",
    "label": "In short",
-   "words": 111,
-   "line": "One small file says which keys are mine, what each one is for, and until when.",
-   "para": "The reader decides if that is enough for the use, and the file can be encrypted for one reader.",
+   "words": 151,
+   "line": "One small file says which keys are mine, and a list says what each key has locked.",
+   "para": "A key can end, its files can be locked again, and the goal is PKI that people and agents can use.",
    "by": "newsroom.writer"
   },
   {
@@ -59,6 +59,22 @@
    "by": "newsroom.writer"
   },
   {
+   "id": "list",
+   "label": "What has this key locked?",
+   "words": 352,
+   "line": "Each person keeps a list of what they locked, and for which key, so that a key can be cleaned up after.",
+   "para": "Copies that somebody has stay open, and with many small identities each list is short.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "governance",
+   "label": "Now you can govern your data",
+   "words": 208,
+   "line": "The list says who can open a file, what was given to a person, and what should be gone by now.",
+   "para": "It adds what each key protects to the inventory of keys, and it is itself encrypted.",
+   "by": "newsroom.writer"
+  },
+  {
    "id": "board",
    "label": "Investors, or the members of a board",
    "words": 156,
@@ -69,8 +85,8 @@
   {
    "id": "solves",
    "label": "What it solves, and what it doesn't",
-   "words": 177,
-   "line": "Of the four risks, one is solved in good part, one gets smaller, one clearer, and one stays.",
+   "words": 195,
+   "line": "Of the four risks, one is solved in good part, two get smaller, and one clearer.",
    "para": "The address of the page has to come from the right person, which is a new thing to watch.",
    "by": "newsroom.writer"
   },
@@ -83,26 +99,42 @@
    "by": "newsroom.writer"
   },
   {
+   "id": "usable",
+   "label": "What we are trying to do is make PKI usable",
+   "words": 176,
+   "line": "The mathematics works, and what is left are many small problems of workflow.",
+   "para": "With fifty identities, making, using, ending and cleaning up after a key all have to be easy.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "agents",
+   "label": "Agents need this first",
+   "words": 432,
+   "line": "Agents have many identities already, and our research on nhi.sgit.ai says what is missing for them.",
+   "para": "On GitHub, an identity could end with its task, and its list would say what is left to lock again.",
+   "by": "newsroom.writer"
+  },
+  {
    "id": "try",
    "label": "Try it on what you have",
-   "words": 52,
+   "words": 63,
    "line": "GitHub already lists the public SSH keys of each account for anyone.",
-   "para": "Look at yours, and ask what each one is for.",
+   "para": "Look at yours, ask what each one is for, and what would stop working without it.",
    "by": "newsroom.writer"
   },
   {
    "id": "limits",
    "label": "What this does not claim",
-   "words": 152,
-   "line": "It is a design from today, it is not new, and it does not say who somebody is.",
+   "words": 229,
+   "line": "It is a design from today, it is not new, and a list does not reach everything.",
    "para": "Whoever controls the place can delete the page, and an old copy can be shown to you.",
    "by": "newsroom.writer"
   },
   {
    "id": "sources",
    "label": "Sources",
-   "words": 74,
-   "line": "My messages, the manual of ssh, three specifications, and the public principles and code of Send.",
+   "words": 125,
+   "line": "My messages, the manual of ssh, the guide of NIST, our two sites on identity, and the public code of Send.",
    "para": "The first illustration was made with an image model.",
    "by": "newsroom.writer"
   }

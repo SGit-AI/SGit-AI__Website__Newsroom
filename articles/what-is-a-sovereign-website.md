@@ -108,6 +108,7 @@ Agents & policy[This article as a graph →](graphs.md#what-is-a-sovereign-websi
 
 ### Continued by
 
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](our-work-and-ycs-requests.md) Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.
 - [Humans in control of AI: a reply to the Prime Minister's call for global safeguards, with open source and sovereignty at its heart, and how we keep people in control of our agents](humans-in-control-of-ai.md) A reply to the Prime Minister's call for AI safeguards: humans in control, and a walking tour of how one small team does it with its agents.
 - [Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac, and how the Factory can do every one of them once, so that the sovereign website appliance just works when it is plugged in and scales to many units the same way](out-of-the-box.md) A Raspberry Pi setup guide in five manual stages, turned round: the Factory images once, the owner plugs in two cables, and every unit is the same.

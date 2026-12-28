@@ -149,6 +149,8 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#six
 
 ### Continued by
 
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 - ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 - ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](four-accounts-one-list.md) Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.

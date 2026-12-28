@@ -103,6 +103,10 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#seven-iam-
 - [Your agent's logs are a self-report: an answer to a GRC adviser's post on The AI Conference, with this site's own agent as the worked example, including the two commits its own counter got wrong](your-agents-logs-are-a-self-report.md) An answer to a GRC adviser's post: why an agent's logs are a self-report, and this site's agent measured, including two commits its own counter got wrong.
 - [PKI everywhere: from now on every message, secret and handover starts with a signature, and how an agent gets its first key](pki-everywhere.md) From now on every message, secret and handover is signed. The hard part is an agent's first key: two patterns, one built and one proposed.
 
+### Continued by
+
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 329 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=329)

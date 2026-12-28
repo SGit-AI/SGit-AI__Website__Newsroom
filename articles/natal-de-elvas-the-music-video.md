@@ -103,6 +103,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#natal-d
 
 ### Continued by
 
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](a-thousand-versions-of-a-song.md) The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.
 - [A library of songs, voices and accents: making music from public-domain songs and Portuguese traditions showed me what is being lost, so here is a project to record, license and teach each region's music and speech](a-library-of-songs-voices-and-accents.md) Making songs from Portuguese traditions showed me what is being lost. A project: record, license and teach each region's songs, voices and accents.

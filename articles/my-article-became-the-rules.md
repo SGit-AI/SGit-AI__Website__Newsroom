@@ -122,11 +122,12 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#my-article
 ### Builds on
 
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
-- ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 
 ### Continued by
 
-- ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -4,7 +4,7 @@ date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We can put an encrypted message inside a picture, and send it in any chat. Until now we asked if it works. This time I asked if it is beautiful, and if somebody would want to open it. So here is a set of designs where the windows of a city, the petals of a garden or the stitches of a jumper are the message. There are colour schemes for different moments, pictures inside the picture, and the same system with the brand of a law firm, a clinic and a festival. Then I follow two people in a business, from the two pictures that swap their keys to the board report whose cover says who can read it. And there is one idea that I think is powerful, a picture that has nothing to say except how to read the pictures that come after it. All of them are mock-ups, and I left out on purpose how to build them.
-version: v0.14.408
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: design, send, encryption, storytelling, branding, white-label, usability, cards, images, article
 status: published
@@ -113,7 +113,7 @@ A file called "Q3_final_v4.pdf" tells you very little. A cover can tell you that
 
 I like that last one a lot. Today, when you get a confidential file by email, you don't know who else has it, or who is allowed to. Here it is written on the front.
 
-**The outside is public, so nothing on it can be confidential.** That is a good question to have to answer each time: what can everybody know about this file? For the board report, the list of contents may be fine. For another one, the fact that it exists is the secret. Then the cover is like the last one, with the name of a project and nothing else. The names of the readers can also say too much, so a role is often better than a name.
+**The outside is public, so nothing on it can be confidential.** That is a good question to have to answer each time: what can everybody know about this file? For the board report, the list of contents may be fine. For another one, the fact that it exists is the secret. Then the cover is like the last one, with the name of a project and nothing else. The names of the readers can also say too much, so a role is often better than a name. I took this further in [the picture is the label](/articles/the-picture-is-the-label.html), with a prototype that you can try.
 
 ## Who can read it {#readers}
 

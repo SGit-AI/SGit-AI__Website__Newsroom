@@ -1,0 +1,32 @@
+{
+ "slug": "v0-14-in-numbers",
+ "teaser": "430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.",
+ "topics": ["site-and-engineering", "news-and-evidence"],
+ "core_idea": "Sixty days of articles can be read as five parts, from a conference to keys and identities, and the numbers show shorter articles with more pictures.",
+ "nodes": [
+  {"id": "sixty", "label": "Sixty days", "kind": "concept", "summary": "30 October to 28 December."},
+  {"id": "conf", "label": "A book and a conference", "kind": "example", "summary": "Web Summit, with around 250 agents."},
+  {"id": "own", "label": "Sites that you own", "kind": "example", "summary": "Cells and a factory."},
+  {"id": "gov", "label": "Who lets an agent do this?", "kind": "question", "summary": "From policy to licence."},
+  {"id": "ppl", "label": "Health, work and music", "kind": "example", "summary": "The same work, for people."},
+  {"id": "send", "label": "A picture and a key", "kind": "example", "summary": "Send, and identities."},
+  {"id": "short", "label": "Shorter articles, more pictures", "kind": "claim", "summary": "Than in v0.12."},
+  {"id": "count", "label": "One script for three versions", "kind": "method", "summary": "So that they can be compared."}
+ ],
+ "edges": [
+  {"from": "sixty", "to": "conf", "rel": "produces"},
+  {"from": "conf", "to": "own", "rel": "leads-to"},
+  {"from": "own", "to": "gov", "rel": "leads-to"},
+  {"from": "gov", "to": "ppl", "rel": "leads-to"},
+  {"from": "ppl", "to": "send", "rel": "leads-to"},
+  {"from": "count", "to": "short", "rel": "produces"},
+  {"from": "sixty", "to": "count", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["v0-12-in-numbers", "v0-14-what-we-learned", "ten-days-at-web-summit", "what-can-your-agent-reach"]
+ },
+ "quotes": [
+  {"text": "It counts what we made, and not what it is worth.", "why": "The limit of the numbers."},
+  {"text": "This part is about people", "why": "What part 4 is."}
+ ]
+}

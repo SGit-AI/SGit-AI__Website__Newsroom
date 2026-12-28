@@ -121,7 +121,7 @@ Agents & policy[This article as a graph →](graphs.md#a-web-of-trust-for-career
 
 ### Continued by
 
-- ["Here are my keys, and what each one is for: how to end a key by changing one file"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](a-wikipedia-for-careers.md) Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
 - [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](our-work-and-ycs-requests.md) Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.

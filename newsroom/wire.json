@@ -73,6 +73,94 @@
   ],
   "articles": [
     {
+      "slug": "v0-14-what-we-learned",
+      "title": "\"What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/v0-14-what-we-learned.html",
+      "markdown": "https://newsroom.sgit.ai/articles/v0-14-what-we-learned.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/v0-14-what-we-learned.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/v0-14-what-we-learned.json",
+      "teaser": "Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.",
+      "summary": "Version 0.14 closes after sixty days, 430 articles and 408 releases. This is what we learned, with what happened, what we changed, and where you can read more. A rule that is only written down breaks. A session ends, and what was not in a file is lost. Fix the pipeline, and not the release. An article can start a project. The easy mistakes are the ones about our own work. And under many of these there is one question, which is where the next version starts, of who did this and who allowed it.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "newsroom",
+        "releases",
+        "lessons",
+        "agents",
+        "data",
+        "identity",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "v0-14-in-numbers",
+      "title": "\"v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/v0-14-in-numbers.html",
+      "markdown": "https://newsroom.sgit.ai/articles/v0-14-in-numbers.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/v0-14-in-numbers.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/v0-14-in-numbers.json",
+      "teaser": "430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.",
+      "summary": "Version 0.14 of this newsroom ran from 30 October to 28 December 2026. In sixty days it published 430 new articles, about 680,000 words, in 408 releases. This is the map of what they were about, in five parts: a book and a conference, sites that people own, how agents are governed, health and work, and a way to send encrypted files that ends in keys and identities. It gives a few articles to start with in each part, and then the numbers: when we published, how long the articles are, how they connect, and how v0.14 compares with the two versions before it. What we learned on the way is in a second article.",
+      "topics": [
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "newsroom",
+        "releases",
+        "data",
+        "agents",
+        "reading-list",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "the-picture-is-the-label",
+      "title": "\"The picture is the label: data classification that you can see, compare and check, with a prototype to try\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/the-picture-is-the-label.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-picture-is-the-label.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-picture-is-the-label.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/the-picture-is-the-label.json",
+      "teaser": "What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.",
+      "summary": "Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "data-classification",
+        "usable-security",
+        "pictures",
+        "governance",
+        "signatures",
+        "send",
+        "prototype",
+        "agents",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "what-could-an-encrypted-picture-look-like",
       "title": "\"What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones\"",
       "date": "2026-12-28",
@@ -138,7 +226,7 @@
     },
     {
       "slug": "here-are-my-keys",
-      "title": "\"Here are my keys, and what each one is for: how to end a key by changing one file\"",
+      "title": "\"Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable\"",
       "date": "2026-12-28",
       "updated": "",
       "author": "Dinis Cruz",
@@ -147,17 +235,22 @@
       "card": "https://newsroom.sgit.ai/articles/cards/here-are-my-keys.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/here-are-my-keys.json",
       "teaser": "A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.",
-      "summary": "When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. Nothing of this is built yet, so it is a good moment to tell me what is wrong with it.",
+      "summary": "When a private key is copied, you can't take it back. Your contacts go on trusting it, because nothing tells them to stop. That was one of the risks that we had accepted for identities in Send. This is a design that solves a good part of it, with one small file. The owner keeps a page that says which keys are theirs, what each one is for, and until when. The reader looks at it, and decides if that is enough for what they are about to do. A photo asks for nothing, and an agreement asks for more. The page can be for everybody, or it can be a public file that only one person can read. And each person keeps a list of what they locked, and for which key, so that a key can be ended and its files locked again. What I am after is PKI that people and agents can use, with as many identities as they need. A part of the list exists in Send, and the rest is not built yet, so it is a good moment to tell me what is wrong with it.",
       "topics": [
         "vaults-and-method",
         "agents-and-policy"
       ],
       "tags": [
         "identity",
+        "non-human-identity",
         "pki",
+        "usable-security",
         "keys",
         "trust",
         "revocation",
+        "rekeying",
+        "data-governance",
+        "agents",
         "known-hosts",
         "google-drive",
         "send",

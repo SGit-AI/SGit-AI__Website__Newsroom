@@ -60,6 +60,30 @@
       "label": "Whose address is it?",
       "kind": "question",
       "summary": "A page adds nothing the first time."
+    },
+    {
+      "id": "list",
+      "label": "The list of what a key locked",
+      "kind": "artefact",
+      "summary": "What, for which key, where, until when."
+    },
+    {
+      "id": "relock",
+      "label": "Lock again, or delete",
+      "kind": "method",
+      "summary": "Each person cleans up their own side."
+    },
+    {
+      "id": "usable",
+      "label": "PKI that people can use",
+      "kind": "claim",
+      "summary": "Many small problems of workflow."
+    },
+    {
+      "id": "nhi",
+      "label": "Agents need it first",
+      "kind": "example",
+      "summary": "More than thirty identities for each person."
     }
   ],
   "edges": [
@@ -102,6 +126,26 @@
       "from": "address",
       "to": "page",
       "rel": "extends"
+    },
+    {
+      "from": "page",
+      "to": "list",
+      "rel": "leads-to"
+    },
+    {
+      "from": "list",
+      "to": "relock",
+      "rel": "produces"
+    },
+    {
+      "from": "relock",
+      "to": "usable",
+      "rel": "leads-to"
+    },
+    {
+      "from": "nhi",
+      "to": "usable",
+      "rel": "example-of"
     }
   ],
   "links": {
@@ -110,7 +154,11 @@
       "my-article-became-the-rules",
       "two-people-start-with-a-picture",
       "a-web-of-trust-for-careers",
-      "the-primitives-of-trust"
+      "the-primitives-of-trust",
+      "dear-github-a-key-for-every-agent",
+      "agents-are-not-people",
+      "pki-everywhere",
+      "seven-iam-predictions-already-here"
     ],
     "pages": [],
     "sites": []
@@ -123,6 +171,10 @@
     {
       "text": "A photo is not a contract.",
       "why": "Why the use decides."
+    },
+    {
+      "text": "Each person cleans up their own side.",
+      "why": "Who does the work when a key ends."
     }
   ],
   "figures": [
@@ -142,6 +194,18 @@
       "file": "ka-two.webp",
       "url": "https://newsroom.sgit.ai/articles/images/ka-two.webp",
       "caption": "Two kinds of key page. Both are files that can be downloaded, and the second one opens for one key.",
+      "kind": "1600"
+    },
+    {
+      "file": "ka-list.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ka-list.webp",
+      "caption": "A mock-up. Rui ends a key, and Ana's page finds what she had locked for it.",
+      "kind": "1600"
+    },
+    {
+      "file": "ka-pki.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ka-pki.webp",
+      "caption": "Nine questions, what answers each one, and how far we are with it.",
       "kind": "1600"
     }
   ]

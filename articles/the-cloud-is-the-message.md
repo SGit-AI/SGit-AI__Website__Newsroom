@@ -127,6 +127,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 ### Continued by
 
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.

@@ -55,6 +55,616 @@
   ],
   "articles": [
     {
+      "slug": "v0-14-what-we-learned",
+      "title": "\"What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/v0-14-what-we-learned.html",
+      "markdown": "https://newsroom.sgit.ai/articles/v0-14-what-we-learned.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/v0-14-what-we-learned.webp",
+      "teaser": "Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "newsroom",
+        "releases",
+        "lessons",
+        "agents",
+        "data",
+        "identity",
+        "article"
+      ],
+      "links_out": [
+        "two-loops-in-this-newsroom",
+        "every-rule-needs-a-control",
+        "ci-owns-the-version",
+        "one-writer-one-key",
+        "agents-that-retire-themselves",
+        "stopping-a-hundred-agents",
+        "a-qr-code-for-copy-and-paste",
+        "the-image-is-the-invitation",
+        "send-0-2-the-first-release",
+        "one-person-many-identities",
+        "my-article-became-the-rules",
+        "the-second-run",
+        "six-days-of-github-issues",
+        "dear-github-a-key-for-every-agent",
+        "here-are-my-keys",
+        "v0-14-in-numbers"
+      ],
+      "links_in": [
+        "v0-14-in-numbers"
+      ],
+      "figures": [
+        {
+          "file": "v14-learn.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-learn.webp",
+          "caption": "The notes on the wall, after sixty days. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "v14-lessons.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-lessons.webp",
+          "caption": "What happened, and what we do now. Each one has a section below.",
+          "kind": "1600"
+        },
+        {
+          "file": "v14-fails.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-fails.webp",
+          "caption": "Failed runs of our release pipeline on GitHub, by day. The fix went in on 13 December.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "v0-14-what-we-learned",
+        "teaser": "Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "What holds in a team of agents is what a program checks and what a file remembers, and under many of the lessons is the question of who did this and who allowed it.",
+        "nodes": [
+          {
+            "id": "written",
+            "label": "A written rule breaks",
+            "kind": "claim",
+            "summary": "In three days, here."
+          },
+          {
+            "id": "check",
+            "label": "A check that stops a release",
+            "kind": "method",
+            "summary": "What a correction becomes."
+          },
+          {
+            "id": "tool",
+            "label": "Give it to a tool",
+            "kind": "method",
+            "summary": "Version numbers and keys."
+          },
+          {
+            "id": "files",
+            "label": "The files stay",
+            "kind": "claim",
+            "summary": "A session ends."
+          },
+          {
+            "id": "stop",
+            "label": "A stop is a file",
+            "kind": "method",
+            "summary": "Read before anything else."
+          },
+          {
+            "id": "pipe",
+            "label": "Fix the pipeline",
+            "kind": "example",
+            "summary": "12 failed runs in two days, then one in two weeks."
+          },
+          {
+            "id": "article",
+            "label": "An article can start a project",
+            "kind": "example",
+            "summary": "Rules, a tool, a first release."
+          },
+          {
+            "id": "self",
+            "label": "Check what you write about yourself",
+            "kind": "claim",
+            "summary": "Five of seven corrections."
+          },
+          {
+            "id": "use",
+            "label": "Output is not use",
+            "kind": "claim",
+            "summary": "People are what matters."
+          },
+          {
+            "id": "who",
+            "label": "Who did this, and who allowed it?",
+            "kind": "question",
+            "summary": "Where the next version starts."
+          }
+        ],
+        "edges": [
+          {
+            "from": "written",
+            "to": "check",
+            "rel": "leads-to"
+          },
+          {
+            "from": "check",
+            "to": "pipe",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tool",
+            "to": "who",
+            "rel": "leads-to"
+          },
+          {
+            "from": "files",
+            "to": "stop",
+            "rel": "leads-to"
+          },
+          {
+            "from": "files",
+            "to": "tool",
+            "rel": "extends"
+          },
+          {
+            "from": "article",
+            "to": "self",
+            "rel": "leads-to"
+          },
+          {
+            "from": "self",
+            "to": "check",
+            "rel": "leads-to"
+          },
+          {
+            "from": "use",
+            "to": "who",
+            "rel": "leads-to"
+          },
+          {
+            "from": "article",
+            "to": "use",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "v0-14-in-numbers",
+            "two-loops-in-this-newsroom",
+            "one-writer-one-key",
+            "stopping-a-hundred-agents",
+            "the-second-run",
+            "dear-github-a-key-for-every-agent",
+            "here-are-my-keys"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A session ends, and the files stay.",
+            "why": "The memory is in the repository."
+          },
+          {
+            "text": "who did this, and who allowed it?",
+            "why": "The question under the lessons."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "v0-14-in-numbers",
+      "title": "\"v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/v0-14-in-numbers.html",
+      "markdown": "https://newsroom.sgit.ai/articles/v0-14-in-numbers.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/v0-14-in-numbers.webp",
+      "teaser": "430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.",
+      "topics": [
+        "site-and-engineering",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "newsroom",
+        "releases",
+        "data",
+        "agents",
+        "reading-list",
+        "article"
+      ],
+      "links_out": [
+        "v0-14-what-we-learned",
+        "ten-days-at-web-summit",
+        "the-teams-operating-system",
+        "pennies-against-dollars",
+        "agents-that-retire-themselves",
+        "the-book-is-on-leanpub",
+        "what-is-a-sovereign-website",
+        "the-cell-is-the-unit",
+        "the-site-factory-works",
+        "no-lock-in",
+        "a-career-website-not-a-cv",
+        "promptugal-news-the-newsroom-we-ran",
+        "promptugal-strategy",
+        "what-can-your-agent-reach",
+        "the-first-licences-to-operate",
+        "every-rule-needs-a-control",
+        "governing-autonomous-agents",
+        "insuring-agents-from-the-record-up",
+        "the-debt-has-come-due",
+        "the-junior-myth",
+        "digital-me-free-and-open",
+        "my-knee-score-online",
+        "why-pay-for-news",
+        "a-thousand-versions-of-a-song",
+        "natal-de-elvas-the-music-video",
+        "the-olive-oil-tour",
+        "send-0-2-the-first-release",
+        "the-cloud-is-the-message",
+        "two-people-start-with-a-picture",
+        "what-could-an-encrypted-picture-look-like",
+        "one-person-many-identities",
+        "here-are-my-keys",
+        "dear-github-a-key-for-every-agent",
+        "six-days-of-github-issues",
+        "v0-12-in-numbers"
+      ],
+      "links_in": [
+        "v0-14-what-we-learned"
+      ],
+      "figures": [
+        {
+          "file": "v14-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-map.webp",
+          "caption": "Sixty days of articles as a landscape, from a conference hall to a picture with a key. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "v14-days.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-days.webp",
+          "caption": "New articles by the date that each one carries. The colours are the five parts of this article.",
+          "kind": "1600"
+        },
+        {
+          "file": "v14-topics.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-topics.webp",
+          "caption": "The 430 new articles by the topics in their graphs. An article can have more than one.",
+          "kind": "1600"
+        },
+        {
+          "file": "v14-three.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/v14-three.webp",
+          "caption": "v0.12, v0.13 and v0.14, counted with the same script on 28 December 2026.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "v0-14-in-numbers",
+        "teaser": "430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.",
+        "topics": [
+          "site-and-engineering",
+          "news-and-evidence"
+        ],
+        "core_idea": "Sixty days of articles can be read as five parts, from a conference to keys and identities, and the numbers show shorter articles with more pictures.",
+        "nodes": [
+          {
+            "id": "sixty",
+            "label": "Sixty days",
+            "kind": "concept",
+            "summary": "30 October to 28 December."
+          },
+          {
+            "id": "conf",
+            "label": "A book and a conference",
+            "kind": "example",
+            "summary": "Web Summit, with around 250 agents."
+          },
+          {
+            "id": "own",
+            "label": "Sites that you own",
+            "kind": "example",
+            "summary": "Cells and a factory."
+          },
+          {
+            "id": "gov",
+            "label": "Who lets an agent do this?",
+            "kind": "question",
+            "summary": "From policy to licence."
+          },
+          {
+            "id": "ppl",
+            "label": "Health, work and music",
+            "kind": "example",
+            "summary": "The same work, for people."
+          },
+          {
+            "id": "send",
+            "label": "A picture and a key",
+            "kind": "example",
+            "summary": "Send, and identities."
+          },
+          {
+            "id": "short",
+            "label": "Shorter articles, more pictures",
+            "kind": "claim",
+            "summary": "Than in v0.12."
+          },
+          {
+            "id": "count",
+            "label": "One script for three versions",
+            "kind": "method",
+            "summary": "So that they can be compared."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sixty",
+            "to": "conf",
+            "rel": "produces"
+          },
+          {
+            "from": "conf",
+            "to": "own",
+            "rel": "leads-to"
+          },
+          {
+            "from": "own",
+            "to": "gov",
+            "rel": "leads-to"
+          },
+          {
+            "from": "gov",
+            "to": "ppl",
+            "rel": "leads-to"
+          },
+          {
+            "from": "ppl",
+            "to": "send",
+            "rel": "leads-to"
+          },
+          {
+            "from": "count",
+            "to": "short",
+            "rel": "produces"
+          },
+          {
+            "from": "sixty",
+            "to": "count",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "v0-12-in-numbers",
+            "v0-14-what-we-learned",
+            "ten-days-at-web-summit",
+            "what-can-your-agent-reach"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It counts what we made, and not what it is worth.",
+            "why": "The limit of the numbers."
+          },
+          {
+            "text": "This part is about people",
+            "why": "What part 4 is."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-picture-is-the-label",
+      "title": "\"The picture is the label: data classification that you can see, compare and check, with a prototype to try\"",
+      "date": "2026-12-28",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-picture-is-the-label.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-picture-is-the-label.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-picture-is-the-label.webp",
+      "teaser": "What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "data-classification",
+        "usable-security",
+        "pictures",
+        "governance",
+        "signatures",
+        "send",
+        "prototype",
+        "agents",
+        "article"
+      ],
+      "links_out": [
+        "what-could-an-encrypted-picture-look-like",
+        "here-are-my-keys"
+      ],
+      "links_in": [
+        "what-could-an-encrypted-picture-look-like"
+      ],
+      "figures": [
+        {
+          "file": "lab-desk.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lab-desk.webp",
+          "caption": "On the left, files that all look the same. On the right, you know before you open one. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "lab-names.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lab-names.webp",
+          "caption": "The name of a file has to carry everything. A label has room for it.",
+          "kind": "1600"
+        },
+        {
+          "file": "lab-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lab-layers.webp",
+          "caption": "Who each part is for, and how far we are with it.",
+          "kind": "1600"
+        },
+        {
+          "file": "lab-four.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lab-four.webp",
+          "caption": "Each class has a colour, a shape and a word. The second row shows why.",
+          "kind": "1600"
+        },
+        {
+          "file": "lab-forged.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/lab-forged.webp",
+          "caption": "A real check. We painted a restricted label green, and the page found it.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "the-picture-is-the-label",
+        "teaser": "What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A classification label helps when the person can see it, so draw it as a picture from the same signed data that the machine reads, and anybody can check that the two agree.",
+        "nodes": [
+          {
+            "id": "names",
+            "label": "Final, final revised",
+            "kind": "example",
+            "summary": "The file name carries the version."
+          },
+          {
+            "id": "meta",
+            "label": "The label is in the metadata",
+            "kind": "claim",
+            "summary": "People do not see it."
+          },
+          {
+            "id": "paper",
+            "label": "Cover sheets and traffic lights",
+            "kind": "example",
+            "summary": "Colours that people know."
+          },
+          {
+            "id": "label",
+            "label": "The picture is the label",
+            "kind": "concept",
+            "summary": "What, which version, for whom, until when."
+          },
+          {
+            "id": "same",
+            "label": "The person and the machine read the same",
+            "kind": "claim",
+            "summary": "The rule for every format."
+          },
+          {
+            "id": "redraw",
+            "label": "Draw it again and compare",
+            "kind": "method",
+            "summary": "The check that anybody can do."
+          },
+          {
+            "id": "proto",
+            "label": "The prototype",
+            "kind": "artefact",
+            "summary": "Make a label, change it, check it."
+          },
+          {
+            "id": "outside",
+            "label": "What can be on the outside?",
+            "kind": "question",
+            "summary": "The front is public."
+          },
+          {
+            "id": "two",
+            "label": "One label outside, one inside",
+            "kind": "method",
+            "summary": "For what is confidential."
+          },
+          {
+            "id": "agent",
+            "label": "Instructions for an agent",
+            "kind": "artefact",
+            "summary": "Six steps to copy."
+          }
+        ],
+        "edges": [
+          {
+            "from": "names",
+            "to": "label",
+            "rel": "leads-to"
+          },
+          {
+            "from": "meta",
+            "to": "label",
+            "rel": "contrasts"
+          },
+          {
+            "from": "paper",
+            "to": "label",
+            "rel": "leads-to"
+          },
+          {
+            "from": "label",
+            "to": "same",
+            "rel": "leads-to"
+          },
+          {
+            "from": "same",
+            "to": "redraw",
+            "rel": "produces"
+          },
+          {
+            "from": "proto",
+            "to": "redraw",
+            "rel": "example-of"
+          },
+          {
+            "from": "label",
+            "to": "outside",
+            "rel": "leads-to"
+          },
+          {
+            "from": "two",
+            "to": "outside",
+            "rel": "answers"
+          },
+          {
+            "from": "agent",
+            "to": "label",
+            "rel": "produces"
+          }
+        ],
+        "links": {
+          "articles": [
+            "what-could-an-encrypted-picture-look-like",
+            "here-are-my-keys",
+            "two-people-start-with-a-picture"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "What the person sees and what the machine reads have to be the same thing.",
+            "why": "The rule for every format."
+          },
+          {
+            "text": "A label in the metadata is for machines.",
+            "why": "Why a picture."
+          }
+        ]
+      }
+    },
+    {
       "slug": "what-could-an-encrypted-picture-look-like",
       "title": "\"What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones\"",
       "date": "2026-12-28",
@@ -81,9 +691,12 @@
       ],
       "links_out": [
         "two-people-start-with-a-picture",
-        "the-cloud-is-the-message"
+        "the-cloud-is-the-message",
+        "the-picture-is-the-label"
       ],
       "links_in": [
+        "v0-14-in-numbers",
+        "the-picture-is-the-label",
         "two-people-start-with-a-picture"
       ],
       "figures": [
@@ -324,6 +937,7 @@
         "one-person-many-identities"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "what-could-an-encrypted-picture-look-like",
         "here-are-my-keys",
         "one-person-many-identities"
@@ -474,7 +1088,7 @@
     },
     {
       "slug": "here-are-my-keys",
-      "title": "\"Here are my keys, and what each one is for: how to end a key by changing one file\"",
+      "title": "\"Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable\"",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/here-are-my-keys.html",
@@ -487,10 +1101,15 @@
       ],
       "tags": [
         "identity",
+        "non-human-identity",
         "pki",
+        "usable-security",
         "keys",
         "trust",
         "revocation",
+        "rekeying",
+        "data-governance",
+        "agents",
         "known-hosts",
         "google-drive",
         "send",
@@ -501,9 +1120,22 @@
         "one-person-many-identities",
         "a-web-of-trust-for-careers",
         "my-article-became-the-rules",
+        "seven-iam-predictions-already-here",
+        "agents-are-not-people",
+        "software-needs-a-grant-too",
+        "agents-have-an-identity-now",
+        "pki-everywhere",
+        "a-grant-is-not-an-identity",
+        "identity-for-agents-layer-by-layer",
+        "secrets-on-public-keys",
+        "a-container-per-user",
+        "dear-github-a-key-for-every-agent",
         "two-people-start-with-a-picture"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
+        "the-picture-is-the-label",
         "two-people-start-with-a-picture",
         "my-article-became-the-rules",
         "one-person-many-identities"
@@ -525,6 +1157,18 @@
           "file": "ka-two.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ka-two.webp",
           "caption": "Two kinds of key page. Both are files that can be downloaded, and the second one opens for one key.",
+          "kind": "1600"
+        },
+        {
+          "file": "ka-list.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ka-list.webp",
+          "caption": "A mock-up. Rui ends a key, and Ana's page finds what she had locked for it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ka-pki.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ka-pki.webp",
+          "caption": "Nine questions, what answers each one, and how far we are with it.",
           "kind": "1600"
         }
       ],
@@ -590,6 +1234,30 @@
             "label": "Whose address is it?",
             "kind": "question",
             "summary": "A page adds nothing the first time."
+          },
+          {
+            "id": "list",
+            "label": "The list of what a key locked",
+            "kind": "artefact",
+            "summary": "What, for which key, where, until when."
+          },
+          {
+            "id": "relock",
+            "label": "Lock again, or delete",
+            "kind": "method",
+            "summary": "Each person cleans up their own side."
+          },
+          {
+            "id": "usable",
+            "label": "PKI that people can use",
+            "kind": "claim",
+            "summary": "Many small problems of workflow."
+          },
+          {
+            "id": "nhi",
+            "label": "Agents need it first",
+            "kind": "example",
+            "summary": "More than thirty identities for each person."
           }
         ],
         "edges": [
@@ -632,6 +1300,26 @@
             "from": "address",
             "to": "page",
             "rel": "extends"
+          },
+          {
+            "from": "page",
+            "to": "list",
+            "rel": "leads-to"
+          },
+          {
+            "from": "list",
+            "to": "relock",
+            "rel": "produces"
+          },
+          {
+            "from": "relock",
+            "to": "usable",
+            "rel": "leads-to"
+          },
+          {
+            "from": "nhi",
+            "to": "usable",
+            "rel": "example-of"
           }
         ],
         "links": {
@@ -640,7 +1328,11 @@
             "my-article-became-the-rules",
             "two-people-start-with-a-picture",
             "a-web-of-trust-for-careers",
-            "the-primitives-of-trust"
+            "the-primitives-of-trust",
+            "dear-github-a-key-for-every-agent",
+            "agents-are-not-people",
+            "pki-everywhere",
+            "seven-iam-predictions-already-here"
           ],
           "pages": [],
           "sites": []
@@ -653,6 +1345,10 @@
           {
             "text": "A photo is not a contract.",
             "why": "Why the use decides."
+          },
+          {
+            "text": "Each person cleans up their own side.",
+            "why": "Who does the work when a key ends."
           }
         ]
       }
@@ -687,6 +1383,7 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "here-are-my-keys",
         "one-person-many-identities"
       ],
@@ -874,6 +1571,8 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
         "two-people-start-with-a-picture",
         "here-are-my-keys",
         "my-article-became-the-rules",
@@ -1285,6 +1984,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "what-could-an-encrypted-picture-look-like",
         "two-people-start-with-a-picture",
         "the-paths-not-taken"
@@ -1480,6 +2180,8 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
         "the-cloud-is-the-message",
         "send-0-2-the-first-release",
         "four-accounts-one-list",
@@ -1677,6 +2379,8 @@
         "start-with-the-use-case"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
         "the-cloud-is-the-message",
         "six-days-of-github-issues",
         "start-with-the-use-case"
@@ -3441,6 +4145,9 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
+        "here-are-my-keys",
         "insurance-for-every-agent",
         "four-accounts-one-list",
         "a-check-in-for-every-account",
@@ -4601,6 +5308,7 @@
         "every-rule-needs-a-control"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "rattle-debriefed",
         "the-record-behind-a-rule",
         "insuring-agents-from-the-record-up",
@@ -5027,6 +5735,7 @@
         "compaction-we-control"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "one-chat-is-one-desk",
         "give-claude-its-own-account",
         "what-already-exists-for-the-farmer",
@@ -5821,6 +6530,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "send-it-to-somebody",
         "we-run-on-issues-now",
         "opus-and-sonnet-5-6-debriefed",
@@ -6271,6 +6981,7 @@
         "a-personal-agent-that-keeps-your-secrets"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "we-run-on-issues-now",
         "a-secret-in-a-picture-interview",
         "the-image-is-the-invitation",
@@ -8465,6 +9176,7 @@
         "generation-zx"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-wikipedia-for-careers",
         "learning-is-not-a-passive-sport",
         "hierarchy-is-not-power"
@@ -10308,6 +11020,7 @@
         "software-needs-a-grant-too"
       ],
       "links_in": [
+        "here-are-my-keys",
         "dear-github-a-key-for-every-agent",
         "a-wedding-and-an-open-door",
         "synthetic-users-are-qa",
@@ -11614,6 +12327,7 @@
         "to-focus-an-agent-contain-it"
       ],
       "links_in": [
+        "here-are-my-keys",
         "agents-are-not-people",
         "if-i-were-a-ciso-today"
       ],
@@ -16198,6 +16912,7 @@
         "every-hour-is-twenty-years"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "pay-the-project",
         "the-room-is-part-of-the-show",
         "before-there-were-computer-people"
@@ -18037,6 +18752,7 @@
         "secrets-on-public-keys"
       ],
       "links_in": [
+        "here-are-my-keys",
         "dear-github-a-key-for-every-agent",
         "poppy-and-mizal",
         "agents-are-not-people",
@@ -18991,6 +19707,7 @@
         "which-person-answers-for-it"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "insurance-for-every-agent",
         "the-record-behind-a-rule",
         "every-agent-on-the-map-needs-a-licence",
@@ -21541,6 +22258,7 @@
         "the-economics-of-a-health-cell"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-brief-for-standard-scores-on-the-health-sites",
         "what-my-knee-score-can-see-in-your-google-account",
         "my-knee-score-next-steps",
@@ -22054,6 +22772,7 @@
         "omkneehealth-go-to-market"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "digital-me-in-3d",
         "the-studio-for-creatives",
         "the-knee-club",
@@ -22853,6 +23572,7 @@
         "newsroom-for-decisions"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-trusted-brand-is-a-record",
         "five-predictions-on-a-wardley-map",
         "slop-is-not-journalism",
@@ -24099,6 +24819,7 @@
         "inside-the-predictions-2027-vault"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-factory-for-makers",
         "my-knee-score-next-steps",
         "building-tools-is-the-rule",
@@ -24738,6 +25459,7 @@
         "hire-people-to-lead-the-agents"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "the-story-is-the-hard-part",
         "a-thousand-versions-of-a-song",
         "a-library-of-songs-voices-and-accents",
@@ -26631,6 +27353,7 @@
         "the-code-you-do-not-ship"
       ],
       "links_in": [
+        "here-are-my-keys",
         "software-needs-a-grant-too",
         "the-technical-engine"
       ],
@@ -27829,6 +28552,8 @@
         "introducing-sharness"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
         "two-loops-in-this-newsroom",
         "crowsnest-and-the-control-layer",
         "the-refund-desk-proof",
@@ -28699,6 +29424,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "the-junior-myth",
         "to-focus-an-agent-contain-it",
         "a-riskmandate-demo",
@@ -34645,6 +35371,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "skills-with-teams",
         "promptugal-strategy",
         "give-your-agents-a-licence",
@@ -36826,6 +37553,7 @@
         "town-planners-for-mission-critical-code"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "the-identity-lost-at-the-gate",
         "keep-exploring-while-we-rebuild",
         "five-questions-the-evening-before",
@@ -44242,6 +44970,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "our-work-and-ycs-requests",
         "humans-in-control-of-ai",
         "out-of-the-box",
@@ -45480,6 +46209,7 @@
         "policies-in-practice"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "simple-on-top-of-years"
       ],
       "figures": [
@@ -46241,6 +46971,7 @@
         "the-pitch"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-factory-for-makers",
         "five-predictions-on-a-wardley-map",
         "what-is-a-sovereign-website",
@@ -46809,6 +47540,7 @@
         "launching-the-sovereign-website-appliance"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "a-wikipedia-for-careers",
         "production-ai-experience",
         "looking-for-a-job",
@@ -47092,6 +47824,8 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
+        "v0-14-in-numbers",
         "classifying-our-own-control-incidents",
         "governing-autonomous-agents",
         "compaction-we-control",
@@ -47235,6 +47969,7 @@
         "spend-fewer-tokens"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "why-pay-for-news",
         "promptugal-strategy",
         "how-i-work-as-an-expert",
@@ -54133,6 +54868,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "a-talk-made-overnight",
         "sane-small-and-controlled",
         "meet-the-a-team",
@@ -54697,6 +55433,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "the-junior-myth",
         "a-home-a-cell-and-a-workplace",
         "a-pa-for-my-attention",
@@ -56521,6 +57258,7 @@
         "ci-behaviour-policies"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "five-predictions-on-a-wardley-map",
         "hire-people-to-lead-the-agents",
         "our-work-and-ycs-requests",
@@ -57268,6 +58006,7 @@
         "your-agents-logs-are-a-self-report"
       ],
       "links_in": [
+        "here-are-my-keys",
         "dear-github-a-key-for-every-agent",
         "a-grant-is-not-an-identity",
         "how-our-agents-trust-each-other",
@@ -60515,6 +61254,7 @@
         "always-on-agents-at-team-scale"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "promptugal-strategy",
         "we-already-live-there",
         "where-journalists-start",
@@ -61224,6 +61964,7 @@
         "web-summit-part-five"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "where-journalists-start",
         "one-person-many-accounts",
         "the-riskmandate-x-ray",
@@ -61441,6 +62182,7 @@
         "ten-days-at-web-summit"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "squiggles-to-a-book",
         "we-already-live-there",
         "ai-is-the-new-apt",
@@ -61774,6 +62516,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "generation-zx",
         "we-already-live-there",
         "where-journalists-start",
@@ -71973,6 +72716,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "v0-14-what-we-learned",
         "a-check-in-for-every-account",
         "two-loops-in-this-newsroom",
         "the-record-behind-a-rule",
@@ -74042,7 +74786,9 @@
         "your-agents-logs-are-a-self-report",
         "pki-everywhere"
       ],
-      "links_in": [],
+      "links_in": [
+        "here-are-my-keys"
+      ],
       "figures": [
         {
           "file": "ik-post.webp",
@@ -75130,6 +75876,7 @@
         "the-vendors-layer"
       ],
       "links_in": [
+        "here-are-my-keys",
         "four-accounts-one-list",
         "dear-github-a-key-for-every-agent",
         "post-quantum-in-practice",
@@ -79895,6 +80642,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "v0-14-what-we-learned",
         "versioned-api-sites",
         "selling-less-code",
         "investor-sgit-ai",
@@ -93662,6 +94410,7 @@
         "free-to-copy-paid-at-the-source"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "the-sgit-ai-sites-in-numbers",
         "how-a-memo-becomes-a-release"
       ],
@@ -94225,6 +94974,7 @@
         "the-editors-channel"
       ],
       "links_in": [
+        "here-are-my-keys",
         "a-secret-in-a-picture-interview",
         "post-quantum-in-practice",
         "synthetic-users-are-qa",
@@ -103695,6 +104445,7 @@
         "hope-or-enforcement"
       ],
       "links_in": [
+        "v0-14-in-numbers",
         "how-far-can-your-claude-reach",
         "poppy-and-mizal",
         "agents-are-not-people",
@@ -113764,6 +114515,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "here-are-my-keys",
         "a-qr-code-for-copy-and-paste",
         "move-the-qr-code-not-the-key",
         "a-grant-is-not-an-identity",

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-22 | minor | 2,584 | +35 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`1afe93e1a`](https://github.com/SGit-AI/SGit-AI__Website/commit/1afe93e1aa5620d4d9acdf349c009fd23a054427) | [what changed](two-loops-in-this-newsroom/v1.1.0.md) · [current](../two-loops-in-this-newsroom.md) |
+| **v1.1.0** | 2026-12-22 | minor | 2,584 | +35 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`21014b711`](https://github.com/SGit-AI/SGit-AI__Website/commit/21014b7116e23ca61da491ddb5d55602891e4600) | [what changed](two-loops-in-this-newsroom/v1.1.0.md) · [current](../two-loops-in-this-newsroom.md) |
 | **v1.0.0** | 2026-12-22 | published | 2,549 | first published | [`b73091cd7`](https://github.com/SGit-AI/SGit-AI__Website/commit/b73091cd7feef9974ce97574a5baec19231ba127) |  |
 
 [← Back to the article](../two-loops-in-this-newsroom.md) · [All articles](../index.md)

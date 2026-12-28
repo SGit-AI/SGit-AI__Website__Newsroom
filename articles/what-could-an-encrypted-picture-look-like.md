@@ -10,7 +10,7 @@
 
 # "What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.0.0](versions/what-could-an-encrypted-picture-look-like.md) · [newsroom v0.14.408](https://newsroom.sgit.ai/admin/versions.html) · designsendencryptionstorytellingbrandingwhite-labelusabilitycardsimagesarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/what-could-an-encrypted-picture-look-like.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · designsendencryptionstorytellingbrandingwhite-labelusabilitycardsimagesarticle
 
 ***Abstract:** We can put an encrypted message inside a picture, and send it in any chat. Until now we asked if it works. This time I asked if it is beautiful, and if somebody would want to open it. So here is a set of designs where the windows of a city, the petals of a garden or the stitches of a jumper are the message. There are colour schemes for different moments, pictures inside the picture, and the same system with the brand of a law firm, a clinic and a festival. Then I follow two people in a business, from the two pictures that swap their keys to the board report whose cover says who can read it. And there is one idea that I think is powerful, a picture that has nothing to say except how to read the pictures that come after it. All of them are mock-ups, and I left out on purpose how to build them.*
 
@@ -117,7 +117,7 @@ A file called "Q3_final_v4.pdf" tells you very little. A cover can tell you that
 
 I like that last one a lot. Today, when you get a confidential file by email, you don't know who else has it, or who is allowed to. Here it is written on the front.
 
-**The outside is public, so nothing on it can be confidential.** That is a good question to have to answer each time: what can everybody know about this file? For the board report, the list of contents may be fine. For another one, the fact that it exists is the secret. Then the cover is like the last one, with the name of a project and nothing else. The names of the readers can also say too much, so a role is often better than a name.
+**The outside is public, so nothing on it can be confidential.** That is a good question to have to answer each time: what can everybody know about this file? For the board report, the list of contents may be fine. For another one, the fact that it exists is the secret. Then the cover is like the last one, with the name of a project and nothing else. The names of the readers can also say too much, so a role is often better than a name. I took this further in [the picture is the label](the-picture-is-the-label.md), with a prototype that you can try.
 
 ## Who can read it
 
@@ -200,9 +200,12 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#what-c
 
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
+- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
 
 ### Continued by
 
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
+- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
 
 [All articles](index.md) · [All graphs](graphs.md)

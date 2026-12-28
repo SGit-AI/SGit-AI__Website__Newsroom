@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-23 | minor | 2,773 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`2ef7e77b9`](https://github.com/SGit-AI/SGit-AI__Website/commit/2ef7e77b97aa60a109d310cde550428aa7222d4e) | [what changed](we-run-on-issues-now/v1.1.0.md) · [current](../we-run-on-issues-now.md) |
-| **v1.0.0** | 2026-12-22 | published | 2,746 | first published | [`45f8600e3`](https://github.com/SGit-AI/SGit-AI__Website/commit/45f8600e33e95c87e0db7695aff25aae669ce6a9) |  |
+| **v1.1.0** | 2026-12-23 | minor | 2,773 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`5eea8c6fd`](https://github.com/SGit-AI/SGit-AI__Website/commit/5eea8c6fd383d800e0e37d4645d3423f636cc1a1) | [what changed](we-run-on-issues-now/v1.1.0.md) · [current](../we-run-on-issues-now.md) |
+| **v1.0.0** | 2026-12-22 | published | 2,746 | first published | [`9b2f36cc8`](https://github.com/SGit-AI/SGit-AI__Website/commit/9b2f36cc82bb6782387e705884f00107f4b3e629) |  |
 
 [← Back to the article](../we-run-on-issues-now.md) · [All articles](../index.md)
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-26 | published | 1,656 | first published | [`109982bde`](https://github.com/SGit-AI/SGit-AI__Website/commit/109982bde55bd51b5280d1f28355712938cf305f) | [current](../applications-with-no-back-end.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,656 | first published | [`aa9207761`](https://github.com/SGit-AI/SGit-AI__Website/commit/aa9207761035f9026817cdd38705a091c040aeff) | [current](../applications-with-no-back-end.md) |
 
 [← Back to the article](../applications-with-no-back-end.md) · [All articles](../index.md)
 

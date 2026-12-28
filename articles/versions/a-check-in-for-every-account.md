@@ -16,11 +16,11 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-28 | minor | 3,983 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-check-in-for-every-account/v1.3.0.md) · [current](../a-check-in-for-every-account.md) |
-| **v1.2.0** | 2026-12-23 | minor | 3,969 | +460 / −47 words; 10 changed, 16 added, 3 removed paragraphs | [`0789102f1`](https://github.com/SGit-AI/SGit-AI__Website/commit/0789102f1e518041d8e93d4b2e271d3a204f4a42) | [what changed](a-check-in-for-every-account/v1.2.0.md) |
-| **v1.1.0** | 2026-12-22 | minor | 3,556 | +36 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`45f8600e3`](https://github.com/SGit-AI/SGit-AI__Website/commit/45f8600e33e95c87e0db7695aff25aae669ce6a9) | [what changed](a-check-in-for-every-account/v1.1.0.md) |
-| **v1.0.1** | 2026-12-22 | patch | 3,520 | front matter only (the text is unchanged) | [`737e85a39`](https://github.com/SGit-AI/SGit-AI__Website/commit/737e85a3979bc54dc03a942eafea34f567ed7f27) | [what changed](a-check-in-for-every-account/v1.0.1.md) |
-| **v1.0.0** | 2026-12-22 | published | 3,520 | first published | [`1afe93e1a`](https://github.com/SGit-AI/SGit-AI__Website/commit/1afe93e1aa5620d4d9acdf349c009fd23a054427) |  |
+| **v1.3.0** | 2026-12-28 | minor | 3,983 | +14 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`106d0d50c`](https://github.com/SGit-AI/SGit-AI__Website/commit/106d0d50c7c37fbd0ef13e07422332a888b1b043) | [what changed](a-check-in-for-every-account/v1.3.0.md) · [current](../a-check-in-for-every-account.md) |
+| **v1.2.0** | 2026-12-23 | minor | 3,969 | +460 / −47 words; 10 changed, 16 added, 3 removed paragraphs | [`73691a704`](https://github.com/SGit-AI/SGit-AI__Website/commit/73691a704f45e3317854bc61f09dbf1144c9c904) | [what changed](a-check-in-for-every-account/v1.2.0.md) |
+| **v1.1.0** | 2026-12-22 | minor | 3,556 | +36 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`9b2f36cc8`](https://github.com/SGit-AI/SGit-AI__Website/commit/9b2f36cc82bb6782387e705884f00107f4b3e629) | [what changed](a-check-in-for-every-account/v1.1.0.md) |
+| **v1.0.1** | 2026-12-22 | patch | 3,520 | front matter only (the text is unchanged) | [`805a4e65d`](https://github.com/SGit-AI/SGit-AI__Website/commit/805a4e65ddc4fd0d9266a3fe63ca436c480f94c0) | [what changed](a-check-in-for-every-account/v1.0.1.md) |
+| **v1.0.0** | 2026-12-22 | published | 3,520 | first published | [`21014b711`](https://github.com/SGit-AI/SGit-AI__Website/commit/21014b7116e23ca61da491ddb5d55602891e4600) |  |
 
 [← Back to the article](../a-check-in-for-every-account.md) · [All articles](../index.md)
 

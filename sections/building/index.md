@@ -2,10 +2,12 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-67 articles, newest first.
+69 articles, newest first.
 
 ## December 2026
 
+- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](../../articles/v0-14-what-we-learned.md), 2026-12-28, 6 min.
+- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](../../articles/v0-14-in-numbers.md), 2026-12-28, 5 min.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](../../articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28, 11 min.
 - ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](../../articles/two-people-start-with-a-picture.md), 2026-12-28, 7 min.
 - ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](../../articles/one-person-many-identities.md), 2026-12-27, 11 min.

@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-26 | minor | 1,780 | +416 / −47 words; 0 changed, 16 added, 2 removed paragraphs | [`c22811c97`](https://github.com/SGit-AI/SGit-AI__Website/commit/c22811c973bd3b27bc25ba1f035f3c60de7434a8) | [what changed](six-days-of-github-issues/v1.1.0.md) · [current](../six-days-of-github-issues.md) |
-| **v1.0.1** | 2026-12-26 | patch | 1,411 | front matter only (the text is unchanged) | [`4d396176e`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d396176e7f42ca2ab2f1620e945ae21c3e0bdba) | [what changed](six-days-of-github-issues/v1.0.1.md) |
-| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`109982bde`](https://github.com/SGit-AI/SGit-AI__Website/commit/109982bde55bd51b5280d1f28355712938cf305f) |  |
+| **v1.1.0** | 2026-12-26 | minor | 1,780 | +416 / −47 words; 0 changed, 16 added, 2 removed paragraphs | [`9bbbc7cbc`](https://github.com/SGit-AI/SGit-AI__Website/commit/9bbbc7cbc24802a235585100551c51782774887b) | [what changed](six-days-of-github-issues/v1.1.0.md) · [current](../six-days-of-github-issues.md) |
+| **v1.0.1** | 2026-12-26 | patch | 1,411 | front matter only (the text is unchanged) | [`42d85620e`](https://github.com/SGit-AI/SGit-AI__Website/commit/42d85620ed4d2be39d0e240b0a90a276623badec) | [what changed](six-days-of-github-issues/v1.0.1.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`aa9207761`](https://github.com/SGit-AI/SGit-AI__Website/commit/aa9207761035f9026817cdd38705a091c040aeff) |  |
 
 [← Back to the article](../six-days-of-github-issues.md) · [All articles](../index.md)
 

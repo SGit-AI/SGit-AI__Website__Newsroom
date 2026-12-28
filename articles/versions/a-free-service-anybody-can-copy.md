@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-24 | published | 2,394 | first published | [`abd1cfb5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/abd1cfb5ba412793ff7deff14f917d8682c03992) | [current](../a-free-service-anybody-can-copy.md) |
+| **v1.0.0** | 2026-12-24 | published | 2,394 | first published | [`19dd989c1`](https://github.com/SGit-AI/SGit-AI__Website/commit/19dd989c1068218fd31ddfc8669b0961f7f108c2) | [current](../a-free-service-anybody-can-copy.md) |
 
 [← Back to the article](../a-free-service-anybody-can-copy.md) · [All articles](../index.md)
 

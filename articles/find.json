@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 245,
+   "count": 247,
    "secondary_count": 191,
    "series": [
     "nadella-answer",
@@ -75,7 +75,7 @@
     }
    ],
    "count": 118,
-   "secondary_count": 154,
+   "secondary_count": 155,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 125,
-   "secondary_count": 139,
+   "secondary_count": 140,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -143,8 +143,8 @@
      "why": "Where the argument lands on 11 October: agents will pay to read, because it is cheaper than not paying."
     }
    ],
-   "count": 95,
-   "secondary_count": 71,
+   "count": 96,
+   "secondary_count": 72,
    "series": [
     "reading-meter",
     "local-news",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 458,
+  "agents-and-policy": 460,
   "vaults-and-method": 174,
-  "news-and-evidence": 129,
-  "startups-and-strategy": 323,
+  "news-and-evidence": 130,
+  "startups-and-strategy": 324,
   "graphs-and-knowledge": 59,
-  "site-and-engineering": 211
+  "site-and-engineering": 213
  },
  "vocabulary": [
   {
@@ -465,7 +465,7 @@
     ],
     [
      "governance",
-     44
+     45
     ],
     [
      "ai-bcf",
@@ -492,7 +492,7 @@
      1
     ]
    ],
-   "count": 52
+   "count": 53
   },
   {
    "id": "regulation",
@@ -572,7 +572,7 @@
    "absorbs": [
     [
      "identity",
-     34
+     35
     ],
     [
      "identity-platform",
@@ -604,10 +604,10 @@
     ],
     [
      "non-human-identity",
-     2
+     3
     ]
    ],
-   "count": 57
+   "count": 58
   },
   {
    "id": "agent-tooling",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     9
+     10
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 86
+   "count": 87
   },
   {
    "id": "provenance",
@@ -1492,7 +1492,7 @@
    "absorbs": [
     [
      "newsroom",
-     73
+     75
     ],
     [
      "librarian",
@@ -1547,7 +1547,7 @@
      5
     ]
    ],
-   "count": 87
+   "count": 89
   },
   {
    "id": "agent-readable-web",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   747,
+   750,
    "format"
   ],
   [
    "agents",
-   339,
+   343,
    "too broad to choose from"
   ],
   [
@@ -3213,7 +3213,7 @@
   ],
   [
    "data",
-   15
+   17
   ],
   [
    "data-act",
@@ -3232,7 +3232,15 @@
    3
   ],
   [
+   "data-classification",
+   1
+  ],
+  [
    "data-feeds",
+   1
+  ],
+  [
+   "data-governance",
    1
   ],
   [
@@ -4428,6 +4436,10 @@
    1
   ],
   [
+   "lessons",
+   1
+  ],
+  [
    "lessons-learned",
    1
   ],
@@ -5261,7 +5273,7 @@
   ],
   [
    "pictures",
-   2
+   3
   ],
   [
    "pilates",
@@ -5473,7 +5485,7 @@
   ],
   [
    "prototype",
-   4
+   5
   ],
   [
    "prov",
@@ -5617,7 +5629,7 @@
   ],
   [
    "reading-list",
-   4
+   5
   ],
   [
    "reading-lists",
@@ -5696,6 +5708,10 @@
    1
   ],
   [
+   "rekeying",
+   1
+  ],
+  [
    "release",
    5
   ],
@@ -5709,7 +5725,7 @@
   ],
   [
    "releases",
-   4
+   6
   ],
   [
    "remote-code-execution",
@@ -5953,7 +5969,7 @@
   ],
   [
    "send",
-   18
+   19
   ],
   [
    "send-sgit-ai",
@@ -6570,6 +6586,10 @@
   [
    "url-fragment",
    1
+  ],
+  [
+   "usable-security",
+   2
   ],
   [
    "usage-based-pricing",
@@ -7235,7 +7255,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 653,
+   "analysis": 656,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7245,11 +7265,109 @@
   }
  },
  "raw_tags": {
-  "distinct": 1564,
-  "uses": 6919,
-  "singletons": 864
+  "distinct": 1569,
+  "uses": 6946,
+  "singletons": 868
  },
  "articles": {
+  "v0-14-what-we-learned": {
+   "desk": "security",
+   "desk2": "news",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next The future of news 3",
+   "tags": [
+    "the-newsroom",
+    "identity-and-secrets"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1424,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "1. A rule that is only written breaks",
+    "2. When two agents want the same thing, give it to a tool",
+    "3. A session ends, and the files stay",
+    "4. A stop is a file",
+    "5. Fix the pipeline, and not the release",
+    "6. An article can start a project",
+    "7. Check what you write about yourself",
+    "8. Make the small thing cheap",
+    "9. Output is not use",
+    "10. Under all of it is identity",
+    "Try it on your own work",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "v0-14-in-numbers": {
+   "desk": "news",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 4, next Building with agents 1",
+   "tags": [
+    "the-newsroom"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1153,
+   "minutes": 5,
+   "headings": [
+    "In short",
+    "Sixty days in one picture",
+    "Part 1: a book and a conference",
+    "Part 2: sites that you own",
+    "Part 3: who lets an agent do this?",
+    "Part 4: health, work and music",
+    "Part 5: a picture, a key, and who you are",
+    "What they are about, counted",
+    "Three versions, side by side",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "the-picture-is-the-label": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 5, next Vaults & provenance 2",
+   "tags": [
+    "ai-governance",
+    "encryption-and-keys"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2060,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "Final, final, revised",
+    "The label is there, and you can't see it",
+    "Paper had this solved",
+    "One picture, four things in it",
+    "Four classes that you can tell apart",
+    "You can check it yourself",
+    "Try it",
+    "Take the investors",
+    "The front is public",
+    "Why now",
+    "Instructions for your agent",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "what-could-an-encrypted-picture-look-like": {
    "desk": "vaults",
    "desk2": "building",
@@ -7265,7 +7383,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2431,
+   "words": 2450,
    "minutes": 11,
    "headings": [
     "In short",
@@ -7335,8 +7453,8 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 1875,
-   "minutes": 8,
+   "words": 3408,
+   "minutes": 15,
    "headings": [
     "In short",
     "The risk that we left open",
@@ -7344,9 +7462,13 @@
     "The key page",
     "The reader decides",
     "A public file that one person can read",
+    "What has this key locked?",
+    "Now you can govern your data",
     "Investors, or the members of a board",
     "What it solves, and what it doesn't",
     "Easy first",
+    "What we are trying to do is make PKI usable",
+    "Agents need this first",
     "Try it on what you have",
     "What this does not claim",
     "Sources"
