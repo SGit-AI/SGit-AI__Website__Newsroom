@@ -10,7 +10,7 @@
 
 # "Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.1.0, 3 versions](versions/dear-github-a-key-for-every-agent.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · githubagentsidentitypkipublic-keysdelegationgovernancebudgetsprovenancefeature-requestissuessignaturesaccountabilityarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.1.0, 3 versions](versions/dear-github-a-key-for-every-agent.md) · [newsroom v0.14.408](https://newsroom.sgit.ai/admin/versions.html) · githubagentsidentitypkipublic-keysdelegationgovernancebudgetsprovenancefeature-requestissuessignaturesaccountabilityarticle
 
 ***Abstract:** More than ten agents work on our issues, and GitHub shows them all as me. GitHub already has good tokens, rules, budgets and signed builds. What is missing is the identity that all of them could hang on. I would like to bring in an agent, sign its key, choose what it may do and how much, and throw the identity away when the task is done. Then rules can apply to one agent, another agent can check the work, and there is a signed path from the request to the live site. GitHub says that more than 40% of its pull requests now start with an agent, so this is a much larger need than mine. This is the request in detail, with what exists, a sketch of how it could look, and what can go wrong.*
 

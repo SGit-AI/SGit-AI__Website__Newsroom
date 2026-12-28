@@ -4,7 +4,7 @@ date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
 summary: More than ten agents work on our issues, and GitHub shows them all as me. GitHub already has good tokens, rules, budgets and signed builds. What is missing is the identity that all of them could hang on. I would like to bring in an agent, sign its key, choose what it may do and how much, and throw the identity away when the task is done. Then rules can apply to one agent, another agent can check the work, and there is a signed path from the request to the live site. GitHub says that more than 40% of its pull requests now start with an agent, so this is a much larger need than mine. This is the request in detail, with what exists, a sketch of how it could look, and what can go wrong.
-version: v999.0.0
+version: v0.14.408
 license: https://creativecommons.org/licenses/by/4.0/
 tags: github, agents, identity, pki, public-keys, delegation, governance, budgets, provenance, feature-request, issues, signatures, accountability, article
 status: published
