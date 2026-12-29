@@ -10,7 +10,7 @@
 
 # Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v0.15.12](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
 
 ***Abstract:** We put the sixteen Agent Behaviour Policy templates of RiskMandate in sixteen pictures. The front says what the agent can do, what it was asked to do, and what is in the way. Inside there is the policy, a licence to fill in, the instructions for the agent, and a page where you correct the mandate and see the counts change.*
 

@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We put the sixteen Agent Behaviour Policy templates of RiskMandate in sixteen pictures. The front says what the agent can do, what it was asked to do, and what is in the way. Inside there is the policy, a licence to fill in, the instructions for the agent, and a page where you correct the mandate and see the counts change.
-version: v999.0.0
+version: v0.15.12
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, mandate, licence-to-operate, signatures, claude-code, connectors, sgit-send, vaults, tools, article
 status: published
