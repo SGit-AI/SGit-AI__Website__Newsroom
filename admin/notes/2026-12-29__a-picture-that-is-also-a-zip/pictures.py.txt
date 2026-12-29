@@ -1,0 +1,13 @@
+import subprocess,sys,hashlib,io,glob,os
+from PIL import Image
+def h(i): return hashlib.md5(i.convert('RGB').tobytes()).hexdigest()[:8]
+def im(p): return Image.open(io.BytesIO(subprocess.run(['convert',p+'[0]','ppm:-'],capture_output=True).stdout))
+def ff(p): return Image.open(io.BytesIO(subprocess.run(['ffmpeg','-v','error','-i',p,'-frames:v','1','-f','image2pipe','-c:v','ppm','-'],capture_output=True).stdout))
+def pil(p): return Image.open(p)
+def go(f,p):
+    try: return h(f(p))
+    except Exception as e: return 'ERR'
+for p in sorted(glob.glob('out/*')):
+    if p.endswith('.zip'): continue
+    k=p.split('/')[1].split('-')[0];o='pic/s.jpeg' if p.endswith('jpeg-inside.jpeg') else f'pic/a.{k}'
+    print(p,*[n+('=same' if go(f,p)==go(f,o)!='ERR' else '=DIFF') for n,f in(('pillow',pil),('imagemagick',im),('ffmpeg',ff))])

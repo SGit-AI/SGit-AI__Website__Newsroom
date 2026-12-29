@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 2,389 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](start-with-the-incidents/v1.1.0.md) · [current](../start-with-the-incidents.md) |
+| **v1.1.0** | 2026-12-29 | minor | 2,389 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [what changed](start-with-the-incidents/v1.1.0.md) · [current](../start-with-the-incidents.md) |
 | **v1.0.0** | 2026-12-23 | published | 2,389 | first published | [`19a527835`](https://github.com/SGit-AI/SGit-AI__Website/commit/19a52783540890b606ec8bbe313e96ad2b09017e) |  |
 
 [← Back to the article](../start-with-the-incidents.md) · [All articles](../index.md)

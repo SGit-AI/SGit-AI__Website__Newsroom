@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 1,449 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](be-there-to-catch-the-fall/v1.1.0.md) · [current](../be-there-to-catch-the-fall.md) |
+| **v1.1.0** | 2026-12-29 | minor | 1,449 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [what changed](be-there-to-catch-the-fall/v1.1.0.md) · [current](../be-there-to-catch-the-fall.md) |
 | **v1.0.0** | 2026-12-17 | published | 1,449 | first published | [`b9a835483`](https://github.com/SGit-AI/SGit-AI__Website/commit/b9a835483c99e12885a48728c2b2651907169dcc) |  |
 
 [← Back to the article](../be-there-to-catch-the-fall.md) · [All articles](../index.md)

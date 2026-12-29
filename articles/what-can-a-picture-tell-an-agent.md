@@ -10,7 +10,7 @@
 
 # What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/what-can-a-picture-tell-an-agent.md) · [newsroom v0.15.5](https://newsroom.sgit.ai/admin/versions.html) · agentspicturesmetadatasteganographyencryptionsendprompt-injectionjpegpngtoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 2 versions](versions/what-can-a-picture-tell-an-agent.md) · [newsroom v0.15.5](https://newsroom.sgit.ai/admin/versions.html) · agentspicturesmetadatasteganographyencryptionsendprompt-injectionjpegpngtoolsarticle
 
 ***Abstract:** When an agent gets one of our pictures, it should know what to do with it. We make these pictures with a program, so we can put instructions in them, in places that people see and in places that they don't. We tried nine places, copied the pictures in fifteen ways, and gave them to fresh agents. A note in the file arrives when the picture is sent as a file, and is gone when an app makes the picture smaller. Words on the picture come through. And two pictures carried their own instructions, with no web at all. There is a tool on this site, so you can try it with your own apps.*
 
@@ -91,7 +91,7 @@ Each agent was new, got one picture, and was asked if it can read the message. T
 
 One run each, so don't read much into 39 or 55 seconds. What counts is that the last three needed nothing but the picture.
 
-**This is the answer to my question.** The instructions can be only in the image. The page for agents, the plan of the drawing and the description of the coded bytes are together about 43 KB, and that fits in a PNG with room to spare.
+**This is the answer to my question.** The instructions can be only in the image. The page for agents, the plan of the drawing and the description of the coded bytes are together about 43 KB, and that fits in a PNG with room to spare. A picture can also hold them as files, because [it can be a ZIP at the same time](a-picture-that-is-also-a-zip.md).
 
 ## Is this not prompt injection?
 
@@ -150,10 +150,12 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#what-ca
 ### Builds on
 
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md) A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](what-survives-in-a-picture.md) Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.
 
 ### Continued by
 
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md) A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](what-survives-in-a-picture.md) Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 

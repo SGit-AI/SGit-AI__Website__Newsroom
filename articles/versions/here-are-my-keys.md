@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.4.0** | 2026-12-29 | minor | 3,553 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](here-are-my-keys/v1.4.0.md) · [current](../here-are-my-keys.md) |
+| **v1.4.0** | 2026-12-29 | minor | 3,553 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [what changed](here-are-my-keys/v1.4.0.md) · [current](../here-are-my-keys.md) |
 | **v1.3.0** | 2026-12-28 | minor | 3,553 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`71a7ad9c0`](https://github.com/SGit-AI/SGit-AI__Website/commit/71a7ad9c07902e3421281211d5fa34a6db932a68) | [what changed](here-are-my-keys/v1.3.0.md) |
 | **v1.2.1** | 2026-12-28 | patch | 3,553 | front matter only (the text is unchanged) | [`090039fc5`](https://github.com/SGit-AI/SGit-AI__Website/commit/090039fc5ff7472dfc33d3bfd7c7da8fff523cab) | [what changed](here-are-my-keys/v1.2.1.md) |
 | **v1.2.0** | 2026-12-28 | minor | 3,553 | +6 / −0 words; 5 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](here-are-my-keys/v1.2.0.md) |

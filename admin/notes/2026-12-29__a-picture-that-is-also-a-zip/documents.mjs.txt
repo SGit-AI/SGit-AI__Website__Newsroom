@@ -1,0 +1,2 @@
+import fs from 'fs';import * as B from './both.mjs';const R=f=>new Uint8Array(fs.readFileSync(f))
+for(const [f,x] of[['l','docx'],['t','xlsx'],['b','epub'],['o','odt'],['c','cbz']]){const z=R(`doc/${f}.${x}`);let y;try{y=B.join(R('pic/a.png'),z,'inside')}catch(e){console.log(x,e.message);continue}fs.writeFileSync(`doc/both-${f}.${x}`,y);fs.writeFileSync(`doc/both-${f}.${x}.png`,y);console.log(x,y.length,B.look(y).where)}

@@ -1,0 +1,10 @@
+import fs from 'fs';import * as B from './both.mjs'
+const R=f=>new Uint8Array(fs.readFileSync(f)),sh=R('dl/shakespeare.txt'),TE=new TextEncoder
+const readme=TE.encode('This picture is also a ZIP.\nThe text next to this file is the complete works of William Shakespeare, from Project Gutenberg, book 100.\n')
+fs.rmSync('out',{recursive:true,force:true});fs.mkdirSync('out')
+const big=await B.zip([{name:'README.txt',data:readme},{name:'shakespeare.txt',data:sh}]),small=await B.zip([{name:'README.txt',data:readme},{name:'sonnet-18.txt',data:sh.slice(sh.length>>1,(sh.length>>1)+9000)}])
+fs.writeFileSync('big.zip',big);fs.writeFileSync('small.zip',small);console.log('zip',big.length,small.length)
+const J=(a,b)=>{const o=new Uint8Array(a.length+b.length);o.set(a);o.set(b,a.length);return o}
+for(const k of['png','jpeg','webp','gif']){const p=R('pic/a.'+k);fs.writeFileSync(`out/${k}-plain.${k}`,J(p,big));fs.writeFileSync(`out/${k}-after.${k}`,B.join(p,big,'after'));if(k==='png'||k==='webp')fs.writeFileSync(`out/${k}-inside.${k}`,B.join(p,big,'inside'))}
+fs.writeFileSync('out/jpeg-inside.jpeg',B.join(R('pic/s.jpeg'),small,'inside'))
+for(const f of fs.readdirSync('out')){const b=R('out/'+f),l=B.look(b);let ok=true;for(const x of l.zip.files)await B.take(b,x);console.log(f,b.length,l.where,l.counted,'comment',l.zip.comment,ok)}

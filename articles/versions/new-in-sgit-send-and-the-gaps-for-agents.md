@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 2,073 | +17 / −0 words; 2 changed, 0 added, 0 removed paragraphs | this release | [what changed](new-in-sgit-send-and-the-gaps-for-agents/v1.1.0.md) · [current](../new-in-sgit-send-and-the-gaps-for-agents.md) |
+| **v1.1.0** | 2026-12-29 | minor | 2,073 | +17 / −0 words; 2 changed, 0 added, 0 removed paragraphs | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [what changed](new-in-sgit-send-and-the-gaps-for-agents/v1.1.0.md) · [current](../new-in-sgit-send-and-the-gaps-for-agents.md) |
 | **v1.0.0** | 2026-12-29 | published | 2,056 | first published | [`78c47129c`](https://github.com/SGit-AI/SGit-AI__Website/commit/78c47129c826614a071552afaa6e728970d5f5b8) |  |
 
 [← Back to the article](../new-in-sgit-send-and-the-gaps-for-agents.md) · [All articles](../index.md)

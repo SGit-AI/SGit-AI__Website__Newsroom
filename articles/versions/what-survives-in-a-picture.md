@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 2,386 | first published | this release | [current](../what-survives-in-a-picture.md) |
+| **v1.0.0** | 2026-12-29 | published | 2,386 | first published | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [current](../what-survives-in-a-picture.md) |
 
 [← Back to the article](../what-survives-in-a-picture.md) · [All articles](../index.md)
 

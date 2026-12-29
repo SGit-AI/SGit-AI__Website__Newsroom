@@ -156,6 +156,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#what-su
 
 ### Continued by
 
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md) A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](what-can-a-picture-tell-an-agent.md) We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?
 
 [All articles](index.md) · [All graphs](graphs.md)

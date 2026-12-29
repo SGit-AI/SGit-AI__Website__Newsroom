@@ -87,7 +87,7 @@ Each agent was new, got one picture, and was asked if it can read the message. T
 
 One run each, so don't read much into 39 or 55 seconds. What counts is that the last three needed nothing but the picture.
 
-**This is the answer to my question.** The instructions can be only in the image. The page for agents, the plan of the drawing and the description of the coded bytes are together about 43 KB, and that fits in a PNG with room to spare.
+**This is the answer to my question.** The instructions can be only in the image. The page for agents, the plan of the drawing and the description of the coded bytes are together about 43 KB, and that fits in a PNG with room to spare. A picture can also hold them as files, because [it can be a ZIP at the same time](/articles/a-picture-that-is-also-a-zip.html).
 
 ## Is this not prompt injection? {#injection}
 

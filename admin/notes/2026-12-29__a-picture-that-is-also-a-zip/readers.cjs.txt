@@ -1,0 +1,9 @@
+const fs=require('fs'),J=require('jszip'),Y=require('yauzl'),F=require('fflate'),A=require('adm-zip'),U=require('unzipper');const out=(l,p,s,o)=>console.log([l,p,s,o].join('\t'));
+(async()=>{const zj=await import('@zip.js/zip.js');for(const p of process.argv.slice(2)){const b=fs.readFileSync(p);
+const t=async(l,f)=>{try{out(l,p,'OK',await Promise.race([f(),new Promise((_,j)=>setTimeout(()=>j(Error('timeout')),8000).unref())]))}catch(e){out(l,p,'ERR',String(e.message||e).slice(0,90))}};
+await t('jszip',async()=>{const z=await J.loadAsync(b);let o='';for(const f of Object.values(z.files))o+=f.name+':'+(await f.async('uint8array')).length+' ';return o});
+await t('yauzl',()=>new Promise((r,j)=>Y.open(p,{lazyEntries:true},(e,z)=>{if(e)return j(e);let o='';z.on('error',j).on('end',()=>r(o)).on('entry',f=>z.openReadStream(f,(e,s)=>{if(e)return j(e);let n=0;s.on('data',d=>n+=d.length).on('error',j).on('end',()=>{o+=f.fileName+':'+n+' ';z.readEntry()})}));z.readEntry()})));
+await t('fflate',async()=>{const u=F.unzipSync(b);const k=Object.keys(u);if(!k.length)throw Error('empty');return k.map(x=>x+':'+u[x].length).join(' ')});
+await t('adm-zip',async()=>new A(p).getEntries().map(e=>{const d=e.getData();if(d.length!==e.header.size)throw Error('size');return e.entryName+':'+d.length}).join(' '));
+await t('unzipper',async()=>{const d=await U.Open.file(p);let o='';for(const f of d.files)o+=f.path+':'+(await f.buffer()).length+' ';return o});
+await t('zip.js',async()=>{const z=new zj.ZipReader(new zj.Uint8ArrayReader(new Uint8Array(b)));let o='';for(const e of await z.getEntries())o+=e.filename+':'+(await e.getData(new zj.Uint8ArrayWriter())).length+' ';await z.close();return o})}process.exit(0)})()

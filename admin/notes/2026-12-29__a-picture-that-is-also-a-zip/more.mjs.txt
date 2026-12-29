@@ -1,0 +1,9 @@
+import fs from 'fs';import zlib from 'zlib';import * as B from './both.mjs'
+const R=f=>new Uint8Array(fs.readFileSync(f)),W=(f,b)=>fs.writeFileSync('out/'+f,b),V=b=>new DataView(b.buffer,b.byteOffset,b.byteLength),p=R('pic/a.png'),big=R('big.zip')
+// inside, but the count of bytes behind the ZIP is not written
+let x=B.join(p,big,'inside');const d=B.directory(x);x=x.slice();V(x).setUint16(d.end+20,0,true);W('png-inside-nocount.png',x)
+// in the picture data, behind the end of the compressed stream (Buchanan 2021)
+let q=8,id=[],head=[p.slice(0,8)],seen=false;while(q<p.length){const n=V(p).getUint32(q),t=Buffer.from(p.slice(q+4,q+8)).toString();if(t==='IDAT'){id.push(Buffer.from(p.slice(q+8,q+8+n)));seen=true}else if(!seen)head.push(p.slice(q,q+12+n));q+=12+n}
+const idat=Buffer.concat(id),h=Buffer.concat(head),z=B.move(big,h.length+8+idat.length,16),body=Buffer.concat([Buffer.from('IDAT'),idat,z]),n=Buffer.alloc(4),c=Buffer.alloc(4);n.writeUInt32BE(body.length-4);c.writeUInt32BE(B.crc32(body))
+W('png-idat.png',Buffer.concat([h,n,body,c,p.slice(-12)]))
+for(const f of['png-inside-nocount.png','png-idat.png'])console.log(f,B.look(R('out/'+f)).where)

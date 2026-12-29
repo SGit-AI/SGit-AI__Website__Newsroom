@@ -1,0 +1,13 @@
+import subprocess,glob,zipfile,os
+from PIL import Image
+os.makedirs('cp',exist_ok=True)
+def has(p):
+    try: return len(zipfile.ZipFile(p).namelist())
+    except Exception: return 0
+for k,f in(('png','out/png-after.png'),('png','out/png-inside.png'),('png','out/png-idat.png'),('jpeg','out/jpeg-after.jpeg'),('jpeg','out/jpeg-inside.jpeg'),('webp','out/webp-inside.webp'),('gif','out/gif-after.gif')):
+    r={}
+    o=f'cp/x.{k}';Image.open(f).save(o);r['pillow']=has(o)
+    subprocess.run(['convert',f,o]);r['imagemagick']=has(o)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f,o]);r['ffmpeg']=has(o)
+    subprocess.run(['node','-e',f"require('../node/node_modules/sharp')('{f}').toFile('{o}').then(()=>0)"]);r['sharp']=has(o)
+    print(f,r)

@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.5 · 764 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 765 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), 2026-12-29, 10 min. Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 2026-12-29, 8 min. A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 
 ## Five more
 
+- [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), Engineering this newsroom, 2026-12-29, 8 min.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), Engineering this newsroom, 2026-12-29, 9 min.
 - [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), Engineering this newsroom, 2026-12-28, 10 min.
 - [Security that people can use: a secret looks just like the lunch menu, and that is a design problem](articles/security-that-people-can-use.md), Startups & strategy, 2026-12-28, 10 min.
 - [A picture that carries knowledge: the graph, the meaning of the words, and every version before it](articles/a-picture-that-carries-knowledge.md), Graphs & knowledge, 2026-12-28, 9 min.
-- [What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run](articles/v0-14-what-we-learned.md), Engineering this newsroom, 2026-12-28, 6 min.
 
 ## The last five days
 
-### Tuesday 29 December 2026 (3 articles)
+### Tuesday 29 December 2026 (4 articles)
 
+- Engineering this newsroom: [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 8 min.
 - Engineering this newsroom: [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), 10 min.
 - Engineering this newsroom: [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), 8 min.
 - Engineering this newsroom: [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 9 min.
@@ -102,13 +103,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (73)
+### [Engineering this newsroom](sections/building/index.md) (74)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 2026-12-29.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), 2026-12-29.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), 2026-12-29.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29.
 - [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28.
-- [What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run](articles/v0-14-what-we-learned.md), 2026-12-28.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

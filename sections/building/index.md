@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-73 articles, newest first.
+74 articles, newest first.
 
 ## December 2026
 
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](../../articles/a-picture-that-is-also-a-zip.md), 2026-12-29, 8 min.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](../../articles/what-survives-in-a-picture.md), 2026-12-29, 10 min.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](../../articles/what-can-a-picture-tell-an-agent.md), 2026-12-29, 8 min.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](../../articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29, 9 min.

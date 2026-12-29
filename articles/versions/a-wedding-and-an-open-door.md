@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 3,051 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-wedding-and-an-open-door/v1.1.0.md) · [current](../a-wedding-and-an-open-door.md) |
+| **v1.1.0** | 2026-12-29 | minor | 3,051 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) | [what changed](a-wedding-and-an-open-door/v1.1.0.md) · [current](../a-wedding-and-an-open-door.md) |
 | **v1.0.0** | 2026-12-23 | published | 3,051 | first published | [`a77abf633`](https://github.com/SGit-AI/SGit-AI__Website/commit/a77abf633c2ad4f7be59475ce341714d8f12dd8e) |  |
 
 [← Back to the article](../a-wedding-and-an-open-door.md) · [All articles](../index.md)
