@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: We made a new home page for SGit Send, and on the same day a map that says where it sits. Then we looked at the page with the map in our hand, and the page was in the wrong place. So here is a second version that you can press. You choose what to send, you add up to four things to it, and you see what the other person will see.
-version: v999.0.0
+version: v0.15.13
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, positioning, home-page, prototype, ux, venn, signatures, approvals, agents, design-review, article
 status: published

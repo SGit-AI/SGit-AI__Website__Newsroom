@@ -10,7 +10,7 @@
 
 # The map became the home page: a second design for SGit Send, with one thing to send and four choices
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/the-map-became-the-home-page.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxvennsignaturesapprovalsagentsdesign-reviewarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/the-map-became-the-home-page.md) · [newsroom v0.15.13](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxvennsignaturesapprovalsagentsdesign-reviewarticle
 
 ***Abstract:** We made a new home page for SGit Send, and on the same day a map that says where it sits. Then we looked at the page with the map in our hand, and the page was in the wrong place. So here is a second version that you can press. You choose what to send, you add up to four things to it, and you see what the other person will see.*
 
