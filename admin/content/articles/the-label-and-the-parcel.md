@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When people send work, they send a ZIP, and the ZIP says nothing. What is in it, is it the final version, and who approved it? That is in an e-mail somewhere. A picture can also be a ZIP, so the picture can be the label. It says what is inside, and it has it inside. Each person who approves adds a signature, and a new stamp on the label. We made a page that packs and opens such parcels, and two agents checked them. One of them got a parcel where one number was changed, and it told us what the number was before.
-version: v999.0.0
+version: v0.15.8
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pictures, zip, signatures, supply chain, approvals, agents, usability, tools, article
 status: published

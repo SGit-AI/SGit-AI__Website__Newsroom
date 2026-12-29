@@ -10,7 +10,7 @@
 
 # A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-card-that-explains-itself.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · picturesagentschatgptcardspngsgit sendtoolsresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-card-that-explains-itself.md) · [newsroom v0.15.8](https://newsroom.sgit.ai/admin/versions.html) · picturesagentschatgptcardspngsgit sendtoolsresearcharticle
 
 ***Abstract:** I asked ChatGPT to look into pictures that carry a message for an agent. It came back with cards that print their own instructions, in five short lines. Behind the words of a lighthouse there is a letter to a paper boat, and the paper boat answers. We gave the cards to new agents with no hint, and each one was read word for word. The first versions had nothing in them, and an agent noticed that too. We also made three cards of our own, and a page where you can read them and make one.*
 

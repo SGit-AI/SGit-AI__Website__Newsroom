@@ -10,7 +10,7 @@
 
 # A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-picture-that-is-also-a-zip.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · polyglotszippicturespngjpegwebppdfagentstoolsresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-picture-that-is-also-a-zip.md) · [newsroom v0.15.8](https://newsroom.sgit.ai/admin/versions.html) · polyglotszippicturespngjpegwebppdfagentstoolsresearcharticle
 
 ***Abstract:** One file can be a picture and a ZIP at the same time, because a picture program starts at the front and a ZIP program starts at the end. In my last job I did a project where we put the works of Shakespeare in an image, and it looked fine. So we did it again, with PNG, JPEG, WebP and GIF, and tried the files with 15 ZIP readers. One small detail decides if all of them open it. We also made a picture that is a Word document, and one that is a PNG, a PDF and a ZIP. There is a small tool on this site, and a picture to try.*
 

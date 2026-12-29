@@ -10,7 +10,7 @@
 
 # The label and the parcel: one picture that says what is in it, who approved it, and has the files inside
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/the-label-and-the-parcel.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · pictureszipsignaturessupply chainapprovalsagentsusabilitytoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/the-label-and-the-parcel.md) · [newsroom v0.15.8](https://newsroom.sgit.ai/admin/versions.html) · pictureszipsignaturessupply chainapprovalsagentsusabilitytoolsarticle
 
 ***Abstract:** When people send work, they send a ZIP, and the ZIP says nothing. What is in it, is it the final version, and who approved it? That is in an e-mail somewhere. A picture can also be a ZIP, so the picture can be the label. It says what is inside, and it has it inside. Each person who approves adds a signature, and a new stamp on the label. We made a page that packs and opens such parcels, and two agents checked them. One of them got a parcel where one number was changed, and it told us what the number was before.*
 
