@@ -55,6 +55,171 @@
   ],
   "articles": [
     {
+      "slug": "sixteen-policies-sixteen-pictures",
+      "title": "Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sixteen-policies-sixteen-pictures.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sixteen-policies-sixteen-pictures.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sixteen-policies-sixteen-pictures.webp",
+      "teaser": "What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "agent-behaviour-policy",
+        "mandate",
+        "licence-to-operate",
+        "signatures",
+        "claude-code",
+        "connectors",
+        "sgit-send",
+        "vaults",
+        "tools",
+        "article"
+      ],
+      "links_out": [
+        "each-one-builds-the-other",
+        "a-zip-with-a-viewer"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "p16-wall.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p16-wall.webp",
+          "caption": "The sixteen pictures, on the page where you open them."
+        },
+        {
+          "file": "p16-front.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p16-front.webp",
+          "caption": "One of the sixteen: Claude Code on the web. This is a copy, and the one with the files is on the page."
+        },
+        {
+          "file": "p16-fix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/p16-fix.webp",
+          "caption": "The same agent, asked only to review a pull request. The grant is the same, and the counts are not.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "sixteen-policies-sixteen-pictures",
+        "teaser": "What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A policy template is a draft, so it should arrive as one picture that anybody can read, open and correct, while the vault stays the source.",
+        "nodes": [
+          {
+            "id": "sixteen",
+            "label": "Sixteen templates",
+            "kind": "artefact",
+            "summary": "Coding agents, connectors and automations."
+          },
+          {
+            "id": "front",
+            "label": "The policy in three numbers",
+            "kind": "concept",
+            "summary": "It can do, asked for, not asked for."
+          },
+          {
+            "id": "way",
+            "label": "What is in the way?",
+            "kind": "question",
+            "summary": "Nothing, a rule, a setting or a boundary."
+          },
+          {
+            "id": "rows",
+            "label": "61 rows with no boundary",
+            "kind": "claim",
+            "summary": "Of the 78 that were not asked for."
+          },
+          {
+            "id": "fix",
+            "label": "Correct the mandate",
+            "kind": "method",
+            "summary": "The counts change, and the grant does not."
+          },
+          {
+            "id": "vault",
+            "label": "The vault is the source",
+            "kind": "concept",
+            "summary": "A button asks if it is still the same."
+          },
+          {
+            "id": "key",
+            "label": "A key of RiskMandate",
+            "kind": "question",
+            "summary": "The next version should have it."
+          },
+          {
+            "id": "hooks",
+            "label": "The hooks inside",
+            "kind": "concept",
+            "summary": "What it can do, and what stops it."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sixteen",
+            "to": "front",
+            "rel": "leads-to"
+          },
+          {
+            "from": "front",
+            "to": "way",
+            "rel": "leads-to"
+          },
+          {
+            "from": "way",
+            "to": "rows",
+            "rel": "leads-to"
+          },
+          {
+            "from": "front",
+            "to": "fix",
+            "rel": "leads-to"
+          },
+          {
+            "from": "vault",
+            "to": "sixteen",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rows",
+            "to": "hooks",
+            "rel": "leads-to"
+          },
+          {
+            "from": "fix",
+            "to": "key",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "each-one-builds-the-other",
+            "a-zip-with-a-viewer",
+            "the-first-licences-to-operate"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The agent is the same. What changed is what you want from it.",
+            "why": "What happens when you correct it?"
+          },
+          {
+            "text": "Nobody typed a number.",
+            "why": "How was the front made?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "each-one-builds-the-other",
       "title": "Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send",
       "date": "2026-12-29",
@@ -93,7 +258,9 @@
         "the-debrief-in-a-picture",
         "a-policy-for-every-skill"
       ],
-      "links_in": [],
+      "links_in": [
+        "sixteen-policies-sixteen-pictures"
+      ],
       "figures": [
         {
           "file": "rk-loop.webp",
@@ -870,6 +1037,7 @@
         "a-picture-that-is-also-a-zip"
       ],
       "links_in": [
+        "sixteen-policies-sixteen-pictures",
         "each-one-builds-the-other",
         "the-debrief-in-a-picture",
         "seven-circles-and-one-picture"

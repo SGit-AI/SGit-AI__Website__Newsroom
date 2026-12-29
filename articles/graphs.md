@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-774 of 774 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+775 of 775 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-774 articles, 4369 links between them (6908 mentions in all). 703 articles cite an earlier one; 269 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+775 articles, 4371 links between them (6911 mentions in all). 704 articles cite an earlier one; 269 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md)
+
+2026-12-29 · Agents & policyStartups & strategy
+
+A policy template is a draft, so it should arrive as one picture that anybody can read, open and correct, while the vault stays the source.
+
+*[diagram]*
+**concept**claim**method**artefact**question
+
+**8 nodes, 7 edges**
+
+- **Sixteen templates** (artefact) Coding agents, connectors and automations.
+- **The policy in three numbers** (concept) It can do, asked for, not asked for.
+- **What is in the way?** (question) Nothing, a rule, a setting or a boundary.
+- **61 rows with no boundary** (claim) Of the 78 that were not asked for.
+- **Correct the mandate** (method) The counts change, and the grant does not.
+- **The vault is the source** (concept) A button asks if it is still the same.
+- **A key of RiskMandate** (question) The next version should have it.
+- **The hooks inside** (concept) What it can do, and what stops it.
+
+> The agent is the same. What changed is what you want from it. What happens when you correct it?
+
+> Nobody typed a number. How was the front made?
+
+builds on [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer).
 
 ## [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md)
 
@@ -46,7 +72,7 @@ RiskMandate gave the limits that let agents build SGit Send, and SGit Send now g
 
 > We have to connect them. What do the pictures bring?
 
-builds on [Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next](#four-accounts-one-list), [A policy beside the prompt: a proposal that every agent takes a behaviour policy as an input, with enforcement and liability attached, and why aviation and payments say the vendors should want it](#a-policy-beside-the-prompt), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate), [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](#give-claude-its-own-account), [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](#to-focus-an-agent-contain-it), [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](#sign-with-one-of-your-identities), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less](#a-policy-for-every-skill).
+builds on [Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next](#four-accounts-one-list), [A policy beside the prompt: a proposal that every agent takes a behaviour policy as an input, with enforcement and liability attached, and why aviation and payments say the vendors should want it](#a-policy-beside-the-prompt), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate), [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](#give-claude-its-own-account), [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](#to-focus-an-agent-contain-it), [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](#sign-with-one-of-your-identities), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less](#a-policy-for-every-skill); continued by [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](#sixteen-policies-sixteen-pictures).
 
 ## [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md)
 
@@ -150,7 +176,7 @@ A picture can carry its files, the app that shows them and a lock for each group
 
 > What you got is what I made. A program from somebody else.
 
-builds on [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](#how-a-vault-works), [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](#sign-with-one-of-your-identities), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip); continued by [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture).
+builds on [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [How a vault works: an encrypted store that acts like a database, where a server that is fully compromised leaks nothing, one mutable file lets every other object be cached for ever, and a web page can open a file in four requests or run a whole app in a sandbox](#how-a-vault-works), [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](#sign-with-one-of-your-identities), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip); continued by [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](#sixteen-policies-sixteen-pictures), [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture).
 
 ## [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](a-new-home-for-sgit-send.md)
 

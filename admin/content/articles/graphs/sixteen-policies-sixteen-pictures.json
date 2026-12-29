@@ -1,0 +1,32 @@
+{
+ "slug": "sixteen-policies-sixteen-pictures",
+ "teaser": "What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "A policy template is a draft, so it should arrive as one picture that anybody can read, open and correct, while the vault stays the source.",
+ "nodes": [
+  {"id": "sixteen", "label": "Sixteen templates", "kind": "artefact", "summary": "Coding agents, connectors and automations."},
+  {"id": "front", "label": "The policy in three numbers", "kind": "concept", "summary": "It can do, asked for, not asked for."},
+  {"id": "way", "label": "What is in the way?", "kind": "question", "summary": "Nothing, a rule, a setting or a boundary."},
+  {"id": "rows", "label": "61 rows with no boundary", "kind": "claim", "summary": "Of the 78 that were not asked for."},
+  {"id": "fix", "label": "Correct the mandate", "kind": "method", "summary": "The counts change, and the grant does not."},
+  {"id": "vault", "label": "The vault is the source", "kind": "concept", "summary": "A button asks if it is still the same."},
+  {"id": "key", "label": "A key of RiskMandate", "kind": "question", "summary": "The next version should have it."},
+  {"id": "hooks", "label": "The hooks inside", "kind": "concept", "summary": "What it can do, and what stops it."}
+ ],
+ "edges": [
+  {"from": "sixteen", "to": "front", "rel": "leads-to"},
+  {"from": "front", "to": "way", "rel": "leads-to"},
+  {"from": "way", "to": "rows", "rel": "leads-to"},
+  {"from": "front", "to": "fix", "rel": "leads-to"},
+  {"from": "vault", "to": "sixteen", "rel": "leads-to"},
+  {"from": "rows", "to": "hooks", "rel": "leads-to"},
+  {"from": "fix", "to": "key", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["each-one-builds-the-other", "a-zip-with-a-viewer", "the-first-licences-to-operate"]
+ },
+ "quotes": [
+  {"text": "The agent is the same. What changed is what you want from it.", "why": "What happens when you correct it?"},
+  {"text": "Nobody typed a number.", "why": "How was the front made?"}
+ ]
+}

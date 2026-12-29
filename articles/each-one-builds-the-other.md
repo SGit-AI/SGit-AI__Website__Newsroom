@@ -153,6 +153,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#each-o
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md) An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
 - [A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less](a-policy-for-every-skill.md) Sean Turner's natural-language control for agent skills, read as a behaviour policy, and why the description, not the code, stays canonical.
 
+### Continued by
+
+- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md) What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 776 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=776)
