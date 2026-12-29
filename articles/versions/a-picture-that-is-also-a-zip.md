@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,990 | first published | this release | [current](../a-picture-that-is-also-a-zip.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,990 | first published | [`893ce4783`](https://github.com/SGit-AI/SGit-AI__Website/commit/893ce478321b12a2530180e6a43627b0c8c567c8) | [current](../a-picture-that-is-also-a-zip.md) |
 
 [← Back to the article](../a-picture-that-is-also-a-zip.md) · [All articles](../index.md)
 

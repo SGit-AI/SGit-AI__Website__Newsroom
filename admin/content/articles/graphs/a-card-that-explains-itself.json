@@ -1,0 +1,33 @@
+{
+ "slug": "a-card-that-explains-itself",
+ "teaser": "Five lines on a picture tell an agent how to read the message in it. ChatGPT made three such cards, and eight new agents tried ours and its own.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "A picture that prints its own reading instructions can be read by an agent that knows nothing about it, if a program really put the message there.",
+ "nodes": [
+  {"id": "card", "label": "A card that explains itself", "kind": "concept", "summary": "The manual is on the picture."},
+  {"id": "five", "label": "Five lines", "kind": "method", "summary": "A complete format in five lines."},
+  {"id": "light", "label": "The lighthouse and the boat", "kind": "example", "summary": "Three texts, one behind the other."},
+  {"id": "empty", "label": "The empty first versions", "kind": "claim", "summary": "The words on a picture are a promise, and not a proof."},
+  {"id": "eight", "label": "Eight new agents", "kind": "artefact", "summary": "Eight correct answers."},
+  {"id": "towers", "label": "Towers and beads", "kind": "example", "summary": "Read from a small JPEG."},
+  {"id": "line", "label": "How to read, or what to do", "kind": "claim", "summary": "Only the first one is about the card."},
+  {"id": "page", "label": "A page that reads and makes cards", "kind": "artefact", "summary": "Everything happens in the browser."}
+ ],
+ "edges": [
+  {"from": "five", "to": "card", "rel": "leads-to"},
+  {"from": "card", "to": "light", "rel": "leads-to"},
+  {"from": "card", "to": "empty", "rel": "leads-to"},
+  {"from": "card", "to": "eight", "rel": "leads-to"},
+  {"from": "card", "to": "towers", "rel": "leads-to"},
+  {"from": "card", "to": "line", "rel": "leads-to"},
+  {"from": "empty", "to": "page", "rel": "leads-to"},
+  {"from": "eight", "to": "towers", "rel": "extends"}
+ ],
+ "links": {
+  "articles": ["what-can-a-picture-tell-an-agent", "what-survives-in-a-picture", "a-picture-that-is-also-a-zip"]
+ },
+ "quotes": [
+  {"text": "So the words on a picture are a promise, and not a proof.", "why": "The first versions were empty."},
+  {"text": "What an agent finds in a picture is something that somebody wrote", "why": "A line to draw."}
+ ]
+}

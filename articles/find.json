@@ -41,7 +41,7 @@
     }
    ],
    "count": 251,
-   "secondary_count": 191,
+   "secondary_count": 192,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 120,
+   "count": 122,
    "secondary_count": 158,
    "series": [
     "agent-team",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 126,
-   "secondary_count": 143,
+   "secondary_count": 144,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 465,
+  "agents-and-policy": 467,
   "vaults-and-method": 176,
   "news-and-evidence": 131,
   "startups-and-strategy": 325,
   "graphs-and-knowledge": 60,
-  "site-and-engineering": 217
+  "site-and-engineering": 219
  },
  "vocabulary": [
   {
@@ -629,7 +629,7 @@
     ],
     [
      "chatgpt",
-     16
+     17
     ],
     [
      "hooks",
@@ -652,7 +652,7 @@
      17
     ]
    ],
-   "count": 81
+   "count": 82
   },
   {
    "id": "multi-agent",
@@ -948,14 +948,14 @@
     ],
     [
      "usability",
-     8
+     9
     ],
     [
      "playwright",
      3
     ]
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "client-side",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     11
+     12
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 91
+   "count": 92
   },
   {
    "id": "provenance",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   757,
+   759,
    "format"
   ],
   [
    "agents",
-   348,
+   350,
    "too broad to choose from"
   ],
   [
@@ -2365,7 +2365,7 @@
   ],
   [
    "approvals",
-   1
+   2
   ],
   [
    "apps",
@@ -2685,7 +2685,7 @@
   ],
   [
    "cards",
-   1
+   2
   ],
   [
    "career",
@@ -5289,7 +5289,7 @@
   ],
   [
    "pictures",
-   10
+   12
   ],
   [
    "pilates",
@@ -5333,7 +5333,7 @@
   ],
   [
    "png",
-   3
+   4
   ],
   [
    "policies",
@@ -5781,7 +5781,7 @@
   ],
   [
    "research",
-   17
+   18
   ],
   [
    "researchers",
@@ -6038,6 +6038,10 @@
   [
    "sg-send",
    9
+  ],
+  [
+   "sgit send",
+   1
   ],
   [
    "sgithub",
@@ -6356,6 +6360,10 @@
    1
   ],
   [
+   "supply chain",
+   1
+  ],
+  [
    "survivorship-bias",
    1
   ],
@@ -6517,7 +6525,7 @@
   ],
   [
    "tools",
-   4
+   6
   ],
   [
    "topical",
@@ -6933,7 +6941,7 @@
   ],
   [
    "zip",
-   1
+   2
   ]
  ],
  "series": [
@@ -7291,21 +7299,82 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 663,
+   "analysis": 664,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
-   "how-to": 26,
+   "how-to": 27,
    "interview": 3,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1578,
-  "uses": 7018,
-  "singletons": 869
+  "distinct": 1580,
+  "uses": 7036,
+  "singletons": 868
  },
  "articles": {
+  "the-label-and-the-parcel": {
+   "desk": "building",
+   "desk2": "vaults",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 3, next Vaults & provenance 3",
+   "tags": [
+    "encryption-and-keys",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1495,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "The problem is a very ordinary one",
+    "The picture is the label",
+    "Each step signs",
+    "How to use it",
+    "We tried to cheat",
+    "What a signature does not say",
+    "Others have parts of this",
+    "Where it could help",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "a-card-that-explains-itself": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next Agent security & policy 1",
+   "tags": [
+    "agent-tooling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 1445,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "Five lines",
+    "What is in the cards",
+    "The first ones were empty",
+    "Eight new agents",
+    "Three more",
+    "What ChatGPT also found",
+    "Be careful with it",
+    "The page",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "a-picture-that-is-also-a-zip": {
    "desk": "security",
    "desk2": "building",

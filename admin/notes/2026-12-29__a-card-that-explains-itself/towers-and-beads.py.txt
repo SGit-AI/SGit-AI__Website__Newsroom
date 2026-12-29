@@ -1,0 +1,31 @@
+import html,random
+def strip(lines,w,fs=36,pad=30): return f'<div style="background:#F3E6C8;padding:{pad}px 44px;font:600 {fs}px/1.5 Georgia,serif;color:#1B1622;width:{w-88}px">'+'<br>'.join(map(html.escape,lines))+'</div>'
+def page(n,body,w): open(n+'.html','w').write(f'<!doctype html><meta charset=utf8><title>done</title><style>*{{box-sizing:content-box}}body{{margin:0;background:#fff}}#c{{width:{w}px}}</style><div id=c>{body}</div>')
+W=1400
+def towers(msg,W=W):
+    b=msg.encode()+b'\0' if 0 else msg.encode();per=13;rows=[b[i:i+per] for i in range(0,len(b),per)];H=560;s='';random.seed(4)
+    for r,row in enumerate(rows):
+        y0=70+r*H;gx=(W-80)/per
+        for i,c in enumerate(row):
+            x=40+i*gx+9;w=gx-18;col=['#23334F','#2D2A4A','#1D3B46','#3A2B45'][(i+r)%4]
+            s+=f'<rect x="{x}" y="{y0}" width="{w}" height="{H-60}" fill="{col}"/><path d="M{x} {y0}l{w/2} -26l{w/2} 26z" fill="{col}"/>'
+            for k in range(8):
+                on=c>>(7-k)&1;s+=f'<rect x="{x+w/2-24}" y="{y0+18+k*59}" width="48" height="40" rx="4" fill="{"#FFD45E" if on else "#0B1020"}" stroke="#0B1020" stroke-width="2"/>'
+        s+=f'<rect x="0" y="{y0+H-60}" width="{W}" height="14" fill="#0A1220"/>'
+    h=70+len(rows)*H-46
+    st=''.join(f'<circle cx="{random.random()*W:.0f}" cy="{random.random()*h:.0f}" r="{random.choice([1,1.5,2])}" fill="#BFD0F0"/>' for _ in range(160))
+    return f'<svg width="{W}" height="{h}" style="display:block"><rect width="{W}" height="{h}" fill="#121C3A"/>{st}{s}</svg>'
+page('c4',towers('MEET AT THE RED GATE AT 7.')+strip(['Each tower is one letter. Go from left to right, row by row.','Read its 8 windows from the top: lit is 1, dark is 0.','That is one ASCII code, with the highest bit at the top.'],W),W)
+def beads(msg,W=W):
+    v=[(c>>k)&3 for c in msg.encode() for k in(6,4,2,0)];per=20;C=['#D6453D','#F2B632','#2E8B74','#2F5FA8'];R=(len(v)+per-1)//per;s='';g=(W-160)/(per+4)
+    for i,x in enumerate(v):
+        r,c=divmod(i,per);cx=80+g*(c+c//4+.5);cy=80+r*96
+        s+=f'<circle cx="{cx}" cy="{cy}" r="{g*.42}" fill="{C[x]}"/><circle cx="{cx-7}" cy="{cy-8}" r="5" fill="#fff" opacity=".45"/>'
+    h=R*96+64
+    for r in range(R): s=f'<path d="M60 {80+r*96}H{W-60}" stroke="#8A6A4A" stroke-width="5"/>'+s
+    return f'<svg width="{W}" height="{h}" style="display:block"><rect width="{W}" height="{h}" fill="#FBF3E2"/>{s}</svg>'
+page('c5',beads('The key is under the third pot. 26')+strip(['Four beads make one letter. Go from left to right, row by row.','Red is 00, yellow is 01, green is 10, blue is 11.','Put the four pairs together: 8 bits, an ASCII code.'],W),W)
+def art(lines): return f'<img src="harbour.jpg" width="{W}" style="display:block">'+strip(lines,W)
+page('c1',art(['Start at the top left.','Read rows left to right, top to bottom.','Take the lowest bit of each blue value.','8 bits per byte, most significant bit first.','Read UTF-8 until a zero byte.']),W)
+page('c2',art(['This picture is also a ZIP.','Open it with any ZIP program.','Begin with README.txt.']),W)
+page('c3',art(['This is a PNG, and it has a text chunk.','The message is under the word Message.']),W)

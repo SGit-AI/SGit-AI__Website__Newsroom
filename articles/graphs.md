@@ -14,13 +14,66 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-765 of 765 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+767 of 767 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-765 articles, 4326 links between them (6853 mentions in all). 694 articles cite an earlier one; 264 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+767 articles, 4331 links between them (6858 mentions in all). 696 articles cite an earlier one; 264 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](the-label-and-the-parcel.md)
+
+2026-12-29 · Site & engineeringAgents & policy
+
+One picture can be the label, the files and the signed approvals of a piece of work, so what we know about the work travels with it.
+
+*[diagram]*
+**concept**claim**method**artefact**example**question
+
+**9 nodes, 8 edges**
+
+- **The picture parcel** (concept) The label and the files in one.
+- **Two roads** (claim) The file and what we know about it travel apart.
+- **Each step signs the one before** (method) An approval is for exactly these files.
+- **A supply chain** (example) The parcel has its own history.
+- **Ten ways to cheat** (artefact) All ten were found.
+- **19 or 20 trees** (example) An agent worked out the number from before.
+- **A key is not a person** (claim) Compare it once, on the phone.
+- **Who has parts of this** (question) Invoices, signed ZIPs, C2PA and in-toto.
+- **A page that packs and opens** (artefact) No account, and nothing leaves it.
+
+> The file and what we know about the file travel on different roads. The problem.
+
+> A signature says what was signed, and you still have to read it. From the test with the hill.
+
+builds on [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](#a-card-that-explains-itself).
+
+## [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](a-card-that-explains-itself.md)
+
+2026-12-29 · Site & engineeringAgents & policy
+
+A picture that prints its own reading instructions can be read by an agent that knows nothing about it, if a program really put the message there.
+
+*[diagram]*
+**concept**claim**method**artefact**example
+
+**8 nodes, 8 edges**
+
+- **A card that explains itself** (concept) The manual is on the picture.
+- **Five lines** (method) A complete format in five lines.
+- **The lighthouse and the boat** (example) Three texts, one behind the other.
+- **The empty first versions** (claim) The words on a picture are a promise, and not a proof.
+- **Eight new agents** (artefact) Eight correct answers.
+- **Towers and beads** (example) Read from a small JPEG.
+- **How to read, or what to do** (claim) Only the first one is about the card.
+- **A page that reads and makes cards** (artefact) Everything happens in the browser.
+
+> So the words on a picture are a promise, and not a proof. The first versions were empty.
+
+> What an agent finds in a picture is something that somebody wrote A line to draw.
+
+builds on [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip); continued by [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel).
 
 ## [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md)
 
@@ -47,7 +100,7 @@ One file can be a picture and a ZIP, because the two kinds of program start at d
 
 > A ZIP program starts at the end. The other door.
 
-builds on [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent).
+builds on [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](#a-card-that-explains-itself), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent).
 
 ## [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](what-survives-in-a-picture.md)
 
@@ -73,7 +126,7 @@ What a file carries next to the picture is large and is lost with the first copy
 
 > Hidden is not encrypted. The limit.
 
-builds on [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent); continued by [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent).
+builds on [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent); continued by [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](#a-card-that-explains-itself), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent).
 
 ## [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](what-can-a-picture-tell-an-agent.md)
 
@@ -100,7 +153,7 @@ A clue for an agent belongs in two places, in words on the picture for the model
 
 > It says where, and not what to do. The first rule.
 
-builds on [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](#new-in-sgit-send-and-the-gaps-for-agents), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture), [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](#new-in-sgit-send-and-the-gaps-for-agents).
+builds on [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](#new-in-sgit-send-and-the-gaps-for-agents), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](#a-card-that-explains-itself), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture), [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](#new-in-sgit-send-and-the-gaps-for-agents).
 
 ## [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md)
 

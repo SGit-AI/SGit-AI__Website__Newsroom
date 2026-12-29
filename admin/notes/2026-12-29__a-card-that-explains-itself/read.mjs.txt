@@ -1,0 +1,4 @@
+import fs from 'fs';import * as C from './card.js';const R=f=>new Uint8Array(fs.readFileSync(f))
+const L=await C.pixels(R('lighthouse.png'));console.log(C.read(L,0).slice(0,40),C.read(L,1),C.read(L,2));console.log(C.block(L,660,360,40,2,(x,y)=>(L.at(x,y,2)+L.at(x+1,y,2))&1).slice(0,50));console.log(C.block(L,150,1042,80,1,(x,y)=>(L.at(x,y,0)+L.at(x,y,1))&1).slice(0,50))
+const M=await C.pixels(R('moth.png'));console.log(C.read(M,1).slice(0,40));console.log(C.block(M,240,334,64,1,(x,y)=>M.at(x,y,0)&1).slice(0,40));console.log(C.block(M,783,334,64,-1,(x,y)=>M.at(x,y,2)&1).slice(0,40))
+const d=new Uint8Array(300*200*3).map((_,i)=>i%251),x=C.write(d,'Olá, 你好 71',2),b=await C.png(300,200,x);fs.writeFileSync('t.png',b);console.log(C.read(await C.pixels(b),2),x.reduce((m,v,i)=>Math.max(m,Math.abs(v-d[i])),0))

@@ -1,0 +1,21 @@
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),cp=require('child_process'),D=__dirname,R=D+'/w';(async()=>{const s=http.createServer((q,r)=>{const f=R+decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html');if(!fs.existsSync(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',{'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.webp':'image/webp'}[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(r)}).listen(8973);
+const b=await chromium.launch(),mk=async vw=>{const c=await b.newContext({viewport:{width:vw,height:900}}),p=await c.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('request',r=>{if(!r.url().includes('127.0.0.1')&&!/^(data|blob)/.test(r.url()))console.log('NET',r.url().slice(0,80))});await p.goto('http://127.0.0.1:8973/demos/x/');return p};
+const idle=(p,i)=>p.waitForFunction(i=>{const t=document.getElementById(i).textContent;return t&&!/^(Working|Looking)/.test(t)},i),dl=async(p,sel,f)=>{const [d]=await Promise.all([p.waitForEvent('download'),p.click(sel)]);await d.saveAs(D+'/'+f);return d.suggestedFilename()};
+const A=await mk(1280),B=await mk(390);
+await A.click('#mk');await idle(A,'s1');console.log('empty:',await A.innerText('#s1'));
+await A.click('#ex');await A.fill('#na','Ana');const cov=D+'/cover.png';if(fs.existsSync(cov)){await A.setInputFiles('#cf',cov);await A.waitForSelector('#cx:not([hidden])')}
+await A.click('#mk');await idle(A,'s1');console.log(await A.innerText('#s1'));console.log(await dl(A,'#out button.go','a1.png'),await dl(A,'#out button:nth-of-type(2)','a1.zip'),fs.readFileSync(D+'/a1.png').equals(fs.readFileSync(D+'/a1.zip')));
+await B.setInputFiles('#rf',D+'/a1.png');await idle(B,'s2');console.log('B:',await B.innerText('#s2'));console.log((await B.innerText('#got')).replace(/\n+/g,' / '));
+await B.click('#got button:has-text("I compared")');await B.waitForTimeout(500);console.log('known:',(await B.innerText('#got')).match(/You know.*/)?.[0]);
+await B.fill('#n2','Rui');await B.fill('#m2','I read the report and counted the trees by the river.');await B.click('[data-k=approved]');await idle(B,'s3');console.log(await B.innerText('#s3'));console.log(await dl(B,'#out2 button.go','example.png'));await B.screenshot({path:D+'/s390.png',fullPage:true});
+await A.setInputFiles('#rf',D+'/example.png');await idle(A,'s2');console.log('A:',await A.innerText('#s2'));
+// something changed
+const m=await import(D+'/both.js'),raw=new Uint8Array(fs.readFileSync(D+'/example.png')),bad=raw.slice(),l=m.look(bad),f=l.zip.files.find(f=>f.name.endsWith('trees.csv'));const fs2=[];for(const x of l.zip.files){let d=await m.take(bad,x);if(x===f)d=new TextEncoder().encode(new TextDecoder().decode(d).replace('19','20'));fs2.push({name:x.name,data:d})}fs.writeFileSync(D+'/bad.png',m.join(raw.slice(0,l.pictureEnd),await m.zip(fs2)));
+await A.setInputFiles('#rf',D+'/bad.png');await A.waitForTimeout(700);console.log('changed:',await A.innerText('#s2'),'|',await A.locator('#got .no').allInnerTexts(),'| add hidden',await A.locator('#next').isHidden());
+await A.setInputFiles('#rf',D+'/../pg/a900.png');await A.waitForTimeout(400);console.log('plain:',await A.innerText('#s2'));
+await A.setInputFiles('#rf',D+'/example.png');await A.waitForTimeout(700);
+const fp=await A.innerText('#fp');await A.reload();await A.waitForFunction(()=>document.getElementById('fp').textContent.length>5);console.log('key kept',fp===await A.innerText('#fp'));
+await A.setInputFiles('#rf',D+'/example.png');await A.waitForTimeout(700);
+// a long one
+const t=new TextEncoder();for(let i=0;i<9;i++)fs.writeFileSync(D+`/w/x${i}`,'x'.repeat(i));await B.setInputFiles('#ff',[...Array(9).keys()].map(i=>({name:'a-very-long-file-name-that-goes-on-and-on-and-on-until-it-does-not-fit-anywhere-'+i+'.txt',mimeType:'text/plain',buffer:Buffer.from('x'+i)})));await B.fill('#ti','W'.repeat(80));await B.fill('#ms',('word '.repeat(119)));await B.click('#mk');await idle(B,'s1');console.log(await B.innerText('#s1'));await dl(B,'#out button.go','long.png');
+for(const p of [A,B])console.log('width',await p.evaluate(()=>document.documentElement.scrollWidth));await A.screenshot({path:D+'/s1280.png',fullPage:true});await b.close();s.close()})()

@@ -1,0 +1,34 @@
+{
+ "slug": "the-label-and-the-parcel",
+ "teaser": "A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "One picture can be the label, the files and the signed approvals of a piece of work, so what we know about the work travels with it.",
+ "nodes": [
+  {"id": "parcel", "label": "The picture parcel", "kind": "concept", "summary": "The label and the files in one."},
+  {"id": "roads", "label": "Two roads", "kind": "claim", "summary": "The file and what we know about it travel apart."},
+  {"id": "chain", "label": "Each step signs the one before", "kind": "method", "summary": "An approval is for exactly these files."},
+  {"id": "supply", "label": "A supply chain", "kind": "example", "summary": "The parcel has its own history."},
+  {"id": "cheat", "label": "Ten ways to cheat", "kind": "artefact", "summary": "All ten were found."},
+  {"id": "hill", "label": "19 or 20 trees", "kind": "example", "summary": "An agent worked out the number from before."},
+  {"id": "key", "label": "A key is not a person", "kind": "claim", "summary": "Compare it once, on the phone."},
+  {"id": "others", "label": "Who has parts of this", "kind": "question", "summary": "Invoices, signed ZIPs, C2PA and in-toto."},
+  {"id": "page", "label": "A page that packs and opens", "kind": "artefact", "summary": "No account, and nothing leaves it."}
+ ],
+ "edges": [
+  {"from": "roads", "to": "parcel", "rel": "leads-to"},
+  {"from": "parcel", "to": "chain", "rel": "leads-to"},
+  {"from": "chain", "to": "supply", "rel": "leads-to"},
+  {"from": "chain", "to": "cheat", "rel": "leads-to"},
+  {"from": "cheat", "to": "hill", "rel": "leads-to"},
+  {"from": "chain", "to": "key", "rel": "leads-to"},
+  {"from": "parcel", "to": "others", "rel": "leads-to"},
+  {"from": "parcel", "to": "page", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-picture-that-is-also-a-zip", "a-card-that-explains-itself", "what-survives-in-a-picture"]
+ },
+ "quotes": [
+  {"text": "The file and what we know about the file travel on different roads.", "why": "The problem."},
+  {"text": "A signature says what was signed, and you still have to read it.", "why": "From the test with the hill."}
+ ]
+}

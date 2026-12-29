@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 2,001 | +18 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](what-can-a-picture-tell-an-agent/v1.1.0.md) · [current](../what-can-a-picture-tell-an-agent.md) |
+| **v1.1.0** | 2026-12-29 | minor | 2,001 | +18 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`893ce4783`](https://github.com/SGit-AI/SGit-AI__Website/commit/893ce478321b12a2530180e6a43627b0c8c567c8) | [what changed](what-can-a-picture-tell-an-agent/v1.1.0.md) · [current](../what-can-a-picture-tell-an-agent.md) |
 | **v1.0.0** | 2026-12-29 | published | 1,983 | first published | [`b1c1e3f41`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1c1e3f417bb0b56a615677cdf9be28b8efb2015) |  |
 
 [← Back to the article](../what-can-a-picture-tell-an-agent.md) · [All articles](../index.md)

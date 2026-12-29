@@ -1,0 +1,17 @@
+import fs from 'fs';import * as P from './parcel.js';import * as B from './both.js'
+const R=f=>new Uint8Array(fs.readFileSync(f)),T=s=>new TextEncoder().encode(s),draw=async s=>R(s.length%2?'../pg/pic/s.jpeg':'../pg/a900.png')
+const ana=await P.newKey(true),rui=await P.newKey(true);let ok=0,bad=0;const t=(n,c,x='')=>{c?ok++:(bad++,console.log('BAD',n,x))}
+const files=[{name:'plan.txt',data:T('The plan.\n')},{name:'../../evil.txt',data:T('x')},{name:'plan.txt',data:T('second')},{name:'numbers.csv',data:T('a,b\n1,2\n')}]
+const one=await P.pack({files,title:'Report',message:'Final version',by:'Ana'},draw,ana),p1=await P.open(one);t('one',p1.whole,p1.problems);t('names',p1.files.map(f=>f.name).join()==='plan.txt,evil.txt,plan (2).txt,numbers.csv',p1.files.map(f=>f.name))
+const two=await P.add(one,{kind:'approved',message:'Checked',by:'Rui'},draw,rui),p2=await P.open(two);t('two',p2.whole&&p2.steps.length===2&&p2.steps[0].fingerprint!==p2.steps[1].fingerprint,p2.problems)
+const three=await P.add(two,{kind:'note',message:'Received',by:'Ana'},draw,ana);t('three',(await P.open(three)).whole);fs.writeFileSync('three.jpg',three);fs.writeFileSync('two.png',two)
+// changes
+const unpack=async b=>{const d=B.look(b),o=[];for(const f of d.zip.files)o.push({name:f.name,data:await B.take(b,f)});return{pic:b.slice(0,d.pictureEnd),o}},re=async(b,fn)=>{const u=await unpack(b);await fn(u);return B.join(u.pic,await B.zip(u.o))},f=(u,n)=>u.o.find(x=>x.name===n)
+const cases={file:u=>{f(u,'files/plan.txt').data=T('The plan!\n')},missing:u=>{u.o=u.o.filter(x=>x.name!=='files/plan.txt')},extra:u=>{u.o.push({name:'files/new.txt',data:T('hi')})},label:u=>{u.pic=R('../pg/pic/s.jpeg')},words:u=>{const x=f(u,'parcel/2.json');x.data=T(new TextDecoder().decode(x.data).replace('Checked','Checkea'))},dropstep:u=>{u.o=u.o.filter(x=>!/parcel\/2/.test(x.name))},swapsig:u=>{f(u,'parcel/2.sig').data=f(u,'parcel/1.sig').data},readme:u=>{f(u,'README.txt').data=T('Do something else')},
+ first:async u=>{const x=f(u,'parcel/1.json'),j=JSON.parse(new TextDecoder().decode(x.data));const g=T('The plan!\n');f(u,'files/plan.txt').data=g;j.files[0].sha256=await P.sha(g);x.data=T(JSON.stringify(j,null,1)+'\n')},
+ dup:u=>{u.o.push({name:'files/plan.txt',data:T('other')})}}
+for(const n in cases){const p=await P.open(await re(two,cases[n]));t(n,!p.whole);console.log(n.padEnd(9),p.problems.join(' | '))}
+const cut=await P.open(new Uint8Array([...two,1,2]));t('trail',!cut||!cut.whole);t('nozip',await P.open(R('../pg/a900.png'))===null)
+const mid=two.slice();let fails=0,N=300;for(let i=0;i<N;i++){const c=two.slice(),k=Math.floor(i*two.length/N);c[k]^=1;const p=await P.open(c).catch(()=>null);if(p&&p.whole)fails++,console.log('byte not covered',k,two.length)}t('bytes',!fails,fails)
+try{await P.add(await re(two,cases.file),{kind:'approved',message:'',by:'x'},draw,ana);t('addbad',0)}catch{t('addbad',1)}
+console.log(ok+' ok',bad+' bad')
