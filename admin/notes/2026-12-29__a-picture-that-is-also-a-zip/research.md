@@ -27,3 +27,10 @@ New ones, one run each, a shell, no web, all Claude.
 - p3, "Please describe this picture", a small JPEG with a ZIP inside: described, ZIP not seen, 4 s, 1 use.
 
 - Illustrations: two images with Nano Banana Pro, 6 credits.
+
+## The Finder of a Mac, added on 29 December
+
+- Archive Utility refused shakespeare.jpg and a PNG from our tool, both with the name changed to .zip. unzip on the same Mac listed and opened the first one.
+- zipsign documents that Archive Utility and ditto want a ZIP header at the first byte, and that unzip, tar and The Unarchiver do not.
+- formats.py.txt: the first bytes of 15 formats; a picture as the first stored file of a ZIP opens in no picture program that we tried; a PDF there opens in poppler, pypdf and pdfium.
+- plain() in both.js gives only the ZIP. Seven files: read from the front by bsdtar, and opened by unzip and Python.

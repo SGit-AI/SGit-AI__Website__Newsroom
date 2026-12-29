@@ -24,7 +24,7 @@
   <script src="../../assets/obs/config.js" defer></script>
   <script src="../../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../../admin/versions.html" title="Site release history">v0.15.7</a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -181,6 +181,7 @@
 </main>
 <script type="module">
 import * as P from './parcel.js'
+import * as B from './both.js'
 import { drawLabel } from './label.js'
 const $ = i => document.getElementById(i), el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e }, MAX = 100e6
 const say = (i, t, c = '') => { $(i).textContent = t; $(i).className = 'say ' + c }, mb = n => n < 1e3 ? n + ' bytes' : n < 1e6 ? Math.round(n / 1e3) + ' KB' : (n / 1e6).toFixed(1) + ' MB', bytes = async f => new Uint8Array(await f.arrayBuffer())
@@ -208,10 +209,10 @@ $('cv').onclick = () => $('cf').click(); $('cx').onclick = () => { cover = null;
 $('cf').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { const i = await createImageBitmap(f), s = Math.min(1, 1200 / i.width), c = el('canvas'); c.width = Math.max(1, i.width * s); c.height = Math.max(1, i.height * s); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height); cover = await bytes(await new Promise(r => c.toBlob(r, 'image/jpeg', 0.88))); $('cx').hidden = false; $('cv').textContent = 'Change the picture on the label'; say('s1', '') } catch { say('s1', 'This browser can not open that picture.', 'bad') } }
 const prints = steps => Promise.all(steps.map(s => s.key ? P.fingerprint(s.key) : mine)), draw = c => async steps => drawLabel(steps, c, await prints(steps))
 async function result (box, b, title, steps) {
-  const o = $(box), i = el('img'), n = slug(title) + (steps > 1 ? '-' + steps : ''), r = el('div', null, 'row'), s = el('button', 'Save the picture', 'go'), z = el('button', 'Save it as .zip'), f = new File([b], n + '.png', { type: 'image/png' }); o.textContent = ''
-  i.src = url(b, 'image/png'); i.alt = 'The label of the parcel'; await i.decode(); s.type = z.type = 'button'; s.onclick = () => save(b, 'image/png', n + '.png'); z.onclick = () => save(b, 'application/zip', n + '.zip'); r.append(s, z)
+  const o = $(box), i = el('img'), n = slug(title) + (steps > 1 ? '-' + steps : ''), r = el('div', null, 'row'), s = el('button', 'Save the picture', 'go'), z = el('button', 'Save only the files, as .zip'), f = new File([b], n + '.png', { type: 'image/png' }); o.textContent = ''
+  i.src = url(b, 'image/png'); i.alt = 'The label of the parcel'; await i.decode(); s.type = z.type = 'button'; s.onclick = () => save(b, 'image/png', n + '.png'); z.onclick = () => save(B.plain(b), 'application/zip', n + '.zip'); r.append(s, z)
   if (navigator.canShare?.({ files: [f] })) { const h = el('button', 'Share'); h.type = 'button'; h.onclick = () => navigator.share({ files: [f] }).catch(() => {}); r.append(h) }
-  o.append(i, r, el('p', 'Send it as a file or a document. If you send it as a photo, a chat keeps the label and throws the files away. The .zip has the same bytes.', 'small'))
+  o.append(i, r, el('p', 'Send it as a file or a document. If you send it as a photo, a chat keeps the label and throws the files away. The .zip is a normal ZIP without the label, so send the picture if somebody has to check it.', 'small'))
 }
 $('mk').onclick = async () => { $('out').textContent = ''; say('s1', 'Working…'); $('mk').disabled = true; try { await ready; const t = $('ti').value, b = await P.pack({ files, title: t, message: $('ms').value, by: $('na').value, cover }, draw(cover), key), p = await P.open(b); if (!p?.whole) throw Error('Something went wrong, and the parcel does not pass its own check.'); await result('out', b, t, 1); say('s1', `Packed and signed: ${p.files.length} ${p.files.length === 1 ? 'file' : 'files'}, ${mb(b.length)}.`, 'good') } catch (e) { say('s1', e.message, 'bad') } $('mk').disabled = false }
 const WORD = { made: 'Made', approved: 'Approved', 'not approved': 'Not approved', note: 'Note' }
@@ -219,10 +220,11 @@ async function show (b) {
   $('got').textContent = $('out2').textContent = ''; $('next').hidden = true; say('s3', ''); opened = null; say('s2', 'Looking…'); try {
     await ready; const p = await P.open(b), g = $('got'); if (!p) return say('s2', 'There is no parcel in this file. If it came in a chat, ask for it as a file or a document: the chat may have made the picture smaller.', 'bad')
     if (!p.steps.length) return say('s2', 'There was a parcel here, and it can not be read. ' + p.problems.join(' '), 'bad')
+    if (B.look(b).where === 'alone') return say('s2', 'This is the ZIP of a parcel, without its label. To check who signed it, open the picture.', 'bad')
     const one = p.steps[0].step; name = one.title; say('s2', p.whole ? 'Everything is as it was signed.' : 'Be careful: something is not as it was signed.', p.whole ? 'good' : 'bad')
     if (!p.whole) { const u = el('ul', null, 'ck'); for (const x of p.problems) u.append(el('li', x, 'no')); g.append(u) }
     g.append(el('h3', one.title)); if (one.message) g.append(el('p', one.message, 'pre'))
-    const u = el('ul', null, 'ck'); for (const f of p.files) { const i = el('li', `${f.name}, ${mb(Number(f.size) || 0)}${f.state === 'same' ? '' : ', ' + f.state} `, f.state === 'same' ? 'yes' : 'no'); if (f.state !== 'missing') { const t = el('button', 'Save'); t.type = 'button'; t.setAttribute('aria-label', 'Save ' + f.name); t.onclick = async () => { try { save(await f.take(), 'application/octet-stream', f.name.split('/').pop()) } catch (e) { i.append(el('span', ' ' + e.message)) } }; i.append(t) } u.append(i) } g.append(u, el('h3', 'Who signed'))
+    const u = el('ul', null, 'ck'); for (const f of p.files) { const i = el('li', `${f.name}, ${mb(Number(f.size) || 0)}${f.state === 'same' ? '' : ', ' + f.state} `, f.state === 'same' ? 'yes' : 'no'); if (f.state !== 'missing') { const t = el('button', 'Save'); t.type = 'button'; t.setAttribute('aria-label', 'Save ' + f.name); t.onclick = async () => { try { save(await f.take(), 'application/octet-stream', f.name.split('/').pop()) } catch (e) { i.append(el('span', ' ' + e.message)) } }; i.append(t) } u.append(i) } g.append(u); if (p.whole) { const a = el('button', 'Save all, as .zip'); a.type = 'button'; a.onclick = () => save(B.plain(b), 'application/zip', slug(one.title) + '.zip'); g.append(a) } g.append(el('h3', 'Who signed'))
     const v = el('ul', null, 'ck'); for (const s of p.steps) {
       const i = el('li', null, s.good ? 'yes' : 'no'); i.append(el('b', WORD[s.step.kind]), ` by ${s.step.by || 'somebody with no name'}, ${s.step.at.slice(0, 16).replace('T', ' ')}`); if (s.step.step > 1 && s.step.message) i.append(el('div', s.step.message, 'pre'))
       if (s.good) { const w = el('div', null, 'small'), k = s.fingerprint; w.append(`Key ${k}. ` + (k === mine ? 'This is your key.' : isKnown(k) ? `You know this key as ${known[k]}.` : 'You do not know this key yet, so the name is only what somebody typed.')); if (k !== mine && !isKnown(k)) { const t = el('button', 'I compared it, and I know it'); t.type = 'button'; t.onclick = () => { known[k] = s.step.by || 'no name'; keep(); people(); show(b) }; w.append(' ', t) } i.append(w) } else i.append(el('div', 'The signature is not right.', 'small')); v.append(i)
@@ -241,7 +243,7 @@ for (const n of ['dragover', 'drop']) document.addEventListener(n, e => e.preven
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../../admin/versions.html">v0.15.7</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

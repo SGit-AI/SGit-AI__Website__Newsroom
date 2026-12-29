@@ -24,7 +24,7 @@
   <script src="../../assets/obs/config.js" defer></script>
   <script src="../../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../../admin/versions.html" title="Site release history">v0.15.7</a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -145,7 +145,7 @@
 </style>
 <main class="pc" id="pc">
 <h1>A picture that is also a ZIP</h1>
-<p class="lead">Put files in a picture. It still opens as a picture, and it also opens as a ZIP, with no special program.</p>
+<p class="lead">Put files in a picture. It still opens as a picture, and it also opens as a ZIP, for example with unzip.</p>
 <p class="note"><b>An experiment, with no security review.</b> Everything happens in this page, and your files do not leave it. Nothing here is encrypted: whoever has the picture can take the files out. Tell people that there are files in it. An app that makes pictures smaller throws the files away, so send it as a file or a document. How it works, and what we tried, is in <a href="../../articles/a-picture-that-is-also-a-zip.html">the article</a>.</p>
 <div class="two">
 <section class="panel"><h2>1. Make one</h2>
@@ -165,7 +165,7 @@
 <p class="small">Any picture works, and also a ZIP or a document. The page says if there is a ZIP in it, where it is, and what it has.</p>
 <p class="say" id="s2" role="status"></p><div id="got"></div>
 <h3>One to try</h3>
-<p class="small" style="margin-top:0">This picture has the complete works of Shakespeare in it, from Project Gutenberg. Save it, and drop it above. Or change .jpg to .zip in its name, and open it.</p>
+<p class="small" style="margin-top:0">This picture has the complete works of Shakespeare in it, from Project Gutenberg. Save it, and drop it above. Or type: unzip shakespeare.jpg. A double click in the Finder of a Mac does not open it, also when you change the name to .zip.</p>
 <p class="small">This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the <a href="https://www.gutenberg.org/policy/license.html">Project Gutenberg License</a> included with this eBook or online at <a href="https://www.gutenberg.org">www.gutenberg.org</a>. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.</p>
 <p><a href="shakespeare.jpg" download="shakespeare.jpg"><img src="shakespeare-small.webp" alt="An illustration for this page. The large version is also a ZIP." width="480" height="268" style="max-width:100%;height:auto;border-radius:10px"></a></p>
 </section>
@@ -186,7 +186,7 @@ let pic = null, files = [], how = 'after', urls = []
 const link = (t, b, type, name, c) => { const a = el('a', t, c), u = URL.createObjectURL(new Blob([b], { type })); urls.push(u); a.href = u; a.download = name; return a }
 async function drawing () {
   const c = document.createElement('canvas'); c.width = 1200; c.height = 800; const g = c.getContext('2d'), a = g.createLinearGradient(0, 0, 0, 800); a.addColorStop(0, '#F6E7C8'); a.addColorStop(1, '#E7B98A'); g.fillStyle = a; g.fillRect(0, 0, 1200, 800)
-  g.fillStyle = '#14212B'; g.font = '700 58px system-ui, sans-serif'; g.fillText('This picture is also a ZIP', 80, 130); g.font = '30px system-ui, sans-serif'; g.fillText('Change .png to .zip, and open it', 80, 185)
+  g.fillStyle = '#14212B'; g.font = '700 58px system-ui, sans-serif'; g.fillText('This picture is also a ZIP', 80, 130); g.font = '30px system-ui, sans-serif'; g.fillText('Open it with unzip, or on newsroom.sgit.ai', 80, 185)
   ;['#0F766E', '#7A3E65', '#C2602E', '#1F4E79', '#B08A2E', '#0F766E', '#7A3E65', '#1F4E79'].forEach((f, i) => { const h = 300 + (i * 67) % 130; g.fillStyle = f; g.fillRect(90 + i * 125, 720 - h, 96, h); g.fillStyle = 'rgba(255,255,255,.55)'; g.fillRect(104 + i * 125, 750 - h, 68, 12); g.fillRect(104 + i * 125, 772 - h, 44, 8) })
   g.fillStyle = '#5B3A22'; g.fillRect(60, 720, 1080, 22)
   return bytes(await new Promise(r => c.toBlob(r, 'image/png')))
@@ -206,8 +206,8 @@ for (const b of $('how').children) b.onclick = () => { how = b.dataset.h; for (c
 $('mk').onclick = async () => {
   $('out').textContent = ''; if (!files.length) return say('s1', 'Add a file first.', 'bad'); say('s1', 'Working…'); try {
     const p = pic || await drawing(), z = await B.zip(files), b = B.join(p, z, how), l = B.look(b); if (!l.zip || l.zip.files.length !== files.length) throw Error('Something went wrong, and the ZIP can not be read back.'); for (const f of l.zip.files) await B.take(b, f)
-    const k = B.kind(p), i = el('img'), a = link('Save as a picture', b, 'image/' + k, 'picture-and-zip.' + EXT[k], 'btn'), c = link('Save the same file as .zip', b, 'application/zip', 'picture-and-zip.zip', 'btn'); i.src = a.href; i.alt = 'The new picture'; await i.decode()
-    $('out').append(i, a, document.createTextNode(' '), c, el('p', 'Both buttons save the same bytes. Only the name is different.', 'small')); say('s1', `Done: ${mb(b.length)}. The picture has ${mb(p.length)}, and the ZIP ${mb(z.length)}. Each file was read back.`, 'good')
+    const k = B.kind(p), i = el('img'), a = link('Save as a picture', b, 'image/' + k, 'picture-and-zip.' + EXT[k], 'btn'), c = link('Save only the ZIP', B.plain(b), 'application/zip', 'files.zip', 'btn'); i.src = a.href; i.alt = 'The new picture'; await i.decode()
+    $('out').append(i, a, document.createTextNode(' '), c, el('p', 'The picture has the ZIP in it. unzip and tar open it with any name, and the Finder of a Mac does not. The second button saves a normal ZIP, without the picture.', 'small')); say('s1', `Done: ${mb(b.length)}. The picture has ${mb(p.length)}, and the ZIP ${mb(z.length)}. Each file was read back.`, 'good')
   } catch (e) { say('s1', e.message, 'bad') }
 }
 async function show (f) {
@@ -216,6 +216,7 @@ async function show (f) {
     if (!l.zip) return say('s2', `${n ? 'A ' + n + ' picture' : 'Not a picture that this page knows'}, ${mb(b.length)}, with no ZIP in it.` + (l.pictureEnd && l.pictureEnd < b.length ? ` There are ${mb(b.length - l.pictureEnd)} of something else behind the picture.` : ''))
     say('s2', { alone: `A ZIP, ${mb(b.length)}.`, after: `A ${n} picture, with a ZIP behind it.`, inside: `A ${n} picture, with a ZIP in one of its parts.`, unknown: `It starts as a ${n} picture, and it has a ZIP.` }[l.where] + ` ${l.zip.files.length} ${l.zip.files.length === 1 ? 'file' : 'files'}.`, 'good')
     const u = el('ul', null, 'ck'); for (const x of l.zip.files.slice(0, 200)) { if (x.name.endsWith('/')) continue; const i = el('li', `${x.name}, ${mb(x.size)} `, 'yes'), t = el('button', 'Take it out'); t.type = 'button'; t.setAttribute('aria-label', 'Take out ' + x.name); t.onclick = async () => { try { const a = link('', await B.take(b, x), 'application/octet-stream', x.name.split(/[\\/]/).pop()); document.body.append(a); a.click(); a.remove() } catch (e) { i.append(el('span', ' ' + e.message)) } }; i.append(t); u.append(i) }
+    if (l.where !== 'alone') $('got').append(link('Save all of it as a normal ZIP', B.plain(b), 'application/zip', 'files.zip', 'btn'))
     $('got').append(u, el('p', `Whoever made this file chose these names and files. They are not from us. Its positions are counted ${l.counted}${l.zip.shift ? ', so some programs will not open it' : ''}.`, 'small'))
   } catch (e) { say('s2', e.message, 'bad') }
 }
@@ -227,7 +228,7 @@ const z = $('zone'); for (const n of ['dragover', 'dragleave', 'drop']) z.addEve
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../../admin/versions.html">v0.15.7</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

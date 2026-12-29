@@ -24,6 +24,6 @@ export async function drawLabel (steps, coverBytes, prints) {
   }
   y += 14; const foot = y; y += 30; const ft = y; y += 122
   c.width = W; c.height = y; g.fillStyle = '#FFFDF8'; g.fillRect(0, 0, W, y); A.forEach(f => f())
-  g.fillStyle = INK; g.fillRect(0, foot, W, y - foot); g.textBaseline = 'top'; g.fillStyle = '#fff'; g.font = `700 32px ${F}`; g.fillText('The files are in this picture. It is also a ZIP.', P, ft); g.font = `28px ${F}`; g.fillStyle = '#CFE3DF'; g.fillText('Send it as a file. Open it with any ZIP program, or check it at', P, ft + 42); g.fillStyle = '#fff'; g.fillText('newsroom.sgit.ai/demos/picture-parcel', P, ft + 76)
+  g.fillStyle = INK; g.fillRect(0, foot, W, y - foot); g.textBaseline = 'top'; g.fillStyle = '#fff'; g.font = `700 32px ${F}`; g.fillText('The files are in this picture. It is also a ZIP.', P, ft); g.font = `28px ${F}`; g.fillStyle = '#CFE3DF'; g.fillText('Send it as a file. Open it with unzip, or check it at', P, ft + 42); g.fillStyle = '#fff'; g.fillText('newsroom.sgit.ai/demos/picture-parcel', P, ft + 76)
   return new Uint8Array(await (await new Promise(r => c.toBlob(r, 'image/png'))).arrayBuffer())
 }

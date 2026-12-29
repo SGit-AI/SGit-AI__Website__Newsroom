@@ -4,15 +4,15 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.7 · 767 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 767 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 2026-12-29, 6 min. A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.
+- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 2026-12-29, 7 min. A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.
 
 ## Five more
 
-- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), Engineering this newsroom, 2026-12-29, 8 min.
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), Engineering this newsroom, 2026-12-29, 10 min.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), Engineering this newsroom, 2026-12-29, 10 min.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), Engineering this newsroom, 2026-12-29, 8 min.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), Engineering this newsroom, 2026-12-29, 9 min.
@@ -22,9 +22,9 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ### Tuesday 29 December 2026 (6 articles)
 
-- Engineering this newsroom: [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 6 min.
+- Engineering this newsroom: [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 7 min.
 - Engineering this newsroom: [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](articles/a-card-that-explains-itself.md), 6 min.
-- Engineering this newsroom: [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 8 min.
+- Engineering this newsroom: [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 10 min.
 - Engineering this newsroom: [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), 10 min.
 - Engineering this newsroom: [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), 8 min.
 - Engineering this newsroom: [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 9 min.

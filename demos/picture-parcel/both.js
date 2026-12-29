@@ -57,6 +57,12 @@ export function move (z, by, comment = 0) {                  // the same ZIP, fo
   v.setUint32(d.end + 16, d.cd + by, true); v.setUint16(d.end + 20, comment, true); return o
 }
 
+export function plain (b) {                                  // only the ZIP, with nothing before or behind it, for programs that look at the first bytes
+  const d = directory(b); if (!d || !d.files.length) throw Error('There is no ZIP in this file.')
+  const o = b.slice(d.start, d.end + 22), v = V(o); for (const f of d.files) v.setUint32(f.entry - d.start + 42, f.at - d.start, true)
+  v.setUint32(d.end - d.start + 16, d.cd - d.start, true); v.setUint16(d.end - d.start + 20, 0, true); return o
+}
+
 // ---- the picture ----
 export function kind (b) {
   if (b[0] === 0x89 && b[1] === 80 && b[2] === 78 && b[3] === 71) return 'png'

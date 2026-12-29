@@ -1,0 +1,19 @@
+import zipfile,io,struct,subprocess,zlib
+from PIL import Image
+# 1. every format: first bytes that Pillow writes
+im=Image.new('RGB',(64,64),(200,80,40))
+for f in ('PNG','JPEG','GIF','WEBP','BMP','TIFF','ICO','JPEG2000','AVIF','TGA','PCX','PPM','SGI','DDS','ICNS'):
+    try:
+        b=io.BytesIO();im.save(b,f);print(f,b.getvalue()[:12].hex(' '))
+    except Exception as e: print(f,'-',type(e).__name__)
+# 2. what if the picture is the first file in the ZIP, not compressed? Header first, picture at byte 30 or later
+for f,x in (('PNG','png'),('JPEG','jpg'),('GIF','gif'),('WEBP','webp'),('AVIF','avif'),('TGA','tga')):
+    b=io.BytesIO()
+    try: im.save(b,f)
+    except Exception: continue
+    z=zipfile.ZipFile('first.'+x,'w',zipfile.ZIP_STORED);z.writestr('p.'+x,b.getvalue());z.close()
+    try: i=Image.open('first.'+x);i.load();print(x,'as first file: Pillow opens it',i.size)
+    except Exception as e: print(x,'as first file: Pillow',type(e).__name__)
+# 3. a PDF with a picture, first in the ZIP
+im.resize((600,400)).save('p.pdf');z=zipfile.ZipFile('page.pdf','w',zipfile.ZIP_STORED);z.writestr('page.pdf',open('p.pdf','rb').read());z.writestr('report.txt','hello');z.close()
+print(open('page.pdf','rb').read(50))

@@ -20,7 +20,7 @@ The graphs are data first and pictures second. Take them as JSON: [all articles 
 
 *[diagram]*
 
-767 articles, 4331 links between them (6858 mentions in all). 696 articles cite an earlier one; 264 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+767 articles, 4331 links between them (6860 mentions in all). 696 articles cite an earlier one; 264 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
 
 ## [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](the-label-and-the-parcel.md)
 

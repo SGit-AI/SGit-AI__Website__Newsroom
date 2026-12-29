@@ -10,7 +10,7 @@
 
 # A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/a-card-that-explains-itself.md) · [newsroom v0.15.7](https://newsroom.sgit.ai/admin/versions.html) · picturesagentschatgptcardspngsgit sendtoolsresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-card-that-explains-itself.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · picturesagentschatgptcardspngsgit sendtoolsresearcharticle
 
 ***Abstract:** I asked ChatGPT to look into pictures that carry a message for an agent. It came back with cards that print their own instructions, in five short lines. Behind the words of a lighthouse there is a letter to a paper boat, and the paper boat answers. We gave the cards to new agents with no hint, and each one was read word for word. The first versions had nothing in them, and an agent noticed that too. We also made three cards of our own, and a page where you can read them and make one.*
 
@@ -84,7 +84,7 @@ The last bit has one big problem: [it is gone when a chat makes the picture smal
 
 - **Towers.** Each tower is a letter, and its windows are the bits. We made it smaller, saved it as a JPEG, and the agent read it in 22 seconds. You can do it with a pencil.
 - **Beads.** Four beads are a letter, in four colours. Also read from a small JPEG.
-- **Harbour.** [The picture is also a ZIP](a-picture-that-is-also-a-zip.md), and the card says so. The agent opened it, read the README, and answered the question that was in it.
+- **Harbour.** [The picture is also a ZIP](a-picture-that-is-also-a-zip.md), and the card says so. The agent opened it, read the README, and answered the question that was in it. The card says "any ZIP program", and that is too much: [the Finder of a Mac does not open it](a-picture-that-is-also-a-zip.md#mac).
 
 There is a lot of room to play here. A song where the notes are the letters, a garden where you count the petals, a map with a route that is a word. The rule is the same: the card has to say how, in a few short lines.
 

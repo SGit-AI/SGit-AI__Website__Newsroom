@@ -10,11 +10,13 @@
 
 # The label and the parcel: one picture that says what is in it, who approved it, and has the files inside
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/the-label-and-the-parcel.md) · [newsroom v0.15.7](https://newsroom.sgit.ai/admin/versions.html) · pictureszipsignaturessupply chainapprovalsagentsusabilitytoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/the-label-and-the-parcel.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · pictureszipsignaturessupply chainapprovalsagentsusabilitytoolsarticle
 
 ***Abstract:** When people send work, they send a ZIP, and the ZIP says nothing. What is in it, is it the final version, and who approved it? That is in an e-mail somewhere. A picture can also be a ZIP, so the picture can be the label. It says what is inside, and it has it inside. Each person who approves adds a signature, and a new stamp on the label. We made a page that packs and opens such parcels, and two agents checked them. One of them got a parcel where one number was changed, and it told us what the number was before.*
 
 The label and the parcel. Made with Nano Banana Pro.
+
+**Corrected on 29 December.** The first version said that any ZIP program opens a parcel. [The Finder of a Mac does not](a-picture-that-is-also-a-zip.md#mac), and unzip on the same Mac does. The words on the label are different now, and the page can save the files as a normal ZIP.
 
 ## In short
 
@@ -22,7 +24,7 @@ The label and the parcel. Made with Nano Banana Pro.
 - **So put the two together:** the picture is the label, and the files are inside.
 - **Add signatures,** and the label becomes a stamp. It says who made it and who approved it, and you can check that.
 - **We made [a page that packs and opens parcels](https://newsroom.sgit.ai/demos/picture-parcel/index.html).** Drop your files, write a message, and send the picture.
-- **It works without us.** Any ZIP program opens the files, and [18 lines of Python](https://newsroom.sgit.ai/demos/picture-parcel/check.py) check the signatures.
+- **It works without us.** unzip and many other programs open the files, and [18 lines of Python](https://newsroom.sgit.ai/demos/picture-parcel/check.py) check the signatures.
 
 ## The problem is a very ordinary one
 
@@ -65,7 +67,7 @@ The page: pack a parcel on the left, and open one on the right.
 - **1. Drop the files,** and say in a few words what they are.
 - **2. Press Pack and sign.** The page makes a key for you the first time. There is no account.
 - **3. Save the picture, and send it as a file.** On a phone you can share it from the page.
-- **4. The other person drops it on the same page.** They see the message, the files and who signed. Then they can approve it, and send it on.
+- **4. The other person drops it on the same page.** They can save all of the files as a normal ZIP. They see the message, the files and who signed. Then they can approve it, and send it on.
 
 Nothing leaves the page. The files go from your disk to your browser and back.
 

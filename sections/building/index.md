@@ -6,9 +6,9 @@ How the site is built and released: the pipeline, the checks, no-server design, 
 
 ## December 2026
 
-- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](../../articles/the-label-and-the-parcel.md), 2026-12-29, 6 min.
+- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](../../articles/the-label-and-the-parcel.md), 2026-12-29, 7 min.
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](../../articles/a-card-that-explains-itself.md), 2026-12-29, 6 min.
-- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](../../articles/a-picture-that-is-also-a-zip.md), 2026-12-29, 8 min.
+- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](../../articles/a-picture-that-is-also-a-zip.md), 2026-12-29, 10 min.
 - [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](../../articles/what-survives-in-a-picture.md), 2026-12-29, 10 min.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](../../articles/what-can-a-picture-tell-an-agent.md), 2026-12-29, 8 min.
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](../../articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29, 9 min.

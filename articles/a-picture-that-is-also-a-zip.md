@@ -10,17 +10,20 @@
 
 # A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/a-picture-that-is-also-a-zip.md) · [newsroom v0.15.6](https://newsroom.sgit.ai/admin/versions.html) · polyglotszippicturespngjpegwebppdfagentstoolsresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 3 versions](versions/a-picture-that-is-also-a-zip.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · polyglotszippicturespngjpegwebppdfagentstoolsresearcharticle
 
 ***Abstract:** One file can be a picture and a ZIP at the same time, because a picture program starts at the front and a ZIP program starts at the end. In my last job I did a project where we put the works of Shakespeare in an image, and it looked fine. So we did it again, with PNG, JPEG, WebP and GIF, and tried the files with 15 ZIP readers. One small detail decides if all of them open it. We also made a picture that is a Word document, and one that is a PNG, a PDF and a ZIP. There is a small tool on this site, and a picture to try.*
 
 One file, two doors. Made with Nano Banana Pro.
+
+**Corrected on 29 December.** The first version said that changing the name to .zip should work in the Finder of a Mac, and the page with Shakespeare told you to do it. I tried it on my Mac, and it does not open. What works, and why, is in [the Finder of a Mac](#mac). The tool can now save a normal ZIP too.
 
 ## In short
 
 - **It works.** A file that is a picture and a ZIP opens in both kinds of programs. The pixels don't change.
 - **The complete works of Shakespeare fit in a JPEG of 2.6 MB.** [You can try it here](https://newsroom.sgit.ai/demos/a-picture-that-is-also-a-zip/index.html).
 - **One detail matters:** the positions in the ZIP have to be counted from the start of the picture. With that, 14 of 15 readers opened all but one of our files. Without it, 9 of 15.
+- **The Finder of a Mac does not open it,** and no kind of picture can change that. Its own unzip command does.
 - **A document is a ZIP too,** so a picture can also be a Word document or a table.
 - **Three in one also works:** we have a file that is a PNG, a PDF and a ZIP.
 - **It needs a file that arrives as it is.** An app that makes the picture smaller throws the ZIP away.
@@ -58,6 +61,23 @@ You can make such a file with one command: cat picture.png files.zip > both.png.
 **You can also put the ZIP inside.** A PNG and a WebP are made of parts, and one of them can be the ZIP. Then nothing is behind the end. In a PNG there are still 16 bytes after our ZIP, and we tell the ZIP that they are its comment. When we didn't, two of the readers that we tried refused the file.
 
 **A JPEG has small parts,** of up to 65,533 bytes. So this way works only with a small picture and a small ZIP. One more reader failed there. For the rest, put it behind.
+
+## The Finder of a Mac
+
+I changed the name to .zip and made a double click, and Archive Utility said: "It is in an unsupported format." In the terminal of the same Mac, unzip opened the same file with no problem.
+
+**The two look at different ends.** unzip looks for the list at the end. Archive Utility wants the file to begin like a ZIP, and ours begins like a picture. The name does not matter for that. We did not find it in Apple's own documents. We have it from [zipsign](https://github.com/Kijewski/zipsign), a program that puts a signature in front of a ZIP and has the same problem, and it is what I saw.
+
+**Would another kind of picture work?** We looked at the first bytes of 15 formats, and each one has its own beginning there.
+
+- **PNG, JPEG, GIF, WebP, BMP, TIFF, JPEG 2000 and others** start with their own mark, so a ZIP can't be there as well.
+- **HEIC and AVIF** start with a size, and then their mark. The first four bytes of a ZIP would be a size of 1.3 GB, and the mark still has to follow.
+- **SVG** is text, and has to begin as text.
+- **We also put a picture in the ZIP as its first file,** not compressed. Pillow opened none of six formats, and Chromium none of five.
+
+**A page can do it.** A PDF may have something in front of it in many readers. So we made a file that begins as a ZIP, with a PDF as its first file. Three PDF programs opened it, and a reader that starts at the front opened the ZIP. We did not try that one on a Mac yet.
+
+**What to do on a Mac:** type unzip or tar -xf and the name of the picture, with no need to change it. Or drop it on [our page](https://newsroom.sgit.ai/demos/a-picture-that-is-also-a-zip/index.html), which can save all of it as a normal ZIP.
 
 ## The picture is the same picture
 
@@ -111,7 +131,7 @@ The tool, with a picture that holds three files.
 
 [The tool](https://newsroom.sgit.ai/demos/a-picture-that-is-also-a-zip/index.html) makes such a picture from your files, and shows what is in one. It works in your browser, and nothing leaves the page. The picture that you choose stays as it is, down to the last pixel.
 
-There is also a picture to try, with all of Shakespeare: 5.6 MB of text, which is 2.1 MB as a ZIP, behind a picture of 0.5 MB. Save it, change .jpg to .zip in the name, and open it.
+There is also a picture to try, with all of Shakespeare: 5.6 MB of text, which is 2.1 MB as a ZIP, behind a picture of 0.5 MB. Save it, and drop it on the page, or type unzip shakespeare.jpg.
 
 ## The other side
 
@@ -127,13 +147,16 @@ And if you send such a picture to somebody, tell them. It is a nice surprise onl
 ## What this does not claim
 
 - **It is not new, and it is not hidden.** Anybody who looks can find the ZIP, and nothing in it is encrypted.
-- **We did not try Windows Explorer or the Finder of a Mac.** Changing the name to .zip should work where a program reads the list at the end, and we have not seen it there.
+- **We did not try Windows Explorer.** On a Mac I tried two files, with one version of the system.
+- **The normal ZIP from our page** was opened by three programs here, and not yet by the Finder.
 - **The versions matter.** Our 7-Zip is from 2016, and all of the versions are in the notes.
 - **Three agents, one run each, all Claude.** That shows what is possible, and not how often it happens.
 - **The tool is an experiment,** with no security review. It takes up to 100 MB.
 
 ## Sources
 
+- My own test on a Mac, 29 December 2026.
+- [zipsign](https://github.com/Kijewski/zipsign), on which programs of a Mac open a ZIP with something in front, and [Polyglot-HTML-ZIP-PNG](https://github.com/gildas-lormeau/Polyglot-HTML-ZIP-PNG), which has the same known issue.
 - My voice memo of 29 December 2026.
 - [Shakespeare in a ZIP in a RAR, hidden in an image on Twitter](https://hackaday.com/2018/11/07/shakespeare-in-a-zip-in-a-rar-hidden-in-an-image-on-twitter/), Hackaday, 7 November 2018, and [tweetable-polyglot-png](https://github.com/DavidBuchanan314/tweetable-polyglot-png), by David Buchanan.
 - [Mitra](https://github.com/corkami/mitra), by Corkami, and [PoC or GTFO](https://www.alchemistowl.org/pocorgtfo/).

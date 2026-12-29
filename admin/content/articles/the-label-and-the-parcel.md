@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When people send work, they send a ZIP, and the ZIP says nothing. What is in it, is it the final version, and who approved it? That is in an e-mail somewhere. A picture can also be a ZIP, so the picture can be the label. It says what is inside, and it has it inside. Each person who approves adds a signature, and a new stamp on the label. We made a page that packs and opens such parcels, and two agents checked them. One of them got a parcel where one number was changed, and it told us what the number was before.
-version: v0.15.7
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pictures, zip, signatures, supply chain, approvals, agents, usability, tools, article
 status: published
@@ -12,13 +12,15 @@ status: published
 
 !shot pp-hero.webp | images/ | The label and the parcel. Made with Nano Banana Pro. | figure
 
+> **Corrected on 29 December.** The first version said that any ZIP program opens a parcel. [The Finder of a Mac does not](/articles/a-picture-that-is-also-a-zip.html#mac), and unzip on the same Mac does. The words on the label are different now, and the page can save the files as a normal ZIP.
+
 ## In short {#in-short}
 
 - **A ZIP does not say what it is.** A picture does. And [a picture can also be a ZIP](/articles/a-picture-that-is-also-a-zip.html).
 - **So put the two together:** the picture is the label, and the files are inside.
 - **Add signatures,** and the label becomes a stamp. It says who made it and who approved it, and you can check that.
 - **We made [a page that packs and opens parcels](https://newsroom.sgit.ai/demos/picture-parcel/index.html).** Drop your files, write a message, and send the picture.
-- **It works without us.** Any ZIP program opens the files, and [18 lines of Python](https://newsroom.sgit.ai/demos/picture-parcel/check.py) check the signatures.
+- **It works without us.** unzip and many other programs open the files, and [18 lines of Python](https://newsroom.sgit.ai/demos/picture-parcel/check.py) check the signatures.
 
 ## The problem is a very ordinary one {#problem}
 
@@ -61,7 +63,7 @@ There can be more steps. The buyer says that it arrived. Somebody else says that
 - **1. Drop the files,** and say in a few words what they are.
 - **2. Press Pack and sign.** The page makes a key for you the first time. There is no account.
 - **3. Save the picture, and send it as a file.** On a phone you can share it from the page.
-- **4. The other person drops it on the same page.** They see the message, the files and who signed. Then they can approve it, and send it on.
+- **4. The other person drops it on the same page.** They can save all of the files as a normal ZIP. They see the message, the files and who signed. Then they can approve it, and send it on.
 
 Nothing leaves the page. The files go from your disk to your browser and back.
 

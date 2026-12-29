@@ -5,7 +5,7 @@
   {
    "id": "top",
    "label": "The opening",
-   "words": 114,
+   "words": 177,
    "line": "One file can be a picture and a ZIP…",
    "para": "One file can be a picture and a ZIP at the same time, because a picture program starts at the front and a ZIP program starts at the end. In my last job I did a project where we put the works of Shakespeare in an image, and it looked fine.",
    "by": "extract"
@@ -13,10 +13,11 @@
   {
    "id": "in-short",
    "label": "In short",
-   "words": 131,
+   "words": 153,
    "line": "One file can be a picture and a ZIP, and 14 of 15 ZIP readers open it.",
-   "para": "The complete works of Shakespeare fit in a JPEG of 2.6 MB, and there is one to try.",
-   "by": "newsroom.writer"
+   "para": "The Finder of a Mac does not, and its unzip command does.",
+   "by": "newsroom.writer",
+   "stale": true
   },
   {
    "id": "before",
@@ -40,6 +41,14 @@
    "words": 255,
    "line": "With the positions counted from the start of the picture, 14 of 15 readers open it.",
    "para": "With the cat command alone it is 9, and one reader shows an empty ZIP with no error.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "mac",
+   "label": "The Finder of a Mac",
+   "words": 321,
+   "line": "Archive Utility on a Mac wants a file that begins like a ZIP, and a picture can not.",
+   "para": "unzip and tar on the same Mac open it, and our page can save a normal ZIP.",
    "by": "newsroom.writer"
   },
   {
@@ -85,10 +94,11 @@
   {
    "id": "tool",
    "label": "The tool",
-   "words": 82,
+   "words": 83,
    "line": "The tool makes such a picture from your files, and shows what is in one.",
-   "para": "There is a picture with all of Shakespeare to try.",
-   "by": "newsroom.writer"
+   "para": "There is a picture with all of Shakespeare to try, with unzip or on the page.",
+   "by": "newsroom.writer",
+   "stale": true
   },
   {
    "id": "other-side",
@@ -101,18 +111,20 @@
   {
    "id": "limits",
    "label": "What this does not claim",
-   "words": 107,
+   "words": 109,
    "line": "It is not new, not hidden and not encrypted.",
-   "para": "Windows Explorer and the Finder of a Mac were not tried.",
-   "by": "newsroom.writer"
+   "para": "Windows Explorer was not tried, and the Mac test is two files on one system.",
+   "by": "newsroom.writer",
+   "stale": true
   },
   {
    "id": "sources",
    "label": "Sources",
-   "words": 95,
+   "words": 126,
    "line": "David Buchanan, Corkami, PoC or GTFO, PKWARE, a study of 2025, Project Gutenberg and our own tests.",
    "para": "Two pictures were made with an image model.",
-   "by": "newsroom.writer"
+   "by": "newsroom.writer",
+   "stale": true
   }
  ]
 }
