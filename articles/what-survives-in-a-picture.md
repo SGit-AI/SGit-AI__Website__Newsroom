@@ -10,7 +10,7 @@
 
 # Research: what survives in a picture. Nine places, fifteen copies, and what agents find
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/what-survives-in-a-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · researchpicturesmetadatasteganographyexifxmppngjpegwebpagentsc2paarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/what-survives-in-a-picture.md) · [newsroom v0.15.5](https://newsroom.sgit.ai/admin/versions.html) · researchpicturesmetadatasteganographyexifxmppngjpegwebpagentsc2paarticle
 
 ***Abstract:** The numbers behind the article on what a picture can tell an agent. How much fits in a comment, in Exif, in XMP, in a part of our own, after the end of the file, in the last bits, in coloured cells and in faint ones. What Pillow, ImageMagick, sharp, ffmpeg and a browser keep, and what a JPEG copy leaves. How it is in PNG, JPEG, WebP, GIF, AVIF and TIFF, and in animations. Which commands show a note to an agent, how small and how faint a text can be, and what seven agents did with seven pictures. With the open questions.*
 

@@ -10,7 +10,7 @@
 
 # What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/what-can-a-picture-tell-an-agent.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · agentspicturesmetadatasteganographyencryptionsendprompt-injectionjpegpngtoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/what-can-a-picture-tell-an-agent.md) · [newsroom v0.15.5](https://newsroom.sgit.ai/admin/versions.html) · agentspicturesmetadatasteganographyencryptionsendprompt-injectionjpegpngtoolsarticle
 
 ***Abstract:** When an agent gets one of our pictures, it should know what to do with it. We make these pictures with a program, so we can put instructions in them, in places that people see and in places that they don't. We tried nine places, copied the pictures in fifteen ways, and gave them to fresh agents. A note in the file arrives when the picture is sent as a file, and is gone when an app makes the picture smaller. Words on the picture come through. And two pictures carried their own instructions, with no web at all. There is a tool on this site, so you can try it with your own apps.*
 

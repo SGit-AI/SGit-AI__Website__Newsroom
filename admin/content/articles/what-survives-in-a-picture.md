@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The numbers behind the article on what a picture can tell an agent. How much fits in a comment, in Exif, in XMP, in a part of our own, after the end of the file, in the last bits, in coloured cells and in faint ones. What Pillow, ImageMagick, sharp, ffmpeg and a browser keep, and what a JPEG copy leaves. How it is in PNG, JPEG, WebP, GIF, AVIF and TIFF, and in animations. Which commands show a note to an agent, how small and how faint a text can be, and what seven agents did with seven pictures. With the open questions.
-version: v999.0.0
+version: v0.15.5
 license: https://creativecommons.org/licenses/by/4.0/
 tags: research, pictures, metadata, steganography, exif, xmp, png, jpeg, webp, agents, c2pa, article
 status: published
