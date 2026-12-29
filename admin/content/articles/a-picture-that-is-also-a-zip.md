@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: One file can be a picture and a ZIP at the same time, because a picture program starts at the front and a ZIP program starts at the end. In my last job I did a project where we put the works of Shakespeare in an image, and it looked fine. So we did it again, with PNG, JPEG, WebP and GIF, and tried the files with 15 ZIP readers. One small detail decides if all of them open it. We also made a picture that is a Word document, and one that is a PNG, a PDF and a ZIP. There is a small tool on this site, and a picture to try.
-version: v999.0.0
+version: v0.15.6
 license: https://creativecommons.org/licenses/by/4.0/
 tags: polyglots, zip, pictures, png, jpeg, webp, pdf, agents, tools, research, article
 status: published
