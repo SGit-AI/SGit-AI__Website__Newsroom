@@ -10,7 +10,7 @@
 
 # "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/new-in-sgit-send-and-the-gaps-for-agents.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpicturesagentsletterspersonasportuguesepublic-keystestingchatgptmistralarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/new-in-sgit-send-and-the-gaps-for-agents.md) · [newsroom v0.15.4](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpicturesagentsletterspersonasportuguesepublic-keystestingchatgptmistralarticle
 
 ***Abstract:** Three days ago I wrote about the first release of SGit Send. Since then it had 39 more versions. You can send a secret as two pictures that open only together, write a letter that one person can open, have several personas, and use it in Portuguese. And I gave a picture to Claude, ChatGPT and Mistral, to see if they could read the message in it. One of three did. That evening the team put a page for agents on the site, so we tried again with four new agents, and all four read theirs. This is what is new, which gaps are closed, and which are not.*
 

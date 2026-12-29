@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Three days ago I wrote about the first release of SGit Send. Since then it had 39 more versions. You can send a secret as two pictures that open only together, write a letter that one person can open, have several personas, and use it in Portuguese. And I gave a picture to Claude, ChatGPT and Mistral, to see if they could read the message in it. One of three did. That evening the team put a page for agents on the site, so we tried again with four new agents, and all four read theirs. This is what is new, which gaps are closed, and which are not.
-version: v999.0.0
+version: v0.15.4
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, pictures, agents, letters, personas, portuguese, public-keys, testing, chatgpt, mistral, article
 status: published
