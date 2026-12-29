@@ -10,7 +10,7 @@
 
 # A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/a-new-home-for-sgit-send.md) · [newsroom v0.15.10](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxpricingpay-as-you-goagentsbriefingsgoogle-driveopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 2 versions](versions/a-new-home-for-sgit-send.md) · [newsroom v0.15.10](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxpricingpay-as-you-goagentsbriefingsgoogle-driveopen-sourcearticle
 
 ***Abstract:** SGit Send does a lot more than it did in February, and its home page still starts with a file, a folder or a password. So we made a prototype of a new one, with five pages that you can press. It starts with one idea, send it as a picture, and the rest comes after. It also says how we could charge: free when it runs in your browser, and as you use it when it uses our server.*
 
@@ -18,6 +18,7 @@ The first part of the proposed home page. The people and the files are made up.
 
 ## In short
 
+- **There is a second version.** We looked at this one with the map next to it, and [changed it on the same day](the-map-became-the-home-page.md).
 - **[Press it yourself](https://newsroom.sgit.ai/demos/new-send/index.html).** Five pages, wide or as a phone. It is a design, and it sends nothing.
 - **Say one thing first: send it as a picture.** It is what people see, and we didn't find another tool that starts there.
 - **Five jobs, one box:** files, a secret, a letter, a briefing, or a signature.
@@ -38,7 +39,7 @@ We looked at four ways to begin:
 - **"Encrypted".** It is true, and all of the serious ones say it. People expect it, and they don't choose for it.
 - **"For agents".** This is where I think we have the strong story, and few people do it. But somebody who comes to send a photo would think that it isn't for them.
 - **"Things that can be checked".** This is the right name for the whole. It needs a second sentence to explain it.
-- **"Send it as a picture".** You see it, you understand what to do, and you can use it in any chat. It is also true for all seven circles, because the picture is what holds them together.
+- **"Send it as a picture".** You see it, you understand what to do, and you can use it in any chat. It is also where the seven circles meet, even if each picture has only some of them today.
 
 So the picture goes first, and then the page tells the rest in this order: what you can do, your agent can do it too, it is yours, and what it costs.
 
@@ -123,13 +124,15 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-n
 
 ### Builds on
 
-- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
+- [The map became the home page: a second design for SGit Send, with one thing to send and four choices](the-map-became-the-home-page.md) We looked at our new home page with the map in our hand, and it was in the wrong place. Here is the second version, and you can press it.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and the part that we have in all of them.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md) An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
 - [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](the-top-up-came-after-the-value.md) I read 308 pages on my phone, went 27p below zero with nothing blocked, and only then topped up £5. The payment came after the value.
 
 ### Continued by
 
-- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
+- [The map became the home page: a second design for SGit Send, with one thing to send and four choices](the-map-became-the-home-page.md) We looked at our new home page with the map in our hand, and it was in the wrong place. Here is the second version, and you can press it.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and the part that we have in all of them.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

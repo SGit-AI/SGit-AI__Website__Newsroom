@@ -2,15 +2,16 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-84 articles, newest first.
+85 articles, newest first.
 
 ## December 2026
 
+- [The map became the home page: a second design for SGit Send, with one thing to send and four choices](../../articles/the-map-became-the-home-page.md), 2026-12-29, 6 min.
 - [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](../../articles/sixteen-policies-sixteen-pictures.md), 2026-12-29, 5 min.
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](../../articles/each-one-builds-the-other.md), 2026-12-29, 8 min.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](../../articles/the-debrief-in-a-picture.md), 2026-12-29, 10 min.
 - [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](../../articles/sign-with-one-of-your-identities.md), 2026-12-29, 7 min.
-- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](../../articles/seven-circles-and-one-picture.md), 2026-12-29, 8 min.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](../../articles/seven-circles-and-one-picture.md), 2026-12-29, 12 min.
 - [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](../../articles/a-zip-with-a-viewer.md), 2026-12-29, 6 min.
 - [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](../../articles/a-new-home-for-sgit-send.md), 2026-12-29, 6 min.
 - [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](../../articles/content-credentials-debriefed.md), 2026-12-29, 10 min.

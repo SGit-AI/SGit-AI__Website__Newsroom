@@ -14,6 +14,7 @@ status: published
 
 ## In short {#in-short}
 
+- **There is a second version.** We looked at this one with the map next to it, and [changed it on the same day](/articles/the-map-became-the-home-page.html).
 - **[Press it yourself](https://newsroom.sgit.ai/demos/new-send/index.html).** Five pages, wide or as a phone. It is a design, and it sends nothing.
 - **Say one thing first: send it as a picture.** It is what people see, and we didn't find another tool that starts there.
 - **Five jobs, one box:** files, a secret, a letter, a briefing, or a signature.
@@ -34,7 +35,7 @@ We looked at four ways to begin:
 - **"Encrypted".** It is true, and all of the serious ones say it. People expect it, and they don't choose for it.
 - **"For agents".** This is where I think we have the strong story, and few people do it. But somebody who comes to send a photo would think that it isn't for them.
 - **"Things that can be checked".** This is the right name for the whole. It needs a second sentence to explain it.
-- **"Send it as a picture".** You see it, you understand what to do, and you can use it in any chat. It is also true for all seven circles, because the picture is what holds them together.
+- **"Send it as a picture".** You see it, you understand what to do, and you can use it in any chat. It is also where the seven circles meet, even if each picture has only some of them today.
 
 So the picture goes first, and then the page tells the rest in this order: what you can do, your agent can do it too, it is yours, and what it costs.
 

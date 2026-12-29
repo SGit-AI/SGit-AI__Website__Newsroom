@@ -190,7 +190,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#content
 
 ### Continued by
 
-- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and the part that we have in all of them.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

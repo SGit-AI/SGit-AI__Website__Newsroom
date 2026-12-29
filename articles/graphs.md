@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-775 of 775 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+776 of 776 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-775 articles, 4371 links between them (6911 mentions in all). 704 articles cite an earlier one; 269 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+776 articles, 4375 links between them (6918 mentions in all). 705 articles cite an earlier one; 270 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [The map became the home page: a second design for SGit Send, with one thing to send and four choices](the-map-became-the-home-page.md)
+
+2026-12-29 · Startups & strategySite & engineering
+
+The home page should be the map: one thing to send, four choices that you add, and two things that are always there, with the view of the person who receives it.
+
+*[diagram]*
+**concept**claim**method**artefact**example**question
+
+**8 nodes, 7 edges**
+
+- **The first design** (artefact) A box with five tabs.
+- **It sat in one circle** (claim) It looked like a page to send files.
+- **The seven circles** (concept) Where each part of the market is.
+- **Four choices** (method) One person, sign, explain, ask for a yes.
+- **Two that are always there** (concept) Agents, and it is yours.
+- **A picture that speaks for itself** (claim) The first words of the page.
+- **What will they see?** (question) Four answers that change with each choice.
+- **Three cases when it opens** (example) Known, not known, and changed.
+
+> A file doesn't speak for itself. Why send a picture?
+
+> It started in circle one. What was wrong with the first design?
+
+builds on [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture); continued by [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
 
 ## [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md)
 
@@ -98,7 +124,7 @@ A debrief can be one picture that you read in the chat and open on a page, with 
 
 > The front is public. Rules that I would follow.
 
-builds on [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [How an agent team briefs its people: one JSON file, one PDF, four questions in a fixed order, copied from the book team to the Web Summit team in one night, the mistakes the method caught, and why this newsroom still briefs me in a chat](#how-an-agent-team-briefs-its-people), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer); continued by [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
+builds on [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [How an agent team briefs its people: one JSON file, one PDF, four questions in a fixed order, copied from the book team to the Web Summit team in one night, the mistakes the method caught, and why this newsroom still briefs me in a chat](#how-an-agent-team-briefs-its-people), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer); continued by [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page), [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
 
 ## [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](sign-with-one-of-your-identities.md)
 
@@ -130,7 +156,7 @@ builds on [One person, many identities: choose who you are in each tab, and keep
 
 2026-12-29 · Startups & strategyAgents & policy
 
-SGit Send sits where seven markets meet, because one picture can carry the file, the keys, the origin, the approval and its own explanation, for people and for agents.
+SGit Send sits where seven markets meet, with a part in each one: the file, the keys, the origin, the approval and the explanation, for people and for agents.
 
 *[diagram]*
 **concept**claim**method**artefact**example**question
@@ -140,7 +166,7 @@ SGit Send sits where seven markets meet, because one picture can carry the file,
 - **The old map had two sides** (claim) Size, and who can read it.
 - **Seven circles** (concept) From sending to being open.
 - **Thirteen tools in one table** (method) From their own pages.
-- **Delta Chat with webxdc** (example) Four of the seven.
+- **Delta Chat with webxdc** (example) Four as a main thing, and six in all.
 - **A2A** (example) Files and signed cards between agents.
 - **A link for each of the seven** (artefact) Live, and beta.
 - **You can leave** (concept) Open source, your browser, your Drive.
@@ -148,9 +174,9 @@ SGit Send sits where seven markets meet, because one picture can carry the file,
 
 > So the old map is too small. How did we get here?
 
-> I like this table, because it isn't kind to anybody. Who has what?
+> The first version of this table was not fair to the others. Who has what?
 
-builds on [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](#where-send-fits), [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](#content-credentials-debriefed), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it](#the-sovereign-website), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send), [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](#here-are-my-keys); continued by [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
+builds on [Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools](#where-send-fits), [The picture is the label: data classification that you can see, compare and check, with a prototype to try](#the-picture-is-the-label), [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](#the-label-and-the-parcel), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](#content-credentials-debriefed), [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](#a-zip-with-a-viewer), [The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it](#the-sovereign-website), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send), [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](#here-are-my-keys); continued by [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
 
 ## [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](a-zip-with-a-viewer.md)
 
@@ -202,7 +228,7 @@ The new home page should start with the picture, because it is what people see a
 
 > you pay when we do the work. How should we charge?
 
-builds on [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](#the-top-up-came-after-the-value); continued by [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture).
+builds on [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture), [The top-up came after the value: I read 308 pages on my phone, went 27p below zero, and only then paid £5, which is the whole point of a meter that never blocks](#the-top-up-came-after-the-value); continued by [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page), [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture).
 
 ## [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](content-credentials-debriefed.md)
 

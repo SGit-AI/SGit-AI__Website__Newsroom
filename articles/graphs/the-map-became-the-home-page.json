@@ -1,0 +1,141 @@
+{
+  "slug": "the-map-became-the-home-page",
+  "teaser": "We looked at our new home page with the map in our hand, and it was in the wrong place. Here is the second version, and you can press it.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "The home page should be the map: one thing to send, four choices that you add, and two things that are always there, with the view of the person who receives it.",
+  "nodes": [
+    {
+      "id": "first",
+      "label": "The first design",
+      "kind": "artefact",
+      "summary": "A box with five tabs."
+    },
+    {
+      "id": "wrong",
+      "label": "It sat in one circle",
+      "kind": "claim",
+      "summary": "It looked like a page to send files."
+    },
+    {
+      "id": "map",
+      "label": "The seven circles",
+      "kind": "concept",
+      "summary": "Where each part of the market is."
+    },
+    {
+      "id": "four",
+      "label": "Four choices",
+      "kind": "method",
+      "summary": "One person, sign, explain, ask for a yes."
+    },
+    {
+      "id": "always",
+      "label": "Two that are always there",
+      "kind": "concept",
+      "summary": "Agents, and it is yours."
+    },
+    {
+      "id": "words",
+      "label": "A picture that speaks for itself",
+      "kind": "claim",
+      "summary": "The first words of the page."
+    },
+    {
+      "id": "sees",
+      "label": "What will they see?",
+      "kind": "question",
+      "summary": "Four answers that change with each choice."
+    },
+    {
+      "id": "cases",
+      "label": "Three cases when it opens",
+      "kind": "example",
+      "summary": "Known, not known, and changed."
+    }
+  ],
+  "edges": [
+    {
+      "from": "first",
+      "to": "wrong",
+      "rel": "leads-to"
+    },
+    {
+      "from": "map",
+      "to": "wrong",
+      "rel": "leads-to"
+    },
+    {
+      "from": "map",
+      "to": "four",
+      "rel": "leads-to"
+    },
+    {
+      "from": "map",
+      "to": "always",
+      "rel": "leads-to"
+    },
+    {
+      "from": "four",
+      "to": "sees",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sees",
+      "to": "cases",
+      "rel": "leads-to"
+    },
+    {
+      "from": "words",
+      "to": "sees",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "seven-circles-and-one-picture",
+      "a-new-home-for-sgit-send",
+      "the-debrief-in-a-picture"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A file doesn't speak for itself.",
+      "why": "Why send a picture?"
+    },
+    {
+      "text": "It started in circle one.",
+      "why": "What was wrong with the first design?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "n2-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/n2-home.webp",
+      "caption": "The second version. You choose on the left, and the picture changes on the right. The people are made up.",
+      "kind": "figure"
+    },
+    {
+      "file": "n2-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/n2-map.webp",
+      "caption": "The seven circles, and the place of each one in the new design.",
+      "kind": "figure"
+    },
+    {
+      "file": "n2-answers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/n2-answers.webp",
+      "caption": "Above, photos with nothing added. Below, a quote that is locked, signed, and asks for a yes.",
+      "kind": "figure"
+    },
+    {
+      "file": "n2-open.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/n2-open.webp",
+      "caption": "Somebody you know, a key that we don't know, and one that was changed.",
+      "kind": "figure"
+    }
+  ]
+}

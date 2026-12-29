@@ -75,7 +75,7 @@
     }
    ],
    "count": 123,
-   "secondary_count": 163,
+   "secondary_count": 164,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 173,
+   "count": 174,
    "secondary_count": 116,
    "series": [
     "startup-loop"
@@ -189,9 +189,9 @@
   "agents-and-policy": 474,
   "vaults-and-method": 176,
   "news-and-evidence": 131,
-  "startups-and-strategy": 329,
+  "startups-and-strategy": 330,
   "graphs-and-knowledge": 60,
-  "site-and-engineering": 224
+  "site-and-engineering": 225
  },
  "vocabulary": [
   {
@@ -944,7 +944,7 @@
     ],
     [
      "ux",
-     10
+     11
     ],
     [
      "usability",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 41
+   "count": 42
   },
   {
    "id": "client-side",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     17
+     18
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 98
+   "count": 99
   },
   {
    "id": "provenance",
@@ -1742,10 +1742,10 @@
     ],
     [
      "positioning",
-     18
+     19
     ]
    ],
-   "count": 56
+   "count": 57
   },
   {
    "id": "supply-chains",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   767,
+   768,
    "format"
   ],
   [
    "agents",
-   354,
+   355,
    "too broad to choose from"
   ],
   [
@@ -2365,7 +2365,7 @@
   ],
   [
    "approvals",
-   2
+   3
   ],
   [
    "apps",
@@ -3368,6 +3368,10 @@
    1
   ],
   [
+   "design-review",
+   1
+  ],
+  [
    "design-system",
    3
   ],
@@ -4145,7 +4149,7 @@
   ],
   [
    "home-page",
-   1
+   2
   ],
   [
    "hosting",
@@ -5569,7 +5573,7 @@
   ],
   [
    "prototype",
-   7
+   8
   ],
   [
    "prov",
@@ -6105,7 +6109,7 @@
   ],
   [
    "sgit-send",
-   8
+   9
   ],
   [
    "sgithub",
@@ -6737,7 +6741,7 @@
   ],
   [
    "venn",
-   1
+   2
   ],
   [
    "venture-capital",
@@ -7379,7 +7383,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 671,
+   "analysis": 672,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7389,11 +7393,42 @@
   }
  },
  "raw_tags": {
-  "distinct": 1600,
-  "uses": 7136,
-  "singletons": 884
+  "distinct": 1601,
+  "uses": 7147,
+  "singletons": 883
  },
  "articles": {
+  "the-map-became-the-home-page": {
+   "desk": "strategy",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 5, next Building with agents 3",
+   "tags": [
+    "strategy",
+    "synthetic-users",
+    "encryption-and-keys"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1286,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "What was wrong with the first one?",
+    "The map, as a page",
+    "The first words",
+    "See what they will see",
+    "You may not need us",
+    "What stays from the first one",
+    "In which order?",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "sixteen-policies-sixteen-pictures": {
    "desk": "security",
    "desk2": "building",
@@ -7544,14 +7579,14 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1844,
-   "minutes": 8,
+   "words": 2723,
+   "minutes": 12,
    "headings": [
     "In short",
     "How did we get here?",
     "The seven circles",
     "Who has what?",
-    "We shipped this",
+    "What you can open today",
     "Why the seventh circle matters",
     "The same map, as a place",
     "So what do we call it?",
@@ -7606,7 +7641,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1416,
+   "words": 1444,
    "minutes": 6,
    "headings": [
     "In short",
