@@ -153,6 +153,7 @@ Agents & policy[This article as a graph →](graphs.md#give-claude-its-own-accou
 
 ### Continued by
 
+- [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](the-olive-oil-tour.md) Ten articles in reading order, from one can of olive oil to a factory for makers, and a prompt to debate it with ChatGPT or Claude.
 - [Opus and Sonnet 5.6, debriefed: what changed on 21 December, where the older models still lead, why one paragraph of rules cut sandbox escapes from 16% to 0.6%, and ten things we could do with them, starting with our own keys](opus-and-sonnet-5-6-debriefed.md) Two new Claude models at the same price: what improved, what slipped, why written rules matter, and ten things to try.
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](a-newsroom-to-think-in-interview.md) Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?

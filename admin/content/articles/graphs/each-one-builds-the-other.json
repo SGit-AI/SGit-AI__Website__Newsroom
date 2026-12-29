@@ -1,0 +1,33 @@
+{
+ "slug": "each-one-builds-the-other",
+ "teaser": "RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "RiskMandate gave the limits that let agents build SGit Send, and SGit Send now gives RiskMandate a way to deliver, sign, lock and correct a policy.",
+ "nodes": [
+  {"id": "limits", "label": "Limits that are written down", "kind": "concept", "summary": "Policies, licences and accounts."},
+  {"id": "built", "label": "Agents built SGit Send", "kind": "example", "summary": "Four AI accounts, and one person."},
+  {"id": "open", "label": "How does a policy get to you?", "kind": "question", "summary": "And how does your answer come back?"},
+  {"id": "picture", "label": "A policy in a picture", "kind": "artefact", "summary": "With the hook, the settings and the licence."},
+  {"id": "locks", "label": "A part for one customer", "kind": "method", "summary": "It opens with their key."},
+  {"id": "hook", "label": "The hook is a setting", "kind": "claim", "summary": "And not a boundary."},
+  {"id": "skill", "label": "Like a skill, and signed", "kind": "concept", "summary": "You see what it does before you open it."},
+  {"id": "back", "label": "The answer goes back", "kind": "method", "summary": "What you corrected in the mandate."}
+ ],
+ "edges": [
+  {"from": "limits", "to": "built", "rel": "leads-to"},
+  {"from": "built", "to": "picture", "rel": "leads-to"},
+  {"from": "open", "to": "picture", "rel": "leads-to"},
+  {"from": "picture", "to": "locks", "rel": "leads-to"},
+  {"from": "picture", "to": "hook", "rel": "leads-to"},
+  {"from": "picture", "to": "skill", "rel": "leads-to"},
+  {"from": "picture", "to": "back", "rel": "leads-to"},
+  {"from": "back", "to": "limits", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-zip-with-a-viewer", "the-first-licences-to-operate", "sign-with-one-of-your-identities"]
+ },
+ "quotes": [
+  {"text": "None of this is about risk.", "why": "What was still open?"},
+  {"text": "We have to connect them.", "why": "What do the pictures bring?"}
+ ]
+}

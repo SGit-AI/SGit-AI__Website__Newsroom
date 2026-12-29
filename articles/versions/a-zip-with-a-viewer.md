@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,581 | first published | this release | [current](../a-zip-with-a-viewer.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,581 | first published | [`1e0bce543`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e0bce5434471817d47935462a9dbcc70c48f035) | [current](../a-zip-with-a-viewer.md) |
 
 [← Back to the article](../a-zip-with-a-viewer.md) · [All articles](../index.md)
 

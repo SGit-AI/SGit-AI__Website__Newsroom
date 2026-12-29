@@ -159,6 +159,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#to-foc
 
 ### Continued by
 
+- [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](the-junior-myth.md) AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.
 - [Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop](software-needs-a-grant-too.md) Reach and grant apply one-to-one to software: its own identities, a grant per command, the caller's identity carried to the server, and a contained desktop.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](riskmandate-and-mend.md) Mend.io sees and tests what agents can reach. RiskMandate adds what they are for. Eight ideas, the case inside Mend, and a proof of concept.

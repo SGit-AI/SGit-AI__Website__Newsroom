@@ -55,6 +55,198 @@
   ],
   "articles": [
     {
+      "slug": "each-one-builds-the-other",
+      "title": "Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/each-one-builds-the-other.html",
+      "markdown": "https://newsroom.sgit.ai/articles/each-one-builds-the-other.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/each-one-builds-the-other.webp",
+      "teaser": "RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "sgit-send",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "hooks",
+        "skills",
+        "signatures",
+        "distribution",
+        "claude-code",
+        "vaults",
+        "tools",
+        "article"
+      ],
+      "links_out": [
+        "four-accounts-one-list",
+        "a-policy-beside-the-prompt",
+        "the-first-licences-to-operate",
+        "give-claude-its-own-account",
+        "to-focus-an-agent-contain-it",
+        "the-picture-is-the-label",
+        "sign-with-one-of-your-identities",
+        "a-zip-with-a-viewer",
+        "the-debrief-in-a-picture",
+        "a-policy-for-every-skill"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "rk-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rk-loop.webp",
+          "caption": "Two workshops, and a loop: RiskMandate on the left, SGit Send on the right. Made with GPT Image 2.6.",
+          "kind": "figure"
+        },
+        {
+          "file": "rk-journey.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rk-journey.webp",
+          "caption": "The journey of a policy, in five steps, and the answer that goes back. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "rk-front.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rk-front.webp",
+          "caption": "The front of the picture. This is a copy, and the one with the files is on the page."
+        },
+        {
+          "file": "rk-anatomy.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rk-anatomy.webp",
+          "caption": "What is in the picture, from the front to the part for one customer. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "rk-try.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rk-try.webp",
+          "caption": "The policy, open. You write a command, and it says what the hook would do.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "each-one-builds-the-other",
+        "teaser": "RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "RiskMandate gave the limits that let agents build SGit Send, and SGit Send now gives RiskMandate a way to deliver, sign, lock and correct a policy.",
+        "nodes": [
+          {
+            "id": "limits",
+            "label": "Limits that are written down",
+            "kind": "concept",
+            "summary": "Policies, licences and accounts."
+          },
+          {
+            "id": "built",
+            "label": "Agents built SGit Send",
+            "kind": "example",
+            "summary": "Four AI accounts, and one person."
+          },
+          {
+            "id": "open",
+            "label": "How does a policy get to you?",
+            "kind": "question",
+            "summary": "And how does your answer come back?"
+          },
+          {
+            "id": "picture",
+            "label": "A policy in a picture",
+            "kind": "artefact",
+            "summary": "With the hook, the settings and the licence."
+          },
+          {
+            "id": "locks",
+            "label": "A part for one customer",
+            "kind": "method",
+            "summary": "It opens with their key."
+          },
+          {
+            "id": "hook",
+            "label": "The hook is a setting",
+            "kind": "claim",
+            "summary": "And not a boundary."
+          },
+          {
+            "id": "skill",
+            "label": "Like a skill, and signed",
+            "kind": "concept",
+            "summary": "You see what it does before you open it."
+          },
+          {
+            "id": "back",
+            "label": "The answer goes back",
+            "kind": "method",
+            "summary": "What you corrected in the mandate."
+          }
+        ],
+        "edges": [
+          {
+            "from": "limits",
+            "to": "built",
+            "rel": "leads-to"
+          },
+          {
+            "from": "built",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "open",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "locks",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "hook",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "skill",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "back",
+            "rel": "leads-to"
+          },
+          {
+            "from": "back",
+            "to": "limits",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-zip-with-a-viewer",
+            "the-first-licences-to-operate",
+            "sign-with-one-of-your-identities"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "None of this is about risk.",
+            "why": "What was still open?"
+          },
+          {
+            "text": "We have to connect them.",
+            "why": "What do the pictures bring?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "the-debrief-in-a-picture",
       "title": "The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest",
       "date": "2026-12-29",
@@ -88,6 +280,7 @@
         "a-zip-with-a-viewer"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "seven-circles-and-one-picture",
         "a-zip-with-a-viewer",
         "a-new-home-for-sgit-send"
@@ -298,6 +491,7 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "a-zip-with-a-viewer"
       ],
       "figures": [
@@ -676,6 +870,7 @@
         "a-picture-that-is-also-a-zip"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "the-debrief-in-a-picture",
         "seven-circles-and-one-picture"
       ],
@@ -3319,6 +3514,7 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "the-debrief-in-a-picture",
         "seven-circles-and-one-picture",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
@@ -6788,6 +6984,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "six-days-of-github-issues",
         "dear-github-a-key-for-every-agent",
         "we-run-on-issues-now"
@@ -10152,6 +10349,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "the-olive-oil-tour",
         "opus-and-sonnet-5-6-debriefed",
         "a-newsroom-to-think-in-interview",
@@ -17079,6 +17277,7 @@
         "give-your-agents-a-licence"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "the-junior-myth",
         "software-needs-a-grant-too",
         "riskmandate-and-mend",
@@ -32268,6 +32467,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "sign-with-one-of-your-identities",
         "v0-14-in-numbers",
         "the-junior-myth",
@@ -123068,6 +123268,7 @@
         "riskmandate-ten-questions"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "claude-skills-pyramid-mapped",
         "multica-debriefed",
         "four-principles-in-one-file",
@@ -125539,6 +125740,7 @@
         "stop-the-bleeding-then-ask-for-it-back"
       ],
       "links_in": [
+        "each-one-builds-the-other",
         "a-wedding-and-an-open-door",
         "how-our-agents-trust-each-other",
         "classifying-our-own-control-incidents",

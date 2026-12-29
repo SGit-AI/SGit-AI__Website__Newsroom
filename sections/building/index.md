@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-82 articles, newest first.
+83 articles, newest first.
 
 ## December 2026
 
+- [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](../../articles/each-one-builds-the-other.md), 2026-12-29, 8 min.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](../../articles/the-debrief-in-a-picture.md), 2026-12-29, 10 min.
 - [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](../../articles/sign-with-one-of-your-identities.md), 2026-12-29, 7 min.
 - [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](../../articles/seven-circles-and-one-picture.md), 2026-12-29, 8 min.

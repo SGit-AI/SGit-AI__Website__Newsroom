@@ -4,20 +4,20 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2454 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 3089 | 9002 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5742 | 35761 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2457 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 3091 | 9005 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5746 | 35779 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 262 | 740 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2733 × `sgit.ai/about/index.html`
-- 1407 × `sgit.ai/about/index.md`
+- 2734 × `sgit.ai/about/index.html`
+- 1408 × `sgit.ai/about/index.md`
 - 264 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 170 × `pki.sgit.ai/`
 - 132 × `sgit.ai/`
-- 86 × `sgit.ai//about/index.html`
+- 87 × `sgit.ai//about/index.html`
 - 78 × `graphs.sgit.ai/`
 - 72 × `sgit.ai/api/append-lanes.html`
 - 66 × `sgit.ai/demos/fractal-graphs/performance.html`
@@ -174,10 +174,10 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/summaries/plural-for-the-family-singular-for-the-site.json` (31)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-sgit-ai-sites-in-numbers.html` (31)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-teams-operating-system.html` (31)
+- `articles/ids.json` (31)
 - `articles/summaries/plural-for-the-family-singular-for-the-site.json` (31)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/discovering-the-book.html` (30)
 - `.claude/worktrees/agent-a7117ecf745e6b927/newsroom-api/index.html` (30)
-- `articles/ids.json` (30)
 - `newsroom-api/index.html` (30)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/a-directory-of-people-and-keys.html` (29)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/every-mistake-added-a-rule.md` (28)

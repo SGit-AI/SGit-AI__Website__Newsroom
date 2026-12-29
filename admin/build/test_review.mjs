@@ -28,15 +28,15 @@ pin('R5', /ORIGIN = 'https:\/\/dev\.vault\.sgraph\.ai'/.test(read('assets/vault-
 const cfg = JSON.parse(read('index.html').match(/id="sg-meter-config">(.*?)<\/script>/s)[1])
 pin('R4', cfg.share.site === 'sgit.ai' && contact.site === 'sgit.ai' && /site@sgit\.ai/.test(read('assets/subscribe.js')), 'shares and subscriptions from this site are labelled sgit.ai')
 // one page has a policy, for its frame only (frame-src 'none', no rule for scripts): the finding is about the others
-const FRAME_ONLY = 'demos/a-zip-with-a-viewer/index.html'
+const FRAME_ONLY = ['demos/a-zip-with-a-viewer/index.html', 'demos/a-policy-in-a-picture/index.html']
 let evalPages = 0, cspPages = 0, total = 0
 const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, e.name), rel = path.relative(ROOT, p)
     if (e.isDirectory()) { if (!/^(archive|node_modules|\.git)$/.test(e.name)) walk(p) }
-    else if (e.name.endsWith('.html')) { total++; const t = fs.readFileSync(p, 'utf8'); if (t.includes('(0,eval)(t)')) evalPages++; if (/http-equiv="Content-Security-Policy"/i.test(t) && !(rel === FRAME_ONLY && t.includes(`content="frame-src 'none'"`))) cspPages++ }
+    else if (e.name.endsWith('.html')) { total++; const t = fs.readFileSync(p, 'utf8'); if (t.includes('(0,eval)(t)')) evalPages++; if (/http-equiv="Content-Security-Policy"/i.test(t) && !(FRAME_ONLY.includes(rel) && t.includes(`content="frame-src 'none'"`))) cspPages++ }
 } }
 walk(ROOT)
-pin('R10', evalPages > 300 && cspPages === 0, `${evalPages} of ${total} pages run fetched text through eval, and ${cspPages} set a Content-Security-Policy (not counting ${FRAME_ONLY}, a rule for its frame only)`)
+pin('R10', evalPages > 300 && cspPages === 0, `${evalPages} of ${total} pages run fetched text through eval, and ${cspPages} set a Content-Security-Policy (not counting ${FRAME_ONLY.join(' and ')}, a rule for the frame only)`)
 const wf = read('.github/workflows/deploy-pages.yml')
 // Since v0.13.7 the workflow runs every admin/build/test_*.mjs through run_tests.sh rather than naming each file.
 const runner = fs.existsSync(path.join(ROOT, 'admin/build/run_tests.sh')) ? read('admin/build/run_tests.sh') : ''

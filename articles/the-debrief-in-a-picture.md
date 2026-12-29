@@ -231,6 +231,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#the-deb
 
 ### Continued by
 
+- [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
 - [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
 - [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](a-zip-with-a-viewer.md) Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.
 - [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](a-new-home-for-sgit-send.md) A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.

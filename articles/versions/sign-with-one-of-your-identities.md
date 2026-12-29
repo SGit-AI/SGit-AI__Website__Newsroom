@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,576 | first published | this release | [current](../sign-with-one-of-your-identities.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,576 | first published | [`1e0bce543`](https://github.com/SGit-AI/SGit-AI__Website/commit/1e0bce5434471817d47935462a9dbcc70c48f035) | [current](../sign-with-one-of-your-identities.md) |
 
 [← Back to the article](../sign-with-one-of-your-identities.md) · [All articles](../index.md)
 
