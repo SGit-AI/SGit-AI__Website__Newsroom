@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I asked ChatGPT to look into pictures that carry a message for an agent. It came back with cards that print their own instructions, in five short lines. Behind the words of a lighthouse there is a letter to a paper boat, and the paper boat answers. We gave the cards to new agents with no hint, and each one was read word for word. The first versions had nothing in them, and an agent noticed that too. We also made three cards of our own, and a page where you can read them and make one.
-version: v999.0.0
+version: v0.15.7
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pictures, agents, chatgpt, cards, png, sgit send, tools, research, article
 status: published
