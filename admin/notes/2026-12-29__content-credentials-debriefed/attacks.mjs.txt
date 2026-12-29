@@ -1,0 +1,7 @@
+import fs from 'fs';import{read}from'./small.mjs';import*as W from'./write.mjs';import*as E from'./evil.mjs'
+const R=f=>new Uint8Array(fs.readFileSync(f)),id=await W.identity('Eve');
+const e=await E.sign(R('../ce/towers.png'),id,{title:'x'});console.log('part not signed:',(await read(e)).at(-1).bad)
+// steps from another picture put in this one
+const {find}=await import('./small.mjs');const a=await W.sign(R('../ce/towers.png'),id,{title:'a'}),b=await W.sign(R('../ce/harbour.png'),id,{title:'b'});const w=[];find(a,w);const w2=[];find(b,w2);const mix=new Uint8Array([...b.slice(0,w2[0][0]),...a.slice(w[0][0],w[0][1]),...b.slice(w2[0][1])]);console.log('record of another picture:',(await read(mix)).at(-1).bad)
+let slow=0,threw=0,n=0,ok=0;const t0=performance.now();for(const f of['w-towers-2.png','a-signed.webp','shake-signed.jpg','plain-signed.zip'])for(let i=0;i<250;i++){const o=R(f),k=[];find(o,k);const s=k[0]?.[0]??o.length-8000,l=k[0]?k[0][1]-s:8000;const c=o.length>5e5&&f!=='plain-signed.zip'?o.slice(0,s+l+1000):o;for(let j=0;j<8;j++)c[s+Math.floor(Math.random()*Math.min(l,8000))]=Math.floor(Math.random()*256);const t=performance.now();n++;try{const r=await read(c);if(r&&r.every(m=>!m.bad.length&&!m.open))ok++}catch{threw++}slow=Math.max(slow,performance.now()-t)}
+console.log({n,threw,passedAsGood:ok,slowestMs:Math.round(slow),total:Math.round(performance.now()-t0)})

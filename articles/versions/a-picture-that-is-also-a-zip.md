@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 2,444 | +490 / −36 words; 1 changed, 16 added, 1 removed paragraphs | this release | [what changed](a-picture-that-is-also-a-zip/v1.1.0.md) · [current](../a-picture-that-is-also-a-zip.md) |
-| **v1.0.1** | 2026-12-29 | patch | 1,990 | front matter only (the text is unchanged) | [`627aabd6a`](https://github.com/SGit-AI/SGit-AI__Website/commit/627aabd6a9aae2e18dfb972adb7bd5d923137cfa) | [what changed](a-picture-that-is-also-a-zip/v1.0.1.md) |
-| **v1.0.0** | 2026-12-29 | published | 1,990 | first published | [`9931ca8b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/9931ca8b8800f866acbe4d388c6678f1044f722d) |  |
+| **v1.1.0** | 2026-12-29 | minor | 2,444 | +490 / −36 words; 1 changed, 16 added, 1 removed paragraphs | [`c9a705cf9`](https://github.com/SGit-AI/SGit-AI__Website/commit/c9a705cf9c1d7b15ef12780ccf18a47e01710e86) | [what changed](a-picture-that-is-also-a-zip/v1.1.0.md) · [current](../a-picture-that-is-also-a-zip.md) |
+| **v1.0.1** | 2026-12-29 | patch | 1,990 | front matter only (the text is unchanged) | [`1eaff4db7`](https://github.com/SGit-AI/SGit-AI__Website/commit/1eaff4db785ac3822b86143cd02f3e5110ca5082) | [what changed](a-picture-that-is-also-a-zip/v1.0.1.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,990 | first published | [`ce61199f6`](https://github.com/SGit-AI/SGit-AI__Website/commit/ce61199f6891b5dd4407d14003b29ea1147d572b) |  |
 
 [← Back to the article](../a-picture-that-is-also-a-zip.md) · [All articles](../index.md)
 

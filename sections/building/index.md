@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-76 articles, newest first.
+77 articles, newest first.
 
 ## December 2026
 
+- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](../../articles/content-credentials-debriefed.md), 2026-12-29, 10 min.
 - [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](../../articles/the-label-and-the-parcel.md), 2026-12-29, 7 min.
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](../../articles/a-card-that-explains-itself.md), 2026-12-29, 6 min.
 - [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](../../articles/a-picture-that-is-also-a-zip.md), 2026-12-29, 10 min.

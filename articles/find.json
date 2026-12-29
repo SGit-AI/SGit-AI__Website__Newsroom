@@ -75,7 +75,7 @@
     }
    ],
    "count": 122,
-   "secondary_count": 158,
+   "secondary_count": 159,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 126,
+   "count": 127,
    "secondary_count": 144,
    "series": [
     "homepage-rebuild",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 467,
+  "agents-and-policy": 468,
   "vaults-and-method": 176,
   "news-and-evidence": 131,
   "startups-and-strategy": 325,
   "graphs-and-knowledge": 60,
-  "site-and-engineering": 219
+  "site-and-engineering": 220
  },
  "vocabulary": [
   {
@@ -629,7 +629,7 @@
     ],
     [
      "chatgpt",
-     17
+     18
     ],
     [
      "hooks",
@@ -652,7 +652,7 @@
      17
     ]
    ],
-   "count": 82
+   "count": 83
   },
   {
    "id": "multi-agent",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     12
+     13
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 92
+   "count": 93
   },
   {
    "id": "provenance",
@@ -1214,7 +1214,7 @@
    "absorbs": [
     [
      "provenance",
-     52
+     53
     ],
     [
      "evidence",
@@ -1237,7 +1237,7 @@
      7
     ]
    ],
-   "count": 73
+   "count": 74
   },
   {
    "id": "fractal-semantic-graphs",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   759,
+   760,
    "format"
   ],
   [
    "agents",
-   350,
+   351,
    "too broad to choose from"
   ],
   [
@@ -2657,7 +2657,7 @@
   ],
   [
    "c2pa",
-   2
+   3
   ],
   [
    "caching",
@@ -2969,7 +2969,7 @@
   ],
   [
    "content-credentials",
-   1
+   2
   ],
   [
    "continuous-delivery",
@@ -3293,7 +3293,7 @@
   ],
   [
    "debrief",
-   13
+   14
   ],
   [
    "debriefs",
@@ -5289,7 +5289,7 @@
   ],
   [
    "pictures",
-   12
+   13
   ],
   [
    "pilates",
@@ -6044,6 +6044,10 @@
    1
   ],
   [
+   "sgit-send",
+   1
+  ],
+  [
    "sgithub",
    1
   ],
@@ -6525,7 +6529,7 @@
   ],
   [
    "tools",
-   6
+   7
   ],
   [
    "topical",
@@ -6941,7 +6945,7 @@
   ],
   [
    "zip",
-   2
+   3
   ]
  ],
  "series": [
@@ -7299,7 +7303,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 664,
+   "analysis": 665,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7309,11 +7313,47 @@
   }
  },
  "raw_tags": {
-  "distinct": 1580,
-  "uses": 7036,
+  "distinct": 1581,
+  "uses": 7048,
   "singletons": 868
  },
  "articles": {
+  "content-credentials-debriefed": {
+   "desk": "vaults",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next Building with agents 2",
+   "tags": [
+    "provenance",
+    "encryption-and-keys",
+    "agent-tooling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2319,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "What is in a picture from ChatGPT",
+    "How it works",
+    "What we tried",
+    "Three traps",
+    "Who is behind the name?",
+    "What a record can say",
+    "The reader and the writer",
+    "Which way to build it",
+    "What SGit Send could do",
+    "Workflows for us",
+    "What the public list costs",
+    "The briefing, checked",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "the-label-and-the-parcel": {
    "desk": "building",
    "desk2": "vaults",

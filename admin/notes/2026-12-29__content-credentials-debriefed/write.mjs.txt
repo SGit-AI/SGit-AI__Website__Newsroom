@@ -1,0 +1,4 @@
+import fs from 'fs';import{sign,identity}from'./write.mjs';import{read}from'./small.mjs'
+const R=f=>new Uint8Array(fs.readFileSync(f)),U='PICTURES/',ana=await identity('Ana'),rui=await identity('Rui');fs.writeFileSync('ana-root.der',ana.chain[1]);
+for(const [n,f] of[['towers','../ce/towers.png'],['parcel','../pp/example.png'],['whale',U+'chatgpt.png'],['inside','../pg/out/png-inside.png']]){let b=R(f);const t=performance.now();b=await sign(b,ana,{title:'Report',message:'The numbers are in the table.'});fs.writeFileSync(`w-${n}-1.png`,b);b=await sign(b,rui,{title:'Report',message:'Approved: I read it.',action:'org.sgit.approved'});fs.writeFileSync(`w-${n}-2.png`,b);console.log(n,R(f).length,'→',b.length,Math.round(performance.now()-t)+'ms',(await read(b)).map(x=>x.signer.name+':'+x.bad))}
+const b=R('w-towers-2.png');b[b.length-3000]^=1;try{await sign(b,ana,{})}catch(e){console.log('changed file:',e.message)}

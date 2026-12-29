@@ -1,0 +1,23 @@
+import c2pa,json,io,os
+import sign as G
+U='PICTURES/'
+root=open('chain.pem').read().split('-----END CERTIFICATE-----')[1].strip()+'\n-----END CERTIFICATE-----\n'
+off=open('tl/C2PA-TRUST-LIST.pem').read()
+def rd(b,m,tr):
+    r=c2pa.Reader(m,io.BytesIO(b),context=c2pa.Context(settings=c2pa.Settings.from_dict({'trust':{'user_anchors':tr},'verify':{'verify_trust':True}})));return json.loads(r.json())
+def show(n,b,m,tr):
+    j=rd(b,m,tr);v=j.get('validation_results',{});print(n,j['validation_state'],'| active failure',[x['code'] for x in v.get('activeManifest',{}).get('failure',[])],'| steps before',[[x['code'] for x in d.get('validationDeltas',{}).get('failure',[])] for d in v.get('ingredientDeltas',[])])
+R=lambda f:open(f,'rb').read()
+import subprocess
+G.sign('../ce/towers.png','card.png','A card',extra=[{'label':'org.sgit.message','data':{'text':'Approved by Ana. The numbers are in the table.'}}]);import more2;more2.second(U+'chatgpt.png','whale2.png','image/png','Report','Approved')
+show('whale + our step, our anchor only',R('whale2.png'),'image/png',R('fix/root.pem').decode())
+show('whale + our step, official only',R('whale2.png'),'image/png',off)
+show('whale + our step, both',R('whale2.png'),'image/png',off+R('fix/root.pem').decode())
+# update manifest: an approval that does not touch the file
+def upd(src,dst,m):
+    b=c2pa.Builder({'claim_generator_info':[{'name':'newsroom test','version':'0.1'}],'title':'Report','assertions':[{'label':'org.sgit.message','data':{'text':'Approved by Rui.'}}]});b.set_intent(c2pa.C2paBuilderIntent.UPDATE)
+    if os.path.exists(dst):os.remove(dst)
+    b.sign(G.signer(),m,open(src,'rb'),open(dst,'w+b'));j=json.loads(c2pa.Reader(m,open(dst,'rb')).json());print('update',dst,j['validation_state'],len(j['manifests']),os.path.getsize(src),'→',os.path.getsize(dst))
+for a in(('plain-signed.zip','up.zip','application/zip'),('card.png','up.png','image/png'),('both-ok.png','up3.png','image/png')):
+    try:upd(*a)
+    except Exception as e:print(a[1],'ERR',str(e)[:160])

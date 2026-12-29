@@ -1,0 +1,13 @@
+# can a signed PNG have a ZIP behind it with correct positions? sign once, see how far the ZIP moves, correct the positions first, sign again
+import sign as G,struct,zipfile,os,subprocess
+def shift(b,d):
+    o=bytearray(b);e=o.rfind(b'PK\5\6');n,=struct.unpack_from('<H',o,e+10);cd,=struct.unpack_from('<I',o,e+16);p=cd
+    for _ in range(n):
+        a,=struct.unpack_from('<I',o,p+42);struct.pack_into('<I',o,p+42,a+d);l=struct.unpack_from('<HHH',o,p+28);p+=46+sum(l)
+    struct.pack_into('<I',o,e+16,cd+d);return bytes(o)
+s=open('../pp/example.png','rb').read();d=0
+for i in range(4):
+    open('pre.png','wb').write(shift(s,d));G.sign('pre.png','both-ok.png','Report');n=os.path.getsize('both-ok.png')-len(s);print('pass',i,'moves',n);
+    if n==d:break
+    d=n
+z=open('both-ok.png','rb').read();e=z.rfind(b'PK\5\6');cd,=struct.unpack_from('<I',z,e+16);print('list is where it says',z[cd:cd+4]==b'PK\1\2');print(subprocess.run(['unzip','-t','both-ok.png'],capture_output=True,text=True).stderr[:200] or 'unzip: no warning')

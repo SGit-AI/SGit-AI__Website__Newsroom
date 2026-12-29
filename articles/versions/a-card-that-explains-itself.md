@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 1,618 | +20 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-card-that-explains-itself/v1.1.0.md) · [current](../a-card-that-explains-itself.md) |
-| **v1.0.1** | 2026-12-29 | patch | 1,598 | front matter only (the text is unchanged) | [`695941008`](https://github.com/SGit-AI/SGit-AI__Website/commit/695941008632a4bf6ab090599753189bd0cb6354) | [what changed](a-card-that-explains-itself/v1.0.1.md) |
-| **v1.0.0** | 2026-12-29 | published | 1,598 | first published | [`d7e7e38f7`](https://github.com/SGit-AI/SGit-AI__Website/commit/d7e7e38f7505122edcd9ddcf8dd125c1700eb406) |  |
+| **v1.1.0** | 2026-12-29 | minor | 1,618 | +20 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`c9a705cf9`](https://github.com/SGit-AI/SGit-AI__Website/commit/c9a705cf9c1d7b15ef12780ccf18a47e01710e86) | [what changed](a-card-that-explains-itself/v1.1.0.md) · [current](../a-card-that-explains-itself.md) |
+| **v1.0.1** | 2026-12-29 | patch | 1,598 | front matter only (the text is unchanged) | [`ce14fd3d9`](https://github.com/SGit-AI/SGit-AI__Website/commit/ce14fd3d9da8c936237e956b41c66573d5dc90cb) | [what changed](a-card-that-explains-itself/v1.0.1.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,598 | first published | [`b1a0109de`](https://github.com/SGit-AI/SGit-AI__Website/commit/b1a0109dec54c37debdc518725a38dd503cc8247) |  |
 
 [← Back to the article](../a-card-that-explains-itself.md) · [All articles](../index.md)
 

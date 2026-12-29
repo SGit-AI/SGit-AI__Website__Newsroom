@@ -1,0 +1,5 @@
+import fs from 'fs';import{read,pem}from'./small.mjs'
+const R=f=>new Uint8Array(fs.readFileSync(f)),U='PICTURES/',T=pem(fs.readFileSync('tl/C2PA-TRUST-LIST.pem','utf8'));console.log('anchors',T.length)
+for(const f of[U+'chatgpt.png',U+'chatgpt.png','card.png','card2.png','whale2.png','w-whale-2.png','w-parcel-2.png','shake-signed.jpg','a-signed.webp','plain-signed.zip','up.png','browser.png',U+'chatgpt.png','note.txt']){try{const t=performance.now(),r=await read(R(f),T);console.log(f.split('/').pop(),r&&r.map(m=>`${m.signer.name} | list: ${m.listed} | ${m.bad} ${m.open||''}`),Math.round(performance.now()-t)+'ms')}catch(e){console.log(f,'ERR',e.message)}}
+// every single bit counts? 400 random bits in the file
+const c=R('w-towers-2.png');let miss=0;for(let i=0;i<400;i++){const b=c.slice(),k=Math.floor(Math.random()*b.length);b[k]^=1<<Math.floor(Math.random()*8);let ok=false;try{const r=await read(b);ok=!!r&&r.every(m=>!m.bad.length&&!m.open)}catch{}if(ok){miss++;console.log('not seen at',k)}}console.log('400 changed bits, not seen:',miss)

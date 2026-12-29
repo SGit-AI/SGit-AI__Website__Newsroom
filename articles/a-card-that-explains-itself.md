@@ -142,6 +142,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-card-
 
 ### Continued by
 
+- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](content-credentials-debriefed.md) A picture can carry a signed record of who made it. We tried the open format behind it, and made a reader and a writer of 7 KB.
 - [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](the-label-and-the-parcel.md) A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.
 
 [All articles](index.md) · [All graphs](graphs.md)

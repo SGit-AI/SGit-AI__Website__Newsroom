@@ -139,6 +139,10 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#the-lab
 - [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md) A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](a-card-that-explains-itself.md) Five lines on a picture tell an agent how to read the message in it. ChatGPT made three such cards, and eight new agents tried ours and its own.
 
+### Continued by
+
+- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](content-credentials-debriefed.md) A picture can carry a signed record of who made it. We tried the open format behind it, and made a reader and a writer of 7 KB.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 769 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=769)
