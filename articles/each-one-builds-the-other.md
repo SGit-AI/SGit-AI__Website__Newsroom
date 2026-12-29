@@ -10,7 +10,7 @@
 
 # Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/each-one-builds-the-other.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandatesgit-sendagent-behaviour-policylicence-to-operatehooksskillssignaturesdistributionclaude-codevaultstoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/each-one-builds-the-other.md) · [newsroom v0.15.11](https://newsroom.sgit.ai/admin/versions.html) · riskmandatesgit-sendagent-behaviour-policylicence-to-operatehooksskillssignaturesdistributionclaude-codevaultstoolsarticle
 
 ***Abstract:** RiskMandate says what an agent may do, and that is how we built SGit Send with agents. Now it goes the other way. The pictures that we made for SGit Send solve things that RiskMandate had open: how a policy gets to you, who signed it, which part is only for you, and how your answer comes back. There is a real policy in a picture that you can open, with its hook inside.*
 

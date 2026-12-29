@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: RiskMandate says what an agent may do, and that is how we built SGit Send with agents. Now it goes the other way. The pictures that we made for SGit Send solve things that RiskMandate had open: how a policy gets to you, who signed it, which part is only for you, and how your answer comes back. There is a real policy in a picture that you can open, with its hook inside.
-version: v999.0.0
+version: v0.15.11
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, sgit-send, agent-behaviour-policy, licence-to-operate, hooks, skills, signatures, distribution, claude-code, vaults, tools, article
 status: published
