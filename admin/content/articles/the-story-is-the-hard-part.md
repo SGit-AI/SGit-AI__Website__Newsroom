@@ -1,5 +1,5 @@
 ---
-title: "The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"
+title: The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back
 date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html

@@ -1,4 +1,4 @@
-# "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them", sgit.ai
+# Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them, sgit.ai
 
 > While we built SGit Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after SGit Send.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"
+[Home](../index.md) / [Articles](index.md) / Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them
 
-# "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"
+# Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.2.0, 5 versions](versions/applications-with-no-back-end.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · architectureno-back-endsendidentitypublic-keyspasskeysgoogle-drivevaultslocal-storageagentscliarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.3.0, 6 versions](versions/applications-with-no-back-end.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · architectureno-back-endsendidentitypublic-keyspasskeysgoogle-drivevaultslocal-storageagentscliarticle
 
 ***Abstract:** While we built SGit Send, we ended up with the parts of a new type of application. It has a login, an identity, files and secrets, and it has no back end of ours. There are three places to keep things: the browser, the person's own Google Drive, and an encrypted vault. There are two kinds of account: one that lives in this browser and can end tonight, and one that follows you to every device. The first one is also a very good way to give an AI agent a short-lived identity. This is the design, what works today and what does not, and where I think that it goes after SGit Send.*
 
@@ -133,8 +133,8 @@ Site & engineeringVaults & method[This article as a graph →](graphs.md#applica
 
 ### Continued by
 
-- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- [One person, many identities: choose who you are in each tab, and keep each identity where you want](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
+- [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -55,8 +55,358 @@
   ],
   "articles": [
     {
+      "slug": "what-survives-in-a-picture",
+      "title": "Research: what survives in a picture. Nine places, fifteen copies, and what agents find",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-survives-in-a-picture.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-survives-in-a-picture.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-survives-in-a-picture.webp",
+      "teaser": "Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "research",
+        "pictures",
+        "metadata",
+        "steganography",
+        "exif",
+        "xmp",
+        "png",
+        "jpeg",
+        "webp",
+        "agents",
+        "c2pa",
+        "article"
+      ],
+      "links_out": [
+        "what-can-a-picture-tell-an-agent"
+      ],
+      "links_in": [
+        "what-can-a-picture-tell-an-agent"
+      ],
+      "figures": [
+        {
+          "file": "mt-survive.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-survive.webp",
+          "caption": "Fifteen copies of six files, and what was still there.",
+          "kind": "1700"
+        },
+        {
+          "file": "mt-room.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-room.webp",
+          "caption": "How much fits. Each step to the right is ten times more.",
+          "kind": "1700"
+        }
+      ],
+      "graph": {
+        "slug": "what-survives-in-a-picture",
+        "teaser": "Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "What a file carries next to the picture is large and is lost with the first copy, and what is in the pixels is small and survives.",
+        "nodes": [
+          {
+            "id": "room",
+            "label": "How much fits",
+            "kind": "concept",
+            "summary": "From 40 bytes to 100 MB."
+          },
+          {
+            "id": "copies",
+            "label": "Fifteen copies",
+            "kind": "method",
+            "summary": "Five programs and a browser."
+          },
+          {
+            "id": "png",
+            "label": "PNG to PNG loses the notes",
+            "kind": "claim",
+            "summary": "With all five programs."
+          },
+          {
+            "id": "faint",
+            "label": "40 faint bytes",
+            "kind": "example",
+            "summary": "14 of 15 copies."
+          },
+          {
+            "id": "sees",
+            "label": "Which command shows a note",
+            "kind": "method",
+            "summary": "file, strings, and others."
+          },
+          {
+            "id": "sight",
+            "label": "6 pixels, and 3 steps of 256",
+            "kind": "example",
+            "summary": "An agent read it."
+          },
+          {
+            "id": "c2pa",
+            "label": "Content Credentials",
+            "kind": "example",
+            "summary": "Signed data, a watermark and a fingerprint."
+          },
+          {
+            "id": "open",
+            "label": "The open questions",
+            "kind": "question",
+            "summary": "The apps come first."
+          }
+        ],
+        "edges": [
+          {
+            "from": "copies",
+            "to": "png",
+            "rel": "leads-to"
+          },
+          {
+            "from": "copies",
+            "to": "faint",
+            "rel": "leads-to"
+          },
+          {
+            "from": "room",
+            "to": "copies",
+            "rel": "leads-to"
+          },
+          {
+            "from": "faint",
+            "to": "c2pa",
+            "rel": "compared-with"
+          },
+          {
+            "from": "sees",
+            "to": "sight",
+            "rel": "extends"
+          },
+          {
+            "from": "faint",
+            "to": "open",
+            "rel": "leads-to"
+          },
+          {
+            "from": "copies",
+            "to": "sees",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "what-can-a-picture-tell-an-agent",
+            "new-in-sgit-send-and-the-gaps-for-agents",
+            "a-secret-in-a-picture-interview"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The file has a lot of room, and it is fragile.",
+            "why": "The first result."
+          },
+          {
+            "text": "Hidden is not encrypted.",
+            "why": "The limit."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "what-can-a-picture-tell-an-agent",
+      "title": "What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-can-a-picture-tell-an-agent.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-can-a-picture-tell-an-agent.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-can-a-picture-tell-an-agent.webp",
+      "teaser": "We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?",
+      "topics": [
+        "agents-and-policy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "agents",
+        "pictures",
+        "metadata",
+        "steganography",
+        "encryption",
+        "send",
+        "prompt-injection",
+        "jpeg",
+        "png",
+        "tools",
+        "article"
+      ],
+      "links_out": [
+        "new-in-sgit-send-and-the-gaps-for-agents",
+        "what-survives-in-a-picture"
+      ],
+      "links_in": [
+        "what-survives-in-a-picture",
+        "new-in-sgit-send-and-the-gaps-for-agents"
+      ],
+      "figures": [
+        {
+          "file": "mt-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-hero.webp",
+          "caption": "The places in a picture, and the two roads that it can take. Made with Nano Banana Pro.",
+          "kind": "figure"
+        },
+        {
+          "file": "mt-room.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-room.webp",
+          "caption": "How much fits in each place.",
+          "kind": "1700"
+        },
+        {
+          "file": "mt-survive.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-survive.webp",
+          "caption": "Fifteen copies, and what was still there.",
+          "kind": "1700"
+        },
+        {
+          "file": "mt-tool.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/mt-tool.webp",
+          "caption": "The tool, after it made a picture and read it again.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-can-a-picture-tell-an-agent",
+        "teaser": "We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?",
+        "topics": [
+          "agents-and-policy",
+          "site-and-engineering"
+        ],
+        "core_idea": "A clue for an agent belongs in two places, in words on the picture for the model that only sees pixels, and in the file for the agent that can open it.",
+        "nodes": [
+          {
+            "id": "clue",
+            "label": "A clue for the agent",
+            "kind": "concept",
+            "summary": "Where to look, and no orders."
+          },
+          {
+            "id": "file",
+            "label": "Notes in the file",
+            "kind": "concept",
+            "summary": "A lot of room, and fragile."
+          },
+          {
+            "id": "pixels",
+            "label": "Cells in the pixels",
+            "kind": "concept",
+            "summary": "Little room, and strong."
+          },
+          {
+            "id": "eye",
+            "label": "The eye and the hand",
+            "kind": "claim",
+            "summary": "The model sees pixels, and a program sees the file."
+          },
+          {
+            "id": "test",
+            "label": "Seven new agents",
+            "kind": "example",
+            "summary": "All gave the exact text."
+          },
+          {
+            "id": "own",
+            "label": "A picture with its own manual",
+            "kind": "example",
+            "summary": "Read with no web."
+          },
+          {
+            "id": "rules",
+            "label": "Rules for honest notes",
+            "kind": "method",
+            "summary": "Say where, and let people know."
+          },
+          {
+            "id": "tool",
+            "label": "The tool",
+            "kind": "artefact",
+            "summary": "Nine places, and what came through."
+          },
+          {
+            "id": "apps",
+            "label": "What do the real apps do?",
+            "kind": "question",
+            "summary": "Not measured yet."
+          }
+        ],
+        "edges": [
+          {
+            "from": "file",
+            "to": "clue",
+            "rel": "extends"
+          },
+          {
+            "from": "pixels",
+            "to": "clue",
+            "rel": "extends"
+          },
+          {
+            "from": "eye",
+            "to": "clue",
+            "rel": "leads-to"
+          },
+          {
+            "from": "clue",
+            "to": "test",
+            "rel": "leads-to"
+          },
+          {
+            "from": "test",
+            "to": "own",
+            "rel": "extends"
+          },
+          {
+            "from": "clue",
+            "to": "rules",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tool",
+            "to": "apps",
+            "rel": "leads-to"
+          },
+          {
+            "from": "test",
+            "to": "tool",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "new-in-sgit-send-and-the-gaps-for-agents",
+            "the-cloud-is-the-message",
+            "the-picture-is-the-label"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "An agent has two ways to look at a picture, and they see different things.",
+            "why": "The eye and the hand."
+          },
+          {
+            "text": "It says where, and not what to do.",
+            "why": "The first rule."
+          }
+        ]
+      }
+    },
+    {
       "slug": "new-in-sgit-send-and-the-gaps-for-agents",
-      "title": "\"What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later\"",
+      "title": "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later",
       "date": "2026-12-29",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/new-in-sgit-send-and-the-gaps-for-agents.html",
@@ -85,9 +435,11 @@
         "send-0-2-the-first-release",
         "one-person-many-identities",
         "the-cloud-is-the-message",
+        "what-can-a-picture-tell-an-agent",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures"
       ],
       "links_in": [
+        "what-can-a-picture-tell-an-agent",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
         "send-0-2-the-first-release"
       ],
@@ -230,7 +582,7 @@
     },
     {
       "slug": "a-brief-for-a-repo-and-a-skill-to-send-pictures",
-      "title": "\"A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted\"",
+      "title": "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.html",
@@ -421,7 +773,7 @@
     },
     {
       "slug": "security-that-people-can-use",
-      "title": "\"Security that people can use: a secret looks just like the lunch menu, and that is a design problem\"",
+      "title": "Security that people can use: a secret looks just like the lunch menu, and that is a design problem",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/security-that-people-can-use.html",
@@ -620,7 +972,7 @@
     },
     {
       "slug": "a-picture-that-carries-knowledge",
-      "title": "\"A picture that carries knowledge: the graph, the meaning of the words, and every version before it\"",
+      "title": "A picture that carries knowledge: the graph, the meaning of the words, and every version before it",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/a-picture-that-carries-knowledge.html",
@@ -827,7 +1179,7 @@
     },
     {
       "slug": "v0-14-what-we-learned",
-      "title": "\"What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run\"",
+      "title": "What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/v0-14-what-we-learned.html",
@@ -1032,7 +1384,7 @@
     },
     {
       "slug": "v0-14-in-numbers",
-      "title": "\"v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days\"",
+      "title": "v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/v0-14-in-numbers.html",
@@ -1236,7 +1588,7 @@
     },
     {
       "slug": "the-picture-is-the-label",
-      "title": "\"The picture is the label: data classification that you can see, compare and check, with a prototype to try\"",
+      "title": "The picture is the label: data classification that you can see, compare and check, with a prototype to try",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/the-picture-is-the-label.html",
@@ -1440,7 +1792,7 @@
     },
     {
       "slug": "what-could-an-encrypted-picture-look-like",
-      "title": "\"What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones\"",
+      "title": "What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/what-could-an-encrypted-picture-look-like.html",
@@ -1682,7 +2034,7 @@
     },
     {
       "slug": "two-people-start-with-a-picture",
-      "title": "\"Two people start with a picture: how to share files with no server of ours, and keep the security out of sight\"",
+      "title": "Two people start with a picture: how to share files with no server of ours, and keep the security out of sight",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/two-people-start-with-a-picture.html",
@@ -1863,7 +2215,7 @@
     },
     {
       "slug": "here-are-my-keys",
-      "title": "\"Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable\"",
+      "title": "Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/here-are-my-keys.html",
@@ -2132,7 +2484,7 @@
     },
     {
       "slug": "my-article-became-the-rules",
-      "title": "\"My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found\"",
+      "title": "My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found",
       "date": "2026-12-28",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/my-article-became-the-rules.html",
@@ -2315,7 +2667,7 @@
     },
     {
       "slug": "one-person-many-identities",
-      "title": "\"One person, many identities: choose who you are in each tab, and keep each identity where you want\"",
+      "title": "One person, many identities: choose who you are in each tab, and keep each identity where you want",
       "date": "2026-12-27",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/one-person-many-identities.html",
@@ -2530,7 +2882,7 @@
     },
     {
       "slug": "the-paths-not-taken",
-      "title": "\"The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right\"",
+      "title": "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right",
       "date": "2026-12-27",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/the-paths-not-taken.html",
@@ -2734,7 +3086,7 @@
     },
     {
       "slug": "the-cloud-is-the-message",
-      "title": "\"The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot\"",
+      "title": "The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot",
       "date": "2026-12-26",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/the-cloud-is-the-message.html",
@@ -2930,7 +3282,7 @@
     },
     {
       "slug": "six-days-of-github-issues",
-      "title": "\"Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not\"",
+      "title": "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not",
       "date": "2026-12-26",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/six-days-of-github-issues.html",
@@ -3128,7 +3480,7 @@
     },
     {
       "slug": "send-0-2-the-first-release",
-      "title": "\"Send has its first release: put a file, a folder or a password in a picture, and send it in any chat\"",
+      "title": "Send has its first release: put a file, a folder or a password in a picture, and send it in any chat",
       "date": "2026-12-26",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/send-0-2-the-first-release.html",
@@ -3334,7 +3686,7 @@
     },
     {
       "slug": "applications-with-no-back-end",
-      "title": "\"Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them\"",
+      "title": "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them",
       "date": "2026-12-26",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/applications-with-no-back-end.html",
@@ -3528,7 +3880,7 @@
     },
     {
       "slug": "the-story-is-the-hard-part",
-      "title": "\"The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back\"",
+      "title": "The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back",
       "date": "2026-12-24",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/the-story-is-the-hard-part.html",
@@ -3717,7 +4069,7 @@
     },
     {
       "slug": "start-with-the-use-case",
-      "title": "\"Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it\"",
+      "title": "Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it",
       "date": "2026-12-24",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/start-with-the-use-case.html",
@@ -3928,7 +4280,7 @@
     },
     {
       "slug": "send-it-to-somebody",
-      "title": "\"Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it\"",
+      "title": "Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it",
       "date": "2026-12-24",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/send-it-to-somebody.html",
@@ -4132,7 +4484,7 @@
     },
     {
       "slug": "a-free-service-anybody-can-copy",
-      "title": "\"A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese\"",
+      "title": "A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese",
       "date": "2026-12-24",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/a-free-service-anybody-can-copy.html",
@@ -4324,7 +4676,7 @@
     },
     {
       "slug": "start-with-the-incidents",
-      "title": "\"Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place\"",
+      "title": "Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/start-with-the-incidents.html",
@@ -4496,7 +4848,7 @@
     },
     {
       "slug": "insurance-for-every-agent",
-      "title": "\"Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last\"",
+      "title": "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/insurance-for-every-agent.html",
@@ -4694,7 +5046,7 @@
     },
     {
       "slug": "four-accounts-one-list",
-      "title": "\"Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next\"",
+      "title": "Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/four-accounts-one-list.html",
@@ -4887,7 +5239,7 @@
     },
     {
       "slug": "dear-github-a-key-for-every-agent",
-      "title": "\"Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site\"",
+      "title": "Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/dear-github-a-key-for-every-agent.html",
@@ -5172,7 +5524,7 @@
     },
     {
       "slug": "a-wedding-and-an-open-door",
-      "title": "\"A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses\"",
+      "title": "A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses",
       "date": "2026-12-23",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/a-wedding-and-an-open-door.html",
@@ -14558,7 +14910,7 @@
     },
     {
       "slug": "be-there-to-catch-the-fall",
-      "title": "\"Be there to catch the fall: Suno blinks, ACE Music plays Mozart\"",
+      "title": "Be there to catch the fall: Suno blinks, ACE Music plays Mozart",
       "date": "2026-12-17",
       "updated": "",
       "url": "https://newsroom.sgit.ai/articles/be-there-to-catch-the-fall.html",

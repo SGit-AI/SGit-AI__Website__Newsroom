@@ -1,4 +1,4 @@
-# "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last", sgit.ai
+# Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last, sgit.ai
 
 > Craig A. Linton wrote that underwriting individual AI agents would be like underwriting individual spreadsheets. There are thousands, they depend on each other and they change all the time, so an insurer has to look at the whole system. I agree with the facts and I arrive at the other end. The size and the quantity of agents are the reason why each of them needs its own insurance. And yes, I think that spreadsheets and apps should have it too, and one day will, once we have the platforms and the workflows for it. This reply looks at the report behind the post, at an insurer that issued 6,699 million policies in six months, at what spreadsheets have already cost, and at what has to exist before any of this works.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"
+[Home](../index.md) / [Articles](index.md) / Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last
 
-# "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"
+# Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.0.0](versions/insurance-for-every-agent.md) · [newsroom v0.14.396](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingagentsspreadsheetsmetrriskmandatebehaviour-policieslicence-to-operatearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-23 · [article v1.1.0, 2 versions](versions/insurance-for-every-agent.md) · [newsroom v0.14.396](https://newsroom.sgit.ai/admin/versions.html) · insuranceinsuring-agentsunderwritingagentsspreadsheetsmetrriskmandatebehaviour-policieslicence-to-operatearticle
 
 ***Abstract:** Craig A. Linton wrote that underwriting individual AI agents would be like underwriting individual spreadsheets. There are thousands, they depend on each other and they change all the time, so an insurer has to look at the whole system. I agree with the facts and I arrive at the other end. The size and the quantity of agents are the reason why each of them needs its own insurance. And yes, I think that spreadsheets and apps should have it too, and one day will, once we have the platforms and the workflows for it. This reply looks at the report behind the post, at an insurer that issued 6,699 million policies in six months, at what spreadsheets have already cost, and at what has to exist before any of this works.*
 
@@ -172,7 +172,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#insura
 ### Builds on
 
 - [The citizen developer is good news: the spreadsheet grown up, the best briefs ever written, and the handover from explorers to villagers and town planners that makes them last](the-citizen-developer.md) The citizen developer is the spreadsheet grown up: the best briefs ever written, handed to villagers and town planners, carried in versioned vaults.
-- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
+- [Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site](dear-github-a-key-for-every-agent.md) GitHub has tokens, rules, budgets and signed builds. The identity of an agent, signed by its owner, is what is missing.
 - [A payout for every row: underwriting an agent behaviour policy, where each risk it names has its own limit, each enforced control lowers the premium, and what it does not name is not covered](a-payout-for-every-row.md) Underwriting an agent behaviour policy row by row: a limit per named risk, a lower premium per enforced control, and no cover for what is not named.
 - [Who carries the risk: the companies already insuring AI agents, the parts an insurer for agent behaviour policies would need, and why the first one starts as a managing agent on someone else's capital](who-carries-the-risk.md) Who already insures AI agents, the four parts an insurer for behaviour policies needs, why capital matters, and why the first one starts as a managing agent.
 - [Redberry, a tech debrief: insurance for AI agents priced one agent at a time, six controls that only count when the system enforces them, a living risk score, and where it meets our behaviour policies](redberry-debriefed.md) Redberry insures AI agents one at a time, credits only controls the system enforces and watches for drift; where that meets our behaviour policies.

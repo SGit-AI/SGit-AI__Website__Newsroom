@@ -1,5 +1,5 @@
 ---
-title: "One person, many identities: choose who you are in each tab, and keep each identity where you want"
+title: One person, many identities: choose who you are in each tab, and keep each identity where you want
 date: 2026-12-27
 author: Dinis Cruz
 author_url: /about/index.html

@@ -1,5 +1,5 @@
 ---
-title: "The picture is the label: data classification that you can see, compare and check, with a prototype to try"
+title: The picture is the label: data classification that you can see, compare and check, with a prototype to try
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

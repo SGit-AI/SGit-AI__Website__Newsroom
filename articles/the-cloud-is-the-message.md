@@ -1,4 +1,4 @@
-# "The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot", sgit.ai
+# The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot, sgit.ai
 
 > Today I posted four pictures on LinkedIn, and each one has a message inside. It is not hidden behind the drawing, it is the drawing. The cloud under the rocket, the water of a lake, the petals of a flower and the ribbons of a double helix are made of coloured squares, and the squares are the encrypted text. A screenshot is enough to read them. Here are the four pictures, so that you can try it from this page, how it works, what we did to them until they stopped working, and what I would use this for.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"
+[Home](../index.md) / [Articles](index.md) / The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot
 
-# "The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"
+# The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.1.0, 3 versions](versions/the-cloud-is-the-message.md) · [newsroom v0.14.405](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpictureslinkedingreetingspublic-keysagentsdesigndemoarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.2.0, 4 versions](versions/the-cloud-is-the-message.md) · [newsroom v0.14.405](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpictureslinkedingreetingspublic-keysagentsdesigndemoarticle
 
 ***Abstract:** Today I posted four pictures on LinkedIn, and each one has a message inside. It is not hidden behind the drawing, it is the drawing. The cloud under the rocket, the water of a lake, the petals of a flower and the ribbons of a double helix are made of coloured squares, and the squares are the encrypted text. A screenshot is enough to read them. Here are the four pictures, so that you can try it from this page, how it works, what we did to them until they stopped working, and what I would use this for.*
 
@@ -122,16 +122,16 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 ### Builds on
 
-- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- [Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
+- [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 ### Continued by
 
-- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
-- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
-- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
-- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
+- [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+- [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
+- [What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
+- [Two people start with a picture: how to share files with no server of ours, and keep the security out of sight](two-people-start-with-a-picture.md) Ana drops a photo, Rui answers with a file, and the keys, the outboxes and the receipts happen underneath.
+- [The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

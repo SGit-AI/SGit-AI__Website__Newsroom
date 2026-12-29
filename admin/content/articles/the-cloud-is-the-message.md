@@ -1,5 +1,5 @@
 ---
-title: "The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"
+title: The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot
 date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html

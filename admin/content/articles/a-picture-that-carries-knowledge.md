@@ -1,5 +1,5 @@
 ---
-title: "A picture that carries knowledge: the graph, the meaning of the words, and every version before it"
+title: A picture that carries knowledge: the graph, the meaning of the words, and every version before it
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

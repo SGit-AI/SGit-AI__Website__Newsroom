@@ -143,7 +143,7 @@ Vaults & methodStartups & strategyNews & evidence[This article as a graph →](g
 
 ### Builds on
 
-- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
+- [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
 - [A secret is a QR code and a link to a public key: the workflow the QR experiment opens, who else already does this, and a format to share](a-secret-is-a-qr-code.md) Send a QR code and a link to a public key: the workflow the QR experiment opens, who already does this, and a format to share.
@@ -154,7 +154,7 @@ Vaults & methodStartups & strategyNews & evidence[This article as a graph →](g
 
 ### Continued by
 
-- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
+- [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](start-with-the-use-case.md) People ask how to receive something safely from a client. So lead with a drop box that fits on any website, and go first ourselves.
 - [How our agents trust each other, measured on what is running now: a key pair for every agent, its public half published in its repository, commits, messages and decisions signed, signatures checked before anyone acts, secrets sealed to a published key, licences signed by other agents, and the code signing we have not finished](how-our-agents-trust-each-other.md) Our agents authenticate each other with their own keys, published in their repositories. Measured today: 596 key files, 289 signed commits here, 42 licences.
 - [Sealed, on send.sgit.ai: a brief for sharing secrets between people and agents with public keys, in the browser, from static files and no server at all, with the controls we can add, a workflow to build it, and pay-per-use billing that only asks after the value](sealed-on-send.md) Secrets sealed to a public key in the browser, from static files and no server, priced by what people choose to pay after using it.
 

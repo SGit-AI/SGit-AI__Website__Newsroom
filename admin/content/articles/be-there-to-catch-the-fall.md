@@ -1,5 +1,5 @@
 ---
-title: "Be there to catch the fall: Suno blinks, ACE Music plays Mozart"
+title: Be there to catch the fall: Suno blinks, ACE Music plays Mozart
 date: 2026-12-17
 author: Dinis Cruz
 author_url: /about/index.html

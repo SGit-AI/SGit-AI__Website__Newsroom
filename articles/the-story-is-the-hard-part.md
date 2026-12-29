@@ -1,4 +1,4 @@
-# "The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back", sgit.ai
+# The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back, sgit.ai
 
 > A friend told me that he started Toy Story 5 and did not finish it, because for him the story wasn't there. It made me think about the early computer-animated films, the ones that we still watch, and about what happened when making pictures became cheaper than having something to say. I checked my own opinion against the numbers, and some of it did not hold, so that is here too. What did hold is this. The films that we remember were bad first, and somebody was allowed to hear it and do it again. AI video makes that second go cheap, for a lot more people. It does not give anybody a story, and I think that is the good news.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"
+[Home](../index.md) / [Articles](index.md) / The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back
 
-# "The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"
+# The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.1.0, 3 versions](versions/the-story-is-the-hard-part.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · filmstorytellingcreativityai-videopixartoy-storyfeedback-loopsaccessibilitymusicarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-24 · [article v1.2.0, 4 versions](versions/the-story-is-the-hard-part.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · filmstorytellingcreativityai-videopixartoy-storyfeedback-loopsaccessibilitymusicarticle
 
 ***Abstract:** A friend told me that he started Toy Story 5 and did not finish it, because for him the story wasn't there. It made me think about the early computer-animated films, the ones that we still watch, and about what happened when making pictures became cheaper than having something to say. I checked my own opinion against the numbers, and some of it did not hold, so that is here too. What did hold is this. The films that we remember were bad first, and somebody was allowed to hear it and do it again. AI video makes that second go cheap, for a lot more people. It does not give anybody a story, and I think that is the good news.*
 

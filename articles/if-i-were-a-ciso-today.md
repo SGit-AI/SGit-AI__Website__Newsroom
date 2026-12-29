@@ -130,7 +130,7 @@ Agents & policyStartups & strategyNews & evidence[This article as a graph →](g
 
 ### Continued by
 
-- ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](start-with-the-incidents.md) A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.
+- [Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place](start-with-the-incidents.md) A new CISO at a company of 400 people: set up an incident response team, and let the incidents that already happen set the order.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

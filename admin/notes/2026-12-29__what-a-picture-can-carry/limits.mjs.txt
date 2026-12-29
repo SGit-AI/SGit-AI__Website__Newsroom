@@ -1,0 +1,11 @@
+import {createRequire} from 'module';import fs from 'fs';import {spawnSync} from 'child_process';import * as C from './tool/carry.mjs'
+const {chromium}=createRequire('/')('playwright');const br=await chromium.launch(),pg=await br.newPage();fs.mkdirSync('c',{recursive:true})
+const sv=(await import('http')).createServer((q,r)=>{if(q.url==='/a.html'){r.setHeader('content-type','text/html');return r.end('<p>')}fs.createReadStream('c'+q.url).on('error',()=>r.end()).pipe(r)}).listen(+process.argv[3]);await pg.goto('http://127.0.0.1:'+process.argv[3]+'/a.html')
+const M=1e6
+for(const k of['png','jpeg','webp'])for(const w of C.FILE[k])for(const n of (process.argv[2]===k?[1000,65000,65533,1.5*M,20*M,100*M]:[])){
+ const b=new Uint8Array(fs.readFileSync('o0.'+k));let r;try{r=C.put(b,{[w]:'x'.repeat(n-4)+'last'})}catch(e){console.log(k,w,n,'cannot:',e.message);break}
+ const f=`c/${k}-${w}-${n}.${k}`;fs.writeFileSync(f,r);const back=C.get(r)[w]?.endsWith('xlast')
+ const py=spawnSync('python3',['-c',"from PIL import Image;import sys;i=Image.open(sys.argv[1]);i.load();print('ok')",f],{encoding:'utf8'}),im=spawnSync('identify',[f],{encoding:'utf8'})
+ const web=await pg.evaluate(async u=>{const i=new Image;i.src=u;try{await i.decode();return i.naturalWidth}catch(e){return 'no'}},'http://127.0.0.1:'+process.argv[3]+'/'+f.split('/').pop())
+ console.log(k,w,n,'back',back,'pillow',py.stdout.trim()||py.stderr.trim().split('\n').pop().slice(0,80),'magick',im.status===0?'ok':im.stderr.slice(0,90).trim(),'chromium',web);fs.rmSync(f)}
+await br.close();sv.close()

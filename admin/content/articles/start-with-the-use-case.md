@@ -1,5 +1,5 @@
 ---
-title: "Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"
+title: Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it
 date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html

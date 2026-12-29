@@ -1,0 +1,49 @@
+import {createRequire} from 'module';import fs from 'fs';import {execFileSync as X} from 'child_process'
+const require=createRequire('WORK/node/node_modules/x.js');const sharp=require('sharp')
+import * as C from './tool/carry.mjs'
+const {chromium}=createRequire('/')('playwright')
+export const raw=async b=>{const {data,info}=await sharp(b,{limitInputPixels:false}).ensureAlpha().raw().toBuffer({resolveWithObject:true});return{width:info.width,height:info.height,data:new Uint8ClampedArray(data)}}
+const im=p=>sharp(Buffer.from(p.data.buffer,p.data.byteOffset,p.data.length),{raw:{width:p.width,height:p.height,channels:4}})
+const U='https://send.sgit.ai/agents/read/',t=k=>`${k}: ${U}`
+const FT={text:t('text'),exif:t('exif'),xmp:t('xmp'),own:t('own'),end:t('end')}
+const src={}
+for(const n of ['card','art']){
+  let p=await raw(n+'.png');p=C.cellsPut(p,t('cells'));C.faintPut(p,t('faint'))
+  const j=await im(p).removeAlpha().jpeg({quality:92,chromaSubsampling:'4:4:4'}).toBuffer(),w=await im(p).removeAlpha().webp({quality:92}).toBuffer()
+  C.lastPut(p,t('last'));const g=await im(p).removeAlpha().png().toBuffer()
+  const x=Buffer.from
+  for(const [k,b] of [['png',g],['jpeg',j],['webp',w]]){const f={...FT};if(k==='webp')delete f.text;src[n+'.'+k]=x(C.put(new Uint8Array(b),f))}
+}
+fs.mkdirSync('o',{recursive:true});for(const k in src)fs.writeFileSync('o/'+k,src[k])
+const br=await chromium.launch(),pg=await br.newPage({viewport:{width:900,height:1300}});await pg.goto('about:blank')
+const canvas=(b,k,ty,q,w)=>pg.evaluate(async([d,k,ty,q,w])=>{const i=new Image;i.src='data:image/'+k+';base64,'+d;await i.decode();const c=document.createElement('canvas'),s=w?Math.min(1,w/i.width):1;c.width=i.width*s;c.height=Math.round(i.height*s);const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(i,0,0,c.width,c.height);return c.toDataURL(ty,q).split(',')[1]},[b.toString('base64'),k,ty,q,w]).then(s=>Buffer.from(s,'base64'))
+const PY=`import sys,io
+from PIL import Image
+i=Image.open(sys.argv[1]);i.save(sys.argv[2],**eval(sys.argv[3]))`
+let N=0
+const viaFile=(b,k,ext,f)=>{const a=`WORK/mt/o/t${N++}`;fs.writeFileSync(a+'.'+k,b);f(a+'.'+k,a+'_o.'+ext);const r=fs.readFileSync(a+'_o.'+ext);fs.rmSync(a+'.'+k);fs.rmSync(a+'_o.'+ext);return r}
+const long=(b,w,q)=>sharp(b).resize(w,w,{fit:'inside',withoutEnlargement:true}).jpeg({quality:q}).toBuffer()
+const T=[
+['Same file, not touched',b=>b],
+['Opened and saved, Pillow',(b,k)=>viaFile(b,k,k,(a,o)=>X('python3',['-c',PY,a,o,k==='png'?'{}':'{"quality":90}']))],
+['Opened and saved, ImageMagick',(b,k)=>viaFile(b,k,k,(a,o)=>X('convert',[a,o]))],
+['Opened and saved, sharp',(b,k)=>sharp(b)[k]().toBuffer()],
+['Opened and saved, ffmpeg',(b,k)=>viaFile(b,k,k==='jpeg'?'jpg':k,(a,o)=>X('ffmpeg',['-v','error','-y','-i',a,...(k==='webp'?['-frames:v','1']:[]),o]))],
+['Copied in a browser, as PNG',(b,k)=>canvas(b,k,'image/png')],
+['ImageMagick, to JPEG 85',(b,k)=>viaFile(b,k,'jpg',(a,o)=>X('convert',[a,'-quality','85',o]))],
+['JPEG 90, same size',b=>sharp(b).jpeg({quality:90}).toBuffer()],
+['JPEG 75, long side 1600',b=>long(b,1600,75)],
+['JPEG 70, long side 1280',b=>long(b,1280,70)],
+['JPEG 70, long side 800',b=>long(b,800,70)],
+['WebP 75, long side 1280',b=>sharp(b).resize(1280,1280,{fit:'inside',withoutEnlargement:true}).webp({quality:75}).toBuffer()],
+['Twice: 1600 at 75, then 1280 at 70',async b=>long(await long(b,1600,75),1280,70)],
+['A small one: JPEG 60, long side 480',b=>long(b,480,60)],
+['A screenshot, shown 700 wide',async(b,k)=>{await pg.setContent(`<body style="margin:0"><img style="width:700px;display:block" src="data:image/${k};base64,${b.toString('base64')}">`);await pg.waitForTimeout(150);return pg.locator('img').screenshot()}],
+['GIF, 256 colours',b=>sharp(b).gif().toBuffer()],
+['Cropped, 12 pixels on each side',async b=>{const m=await sharp(b).metadata();return sharp(b).extract({left:12,top:12,width:m.width-24,height:m.height-24}).png().toBuffer()}],
+]
+const K=['text','exif','xmp','own','end','last','faint','cells'],R=[]
+for(const s in src)for(const [name,f] of T){const k=s.split('.')[1];let g={},e='',z=0;try{const o=await f(src[s],k);z=o.length;g=C.read(new Uint8Array(o),await raw(o))}catch(x){e=String(x.message).slice(0,90)}
+ R.push({s,name,got:K.filter(x=>g[x]===t(x)),odd:K.filter(x=>g[x]&&g[x]!==t(x)),z,e})}
+await br.close();fs.writeFileSync('lab.json',JSON.stringify(R,null,1))
+for(const s in src){console.log('\n'+s,src[s].length);for(const r of R.filter(r=>r.s===s))console.log(r.name.padEnd(38),K.map(k=>r.got.includes(k)?k.padEnd(6):r.odd.includes(k)?'??    ':'.     ').join(''),r.e)}

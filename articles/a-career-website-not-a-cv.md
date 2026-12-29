@@ -82,7 +82,7 @@ Agents & policy[This article as a graph →](graphs.md#a-career-website-not-a-cv
 
 ### Continued by
 
-- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
+- [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [A Wikipedia for careers: mapping the real, non-linear paths people took, not the versions written by the people who made it, and why the creative struggle is part of success](a-wikipedia-for-careers.md) Success stories are written by the people who made it, looking backwards. An open map of real careers would keep the pivots, doubts and creative struggle.
 - [Production AI experience, the chicken and the egg: how our public projects can give senior engineers real, verifiable experience, and what they give back](production-ai-experience.md) Roles ask for production AI experience almost nobody has; our live public projects can give senior engineers verifiable experience, starting with a website.
 - [Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters](looking-for-a-job.md) For job seekers and recruiters: a website that shows the evidence, a page per employer, a presentation and a short film, with real examples.

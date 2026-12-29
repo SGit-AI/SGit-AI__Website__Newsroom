@@ -1,5 +1,5 @@
 ---
-title: "What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"
+title: What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

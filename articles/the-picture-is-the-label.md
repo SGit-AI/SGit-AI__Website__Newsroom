@@ -1,4 +1,4 @@
-# "The picture is the label: data classification that you can see, compare and check, with a prototype to try", sgit.ai
+# The picture is the label: data classification that you can see, compare and check, with a prototype to try, sgit.ai
 
 > Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "The picture is the label: data classification that you can see, compare and check, with a prototype to try"
+[Home](../index.md) / [Articles](index.md) / The picture is the label: data classification that you can see, compare and check, with a prototype to try
 
-# "The picture is the label: data classification that you can see, compare and check, with a prototype to try"
+# The picture is the label: data classification that you can see, compare and check, with a prototype to try
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/the-picture-is-the-label.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.3.0, 6 versions](versions/the-picture-is-the-label.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · data-classificationusable-securitypicturesgovernancesignaturessendprototypeagentsarticle
 
 ***Abstract:** Companies classify their data, and then the label goes into the metadata, where nobody sees it. The version goes into the file name, and we all know how that ends. We have been sending encrypted files inside pictures, so the picture can do this job as well. It can say what a file is, which version, who it is for, how careful to be with it, and until when. The same words are inside the picture, signed, so a page can draw the front again and show you if somebody changed it. There is a prototype that you can try now, the rules that I would follow, and instructions that you can give to an AI agent to make your own.*
 
@@ -195,15 +195,15 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-pi
 
 ### Builds on
 
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
-- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- [What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
+- [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 
 ### Continued by
 
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
-- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
-- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- [Security that people can use: a secret looks just like the lunch menu, and that is a design problem](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
+- [A picture that carries knowledge: the graph, the meaning of the words, and every version before it](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
+- [What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

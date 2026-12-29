@@ -1,5 +1,5 @@
 ---
-title: "Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"
+title: Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html

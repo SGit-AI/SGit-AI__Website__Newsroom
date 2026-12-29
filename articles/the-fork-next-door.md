@@ -155,7 +155,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-fork-next-door)
 
 ### Continued by
 
-- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
+- [The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
 - [From capital to talent: why value used to go to the people with the money, why that was rational and left the makers out, and why, with agents, now is the time for professionals to build their own companies first and raise after](from-capital-to-talent.md) Value went to capital because building needed money first. With agents, professionals can build first and raise after; people become the asset.
 - [A trusted brand is a record: a friend's five steps on why only trusted news brands will do well, where I agree, and how we can help a newsroom build that trust from acts anyone can check, not from claims](a-trusted-brand-is-a-record.md) A friend argues only trusted news brands will do well. I agree, and trust is a record anyone can check: names, sources, versions, corrections, review.
 - [Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial or adjacent, seven not ours, and why most of them are stronger as open source](our-work-and-ycs-requests.md) Our work against Y Combinator's Fall 2026 requests: two close fits, four partial or adjacent, seven not ours, and the open source angle.

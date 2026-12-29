@@ -1,4 +1,4 @@
-# "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later", sgit.ai
+# What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later, sgit.ai
 
 > Three days ago I wrote about the first release of SGit Send. Since then it had 39 more versions. You can send a secret as two pictures that open only together, write a letter that one person can open, have several personas, and use it in Portuguese. And I gave a picture to Claude, ChatGPT and Mistral, to see if they could read the message in it. One of three did. That evening the team put a page for agents on the site, so we tried again with four new agents, and all four read theirs. This is what is new, which gaps are closed, and which are not.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"
+[Home](../index.md) / [Articles](index.md) / What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later
 
-# "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"
+# What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/new-in-sgit-send-and-the-gaps-for-agents.md) · [newsroom v0.15.4](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpicturesagentsletterspersonasportuguesepublic-keystestingchatgptmistralarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 2 versions](versions/new-in-sgit-send-and-the-gaps-for-agents.md) · [newsroom v0.15.4](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpicturesagentsletterspersonasportuguesepublic-keystestingchatgptmistralarticle
 
 ***Abstract:** Three days ago I wrote about the first release of SGit Send. Since then it had 39 more versions. You can send a secret as two pictures that open only together, write a letter that one person can open, have several personas, and use it in Portuguese. And I gave a picture to Claude, ChatGPT and Mistral, to see if they could read the message in it. One of three did. That evening the team put a page for agents on the site, so we tried again with four new agents, and all four read theirs. This is what is new, which gaps are closed, and which are not.*
 
@@ -83,7 +83,7 @@ We also ran the new program on the test pictures. It read each secret that needs
 
 ## What is still missing
 
-- **1. The picture speaks only to people.** It says where to open it, and has no word for an agent. In the team's second test, the agent that stopped had read the steps for people, and passed them on. A few small words on the picture could change that.
+- **1. The picture speaks only to people.** It says where to open it, and has no word for an agent. In the team's second test, the agent that stopped had read the steps for people, and passed them on. A few small words on the picture could change that. We tried that, and other places in the picture, in [What can a picture tell an agent?](what-can-a-picture-tell-an-agent.md)
 - **2. WebP.** The page reads it, and so does the program in Python. The new program does not, and my own cards on this site are WebP.
 - **3. Python alone.** The Python program needs two packages, and some places where agents run don't have them. It also doesn't read each kind of card.
 - **4. Two dates.** The picture says 3 January, and the data inside it says 5 January. There is a good reason: the printed day is over everywhere in the world before the real end comes. But all four agents noticed it, none knew why, and the page for agents does not say it.
@@ -129,15 +129,17 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#new
 
 ### Builds on
 
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
-- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
-- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- [One person, many identities: choose who you are in each tab, and keep each identity where you want](one-person-many-identities.md) Two identities in two tabs, each kept where you want, and each can leave as a file. The principles, and the risks that we accept.
+- [The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
+- [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](what-can-a-picture-tell-an-agent.md) We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 
 ### Continued by
 
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
+- [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](what-can-a-picture-tell-an-agent.md) We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](send-0-2-the-first-release.md) The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

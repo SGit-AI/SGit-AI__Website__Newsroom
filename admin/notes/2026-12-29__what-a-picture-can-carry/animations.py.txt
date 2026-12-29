@@ -1,0 +1,12 @@
+from PIL import Image,ImageSequence
+import subprocess,os
+a=Image.open('art.png').convert('RGB').resize((800,447));b=Image.new('RGB',a.size,'white')
+from PIL import ImageDraw;ImageDraw.Draw(b).text((20,20),'second frame',fill='black',font_size=40)
+for e in('png','gif','webp'):
+    f='an.'+e;a.save(f,save_all=True,append_images=[b],duration=[60000,100],loop=1)
+    n=Image.open(f).n_frames;r=[e,os.path.getsize(f),'frames',n]
+    Image.open(f).save('an_p.'+e);r+=['Pillow',Image.open('an_p.'+e).n_frames]
+    subprocess.run(['convert',f,'an_i.'+e]);r+=['IM',getattr(Image.open('an_i.'+e),'n_frames',1) if os.path.exists('an_i.'+e) else 'split into files']
+    subprocess.run(['node','-e',f"require('WORK/node/node_modules/sharp')('{f}').toFile('an_s.{e}')"]);r+=['sharp',Image.open('an_s.'+e).n_frames]
+    Image.open(f).convert('RGB').save('an_j.jpg');r+=['jpeg',Image.open('an_j.jpg').getpixel((5,5))==Image.open('an.png').convert('RGB').getpixel((5,5)) or Image.open('an_j.jpg').getpixel((5,5))]
+    print(*r)

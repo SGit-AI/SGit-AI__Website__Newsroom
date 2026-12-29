@@ -1,5 +1,5 @@
 ---
-title: "Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"
+title: Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not
 date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html

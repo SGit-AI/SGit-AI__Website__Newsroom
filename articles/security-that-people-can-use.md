@@ -1,4 +1,4 @@
-# "Security that people can use: a secret looks just like the lunch menu, and that is a design problem", sgit.ai
+# Security that people can use: a secret looks just like the lunch menu, and that is a design problem, sgit.ai
 
 > As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "Security that people can use: a secret looks just like the lunch menu, and that is a design problem"
+[Home](../index.md) / [Articles](index.md) / Security that people can use: a secret looks just like the lunch menu, and that is a design problem
 
-# "Security that people can use: a secret looks just like the lunch menu, and that is a design problem"
+# Security that people can use: a secret looks just like the lunch menu, and that is a design problem
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/security-that-people-can-use.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.3.0, 6 versions](versions/security-that-people-can-use.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · usabilitysecuritydesigncisopicturessendresearcharticle
 
 ***Abstract:** As a CISO I always invested in how we communicate security, and in how people use it. What counts is what happens, and not what we wish would happen. There are more than twenty-five years of research about this, and it says that the way something is shown changes what people do. We give people secrets that look like any other file. The pictures that we have been making with SGit Send are an experiment on that problem. This is what the studies say for them and against them, the rules that come out of it, and the test that is missing.*
 
@@ -160,11 +160,11 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#security-t
 
 ### Builds on
 
-- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
+- [The picture is the label: data classification that you can see, compare and check, with a prototype to try](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
 
 ### Continued by
 
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

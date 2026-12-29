@@ -1,5 +1,5 @@
 ---
-title: "Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"
+title: Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it
 date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html

@@ -1,5 +1,5 @@
 ---
-title: "Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"
+title: Send has its first release: put a file, a folder or a password in a picture, and send it in any chat
 date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html

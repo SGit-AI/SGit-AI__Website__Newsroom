@@ -1,4 +1,4 @@
-# "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted", sgit.ai
+# A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted, sgit.ai
 
 > We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
+[Home](../index.md) / [Articles](index.md) / A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted
 
-# "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
+# A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 4 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.3.0, 5 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
 
 ***Abstract:** We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.*
 
@@ -209,18 +209,18 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-brief-fo
 
 ### Builds on
 
-- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
-- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
-- ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
-- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
+- [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- [What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones](what-could-an-encrypted-picture-look-like.md) Windows, petals and stitches as the message, board reports that say who can read them, and a picture that explains the next ones.
+- [The picture is the label: data classification that you can see, compare and check, with a prototype to try](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
+- [A picture that carries knowledge: the graph, the meaning of the words, and every version before it](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
+- [Security that people can use: a secret looks just like the lunch menu, and that is a design problem](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
 - [A skill behaviour policy: what a skill says it does, what it can do, what it is given, and the control that closes the gap, measured on 899 skills](skill-behaviour-policy.md) A skill behaviour policy compares what a skill says, what it can do and what it is given, then generates the control; measured on 899 skills.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
-- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+- [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 
 ### Continued by
 
-- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+- [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

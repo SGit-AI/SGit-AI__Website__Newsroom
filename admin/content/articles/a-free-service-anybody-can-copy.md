@@ -1,5 +1,5 @@
 ---
-title: "A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"
+title: A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese
 date: 2026-12-24
 author: Dinis Cruz
 author_url: /about/index.html

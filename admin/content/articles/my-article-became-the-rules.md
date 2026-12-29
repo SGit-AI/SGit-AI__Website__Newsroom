@@ -1,5 +1,5 @@
 ---
-title: "My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"
+title: My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

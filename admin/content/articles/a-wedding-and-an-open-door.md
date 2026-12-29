@@ -1,5 +1,5 @@
 ---
-title: "A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"
+title: A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html

@@ -1,4 +1,4 @@
-# "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right", sgit.ai
+# The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right, sgit.ai
 
 > Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"
+[Home](../index.md) / [Articles](index.md) / The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right
 
-# "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"
+# The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.1.0, 3 versions](versions/the-paths-not-taken.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · decisionsopen-sourcecounterfactualsworriesluckfounderslearningventure-capitalarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-27 · [article v1.2.0, 4 versions](versions/the-paths-not-taken.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · decisionsopen-sourcecounterfactualsworriesluckfounderslearningventure-capitalarticle
 
 ***Abstract:** Every decision is a node in a graph, with several paths out of it. People have opinions, worries and fears about each one, and then reality takes one path. After that, we stop asking. We don't ask what would have happened on the other paths, and we don't even check whether the worries about our own path came true. I think that this is one of the reasons why we don't learn from the past. The example that I know well is open source. People worry that somebody will copy their idea, so they don't publish. I publish everything, so I can see what happened to that worry. My question is for the ones who kept their idea closed. Six months later, did it help? And there is a famous case to learn from: Elastic closed its licence to stop Amazon, got a large competitor for it, and then went back.*
 
@@ -183,7 +183,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-pa
 - [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.
 - [Raise the odds for your idea: openness to find the audience and the people, a ledger to tell whether it is you or the idea, and a plan for the move from explorer to villager](raise-the-odds-for-your-idea.md) The group you found by luck is a small overlap. Openness widens it, lets the right people self-select, and a ledger shows whose judgement held up.
 - [The fork next door: why open source protects founders, customers and investors from each other, why forks only take hold when someone stops executing, and why a maturing company should give its explorers a way out](the-fork-next-door.md) Founders, customers and investors are each protected from the others because anyone can fork; forks take hold only after a breakdown.
-- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
+- [The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

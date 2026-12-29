@@ -6,12 +6,12 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 
 ## December 2026
 
-- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](../../articles/security-that-people-can-use.md), 2026-12-28, 10 min.
-- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](../../articles/the-picture-is-the-label.md), 2026-12-28, 9 min.
-- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](../../articles/the-paths-not-taken.md), 2026-12-27, 12 min.
-- ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](../../articles/start-with-the-use-case.md), 2026-12-24, 12 min.
-- ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](../../articles/a-free-service-anybody-can-copy.md), 2026-12-24, 10 min.
-- ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](../../articles/start-with-the-incidents.md), 2026-12-23, 10 min.
+- [Security that people can use: a secret looks just like the lunch menu, and that is a design problem](../../articles/security-that-people-can-use.md), 2026-12-28, 10 min.
+- [The picture is the label: data classification that you can see, compare and check, with a prototype to try](../../articles/the-picture-is-the-label.md), 2026-12-28, 9 min.
+- [The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right](../../articles/the-paths-not-taken.md), 2026-12-27, 12 min.
+- [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](../../articles/start-with-the-use-case.md), 2026-12-24, 12 min.
+- [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](../../articles/a-free-service-anybody-can-copy.md), 2026-12-24, 10 min.
+- [Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place](../../articles/start-with-the-incidents.md), 2026-12-23, 10 min.
 - [The olive oil tour: ten articles in reading order, how they connect, where they pull against each other, and a prompt to paste into ChatGPT or Claude so your conversation starts from where we are](../../articles/the-olive-oil-tour.md), 2026-12-21, 12 min.
 - [What already exists for the farmer: shipping olive oil from interior Portugal to 1, 10, 20 and 100 customers, the couriers, boxes and costs, the cooperatives and open source platforms already doing this, and where our vaults and QR codes fit, because the entrepreneur is the farmer](../../articles/what-already-exists-for-the-farmer.md), 2026-12-20, 13 min.
 - [The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point, so prices start at a premium and the packaging, the sets and the labels are all things to try](../../articles/the-product-is-the-experiment.md), 2026-12-20, 5 min.
@@ -48,7 +48,7 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](../../articles/a-brief-for-storage-speed-experiments-on-google-drive.md), 2026-12-17, 12 min.
 - [A brief for standard scores on the health sites: joining SF-36, the Oswestry Disability Index, the Bournemouth Questionnaire and a 0 to 10 pain scale to Digital Me](../../articles/a-brief-for-standard-scores-on-the-health-sites.md), 2026-12-17, 9 min.
 - [What My Knee Score can see in your Google account, and why Google rates it non-sensitive: sign-in, OAuth and two narrow Drive permissions, explained](../../articles/what-my-knee-score-can-see-in-your-google-account.md), 2026-12-17, 9 min.
-- ["Be there to catch the fall: Suno blinks, ACE Music plays Mozart"](../../articles/be-there-to-catch-the-fall.md), 2026-12-17, 6 min.
+- [Be there to catch the fall: Suno blinks, ACE Music plays Mozart](../../articles/be-there-to-catch-the-fall.md), 2026-12-17, 6 min.
 - [RiskMandate and Mend.io: a brief on what Mend does for agentic security, eight ideas to work on together, the case for it inside Mend, and a four-phase proof of concept that adds the mandate to Mend's view of what agents can reach](../../articles/riskmandate-and-mend.md), 2026-12-17, 12 min.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](../../articles/to-focus-an-agent-contain-it.md), 2026-12-17, 7 min.
 - [Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax, and a business model for personal versions of an open health tool](../../articles/fork-my-knee-score.md), 2026-12-17, 6 min.

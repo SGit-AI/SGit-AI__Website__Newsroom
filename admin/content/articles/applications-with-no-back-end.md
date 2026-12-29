@@ -1,5 +1,5 @@
 ---
-title: "Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"
+title: Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them
 date: 2026-12-26
 author: Dinis Cruz
 author_url: /about/index.html

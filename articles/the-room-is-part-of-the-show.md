@@ -211,7 +211,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-ro
 
 ### Builds on
 
-- ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
+- [The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
 - [A thousand versions of a song: the song you love was always one of many drafts, chosen by people who were often not paid for it, so with AI drafts now cheap, I think the value moves to the version an artist re-records and plays live](a-thousand-versions-of-a-song.md) The song you love was always one of many versions, shaped by people rarely paid. With AI drafts cheap, the value moves to what artists re-record and play.
 - [A CRM in nine views: mockups of what our CRM could look like when the data is a vault of files and every way of seeing it, a list of issues, a ticket, a board, a record of everything we know about a person, a canvas, a graph and an inbox, is a view over the same files](a-crm-in-nine-views.md) Mockups of our CRM: one vault of files, nine views inspired by GitHub, Jira, Trello, Miro and Salesforce, and a send step that waits for a yes.
 - [The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian, a librarian or a consultant can now work for every project that needs one](jobs-that-never-scaled.md) What never scaled is on-demand expertise: the before and after the meeting. Agents can now carry them, for any expert, anywhere.
@@ -220,7 +220,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-ro
 
 ### Continued by
 
-- ["The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back"](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
+- [The story is the hard part: why it became easier to make films than to have something to say, and why I think that AI video brings the storytellers back](the-story-is-the-hard-part.md) A friend did not finish Toy Story 5. Why the films that we love were bad first, and what changes when the second go is cheap.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

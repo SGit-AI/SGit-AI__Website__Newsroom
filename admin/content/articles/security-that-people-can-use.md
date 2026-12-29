@@ -1,5 +1,5 @@
 ---
-title: "Security that people can use: a secret looks just like the lunch menu, and that is a design problem"
+title: Security that people can use: a secret looks just like the lunch menu, and that is a design problem
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

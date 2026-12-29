@@ -6,10 +6,10 @@ Agent teams in practice: how they run, what they remember, where they go wrong, 
 
 ## December 2026
 
-- ["My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found"](../../articles/my-article-became-the-rules.md), 2026-12-28, 7 min.
-- ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](../../articles/six-days-of-github-issues.md), 2026-12-26, 8 min.
-- ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](../../articles/insurance-for-every-agent.md), 2026-12-23, 11 min.
-- ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](../../articles/dear-github-a-key-for-every-agent.md), 2026-12-23, 17 min.
+- [My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found](../../articles/my-article-became-the-rules.md), 2026-12-28, 7 min.
+- [Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not](../../articles/six-days-of-github-issues.md), 2026-12-26, 8 min.
+- [Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last](../../articles/insurance-for-every-agent.md), 2026-12-23, 11 min.
+- [Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site](../../articles/dear-github-a-key-for-every-agent.md), 2026-12-23, 17 min.
 - [We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai](../../articles/we-run-on-issues-now.md), 2026-12-22, 12 min.
 - [A check-in for every account: how a GitHub issue per account per day could coordinate many accounts, each with many agents, with a board to see them on and a Licence to Operate on every card](../../articles/a-check-in-for-every-account.md), 2026-12-22, 16 min.
 - [Two loops in this newsroom: the checks a draft goes through here, the corrections that became rules, the rule that was only written down and broke in three days, and what our own record would tell an insurer](../../articles/two-loops-in-this-newsroom.md), 2026-12-22, 10 min.

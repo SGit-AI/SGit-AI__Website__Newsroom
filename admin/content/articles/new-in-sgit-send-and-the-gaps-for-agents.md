@@ -1,5 +1,5 @@
 ---
-title: "What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"
+title: What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later
 date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
@@ -79,7 +79,7 @@ We also ran the new program on the test pictures. It read each secret that needs
 
 ## What is still missing {#missing}
 
-- **1. The picture speaks only to people.** It says where to open it, and has no word for an agent. In the team's second test, the agent that stopped had read the steps for people, and passed them on. A few small words on the picture could change that.
+- **1. The picture speaks only to people.** It says where to open it, and has no word for an agent. In the team's second test, the agent that stopped had read the steps for people, and passed them on. A few small words on the picture could change that. We tried that, and other places in the picture, in [What can a picture tell an agent?](/articles/what-can-a-picture-tell-an-agent.html)
 - **2. WebP.** The page reads it, and so does the program in Python. The new program does not, and my own cards on this site are WebP.
 - **3. Python alone.** The Python program needs two packages, and some places where agents run don't have them. It also doesn't read each kind of card.
 - **4. Two dates.** The picture says 3 January, and the data inside it says 5 January. There is a good reason: the printed day is over everywhere in the world before the real end comes. But all four agents noticed it, none knew why, and the page for agents does not say it.

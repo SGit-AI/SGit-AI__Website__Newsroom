@@ -1,5 +1,5 @@
 ---
-title: "Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"
+title: Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

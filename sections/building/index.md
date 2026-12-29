@@ -2,22 +2,24 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-71 articles, newest first.
+73 articles, newest first.
 
 ## December 2026
 
-- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](../../articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29, 9 min.
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](../../articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28, 10 min.
-- ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](../../articles/v0-14-what-we-learned.md), 2026-12-28, 6 min.
-- ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](../../articles/v0-14-in-numbers.md), 2026-12-28, 5 min.
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](../../articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28, 11 min.
-- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](../../articles/two-people-start-with-a-picture.md), 2026-12-28, 7 min.
-- ["One person, many identities: choose who you are in each tab, and keep each identity where you want"](../../articles/one-person-many-identities.md), 2026-12-27, 11 min.
-- ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](../../articles/the-cloud-is-the-message.md), 2026-12-26, 6 min.
-- ["Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"](../../articles/send-0-2-the-first-release.md), 2026-12-26, 6 min.
-- ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](../../articles/applications-with-no-back-end.md), 2026-12-26, 7 min.
-- ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](../../articles/send-it-to-somebody.md), 2026-12-24, 9 min.
-- ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](../../articles/four-accounts-one-list.md), 2026-12-23, 12 min.
+- [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](../../articles/what-survives-in-a-picture.md), 2026-12-29, 10 min.
+- [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](../../articles/what-can-a-picture-tell-an-agent.md), 2026-12-29, 8 min.
+- [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](../../articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29, 9 min.
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](../../articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28, 10 min.
+- [What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run](../../articles/v0-14-what-we-learned.md), 2026-12-28, 6 min.
+- [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](../../articles/v0-14-in-numbers.md), 2026-12-28, 5 min.
+- [What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones](../../articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28, 11 min.
+- [Two people start with a picture: how to share files with no server of ours, and keep the security out of sight](../../articles/two-people-start-with-a-picture.md), 2026-12-28, 7 min.
+- [One person, many identities: choose who you are in each tab, and keep each identity where you want](../../articles/one-person-many-identities.md), 2026-12-27, 11 min.
+- [The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot](../../articles/the-cloud-is-the-message.md), 2026-12-26, 6 min.
+- [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](../../articles/send-0-2-the-first-release.md), 2026-12-26, 6 min.
+- [Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them](../../articles/applications-with-no-back-end.md), 2026-12-26, 7 min.
+- [Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it](../../articles/send-it-to-somebody.md), 2026-12-24, 9 min.
+- [Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next](../../articles/four-accounts-one-list.md), 2026-12-23, 12 min.
 - [Rattle, debriefed: what Anthropic's language for proved code is made of, what a green build rests on, and ten ideas from it for our code, our graphs and our decisions, two of them tried today](../../articles/rattle-debriefed.md), 2026-12-22, 13 min.
 - [Knee VR: a website that teaches the knee in 3D and VR, from my request to a published release in about 24 hours, built by agents on Claude and ChatGPT, with a walkthrough of my own MRI](../../articles/knee-vr-in-a-day.md), 2026-12-13, 5 min.
 - [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](../../articles/google-as-the-data-store.md), 2026-12-13, 3 min.

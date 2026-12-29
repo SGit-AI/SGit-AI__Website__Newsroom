@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 248,
+   "count": 250,
    "secondary_count": 191,
    "series": [
     "nadella-answer",
@@ -75,7 +75,7 @@
     }
    ],
    "count": 120,
-   "secondary_count": 156,
+   "secondary_count": 157,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -110,7 +110,7 @@
     }
    ],
    "count": 126,
-   "secondary_count": 142,
+   "secondary_count": 143,
    "series": [
     "homepage-rebuild",
     "keys"
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 462,
+  "agents-and-policy": 464,
   "vaults-and-method": 176,
   "news-and-evidence": 131,
   "startups-and-strategy": 325,
   "graphs-and-knowledge": 60,
-  "site-and-engineering": 214
+  "site-and-engineering": 216
  },
  "vocabulary": [
   {
@@ -296,10 +296,10 @@
    "absorbs": [
     [
      "prompt-injection",
-     11
+     12
     ]
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "insider-risk",
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     27
+     28
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 90
+   "count": 91
   },
   {
    "id": "provenance",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   754,
+   756,
    "format"
   ],
   [
    "agents",
-   345,
+   347,
    "too broad to choose from"
   ],
   [
@@ -2657,7 +2657,7 @@
   ],
   [
    "c2pa",
-   1
+   2
   ],
   [
    "caching",
@@ -3624,6 +3624,10 @@
    1
   ],
   [
+   "exif",
+   1
+  ],
+  [
    "exits",
    1
   ],
@@ -4276,6 +4280,10 @@
    1
   ],
   [
+   "jpeg",
+   2
+  ],
+  [
    "json",
    3
   ],
@@ -4669,7 +4677,7 @@
   ],
   [
    "metadata",
-   1
+   3
   ],
   [
    "metasploit",
@@ -5281,7 +5289,7 @@
   ],
   [
    "pictures",
-   7
+   9
   ],
   [
    "pilates",
@@ -5322,6 +5330,10 @@
   [
    "playtomic",
    1
+  ],
+  [
+   "png",
+   2
   ],
   [
    "policies",
@@ -5765,7 +5777,7 @@
   ],
   [
    "research",
-   15
+   16
   ],
   [
    "researchers",
@@ -5977,7 +5989,7 @@
   ],
   [
    "send",
-   21
+   22
   ],
   [
    "send-sgit-ai",
@@ -6257,7 +6269,7 @@
   ],
   [
    "steganography",
-   1
+   3
   ],
   [
    "stock",
@@ -6501,7 +6513,7 @@
   ],
   [
    "tools",
-   2
+   3
   ],
   [
    "topical",
@@ -6768,6 +6780,10 @@
    1
   ],
   [
+   "webp",
+   1
+  ],
+  [
    "websites",
    22
   ],
@@ -6881,6 +6897,10 @@
   ],
   [
    "x-ray",
+   1
+  ],
+  [
+   "xmp",
    1
   ],
   [
@@ -7263,7 +7283,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 660,
+   "analysis": 662,
    "business-plan": 6,
    "rfc": 1,
    "response": 38,
@@ -7273,11 +7293,71 @@
   }
  },
  "raw_tags": {
-  "distinct": 1571,
-  "uses": 6984,
+  "distinct": 1576,
+  "uses": 7007,
   "singletons": 869
  },
  "articles": {
+  "what-survives-in-a-picture": {
+   "desk": "security",
+   "desk2": "building",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 1, next Building with agents 1",
+   "tags": [],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2386,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "How we did it",
+    "What each place can hold",
+    "What each copy keeps",
+    "Other formats, and animations",
+    "What the agent sees",
+    "How small and how faint a text can be",
+    "Seven agents and seven pictures",
+    "What others have done",
+    "What we do not know yet",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
+  "what-can-a-picture-tell-an-agent": {
+   "desk": "security",
+   "desk2": "vaults",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 4, next Vaults & provenance 3",
+   "tags": [
+    "encryption-and-keys",
+    "prompt-injection"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1878,
+   "minutes": 8,
+   "headings": [
+    "In short",
+    "Why I want this",
+    "The nine places",
+    "What survives",
+    "What the agent sees",
+    "Seven pictures for seven agents",
+    "Is this not prompt injection?",
+    "A proposal for our cards",
+    "Try it with your own apps",
+    "What this does not claim",
+    "Sources"
+   ]
+  },
   "new-in-sgit-send-and-the-gaps-for-agents": {
    "desk": "building",
    "desk2": "vaults",
@@ -7295,7 +7375,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1968,
+   "words": 1987,
    "minutes": 9,
    "headings": [
     "In short",

@@ -1,0 +1,76 @@
+png text 1000 back true pillow ok magick ok chromium 1600
+png text 65000 back true pillow ok magick ok chromium 1600
+png text 65533 back true pillow ok magick ok chromium 1600
+png text 1500000 back true pillow ok magick ok chromium 1600
+png text 20000000 back true pillow ok magick ok chromium 1600
+png text 100000000 back true pillow ValueError: Too much memory used in text chunks: 100000000>MAX_TEXT_MEMORY magick ok chromium 1600
+png exif 1000 back true pillow ok magick ok chromium 1600
+png exif 65000 back true pillow ok magick ok chromium 1600
+png exif 65533 back true pillow ok magick ok chromium 1600
+png exif 1500000 back true pillow ok magick ok chromium 1600
+png exif 20000000 back true pillow ok magick ok chromium 1600
+png exif 100000000 back true pillow ok magick ok chromium no
+png xmp 1000 back true pillow ok magick ok chromium 1600
+png xmp 65000 back true pillow ok magick ok chromium 1600
+png xmp 65533 back true pillow ok magick ok chromium 1600
+png xmp 1500000 back true pillow ok magick ok chromium 1600
+png xmp 20000000 back true pillow ok magick ok chromium 1600
+png xmp 100000000 back true pillow ValueError: Too much memory used in text chunks: 100000375>MAX_TEXT_MEMORY magick ok chromium 1600
+png own 1000 back true pillow ok magick ok chromium 1600
+png own 65000 back true pillow ok magick ok chromium 1600
+png own 65533 back true pillow ok magick ok chromium 1600
+png own 1500000 back true pillow ok magick ok chromium 1600
+png own 20000000 back true pillow ok magick ok chromium 1600
+png own 100000000 back true pillow ok magick ok chromium 1600
+png end 1000 back true pillow ok magick ok chromium 1600
+png end 65000 back true pillow ok magick ok chromium 1600
+png end 65533 back true pillow ok magick ok chromium 1600
+png end 1500000 back true pillow ok magick ok chromium 1600
+png end 20000000 back true pillow ok magick ok chromium 1600
+png end 100000000 back true pillow ok magick ok chromium 1600
+jpeg text 1000 back true pillow ok magick ok chromium 1600
+jpeg text 65000 back true pillow ok magick ok chromium 1600
+jpeg text 65533 back true pillow ok magick ok chromium 1600
+jpeg text 1500000 cannot: One part of a JPEG holds at most 65,533 bytes.
+jpeg exif 1000 back true pillow ok magick ok chromium 1600
+jpeg exif 65000 back true pillow ok magick ok chromium 1600
+jpeg exif 65533 cannot: One part of a JPEG holds at most 65,533 bytes.
+jpeg xmp 1000 back true pillow ok magick ok chromium 1600
+jpeg xmp 65000 back true pillow ok magick ok chromium 1600
+jpeg xmp 65533 cannot: One part of a JPEG holds at most 65,533 bytes.
+jpeg own 1000 back true pillow ok magick ok chromium 1600
+jpeg own 65000 back true pillow ok magick ok chromium 1600
+jpeg own 65533 cannot: One part of a JPEG holds at most 65,533 bytes.
+jpeg end 1000 back true pillow ok magick ok chromium 1600
+jpeg end 65000 back true pillow ok magick ok chromium 1600
+jpeg end 65533 back true pillow ok magick ok chromium 1600
+jpeg end 1500000 back true pillow ok magick ok chromium 1600
+jpeg end 20000000 back true pillow ok magick ok chromium 1600
+jpeg end 100000000 back true pillow ok magick ok chromium 1600
+webp exif 1000 back true pillow ok magick ok chromium 1600
+webp exif 65000 back true pillow ok magick ok chromium 1600
+webp exif 65533 back true pillow ok magick ok chromium 1600
+webp exif 1500000 back true pillow ok magick ok chromium 1600
+webp exif 20000000 back true pillow ok magick ok chromium 1600
+webp exif 100000000 back true pillow ok magick ok chromium 1600
+webp xmp 1000 back true pillow ok magick ok chromium 1600
+webp xmp 65000 back true pillow ok magick ok chromium 1600
+webp xmp 65533 back true pillow ok magick ok chromium 1600
+webp xmp 1500000 back true pillow ok magick ok chromium 1600
+webp xmp 20000000 back true pillow ok magick ok chromium 1600
+webp xmp 100000000 back true pillow ok magick ok chromium 1600
+webp own 1000 back true pillow ok magick ok chromium 1600
+webp own 65000 back true pillow ok magick ok chromium 1600
+webp own 65533 back true pillow ok magick ok chromium 1600
+webp own 1500000 back true pillow ok magick ok chromium 1600
+webp own 20000000 back true pillow ok magick ok chromium 1600
+webp own 100000000 back true pillow ok magick ok chromium 1600
+webp end 1000 back true pillow ok magick ok chromium 1600
+webp end 65000 back true pillow ok magick ok chromium 1600
+webp end 65533 back true pillow ok magick ok chromium 1600
+webp end 1500000 back true pillow ok magick ok chromium 1600
+webp end 20000000 back true pillow ok magick ok chromium 1600
+webp end 100000000 back true pillow ok magick ok chromium 1600
+png 537267 frames 2 Pillow 1 IM 1 sharp 1 jpeg (234, 206, 167)
+gif 232350 frames 2 Pillow 1 IM 2 sharp 1 jpeg (234, 206, 166)
+webp 72354 frames 2 Pillow 1 IM 2 sharp 1 jpeg (233, 208, 168)

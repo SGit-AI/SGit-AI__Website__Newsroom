@@ -1,5 +1,5 @@
 ---
-title: "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
+title: A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

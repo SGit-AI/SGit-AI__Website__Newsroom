@@ -1,5 +1,5 @@
 ---
-title: "The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"
+title: The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right
 date: 2026-12-27
 author: Dinis Cruz
 author_url: /about/index.html

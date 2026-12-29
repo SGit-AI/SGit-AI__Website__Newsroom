@@ -134,7 +134,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#raise-
 
 ### Continued by
 
-- ["The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right"](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
+- [The paths not taken: we argue about a decision before we take it, and we rarely go back to see who was right](the-paths-not-taken.md) We argue about a decision before we take it, and rarely go back. Did the worries come true? Open source is a way to find out.
 - [A newsroom to think in, the second interview: questioned on a voice call about whether this newsroom pushes back, who it is for, whether publishing ideas invites copying, why agent policies are not used yet, and whether every team should work this way](a-newsroom-to-think-in-interview.md) Questioned about this newsroom: does it push back, who is it for, is copying a risk, and should every team think this way?
 
 [All articles](index.md) · [All graphs](graphs.md)

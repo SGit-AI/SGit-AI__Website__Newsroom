@@ -1,5 +1,5 @@
 ---
-title: "What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"
+title: What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

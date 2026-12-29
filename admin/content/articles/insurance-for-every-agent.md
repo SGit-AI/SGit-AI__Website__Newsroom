@@ -1,5 +1,5 @@
 ---
-title: "Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"
+title: Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html

@@ -1,5 +1,5 @@
 ---
-title: "Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"
+title: Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html

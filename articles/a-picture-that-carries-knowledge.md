@@ -1,4 +1,4 @@
-# "A picture that carries knowledge: the graph, the meaning of the words, and every version before it", sgit.ai
+# A picture that carries knowledge: the graph, the meaning of the words, and every version before it, sgit.ai
 
 > We have put keys, files and labels inside pictures. The next step is knowledge. A picture can draw a small graph, and the same graph can be inside it, signed, with the meaning of the words that it uses. It can have the hash of the version before it, and of other pictures, so you can follow where something comes from. There is a prototype to try, a test of how git keeps the versions, and the picture of where this article comes from.
 
@@ -6,11 +6,11 @@
 
 ---
 
-[Home](../index.md) / [Articles](index.md) / "A picture that carries knowledge: the graph, the meaning of the words, and every version before it"
+[Home](../index.md) / [Articles](index.md) / A picture that carries knowledge: the graph, the meaning of the words, and every version before it
 
-# "A picture that carries knowledge: the graph, the meaning of the words, and every version before it"
+# A picture that carries knowledge: the graph, the meaning of the words, and every version before it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 5 versions](versions/a-picture-that-carries-knowledge.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · semantic-graphsprovenancepicturesontologyversionsgitsignaturesprototypearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.3.0, 6 versions](versions/a-picture-that-carries-knowledge.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · semantic-graphsprovenancepicturesontologyversionsgitsignaturesprototypearticle
 
 ***Abstract:** We have put keys, files and labels inside pictures. The next step is knowledge. A picture can draw a small graph, and the same graph can be inside it, signed, with the meaning of the words that it uses. It can have the hash of the version before it, and of other pictures, so you can follow where something comes from. There is a prototype to try, a test of how git keeps the versions, and the picture of where this article comes from.*
 
@@ -155,12 +155,12 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#a-pictu
 
 ### Builds on
 
-- ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
-- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- [The picture is the label: data classification that you can see, compare and check, with a prototype to try](the-picture-is-the-label.md) What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.
+- [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 
 ### Continued by
 
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

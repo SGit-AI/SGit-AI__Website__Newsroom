@@ -1,5 +1,5 @@
 ---
-title: "v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"
+title: v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

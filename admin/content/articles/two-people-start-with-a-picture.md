@@ -1,5 +1,5 @@
 ---
-title: "Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"
+title: Two people start with a picture: how to share files with no server of ours, and keep the security out of sight
 date: 2026-12-28
 author: Dinis Cruz
 author_url: /about/index.html

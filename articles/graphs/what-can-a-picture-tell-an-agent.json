@@ -1,0 +1,152 @@
+{
+  "slug": "what-can-a-picture-tell-an-agent",
+  "teaser": "We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?",
+  "topics": [
+    "agents-and-policy",
+    "site-and-engineering"
+  ],
+  "core_idea": "A clue for an agent belongs in two places, in words on the picture for the model that only sees pixels, and in the file for the agent that can open it.",
+  "nodes": [
+    {
+      "id": "clue",
+      "label": "A clue for the agent",
+      "kind": "concept",
+      "summary": "Where to look, and no orders."
+    },
+    {
+      "id": "file",
+      "label": "Notes in the file",
+      "kind": "concept",
+      "summary": "A lot of room, and fragile."
+    },
+    {
+      "id": "pixels",
+      "label": "Cells in the pixels",
+      "kind": "concept",
+      "summary": "Little room, and strong."
+    },
+    {
+      "id": "eye",
+      "label": "The eye and the hand",
+      "kind": "claim",
+      "summary": "The model sees pixels, and a program sees the file."
+    },
+    {
+      "id": "test",
+      "label": "Seven new agents",
+      "kind": "example",
+      "summary": "All gave the exact text."
+    },
+    {
+      "id": "own",
+      "label": "A picture with its own manual",
+      "kind": "example",
+      "summary": "Read with no web."
+    },
+    {
+      "id": "rules",
+      "label": "Rules for honest notes",
+      "kind": "method",
+      "summary": "Say where, and let people know."
+    },
+    {
+      "id": "tool",
+      "label": "The tool",
+      "kind": "artefact",
+      "summary": "Nine places, and what came through."
+    },
+    {
+      "id": "apps",
+      "label": "What do the real apps do?",
+      "kind": "question",
+      "summary": "Not measured yet."
+    }
+  ],
+  "edges": [
+    {
+      "from": "file",
+      "to": "clue",
+      "rel": "extends"
+    },
+    {
+      "from": "pixels",
+      "to": "clue",
+      "rel": "extends"
+    },
+    {
+      "from": "eye",
+      "to": "clue",
+      "rel": "leads-to"
+    },
+    {
+      "from": "clue",
+      "to": "test",
+      "rel": "leads-to"
+    },
+    {
+      "from": "test",
+      "to": "own",
+      "rel": "extends"
+    },
+    {
+      "from": "clue",
+      "to": "rules",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tool",
+      "to": "apps",
+      "rel": "leads-to"
+    },
+    {
+      "from": "test",
+      "to": "tool",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "new-in-sgit-send-and-the-gaps-for-agents",
+      "the-cloud-is-the-message",
+      "the-picture-is-the-label"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "An agent has two ways to look at a picture, and they see different things.",
+      "why": "The eye and the hand."
+    },
+    {
+      "text": "It says where, and not what to do.",
+      "why": "The first rule."
+    }
+  ],
+  "figures": [
+    {
+      "file": "mt-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-hero.webp",
+      "caption": "The places in a picture, and the two roads that it can take. Made with Nano Banana Pro.",
+      "kind": "figure"
+    },
+    {
+      "file": "mt-room.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-room.webp",
+      "caption": "How much fits in each place.",
+      "kind": "1700"
+    },
+    {
+      "file": "mt-survive.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-survive.webp",
+      "caption": "Fifteen copies, and what was still there.",
+      "kind": "1700"
+    },
+    {
+      "file": "mt-tool.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-tool.webp",
+      "caption": "The tool, after it made a picture and read it again.",
+      "kind": "1600"
+    }
+  ]
+}

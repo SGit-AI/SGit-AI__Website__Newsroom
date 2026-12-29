@@ -105,7 +105,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#seven-iam-
 
 ### Continued by
 
-- ["Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable"](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
+- [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -1,0 +1,129 @@
+{
+  "slug": "what-survives-in-a-picture",
+  "teaser": "Nine places in a picture, fifteen ways to copy it, and seven agents. The numbers, how we got them, and what is still open.",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "What a file carries next to the picture is large and is lost with the first copy, and what is in the pixels is small and survives.",
+  "nodes": [
+    {
+      "id": "room",
+      "label": "How much fits",
+      "kind": "concept",
+      "summary": "From 40 bytes to 100 MB."
+    },
+    {
+      "id": "copies",
+      "label": "Fifteen copies",
+      "kind": "method",
+      "summary": "Five programs and a browser."
+    },
+    {
+      "id": "png",
+      "label": "PNG to PNG loses the notes",
+      "kind": "claim",
+      "summary": "With all five programs."
+    },
+    {
+      "id": "faint",
+      "label": "40 faint bytes",
+      "kind": "example",
+      "summary": "14 of 15 copies."
+    },
+    {
+      "id": "sees",
+      "label": "Which command shows a note",
+      "kind": "method",
+      "summary": "file, strings, and others."
+    },
+    {
+      "id": "sight",
+      "label": "6 pixels, and 3 steps of 256",
+      "kind": "example",
+      "summary": "An agent read it."
+    },
+    {
+      "id": "c2pa",
+      "label": "Content Credentials",
+      "kind": "example",
+      "summary": "Signed data, a watermark and a fingerprint."
+    },
+    {
+      "id": "open",
+      "label": "The open questions",
+      "kind": "question",
+      "summary": "The apps come first."
+    }
+  ],
+  "edges": [
+    {
+      "from": "copies",
+      "to": "png",
+      "rel": "leads-to"
+    },
+    {
+      "from": "copies",
+      "to": "faint",
+      "rel": "leads-to"
+    },
+    {
+      "from": "room",
+      "to": "copies",
+      "rel": "leads-to"
+    },
+    {
+      "from": "faint",
+      "to": "c2pa",
+      "rel": "compared-with"
+    },
+    {
+      "from": "sees",
+      "to": "sight",
+      "rel": "extends"
+    },
+    {
+      "from": "faint",
+      "to": "open",
+      "rel": "leads-to"
+    },
+    {
+      "from": "copies",
+      "to": "sees",
+      "rel": "extends"
+    }
+  ],
+  "links": {
+    "articles": [
+      "what-can-a-picture-tell-an-agent",
+      "new-in-sgit-send-and-the-gaps-for-agents",
+      "a-secret-in-a-picture-interview"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The file has a lot of room, and it is fragile.",
+      "why": "The first result."
+    },
+    {
+      "text": "Hidden is not encrypted.",
+      "why": "The limit."
+    }
+  ],
+  "figures": [
+    {
+      "file": "mt-survive.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-survive.webp",
+      "caption": "Fifteen copies of six files, and what was still there.",
+      "kind": "1700"
+    },
+    {
+      "file": "mt-room.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mt-room.webp",
+      "caption": "How much fits. Each step to the right is ten times more.",
+      "kind": "1700"
+    }
+  ]
+}

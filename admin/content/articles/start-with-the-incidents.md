@@ -1,5 +1,5 @@
 ---
-title: "Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"
+title: Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place
 date: 2026-12-23
 author: Dinis Cruz
 author_url: /about/index.html
