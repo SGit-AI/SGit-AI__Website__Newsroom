@@ -242,6 +242,8 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#here-are-m
 
 ### Continued by
 
+- [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](sign-with-one-of-your-identities.md) My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
 - [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 - [A picture that carries knowledge: the graph, the meaning of the words, and every version before it](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.
 - [What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.

@@ -1,0 +1,18 @@
+import fs from 'fs';import * as V from './view/view.js';import * as P from './view/parcel.js';import * as S from './sign/sign.js'
+const D=fs.readFileSync(process.argv[2]);const png=new Uint8Array(D);const TE=new TextEncoder,ok=(n,x)=>console.log(x?'ok  ':'FAIL',n),no=async(n,f)=>{try{await f();ok(n,false)}catch(e){ok(n+': '+e.message,true)}}
+const k=await P.newKey(),r=await V.pack({title:'Plan',message:'m',by:'Ana',app:'<p>hi',parts:[{name:'a.md',data:TE.encode('# A')},{name:'n.csv',data:TE.encode('x,1'),readers:['Investors']},{name:'t.md',data:TE.encode('terms'),readers:['Investors','Lawyer']}]},async()=>png,k)
+let o=await V.open(r.bytes);ok('whole',o.parcel.whole);ok('two locked, names hidden',o.parts.filter(p=>p.locked).length===2&&!Buffer.from(r.bytes).includes('n.csv'))
+ok('wrong key opens 0',await V.unlock(o,V.newReaderKey())===0);await no('not a key',()=>V.unlock(o,'hello'))
+ok('lawyer opens 1',await V.unlock(o,r.keys.Lawyer.toLowerCase())===1);ok('and it is the terms',o.parts[2].name==='t.md'&&o.parts[1].locked);ok('investors open the other',await V.unlock(o,r.keys.Investors)===1&&o.parts[1].name==='n.csv')
+let miss=0;for(let i=0;i<300;i++){const b=r.bytes.slice();b[png.length+Math.floor(Math.random()*(b.length-png.length))]^=1<<(i%8);try{const x=await V.open(b);if(x&&x.parcel.whole)miss++}catch{}}ok('300 changed bits, passed: '+miss,!miss)
+const y='2027-12-31T00:00:00Z',day='2026-12-30T23:59:59Z',at='2026-12-29T17:00:00Z',from='2026-12-29T00:00:00Z'
+let co=await S.newIdentity('Harbour Works'),an=await S.newIdentity('Ana'),td=await S.newIdentity('Ana, today');an=S.take(an,await S.vouch(co,S.card(an),{from,until:y,vouch:true}));td=S.take(td,await S.vouch(an,S.card(td),{from,until:day}))
+const doc=TE.encode('The document'),a=await S.agree(td,{name:'d.md',data:doc,says:'I agree',at});let c=await S.check(a,doc);ok('chain of 2, not compared',c.ok&&!c.compared&&c.steps.length===2);ok('compared',(await S.check(a,doc,[c.root.print])).compared)
+ok('other document',!(await S.check(a,TE.encode('The Document'))).ok);await no('today can not vouch',()=>S.vouch(td,S.card(an),{from,until:day}));await no('longer than the one above',()=>S.vouch(an,S.card(td),{from,until:'2028-01-01T00:00:00Z'}))
+const W=async(n,x,d=doc)=>{const q=await S.check(x,d);ok(n+': '+q.wrong.join(' '),!q.ok)}
+await W('signed after the end',await S.agree(td,{name:'d',data:doc,says:'x',at:'2027-01-05T00:00:00Z'}));await W('chain cut',{...a,chain:a.chain.slice(1)});await W('name changed',{...a,body:a.body.replace('Ana, today','Rui')})
+await W('voucher used as agreement',{...a.chain[1],chain:[]});const ev=await S.newIdentity('Ana, today');await W('other key with the same chain',await S.agree({...ev,chain:td.chain},{name:'d',data:doc,says:'x',at}))
+// a leaf that vouches anyway, by calling with a false chain
+const fake={...td,chain:[]},v=await S.vouch({...fake},S.card(ev),{from,until:day}),mal={...ev,chain:[...td.chain,...v]};await W('a leaf that vouches anyway',await S.agree(mal,{name:'d',data:doc,says:'x',at}))
+let m2=0;const js=JSON.stringify(a);for(let i=0;i<400;i++){const p=Math.floor(Math.random()*js.length),t=js.slice(0,p)+String.fromCharCode(js.charCodeAt(p)^(1<<(i%5)))+js.slice(p+1);if(t===js)continue;try{const q=await S.check(JSON.parse(t),doc);if(q.ok){m2++;console.log('passed at',js.slice(p-12,p+12))}}catch{}}ok('400 changed letters, passed: '+m2,m2===0)
+for(const n of [null,{},{body:'{}'},{body:'{"format":"agreement trial 1"}',chain:[]},{body:'null',chain:[]}]){try{const q=await S.check(n||{},doc);if(q.ok)ok('junk',false)}catch(e){ok('junk throws '+e.message,false)}}

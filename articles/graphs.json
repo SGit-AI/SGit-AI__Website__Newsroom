@@ -55,6 +55,955 @@
   ],
   "articles": [
     {
+      "slug": "the-debrief-in-a-picture",
+      "title": "The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/the-debrief-in-a-picture.html",
+      "markdown": "https://newsroom.sgit.ai/articles/the-debrief-in-a-picture.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/the-debrief-in-a-picture.webp",
+      "teaser": "An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "debrief",
+        "agents",
+        "pictures",
+        "presentations",
+        "ux",
+        "labels",
+        "data-classification",
+        "sgit-send",
+        "workflows",
+        "mockups",
+        "article"
+      ],
+      "links_out": [
+        "the-picture-is-the-label",
+        "a-picture-that-is-also-a-zip",
+        "the-label-and-the-parcel",
+        "how-an-agent-team-briefs-its-people",
+        "a-zip-with-a-viewer"
+      ],
+      "links_in": [
+        "seven-circles-and-one-picture",
+        "a-zip-with-a-viewer",
+        "a-new-home-for-sgit-send"
+      ],
+      "figures": [
+        {
+          "file": "db-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-hero.webp",
+          "caption": "A postcard that you can open. Made with Nano Banana Pro.",
+          "kind": "1600"
+        },
+        {
+          "file": "db-card.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-card.webp",
+          "caption": "A mockup of the front. The festival and all of the numbers are made up.",
+          "kind": "figure"
+        },
+        {
+          "file": "db-viewer.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-viewer.webp",
+          "caption": "A mockup of the page after the picture was dropped on it.",
+          "kind": "1700"
+        },
+        {
+          "file": "db-work.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-work.webp",
+          "caption": "Mockups of the answers and of the changes.",
+          "kind": "1700"
+        },
+        {
+          "file": "db-chat.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-chat.webp",
+          "caption": "From the chat to the answer, in four steps.",
+          "kind": "1700"
+        },
+        {
+          "file": "db-six.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-six.webp",
+          "caption": "The same front for six kinds of work. All made up.",
+          "kind": "1700"
+        },
+        {
+          "file": "db-real.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-real.webp",
+          "caption": "The first debrief of SGit Send. This is only a copy of the front, so there are no files in it.",
+          "kind": "figure"
+        },
+        {
+          "file": "db-open.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-open.webp",
+          "caption": "The same debrief, opened. It starts with the one question that it has for me.",
+          "kind": "1600"
+        },
+        {
+          "file": "db-safe.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/db-safe.webp",
+          "caption": "Run no program at all, or use all four of these together.",
+          "kind": "1700"
+        }
+      ],
+      "graph": {
+        "slug": "the-debrief-in-a-picture",
+        "teaser": "An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A debrief can be one picture that you read in the chat and open on a page, with the slides, the data and the questions inside, and the answer goes back in the same way.",
+        "nodes": [
+          {
+            "id": "debrief",
+            "label": "The debrief in a picture",
+            "kind": "concept",
+            "summary": "A front to read, and files to open."
+          },
+          {
+            "id": "questions",
+            "label": "Where are we, and what is next",
+            "kind": "question",
+            "summary": "What a person wants to know."
+          },
+          {
+            "id": "front",
+            "label": "The front answers first",
+            "kind": "method",
+            "summary": "Class, version, status, needs, blocked, inside."
+          },
+          {
+            "id": "page",
+            "label": "A page that opens it",
+            "kind": "artefact",
+            "summary": "A mockup of the viewer."
+          },
+          {
+            "id": "needs",
+            "label": "What needs me",
+            "kind": "concept",
+            "summary": "Questions with options and a date."
+          },
+          {
+            "id": "changed",
+            "label": "What changed since last time",
+            "kind": "concept",
+            "summary": "New, changed or gone."
+          },
+          {
+            "id": "answer",
+            "label": "The answer is a picture too",
+            "kind": "method",
+            "summary": "It says which version it answers."
+          },
+          {
+            "id": "before",
+            "label": "The A3, SBAR and a team brief",
+            "kind": "example",
+            "summary": "A fixed order on little space."
+          }
+        ],
+        "edges": [
+          {
+            "from": "questions",
+            "to": "debrief",
+            "rel": "leads-to"
+          },
+          {
+            "from": "before",
+            "to": "front",
+            "rel": "leads-to"
+          },
+          {
+            "from": "debrief",
+            "to": "front",
+            "rel": "leads-to"
+          },
+          {
+            "from": "debrief",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "needs",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "changed",
+            "rel": "leads-to"
+          },
+          {
+            "from": "needs",
+            "to": "answer",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-picture-is-the-label",
+            "the-label-and-the-parcel",
+            "how-an-agent-team-briefs-its-people"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "If I only read this, I already know if it can wait.",
+            "why": "The front answers first."
+          },
+          {
+            "text": "The front is public.",
+            "why": "Rules that I would follow."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sign-with-one-of-your-identities",
+      "title": "Sign with one of your identities: a key for today, that I vouch for, that my company vouches for",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sign-with-one-of-your-identities.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sign-with-one-of-your-identities.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sign-with-one-of-your-identities.webp",
+      "teaser": "My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "signatures",
+        "identities",
+        "pki",
+        "documents",
+        "google-docs",
+        "licence-to-operate",
+        "vouching",
+        "ephemeral-keys",
+        "eidas",
+        "sgit-send",
+        "tools",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-identities",
+        "the-first-licences-to-operate",
+        "a-pen-and-a-key",
+        "here-are-my-keys"
+      ],
+      "links_in": [
+        "a-zip-with-a-viewer"
+      ],
+      "figures": [
+        {
+          "file": "sg-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sg-hero.webp",
+          "caption": "One thread, from the document to the big seal. Made with Nano Banana Pro.",
+          "kind": "1600"
+        },
+        {
+          "file": "sg-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sg-chain.webp",
+          "caption": "The example: three keys and one document.",
+          "kind": "1700"
+        },
+        {
+          "file": "sg-ids.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sg-ids.webp",
+          "caption": "Step 1: three identities, and who vouches for each one.",
+          "kind": "1600"
+        },
+        {
+          "file": "sg-check.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sg-check.webp",
+          "caption": "What the other person sees, before they compare the number.",
+          "kind": "figure"
+        }
+      ],
+      "graph": {
+        "slug": "sign-with-one-of-your-identities",
+        "teaser": "My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A person can sign a document with a small key for today, when a chain of vouchers leads from that key to an identity that the reader has compared.",
+        "nodes": [
+          {
+            "id": "who",
+            "label": "Sign as who?",
+            "kind": "question",
+            "summary": "The one that fits the document."
+          },
+          {
+            "id": "chain",
+            "label": "Company, person, today",
+            "kind": "concept",
+            "summary": "Each one vouches for the next."
+          },
+          {
+            "id": "today",
+            "label": "A key that ends tonight",
+            "kind": "method",
+            "summary": "It can sign, and not vouch."
+          },
+          {
+            "id": "number",
+            "label": "Compare one number",
+            "kind": "method",
+            "summary": "The one of the first key."
+          },
+          {
+            "id": "page",
+            "label": "A page to sign and check",
+            "kind": "artefact",
+            "summary": "The result is a picture."
+          },
+          {
+            "id": "licence",
+            "label": "A licence with its signature in it",
+            "kind": "example",
+            "summary": "For an agent."
+          },
+          {
+            "id": "agreed",
+            "label": "This key agreed to this document",
+            "kind": "claim",
+            "summary": "What the page can know."
+          },
+          {
+            "id": "time",
+            "label": "Whose clock is it?",
+            "kind": "question",
+            "summary": "The time comes from the signer."
+          }
+        ],
+        "edges": [
+          {
+            "from": "who",
+            "to": "chain",
+            "rel": "leads-to"
+          },
+          {
+            "from": "chain",
+            "to": "today",
+            "rel": "leads-to"
+          },
+          {
+            "from": "chain",
+            "to": "number",
+            "rel": "leads-to"
+          },
+          {
+            "from": "today",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "number",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "licence",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "agreed",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agreed",
+            "to": "time",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-identities",
+            "the-first-licences-to-operate",
+            "a-zip-with-a-viewer"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It is the same page and the same button.",
+            "why": "Sign as who?"
+          },
+          {
+            "text": "A name is what somebody typed.",
+            "why": "What this does not claim."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "seven-circles-and-one-picture",
+      "title": "Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/seven-circles-and-one-picture.html",
+      "markdown": "https://newsroom.sgit.ai/articles/seven-circles-and-one-picture.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/seven-circles-and-one-picture.webp",
+      "teaser": "Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "sgit-send",
+        "competitive-landscape",
+        "venn",
+        "encryption",
+        "pki",
+        "provenance",
+        "signatures",
+        "agents",
+        "open-source",
+        "sovereignty",
+        "webxdc",
+        "keybase",
+        "docusign",
+        "c2pa",
+        "positioning",
+        "article"
+      ],
+      "links_out": [
+        "where-send-fits",
+        "the-picture-is-the-label",
+        "the-label-and-the-parcel",
+        "the-debrief-in-a-picture",
+        "content-credentials-debriefed",
+        "a-zip-with-a-viewer",
+        "the-sovereign-website",
+        "a-new-home-for-sgit-send",
+        "here-are-my-keys"
+      ],
+      "links_in": [
+        "a-new-home-for-sgit-send"
+      ],
+      "figures": [
+        {
+          "file": "sc-venn.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sc-venn.webp",
+          "caption": "Seven areas, some tools that are good at each one, and us in the middle. Made with Nano Banana 3.",
+          "kind": "1700"
+        },
+        {
+          "file": "sc-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sc-matrix.webp",
+          "caption": "A full circle is a main thing that they do. An open one is a part of it, or on trial.",
+          "kind": "1700"
+        },
+        {
+          "file": "sc-islands.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sc-islands.webp",
+          "caption": "Seven islands, and a bridge from each one. Made with GPT Image 2.6; we corrected two flags.",
+          "kind": "1600"
+        },
+        {
+          "file": "sc-window.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/sc-window.webp",
+          "caption": "The same circles as a window. The colours mix where two circles meet. Made with GPT Image 2.6.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "seven-circles-and-one-picture",
+        "teaser": "Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "SGit Send sits where seven markets meet, because one picture can carry the file, the keys, the origin, the approval and its own explanation, for people and for agents.",
+        "nodes": [
+          {
+            "id": "old",
+            "label": "The old map had two sides",
+            "kind": "claim",
+            "summary": "Size, and who can read it."
+          },
+          {
+            "id": "seven",
+            "label": "Seven circles",
+            "kind": "concept",
+            "summary": "From sending to being open."
+          },
+          {
+            "id": "table",
+            "label": "Thirteen tools in one table",
+            "kind": "method",
+            "summary": "From their own pages."
+          },
+          {
+            "id": "delta",
+            "label": "Delta Chat with webxdc",
+            "kind": "example",
+            "summary": "Four of the seven."
+          },
+          {
+            "id": "a2a",
+            "label": "A2A",
+            "kind": "example",
+            "summary": "Files and signed cards between agents."
+          },
+          {
+            "id": "live",
+            "label": "A link for each of the seven",
+            "kind": "artefact",
+            "summary": "Live, and beta."
+          },
+          {
+            "id": "leave",
+            "label": "You can leave",
+            "kind": "concept",
+            "summary": "Open source, your browser, your Drive."
+          },
+          {
+            "id": "name",
+            "label": "What do we call the middle?",
+            "kind": "question",
+            "summary": "Things that can be checked."
+          }
+        ],
+        "edges": [
+          {
+            "from": "old",
+            "to": "seven",
+            "rel": "leads-to"
+          },
+          {
+            "from": "seven",
+            "to": "table",
+            "rel": "leads-to"
+          },
+          {
+            "from": "table",
+            "to": "delta",
+            "rel": "leads-to"
+          },
+          {
+            "from": "table",
+            "to": "a2a",
+            "rel": "leads-to"
+          },
+          {
+            "from": "seven",
+            "to": "live",
+            "rel": "leads-to"
+          },
+          {
+            "from": "seven",
+            "to": "leave",
+            "rel": "leads-to"
+          },
+          {
+            "from": "live",
+            "to": "name",
+            "rel": "leads-to"
+          },
+          {
+            "from": "leave",
+            "to": "name",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "where-send-fits",
+            "the-debrief-in-a-picture",
+            "a-new-home-for-sgit-send"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So the old map is too small.",
+            "why": "How did we get here?"
+          },
+          {
+            "text": "I like this table, because it isn't kind to anybody.",
+            "why": "Who has what?"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-zip-with-a-viewer",
+      "title": "A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-zip-with-a-viewer.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-zip-with-a-viewer.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-zip-with-a-viewer.webp",
+      "teaser": "Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "zip",
+        "pictures",
+        "viewer",
+        "encryption",
+        "iframe",
+        "sandbox",
+        "csp",
+        "supply-chain",
+        "vault-apps",
+        "sgit-send",
+        "business-plan",
+        "pen-test",
+        "tools",
+        "article"
+      ],
+      "links_out": [
+        "the-debrief-in-a-picture",
+        "how-a-vault-works",
+        "sign-with-one-of-your-identities",
+        "the-label-and-the-parcel",
+        "a-picture-that-is-also-a-zip"
+      ],
+      "links_in": [
+        "the-debrief-in-a-picture",
+        "seven-circles-and-one-picture"
+      ],
+      "figures": [
+        {
+          "file": "zv-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zv-hero.webp",
+          "caption": "A picture with three compartments behind it. Made with Nano Banana Pro.",
+          "kind": "1600"
+        },
+        {
+          "file": "zv-tool.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zv-tool.webp",
+          "caption": "The page, with the example open. The menu and the table are drawn by the app in the picture.",
+          "kind": "1600"
+        },
+        {
+          "file": "zv-locks.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zv-locks.webp",
+          "caption": "The same file for everybody, and a different view for each key.",
+          "kind": "1700"
+        },
+        {
+          "file": "zv-box.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/zv-box.webp",
+          "caption": "Ten ways out, and what it takes to stop them.",
+          "kind": "1700"
+        }
+      ],
+      "graph": {
+        "slug": "a-zip-with-a-viewer",
+        "teaser": "Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A picture can carry its files, the app that shows them and a lock for each group, and a page can run that app in a closed frame that has no way out.",
+        "nodes": [
+          {
+            "id": "zip",
+            "label": "A ZIP is a bag of files",
+            "kind": "concept",
+            "summary": "Nothing says what to open first."
+          },
+          {
+            "id": "viewer",
+            "label": "The viewer comes with the files",
+            "kind": "concept",
+            "summary": "An HTML app in the picture."
+          },
+          {
+            "id": "locks",
+            "label": "Many locks, one file",
+            "kind": "method",
+            "summary": "Each key opens its own parts."
+          },
+          {
+            "id": "supply",
+            "label": "A program from somebody else",
+            "kind": "question",
+            "summary": "Would you run it?"
+          },
+          {
+            "id": "frame",
+            "label": "A closed frame is not enough",
+            "kind": "claim",
+            "summary": "Seven ways out were open."
+          },
+          {
+            "id": "rules",
+            "label": "Four rules that close it",
+            "kind": "method",
+            "summary": "Sandbox, two policies, and no WebRTC."
+          },
+          {
+            "id": "page",
+            "label": "A page that opens it",
+            "kind": "artefact",
+            "summary": "With a made-up business plan."
+          },
+          {
+            "id": "uses",
+            "label": "Plans, term sheets, pen test reports",
+            "kind": "example",
+            "summary": "One file for different readers."
+          }
+        ],
+        "edges": [
+          {
+            "from": "zip",
+            "to": "viewer",
+            "rel": "leads-to"
+          },
+          {
+            "from": "viewer",
+            "to": "supply",
+            "rel": "leads-to"
+          },
+          {
+            "from": "supply",
+            "to": "frame",
+            "rel": "leads-to"
+          },
+          {
+            "from": "frame",
+            "to": "rules",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rules",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "viewer",
+            "to": "locks",
+            "rel": "leads-to"
+          },
+          {
+            "from": "locks",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "uses",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-debrief-in-a-picture",
+            "the-label-and-the-parcel",
+            "a-picture-that-is-also-a-zip"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So the app sees the files that you opened, and it has nowhere to send them.",
+            "why": "A program from somebody else."
+          },
+          {
+            "text": "What you got is what I made.",
+            "why": "A program from somebody else."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-new-home-for-sgit-send",
+      "title": "A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-new-home-for-sgit-send.webp",
+      "teaser": "A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "sgit-send",
+        "positioning",
+        "home-page",
+        "prototype",
+        "ux",
+        "pricing",
+        "pay-as-you-go",
+        "agents",
+        "briefings",
+        "google-drive",
+        "open-source",
+        "article"
+      ],
+      "links_out": [
+        "seven-circles-and-one-picture",
+        "the-debrief-in-a-picture",
+        "the-top-up-came-after-the-value"
+      ],
+      "links_in": [
+        "seven-circles-and-one-picture"
+      ],
+      "figures": [
+        {
+          "file": "nh-home.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nh-home.webp",
+          "caption": "The first part of the proposed home page. The people and the files are made up.",
+          "kind": "figure"
+        },
+        {
+          "file": "nh-pages.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nh-pages.webp",
+          "caption": "Open, People, Agents and Prices.",
+          "kind": "1600"
+        },
+        {
+          "file": "nh-phone.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nh-phone.webp",
+          "caption": "The same pages on a phone.",
+          "kind": "1600"
+        },
+        {
+          "file": "nh-cost.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/nh-cost.webp",
+          "caption": "List prices of Amazon S3 in London, for one gigabyte.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-new-home-for-sgit-send",
+        "teaser": "A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "The new home page should start with the picture, because it is what people see and what holds all of the parts together, and people should pay only when our server does the work.",
+        "nodes": [
+          {
+            "id": "today",
+            "label": "The page of today",
+            "kind": "claim",
+            "summary": "Clear, and others could say it too."
+          },
+          {
+            "id": "first",
+            "label": "What do we say first?",
+            "kind": "question",
+            "summary": "Four ways to begin."
+          },
+          {
+            "id": "picture",
+            "label": "Send it as a picture",
+            "kind": "concept",
+            "summary": "True for all of the parts."
+          },
+          {
+            "id": "proto",
+            "label": "Five pages that you can press",
+            "kind": "artefact",
+            "summary": "Send, Open, People, Agents, Prices."
+          },
+          {
+            "id": "cost",
+            "label": "The download is what costs",
+            "kind": "claim",
+            "summary": "And not the time."
+          },
+          {
+            "id": "rule",
+            "label": "You pay when we do the work",
+            "kind": "method",
+            "summary": "Free in the browser."
+          },
+          {
+            "id": "three",
+            "label": "Free, as you use it, for companies",
+            "kind": "concept",
+            "summary": "Three ways to pay."
+          },
+          {
+            "id": "zero",
+            "label": "New uploads stop below zero",
+            "kind": "method",
+            "summary": "What was sent can still be opened."
+          }
+        ],
+        "edges": [
+          {
+            "from": "today",
+            "to": "first",
+            "rel": "leads-to"
+          },
+          {
+            "from": "first",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "proto",
+            "rel": "leads-to"
+          },
+          {
+            "from": "cost",
+            "to": "rule",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rule",
+            "to": "three",
+            "rel": "leads-to"
+          },
+          {
+            "from": "three",
+            "to": "proto",
+            "rel": "leads-to"
+          },
+          {
+            "from": "three",
+            "to": "zero",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "seven-circles-and-one-picture",
+            "the-debrief-in-a-picture",
+            "the-top-up-came-after-the-value"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Nobody wakes up and wants provenance.",
+            "why": "Why change it?"
+          },
+          {
+            "text": "you pay when we do the work.",
+            "why": "How should we charge?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "content-credentials-debriefed",
       "title": "Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it",
       "date": "2026-12-29",
@@ -85,7 +1034,9 @@
         "a-card-that-explains-itself",
         "the-label-and-the-parcel"
       ],
-      "links_in": [],
+      "links_in": [
+        "seven-circles-and-one-picture"
+      ],
       "figures": [
         {
           "file": "cc-hero.webp",
@@ -268,6 +1219,9 @@
         "a-card-that-explains-itself"
       ],
       "links_in": [
+        "the-debrief-in-a-picture",
+        "seven-circles-and-one-picture",
+        "a-zip-with-a-viewer",
         "content-credentials-debriefed"
       ],
       "figures": [
@@ -640,6 +1594,8 @@
         "what-survives-in-a-picture"
       ],
       "links_in": [
+        "the-debrief-in-a-picture",
+        "a-zip-with-a-viewer",
         "the-label-and-the-parcel",
         "a-card-that-explains-itself",
         "what-can-a-picture-tell-an-agent"
@@ -2363,6 +3319,8 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "the-debrief-in-a-picture",
+        "seven-circles-and-one-picture",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
         "security-that-people-can-use",
         "a-picture-that-carries-knowledge",
@@ -3008,6 +3966,8 @@
         "two-people-start-with-a-picture"
       ],
       "links_in": [
+        "sign-with-one-of-your-identities",
+        "seven-circles-and-one-picture",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
         "a-picture-that-carries-knowledge",
         "v0-14-what-we-learned",
@@ -3448,6 +4408,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "sign-with-one-of-your-identities",
         "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
@@ -11301,6 +12262,7 @@
         "a-threat-model-for-send"
       ],
       "links_in": [
+        "seven-circles-and-one-picture",
         "send-it-to-somebody",
         "move-the-qr-code-not-the-key",
         "send-with-no-server-of-ours"
@@ -20353,6 +21315,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "a-new-home-for-sgit-send",
         "send-with-no-server-of-ours",
         "synthetic-users-are-qa",
         "how-wikipedia-could-pay-its-way"
@@ -31305,6 +32268,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "sign-with-one-of-your-identities",
         "v0-14-in-numbers",
         "the-junior-myth",
         "to-focus-an-agent-contain-it",
@@ -48531,6 +49495,7 @@
         "start-with-an-interview"
       ],
       "links_in": [
+        "seven-circles-and-one-picture",
         "keep-exploring-while-we-rebuild",
         "partners-sell-the-agents-build",
         "designing-sovereignwebsite-ai",
@@ -68129,6 +69094,7 @@
         "inside-english-with-ines"
       ],
       "links_in": [
+        "a-zip-with-a-viewer",
         "a-secret-in-a-picture-interview",
         "what-already-exists-for-the-farmer",
         "post-quantum-in-practice",
@@ -69697,6 +70663,7 @@
         "how-a-journalist-agent-publishes-here"
       ],
       "links_in": [
+        "the-debrief-in-a-picture",
         "a-pa-for-my-attention",
         "newsroom-for-decisions",
         "who-hands-out-the-work",
@@ -87512,6 +88479,7 @@
         "a-newsroom-for-one"
       ],
       "links_in": [
+        "sign-with-one-of-your-identities",
         "how-our-agents-trust-each-other",
         "a-key-for-every-person",
         "would-you-pay-to-plug-this-newsroom-in",

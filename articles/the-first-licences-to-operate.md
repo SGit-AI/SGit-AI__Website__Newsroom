@@ -150,6 +150,7 @@ Agents & policyVaults & methodNews & evidence[This article as a graph →](graph
 
 ### Continued by
 
+- [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](sign-with-one-of-your-identities.md) My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.
 - [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](the-junior-myth.md) AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.
 - [To focus an agent, contain it: why the market for RiskMandate is agents that are productive in a safe place, where many "mistakes" are valid actions at the wrong moment, and how behaviour policies and Licences to Operate draw the paths](to-focus-an-agent-contain-it.md) To focus an agent, contain it. Many of an agent's mistakes are valid actions at the wrong moment; behaviour policies and licences draw the paths.

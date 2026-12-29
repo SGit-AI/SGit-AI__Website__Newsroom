@@ -1,0 +1,32 @@
+{
+ "slug": "the-debrief-in-a-picture",
+ "teaser": "An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.",
+ "topics": ["site-and-engineering", "agents-and-policy"],
+ "core_idea": "A debrief can be one picture that you read in the chat and open on a page, with the slides, the data and the questions inside, and the answer goes back in the same way.",
+ "nodes": [
+  {"id": "debrief", "label": "The debrief in a picture", "kind": "concept", "summary": "A front to read, and files to open."},
+  {"id": "questions", "label": "Where are we, and what is next", "kind": "question", "summary": "What a person wants to know."},
+  {"id": "front", "label": "The front answers first", "kind": "method", "summary": "Class, version, status, needs, blocked, inside."},
+  {"id": "page", "label": "A page that opens it", "kind": "artefact", "summary": "A mockup of the viewer."},
+  {"id": "needs", "label": "What needs me", "kind": "concept", "summary": "Questions with options and a date."},
+  {"id": "changed", "label": "What changed since last time", "kind": "concept", "summary": "New, changed or gone."},
+  {"id": "answer", "label": "The answer is a picture too", "kind": "method", "summary": "It says which version it answers."},
+  {"id": "before", "label": "The A3, SBAR and a team brief", "kind": "example", "summary": "A fixed order on little space."}
+ ],
+ "edges": [
+  {"from": "questions", "to": "debrief", "rel": "leads-to"},
+  {"from": "before", "to": "front", "rel": "leads-to"},
+  {"from": "debrief", "to": "front", "rel": "leads-to"},
+  {"from": "debrief", "to": "page", "rel": "leads-to"},
+  {"from": "page", "to": "needs", "rel": "leads-to"},
+  {"from": "page", "to": "changed", "rel": "leads-to"},
+  {"from": "needs", "to": "answer", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["the-picture-is-the-label", "the-label-and-the-parcel", "how-an-agent-team-briefs-its-people"]
+ },
+ "quotes": [
+  {"text": "If I only read this, I already know if it can wait.", "why": "The front answers first."},
+  {"text": "The front is public.", "why": "Rules that I would follow."}
+ ]
+}

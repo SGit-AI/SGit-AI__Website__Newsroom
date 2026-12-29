@@ -1,0 +1,6 @@
+import fs from 'fs';import * as V from './view/view.js';import * as P from './view/parcel.js';import * as B from './view/both.js'
+const png=new Uint8Array(fs.readFileSync('t.png')),TE=new TextEncoder,k=await P.newKey()
+const r=await V.pack({title:'Plan',message:'m',by:'Ana',app:'<p>hi',parts:[{name:'a.md',data:TE.encode('# A')},{name:'n.csv',data:TE.encode('x,1'),readers:['I']}]},async()=>png,k),b0=r.bytes
+const dump=async x=>{const o=await V.open(x);if(!o?.parcel.whole)return null;await V.unlock(o,r.keys.I);return JSON.stringify([o.app,o.parts.map(p=>[p.name,p.data&&[...p.data]]),o.parcel.steps.map(s=>s.step)])},good=await dump(b0)
+let seen=0,harmless=0,bad=0,at={};const z=B.look(b0).zip,dir=z.files;for(let i=png.length;i<b0.length;i++)for(const bit of [0,5]){const b=b0.slice();b[i]^=1<<bit;let d=null;try{d=await dump(b)}catch{}if(d===null)seen++;else if(d===good){harmless++;const w=b0.slice(0,i+1);let j=i;while(j>0&&!(b0[j]===0x50&&b0[j+1]===0x4b&&b0[j+2]<9&&b0[j+3]<9))j--;const t=b0[j+2]+':'+(i-j);if(i-j<46)at[t]=(at[t]||0)+1;else at['late '+b0[j+2]]=(at['late '+b0[j+2]]||0)+1}else bad++}
+console.log({seen,harmless,bad,at})

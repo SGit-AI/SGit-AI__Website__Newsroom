@@ -4,24 +4,29 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.9 · 768 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 773 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](articles/content-credentials-debriefed.md), 2026-12-29, 10 min. A picture can carry a signed record of who made it. We tried the open format behind it, and made a reader and a writer of 7 KB.
+- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), 2026-12-29, 10 min. An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
 
 ## Five more
 
-- [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](articles/a-card-that-explains-itself.md), Engineering this newsroom, 2026-12-29, 6 min.
-- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), Engineering this newsroom, 2026-12-29, 10 min.
-- [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), Engineering this newsroom, 2026-12-29, 10 min.
-- [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](articles/what-can-a-picture-tell-an-agent.md), Engineering this newsroom, 2026-12-29, 8 min.
-- [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](articles/new-in-sgit-send-and-the-gaps-for-agents.md), Engineering this newsroom, 2026-12-29, 9 min.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](articles/seven-circles-and-one-picture.md), Engineering this newsroom, 2026-12-29, 8 min.
+- [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](articles/a-zip-with-a-viewer.md), Engineering this newsroom, 2026-12-29, 6 min.
+- [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](articles/a-new-home-for-sgit-send.md), Engineering this newsroom, 2026-12-29, 6 min.
+- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](articles/content-credentials-debriefed.md), Engineering this newsroom, 2026-12-29, 10 min.
+- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), Engineering this newsroom, 2026-12-29, 7 min.
 
 ## The last five days
 
-### Tuesday 29 December 2026 (7 articles)
+### Tuesday 29 December 2026 (12 articles)
 
+- Engineering this newsroom: [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), 10 min.
+- Engineering this newsroom: [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](articles/sign-with-one-of-your-identities.md), 7 min.
+- Engineering this newsroom: [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](articles/seven-circles-and-one-picture.md), 8 min.
+- Engineering this newsroom: [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](articles/a-zip-with-a-viewer.md), 6 min.
+- Engineering this newsroom: [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](articles/a-new-home-for-sgit-send.md), 6 min.
 - Engineering this newsroom: [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](articles/content-credentials-debriefed.md), 10 min.
 - Engineering this newsroom: [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 7 min.
 - Engineering this newsroom: [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](articles/a-card-that-explains-itself.md), 6 min.
@@ -106,13 +111,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (77)
+### [Engineering this newsroom](sections/building/index.md) (82)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
-- [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](articles/content-credentials-debriefed.md), 2026-12-29.
-- [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](articles/the-label-and-the-parcel.md), 2026-12-29.
-- [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](articles/a-card-that-explains-itself.md), 2026-12-29.
-- [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](articles/a-picture-that-is-also-a-zip.md), 2026-12-29.
-- [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](articles/what-survives-in-a-picture.md), 2026-12-29.
+- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), 2026-12-29.
+- [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](articles/sign-with-one-of-your-identities.md), 2026-12-29.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](articles/seven-circles-and-one-picture.md), 2026-12-29.
+- [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](articles/a-zip-with-a-viewer.md), 2026-12-29.
+- [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](articles/a-new-home-for-sgit-send.md), 2026-12-29.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

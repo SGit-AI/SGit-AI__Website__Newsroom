@@ -1,0 +1,146 @@
+{
+  "slug": "a-zip-with-a-viewer",
+  "teaser": "Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "A picture can carry its files, the app that shows them and a lock for each group, and a page can run that app in a closed frame that has no way out.",
+  "nodes": [
+    {
+      "id": "zip",
+      "label": "A ZIP is a bag of files",
+      "kind": "concept",
+      "summary": "Nothing says what to open first."
+    },
+    {
+      "id": "viewer",
+      "label": "The viewer comes with the files",
+      "kind": "concept",
+      "summary": "An HTML app in the picture."
+    },
+    {
+      "id": "locks",
+      "label": "Many locks, one file",
+      "kind": "method",
+      "summary": "Each key opens its own parts."
+    },
+    {
+      "id": "supply",
+      "label": "A program from somebody else",
+      "kind": "question",
+      "summary": "Would you run it?"
+    },
+    {
+      "id": "frame",
+      "label": "A closed frame is not enough",
+      "kind": "claim",
+      "summary": "Seven ways out were open."
+    },
+    {
+      "id": "rules",
+      "label": "Four rules that close it",
+      "kind": "method",
+      "summary": "Sandbox, two policies, and no WebRTC."
+    },
+    {
+      "id": "page",
+      "label": "A page that opens it",
+      "kind": "artefact",
+      "summary": "With a made-up business plan."
+    },
+    {
+      "id": "uses",
+      "label": "Plans, term sheets, pen test reports",
+      "kind": "example",
+      "summary": "One file for different readers."
+    }
+  ],
+  "edges": [
+    {
+      "from": "zip",
+      "to": "viewer",
+      "rel": "leads-to"
+    },
+    {
+      "from": "viewer",
+      "to": "supply",
+      "rel": "leads-to"
+    },
+    {
+      "from": "supply",
+      "to": "frame",
+      "rel": "leads-to"
+    },
+    {
+      "from": "frame",
+      "to": "rules",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rules",
+      "to": "page",
+      "rel": "leads-to"
+    },
+    {
+      "from": "viewer",
+      "to": "locks",
+      "rel": "leads-to"
+    },
+    {
+      "from": "locks",
+      "to": "page",
+      "rel": "leads-to"
+    },
+    {
+      "from": "page",
+      "to": "uses",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-debrief-in-a-picture",
+      "the-label-and-the-parcel",
+      "a-picture-that-is-also-a-zip"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "So the app sees the files that you opened, and it has nowhere to send them.",
+      "why": "A program from somebody else."
+    },
+    {
+      "text": "What you got is what I made.",
+      "why": "A program from somebody else."
+    }
+  ],
+  "figures": [
+    {
+      "file": "zv-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zv-hero.webp",
+      "caption": "A picture with three compartments behind it. Made with Nano Banana Pro.",
+      "kind": "1600"
+    },
+    {
+      "file": "zv-tool.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zv-tool.webp",
+      "caption": "The page, with the example open. The menu and the table are drawn by the app in the picture.",
+      "kind": "1600"
+    },
+    {
+      "file": "zv-locks.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zv-locks.webp",
+      "caption": "The same file for everybody, and a different view for each key.",
+      "kind": "1700"
+    },
+    {
+      "file": "zv-box.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/zv-box.webp",
+      "caption": "Ten ways out, and what it takes to stop them.",
+      "kind": "1700"
+    }
+  ]
+}

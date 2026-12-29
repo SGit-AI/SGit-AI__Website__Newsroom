@@ -141,6 +141,9 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#the-lab
 
 ### Continued by
 
+- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md) An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
+- [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](a-zip-with-a-viewer.md) Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.
 - [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](content-credentials-debriefed.md) A picture can carry a signed record of who made it. We tried the open format behind it, and made a reader and a writer of 7 KB.
 
 [All articles](index.md) · [All graphs](graphs.md)

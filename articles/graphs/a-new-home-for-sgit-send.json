@@ -1,0 +1,141 @@
+{
+  "slug": "a-new-home-for-sgit-send",
+  "teaser": "A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "The new home page should start with the picture, because it is what people see and what holds all of the parts together, and people should pay only when our server does the work.",
+  "nodes": [
+    {
+      "id": "today",
+      "label": "The page of today",
+      "kind": "claim",
+      "summary": "Clear, and others could say it too."
+    },
+    {
+      "id": "first",
+      "label": "What do we say first?",
+      "kind": "question",
+      "summary": "Four ways to begin."
+    },
+    {
+      "id": "picture",
+      "label": "Send it as a picture",
+      "kind": "concept",
+      "summary": "True for all of the parts."
+    },
+    {
+      "id": "proto",
+      "label": "Five pages that you can press",
+      "kind": "artefact",
+      "summary": "Send, Open, People, Agents, Prices."
+    },
+    {
+      "id": "cost",
+      "label": "The download is what costs",
+      "kind": "claim",
+      "summary": "And not the time."
+    },
+    {
+      "id": "rule",
+      "label": "You pay when we do the work",
+      "kind": "method",
+      "summary": "Free in the browser."
+    },
+    {
+      "id": "three",
+      "label": "Free, as you use it, for companies",
+      "kind": "concept",
+      "summary": "Three ways to pay."
+    },
+    {
+      "id": "zero",
+      "label": "New uploads stop below zero",
+      "kind": "method",
+      "summary": "What was sent can still be opened."
+    }
+  ],
+  "edges": [
+    {
+      "from": "today",
+      "to": "first",
+      "rel": "leads-to"
+    },
+    {
+      "from": "first",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "proto",
+      "rel": "leads-to"
+    },
+    {
+      "from": "cost",
+      "to": "rule",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rule",
+      "to": "three",
+      "rel": "leads-to"
+    },
+    {
+      "from": "three",
+      "to": "proto",
+      "rel": "leads-to"
+    },
+    {
+      "from": "three",
+      "to": "zero",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "seven-circles-and-one-picture",
+      "the-debrief-in-a-picture",
+      "the-top-up-came-after-the-value"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Nobody wakes up and wants provenance.",
+      "why": "Why change it?"
+    },
+    {
+      "text": "you pay when we do the work.",
+      "why": "How should we charge?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "nh-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nh-home.webp",
+      "caption": "The first part of the proposed home page. The people and the files are made up.",
+      "kind": "figure"
+    },
+    {
+      "file": "nh-pages.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nh-pages.webp",
+      "caption": "Open, People, Agents and Prices.",
+      "kind": "1600"
+    },
+    {
+      "file": "nh-phone.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nh-phone.webp",
+      "caption": "The same pages on a phone.",
+      "kind": "1600"
+    },
+    {
+      "file": "nh-cost.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/nh-cost.webp",
+      "caption": "List prices of Amazon S3 in London, for one gigabyte.",
+      "kind": "1600"
+    }
+  ]
+}

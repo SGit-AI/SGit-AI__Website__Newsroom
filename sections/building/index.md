@@ -2,10 +2,15 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-77 articles, newest first.
+82 articles, newest first.
 
 ## December 2026
 
+- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](../../articles/the-debrief-in-a-picture.md), 2026-12-29, 10 min.
+- [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](../../articles/sign-with-one-of-your-identities.md), 2026-12-29, 7 min.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](../../articles/seven-circles-and-one-picture.md), 2026-12-29, 8 min.
+- [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](../../articles/a-zip-with-a-viewer.md), 2026-12-29, 6 min.
+- [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](../../articles/a-new-home-for-sgit-send.md), 2026-12-29, 6 min.
 - [Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it](../../articles/content-credentials-debriefed.md), 2026-12-29, 10 min.
 - [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](../../articles/the-label-and-the-parcel.md), 2026-12-29, 7 min.
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](../../articles/a-card-that-explains-itself.md), 2026-12-29, 6 min.

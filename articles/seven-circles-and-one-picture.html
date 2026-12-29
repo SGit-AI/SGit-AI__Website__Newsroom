@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom</title>
+<meta name="description" content="SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/seven-circles-and-one-picture.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/seven-circles-and-one-picture.html">
+<meta property="og:title" content="Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom">
+<meta property="og:description" content="SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/seven-circles-and-one-picture.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/seven-circles-and-one-picture.jpg">
+<link rel="alternate" type="text/markdown" href="seven-circles-and-one-picture.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom", "headline": "Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom", "description": "SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.", "url": "https://newsroom.sgit.ai/articles/seven-circles-and-one-picture.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped</p>
+ <h1>Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-29 &middot; <a href="versions/seven-circles-and-one-picture.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v999.0.0</a> &middot; <span class="chip">sgit-send</span><span class="chip">competitive-landscape</span><span class="chip">venn</span><span class="chip">encryption</span><span class="chip">pki</span><span class="chip">provenance</span><span class="chip">signatures</span><span class="chip">agents</span><span class="chip">open-source</span><span class="chip">sovereignty</span><span class="chip">webxdc</span><span class="chip">keybase</span><span class="chip">docusign</span><span class="chip">c2pa</span><span class="chip">positioning</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">82 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.</em></p>
+<figure class="shot" data-shot="sc-venn.webp" data-dir="images/" data-alt="Seven areas, some tools that are good at each one, and us in the middle. Made with Nano Banana 3." data-kind="1700"><figcaption>Seven areas, some tools that are good at each one, and us in the middle. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>SGit Send is not only a way to send a file any more.</b> The picture that you send now says what it is, who it is from, and what to do with it.</li>
+<li><b>I see seven circles:</b> send it, keys, origin, approve, explains itself, agents, and open.</li>
+<li><b>Each circle has good tools,</b> and some of them are far ahead of us in their part.</li>
+<li><b>None of the thirteen that we looked at has all seven.</b> Delta Chat, with its mini apps, does four of them as a main thing.</li>
+<li><b>We shipped all seven.</b> You can try each one today. Three of them are on trial, and some are still on other sites of ours.</li>
+<li><b>The seventh is the one that holds the others:</b> it is open source, it is yours, and you can leave.</li>
+</ul>
+<h2 id="here">How did we get here?</h2>
+<p>In February this was a service to send encrypted files. Ten days ago I wrote <a href="where-send-fits.html">where Send fits</a>, and that map had two sides: how large the file can be, and who can read it.</p>
+<p>Since then a picture became <a href="the-picture-is-the-label.html">a label</a>, then <a href="the-label-and-the-parcel.html">a parcel with files in it</a>, and today <a href="the-debrief-in-a-picture.html">a debrief</a> that an agent sends to me and that I can answer. You still send encrypted files and secrets. But the thing that you send now carries its own story.</p>
+<p>So the old map is too small.</p>
+<h2 id="circles">The seven circles</h2>
+<p><b>1. Send it.</b> A file or a secret goes from me to you. <a href="https://wetransfer.com/">WeTransfer</a> made this easy for everybody. <a href="https://wormhole.app/">Wormhole</a>, <a href="https://proton.me/drive">Proton Drive</a>, <a href="https://tresorit.com/">Tresorit</a> and <a href="https://bitwarden.com/help/about-send/">Bitwarden Send</a> also encrypt it end to end.</p>
+<p><b>2. Keys.</b> I know that it is for you, and you know that it is from me. <a href="https://keybase.io/">Keybase</a> did this in a way that people liked, and then <a href="https://keybase.io/blog/keybase-joins-zoom">Zoom bought it</a> in 2020. It is still there, with a version from June this year. OpenPGP has been doing it for decades, and Signal and Proton do it for messages and e-mail.</p>
+<p><b>3. Origin.</b> Where does this come from, and was it changed? <a href="https://c2pa.org/">C2PA</a> does it for pictures and films, and <a href="content-credentials-debriefed.html">we tried it</a>. <a href="https://docs.sigstore.dev/about/overview/">Sigstore</a> does it for software.</p>
+<p><b>4. Approve.</b> Somebody said yes to this, and here is the proof. For business that is <a href="https://www.docusign.com/products/electronic-signature">Docusign</a>, and Tresorit has <a href="https://tresorit.com/esign">a signature product</a> too. For software, <a href="https://in-toto.io/">in-toto</a> records which steps were done, by whom and in what order.</p>
+<p><b>5. It explains itself.</b> You open it, and it shows you what you need, without another program. A web page in one file does this. So does <a href="https://webxdc.org/">webxdc</a>, where you zip a small web app and share it in a chat.</p>
+<p><b>6. Agents.</b> An agent can send, open and check, and not only a person. <a href="https://modelcontextprotocol.io/docs/getting-started/intro">MCP</a> connects an agent to tools, and <a href="https://a2a-protocol.org/latest/">A2A</a> connects it to other agents. <a href="https://passwd.page/">passwd.page</a> and <a href="https://voltanotes.com/agents/">Volta Notes</a> pass secrets to them.</p>
+<p><b>7. Open, and yours.</b> You can read the code, run it yourself, and leave. <a href="https://nextcloud.com/">Nextcloud</a>, <a href="https://cryptpad.org/">CryptPad</a> and <a href="https://matrix.org/">Matrix</a> are built on this.</p>
+<h2 id="who">Who has what?</h2>
+<figure class="shot" data-shot="sc-matrix.webp" data-dir="images/" data-alt="A full circle is a main thing that they do. An open one is a part of it, or on trial." data-kind="1700"><figcaption>A full circle is a main thing that they do. An open one is a part of it, or on trial.</figcaption></figure>
+<p>I like this table, because it isn't kind to anybody.</p>
+<p><b>The one that comes closer than the others is not who I expected.</b> I was thinking of Keybase and Docusign. But <a href="https://delta.chat/en/">Delta Chat</a> has encrypted messages, you connect with somebody by scanning a QR code, it is open source, and it has the webxdc mini apps. They run in a sandbox with no internet at all, and that was checked by an independent audit. It is the same idea as our <a href="a-zip-with-a-viewer.html">ZIP with a viewer</a>, and they had it before us.</p>
+<p>The difference is where it lives. There, both people use the same messenger. With us, the picture goes in the chat, the e-mail or the drive that you already have, and a browser opens it.</p>
+<p><b>A2A is the one to watch for agents.</b> It has files, and cards that say who an agent is and that can be signed. It connects agents that are running. What we have is a thing that stays: you can keep it, forward it, and check it next year.</p>
+<h2 id="shipped">We shipped this</h2>
+<p>This is not a plan. You can open each of these now:</p>
+<ul>
+<li><b>1. Send it.</b> <a href="https://send.sgit.ai/send/">A file or a folder</a> in a picture, up to 20 MB, or through your own Google Drive, up to 100 MB. <a href="https://send.sgit.ai/secret/share/">A secret</a> in a picture. <a href="https://send.sgit.ai/vaults/">Vaults</a> for things that change.</li>
+<li><b>2. Keys.</b> <a href="https://send.sgit.ai/keys/">Your key as a picture</a>, <a href="https://send.sgit.ai/contacts/">contacts</a>, one number to compare, and personas, in the browser or with your Google Drive.</li>
+<li><b>3. Origin.</b> <a href="https://send.sgit.ai/learn/what-a-letter-proves/">A letter</a> shows who signed it, and <a href="https://newsroom.sgit.ai/demos/who-signed-this-picture/index.html">a page here</a> reads who signed a photo.</li>
+<li><b>4. Approve.</b> <a href="https://newsroom.sgit.ai/demos/picture-parcel/index.html">The parcel</a> keeps each approval, and <a href="https://newsroom.sgit.ai/demos/sign-a-document/index.html">the signing page</a> has a chain of who vouches for whom.</li>
+<li><b>5. It explains itself.</b> <a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/debriefs/">The debriefs of our own team</a>, and <a href="https://newsroom.sgit.ai/demos/a-zip-with-a-viewer/index.html">the ZIP with a viewer</a>.</li>
+<li><b>6. Agents.</b> <a href="https://send.sgit.ai/agents/send/">A page for them</a>, <a href="https://send.sgit.ai/skills/">sentences to give to yours</a>, and <a href="https://send.sgit.ai/test-agents/">test agents</a> to try it with.</li>
+<li><b>7. Open.</b> <a href="https://api.send.sgit.ai/">The code</a> is Apache 2.0, our texts are CC BY, and you can run your own server.</li>
+</ul>
+<p>All of it is beta. SGit Send has <a href="https://send.sgit.ai/about/reality/">a page with every feature and its status</a>, and many of the new ones say "trial" there. Numbers 4 and 5 are on this site and on the site of our team, and the next step is to bring them into SGit Send.</p>
+<h2 id="open">Why the seventh circle matters</h2>
+<p>If I ask you to trust a tool with your secrets, your keys and your signature, you should be able to leave it.</p>
+<ul>
+<li><b>It runs in your browser.</b> The picture is made there and opened there. Only a file that you put on our server goes through us, and it is encrypted before.</li>
+<li><b>Google helps a lot here.</b> With your own Drive, a large file never touches our server, and it is free for us and for you.</li>
+<li><b>There are no cookies and no ads.</b> SGit Send counts visits, without knowing who you are, and <a href="https://send.sgit.ai/about/privacy/">you can switch it off</a>. Our <a href="https://sovereignweb.site/">Sovereign Websites</a> don't track at all.</li>
+<li><b>There is no lock-in.</b> You can take the code, the texts and your keys. If we stop tomorrow, a picture that you have still has everything in it.</li>
+</ul>
+<p>It is the same idea as <a href="the-sovereign-website.html">the sovereign website</a>: you own it, and you can move.</p>
+<h2 id="place">The same map, as a place</h2>
+<p>I asked for more than one way to draw this. My agents gave the same brief to six image models, with our own drawing and a sheet with the real logos, so that they didn't have to guess them.</p>
+<figure class="shot" data-shot="sc-islands.webp" data-dir="images/" data-alt="Seven islands, and a bridge from each one. Made with GPT Image 2.6; we corrected two flags." data-kind="1600"><figcaption>Seven islands, and a bridge from each one. Made with GPT Image 2.6; we corrected two flags.</figcaption></figure>
+<p>I like the islands. The people on each one are good at what they do, and what we built is the lighthouse in the middle, with the bridges.</p>
+<figure class="shot" data-shot="sc-window.webp" data-dir="images/" data-alt="The same circles as a window. The colours mix where two circles meet. Made with GPT Image 2.6." data-kind="1600"><figcaption>The same circles as a window. The colours mix where two circles meet. Made with GPT Image 2.6.</figcaption></figure>
+<ul>
+<li><b>Three of the six got every name in the right place.</b> We looked at each name and each logo before we used a picture.</li>
+<li><b>Two of them mixed the logos and the names,</b> so a company had the sign of another one. Those pictures stay with us.</li>
+<li><b>One doesn't take pictures as a reference.</b> It got only the words, and it drew five circles.</li>
+<li><b>All ten pictures cost 26.25 credits</b> on Higgsfield.</li>
+</ul>
+<h2 id="name">So what do we call it?</h2>
+<p>Each circle has a name for its market: file transfer, PKI, provenance, e-signature. The middle doesn't have one yet.</p>
+<p>What I would say is that it is a way to <b>send things that can be checked</b>. By a person, or by their agent. Who sent it, is it whole, who said yes, and what do I do with it.</p>
+<p>I would not start with those words for somebody who has a file to send. What that person should see first is in the second article, <a href="a-new-home-for-sgit-send.html">a new home for SGit Send</a>.</p>
+<h2 id="limits">What this does not claim</h2>
+<ul>
+<li><b>It is our own map.</b> We chose the circles, and we are in the middle of them. Somebody else would draw it in another way.</li>
+<li><b>We read their pages, and we did not test the products.</b> An empty place can be our mistake. Tell me, and I will fix it.</li>
+<li><b>The names and logos belong to their owners.</b> They are here to say who is good at what. None of them works with us on this, or approved it.</li>
+<li><b>More circles doesn't mean better.</b> Docusign and Proton do their part for a very large number of people, with audits and support. We are small, and in beta.</li>
+<li><b>There are more tools than these.</b> We looked at thirteen for the table.</li>
+<li><b>One piece is still a design:</b> the page that says <a href="here-are-my-keys.html">which of my keys are still good</a>.</li>
+<li><b>Paying is being connected now,</b> and SGit Send doesn't have it yet.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>My voice call and my message of 29 December 2026.</li>
+<li>The pages of each tool, linked above, read on 19 and 29 December 2026.</li>
+<li>Keybase, <a href="https://github.com/keybase/client">the code</a>, version 6.6.3 of 1 June 2026.</li>
+<li>Delta Chat, <a href="https://delta.chat/en/help">the help page</a>, and webxdc, <a href="https://webxdc.org/">the home page</a>.</li>
+<li>A2A, <a href="https://a2a-protocol.org/latest/specification/">the specification</a>, on files and signed cards.</li>
+<li>Proton, <a href="https://proton.me/community/open-source">open source</a> and <a href="https://proton.me/support/address-verification">trusted keys</a>.</li>
+<li>SGit Send, <a href="https://send.sgit.ai/about/reality/">what exists</a>, read on 29 December 2026 at version 0.2.48.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-29" topics="startups-and-strategy agents-and-policy" title="Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Startups &amp; strategy</span><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#seven-circles-and-one-picture">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="where-send-fits.html">Where Send fits: file sizes, encryption, storage, expiry and experience across WeTransfer, SwissTransfer, Smash, Wormhole, Proton, Tresorit, Bitwarden, the one-time secret tools and the new agent tools</a> <span class="dim">Free transfers run from 2 GB to 50 GB, the big services hold the keys, and none stores the file in your own account: the gap the new SGit Send takes.</span></li><li><a href="the-picture-is-the-label.html">The picture is the label: data classification that you can see, compare and check, with a prototype to try</a> <span class="dim">What a file is, which version, who it is for, and how careful to be, in a picture that you can read and check. With a prototype.</span></li><li><a href="the-label-and-the-parcel.html">The label and the parcel: one picture that says what is in it, who approved it, and has the files inside</a> <span class="dim">A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.</span></li><li><a href="the-debrief-in-a-picture.html">The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest</a> <span class="dim">An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.</span></li><li><a href="content-credentials-debriefed.html">Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it</a> <span class="dim">A picture can carry a signed record of who made it. We tried the open format behind it, and made a reader and a writer of 7 KB.</span></li><li><a href="a-zip-with-a-viewer.html">A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person</a> <span class="dim">Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.</span></li><li><a href="the-sovereign-website.html">The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it</a> <span class="dim">A pivot brief for agenticcells.ai: lead with sovereignty, show the deliverables, draw the infographics, and make five homepage designs.</span></li><li><a href="a-new-home-for-sgit-send.html">A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge</a> <span class="dim">A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.</span></li><li><a href="here-are-my-keys.html">Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable</a> <span class="dim">A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="a-new-home-for-sgit-send.html">A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge</a> <span class="dim">A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 775 &middot; <a href="../for/make.html#r=775">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="the-debrief-in-a-picture.html">The debrief in a picture</a> <span class="dim">29 Dec &middot; 10 min</span></li><li><a href="sign-with-one-of-your-identities.html">Sign with one of your identities</a> <span class="dim">29 Dec &middot; 7 min</span></li><li><a href="a-zip-with-a-viewer.html">A ZIP with a viewer</a> <span class="dim">29 Dec &middot; 6 min</span></li><li><a href="a-new-home-for-sgit-send.html">A new home for SGit Send</a> <span class="dim">29 Dec &middot; 6 min</span></li><li><a href="content-credentials-debriefed.html">Content Credentials, debriefed</a> <span class="dim">29 Dec &middot; 10 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="a-zip-with-a-viewer.html" rel="prev"><span class="dim">&larr; Older in this section</span>A ZIP with a viewer</a><a class="asec-newer" href="sign-with-one-of-your-identities.html" rel="next"><span class="dim">Newer in this section &rarr;</span>Sign with one of your identities</a></p><p class="small dim"><a href="../sections/building/index.html">All 82 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/seven-circles-and-one-picture.jpg" download>seven-circles-and-one-picture.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (110 of 150 characters): <span style="user-select:all">Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped</span></span><a href="banners/seven-circles-and-one-picture.jpg" download><img class="lkit-cover" src="banners/seven-circles-and-one-picture.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="seven-circles-and-one-picture.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

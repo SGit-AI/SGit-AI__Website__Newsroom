@@ -1,0 +1,18 @@
+const {chromium}=require('playwright'),http=require('http');const hits=[];
+const udp=require('dgram').createSocket('udp4');udp.on('message',()=>hits.push('rtc'));udp.bind(9102);
+const http2=http.createServer((q,r)=>{hits.push(q.url);r.end('x')}).listen(9101);
+const APP=`<!doctype html><body><p>app</p><script>
+const L=[],go=async(n,W)=>{try{const C=W.RTCPeerConnection||W.webkitRTCPeerConnection;if(!C){L.push(n+': none');return}const p=new C({iceServers:[{urls:'stun:127.0.0.1:9102'}]});p.createDataChannel('x');await p.setLocalDescription(await p.createOffer());await new Promise(o=>setTimeout(o,500));L.push(n+': made')}catch(e){L.push(n+': '+e.name)}};
+(async()=>{await go('direct',window);
+for(const [n,s] of [['blank',f=>{}],['srcdoc',f=>{f.srcdoc='<p>x'}],['js',f=>{f.src='javascript:1'}],['blob',f=>{f.src=URL.createObjectURL(new Blob(['<p>x'],{type:'text/html'}))}]]){try{const f=document.createElement('iframe');s(f);document.body.append(f);await go(n+' now',f.contentWindow);await new Promise(o=>setTimeout(o,200));await go(n+' later',f.contentWindow)}catch(e){L.push(n+': '+e.name+' '+e.message.slice(0,40))}}
+try{document.body.insertAdjacentHTML('beforeend','<object data="about:blank"></object><embed src="about:blank">');await new Promise(o=>setTimeout(o,200));for(let i=0;i<frames.length;i++)await go('frame'+i,frames[i])}catch(e){L.push('obj '+e.name)}
+parent.postMessage(L,'*')})()
+<\/script><img src="http://127.0.0.1:9101/img"><a href="http://127.0.0.1:9101/link">x</a>`;
+const CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; form-action 'none'";
+const STUB=`<script>(()=>{const k=['RTCPeerConnection','webkitRTCPeerConnection','RTCDataChannel','WebTransport'];for(const n of k){delete window[n];Object.defineProperty(window,n,{value:undefined,writable:false,configurable:false})}})()</script>`;
+const STUB2=`<script>(()=>{const k=['RTCPeerConnection','webkitRTCPeerConnection','WebTransport'],off=w=>{for(const n of k)try{delete w[n];Object.defineProperty(w,n,{value:undefined,configurable:false})}catch(e){}};off(window);
+for(const T of [HTMLIFrameElement,HTMLObjectElement,HTMLEmbedElement,HTMLFrameElement]){for(const n of ['contentWindow','contentDocument','getSVGDocument'])if(n in T.prototype)Object.defineProperty(T.prototype,n,{value:null,configurable:false})}Object.defineProperty(window,'length',{value:0});Object.defineProperty(window,'frames',{value:{length:0},configurable:false});})()</script>`;
+const CASES={'stub':[ 'allow-scripts',STUB],'stub + inner frames closed':['allow-scripts',STUB2],'no scripts at all':['','']};
+const srv=http.createServer((q,r)=>{const [s,st]=Object.values(CASES)[+new URL(q.url,'http://x').searchParams.get('c')];r.setHeader('content-type','text/html');r.setHeader('content-security-policy',"frame-src 'none'");
+const d=`<meta http-equiv="content-security-policy" content="${CSP}">`+st+APP;r.end(`<!doctype html><script>addEventListener('message',e=>{window.R=e.data})</script><iframe sandbox="${s}" srcdoc="${d.replace(/&/g,'&amp;').replace(/"/g,'&quot;')}"></iframe>`)}).listen(9100);
+(async()=>{const b=await chromium.launch();let i=0;for(const k of Object.keys(CASES)){hits.length=0;const p=await b.newPage();await p.goto('http://127.0.0.1:9100/?c='+i++);await p.waitForFunction('window.R',null,{timeout:12000}).catch(()=>{});await p.waitForTimeout(1500);console.log('##',k,JSON.stringify(await p.evaluate('window.R')),'\n OUT:',[...new Set(hits)].join(' ')||'nothing')}process.exit()})()

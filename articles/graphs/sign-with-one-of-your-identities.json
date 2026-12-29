@@ -1,0 +1,146 @@
+{
+  "slug": "sign-with-one-of-your-identities",
+  "teaser": "My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "A person can sign a document with a small key for today, when a chain of vouchers leads from that key to an identity that the reader has compared.",
+  "nodes": [
+    {
+      "id": "who",
+      "label": "Sign as who?",
+      "kind": "question",
+      "summary": "The one that fits the document."
+    },
+    {
+      "id": "chain",
+      "label": "Company, person, today",
+      "kind": "concept",
+      "summary": "Each one vouches for the next."
+    },
+    {
+      "id": "today",
+      "label": "A key that ends tonight",
+      "kind": "method",
+      "summary": "It can sign, and not vouch."
+    },
+    {
+      "id": "number",
+      "label": "Compare one number",
+      "kind": "method",
+      "summary": "The one of the first key."
+    },
+    {
+      "id": "page",
+      "label": "A page to sign and check",
+      "kind": "artefact",
+      "summary": "The result is a picture."
+    },
+    {
+      "id": "licence",
+      "label": "A licence with its signature in it",
+      "kind": "example",
+      "summary": "For an agent."
+    },
+    {
+      "id": "agreed",
+      "label": "This key agreed to this document",
+      "kind": "claim",
+      "summary": "What the page can know."
+    },
+    {
+      "id": "time",
+      "label": "Whose clock is it?",
+      "kind": "question",
+      "summary": "The time comes from the signer."
+    }
+  ],
+  "edges": [
+    {
+      "from": "who",
+      "to": "chain",
+      "rel": "leads-to"
+    },
+    {
+      "from": "chain",
+      "to": "today",
+      "rel": "leads-to"
+    },
+    {
+      "from": "chain",
+      "to": "number",
+      "rel": "leads-to"
+    },
+    {
+      "from": "today",
+      "to": "page",
+      "rel": "leads-to"
+    },
+    {
+      "from": "number",
+      "to": "page",
+      "rel": "leads-to"
+    },
+    {
+      "from": "page",
+      "to": "licence",
+      "rel": "leads-to"
+    },
+    {
+      "from": "page",
+      "to": "agreed",
+      "rel": "leads-to"
+    },
+    {
+      "from": "agreed",
+      "to": "time",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "one-person-many-identities",
+      "the-first-licences-to-operate",
+      "a-zip-with-a-viewer"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "It is the same page and the same button.",
+      "why": "Sign as who?"
+    },
+    {
+      "text": "A name is what somebody typed.",
+      "why": "What this does not claim."
+    }
+  ],
+  "figures": [
+    {
+      "file": "sg-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sg-hero.webp",
+      "caption": "One thread, from the document to the big seal. Made with Nano Banana Pro.",
+      "kind": "1600"
+    },
+    {
+      "file": "sg-chain.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sg-chain.webp",
+      "caption": "The example: three keys and one document.",
+      "kind": "1700"
+    },
+    {
+      "file": "sg-ids.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sg-ids.webp",
+      "caption": "Step 1: three identities, and who vouches for each one.",
+      "kind": "1600"
+    },
+    {
+      "file": "sg-check.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/sg-check.webp",
+      "caption": "What the other person sees, before they compare the number.",
+      "kind": "figure"
+    }
+  ]
+}

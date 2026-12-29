@@ -1,0 +1,33 @@
+{
+ "slug": "seven-circles-and-one-picture",
+ "teaser": "Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.",
+ "topics": ["startups-and-strategy", "agents-and-policy"],
+ "core_idea": "SGit Send sits where seven markets meet, because one picture can carry the file, the keys, the origin, the approval and its own explanation, for people and for agents.",
+ "nodes": [
+  {"id": "old", "label": "The old map had two sides", "kind": "claim", "summary": "Size, and who can read it."},
+  {"id": "seven", "label": "Seven circles", "kind": "concept", "summary": "From sending to being open."},
+  {"id": "table", "label": "Thirteen tools in one table", "kind": "method", "summary": "From their own pages."},
+  {"id": "delta", "label": "Delta Chat with webxdc", "kind": "example", "summary": "Four of the seven."},
+  {"id": "a2a", "label": "A2A", "kind": "example", "summary": "Files and signed cards between agents."},
+  {"id": "live", "label": "A link for each of the seven", "kind": "artefact", "summary": "Live, and beta."},
+  {"id": "leave", "label": "You can leave", "kind": "concept", "summary": "Open source, your browser, your Drive."},
+  {"id": "name", "label": "What do we call the middle?", "kind": "question", "summary": "Things that can be checked."}
+ ],
+ "edges": [
+  {"from": "old", "to": "seven", "rel": "leads-to"},
+  {"from": "seven", "to": "table", "rel": "leads-to"},
+  {"from": "table", "to": "delta", "rel": "leads-to"},
+  {"from": "table", "to": "a2a", "rel": "leads-to"},
+  {"from": "seven", "to": "live", "rel": "leads-to"},
+  {"from": "seven", "to": "leave", "rel": "leads-to"},
+  {"from": "live", "to": "name", "rel": "leads-to"},
+  {"from": "leave", "to": "name", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["where-send-fits", "the-debrief-in-a-picture", "a-new-home-for-sgit-send"]
+ },
+ "quotes": [
+  {"text": "So the old map is too small.", "why": "How did we get here?"},
+  {"text": "I like this table, because it isn't kind to anybody.", "why": "Who has what?"}
+ ]
+}

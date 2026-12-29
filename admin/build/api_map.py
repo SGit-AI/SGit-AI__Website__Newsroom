@@ -323,7 +323,7 @@ FINDINGS = [
      "admin/build/ids.py assign()", "described; a rename has not happened yet",
      "a renamed_to field on the old entry, followed by the list page; the gate requires it when a slug disappears and a new one appears in the same import"),
     ("R10", "high for the move", "Content-Security-Policy",
-     "Every imported page loads assets/site.js, subscribe.js and shots.js by fetching the text and running it with (0, eval)(text) (the loader's bridge path), and the loader and the meter config are inline. A script-src policy without 'unsafe-eval' and without hashes breaks every page. frame-ancestors cannot be set in a meta tag at all, and GitHub Pages sets no headers, so framing (the Keep, Remove and Top up buttons under another site) is not prevented today.",
+     "Every imported page loads assets/site.js, subscribe.js and shots.js by fetching the text and running it with (0, eval)(text) (the loader's bridge path), and the loader and the meter config are inline. A script-src policy without 'unsafe-eval' and without hashes breaks every page. frame-ancestors cannot be set in a meta tag at all, and GitHub Pages sets no headers, so framing (the Keep, Remove and Top up buttons under another site) is not prevented today. One page, demos/a-zip-with-a-viewer, has a meta policy with frame-src 'none' and nothing about scripts.",
      "the loader IIFE on every imported page; subscribe/index.html", "test_review.mjs R10 (counts the pages that eval)",
      "load scripts with <script src> or import(); then a meta CSP for script-src and connect-src; frame-ancestors needs a host that sets headers"),
     ("R11", "high per the brief", "the pipeline",
@@ -508,7 +508,7 @@ def page_html(m):
         ("Views, controls, inputs", f'{c["views"]} views of one element, {c["controls"]} kinds of control, {c["inputs"]} ways data comes in, {c["outputs"]} ways it goes out'),
         ("Contracts", f'{c["contracts"]}, listed below; the two that other sites and agents already program against are the reading-list link and articles/ids.json'),
         ("Tests", f'{c["tests"]} check calls in three files (loops make more checks at run time), now run in CI before a tag (R11)'),
-        ("Pages with a Content-Security-Policy", "0 (R10)"),
+        ("Pages with a Content-Security-Policy", "0 for scripts (R10); one demo page has a rule for its frame only"),
         ("Upstreams", f'two: sgit.ai {m["source"]["sgit_ai"]} for the account pages, subscribe, the contact file and the meter to 1.3.1, rewritten on import to this site\'s 1.4.0 (R12)'),
     ])
     files = table(["File", "What it is", "From", "Lines", "Reaches", "SHA-256 (normalised for pages)"], [

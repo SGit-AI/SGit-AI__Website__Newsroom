@@ -1,0 +1,6 @@
+import fs from 'fs';import * as P from './sign/parcel.js';import * as S from './sign/sign.js';import * as B from './sign/both.js'
+const b=new Uint8Array(fs.readFileSync('sign/example.png')),p=await P.open(b),a=JSON.parse(new TextDecoder().decode(await p.files.find(f=>f.name==='agreement.json').take())),d=await p.files[0].take()
+const r=await S.check(a,d);console.log(r.ok,r.steps.map(s=>s.by+' > '+s.for));
+// another person packs the same agreement with a changed document, and a fresh parcel signature
+const t=new TextEncoder().encode(new TextDecoder().decode(d).replace('- Spend money\n',''));console.log(d.length,t.length,(await S.check(a,t)).wrong);
+let seen=0,n=0,quiet=0;const st=B.look(b).zip.start;for(let i=st;i<b.length;i+=7){const x=b.slice();x[i]^=4;n++;let q=null;try{q=await P.open(x)}catch{}if(!q?.whole)seen++;else{const e=await q.files[0].take();if(Buffer.compare(Buffer.from(e),Buffer.from(d))===0)quiet++;else console.log('BAD',i)}}console.log({n,seen,bookkeeping:quiet})

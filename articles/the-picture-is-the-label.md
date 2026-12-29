@@ -200,6 +200,8 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-pi
 
 ### Continued by
 
+- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md) An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
 - [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md) What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
 - [Security that people can use: a secret looks just like the lunch menu, and that is a design problem](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
 - [A picture that carries knowledge: the graph, the meaning of the words, and every version before it](a-picture-that-carries-knowledge.md) A picture can draw a small graph and have the same graph inside, with its words and the hash of each earlier version. With a prototype.

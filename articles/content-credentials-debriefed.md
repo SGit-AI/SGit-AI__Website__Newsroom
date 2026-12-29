@@ -188,6 +188,10 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#content
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](a-card-that-explains-itself.md) Five lines on a picture tell an agent how to read the message in it. ChatGPT made three such cards, and eight new agents tried ours and its own.
 - [The label and the parcel: one picture that says what is in it, who approved it, and has the files inside](the-label-and-the-parcel.md) A ZIP does not say what it is. A picture does, and it can have the files inside. With signatures, the label becomes a stamp that you can check.
 
+### Continued by
+
+- [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and what we already shipped in the middle.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 770 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=770)
