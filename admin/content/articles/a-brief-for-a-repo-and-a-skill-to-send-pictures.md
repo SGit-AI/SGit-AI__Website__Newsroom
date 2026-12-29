@@ -173,7 +173,7 @@ The agent that builds the kit read this brief on the same day, and agreed some t
 - **Read and check are one command.** It never says that the front is right. It warns when the front is clearly another one, because a change as small as a comma can pass.
 - **The first three kinds are built: hello, label and knowledge.** An agent for security read the code by hand, which is not an audit. A hello is only to try for now, because nothing can open yet what is locked for it. The code of SGit Send opened a hello from the kit. The other way round doesn't work yet.
 
-I leave the brief as it was, so you can see both.
+I leave the brief as it was, so you can see both. How well agents read the pictures of SGit Send today is in [the test with ten agents](/articles/new-in-sgit-send-and-the-gaps-for-agents.html#gaps).
 
 ## What is still open {#open}
 

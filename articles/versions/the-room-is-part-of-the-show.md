@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-24 | minor | 3,965 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`ccb0f7d5f`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccb0f7d5f24323f85f18be6d84466a3bcec86f15) | [what changed](the-room-is-part-of-the-show/v1.2.0.md) · [current](../the-room-is-part-of-the-show.md) |
+| **v1.2.0** | 2026-12-24 | minor | 3,965 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`f6b6fdfb1`](https://github.com/SGit-AI/SGit-AI__Website/commit/f6b6fdfb1aac1d162e5464b6b05564137bb1d48a) | [what changed](the-room-is-part-of-the-show/v1.2.0.md) · [current](../the-room-is-part-of-the-show.md) |
 | **v1.1.0** | 2026-12-16 | minor | 3,943 | +1,248 / −17 words; 8 changed, 34 added, 0 removed paragraphs | [`739ba4e43`](https://github.com/SGit-AI/SGit-AI__Website/commit/739ba4e43223f32e23a74413f8d67bf38477bce1) | [what changed](the-room-is-part-of-the-show/v1.1.0.md) |
 | **v1.0.1** | 2026-12-16 | patch | 2,711 | front matter only (the text is unchanged) | [`446505890`](https://github.com/SGit-AI/SGit-AI__Website/commit/4465058903fa7b457ab2d3575103cba0d3e45406) | [what changed](the-room-is-part-of-the-show/v1.0.1.md) |
 | **v1.0.0** | 2026-12-16 | published | 2,711 | first published | [`e0e733e4a`](https://github.com/SGit-AI/SGit-AI__Website/commit/e0e733e4a6a29e09a6a1a52dc1d24ea526a57e1e) |  |

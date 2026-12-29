@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 2,779 | +6 / −0 words; 6 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](we-run-on-issues-now/v1.2.0.md) · [current](../we-run-on-issues-now.md) |
+| **v1.2.0** | 2026-12-28 | minor | 2,779 | +6 / −0 words; 6 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](we-run-on-issues-now/v1.2.0.md) · [current](../we-run-on-issues-now.md) |
 | **v1.1.0** | 2026-12-23 | minor | 2,773 | +27 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`6cb874faa`](https://github.com/SGit-AI/SGit-AI__Website/commit/6cb874faa706594363f59fd39c6c5d1d7b0b6783) | [what changed](we-run-on-issues-now/v1.1.0.md) |
 | **v1.0.1** | 2026-12-22 | patch | 2,746 | front matter only (the text is unchanged) | [`bca6ed830`](https://github.com/SGit-AI/SGit-AI__Website/commit/bca6ed8300f6058b19a118b7e880603802ceb037) | [what changed](we-run-on-issues-now/v1.0.1.md) |
 | **v1.0.0** | 2026-12-22 | published | 2,746 | first published | [`acb1f62dd`](https://github.com/SGit-AI/SGit-AI__Website/commit/acb1f62dd9cce9baac62c5d2df6eae4538be022c) |  |

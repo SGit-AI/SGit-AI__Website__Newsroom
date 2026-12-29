@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 2,719 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-paths-not-taken/v1.1.0.md) · [current](../the-paths-not-taken.md) |
-| **v1.0.1** | 2026-12-27 | patch | 2,719 | front matter only (the text is unchanged) | [`383ff1d88`](https://github.com/SGit-AI/SGit-AI__Website/commit/383ff1d88f6cee2e3c2e29700bc0eed1df073353) | [what changed](the-paths-not-taken/v1.0.1.md) |
-| **v1.0.0** | 2026-12-27 | published | 2,719 | first published | [`3f3eb1206`](https://github.com/SGit-AI/SGit-AI__Website/commit/3f3eb1206fe70e7839c57332bc4721266b9ba750) |  |
+| **v1.1.0** | 2026-12-28 | minor | 2,719 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`71a7ad9c0`](https://github.com/SGit-AI/SGit-AI__Website/commit/71a7ad9c07902e3421281211d5fa34a6db932a68) | [what changed](the-paths-not-taken/v1.1.0.md) · [current](../the-paths-not-taken.md) |
+| **v1.0.1** | 2026-12-27 | patch | 2,719 | front matter only (the text is unchanged) | [`1c0c67941`](https://github.com/SGit-AI/SGit-AI__Website/commit/1c0c6794148177e4958ed6a9d38b4423e50f7bc2) | [what changed](the-paths-not-taken/v1.0.1.md) |
+| **v1.0.0** | 2026-12-27 | published | 2,719 | first published | [`e2ea8948a`](https://github.com/SGit-AI/SGit-AI__Website/commit/e2ea8948a557e56efabee6b5fc59c2e222f7a0ba) |  |
 
 [← Back to the article](../the-paths-not-taken.md) · [All articles](../index.md)
 

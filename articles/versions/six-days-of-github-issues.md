@@ -16,13 +16,13 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-28 | minor | 1,787 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](six-days-of-github-issues/v1.3.0.md) · [current](../six-days-of-github-issues.md) |
-| **v1.2.1** | 2026-12-28 | patch | 1,787 | front matter only (the text is unchanged) | [`8909cccdc`](https://github.com/SGit-AI/SGit-AI__Website/commit/8909cccdc893164826bcfa3672be5852debcbcb3) | [what changed](six-days-of-github-issues/v1.2.1.md) |
-| **v1.2.0** | 2026-12-28 | minor | 1,787 | +7 / −0 words; 7 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](six-days-of-github-issues/v1.2.0.md) |
-| **v1.1.1** | 2026-12-26 | patch | 1,780 | front matter only (the text is unchanged) | [`940bf9981`](https://github.com/SGit-AI/SGit-AI__Website/commit/940bf998180eee492cf4725a3a5c03901684142c) | [what changed](six-days-of-github-issues/v1.1.1.md) |
-| **v1.1.0** | 2026-12-26 | minor | 1,780 | +416 / −47 words; 0 changed, 16 added, 2 removed paragraphs | [`9ffa798d1`](https://github.com/SGit-AI/SGit-AI__Website/commit/9ffa798d158f0cd3c9df8a4db6ce424430274adf) | [what changed](six-days-of-github-issues/v1.1.0.md) |
-| **v1.0.1** | 2026-12-26 | patch | 1,411 | front matter only (the text is unchanged) | [`fc5e799e3`](https://github.com/SGit-AI/SGit-AI__Website/commit/fc5e799e3ba77a30e659595c1160ea8ab5e5a776) | [what changed](six-days-of-github-issues/v1.0.1.md) |
-| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`175cd2300`](https://github.com/SGit-AI/SGit-AI__Website/commit/175cd23006561d2504fc7ee812e1733e7f721664) |  |
+| **v1.3.0** | 2026-12-28 | minor | 1,787 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`71a7ad9c0`](https://github.com/SGit-AI/SGit-AI__Website/commit/71a7ad9c07902e3421281211d5fa34a6db932a68) | [what changed](six-days-of-github-issues/v1.3.0.md) · [current](../six-days-of-github-issues.md) |
+| **v1.2.1** | 2026-12-28 | patch | 1,787 | front matter only (the text is unchanged) | [`090039fc5`](https://github.com/SGit-AI/SGit-AI__Website/commit/090039fc5ff7472dfc33d3bfd7c7da8fff523cab) | [what changed](six-days-of-github-issues/v1.2.1.md) |
+| **v1.2.0** | 2026-12-28 | minor | 1,787 | +7 / −0 words; 7 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](six-days-of-github-issues/v1.2.0.md) |
+| **v1.1.1** | 2026-12-26 | patch | 1,780 | front matter only (the text is unchanged) | [`a31b40442`](https://github.com/SGit-AI/SGit-AI__Website/commit/a31b40442ab5990b6bfd004490c9d26ea6f889b8) | [what changed](six-days-of-github-issues/v1.1.1.md) |
+| **v1.1.0** | 2026-12-26 | minor | 1,780 | +416 / −47 words; 0 changed, 16 added, 2 removed paragraphs | [`429fbb38c`](https://github.com/SGit-AI/SGit-AI__Website/commit/429fbb38cfb49e696e5a8364bafa9ff984a6737c) | [what changed](six-days-of-github-issues/v1.1.0.md) |
+| **v1.0.1** | 2026-12-26 | patch | 1,411 | front matter only (the text is unchanged) | [`21d7f6ac1`](https://github.com/SGit-AI/SGit-AI__Website/commit/21d7f6ac17c4e1c5cd7e27e3883004f3c0e189fd) | [what changed](six-days-of-github-issues/v1.0.1.md) |
+| **v1.0.0** | 2026-12-26 | published | 1,411 | first published | [`1c75bda10`](https://github.com/SGit-AI/SGit-AI__Website/commit/1c75bda103e6b3ecd5371656e34104bfe5e80355) |  |
 
 [← Back to the article](../six-days-of-github-issues.md) · [All articles](../index.md)
 

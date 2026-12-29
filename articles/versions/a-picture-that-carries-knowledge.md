@@ -16,11 +16,11 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 2,025 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](a-picture-that-carries-knowledge/v1.2.0.md) · [current](../a-picture-that-carries-knowledge.md) |
-| **v1.1.1** | 2026-12-28 | patch | 2,026 | front matter only (the text is unchanged) | [`8909cccdc`](https://github.com/SGit-AI/SGit-AI__Website/commit/8909cccdc893164826bcfa3672be5852debcbcb3) | [what changed](a-picture-that-carries-knowledge/v1.1.1.md) |
-| **v1.1.0** | 2026-12-28 | minor | 2,026 | +1 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](a-picture-that-carries-knowledge/v1.1.0.md) |
-| **v1.0.1** | 2026-12-28 | patch | 2,025 | front matter only (the text is unchanged) | [`74c0e859b`](https://github.com/SGit-AI/SGit-AI__Website/commit/74c0e859b902619bef9f9c28d36952cb6443e606) | [what changed](a-picture-that-carries-knowledge/v1.0.1.md) |
-| **v1.0.0** | 2026-12-28 | published | 2,025 | first published | [`ef877042e`](https://github.com/SGit-AI/SGit-AI__Website/commit/ef877042e539cf7c46a5b6ee3e17163a36ec61dc) |  |
+| **v1.2.0** | 2026-12-28 | minor | 2,025 | +0 / −1 words; 1 changed, 0 added, 0 removed paragraphs | [`71a7ad9c0`](https://github.com/SGit-AI/SGit-AI__Website/commit/71a7ad9c07902e3421281211d5fa34a6db932a68) | [what changed](a-picture-that-carries-knowledge/v1.2.0.md) · [current](../a-picture-that-carries-knowledge.md) |
+| **v1.1.1** | 2026-12-28 | patch | 2,026 | front matter only (the text is unchanged) | [`090039fc5`](https://github.com/SGit-AI/SGit-AI__Website/commit/090039fc5ff7472dfc33d3bfd7c7da8fff523cab) | [what changed](a-picture-that-carries-knowledge/v1.1.1.md) |
+| **v1.1.0** | 2026-12-28 | minor | 2,026 | +1 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](a-picture-that-carries-knowledge/v1.1.0.md) |
+| **v1.0.1** | 2026-12-28 | patch | 2,025 | front matter only (the text is unchanged) | [`4ba06de8f`](https://github.com/SGit-AI/SGit-AI__Website/commit/4ba06de8f1b91e5e3758bf68d080599563235bbf) | [what changed](a-picture-that-carries-knowledge/v1.0.1.md) |
+| **v1.0.0** | 2026-12-28 | published | 2,025 | first published | [`f62abadfa`](https://github.com/SGit-AI/SGit-AI__Website/commit/f62abadfa9df630b41bcd384d5b4498fbcde0f3b) |  |
 
 [← Back to the article](../a-picture-that-carries-knowledge.md) · [All articles](../index.md)
 

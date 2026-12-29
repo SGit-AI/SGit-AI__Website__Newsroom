@@ -16,9 +16,9 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 2,514 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](the-story-is-the-hard-part/v1.1.0.md) · [current](../the-story-is-the-hard-part.md) |
-| **v1.0.1** | 2026-12-24 | patch | 2,514 | front matter only (the text is unchanged) | [`49fc5847f`](https://github.com/SGit-AI/SGit-AI__Website/commit/49fc5847f4e3c520d616fbf83f2b4dd8ac1c705c) | [what changed](the-story-is-the-hard-part/v1.0.1.md) |
-| **v1.0.0** | 2026-12-24 | published | 2,514 | first published | [`ccb0f7d5f`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccb0f7d5f24323f85f18be6d84466a3bcec86f15) |  |
+| **v1.1.0** | 2026-12-28 | minor | 2,514 | +0 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`71a7ad9c0`](https://github.com/SGit-AI/SGit-AI__Website/commit/71a7ad9c07902e3421281211d5fa34a6db932a68) | [what changed](the-story-is-the-hard-part/v1.1.0.md) · [current](../the-story-is-the-hard-part.md) |
+| **v1.0.1** | 2026-12-24 | patch | 2,514 | front matter only (the text is unchanged) | [`0fcf26f03`](https://github.com/SGit-AI/SGit-AI__Website/commit/0fcf26f03e109d46e697933644d12c0d9a733496) | [what changed](the-story-is-the-hard-part/v1.0.1.md) |
+| **v1.0.0** | 2026-12-24 | published | 2,514 | first published | [`f6b6fdfb1`](https://github.com/SGit-AI/SGit-AI__Website/commit/f6b6fdfb1aac1d162e5464b6b05564137bb1d48a) |  |
 
 [← Back to the article](../the-story-is-the-hard-part.md) · [All articles](../index.md)
 

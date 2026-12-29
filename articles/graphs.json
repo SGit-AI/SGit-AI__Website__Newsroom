@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -55,6 +55,180 @@
   ],
   "articles": [
     {
+      "slug": "new-in-sgit-send-and-the-gaps-for-agents",
+      "title": "\"What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later\"",
+      "date": "2026-12-29",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/new-in-sgit-send-and-the-gaps-for-agents.html",
+      "markdown": "https://newsroom.sgit.ai/articles/new-in-sgit-send-and-the-gaps-for-agents.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/new-in-sgit-send-and-the-gaps-for-agents.webp",
+      "teaser": "SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "send",
+        "encryption",
+        "pictures",
+        "agents",
+        "letters",
+        "personas",
+        "portuguese",
+        "public-keys",
+        "testing",
+        "chatgpt",
+        "mistral",
+        "article"
+      ],
+      "links_out": [
+        "send-0-2-the-first-release",
+        "one-person-many-identities",
+        "the-cloud-is-the-message",
+        "a-brief-for-a-repo-and-a-skill-to-send-pictures"
+      ],
+      "links_in": [
+        "a-brief-for-a-repo-and-a-skill-to-send-pictures",
+        "send-0-2-the-first-release"
+      ],
+      "figures": [
+        {
+          "file": "n44-new.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/n44-new.webp",
+          "caption": "Six things that are new, and how an agent reads a picture now. Made with Nano Banana Pro.",
+          "kind": "figure"
+        },
+        {
+          "file": "n44-page.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/n44-page.webp",
+          "caption": "Two halves, the same secret opened in another browser, and a persona.",
+          "kind": "2000"
+        },
+        {
+          "file": "n44-gaps.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/n44-gaps.webp",
+          "caption": "Eight gaps: three closed, one in part, and four to do.",
+          "kind": "1700"
+        }
+      ],
+      "graph": {
+        "slug": "new-in-sgit-send-and-the-gaps-for-agents",
+        "teaser": "SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Agents come in through the address that they have, so a page for agents behind that address turned a picture that they only described into one that they read.",
+        "nodes": [
+          {
+            "id": "new",
+            "label": "39 versions in three days",
+            "kind": "claim",
+            "summary": "From v0.2.5 to v0.2.44."
+          },
+          {
+            "id": "halves",
+            "label": "Two halves",
+            "kind": "concept",
+            "summary": "The data one way, the key another way."
+          },
+          {
+            "id": "three",
+            "label": "Three assistants, one picture each",
+            "kind": "example",
+            "summary": "One of three read it."
+          },
+          {
+            "id": "hidden",
+            "label": "The program was there, and hard to find",
+            "kind": "claim",
+            "summary": "Not linked from the printed address."
+          },
+          {
+            "id": "page",
+            "label": "A page for agents",
+            "kind": "artefact",
+            "summary": "Every kind of picture, and what to tell the person."
+          },
+          {
+            "id": "four",
+            "label": "Four new agents",
+            "kind": "example",
+            "summary": "All four gave the exact text."
+          },
+          {
+            "id": "gaps",
+            "label": "What is still missing",
+            "kind": "question",
+            "summary": "No word for agents on the picture, and WebP."
+          },
+          {
+            "id": "prompt",
+            "label": "The address in my own words",
+            "kind": "method",
+            "summary": "38 seconds."
+          }
+        ],
+        "edges": [
+          {
+            "from": "new",
+            "to": "halves",
+            "rel": "produces"
+          },
+          {
+            "from": "new",
+            "to": "page",
+            "rel": "produces"
+          },
+          {
+            "from": "three",
+            "to": "hidden",
+            "rel": "leads-to"
+          },
+          {
+            "from": "hidden",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "four",
+            "rel": "leads-to"
+          },
+          {
+            "from": "four",
+            "to": "gaps",
+            "rel": "leads-to"
+          },
+          {
+            "from": "prompt",
+            "to": "four",
+            "rel": "extends"
+          }
+        ],
+        "links": {
+          "articles": [
+            "send-0-2-the-first-release",
+            "the-cloud-is-the-message",
+            "a-brief-for-a-repo-and-a-skill-to-send-pictures",
+            "one-person-many-identities"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "They come in through the address that they have.",
+            "why": "The lesson for products."
+          },
+          {
+            "text": "Now it finds the page and reads it.",
+            "why": "What changed."
+          }
+        ]
+      }
+    },
+    {
       "slug": "a-brief-for-a-repo-and-a-skill-to-send-pictures",
       "title": "\"A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted\"",
       "date": "2026-12-28",
@@ -85,9 +259,12 @@
         "a-picture-that-carries-knowledge",
         "security-that-people-can-use",
         "skill-behaviour-policy",
-        "repos-built-to-be-used"
+        "repos-built-to-be-used",
+        "new-in-sgit-send-and-the-gaps-for-agents"
       ],
-      "links_in": [],
+      "links_in": [
+        "new-in-sgit-send-and-the-gaps-for-agents"
+      ],
       "figures": [
         {
           "file": "sk-workflow.webp",
@@ -2171,6 +2348,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "two-people-start-with-a-picture",
@@ -2584,6 +2762,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-in-numbers",
         "what-could-an-encrypted-picture-look-like",
         "two-people-start-with-a-picture",
@@ -2973,12 +3152,14 @@
         "article"
       ],
       "links_out": [
+        "new-in-sgit-send-and-the-gaps-for-agents",
         "six-days-of-github-issues",
         "applications-with-no-back-end",
         "send-it-to-somebody",
         "start-with-the-use-case"
       ],
       "links_in": [
+        "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "the-cloud-is-the-message",

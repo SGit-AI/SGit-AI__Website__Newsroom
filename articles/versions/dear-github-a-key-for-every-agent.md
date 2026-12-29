@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-28 | minor | 4,242 | +2,208 / −628 words; 13 changed, 72 added, 14 removed paragraphs | [`f12e27acd`](https://github.com/SGit-AI/SGit-AI__Website/commit/f12e27acdd41b466501b43c6ca4cf3704b2df715) | [what changed](dear-github-a-key-for-every-agent/v1.1.0.md) · [current](../dear-github-a-key-for-every-agent.md) |
+| **v1.1.0** | 2026-12-28 | minor | 4,242 | +2,208 / −628 words; 13 changed, 72 added, 14 removed paragraphs | [`dacd0295d`](https://github.com/SGit-AI/SGit-AI__Website/commit/dacd0295df54c7f54532b6b2a4d27dbb02f65c8e) | [what changed](dear-github-a-key-for-every-agent/v1.1.0.md) · [current](../dear-github-a-key-for-every-agent.md) |
 | **v1.0.1** | 2026-12-23 | patch | 2,656 | front matter only (the text is unchanged) | [`2e59b97e2`](https://github.com/SGit-AI/SGit-AI__Website/commit/2e59b97e27367647ade0cf3b14a3eeb46790e277) | [what changed](dear-github-a-key-for-every-agent/v1.0.1.md) |
 | **v1.0.0** | 2026-12-23 | published | 2,656 | first published | [`6cb874faa`](https://github.com/SGit-AI/SGit-AI__Website/commit/6cb874faa706594363f59fd39c6c5d1d7b0b6783) |  |
 

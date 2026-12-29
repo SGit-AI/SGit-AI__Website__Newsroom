@@ -82,7 +82,7 @@ SGit Send has a public list of [what works and what does not](https://send.sgit.
 !shot s02-list.webp | images/ | 40 things work, 73 are on trial, 22 are planned and 9 are not there. | 1600 | figure
 
 - **What is new is on trial:** it has tests, and it is days old. Please try it with something made up first.
-- **Not there yet:** one thing for several people at once, a PDF on the page, your keys on another device, a language other than English, and a drop box for your clients.
+- **Not there yet:** one thing for several people at once, a PDF on the page, your keys on another device, a language other than English, and a drop box for your clients. Three days later some of it is there: [what is new](/articles/new-in-sgit-send-and-the-gaps-for-agents.html).
 - **The tests run in Chromium.** Safari and real phones were tried only in part, by hand.
 - **Our own security agent has read the changes in more than 100 rounds,** and [what it found](https://send.sgit.ai/learn/security/found/) is public. That is not the same as somebody from outside.
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-28 | minor | 2,920 | +13 / −0 words; 11 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](move-the-qr-code-not-the-key/v1.2.0.md) · [current](../move-the-qr-code-not-the-key.md) |
+| **v1.2.0** | 2026-12-28 | minor | 2,920 | +13 / −0 words; 11 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](move-the-qr-code-not-the-key/v1.2.0.md) · [current](../move-the-qr-code-not-the-key.md) |
 | **v1.1.0** | 2026-12-20 | minor | 2,907 | +14 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`f1b43cb17`](https://github.com/SGit-AI/SGit-AI__Website/commit/f1b43cb174a9e95a4b44f8e693f91e69b117ecdf) | [what changed](move-the-qr-code-not-the-key/v1.1.0.md) |
 | **v1.0.0** | 2026-12-20 | published | 2,893 | first published | [`4ce578ac1`](https://github.com/SGit-AI/SGit-AI__Website/commit/4ce578ac1d8f73669dc31ee5725a97ad079fdca5) |  |
 

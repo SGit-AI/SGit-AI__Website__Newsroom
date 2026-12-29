@@ -4,21 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.3 · 761 articles since 2026-08-17; the newest is 2026-12-28. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 762 articles since 2026-08-17; the newest is 2026-12-29. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28, 10 min. What to put in a repository and a skill, so that anybody can clone it and send information as pictures, open or encrypted.
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29, 9 min. SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 
 ## Five more
 
+- ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](articles/security-that-people-can-use.md), Startups & strategy, 2026-12-28, 10 min.
 - ["A picture that carries knowledge: the graph, the meaning of the words, and every version before it"](articles/a-picture-that-carries-knowledge.md), Graphs & knowledge, 2026-12-28, 9 min.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), Engineering this newsroom, 2026-12-28, 6 min.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), Engineering this newsroom, 2026-12-28, 5 min.
 - ["The picture is the label: data classification that you can see, compare and check, with a prototype to try"](articles/the-picture-is-the-label.md), Startups & strategy, 2026-12-28, 9 min.
-- ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), Engineering this newsroom, 2026-12-28, 11 min.
 
 ## The last five days
+
+### Tuesday 29 December 2026 (1 article)
+
+- Engineering this newsroom: ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 9 min.
 
 ### Monday 28 December 2026 (10 articles)
 
@@ -51,14 +55,6 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 - Startups & strategy: ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 12 min.
 - Engineering this newsroom: ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](articles/send-it-to-somebody.md), 9 min.
 - Startups & strategy: ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 10 min.
-
-### Wednesday 23 December 2026 (5 articles)
-
-- Startups & strategy: ["Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people with very little security in place"](articles/start-with-the-incidents.md), 10 min.
-- Working with agents: ["Insurance for every agent, and one day for every spreadsheet: a reply to Craig A. Linton, who does not see how underwriting agents one by one can last"](articles/insurance-for-every-agent.md), 11 min.
-- Engineering this newsroom: ["Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next"](articles/four-accounts-one-list.md), 12 min.
-- Working with agents: ["Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site"](articles/dear-github-a-key-for-every-agent.md), 17 min.
-- The future of news: ["A wedding and an open door: what happened with OpenAI's EIM1 agents, what is known and what is not, and the questions I would ask about containment and near misses"](articles/a-wedding-and-an-open-door.md), 13 min.
 
 ## Sections
 
@@ -104,13 +100,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - ["Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it"](articles/start-with-the-use-case.md), 2026-12-24.
 - ["A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese"](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (70)
+### [Engineering this newsroom](sections/building/index.md) (71)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](articles/new-in-sgit-send-and-the-gaps-for-agents.md), 2026-12-29.
 - ["A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"](articles/a-brief-for-a-repo-and-a-skill-to-send-pictures.md), 2026-12-28.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](articles/v0-14-what-we-learned.md), 2026-12-28.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](articles/v0-14-in-numbers.md), 2026-12-28.
 - ["What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones"](articles/what-could-an-encrypted-picture-look-like.md), 2026-12-28.
-- ["Two people start with a picture: how to share files with no server of ours, and keep the security out of sight"](articles/two-people-start-with-a-picture.md), 2026-12-28.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

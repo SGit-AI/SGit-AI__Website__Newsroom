@@ -10,7 +10,7 @@
 
 # "Send has its first release: put a file, a folder or a password in a picture, and send it in any chat"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.2.0, 5 versions](versions/send-0-2-the-first-release.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-26 · [article v1.3.0, 6 versions](versions/send-0-2-the-first-release.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · sendreleaseencryptionpicturesfilespasswordspublic-keysgoogle-driveprivacyarticle
 
 ***Abstract:** Yesterday send.sgit.ai had its first release, v0.2.0, and it is a different product from the one that we had a week ago. You drop a file, a folder or a password, your browser encrypts it, and you get a picture that you can send in any chat. The person opens the picture and has the file. There are three ways to carry a file and three ways to say who can open it, photos lose the place where they were taken, and what arrives is shown on the page before anybody saves it. This is what is in it, what happened when we tried it on the live site, and what is not there yet.*
 
@@ -86,7 +86,7 @@ SGit Send has a public list of [what works and what does not](https://send.sgit.
 40 things work, 73 are on trial, 22 are planned and 9 are not there.
 
 - **What is new is on trial:** it has tests, and it is days old. Please try it with something made up first.
-- **Not there yet:** one thing for several people at once, a PDF on the page, your keys on another device, a language other than English, and a drop box for your clients.
+- **Not there yet:** one thing for several people at once, a PDF on the page, your keys on another device, a language other than English, and a drop box for your clients. Three days later some of it is there: [what is new](new-in-sgit-send-and-the-gaps-for-agents.md).
 - **The tests run in Chromium.** Safari and real phones were tried only in part, by hand.
 - **Our own security agent has read the changes in more than 100 rounds,** and [what it found](https://send.sgit.ai/learn/security/found/) is public. That is not the same as somebody from outside.
 
@@ -121,6 +121,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sen
 
 ### Builds on
 
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 - ["Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not"](six-days-of-github-issues.md) Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.
 - ["Applications with no back end: three places to keep things, two ways to sign in, and nobody else who can read them"](applications-with-no-back-end.md) A login, an identity, files and secrets, and no back end of ours. Three places to keep things, and two kinds of account.
 - ["Send it to somebody: which design of send.sgit.ai I would choose, why it does not connect yet, and a working prototype with the other person in it"](send-it-to-somebody.md) We compete on usability, and every page of SGit Send shows one person. A prototype with both, where one answer connects them.
@@ -128,6 +129,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sen
 
 ### Continued by
 
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 - ["What we learned in v0.14: ten lessons from sixty days, 430 articles and a newsroom that agents run"](v0-14-what-we-learned.md) Ten lessons from sixty days of a newsroom that agents run: what happened, what we changed, and what is still open.
 - ["v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days"](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - ["The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot"](the-cloud-is-the-message.md) Four pictures on LinkedIn, and the drawing in each is an encrypted message. Try it from a screenshot, and see what breaks one.

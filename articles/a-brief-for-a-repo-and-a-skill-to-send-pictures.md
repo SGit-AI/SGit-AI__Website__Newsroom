@@ -10,7 +10,7 @@
 
 # "A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted"
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.1.0, 3 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-28 · [article v1.2.0, 4 versions](versions/a-brief-for-a-repo-and-a-skill-to-send-pictures.md) · [newsroom v0.15.3](https://newsroom.sgit.ai/admin/versions.html) · briefskillsagentsrepositoriespicturesencryptionsharingopen-formatarticle
 
 ***Abstract:** We have a set of ideas about pictures that carry keys, files, labels and knowledge. This is the brief to put all of them in a place that anybody can clone. There is one repository with a skill, the tools, a page, the format, guidelines and examples. There is a second one, a template, for the people who write to each other. It is for normal data as well as for encrypted data. We checked the main question first, and 24 lines of Python can read and check the pictures of our prototypes.*
 
@@ -179,7 +179,7 @@ The agent that builds the kit read this brief on the same day, and agreed some t
 - **Read and check are one command.** It never says that the front is right. It warns when the front is clearly another one, because a change as small as a comma can pass.
 - **The first three kinds are built: hello, label and knowledge.** An agent for security read the code by hand, which is not an audit. A hello is only to try for now, because nothing can open yet what is locked for it. The code of SGit Send opened a hello from the kit. The other way round doesn't work yet.
 
-I leave the brief as it was, so you can see both.
+I leave the brief as it was, so you can see both. How well agents read the pictures of SGit Send today is in [the test with ten agents](new-in-sgit-send-and-the-gaps-for-agents.md#gaps).
 
 ## What is still open
 
@@ -216,6 +216,11 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-brief-fo
 - ["Security that people can use: a secret looks just like the lunch menu, and that is a design problem"](security-that-people-can-use.md) A private key looks like any other file, and we ask people to be careful with it. What the research says, and what our pictures can learn.
 - [A skill behaviour policy: what a skill says it does, what it can do, what it is given, and the control that closes the gap, measured on 899 skills](skill-behaviour-policy.md) A skill behaviour policy compares what a skill says, what it can do and what it is given, then generates the control; measured on 899 skills.
 - [Repositories built to be used: what the repositories with many stars show a visitor that ours do not, and ten rules for our agents so that people try our work and tell us what broke](repos-built-to-be-used.md) The starred repositories show a visitor the problem, a picture and one step to try; 109 of our 131 READMEs are two lines.
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+
+### Continued by
+
+- ["What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later"](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -16,8 +16,8 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.4.0** | 2026-12-28 | minor | 2,500 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | [`4cf2fb681`](https://github.com/SGit-AI/SGit-AI__Website/commit/4cf2fb6815ca406eee86b5c2dca2776f3eb58b7f) | [what changed](where-send-fits/v1.4.0.md) · [current](../where-send-fits.md) |
-| **v1.3.0** | 2026-12-24 | minor | 2,498 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`ccb0f7d5f`](https://github.com/SGit-AI/SGit-AI__Website/commit/ccb0f7d5f24323f85f18be6d84466a3bcec86f15) | [what changed](where-send-fits/v1.3.0.md) |
+| **v1.4.0** | 2026-12-28 | minor | 2,500 | +2 / −0 words; 2 changed, 0 added, 0 removed paragraphs | [`4d254fc29`](https://github.com/SGit-AI/SGit-AI__Website/commit/4d254fc29f852784c5b3221fb0ae0b73faa132c9) | [what changed](where-send-fits/v1.4.0.md) · [current](../where-send-fits.md) |
+| **v1.3.0** | 2026-12-24 | minor | 2,498 | +22 / −0 words; 0 changed, 1 added, 0 removed paragraphs | [`f6b6fdfb1`](https://github.com/SGit-AI/SGit-AI__Website/commit/f6b6fdfb1aac1d162e5464b6b05564137bb1d48a) | [what changed](where-send-fits/v1.3.0.md) |
 | **v1.2.0** | 2026-12-20 | minor | 2,476 | +624 / −6 words; 4 changed, 22 added, 1 removed paragraphs | [`7a0003467`](https://github.com/SGit-AI/SGit-AI__Website/commit/7a00034671e209b9e8ee4960b462771f87a1d99a) | [what changed](where-send-fits/v1.2.0.md) |
 | **v1.1.0** | 2026-12-20 | minor | 1,858 | +48 / −0 words; 4 changed, 0 added, 0 removed paragraphs | [`c6ce98d91`](https://github.com/SGit-AI/SGit-AI__Website/commit/c6ce98d915cebc5eb1f9b0111845f3ca93430072) | [what changed](where-send-fits/v1.1.0.md) |
 | **v1.0.1** | 2026-12-19 | patch | 1,810 | front matter only (the text is unchanged) | [`a688867de`](https://github.com/SGit-AI/SGit-AI__Website/commit/a688867de5f2d40ef57f809d9af7f782af7e3dd5) | [what changed](where-send-fits/v1.0.1.md) |
