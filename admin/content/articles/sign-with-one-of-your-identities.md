@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I have many identities, and I should be able to sign a document with the one that fits. A key that lives until tonight is good for that, if something more stable stands behind it. So we made a page where an identity vouches for another one, you sign a document, and you send it as a picture. The other person compares one number, and the page checks the rest. The example is a licence for an agent, and now the signature is in the picture as data.
-version: v999.0.0
+version: v0.15.10
 license: https://creativecommons.org/licenses/by/4.0/
 tags: signatures, identities, pki, documents, google-docs, licence-to-operate, vouching, ephemeral-keys, eidas, sgit-send, tools, article
 status: published

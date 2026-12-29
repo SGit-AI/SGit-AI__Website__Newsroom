@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I want an agent to tell me where we are, and a long text in a chat never worked very well for me. What I want is a presentation. So what if the agent sends me one picture? The front has the status, what it needs from me, the version and the date. Inside are the slides, the pictures, a video and the data. I drop it on a page, and the page shows it all. Here are the idea, the mockups, and a brief that you can give to your agent.
-version: v999.0.0
+version: v0.15.10
 license: https://creativecommons.org/licenses/by/4.0/
 tags: debrief, agents, pictures, presentations, ux, labels, data-classification, sgit-send, workflows, mockups, article
 status: published

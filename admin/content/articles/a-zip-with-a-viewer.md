@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A ZIP gives you files, and then it is your problem. What if it also had the thing that shows them? We put a small app in a picture, next to the files, and a page runs it in a closed frame. Some files are for everybody, and others open only with the key of the investors or of the lawyer. There is a page to try it, and a test of what a hostile app could still do, with an answer that surprised me.
-version: v999.0.0
+version: v0.15.10
 license: https://creativecommons.org/licenses/by/4.0/
 tags: zip, pictures, viewer, encryption, iframe, sandbox, csp, supply-chain, vault-apps, sgit-send, business-plan, pen-test, tools, article
 status: published

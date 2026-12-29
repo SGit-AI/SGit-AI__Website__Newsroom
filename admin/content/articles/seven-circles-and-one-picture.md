@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.
-version: v999.0.0
+version: v0.15.10
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, competitive-landscape, venn, encryption, pki, provenance, signatures, agents, open-source, sovereignty, webxdc, keybase, docusign, c2pa, positioning, article
 status: published

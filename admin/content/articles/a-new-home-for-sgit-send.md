@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: SGit Send does a lot more than it did in February, and its home page still starts with a file, a folder or a password. So we made a prototype of a new one, with five pages that you can press. It starts with one idea, send it as a picture, and the rest comes after. It also says how we could charge: free when it runs in your browser, and as you use it when it uses our server.
-version: v999.0.0
+version: v0.15.10
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, positioning, home-page, prototype, ux, pricing, pay-as-you-go, agents, briefings, google-drive, open-source, article
 status: published

@@ -10,7 +10,7 @@
 
 # A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/a-new-home-for-sgit-send.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxpricingpay-as-you-goagentsbriefingsgoogle-driveopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/a-new-home-for-sgit-send.md) · [newsroom v0.15.10](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendpositioninghome-pageprototypeuxpricingpay-as-you-goagentsbriefingsgoogle-driveopen-sourcearticle
 
 ***Abstract:** SGit Send does a lot more than it did in February, and its home page still starts with a file, a folder or a password. So we made a prototype of a new one, with five pages that you can press. It starts with one idea, send it as a picture, and the rest comes after. It also says how we could charge: free when it runs in your browser, and as you use it when it uses our server.*
 

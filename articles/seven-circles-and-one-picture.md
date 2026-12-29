@@ -10,7 +10,7 @@
 
 # Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/seven-circles-and-one-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendcompetitive-landscapevennencryptionpkiprovenancesignaturesagentsopen-sourcesovereigntywebxdckeybasedocusignc2papositioningarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/seven-circles-and-one-picture.md) · [newsroom v0.15.10](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendcompetitive-landscapevennencryptionpkiprovenancesignaturesagentsopen-sourcesovereigntywebxdckeybasedocusignc2papositioningarticle
 
 ***Abstract:** SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, with what is live, what is on trial, and the tool that comes nearer than I expected.*
 

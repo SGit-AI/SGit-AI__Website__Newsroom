@@ -10,7 +10,7 @@
 
 # The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/the-debrief-in-a-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · debriefagentspicturespresentationsuxlabelsdata-classificationsgit-sendworkflowsmockupsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/the-debrief-in-a-picture.md) · [newsroom v0.15.10](https://newsroom.sgit.ai/admin/versions.html) · debriefagentspicturespresentationsuxlabelsdata-classificationsgit-sendworkflowsmockupsarticle
 
 ***Abstract:** I want an agent to tell me where we are, and a long text in a chat never worked very well for me. What I want is a presentation. So what if the agent sends me one picture? The front has the status, what it needs from me, the version and the date. Inside are the slides, the pictures, a video and the data. I drop it on a page, and the page shows it all. Here are the idea, the mockups, and a brief that you can give to your agent.*
 
