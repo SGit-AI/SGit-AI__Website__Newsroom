@@ -10,7 +10,7 @@
 
 # Content Credentials, debriefed: the signed record in a picture, a reader and a writer of 7 KB, and what SGit Send could do with it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/content-credentials-debriefed.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · c2pacontent-credentialsprovenancesignaturespictureszipagentssgit-sendchatgptdebrieftoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/content-credentials-debriefed.md) · [newsroom v0.15.9](https://newsroom.sgit.ai/admin/versions.html) · c2pacontent-credentialsprovenancesignaturespictureszipagentssgit-sendchatgptdebrieftoolsarticle
 
 ***Abstract:** The pictures that I get from ChatGPT have a signed record in them, in a format called C2PA. I asked for a debrief, with tests. The format is open, it works for ZIP and Word files too, and we made a small reader and writer that run in the browser. Here is what it can say, what it can not, and the order in which I would add it.*
 

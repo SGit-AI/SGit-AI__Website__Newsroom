@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: The pictures that I get from ChatGPT have a signed record in them, in a format called C2PA. I asked for a debrief, with tests. The format is open, it works for ZIP and Word files too, and we made a small reader and writer that run in the browser. Here is what it can say, what it can not, and the order in which I would add it.
-version: v999.0.0
+version: v0.15.9
 license: https://creativecommons.org/licenses/by/4.0/
 tags: c2pa, content-credentials, provenance, signatures, pictures, zip, agents, sgit-send, chatgpt, debrief, tools, article
 status: published
