@@ -14,13 +14,66 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-783 of 783 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+785 of 785 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-783 articles, 4402 links between them (6947 mentions in all). 712 articles cite an earlier one; 272 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+785 articles, 4408 links between them (6953 mentions in all). 714 articles cite an earlier one; 274 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](what-a-default-session-can-do.md)
+
+2026-12-30 · Agents & policyNews & evidence
+
+A capability matters when it reaches outside the chat and the person does not expect it, and the defaults change, so somebody has to keep a log.
+
+*[diagram]*
+**claim**artefact**example**question
+
+**8 nodes, 7 edges**
+
+- **The capabilities** (artefact) What a default session can do.
+- **Would a person expect it?** (question) The first question.
+- **Does it reach outside?** (question) The second question.
+- **Seven things that can go wrong** (artefact) From a stranger's text to a wrong list.
+- **Sessions that start sessions** (example) Powerful, and the policy does not travel.
+- **Fewer questions** (claim) From a person to an automatic check.
+- **More switches** (claim) Lockdown Mode, app choices, message controls.
+- **The log** (artefact) 25 dated entries, with sources.
+
+> A capability isn't a problem by itself. What is the first step?
+
+> Nobody sees the whole. What is hard about sessions that start sessions?
+
+builds on [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](#just-a-chat-against-the-defaults), [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context); continued by [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](#just-a-chat-against-the-defaults).
+
+## [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](just-a-chat-against-the-defaults.md)
+
+2026-12-30 · Agents & policyStartups & strategy
+
+A behaviour policy in words has to be compared with the default session, where a lot is already on, and it has to be tried by many people.
+
+*[diagram]*
+**claim**artefact**example**question
+
+**9 nodes, 8 edges**
+
+- **The default session** (claim) What everybody gets.
+- **Just a chat** (artefact) A picture that asks for the rest to stay closed.
+- **It asked first** (example) Before the web, and before the first PDF.
+- **A worse answer** (example) The default looked up the hours.
+- **Once became twice** (example) One yes was taken for the next file.
+- **A summary loses the rules** (claim) Compaction can drop a policy.
+- **Lockdown Mode** (artefact) A real switch in ChatGPT.
+- **Get it used** (claim) Page, settings, skill, evidence, teachers.
+- **Does it hold in the apps?** (question) Not tested yet.
+
+> They choose between our picture and nothing. Why the default?
+
+> The good end for this is that nobody needs our picture. Where should this go?
+
+builds on [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do); continued by [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do), [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat).
 
 ## [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md)
 
@@ -47,7 +100,7 @@ For a talk an agent needs little of what it can do, so a small picture asks it t
 
 > A step that fails is the useful answer. What do you want to hear?
 
-builds on [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context).
+builds on [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context), [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](#just-a-chat-against-the-defaults); continued by [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do), [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](#just-a-chat-against-the-defaults).
 
 ## [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md)
 
@@ -74,7 +127,7 @@ A capability only becomes a risk in a context, so the list of what an agent can 
 
 > It is something better: it is a no to five harms. What can only the person say?
 
-builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](#the-key-is-not-the-risk); continued by [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us).
+builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](#the-key-is-not-the-risk); continued by [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do), [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us).
 
 ## [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md)
 
@@ -89,7 +142,7 @@ A great way to deliver a policy doesn't help while few people ask for one, so th
 
 - **riskmandate.ai** (artefact) 181 versions on 42 days.
 - **A great delivery system** (claim) More than people need at the start.
-- **No counter** (claim) Nobody knows how many came.
+- **Minimal reach** (claim) Known from what came back, so no counter was built.
 - **A closed till** (claim) Three of four prices had no link.
 - **Four front doors** (example) Four headlines in 67 days.
 - **Not enough people** (claim) Investors, insurers and customers wait for the same.
@@ -98,7 +151,7 @@ A great way to deliver a policy doesn't help while few people ask for one, so th
 
 > we didn't have enough people who tried it and said "I need this". Why did it not work?
 
-> But we changed the door without knowing how many people had walked through the last one. What did we not measure?
+> And we changed the door knowing that few people had walked through the last one. Why four headlines?
 
 builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [Answering a draft: three and a half weeks of agent@riskmandate.ai, 178 emails, 47 decisions, and the drafts folder as a work queue](#answering-a-draft), [A solution, not a problem: a coach sent me a link to a product he could not sell me, what that moment teaches about business, security teams, bookshops and travel agents, and why RiskMandate has been making the same mistake](#a-solution-not-a-problem), [A proposed roadmap for RiskMandate: policies, understand, risk acceptance, contain, manage and insure, a spectrum of trust we would walk with each customer](#the-riskmandate-roadmap), [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](#the-way-in), [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context).
 

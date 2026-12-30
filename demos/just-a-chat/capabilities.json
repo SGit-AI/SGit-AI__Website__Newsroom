@@ -1,0 +1,257 @@
+{
+ "what": "What a default ChatGPT or Claude session can do, and how that changed. A log, and not complete.",
+ "read_on": "2026-12-30",
+ "how": "From the makers' own pages. 'kind' is our reading: power = it can do more, or asks less; control = a limit or a switch. 'expected' and 'reach' are our reading too.",
+ "licence": "CC BY 4.0",
+ "defaults": [
+  {
+   "capability": "Memory and past chats",
+   "chatgpt": "not documented on the pages read",
+   "claude": "on, all individual plans",
+   "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+   "would_a_person_expect_it": "surprise",
+   "reach": "stays"
+  },
+  {
+   "capability": "Web search",
+   "chatgpt": "searches by itself",
+   "claude": "searches when it helps, no switch in the new version",
+   "source": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+   "would_a_person_expect_it": "expected",
+   "reach": "outside"
+  },
+  {
+   "capability": "Connected services",
+   "chatgpt": "off until you connect; then low-risk actions are allowed",
+   "claude": "off until you connect; Auto runs many tools after an automated check",
+   "source": "https://help.openai.com/en/articles/11487775-apps-in-chatgpt",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  },
+  {
+   "capability": "Programs and files",
+   "chatgpt": "Python without outside web access",
+   "claude": "on, with a network for approved package sources",
+   "source": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "would_a_person_expect_it": "expected",
+   "reach": "stays"
+  },
+  {
+   "capability": "Publishing pages",
+   "chatgpt": "Sites, private by default, on some paid plans",
+   "claude": "artifacts, private by default",
+   "source": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  },
+  {
+   "capability": "Scheduled tasks",
+   "chatgpt": "yes, limited number on the free plan",
+   "claude": "paid plans; tasks that Claude makes start in Auto",
+   "source": "https://claude.com/docs/cowork/scheduled-tasks",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  },
+  {
+   "capability": "Sessions that start or message sessions",
+   "chatgpt": "agents that delegate tasks, once you set one up",
+   "claude": "messages between Claude Code sessions are on; projects start threads",
+   "source": "https://code.claude.com/docs/en/cross-session-messaging",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  },
+  {
+   "capability": "Plugins and skills that add tools",
+   "chatgpt": "you install",
+   "claude": "you install",
+   "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  },
+  {
+   "capability": "Buying",
+   "chatgpt": "in the US, with a yes for each purchase",
+   "claude": "in one product on paid plans, made to ask before each purchase",
+   "source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+   "would_a_person_expect_it": "surprise",
+   "reach": "outside"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "2023-03",
+   "product": "ChatGPT",
+   "what": "Plugins, browsing and a code interpreter, by waiting list",
+   "kind": "power",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "month": "2023-07",
+   "product": "ChatGPT",
+   "what": "Browsing turned off on 3 July, and back in September",
+   "kind": "control",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "month": "2024-02",
+   "product": "ChatGPT",
+   "what": "Memory, as a test, with a switch",
+   "kind": "power",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "month": "2024-12",
+   "product": "ChatGPT",
+   "what": "Web search for everybody who is logged in",
+   "kind": "power",
+   "source": "https://openai.com/index/introducing-chatgpt-search"
+  },
+  {
+   "month": "2025-01",
+   "product": "ChatGPT",
+   "what": "Scheduled tasks (beta), and Operator",
+   "kind": "power",
+   "source": "https://openai.com/index/introducing-operator"
+  },
+  {
+   "month": "2025-05",
+   "product": "Claude",
+   "what": "Remote integrations, and web search on all plans",
+   "kind": "power",
+   "source": "https://claude.com/resources/articles/integrations"
+  },
+  {
+   "month": "2025-06",
+   "product": "Claude Code",
+   "what": "Hooks",
+   "kind": "control",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2025-07",
+   "product": "ChatGPT",
+   "what": "ChatGPT agent",
+   "kind": "power",
+   "source": "https://openai.com/index/introducing-chatgpt-agent"
+  },
+  {
+   "month": "2025-07",
+   "product": "Claude Code",
+   "what": "Custom subagents",
+   "kind": "power",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2025-09",
+   "product": "Claude",
+   "what": "File creation, and memory",
+   "kind": "power",
+   "source": "https://claude.com/resources/articles/create-files"
+  },
+  {
+   "month": "2025-09",
+   "product": "Claude",
+   "what": "Incognito chats",
+   "kind": "control",
+   "source": "https://claude.com/resources/articles/memory"
+  },
+  {
+   "month": "2025-10",
+   "product": "Claude Code",
+   "what": "Plugins and skills",
+   "kind": "power",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2025-10",
+   "product": "Claude Code",
+   "what": "Sandbox",
+   "kind": "control",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2026-02",
+   "product": "ChatGPT",
+   "what": "Lockdown Mode, for enterprise plans",
+   "kind": "control",
+   "source": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt"
+  },
+  {
+   "month": "2026-02",
+   "product": "Claude Code",
+   "what": "Automatic memory, and Remote Control",
+   "kind": "power",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2026-03",
+   "product": "Claude Code",
+   "what": "Auto mode: a check by a program in place of many questions",
+   "kind": "power",
+   "source": "https://claude.com/resources/articles/auto-mode"
+  },
+  {
+   "month": "2026-06",
+   "product": "ChatGPT",
+   "what": "Lockdown Mode for personal accounts, and choices for what apps may do",
+   "kind": "control",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "month": "2026-07",
+   "product": "Claude Code",
+   "what": "Nested agents off by default on 21 July, on again on 24 July with a limit in depth",
+   "kind": "control",
+   "source": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "month": "2026-08",
+   "product": "Claude Code",
+   "what": "Messages between sessions, with controls for what comes in",
+   "kind": "power",
+   "source": "https://code.claude.com/docs/en/cross-session-messaging"
+  },
+  {
+   "month": "2026-08",
+   "product": "Claude Code",
+   "what": "Auto mode is the start on Pro, Max and Team, from 14 August",
+   "kind": "power",
+   "source": "https://claude.com/changelog/claude-code-auto-mode-default"
+  },
+  {
+   "month": "2026-09",
+   "product": "Claude",
+   "what": "Chat and Cowork become one; Projects run threads side by side",
+   "kind": "power",
+   "source": "https://claude.com/changelog/cowork-and-chat-are-one-claude"
+  },
+  {
+   "month": "2026-09",
+   "product": "ChatGPT",
+   "what": "Dots, agents that are always on",
+   "kind": "power",
+   "source": "https://openai.com/index/introducing-dots"
+  },
+  {
+   "month": "2026-11",
+   "product": "ChatGPT",
+   "what": "Wallet, in the US, with a yes by face or finger for each purchase",
+   "kind": "power",
+   "source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet"
+  },
+  {
+   "month": "2026-11",
+   "product": "Claude Code",
+   "what": "Cloud sessions can run commands on your computer, if you turn that on",
+   "kind": "power",
+   "source": "https://claude.com/changelog/local-folders-in-cloud-sessions"
+  },
+  {
+   "month": "2026-12",
+   "product": "Claude",
+   "what": "Projects can message each other (beta), 22 December",
+   "kind": "power",
+   "source": "https://claude.com/changelog/projects-can-message-each-other"
+  }
+ ]
+}

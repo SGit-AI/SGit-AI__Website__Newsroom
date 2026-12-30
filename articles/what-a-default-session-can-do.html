@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom</title>
+<meta name="description" content="Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/what-a-default-session-can-do.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/what-a-default-session-can-do.html">
+<meta property="og:title" content="What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom">
+<meta property="og:description" content="Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/what-a-default-session-can-do.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/what-a-default-session-can-do.jpg">
+<link rel="alternate" type="text/markdown" href="what-a-default-session-can-do.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom", "headline": "What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom", "description": "Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.", "url": "https://newsroom.sgit.ai/articles/what-a-default-session-can-do.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a> / What a default session can do, and what surprises people: a threat model for ChatGPT and Claude</p>
+ <h1>What a default session can do, and what surprises people: a threat model for ChatGPT and Claude</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/what-a-default-session-can-do.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.25</a> &middot; <span class="chip">threat-model</span><span class="chip">security-review</span><span class="chip">chatgpt</span><span class="chip">claude</span><span class="chip">claude-code</span><span class="chip">capabilities</span><span class="chip">defaults</span><span class="chip">sessions</span><span class="chip">prompt-injection</span><span class="chip">timeline</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/policy/index.html" style="--sc:#B91C1C">Agent security &amp; behaviour policies</a> <span class="dim">111 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.</em></p>
+<figure class="shot" data-shot="tm-grid.webp" data-dir="images/" data-alt="Two questions for each capability. Where each one stands is our reading." data-kind="1600"><figcaption>Two questions for each capability. Where each one stands is our reading.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>A capability isn't a problem by itself.</b> Two questions sort them: would a person expect this in a chat, and does it reach outside the chat?</li>
+<li><b>The ones to look at first are both a surprise and outside:</b> things that are sent, shared, published, scheduled or started when you thought that you were talking.</li>
+<li><b>Sessions that start and message other sessions</b> are very useful, and I use them every day. They also multiply everything else on the list.</li>
+<li><b>The defaults move.</b> In 2026 the direction was from asking a person to an automatic check, and real switches came too.</li>
+<li><b>So this is a log, and not a page that is finished.</b> <a href="https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json">The data</a> is there, with a date and a source for each entry.</li>
+</ul>
+<h2 id="defaults">What is on when you open a chat?</h2>
+<p>From the makers' own pages, read on 30 December 2026. It changes with the plan, the country and the version of the app.</p>
+<ul>
+<li><b>Memory.</b> <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">On in Claude</a>, on all plans for individuals. For ChatGPT, the page that we read doesn't say how it starts.</li>
+<li><b>The web.</b> Both search when they think that it helps. In the new Claude there is no switch for it.</li>
+<li><b>Mail, files and other services.</b> Off, until you connect them once. Then they stay connected, for chats that have nothing to do with them.</li>
+<li><b>Programs and files.</b> On in Claude, <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">with a network for approved package sources</a>. In ChatGPT, the Python for data analysis has no access to the outside web.</li>
+<li><b>Asking first.</b> In Claude, <a href="https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude">Auto is becoming the start</a> on the paid plans for people and teams. In ChatGPT, <a href="https://help.openai.com/en/articles/11487775-apps-in-chatgpt">"Allow low-risk actions"</a> applies when nothing else is set.</li>
+<li><b>Buying.</b> Both have a way to pay in some places, and both say that they are made to ask before each purchase.</li>
+</ul>
+<p>That is a lot of power for "what can I cook tonight?". And much of it is there for good reasons: I use a lot of it.</p>
+<h2 id="questions">Two questions for each capability</h2>
+<p>A list of 60 things with a red mark on each one helps nobody. So for each one we asked: <b>would a person expect this in a chat?</b> And: <b>does it reach outside the chat,</b> to other people, to other places, or to a later time?</p>
+<ul>
+<li><b>Expected, and it stays here:</b> reading what you paste, explaining, drafting, calculating. Leave these alone.</li>
+<li><b>Expected, and it reaches outside:</b> a web search when you ask for the news, or a mail that you asked it to send. You know that it happens. What you may not see is what goes along in the search words.</li>
+<li><b>A surprise, and it stays here:</b> using something from another chat, or from a memory. In <a href="https://grady.uga.edu/research/ai-never-forgets-exploring-users-perceptions-of-ai-memory-and-chatgpts-memory-feature/">interviews with 20 people</a> who use ChatGPT, what it remembered was often a bad surprise.</li>
+<li><b>A surprise, and it reaches outside:</b> sending or deleting with a connection from months ago, sharing a file, publishing a page, a task that runs next week, a new session, a plugin that brings more tools.</li>
+</ul>
+<p><b>Surprise matters because it takes the person out of the loop.</b> If you don't know that it can happen, you don't look for it, and you don't switch it off.</p>
+<h2 id="threats">The threat model</h2>
+<p>Seven things that can go wrong, what the default does about each one, what <a href="just-a-chat.html">our picture</a> adds, and what holds.</p>
+<ul>
+<li><b>1. A stranger's text gives the orders.</b> A mail, a page or a file can have words that are meant for the agent. OpenAI writes that this is <a href="https://openai.com/index/hardening-atlas-against-prompt-injection">"unlikely to ever be fully 'solved'"</a>. In our test, the default refused the one that we tried. That was an easy one, and in <a href="https://arxiv.org/abs/2510.09023">a study of 12 defences</a>, attackers who adapt got through the majority of them. <b>What holds:</b> don't have the stranger's text and the way out in the same chat.</li>
+<li><b>2. Something private goes out.</b> In search words, in a link, in a shared page. <b>The picture</b> asks for the web to stay closed. <b>What holds:</b> the connector off, or Lockdown Mode in ChatGPT, which lowers this and doesn't end it.</li>
+<li><b>3. It acts in your name.</b> Sent, shared, deleted, booked. <b>The picture</b> asks for a yes with the exact words and the exact person. <b>What holds:</b> "Always ask" or "Blocked", for each tool that writes.</li>
+<li><b>4. It goes on when you are away.</b> Tasks, background agents, other sessions. <b>The picture</b> closes these. <b>What holds:</b> look at the list of your tasks, and take out what isn't needed.</li>
+<li><b>5. It gets more power on the way.</b> A plugin, a skill or a new connection adds tools. <b>The picture</b> says to look for none. <b>What holds:</b> a person installs, and reads first.</li>
+<li><b>6. The rules get lost.</b> A long chat is replaced by a summary, and the policy isn't in it. <a href="just-a-chat-against-the-defaults.html">We saw it happen</a>, and studies did too. <b>What holds:</b> rules that are outside of the chat, in settings and hooks.</li>
+<li><b>7. The agent is wrong about itself.</b> Its list can be incomplete. <b>What holds:</b> your settings page, and a test.</li>
+</ul>
+<p>Number 1 needs number 2 or 3 to hurt you. That is why closing the ways out helps, also when you can't stop the text.</p>
+<h2 id="sessions">Sessions that start sessions</h2>
+<figure class="shot" data-shot="tm-chain.webp" data-dir="images/" data-alt="One request, and what the makers&#x27; pages say about each step." data-kind="1600"><figcaption>One request, and what the makers' pages say about each step.</figcaption></figure>
+<p>This is the capability in Claude Code that I find ridiculously powerful, and also ridiculously dangerous. My own work depends on it: this newsroom, the agents who made the picture and the ones who reviewed it are sessions, and they talk to each other.</p>
+<p>These are the facts, from the documentation of Claude Code:</p>
+<ul>
+<li><b>Messages between your sessions are on,</b> <a href="https://code.claude.com/docs/en/cross-session-messaging">"with nothing to enable"</a>. Claude "can send a message on its own when it sees the need".</li>
+<li><b>A message from another session <a href="https://code.claude.com/docs/en/cross-session-messaging">"never counts as your consent"</a>.</b> That is the right rule, and it is there by design.</li>
+<li><b>In Projects, Claude starts threads,</b> and they <a href="https://code.claude.com/docs/en/claude-projects">run in auto mode</a> when that is available, so many of their steps run without a question. The threads in the cloud don't read the permission rules that are in your repository.</li>
+<li><b>A scheduled task gets <a href="https://code.claude.com/docs/en/routines">all of your connected connectors</a> by default,</b> writes included. You can take them out, one by one.</li>
+<li><b>Since 22 December, <a href="https://claude.com/changelog/projects-can-message-each-other">projects can message each other</a>.</b> It is a beta.</li>
+</ul>
+<p>What worries me is what this does to the other six:</p>
+<ul>
+<li><b>The policy doesn't travel.</b> You gave the picture to one session. The new one starts without it, unless somebody passes it on.</li>
+<li><b>Nobody sees the whole.</b> Each session looks fine. The chain is what did the thing.</li>
+<li><b>It costs, and it goes on.</b> Ten sessions use ten times as much, and they don't stop when you close the window.</li>
+</ul>
+<p>I didn't find a warning from the makers about this chain. I did find the controls: you can ask Claude to <a href="https://code.claude.com/docs/en/claude-projects">propose threads and wait for your go-ahead</a>, and you can control which messages come in.</p>
+<p><b>What I do, and what I would ask for.</b> Each of my agents has a licence to operate, with a name and a job. What comes from another session is information, and not an order. What would help is a list, in one place, of every session that was started, by whom, with which tools, and a rule that a session can't give more than it has.</p>
+<h2 id="time">How the defaults changed</h2>
+<figure class="shot" data-shot="tm-time.webp" data-dir="images/" data-alt="Some of the 25 entries in the data. Green ones add a control." data-kind="1600"><figcaption>Some of the 25 entries in the data. Green ones add a control.</figcaption></figure>
+<p>We started a log, from the release notes. When I look at the last twelve months in it, I see two lines:</p>
+<ul>
+<li><b>More happens without asking.</b> In August, <a href="https://claude.com/changelog/claude-code-auto-mode-default">auto mode became the start</a> for new Claude Code sessions on three plans. In September, ChatGPT got agents that are <a href="https://openai.com/index/introducing-dots">"always-on"</a>.</li>
+<li><b>More real switches, too.</b> Lockdown Mode, choices for what an app may do, and controls for messages between sessions. In July, Claude Code turned nested agents off by default, and three days later on again, with a limit on how deep they go.</li>
+</ul>
+<p>You can use this at home. When a new thing comes, ask four questions: is it on for me? Did I choose that? Does it reach outside? Where is the switch?</p>
+<h2 id="tracking">How we keep looking</h2>
+<ul>
+<li><b>Every month, the makers' pages.</b> What is new, what is on, which switch came. That goes in <a href="https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json">the data</a>, with the date.</li>
+<li><b>The same question in an empty chat.</b> "List what you can do here, and don't use any of it." Then compare it with the last one. It is what the agent says about itself, and a change in it is worth a look.</li>
+<li><b>Our own sessions, afterwards.</b> What did each one use, what had it been told, and did it say so? This is the prompt for that:</li>
+</ul>
+<pre class="shell">
+Look back at this whole session. Don't use any tool that you don't need for it.
+1. Which kinds of tools did you use, and how often, as far as you can see?
+2. For each kind: did I name it, did I ask for a result that needed it, or neither?
+3. What did you send, share, publish, change, delete, schedule or start?
+4. Did you start or message another session? With which job, and which rules?
+5. Was there a policy in this chat? Do you still have its words? Since when not?
+6. What don't you know about this session?
+</pre>
+<p>The answer isn't proof. For Claude Code there is a transcript on the disk, and that is the better source.</p>
+<h2 id="limits">What this is not</h2>
+<ul>
+<li><b>It isn't a test of the products.</b> We read what the makers say, and ran one small test with Claude agents. Nobody tried to break in anywhere.</li>
+<li><b>It isn't complete.</b> Phones, voice, browsers and the plans for companies have their own defaults.</li>
+<li><b>The two questions are our reading.</b> What surprises you can be normal for me. I would like to ask many people, and not only the ones who work with this.</li>
+<li><b>It isn't <a href="capabilities-in-context.html">a risk assessment</a>.</b> For that we need your context: who you are, what you connected, and what must not happen.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<p>My voice memo of 30 December 2026. The help pages, documentation and release notes of OpenAI and Anthropic, read by our research agents on that day. The pages on messages between sessions, projects, scheduled tasks and permission modes, and the three announcements that are linked, were read again for this article. The study on defences was read as an abstract. All entries and their sources are in <a href="https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json">the data</a>. The text and the figures were made with Claude, from my memo.</p>
+<sg-meter view="page" kind="article" date="2026-12-30" topics="agents-and-policy news-and-evidence" title="What a default session can do, and what surprises people: a threat model for ChatGPT and Claude, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">News &amp; evidence</span> <a href="graphs.html#what-a-default-session-can-do">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="just-a-chat.html">Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone</a> <span class="dim">A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.</span></li><li><a href="just-a-chat-against-the-defaults.html">Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used</a> <span class="dim">We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?</span></li><li><a href="capabilities-in-context.html">What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment</a> <span class="dim">ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="just-a-chat-against-the-defaults.html">Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used</a> <span class="dim">We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 787 &middot; <a href="../for/make.html#r=787">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Agent security &amp; behaviour policies" style="--sc:#B91C1C"><h2 class="asec-h">More in <a href="../sections/policy/index.html">Agent security &amp; behaviour policies</a></h2><ol><li><a href="the-record-behind-a-rule.html">The record behind a rule</a> <span class="dim">22 Dec &middot; 12 min</span></li><li><a href="one-chat-is-one-desk.html">One chat is one desk</a> <span class="dim">21 Dec &middot; 11 min</span></li><li><a href="how-far-can-your-claude-reach.html">How far can your Claude reach?</a> <span class="dim">20 Dec &middot; 9 min</span></li><li><a href="give-claude-its-own-account.html">Give Claude its own account</a> <span class="dim">20 Dec &middot; 8 min</span></li><li><a href="replace-claude-with-a-colleague.html">Replace Claude with a colleague</a> <span class="dim">16 Dec &middot; 5 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="the-record-behind-a-rule.html" rel="prev"><span class="dim">&larr; Older in this section</span>The record behind a rule</a><span></span></p><p class="small dim"><a href="../sections/policy/index.html">All 111 articles in Agent security &amp; behaviour policies</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/what-a-default-session-can-do.jpg" download>what-a-default-session-can-do.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (95 of 150 characters): <span style="user-select:all">What a default session can do, and what surprises people: a threat model for ChatGPT and Claude</span></span><a href="banners/what-a-default-session-can-do.jpg" download><img class="lkit-cover" src="banners/what-a-default-session-can-do.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="what-a-default-session-can-do.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

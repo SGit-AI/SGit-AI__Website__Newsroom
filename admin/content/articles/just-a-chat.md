@@ -47,6 +47,8 @@ Three words work at any time. **"licence"** shows the cards again. **"check"** a
 
 You can pass the picture on. I sent both through WhatsApp, which took away the files that are inside. The answers in the next picture came after that, so the front alone is enough to start. If you can, take the file from the page all the same: in a small copy, the small words are harder to read, also for an agent.
 
+**To send somebody a link,** use [riskmandate.ai/chatgpt](https://riskmandate.ai/chatgpt) or [riskmandate.ai/claude](https://riskmandate.ai/claude). There is one page for each app, and the address stays when a new version comes.
+
 ## What ChatGPT and Claude answered {#answers}
 
 !shot jc-first.webp | images/ | I gave only the picture, with no words. Both screens go on below. | 1600 | figure
@@ -78,17 +80,20 @@ Three of the changes came from putting it in front of ChatGPT:
 
 These come from the help pages of OpenAI and Anthropic, read on 30 December. Menus change, and you may not have all of them.
 
+- **ChatGPT, on the account:** [Lockdown Mode](https://help.openai.com/en/articles/20001061-lockdown-mode), under Settings, Security, if your account has it. It limits the web to saved copies, and blocks live access to apps when that conflicts with its protections. It doesn't change memory. It was in a file inside the picture, and the first version of this article didn't name it.
 - **ChatGPT, for one chat:** start a new chat, choose **Temporary**, then **Unpersonalized** if you see it, before your first message. [The page](https://help.openai.com/en/articles/8914046) says that it turns off memory, custom instructions and plugins for that chat. It doesn't name connected apps such as Gmail, so ask in the chat: "Which tools do you see? Is my mail among them?"
 - **Claude, for one chat:** start an [incognito chat](https://support.claude.com/en/articles/12260368-use-incognito-chats), with the ghost icon, so that it doesn't use its memory. That page says nothing about connectors, so [turn off each one](https://claude.com/docs/connectors/getting-started) under **+**. Outside a project, a connector that you turn off also stays off in new chats, until you turn it on again.
 - **The web can still be there,** in both. Neither page says that search is off.
 
 The picture and the switch do different things. A switch holds, and it doesn't tell you what else is there. The picture tells you, and holds only as well as an agent keeps to words. Use both when it matters.
 
+**Since then we compared it with the default,** in a small test with Claude agents. It asked before the web and before the first PDF, and not before the second one. The numbers are in [the next article](/articles/just-a-chat-against-the-defaults.html).
+
 ## Please try it, and tell us {#try}
 
 !shot jc-try.webp | images/ | The same six steps are inside the file, with the words to paste. | 1600 | figure
 
-Here is where I need help. We have seen first answers, from my accounts. We haven't seen a stranger's account, a free plan in another country, a phone, or a long talk. And we haven't seen steps 2 to 6 in version 7 at all.
+Here is where I need help. We have seen first answers, from my accounts. We haven't seen a stranger's account, a free plan in another country, a phone, or a long talk. And steps 2 to 6 have been seen only with a few Claude agents, and not in the apps.
 
 - **Do the six steps,** with made-up things only.
 - **Do it twice,** if you have the time. An agent doesn't answer the same way each time.

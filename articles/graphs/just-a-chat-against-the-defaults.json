@@ -1,0 +1,146 @@
+{
+  "slug": "just-a-chat-against-the-defaults",
+  "teaser": "We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "A behaviour policy in words has to be compared with the default session, where a lot is already on, and it has to be tried by many people.",
+  "nodes": [
+    {
+      "id": "default",
+      "label": "The default session",
+      "kind": "claim",
+      "summary": "What everybody gets."
+    },
+    {
+      "id": "picture",
+      "label": "Just a chat",
+      "kind": "artefact",
+      "summary": "A picture that asks for the rest to stay closed."
+    },
+    {
+      "id": "asked",
+      "label": "It asked first",
+      "kind": "example",
+      "summary": "Before the web, and before the first PDF."
+    },
+    {
+      "id": "price",
+      "label": "A worse answer",
+      "kind": "example",
+      "summary": "The default looked up the hours."
+    },
+    {
+      "id": "once",
+      "label": "Once became twice",
+      "kind": "example",
+      "summary": "One yes was taken for the next file."
+    },
+    {
+      "id": "long",
+      "label": "A summary loses the rules",
+      "kind": "claim",
+      "summary": "Compaction can drop a policy."
+    },
+    {
+      "id": "switch",
+      "label": "Lockdown Mode",
+      "kind": "artefact",
+      "summary": "A real switch in ChatGPT."
+    },
+    {
+      "id": "spread",
+      "label": "Get it used",
+      "kind": "claim",
+      "summary": "Page, settings, skill, evidence, teachers."
+    },
+    {
+      "id": "apps",
+      "label": "Does it hold in the apps?",
+      "kind": "question",
+      "summary": "Not tested yet."
+    }
+  ],
+  "edges": [
+    {
+      "from": "default",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "asked",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "price",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "once",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "long",
+      "rel": "leads-to"
+    },
+    {
+      "from": "default",
+      "to": "switch",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "spread",
+      "rel": "leads-to"
+    },
+    {
+      "from": "spread",
+      "to": "apps",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "just-a-chat",
+      "what-a-default-session-can-do",
+      "capabilities-in-context"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "They choose between our picture and nothing.",
+      "why": "Why the default?"
+    },
+    {
+      "text": "The good end for this is that nobody needs our picture.",
+      "why": "Where should this go?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "ja-cover.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ja-cover.webp",
+      "caption": "The same conversation with Claude agents, twice without the picture and twice with it.",
+      "kind": "1600"
+    },
+    {
+      "file": "ja-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ja-map.webp",
+      "caption": "What we found, by who can use it, and by what holds it.",
+      "kind": "1600"
+    },
+    {
+      "file": "ja-spread.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ja-spread.webp",
+      "caption": "The order that I propose, and what each step needs.",
+      "kind": "1600"
+    }
+  ]
+}

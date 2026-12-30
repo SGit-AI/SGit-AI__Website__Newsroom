@@ -1,0 +1,113 @@
+{
+ "slug": "what-a-default-session-can-do",
+ "teaser": "Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.",
+ "topics": [
+  "agents-and-policy",
+  "news-and-evidence"
+ ],
+ "core_idea": "A capability matters when it reaches outside the chat and the person does not expect it, and the defaults change, so somebody has to keep a log.",
+ "nodes": [
+  {
+   "id": "caps",
+   "label": "The capabilities",
+   "kind": "artefact",
+   "summary": "What a default session can do."
+  },
+  {
+   "id": "expect",
+   "label": "Would a person expect it?",
+   "kind": "question",
+   "summary": "The first question."
+  },
+  {
+   "id": "reach",
+   "label": "Does it reach outside?",
+   "kind": "question",
+   "summary": "The second question."
+  },
+  {
+   "id": "seven",
+   "label": "Seven things that can go wrong",
+   "kind": "artefact",
+   "summary": "From a stranger's text to a wrong list."
+  },
+  {
+   "id": "chain",
+   "label": "Sessions that start sessions",
+   "kind": "example",
+   "summary": "Powerful, and the policy does not travel."
+  },
+  {
+   "id": "auto",
+   "label": "Fewer questions",
+   "kind": "claim",
+   "summary": "From a person to an automatic check."
+  },
+  {
+   "id": "switches",
+   "label": "More switches",
+   "kind": "claim",
+   "summary": "Lockdown Mode, app choices, message controls."
+  },
+  {
+   "id": "log",
+   "label": "The log",
+   "kind": "artefact",
+   "summary": "25 dated entries, with sources."
+  }
+ ],
+ "edges": [
+  {
+   "from": "caps",
+   "to": "expect",
+   "rel": "leads-to"
+  },
+  {
+   "from": "caps",
+   "to": "reach",
+   "rel": "leads-to"
+  },
+  {
+   "from": "expect",
+   "to": "seven",
+   "rel": "leads-to"
+  },
+  {
+   "from": "reach",
+   "to": "seven",
+   "rel": "leads-to"
+  },
+  {
+   "from": "seven",
+   "to": "chain",
+   "rel": "leads-to"
+  },
+  {
+   "from": "auto",
+   "to": "log",
+   "rel": "leads-to"
+  },
+  {
+   "from": "switches",
+   "to": "log",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "just-a-chat-against-the-defaults",
+   "just-a-chat",
+   "capabilities-in-context"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "A capability isn't a problem by itself.",
+   "why": "What is the first step?"
+  },
+  {
+   "text": "Nobody sees the whole.",
+   "why": "What is hard about sessions that start sessions?"
+  }
+ ]
+}

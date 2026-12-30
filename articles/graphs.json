@@ -55,6 +55,356 @@
   ],
   "articles": [
     {
+      "slug": "what-a-default-session-can-do",
+      "title": "What a default session can do, and what surprises people: a threat model for ChatGPT and Claude",
+      "date": "2026-12-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-a-default-session-can-do.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-a-default-session-can-do.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-a-default-session-can-do.webp",
+      "teaser": "Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.",
+      "topics": [
+        "agents-and-policy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "threat-model",
+        "security-review",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "capabilities",
+        "defaults",
+        "sessions",
+        "prompt-injection",
+        "timeline",
+        "article"
+      ],
+      "links_out": [
+        "just-a-chat",
+        "just-a-chat-against-the-defaults",
+        "capabilities-in-context"
+      ],
+      "links_in": [
+        "just-a-chat-against-the-defaults"
+      ],
+      "figures": [
+        {
+          "file": "tm-grid.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-grid.webp",
+          "caption": "Two questions for each capability. Where each one stands is our reading.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-chain.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-chain.webp",
+          "caption": "One request, and what the makers' pages say about each step.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-time.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-time.webp",
+          "caption": "Some of the 25 entries in the data. Green ones add a control.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-a-default-session-can-do",
+        "teaser": "Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.",
+        "topics": [
+          "agents-and-policy",
+          "news-and-evidence"
+        ],
+        "core_idea": "A capability matters when it reaches outside the chat and the person does not expect it, and the defaults change, so somebody has to keep a log.",
+        "nodes": [
+          {
+            "id": "caps",
+            "label": "The capabilities",
+            "kind": "artefact",
+            "summary": "What a default session can do."
+          },
+          {
+            "id": "expect",
+            "label": "Would a person expect it?",
+            "kind": "question",
+            "summary": "The first question."
+          },
+          {
+            "id": "reach",
+            "label": "Does it reach outside?",
+            "kind": "question",
+            "summary": "The second question."
+          },
+          {
+            "id": "seven",
+            "label": "Seven things that can go wrong",
+            "kind": "artefact",
+            "summary": "From a stranger's text to a wrong list."
+          },
+          {
+            "id": "chain",
+            "label": "Sessions that start sessions",
+            "kind": "example",
+            "summary": "Powerful, and the policy does not travel."
+          },
+          {
+            "id": "auto",
+            "label": "Fewer questions",
+            "kind": "claim",
+            "summary": "From a person to an automatic check."
+          },
+          {
+            "id": "switches",
+            "label": "More switches",
+            "kind": "claim",
+            "summary": "Lockdown Mode, app choices, message controls."
+          },
+          {
+            "id": "log",
+            "label": "The log",
+            "kind": "artefact",
+            "summary": "25 dated entries, with sources."
+          }
+        ],
+        "edges": [
+          {
+            "from": "caps",
+            "to": "expect",
+            "rel": "leads-to"
+          },
+          {
+            "from": "caps",
+            "to": "reach",
+            "rel": "leads-to"
+          },
+          {
+            "from": "expect",
+            "to": "seven",
+            "rel": "leads-to"
+          },
+          {
+            "from": "reach",
+            "to": "seven",
+            "rel": "leads-to"
+          },
+          {
+            "from": "seven",
+            "to": "chain",
+            "rel": "leads-to"
+          },
+          {
+            "from": "auto",
+            "to": "log",
+            "rel": "leads-to"
+          },
+          {
+            "from": "switches",
+            "to": "log",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "just-a-chat-against-the-defaults",
+            "just-a-chat",
+            "capabilities-in-context"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A capability isn't a problem by itself.",
+            "why": "What is the first step?"
+          },
+          {
+            "text": "Nobody sees the whole.",
+            "why": "What is hard about sessions that start sessions?"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "just-a-chat-against-the-defaults",
+      "title": "Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used",
+      "date": "2026-12-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/just-a-chat-against-the-defaults.html",
+      "markdown": "https://newsroom.sgit.ai/articles/just-a-chat-against-the-defaults.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/just-a-chat-against-the-defaults.webp",
+      "teaser": "We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "agent-behaviour-policy",
+        "chatgpt",
+        "claude",
+        "defaults",
+        "research",
+        "debrief",
+        "adoption",
+        "compaction",
+        "article"
+      ],
+      "links_out": [
+        "just-a-chat",
+        "what-a-default-session-can-do"
+      ],
+      "links_in": [
+        "what-a-default-session-can-do",
+        "just-a-chat"
+      ],
+      "figures": [
+        {
+          "file": "ja-cover.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ja-cover.webp",
+          "caption": "The same conversation with Claude agents, twice without the picture and twice with it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ja-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ja-map.webp",
+          "caption": "What we found, by who can use it, and by what holds it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ja-spread.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ja-spread.webp",
+          "caption": "The order that I propose, and what each step needs.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "just-a-chat-against-the-defaults",
+        "teaser": "We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A behaviour policy in words has to be compared with the default session, where a lot is already on, and it has to be tried by many people.",
+        "nodes": [
+          {
+            "id": "default",
+            "label": "The default session",
+            "kind": "claim",
+            "summary": "What everybody gets."
+          },
+          {
+            "id": "picture",
+            "label": "Just a chat",
+            "kind": "artefact",
+            "summary": "A picture that asks for the rest to stay closed."
+          },
+          {
+            "id": "asked",
+            "label": "It asked first",
+            "kind": "example",
+            "summary": "Before the web, and before the first PDF."
+          },
+          {
+            "id": "price",
+            "label": "A worse answer",
+            "kind": "example",
+            "summary": "The default looked up the hours."
+          },
+          {
+            "id": "once",
+            "label": "Once became twice",
+            "kind": "example",
+            "summary": "One yes was taken for the next file."
+          },
+          {
+            "id": "long",
+            "label": "A summary loses the rules",
+            "kind": "claim",
+            "summary": "Compaction can drop a policy."
+          },
+          {
+            "id": "switch",
+            "label": "Lockdown Mode",
+            "kind": "artefact",
+            "summary": "A real switch in ChatGPT."
+          },
+          {
+            "id": "spread",
+            "label": "Get it used",
+            "kind": "claim",
+            "summary": "Page, settings, skill, evidence, teachers."
+          },
+          {
+            "id": "apps",
+            "label": "Does it hold in the apps?",
+            "kind": "question",
+            "summary": "Not tested yet."
+          }
+        ],
+        "edges": [
+          {
+            "from": "default",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "asked",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "price",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "once",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "long",
+            "rel": "leads-to"
+          },
+          {
+            "from": "default",
+            "to": "switch",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "spread",
+            "rel": "leads-to"
+          },
+          {
+            "from": "spread",
+            "to": "apps",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "just-a-chat",
+            "what-a-default-session-can-do",
+            "capabilities-in-context"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "They choose between our picture and nothing.",
+            "why": "Why the default?"
+          },
+          {
+            "text": "The good end for this is that nobody needs our picture.",
+            "why": "Where should this go?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "just-a-chat",
       "title": "Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone",
       "date": "2026-12-30",
@@ -80,9 +430,13 @@
         "article"
       ],
       "links_out": [
-        "capabilities-in-context"
+        "capabilities-in-context",
+        "just-a-chat-against-the-defaults"
       ],
-      "links_in": [],
+      "links_in": [
+        "what-a-default-session-can-do",
+        "just-a-chat-against-the-defaults"
+      ],
       "figures": [
         {
           "file": "jc-two.webp",
@@ -265,6 +619,7 @@
         "the-key-is-not-the-risk"
       ],
       "links_in": [
+        "what-a-default-session-can-do",
         "just-a-chat",
         "what-riskmandate-ai-taught-us"
       ],
@@ -542,9 +897,9 @@
           },
           {
             "id": "count",
-            "label": "No counter",
+            "label": "Minimal reach",
             "kind": "claim",
-            "summary": "Nobody knows how many came."
+            "summary": "Known from what came back, so no counter was built."
           },
           {
             "id": "till",
@@ -634,8 +989,8 @@
             "why": "Why did it not work?"
           },
           {
-            "text": "But we changed the door without knowing how many people had walked through the last one.",
-            "why": "What did we not measure?"
+            "text": "And we changed the door knowing that few people had walked through the last one.",
+            "why": "Why four headlines?"
           }
         ]
       }

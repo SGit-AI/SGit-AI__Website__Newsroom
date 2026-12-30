@@ -17,7 +17,7 @@ status: published
 - **[riskmandate.ai](https://riskmandate.ai/) has good ideas,** and it is a good example of where I think this goes: every agent with an Agent Behaviour Policy (ABP) and a licence to operate.
 - **It didn't do its job.** It was meant to bring investors. It didn't, and it didn't bring many customers either.
 - **We solved problems that we didn't have.** Encrypted vaults with version control are an amazing way to deliver a policy. We didn't have enough people asking for one.
-- **We didn't count.** The site has no counter of any kind, so I can't say how many people came, and where they stopped.
+- **We had minimal reach, and I knew it.** There wasn't a bite on what we published. That is why I didn't spend time on a counter.
 - **For three of our four prices, nobody could pay online.** So "nobody bought it" says less than I thought.
 - **We knew a lot of this in September.** From the note that said so to the first picture there are 100 days, and 99 more versions of the site.
 - **The next phase is about use.** Still behaviour policies and licences to operate, now as [pictures](/articles/riskmandate-in-one-picture.html), with numbers.
@@ -55,7 +55,7 @@ With agents, building isn't what holds us back. A page, a price list or a librar
 
 In 67 days the home page had four different headlines, and each one talks to somebody else: the person who wants insurance, the one who wants to know, the one who wants to use agents, and the one who already has many.
 
-Each change had a good reason. But we changed the door without knowing how many people had walked through the last one.
+Each change had a good reason. And we changed the door knowing that few people had walked through the last one. The site wasn't easy to find, and our reach was minimal. So each new door was one more try to find something that people would bite on.
 
 ## The experiments {#experiments}
 
@@ -72,9 +72,9 @@ Each change had a good reason. But we changed the door without knowing how many 
 
 !shot pm-path.webp | images/ | Six steps from hearing about it to telling others. Dashed: where I see it stop. | 1600 | figure
 
-Two things here surprised me when I saw them side by side.
+Two things stand out when I see them side by side.
 
-**We didn't count.** I like that the site has no trackers. But SGit Send [counts how its pages are used](https://send.sgit.ai/about/privacy/), without knowing who you are, and it can see where people give up. We didn't bring that here. Our own note of 21 September says: "No counter exists."
+**We didn't count, and that was a choice.** Our own note of 21 September says: "No counter exists." We knew that there was no significant traffic, because the site wasn't easy to find and we had minimal reach. My evidence was anecdotal, and it was enough for me: there wasn't a bite on what we published. So I didn't spend the time and the focus on a counter. SGit Send [counts how its pages are used](https://send.sgit.ai/about/privacy/), without knowing who you are. The next phase does count, and [what we count](#hypotheses) is chosen.
 
 **We didn't open the till.** On 15 September our own release note said that none of the four prices could be paid on the store. Today the small one has a link, and I don't know since when. The pages for £50, £500 and £1,500 still say: "The payment link has not been issued yet". So people could write to us, and for three of the four prices they couldn't pay there. The prices weren't really tested. (Since 17 November the site has other prices, and every way in starts with a conversation.)
 
@@ -126,7 +126,7 @@ Written down now, so that the next post-mortem can check them:
 
 ## What I don't know {#limits}
 
-- **How many people visited, downloaded or wrote to us.** Nobody counted, and I can't get that back.
+- **The exact number of people who visited or downloaded.** I know that it was small. That is anecdotal, and there is no count to show.
 - **Which reason weighs more.** We changed several things at the same time, so the record can't separate them.
 - **What the investors would say.** The first two reasons are what I took from it. Nobody has asked them in a way that I could show here.
 - **If the picture works with people.** Before today it was tried with agents, and with answers that we wrote. Today I gave it to ChatGPT myself, and [the notes of that try are public](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). It started from the job, and that was good. It also wrote "never" for 56 things that I had not said never to, so the next version of the picture gets a fourth answer: not needed for this job. Somebody who isn't one of us is still to come.

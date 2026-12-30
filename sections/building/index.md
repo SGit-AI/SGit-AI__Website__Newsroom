@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-92 articles, newest first.
+93 articles, newest first.
 
 ## December 2026
 
+- [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](../../articles/just-a-chat-against-the-defaults.md), 2026-12-30, 8 min.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](../../articles/just-a-chat.md), 2026-12-30, 7 min.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](../../articles/capabilities-in-context.md), 2026-12-30, 9 min.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](../../articles/what-riskmandate-ai-taught-us.md), 2026-12-30, 10 min.

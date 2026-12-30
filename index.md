@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.24 · 783 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 785 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30, 7 min. A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 2026-12-30, 8 min. Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.
 
 ## Five more
 
+- [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), Engineering this newsroom, 2026-12-30, 7 min.
+- [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), Engineering this newsroom, 2026-12-30, 9 min.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), Engineering this newsroom, 2026-12-30, 10 min.
 - [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), Engineering this newsroom, 2026-12-30, 6 min.
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), Engineering this newsroom, 2026-12-30, 16 min.
-- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), Engineering this newsroom, 2026-12-30, 13 min.
-- [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), Engineering this newsroom, 2026-12-30, 8 min.
 
 ## The last five days
 
-### Wednesday 30 December 2026 (7 articles)
+### Wednesday 30 December 2026 (9 articles)
 
+- Agent security & behaviour policies: [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 8 min.
+- Engineering this newsroom: [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), 8 min.
 - Engineering this newsroom: [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 7 min.
 - Engineering this newsroom: [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 9 min.
 - Engineering this newsroom: [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 10 min.
@@ -77,13 +79,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (110)
+### [Agent security & behaviour policies](sections/policy/index.md) (111)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 2026-12-30.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](articles/the-record-behind-a-rule.md), 2026-12-22.
 - [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 2026-12-21.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20.
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
-- [Replace Claude with a colleague: Verso's five rules for using Claude Code are good management, and AI is finally making companies write that down](articles/replace-claude-with-a-colleague.md), 2026-12-16.
 
 ### [Working with agents](sections/agents/index.md) (94)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.
@@ -117,13 +119,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (92)
+### [Engineering this newsroom](sections/building/index.md) (93)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), 2026-12-30.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 2026-12-30.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 2026-12-30.
 - [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30.
-- [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

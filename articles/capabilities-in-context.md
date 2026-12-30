@@ -197,6 +197,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#capabi
 
 ### Continued by
 
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](what-a-default-session-can-do.md) Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md) A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md) RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.
 
