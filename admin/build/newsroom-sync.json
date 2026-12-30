@@ -152,6 +152,7 @@
    "admin/content/articles/building-tools-is-the-rule.md": "b327e7e50abaea4f320b4200c135d185de79ff2734d5e8ef5d3f01a0ae30181c",
    "admin/content/articles/can-you-find-me.md": "5a3fe3239318b4db11fcd0d6ae62566536419652a2bd3a5347047c90af0164aa",
    "admin/content/articles/can-you-sell-it.md": "0b1b96cca06bc442982f837c0ab9453aeddf6c03b8d22f69f8655262331e126e",
+   "admin/content/articles/capabilities-in-context.md": "c3ea90447556276b09fc9562e71a6d9253da65f9b91bcb4bee7a7ee9611a5189",
    "admin/content/articles/capture-first.md": "a1a455462581300aacc7b6cae555697680b6ccc44d744cad607b8afd40ac6e99",
    "admin/content/articles/case-law-for-agents.md": "c492ebba4469539ccd3ad7f20f61b75dc5ec18d5cc13880b33ccb6b228578296",
    "admin/content/articles/cedar-and-the-policy-vault.md": "3eebda17d71fdf818e001ea1eed6cbfcdfbf0a82c0afac41b5fdd0c891533874",
@@ -388,6 +389,7 @@
    "admin/content/articles/graphs/building-tools-is-the-rule.json": "e605f351c1b7317ea67f73d77970bcc7a1cfe9ddfa393406d3e460bbb6cd08c3",
    "admin/content/articles/graphs/can-you-find-me.json": "2f339330d46753dae5871619251e293b618aa1fa345726b29ae6d424136eca54",
    "admin/content/articles/graphs/can-you-sell-it.json": "c73c5922812717b2b6fd789b36a2fc9380d14216b848063169590ae04758ea15",
+   "admin/content/articles/graphs/capabilities-in-context.json": "42a21f83ba902827d4266e59583d5ec6492e11c9790f08330ef361966f713c31",
    "admin/content/articles/graphs/capture-first.json": "0dfbec471d84d4b97df33241d38fddd190998d17dc170e855d1e74d725b5ec9e",
    "admin/content/articles/graphs/case-law-for-agents.json": "aee8dc5ea3a357f6c61237f311075d9c15bee4e47966d701694b25f3abebadc9",
    "admin/content/articles/graphs/cedar-and-the-policy-vault.json": "a3fb2ca3e62b157cc84c6552730a1a8bd5168d3bd8f3a09eec3a97e89f67d4f0",
@@ -2664,12 +2666,19 @@
    "admin/content/articles/images/rbr-strength.webp": "ace9b9b2915e94d085d6351e0a66427a2546de2f950cb005d2c5b3c2053261b1",
    "admin/content/articles/images/rbr-thread.webp": "f4058a8a980f2d46574a1bb7e23be7ac571701e0e8711c59181777ebccbc8111",
    "admin/content/articles/images/rc-account.webp": "200d8a5462eae34f5fe7e9eff05487804a1b434b8c37441d959678ef92a6c01b",
+   "admin/content/articles/images/rc-ana.webp": "d73ebdbffd0fcd6260c27dd2fb2368657aeba66a04d13fbffdbd1ab9254cc50b",
+   "admin/content/articles/images/rc-assess.webp": "7459b676bde3f1befa821f5cd24491b1413975327db2c44232a1db31b6d19e2b",
    "admin/content/articles/images/rc-collage.webp": "cbcd7aefbd11484156e8f64c05236193e3fbf1ae12926b545f5cbce2ecf4b5e4",
+   "admin/content/articles/images/rc-cover.webp": "8c571f0f00c9d6bfbe2e051915ca86bd19adbe8f8b59e89cf9b3003009e5c782",
    "admin/content/articles/images/rc-foot.webp": "2bd420b007ab70947838da21e4ebbb26f5f44b1ff91b4af641099c95bae82ca7",
    "admin/content/articles/images/rc-line-night.webp": "558541e0fc5e0bd1b18ac41a701c8694a44283b723f199b195adc95cd169532e",
+   "admin/content/articles/images/rc-loop.webp": "ff4bf1edbd755f6429a4205492e893178ec61f723f408656da4c7ec7a0f9c087",
    "admin/content/articles/images/rc-map.webp": "a973ba613220c99391f6b18125ffcdf438d36aac692fbfe6ca0e04c3bbf4679a",
    "admin/content/articles/images/rc-margin-live.webp": "8f4cc4ef905c33b3694bf15e166b553eee344d95320853c26da51e4e920750c8",
+   "admin/content/articles/images/rc-pages.webp": "c561a46dcd5c408e6ec1eb7201f3886d67839a3667f4a331aebc89af8e0f7041",
+   "admin/content/articles/images/rc-papers.webp": "bca05f766288ed9f9627c8330759998c6c877f970e9a1b942989d2e4c58b870b",
    "admin/content/articles/images/rc-paused.webp": "4401b38660557e0fdb35d3a2ad13bdc5721ae1557e71fec1ae6f0eb5f54b72c2",
+   "admin/content/articles/images/rc-rooms.webp": "b5a6cc2ad09fad97cdd004b3879fefc2660c7b9fccd912667c3a2df254ab168c",
    "admin/content/articles/images/rc-settings-phone.webp": "04dd75193971570990c53414daa4e3cbd1e3c43e94316a8435e4456b5da1e045",
    "admin/content/articles/images/rc-settings.webp": "02a706b01f4d1f35909bce0f54194692372c6d8c1ad56991ce88b23938486212",
    "admin/content/articles/images/rc-tick-night.webp": "e5bc7117b9d35a86dcf3f1b49d40919828c03327b37d8e9bd8e151420b73cf46",
@@ -2758,10 +2767,10 @@
    "admin/content/articles/images/rm-site-sharness.webp": "7470a424241934b0e5162914e40f1b092a29de05429ba4295484f6ba449ffaa7",
    "admin/content/articles/images/rm-site-tryit.webp": "e61b2259ea2a34ff6cd8cd8226ce5228d589f14a38c1b4ac1ab7d23e9b0ec67b",
    "admin/content/articles/images/rm-site-words.webp": "0f90e8cbe119dd0e348be048d9f8cf61cab63c8cae9ca2dd967a8cf0bd16aeb2",
-   "admin/content/articles/images/rm9-front.webp": "171dfd63878791e8163b58dd634644963f18cbfa3f561a6356575ed8692b6917",
+   "admin/content/articles/images/rm9-front.webp": "981869a0fcdb16839178f25453a66e846dc423df7ab5eec67e1c4070c7fb7774",
    "admin/content/articles/images/rm9-licence.webp": "bb3c2386e5036cc311ccbe384fa63d89e05fe008768aa268d2a7364d9595b2b7",
    "admin/content/articles/images/rm9-map.webp": "bd2752c32c5996f5f927ef56972e21d8cfe9fe20084a47875cdcdddc7e7ac04b",
-   "admin/content/articles/images/rm9-screens.webp": "92c3983fcf81f69ecd848dbee99e75efdb4efd99bcb83e8b1ddba68ee1158354",
+   "admin/content/articles/images/rm9-screens.webp": "156a2bc196cdd4e7a254b479fe28892898eeb26ecc5d7cbf10e497982553c0e2",
    "admin/content/articles/images/rm9-three.webp": "80086a0e117a978384bb39780e81562f9f3bbbf91c0cd8a30304ba0c7d1c4d85",
    "admin/content/articles/images/rmx-loop.webp": "3b25d17c978ac5d781a7c400f65e6ffd77d66da70c346e50b915500574b20cdd",
    "admin/content/articles/images/rmx-mailroom.webp": "52b5fede2fbcee2ddb7e1cba69332d2d3fb5a82748afd4a7f04cbb53336098c5",
@@ -3615,7 +3624,7 @@
    "admin/content/articles/riskmandate-and-lovable.md": "5948535508718abc4fbc3fe2d19de168c13a77ebe6d5ad74e10db196417a3b5e",
    "admin/content/articles/riskmandate-and-manus.md": "43fa71f93bd01e55f4a8d62a4a0dca74744f414b90596d966ee88bbd4d05e523",
    "admin/content/articles/riskmandate-and-mend.md": "263c2eacacb55fc5f711342dfe21cf4143b6d7edb14e10c863d3e0926d65b075",
-   "admin/content/articles/riskmandate-in-one-picture.md": "49c12ceab103b36c7714e76dd58db1726f7e2779e9213b932c11722fa1030fb2",
+   "admin/content/articles/riskmandate-in-one-picture.md": "18392d6546abd6fe779dea514b7f5799c2231cf09c5f208fd7e3ffc7370edb4b",
    "admin/content/articles/root-causes-not-another-ciso-role.md": "ab603bd4b119d06a80384c5759cebb40e0f5aade23c967e51b47ec237debbf14",
    "admin/content/articles/route-the-reads.md": "bdab948a867e41c784c770f020bf1299f7174ffb4c264c6d407159574a11a6a7",
    "admin/content/articles/running-an-ai-build-event.md": "ce648e551004d50ef63b6b0b302b9ae81c0bd617bb1e560635d13279696a3194",
@@ -3843,6 +3852,7 @@
    "admin/content/articles/summaries/building-tools-is-the-rule.json": "3b87cc166079c72fe754b9eb5b69f401c44d759c8176bde16cee45064e8264d6",
    "admin/content/articles/summaries/can-you-find-me.json": "369d373de3b739a2933fdece13f85ecba9ab8863641cd23be77806be3302d9fa",
    "admin/content/articles/summaries/can-you-sell-it.json": "c97ff6072afdebc1d681d6a51182198ab400faabfe1eeda554c82748ac4ef4ea",
+   "admin/content/articles/summaries/capabilities-in-context.json": "60e2ec02f3a827e877525a25965444ffa14ff020488855dd134fa28dc4906cdb",
    "admin/content/articles/summaries/capture-first.json": "7dd9d3b0cde7dffc980bbc95aa061387433a1ca0137e9ea8de91536d68d62ace",
    "admin/content/articles/summaries/case-law-for-agents.json": "de45ec873c949bd21250e20c5967ba58e0b7c444b8d1b64145c70cc084c5739c",
    "admin/content/articles/summaries/cedar-and-the-policy-vault.json": "2b92f7b8078091b1faa3fba5046cf9fd04d4c5ed375341bddb013cfddda064ca",
@@ -4637,7 +4647,7 @@
    "admin/content/articles/what-if-an-agent-loses-its-workspace.md": "f39fe0bb3c8866155d9d14804dcecfba9b2add157bce43e42bc320e759612999",
    "admin/content/articles/what-is-a-sovereign-website.md": "54620419d7fc5ad85219c7d806d129a64faa8b3420b62f1c4a289818f2d0fed9",
    "admin/content/articles/what-my-knee-score-can-see-in-your-google-account.md": "736eabf6ca3908028917bf6d021754d4bf0e6cd99cad3d7afecce579dddfaf7c",
-   "admin/content/articles/what-riskmandate-ai-taught-us.md": "92ca7619cd9f0457d222b789b13022fffe6b6d57451b2dd61e0559639cc53b94",
+   "admin/content/articles/what-riskmandate-ai-taught-us.md": "35431aab8f4bc70433e1af50a24c6f86d3793bcd38d69997f447b735cbee9b1f",
    "admin/content/articles/what-sealed-opens-up.md": "6485c7da3cd100867a9b3083f0b91207e86672ad7b8c48873aaf4fba049c4aa8",
    "admin/content/articles/what-sgit-does-that-git-does-not.md": "cffa4a932117d4270fa1c1aa799d02fdde103ec56a27060977f0b7c45f4055aa",
    "admin/content/articles/what-survives-in-a-picture.md": "0fde3ff05a4c2999e36e5a9f7c01667bd06debcb8d889cc5e189ddc314ca0e9a",
@@ -4784,10 +4794,10 @@
   }
  ],
  "counts": {
-  "files": 11300,
-  "pages": 2548,
-  "articles": 781,
-  "verbatim": 5422,
+  "files": 11319,
+  "pages": 2552,
+  "articles": 782,
+  "verbatim": 5432,
   "dependencies": 52,
   "text_overrides": 11,
   "unresolved_on_sgit_ai": 0
@@ -6260,8 +6270,8 @@
   },
   "articles/banners/.hashes.json": {
    "from": "articles/banners/.hashes.json",
-   "sha256_source": "76991c608ef03a9d473e26ac63adc49c8757cbc49279a3400d2ac23ab4785ad1",
-   "sha256": "76991c608ef03a9d473e26ac63adc49c8757cbc49279a3400d2ac23ab4785ad1"
+   "sha256_source": "fd80be719eb6191b8fab1a041eff18d5ce44e0d395fdf08eea531acc2122e656",
+   "sha256": "fd80be719eb6191b8fab1a041eff18d5ce44e0d395fdf08eea531acc2122e656"
   },
   "articles/banners/001-agents-doing-real-work.jpg": {
    "from": "articles/banners/001-agents-doing-real-work.jpg",
@@ -7087,6 +7097,11 @@
    "from": "articles/banners/can-you-sell-it.jpg",
    "sha256_source": "177c2560a6506c436455015be7e2a7eefafa2ea72e92b4c964b9b9cb5220da66",
    "sha256": "177c2560a6506c436455015be7e2a7eefafa2ea72e92b4c964b9b9cb5220da66"
+  },
+  "articles/banners/capabilities-in-context.jpg": {
+   "from": "articles/banners/capabilities-in-context.jpg",
+   "sha256_source": "a2b856182235889d0fef8d738c48d45467f8721c8b4e71e4d346338604f2a3d1",
+   "sha256": "a2b856182235889d0fef8d738c48d45467f8721c8b4e71e4d346338604f2a3d1"
   },
   "articles/banners/capture-first.jpg": {
    "from": "articles/banners/capture-first.jpg",
@@ -8020,8 +8035,8 @@
   },
   "articles/banners/manifest.json": {
    "from": "articles/banners/manifest.json",
-   "sha256_source": "8b4bdd398523b81b0a5687e885f9ea9fe96284f5322423e4d6b033965162fd7b",
-   "sha256": "8b4bdd398523b81b0a5687e885f9ea9fe96284f5322423e4d6b033965162fd7b"
+   "sha256_source": "4958612d7b6a1f144cd75c04252cc988fd23524728d24e1dd80f9367c0ad0a26",
+   "sha256": "4958612d7b6a1f144cd75c04252cc988fd23524728d24e1dd80f9367c0ad0a26"
   },
   "articles/banners/markdown-is-compression-you-control.jpg": {
    "from": "articles/banners/markdown-is-compression-you-control.jpg",
@@ -8635,8 +8650,8 @@
   },
   "articles/banners/riskmandate-in-one-picture.jpg": {
    "from": "articles/banners/riskmandate-in-one-picture.jpg",
-   "sha256_source": "9cb60da00fd350cf4e40805d19e15fe0731e13149d93e24b669efeadf473bf14",
-   "sha256": "9cb60da00fd350cf4e40805d19e15fe0731e13149d93e24b669efeadf473bf14"
+   "sha256_source": "0cbf1a3cf070082b9ab1d29a594f29a4fec2aabe92e2fa88929c706ca31a72c7",
+   "sha256": "0cbf1a3cf070082b9ab1d29a594f29a4fec2aabe92e2fa88929c706ca31a72c7"
   },
   "articles/banners/riskmandate-ten-questions.jpg": {
    "from": "articles/banners/riskmandate-ten-questions.jpg",
@@ -9030,8 +9045,8 @@
   },
   "articles/banners/subscribe.jpg": {
    "from": "articles/banners/subscribe.jpg",
-   "sha256_source": "0aa39bae38f0bb8416adde12a41f59ff53c2f9d2fdf8ac60e72760252e0612e0",
-   "sha256": "0aa39bae38f0bb8416adde12a41f59ff53c2f9d2fdf8ac60e72760252e0612e0"
+   "sha256_source": "2a13c357e1fb7c1c3c61b0c66693968b6b0ba045b397b587dad0ba8bbe261cfe",
+   "sha256": "2a13c357e1fb7c1c3c61b0c66693968b6b0ba045b397b587dad0ba8bbe261cfe"
   },
   "articles/banners/supply-chain-of-vaults.jpg": {
    "from": "articles/banners/supply-chain-of-vaults.jpg",
@@ -10453,6 +10468,16 @@
    "sha256_source": "fb85c77480ff3092e1999feaaa4b88a7916dc157e6a1a868163f83189246f47d",
    "sha256": "2a0136f0bbd4c334e28853c9adc83eaffaf79504c1797a72e842ca0c2e085b80"
   },
+  "articles/capabilities-in-context.html": {
+   "from": "articles/capabilities-in-context.html",
+   "sha256_source": "9f452dab54c14d44e6c2ffec1477b491de8690a6976586b913de5ca0e6e798e0",
+   "sha256": "75579bd764d611e3ad5d8dbfbc28267e14edeae98726a899e3fdf5d714a10829"
+  },
+  "articles/capabilities-in-context.md": {
+   "from": "articles/capabilities-in-context.md",
+   "sha256_source": "37734756c3007555f3f1e546d1a80030ad216514e2b7e8b94dbe2c43ac6992a9",
+   "sha256": "3e9528d26b85efe077d3703e507325da18d730f8f695c2e2d7cf58e7244b100c"
+  },
   "articles/capture-first.html": {
    "from": "articles/capture-first.html",
    "sha256_source": "e75f83363ee4311698ed669cfe6b584fb6c3bdb8d7302cff35e0e7dd6ba9ab9d",
@@ -11242,6 +11267,11 @@
    "from": "articles/cards/can-you-sell-it.webp",
    "sha256_source": "2f7f186ad4af50fccaf2b9c3ceefd63b9bd63ecd8e216cbbe00e1b18d87f63b3",
    "sha256": "2f7f186ad4af50fccaf2b9c3ceefd63b9bd63ecd8e216cbbe00e1b18d87f63b3"
+  },
+  "articles/cards/capabilities-in-context.webp": {
+   "from": "articles/cards/capabilities-in-context.webp",
+   "sha256_source": "0758acd6242e8a76b992fd8aaa02e6fee1741077608cfaaba527c97e6f4a4efc",
+   "sha256": "0758acd6242e8a76b992fd8aaa02e6fee1741077608cfaaba527c97e6f4a4efc"
   },
   "articles/cards/capture-first.webp": {
    "from": "articles/cards/capture-first.webp",
@@ -14530,13 +14560,13 @@
   },
   "articles/collections/index.html": {
    "from": "articles/collections/index.html",
-   "sha256_source": "b0f953664896591d4ee1c209135f493b541751405a1c46d9ab88feefb1f59da1",
-   "sha256": "e24e285305204564163cc2d66cec3ec9b6905d446dd5f2e338a1720c7eee9292"
+   "sha256_source": "dfadd61919e6192337da2ccd2e43b76e8d36fa001ee5c4a2f2b34140e6d337eb",
+   "sha256": "06c92aae75ecf0c7490cd84fbb10ff73dd7f92f12aaf73b6fbdc5dc31d0a408f"
   },
   "articles/collections/index.md": {
    "from": "articles/collections/index.md",
-   "sha256_source": "e735aa6e5a3493d65eb5dad0f04d3eb5ed594fca9d89555cb475960374233fcd",
-   "sha256": "3e561789561799120365ea870f1ed28f8284cab1a243ecdb22c6385ed2eaf0c7"
+   "sha256_source": "b80e53715428d5e5001bfdca748d580b3c065e010fd2a31e5080a7d40415ddbc",
+   "sha256": "d39f8e59febe8b1bbacc97899feab9c431aeec1b9d298cbfe5ac379242436701"
   },
   "articles/collections/local-news-kept-as-evidence.html": {
    "from": "articles/collections/local-news-kept-as-evidence.html",
@@ -14820,13 +14850,13 @@
   },
   "articles/desk/index.html": {
    "from": "articles/desk/index.html",
-   "sha256_source": "503379ded3a5e5c079dc90d375b86056c79ed9c3be91c53803c1388759545f8b",
-   "sha256": "4ba70d316c17ed046fc07a6077d95b249fab1ee2fcc18dbd7ddfcd13685cc836"
+   "sha256_source": "734d99ab45b324dda83a2b65514eeef0fb0e29b855fa7a7897a33441c9a127d9",
+   "sha256": "4e33e8305908e54843dfd016a18e051201b580407f4c315da5e9ad3e6fabd1ee"
   },
   "articles/desk/index.md": {
    "from": "articles/desk/index.md",
-   "sha256_source": "c8f6f22a5d9526f9343f1b02f2dbfaba6d39079f3410c64e123904a4f746c74e",
-   "sha256": "3b733c9a737ddf511f06eb38cbe86153420e7fc75f65625b023d40596fa2a352"
+   "sha256_source": "9291d78e328df30590fe0f54737097a213e9a71aa39d08fcdfbddc4785e374d6",
+   "sha256": "13277fabe2ce82d71a1f67f06ece3ee5c655653528e2ba63894e6d07ba810bd7"
   },
   "articles/desk/range-is-the-feature-so-the-stop-is-designed.html": {
    "from": "articles/desk/range-is-the-feature-so-the-stop-is-designed.html",
@@ -15080,8 +15110,8 @@
   },
   "articles/feed.xml": {
    "from": "articles/feed.xml",
-   "sha256_source": "a4cc9de0045dbd33231f9996216022b32e9e1314093fbfb7a7a444966c218957",
-   "sha256": "a611b8f43c696a188155747a7226c77a25f816ecc72c274c8ff24c67162e40c8"
+   "sha256_source": "d19ec91e8bddea14b4bd963a6fa34c6a2c7981ce68905f9a6ce8e3ed5f1aa5d4",
+   "sha256": "16be2f0cefa3bf11bcd343ef3de5a48c0e76262b7ae4e8767cce59057f099a59"
   },
   "articles/feisty-duck-briefed.html": {
    "from": "articles/feisty-duck-briefed.html",
@@ -15555,18 +15585,18 @@
   },
   "articles/graphs.html": {
    "from": "articles/graphs.html",
-   "sha256_source": "f61099fb19ac05453b1c4672affc530fba42c3253b2ed35657b8b6f02c8b6882",
-   "sha256": "a82af0069e8020973053f9f1d17063ddb6638be02723a5a67bdc70055028fbf8"
+   "sha256_source": "b4b31038500b114f00c210427be021b5baf08dbde45bcb8d4ae12c105ec7ff3d",
+   "sha256": "333c3e8e1ce9fe4e3ef9d2ba2cebf96f05f6b7ca6faa82cd06299d7cc43ef7c6"
   },
   "articles/graphs.json": {
    "from": "articles/graphs.json",
-   "sha256_source": "71a6fe9b85f2f225772db1b75ffa18e6d0c4c226025670fa983c3e572663527e",
-   "sha256": "ac9c0f757960c9488cfb791909ad8b52d98627be9563d42d706f8c126697cc65"
+   "sha256_source": "3ff5b51dacf025ddd32d40d59069d71590f76e23231b054b6800036603214a1a",
+   "sha256": "563d3c3a1fa2f3588b3558f4f10ecccc0ae8708e02ac46d38f947275a30f66b1"
   },
   "articles/graphs.md": {
    "from": "articles/graphs.md",
-   "sha256_source": "90093bcb7547ab2dbdaa135f5f60754837be654eb9530a55b46e9cfd089f13e0",
-   "sha256": "aedb1d2a215f3de72ae7b8ea0af806677c103a603aa9cf36171c7beda7ed04bd"
+   "sha256_source": "67db0209d4a72480b64a20f0b91ffae38271865caab810262f008f24a4b62b45",
+   "sha256": "0833357d158dd1772a1c1f811a230a6541229131f17bce5f5c83cc563fbe1ed0"
   },
   "articles/graphs/a-belgium-of-new-emissions.json": {
    "from": "articles/graphs/a-belgium-of-new-emissions.json",
@@ -16347,6 +16377,11 @@
    "from": "articles/graphs/can-you-sell-it.json",
    "sha256_source": "4fe2e14d44a86aea7874883b9480291a33e12aa2413b4230ddeb7fbe5cae1f83",
    "sha256": "617553ec1cc2583e2699c8cfe1e7f773e1daddf7b97608ede8e7163200f3864b"
+  },
+  "articles/graphs/capabilities-in-context.json": {
+   "from": "articles/graphs/capabilities-in-context.json",
+   "sha256_source": "3b3f209ecb00ff3c1bde444577adb555fbc501bb605bbd04c55713e27aeedc1a",
+   "sha256": "30c71484dd223ca78d13603cb968e406b9b17a2939b2d84ae7ee3592fe5df797"
   },
   "articles/graphs/capture-first.json": {
    "from": "articles/graphs/capture-first.json",
@@ -29943,10 +29978,25 @@
    "sha256_source": "200d8a5462eae34f5fe7e9eff05487804a1b434b8c37441d959678ef92a6c01b",
    "sha256": "200d8a5462eae34f5fe7e9eff05487804a1b434b8c37441d959678ef92a6c01b"
   },
+  "articles/images/rc-ana.webp": {
+   "from": "articles/images/rc-ana.webp",
+   "sha256_source": "d73ebdbffd0fcd6260c27dd2fb2368657aeba66a04d13fbffdbd1ab9254cc50b",
+   "sha256": "d73ebdbffd0fcd6260c27dd2fb2368657aeba66a04d13fbffdbd1ab9254cc50b"
+  },
+  "articles/images/rc-assess.webp": {
+   "from": "articles/images/rc-assess.webp",
+   "sha256_source": "7459b676bde3f1befa821f5cd24491b1413975327db2c44232a1db31b6d19e2b",
+   "sha256": "7459b676bde3f1befa821f5cd24491b1413975327db2c44232a1db31b6d19e2b"
+  },
   "articles/images/rc-collage.webp": {
    "from": "articles/images/rc-collage.webp",
    "sha256_source": "cbcd7aefbd11484156e8f64c05236193e3fbf1ae12926b545f5cbce2ecf4b5e4",
    "sha256": "cbcd7aefbd11484156e8f64c05236193e3fbf1ae12926b545f5cbce2ecf4b5e4"
+  },
+  "articles/images/rc-cover.webp": {
+   "from": "articles/images/rc-cover.webp",
+   "sha256_source": "8c571f0f00c9d6bfbe2e051915ca86bd19adbe8f8b59e89cf9b3003009e5c782",
+   "sha256": "8c571f0f00c9d6bfbe2e051915ca86bd19adbe8f8b59e89cf9b3003009e5c782"
   },
   "articles/images/rc-foot.webp": {
    "from": "articles/images/rc-foot.webp",
@@ -29958,6 +30008,11 @@
    "sha256_source": "558541e0fc5e0bd1b18ac41a701c8694a44283b723f199b195adc95cd169532e",
    "sha256": "558541e0fc5e0bd1b18ac41a701c8694a44283b723f199b195adc95cd169532e"
   },
+  "articles/images/rc-loop.webp": {
+   "from": "articles/images/rc-loop.webp",
+   "sha256_source": "ff4bf1edbd755f6429a4205492e893178ec61f723f408656da4c7ec7a0f9c087",
+   "sha256": "ff4bf1edbd755f6429a4205492e893178ec61f723f408656da4c7ec7a0f9c087"
+  },
   "articles/images/rc-map.webp": {
    "from": "articles/images/rc-map.webp",
    "sha256_source": "a973ba613220c99391f6b18125ffcdf438d36aac692fbfe6ca0e04c3bbf4679a",
@@ -29968,10 +30023,25 @@
    "sha256_source": "8f4cc4ef905c33b3694bf15e166b553eee344d95320853c26da51e4e920750c8",
    "sha256": "8f4cc4ef905c33b3694bf15e166b553eee344d95320853c26da51e4e920750c8"
   },
+  "articles/images/rc-pages.webp": {
+   "from": "articles/images/rc-pages.webp",
+   "sha256_source": "c561a46dcd5c408e6ec1eb7201f3886d67839a3667f4a331aebc89af8e0f7041",
+   "sha256": "c561a46dcd5c408e6ec1eb7201f3886d67839a3667f4a331aebc89af8e0f7041"
+  },
+  "articles/images/rc-papers.webp": {
+   "from": "articles/images/rc-papers.webp",
+   "sha256_source": "bca05f766288ed9f9627c8330759998c6c877f970e9a1b942989d2e4c58b870b",
+   "sha256": "bca05f766288ed9f9627c8330759998c6c877f970e9a1b942989d2e4c58b870b"
+  },
   "articles/images/rc-paused.webp": {
    "from": "articles/images/rc-paused.webp",
    "sha256_source": "4401b38660557e0fdb35d3a2ad13bdc5721ae1557e71fec1ae6f0eb5f54b72c2",
    "sha256": "4401b38660557e0fdb35d3a2ad13bdc5721ae1557e71fec1ae6f0eb5f54b72c2"
+  },
+  "articles/images/rc-rooms.webp": {
+   "from": "articles/images/rc-rooms.webp",
+   "sha256_source": "b5a6cc2ad09fad97cdd004b3879fefc2660c7b9fccd912667c3a2df254ab168c",
+   "sha256": "b5a6cc2ad09fad97cdd004b3879fefc2660c7b9fccd912667c3a2df254ab168c"
   },
   "articles/images/rc-settings-phone.webp": {
    "from": "articles/images/rc-settings-phone.webp",
@@ -30480,8 +30550,8 @@
   },
   "articles/images/rm9-front.webp": {
    "from": "articles/images/rm9-front.webp",
-   "sha256_source": "171dfd63878791e8163b58dd634644963f18cbfa3f561a6356575ed8692b6917",
-   "sha256": "171dfd63878791e8163b58dd634644963f18cbfa3f561a6356575ed8692b6917"
+   "sha256_source": "981869a0fcdb16839178f25453a66e846dc423df7ab5eec67e1c4070c7fb7774",
+   "sha256": "981869a0fcdb16839178f25453a66e846dc423df7ab5eec67e1c4070c7fb7774"
   },
   "articles/images/rm9-licence.webp": {
    "from": "articles/images/rm9-licence.webp",
@@ -30495,8 +30565,8 @@
   },
   "articles/images/rm9-screens.webp": {
    "from": "articles/images/rm9-screens.webp",
-   "sha256_source": "92c3983fcf81f69ecd848dbee99e75efdb4efd99bcb83e8b1ddba68ee1158354",
-   "sha256": "92c3983fcf81f69ecd848dbee99e75efdb4efd99bcb83e8b1ddba68ee1158354"
+   "sha256_source": "156a2bc196cdd4e7a254b479fe28892898eeb26ecc5d7cbf10e497982553c0e2",
+   "sha256": "156a2bc196cdd4e7a254b479fe28892898eeb26ecc5d7cbf10e497982553c0e2"
   },
   "articles/images/rm9-three.webp": {
    "from": "articles/images/rm9-three.webp",
@@ -34280,13 +34350,13 @@
   },
   "articles/index.html": {
    "from": "articles/index.html",
-   "sha256_source": "e2b70f3572336b6d1d0df0061220cb8285268f701725d3d0bc1a722f24cf26e8",
-   "sha256": "f058b08658221a29133d7d5d46f014fd412040d104f58153ddf9ddaa8d39028b"
+   "sha256_source": "e313451db7ff98682bbc8d7c7725a8d1b8bcd4aa7514c7caa419758419a7d82c",
+   "sha256": "677474c3e2edd56db4a85bf43ba89e52c890e8be1c75eade4488abc3d4b85722"
   },
   "articles/index.md": {
    "from": "articles/index.md",
-   "sha256_source": "09fe71bad4fed15798eeaa18bcc0854a942352e07d4c6c3b6c498dcf9e0f98e8",
-   "sha256": "234b4c067d823d00a2c9e19aca9a2c15e9d1e5e4c4b6fa72f91467b8735cbd25"
+   "sha256_source": "b6b1a9ab0b6d4812b73289136281ef7f6548730047200abaa670eb5aca25f7b8",
+   "sha256": "27dd0d8f825177503650d5db75e63d041ab680ed1bf0caecd968f3ef8bd447d3"
   },
   "articles/inside-english-with-ines.html": {
    "from": "articles/inside-english-with-ines.html",
@@ -35020,13 +35090,13 @@
   },
   "articles/newsletter/index.html": {
    "from": "articles/newsletter/index.html",
-   "sha256_source": "bd66adda4aa7fdfaadb4d62a4d4333b2f1b8030aab2ecc45abf39f7e3710219d",
-   "sha256": "b82efca69a31c06a07fef90964d389d32bf31ee712b7d0f99ab10a47ea6ed4b2"
+   "sha256_source": "8903a6e26302728f91a21286be2147921e13a14b4583acb25e3c432124b17398",
+   "sha256": "6c1c0b04fe3cfbe1b586f9abf07b049ae7513995d23db841dbfdaf4c94a2d991"
   },
   "articles/newsletter/index.md": {
    "from": "articles/newsletter/index.md",
-   "sha256_source": "b0f7bed6eec234792ddc863905e78686e944e9216467e91282c2d747710affb5",
-   "sha256": "beb67d7792d46105f0b5bfe06e38aa7617b2e73ccd8254d529f826559cede952"
+   "sha256_source": "4d684476382d141ad8a12b3b7918496480209e7ddbc140be1343888068de9e00",
+   "sha256": "5ef6ca0d6192c744efe96fbb128cac1f40fd2c79e569368f4872312881480c78"
   },
   "articles/newsroom-for-decisions.html": {
    "from": "articles/newsroom-for-decisions.html",
@@ -36020,13 +36090,13 @@
   },
   "articles/riskmandate-in-one-picture.html": {
    "from": "articles/riskmandate-in-one-picture.html",
-   "sha256_source": "49b60befbc36f24d923d7d9b37c0a81a666629a027aa7c98f70b5d01c168ce0e",
-   "sha256": "c2db5c9524900ccd353ed43f51d8b96b8ca1a605bc1e40ff939f2df4f0515ebf"
+   "sha256_source": "a8dd60b29c0609dc1c2961845868a0182fa4d6a9251881ef699f3667d74e3d80",
+   "sha256": "1c77fef99f2bd85c8b84d72f67236a0c4faeded34be308c22680f3ebc6a99f7f"
   },
   "articles/riskmandate-in-one-picture.md": {
    "from": "articles/riskmandate-in-one-picture.md",
-   "sha256_source": "9421801dbdea6afe4a3420151dac8523232bcf1f4c99e60bf54b79e665f10bd4",
-   "sha256": "3b2fd49af9cd6e07418135266fe221b5db35b03c7f3527f22751bbbf6c6c9f1f"
+   "sha256_source": "98f31335414fc93649f8b595551cc853dacca25c6bcf36861c7737c49350bbca",
+   "sha256": "13c627a98c789943f55564bef113f714168b3eb6628cee70fc9254d0c254761f"
   },
   "articles/riskmandate-ten-questions.html": {
    "from": "articles/riskmandate-ten-questions.html",
@@ -37510,13 +37580,13 @@
   },
   "articles/the-key-is-not-the-risk.html": {
    "from": "articles/the-key-is-not-the-risk.html",
-   "sha256_source": "fdcb69ba90d46ba8d765fdc928cddd87c3eccd303b768863e980574b03f52153",
-   "sha256": "51d7cf6f0b41839d6ec499dfa8d64f9cb875b7630cb10a0b28db937d2788c536"
+   "sha256_source": "5a443e677646f7b430f7f202592dc7d011baba60db98177ed05f8120eceae730",
+   "sha256": "be1c8ce7ab98bfb737b87f7dec81674cab13e08ac08afd8303870717bb42823c"
   },
   "articles/the-key-is-not-the-risk.md": {
    "from": "articles/the-key-is-not-the-risk.md",
-   "sha256_source": "6676de482f08650be26fadf7ed7cf172910dcc6c46c6466a2b4fdfad77574f9c",
-   "sha256": "cfc5b007fe964eb18cb2d4bc90fdb29fee1ac30335c4eae9cfc56ac1c8f96882"
+   "sha256_source": "26c228f95e27411e86adc588369a45fba308055e6876341cfdad30b7b664fc04",
+   "sha256": "2ed179cd731e8456a1bf714c0d1b309bfa17e6e9baa51ad89f754e044723fe3c"
   },
   "articles/the-key-is-the-billing-system.html": {
    "from": "articles/the-key-is-the-billing-system.html",
@@ -41320,13 +41390,13 @@
   },
   "articles/versions/ask-send-a-sidebar-that-works-with-the-page.html": {
    "from": "articles/versions/ask-send-a-sidebar-that-works-with-the-page.html",
-   "sha256_source": "75421d3504f671a9447d07434bf21ae1d67059381df538f09ad9c4ec849ad894",
-   "sha256": "c9bf7815c73db97e98fe1829ba02eec53e9daaf07ed4a4c438512afc646839d0"
+   "sha256_source": "6fd40f71c649f4a53a3368b6f617bd3c06054bb2818ee21b809c1e5e0dc4a5a6",
+   "sha256": "537c34ea1d6becddcf171d74ac73a384a8d5fad54e9b3b4e5f48e8c79928394b"
   },
   "articles/versions/ask-send-a-sidebar-that-works-with-the-page.md": {
    "from": "articles/versions/ask-send-a-sidebar-that-works-with-the-page.md",
-   "sha256_source": "a12776850e8c4584070e1bd4be8bb0f8a2a20eb21e3154b5b3ce2079742a7490",
-   "sha256": "45d0780762bd02474a3667207ec6b218fc3bc84db45975219ba76d2d2c601c63"
+   "sha256_source": "9c34394b35bd47f89399e793a67195764a09772e5e527a312fc5592688a749b1",
+   "sha256": "ed177ab8ee8e7b2cfaa63649d895a69f5af03b82787ff79baaf6597f4dcd0cb7"
   },
   "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.1.0.html": {
    "from": "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.1.0.html",
@@ -41360,13 +41430,13 @@
   },
   "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.4.0.html": {
    "from": "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.4.0.html",
-   "sha256_source": "7d502373db36e16ce8c01a8a090b153dc97cd071b5f042f0da6268cac94cd9bd",
-   "sha256": "fe06c9a218f9a70effe7b8efdf1751f5d16624a116a7ae2be9cf8d2a83701cee"
+   "sha256_source": "c9fdcb2b090076e1a933f7a77f9508f25d0d66d137b12857702746fb0956fac0",
+   "sha256": "3f0146b718a462bf3b73d17996459db2c38e9b1420b39565eb2f2348eb091963"
   },
   "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.4.0.md": {
    "from": "articles/versions/ask-send-a-sidebar-that-works-with-the-page/v1.4.0.md",
-   "sha256_source": "98868856e37655b993c076ddc55d2d310a58f3919078d8a917509ac9e4fcec7a",
-   "sha256": "cf874ce17937a53d54641067b0f517853a053195cf8892af2e2c58059c3708dd"
+   "sha256_source": "b35e49db0b0f367669a658a7dd8894ed1deec431eb9684bf4dea83b76c83670d",
+   "sha256": "3694f4aeb28aed23aabf71f254645b97865c449cb5731ae575e26a5ef423cbab"
   },
   "articles/versions/assume-they-get-in.html": {
    "from": "articles/versions/assume-they-get-in.html",
@@ -41787,6 +41857,16 @@
    "from": "articles/versions/can-you-sell-it/v1.3.0.md",
    "sha256_source": "05454f1250ab55e8c2406137916248014658f0dd4e1cf026fd2b91ef47b51e18",
    "sha256": "58a3e12ebe79ea9232e41abb154365995bd6d44a26bdee46efa8c1c8b95bf19f"
+  },
+  "articles/versions/capabilities-in-context.html": {
+   "from": "articles/versions/capabilities-in-context.html",
+   "sha256_source": "67c5b831234cf7be794691ab0c688f9c51f5def3458464bb8c5464111324def2",
+   "sha256": "466a3fcfa055b7a7975719de1e3ac14c029b3d800e279863a9ae05394b821380"
+  },
+  "articles/versions/capabilities-in-context.md": {
+   "from": "articles/versions/capabilities-in-context.md",
+   "sha256_source": "0a16085a2afee5501fe9194bafe17a8dcd842596c114fa4fdf273f0def9b7717",
+   "sha256": "69ec64470cea07ecc357e304e9beb99c510856a2872bddaf3cf5c7b97173053e"
   },
   "articles/versions/capture-first.html": {
    "from": "articles/versions/capture-first.html",
@@ -48120,13 +48200,13 @@
   },
   "articles/versions/riskmandate-in-one-picture.html": {
    "from": "articles/versions/riskmandate-in-one-picture.html",
-   "sha256_source": "1e495e842d98c51be2fff4c25285ec855a2a24db9fd053fee1b15d0ddb8ef641",
-   "sha256": "984b729f1480b21751bc657d0377e9037417f50637d845716d5ac0f41c032654"
+   "sha256_source": "3d54949b40e32509bbcc28ab06d0978a9796355b2ae91ad1ae6c17a2dbde1a37",
+   "sha256": "310ef324eb123bf097d4c3a1f251aed82e72a39a325d146b58d687f061e94594"
   },
   "articles/versions/riskmandate-in-one-picture.md": {
    "from": "articles/versions/riskmandate-in-one-picture.md",
-   "sha256_source": "256a8d60dbb930e9578c8242a33fcbfb0572f240ae7e6497ef3c74e1e05d1eae",
-   "sha256": "46d20ccde1676b5c38c3a0ff179bf2daf9f1885c0372eaa2e7c7bbd8c014d0eb"
+   "sha256_source": "b62ddbaa7ffb3da8865612734f6e423db169224f27c6a7842b623cd374de1b58",
+   "sha256": "38696b0e593e20319db2b63be61857eb0c966e7921750c27a4c9ba56c991dbeb"
   },
   "articles/versions/riskmandate-in-one-picture/v1.1.0.html": {
    "from": "articles/versions/riskmandate-in-one-picture/v1.1.0.html",
@@ -48150,13 +48230,23 @@
   },
   "articles/versions/riskmandate-in-one-picture/v1.3.0.html": {
    "from": "articles/versions/riskmandate-in-one-picture/v1.3.0.html",
-   "sha256_source": "3d72c85370779eefce21553a81ff053e65320efc88f21c80206877870b12492d",
-   "sha256": "681b91eedab648c68fc0097c850fcb31c2a2d5423c9541189160bb1013a285a9"
+   "sha256_source": "f8f333b578f42477e511fbe6dfd5d68ba60047459e9698613ec3c9e2fd66d14b",
+   "sha256": "3d33b9f0e1974a54a77e7abc3837818c1b317c2a4f353d22262cf51c4d9a303c"
   },
   "articles/versions/riskmandate-in-one-picture/v1.3.0.md": {
    "from": "articles/versions/riskmandate-in-one-picture/v1.3.0.md",
-   "sha256_source": "15e69410904efb5d5de82063642a35b83b649883e4073b0085c77399ffe42fb9",
-   "sha256": "d627ab73d795b2cf20f0e466a9626eaa6c28996d6ad1e90e695a55afe2609a53"
+   "sha256_source": "944a716e46c4bee822210bad47c6869c072b6198f07ebe2ef5870039b428b70c",
+   "sha256": "196ebc0c361011cabc618984ed5a7ec8a592e9f94a5011190c87c8c171f2aabb"
+  },
+  "articles/versions/riskmandate-in-one-picture/v1.4.0.html": {
+   "from": "articles/versions/riskmandate-in-one-picture/v1.4.0.html",
+   "sha256_source": "9fbdfff4694cad978654cc4f811db6c09a3ce8ae35257f8a7be7f3b1d09acf7f",
+   "sha256": "99e01825294039392dc51553e39bc302b8e9d24c97e3875dff628e84e46b7742"
+  },
+  "articles/versions/riskmandate-in-one-picture/v1.4.0.md": {
+   "from": "articles/versions/riskmandate-in-one-picture/v1.4.0.md",
+   "sha256_source": "d43ddd9da3480be09263e38a24435de04fecd40c47479612820e05702f96244f",
+   "sha256": "49b51ba0613c44a7c74cf5ab981c9a7a274ddfac1bdfd784d52e918104075047"
   },
   "articles/versions/riskmandate-ten-questions.html": {
    "from": "articles/versions/riskmandate-ten-questions.html",
@@ -54440,23 +54530,33 @@
   },
   "articles/versions/what-riskmandate-ai-taught-us.html": {
    "from": "articles/versions/what-riskmandate-ai-taught-us.html",
-   "sha256_source": "91961912532ad065299e1d15047752a2d4ec91b3320b8900a446ed6dee951dcb",
-   "sha256": "c399c2a65ff729414eca7a3b51aac4b3c7e8a535060029326474e340e827f3a6"
+   "sha256_source": "9bea750042b926d1dd798317395974ea700c4f99075722d90f5405318d1c015c",
+   "sha256": "5fb3e63185dceaa4f0f5c08a0f48471100f7ed47789ec91d3fe46571c563fa7a"
   },
   "articles/versions/what-riskmandate-ai-taught-us.md": {
    "from": "articles/versions/what-riskmandate-ai-taught-us.md",
-   "sha256_source": "a27b0bc72f554b8981b0b758a74942ab5843015a2b0f782a03296077a656c20f",
-   "sha256": "6820ccfcddf014050d32270b2c9b8ca7ec40667ca3bbbd562dae6d4d9db71db5"
+   "sha256_source": "cd541c2533eed97e30760b83abdc59511fb2246e08e2a8dde19f7ebe6ee930b2",
+   "sha256": "e872fc47f981884ee48434afca487f378b340c2c198692ddab2fd95d9844fcce"
   },
   "articles/versions/what-riskmandate-ai-taught-us/v1.1.0.html": {
    "from": "articles/versions/what-riskmandate-ai-taught-us/v1.1.0.html",
-   "sha256_source": "0037db6c9ce788ef5669111e2e83d6152d5e4c424566a9515ee06800def95fb5",
-   "sha256": "ddb4c849dda2b019b4441b60f24172552d0afc8eaa249b80635189d0b796086e"
+   "sha256_source": "2e877c952b377c369a26d120b15ef640fe00fa01643d19d30713489650ef127f",
+   "sha256": "d9e60927a7a4a75c0c4711ddbb197bcc6df5f77f273a10f3d54b62abc30caa6c"
   },
   "articles/versions/what-riskmandate-ai-taught-us/v1.1.0.md": {
    "from": "articles/versions/what-riskmandate-ai-taught-us/v1.1.0.md",
-   "sha256_source": "817aa9dc4609461e9bf6056db0c5453fd0e91bbd50d74350f641b20d65179220",
-   "sha256": "11f7c6daccb54e145a388190675159484c0b83234f7f71a43d15a879fad9eae2"
+   "sha256_source": "ea1fd09ef40085fac3097e06c0d5f3a151d56a4f8febe61f294ec203bc6d7688",
+   "sha256": "5f4bbdaf73c57995161f46e5de7b3a45c862e821641a5b4c3fbf2de783d6c679"
+  },
+  "articles/versions/what-riskmandate-ai-taught-us/v1.2.0.html": {
+   "from": "articles/versions/what-riskmandate-ai-taught-us/v1.2.0.html",
+   "sha256_source": "44ef8d2099a68894cdb81db33b3eb9df92d3fdf8e6fcd43a84787e5bcface876",
+   "sha256": "dcc1c3fc7bd211919e284e1d516a11d820de0623ac9bd278d6502fc17a9e6928"
+  },
+  "articles/versions/what-riskmandate-ai-taught-us/v1.2.0.md": {
+   "from": "articles/versions/what-riskmandate-ai-taught-us/v1.2.0.md",
+   "sha256_source": "d41d4373e11c90fdb746d0c8c56ac46c64776971bff885992480b718565d9f76",
+   "sha256": "42daa12198e26d6c3e278d8021d98d19677b0a69d9b8e82a635a0da1e9e85a12"
   },
   "articles/versions/what-sealed-opens-up.html": {
    "from": "articles/versions/what-sealed-opens-up.html",
@@ -56235,13 +56335,13 @@
   },
   "articles/what-riskmandate-ai-taught-us.html": {
    "from": "articles/what-riskmandate-ai-taught-us.html",
-   "sha256_source": "ed8315b715e0da9935f4778034fcfbeeb8d8219621718ab95aa237ecd6529730",
-   "sha256": "585769fb5de8fbb2449360c0362c982ead1b900b076be21be2545da6289b7a4c"
+   "sha256_source": "67f19e365b7fdfe119e4b5c9567ab7ffee724525ddf56ea7d64a3b81d3c95e2e",
+   "sha256": "cdfb49ea679566a605e075c3a3dd7c48e0ae7177ae273eae5f3f18eb7275258e"
   },
   "articles/what-riskmandate-ai-taught-us.md": {
    "from": "articles/what-riskmandate-ai-taught-us.md",
-   "sha256_source": "4b0318911d715d4030169c00c1af669100f7e20fbba7ea312e931b9f20336506",
-   "sha256": "ad28c6a3b71b6d4bb5d2a1b428be8b5b1ce297154f3dd71f6921be422e5bd6e0"
+   "sha256_source": "f95fc4961a60656944b0aeb7cc85d04f011981f7ce7edc5c5e2991230cfbd93d",
+   "sha256": "496bb5f1ab78fbeb8a09f3f0b966cef1c90df9a4cf5b8e3767e9f02f04847887"
   },
   "articles/what-sealed-opens-up.html": {
    "from": "articles/what-sealed-opens-up.html",
@@ -57423,13 +57523,13 @@
   },
   "newsroom/index.html": {
    "from": "newsroom/index.html",
-   "sha256_source": "ded54cecfd0be190cc0dce305c8980c4d3649c1c12cb49872b36a50f79fe4065",
-   "sha256": "062d0ce0ea505f089c4423f6414446ea93dfd244e245d9cf017a21e5f30978b3"
+   "sha256_source": "ee5e2c95ed629b85186d6a44ca732af203655a0a775327c3ff15193b678597ee",
+   "sha256": "91792f1f8f8edce9abe5e2c7a055fada7026c98474cb8726159aa7ac658c1fc3"
   },
   "newsroom/index.md": {
    "from": "newsroom/index.md",
-   "sha256_source": "6ded83b7207662db41cc7c9fad14125aae141e9afcce5db5bed3549b0543be49",
-   "sha256": "bffc688463551fc2f220664c70e679d2dfe6bc9fff1946cc58ecfd04685361fa"
+   "sha256_source": "590d6ae12b87a0006f9c2d6c572d0a80bfad66012fb0c4725abf803560c7e87e",
+   "sha256": "6f0b571f34460cd6a3c9c2bd853f6f1c94b9abd1eb6f5ac25f6436905ea68456"
   },
   "newsroom/log.html": {
    "from": "newsroom/log.html",
@@ -57523,8 +57623,8 @@
   },
   "newsroom/wire.json": {
    "from": "newsroom/wire.json",
-   "sha256_source": "4eea6259b2aa570f1b444f5846f966d9ea485b3db3661f84a090515ac3e91785",
-   "sha256": "988cdadf64fc984df3e5daed471e3223474d1c1f5035be19a060af792bc656d7"
+   "sha256_source": "20219e899f799fe08cd80e64a2d4df62d173decc8c5e464b07a7e62a1b929d0f",
+   "sha256": "c1e510743de85c361f9e73b80aee2d1abf6da03c80f7f4ce031a97fa028d8797"
   },
   "og/a-belgium-of-new-emissions.jpg": {
    "from": "og/a-belgium-of-new-emissions.jpg",
@@ -58305,6 +58405,11 @@
    "from": "og/can-you-sell-it.jpg",
    "sha256_source": "72e11ec71ca55e075ebb96415a38350babf7c041b1f8c923a92d8d3b4136b548",
    "sha256": "72e11ec71ca55e075ebb96415a38350babf7c041b1f8c923a92d8d3b4136b548"
+  },
+  "og/capabilities-in-context.jpg": {
+   "from": "og/capabilities-in-context.jpg",
+   "sha256_source": "70d00de434eef0c26a7415fee90f5e9c9865b9f3ab4453d5cebc69300841f654",
+   "sha256": "70d00de434eef0c26a7415fee90f5e9c9865b9f3ab4453d5cebc69300841f654"
   },
   "og/capture-first.jpg": {
    "from": "og/capture-first.jpg",
@@ -59788,8 +59893,8 @@
   },
   "og/riskmandate-in-one-picture.jpg": {
    "from": "og/riskmandate-in-one-picture.jpg",
-   "sha256_source": "be7da5c4b7af1bee9f1f1195fb90161e96df46cced9735128c29ac11bc52456e",
-   "sha256": "be7da5c4b7af1bee9f1f1195fb90161e96df46cced9735128c29ac11bc52456e"
+   "sha256_source": "e5b12f383639b1c2f54537f757ba014cde9ed330744abb38862a4a5fd5640971",
+   "sha256": "e5b12f383639b1c2f54537f757ba014cde9ed330744abb38862a4a5fd5640971"
   },
   "og/riskmandate-ten-questions.jpg": {
    "from": "og/riskmandate-ten-questions.jpg",

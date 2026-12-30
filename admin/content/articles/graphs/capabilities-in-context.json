@@ -1,0 +1,124 @@
+{
+ "slug": "capabilities-in-context",
+ "teaser": "ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.",
+ "topics": [
+  "agents-and-policy",
+  "startups-and-strategy"
+ ],
+ "core_idea": "A capability only becomes a risk in a context, so the list of what an agent can do leads to a behaviour policy for a job, and then to a risk assessment for a place.",
+ "nodes": [
+  {
+   "id": "list",
+   "label": "60 capabilities",
+   "kind": "artefact",
+   "summary": "What ChatGPT says that it can do."
+  },
+  {
+   "id": "map",
+   "label": "16 decisions",
+   "kind": "artefact",
+   "summary": "Many tools, one behaviour."
+  },
+  {
+   "id": "abp",
+   "label": "A behaviour policy for one job",
+   "kind": "artefact",
+   "summary": "Four of the 60 were needed."
+  },
+  {
+   "id": "slip",
+   "label": "A file without a yes",
+   "kind": "example",
+   "summary": "Found when the agent went through the numbers."
+  },
+  {
+   "id": "context",
+   "label": "The context",
+   "kind": "claim",
+   "summary": "The job, the data, who writes there, and what must not happen."
+  },
+  {
+   "id": "harm",
+   "label": "No to all 5",
+   "kind": "example",
+   "summary": "A no to five harms, and not to five tools."
+  },
+  {
+   "id": "risk",
+   "label": "The risk assessment",
+   "kind": "artefact",
+   "summary": "What happens here if it goes wrong."
+  },
+  {
+   "id": "shop",
+   "label": "A made-up shop",
+   "kind": "example",
+   "summary": "7 of the 60 mattered."
+  },
+  {
+   "id": "likely",
+   "label": "How likely is it?",
+   "kind": "question",
+   "summary": "Not known, until somebody tries and counts."
+  }
+ ],
+ "edges": [
+  {
+   "from": "list",
+   "to": "map",
+   "rel": "leads-to"
+  },
+  {
+   "from": "map",
+   "to": "abp",
+   "rel": "leads-to"
+  },
+  {
+   "from": "abp",
+   "to": "slip",
+   "rel": "leads-to"
+  },
+  {
+   "from": "abp",
+   "to": "risk",
+   "rel": "leads-to"
+  },
+  {
+   "from": "context",
+   "to": "risk",
+   "rel": "leads-to"
+  },
+  {
+   "from": "harm",
+   "to": "context",
+   "rel": "leads-to"
+  },
+  {
+   "from": "risk",
+   "to": "shop",
+   "rel": "leads-to"
+  },
+  {
+   "from": "risk",
+   "to": "likely",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "riskmandate-in-one-picture",
+   "the-key-is-not-the-risk",
+   "what-riskmandate-ai-taught-us"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "The list of capabilities is the list of hazards. It has no people in it, no customers and no data.",
+   "why": "Why is the list not enough?"
+  },
+  {
+   "text": "It is something better: it is a no to five harms.",
+   "why": "What can only the person say?"
+  }
+ ]
+}

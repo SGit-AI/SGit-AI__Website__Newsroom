@@ -10,7 +10,7 @@
 
 # What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/what-riskmandate-ai-taught-us.md) · [newsroom v0.15.20](https://newsroom.sgit.ai/admin/versions.html) · riskmandatepost-mortemstartupspivotagent-behaviour-policylicence-to-operateinvestorsinsurancevaultsusagearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/what-riskmandate-ai-taught-us.md) · [newsroom v0.15.20](https://newsroom.sgit.ai/admin/versions.html) · riskmandatepost-mortemstartupspivotagent-behaviour-policylicence-to-operateinvestorsinsurancevaultsusagearticle
 
 ***Abstract:** The RiskMandate website has good ideas, and it shows where we want to go. It didn't bring the investors, the customers or the insurers that it was made for. This is a look back at half a year of work, with the dates, the pages and the experiments, my reasons why, and what the record says about each of them. And it is the start of the next phase, which is about people who use it.*
 
@@ -126,7 +126,7 @@ Written down now, so that the next post-mortem can check them:
 - **4. SGit Send is what unblocks this.** It is right if the pictures, and not our emails, bring the people.
 - **5. Insurance and investors follow use.** The path from the policy to the cover stays on the table, for when there are numbers to show.
 
-**What we count** is [chosen since today](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/): the people who try the policies, who go to more than one page, who make a policy theirs, and who tell us what they think. The counter is drawn and doesn't run yet. What is still missing is the target: how many, and by when. We should have that before we start.
+**What we count** is [chosen since today](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/): the people who try the policies, who go to more than one page, who make a policy theirs, and who tell us what they think. The counter is drawn and doesn't run yet. There is no target yet, and that is on purpose: for now we count, and see what happens. The next step for the policies themselves is [a risk assessment, with the context of the person](capabilities-in-context.md).
 
 ## What I don't know
 
@@ -153,6 +153,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#what-r
 - [A proposed roadmap for RiskMandate: policies, understand, risk acceptance, contain, manage and insure, a spectrum of trust we would walk with each customer](the-riskmandate-roadmap.md) A proposed strategy for RiskMandate, a spectrum of trust: policies, understand, risk acceptance, contain, manage, insure.
 - [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](the-way-in.md) Why sovereign websites are the way into RiskMandate: something to buy now, where people touch agents under policies before they bring them to work.
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
+- [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md) ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.
 
 [All articles](index.md) · [All graphs](graphs.md)
 

@@ -122,7 +122,7 @@ Written down now, so that the next post-mortem can check them:
 - **4. SGit Send is what unblocks this.** It is right if the pictures, and not our emails, bring the people.
 - **5. Insurance and investors follow use.** The path from the policy to the cover stays on the table, for when there are numbers to show.
 
-**What we count** is [chosen since today](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/): the people who try the policies, who go to more than one page, who make a policy theirs, and who tell us what they think. The counter is drawn and doesn't run yet. What is still missing is the target: how many, and by when. We should have that before we start.
+**What we count** is [chosen since today](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/): the people who try the policies, who go to more than one page, who make a policy theirs, and who tell us what they think. The counter is drawn and doesn't run yet. There is no target yet, and that is on purpose: for now we count, and see what happens. The next step for the policies themselves is [a risk assessment, with the context of the person](/articles/capabilities-in-context.html).
 
 ## What I don't know {#limits}
 

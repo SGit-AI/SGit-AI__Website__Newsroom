@@ -10,13 +10,14 @@
 
 # Versions of: What riskmandate.ai taught us
 
-2 published versions of [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](../what-riskmandate-ai-taught-us.md). The current one is **v1.1.0**.
+3 published versions of [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](../what-riskmandate-ai-taught-us.md). The current one is **v1.2.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-30 | minor | 2,270 | +57 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`29821f0aa`](https://github.com/SGit-AI/SGit-AI__Website/commit/29821f0aa33bff2fcaeb70a2ad29be07d62b24ec) | [what changed](what-riskmandate-ai-taught-us/v1.1.0.md) · [current](../what-riskmandate-ai-taught-us.md) |
+| **v1.2.0** | 2026-12-30 | minor | 2,286 | +16 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](what-riskmandate-ai-taught-us/v1.2.0.md) · [current](../what-riskmandate-ai-taught-us.md) |
+| **v1.1.0** | 2026-12-30 | minor | 2,270 | +57 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`29821f0aa`](https://github.com/SGit-AI/SGit-AI__Website/commit/29821f0aa33bff2fcaeb70a2ad29be07d62b24ec) | [what changed](what-riskmandate-ai-taught-us/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 2,213 | first published | [`97594820b`](https://github.com/SGit-AI/SGit-AI__Website/commit/97594820b933ab313c9e4a4369f3aed67290ee3a) |  |
 
 [← Back to the article](../what-riskmandate-ai-taught-us.md) · [All articles](../index.md)

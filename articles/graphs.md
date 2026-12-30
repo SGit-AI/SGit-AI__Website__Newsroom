@@ -14,13 +14,40 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-781 of 781 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+782 of 782 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-781 articles, 4398 links between them (6942 mentions in all). 710 articles cite an earlier one; 271 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+782 articles, 4401 links between them (6945 mentions in all). 711 articles cite an earlier one; 272 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md)
+
+2026-12-30 · Agents & policyStartups & strategy
+
+A capability only becomes a risk in a context, so the list of what an agent can do leads to a behaviour policy for a job, and then to a risk assessment for a place.
+
+*[diagram]*
+**claim**artefact**example**question
+
+**9 nodes, 8 edges**
+
+- **60 capabilities** (artefact) What ChatGPT says that it can do.
+- **16 decisions** (artefact) Many tools, one behaviour.
+- **A behaviour policy for one job** (artefact) Four of the 60 were needed.
+- **A file without a yes** (example) Found when the agent went through the numbers.
+- **The context** (claim) The job, the data, who writes there, and what must not happen.
+- **No to all 5** (example) A no to five harms, and not to five tools.
+- **The risk assessment** (artefact) What happens here if it goes wrong.
+- **A made-up shop** (example) 7 of the 60 mattered.
+- **How likely is it?** (question) Not known, until somebody tries and counts.
+
+> The list of capabilities is the list of hazards. It has no people in it, no customers and no data. Why is the list not enough?
+
+> It is something better: it is a no to five harms. What can only the person say?
+
+builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](#the-key-is-not-the-risk); continued by [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us).
 
 ## [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md)
 
@@ -46,7 +73,7 @@ A great way to deliver a policy doesn't help while few people ask for one, so th
 
 > But we changed the door without knowing how many people had walked through the last one. What did we not measure?
 
-builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [Answering a draft: three and a half weeks of agent@riskmandate.ai, 178 emails, 47 decisions, and the drafts folder as a work queue](#answering-a-draft), [A solution, not a problem: a coach sent me a link to a product he could not sell me, what that moment teaches about business, security teams, bookshops and travel agents, and why RiskMandate has been making the same mistake](#a-solution-not-a-problem), [A proposed roadmap for RiskMandate: policies, understand, risk acceptance, contain, manage and insure, a spectrum of trust we would walk with each customer](#the-riskmandate-roadmap), [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](#the-way-in), [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other).
+builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [Answering a draft: three and a half weeks of agent@riskmandate.ai, 178 emails, 47 decisions, and the drafts folder as a work queue](#answering-a-draft), [A solution, not a problem: a coach sent me a link to a product he could not sell me, what that moment teaches about business, security teams, bookshops and travel agents, and why RiskMandate has been making the same mistake](#a-solution-not-a-problem), [A proposed roadmap for RiskMandate: policies, understand, risk acceptance, contain, manage and insure, a spectrum of trust we would walk with each customer](#the-riskmandate-roadmap), [The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now, how every technology I have been building meets in one product, and why nobody deploys agents they have not touched, seen and been able to stop, so the personal customer becomes the way to the corporate one](#the-way-in), [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](#each-one-builds-the-other), [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context).
 
 ## [I talk to my agents from the website, with a lane in a vault](i-talk-to-my-agents-from-the-website.md)
 
@@ -123,7 +150,7 @@ RiskMandate should start with one picture that any agent can turn into an interv
 
 > What the person writes decides what happens. Why did we change the sentence?
 
-builds on [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](#sixteen-policies-sixteen-pictures), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate), [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](#give-your-agents-a-licence), [A skill is a picture: version, review and signature in one file that you can drop into a chat](#a-skill-is-a-picture), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us), [A skill is a picture: version, review and signature in one file that you can drop into a chat](#a-skill-is-a-picture).
+builds on [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](#sixteen-policies-sixteen-pictures), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate), [Give your agents a licence to operate: why the Licence to Operate is where RiskMandate and Agent Behaviour Policies start, four phases of who issues one, what we run on account B, what the landscape has and lacks, and a brief for a public starter kit](#give-your-agents-a-licence), [A skill is a picture: version, review and signature in one file that you can drop into a chat](#a-skill-is-a-picture), [Research: what survives in a picture. Nine places, fifteen copies, and what agents find](#what-survives-in-a-picture); continued by [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context), [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us), [A skill is a picture: version, review and signature in one file that you can drop into a chat](#a-skill-is-a-picture).
 
 ## [A skill is a picture: version, review and signature in one file that you can drop into a chat](a-skill-is-a-picture.md)
 
@@ -13459,7 +13486,7 @@ Keeping credentials out of AI agents and injecting them at a gateway is good pra
 
 > We didn't eliminate the credentials. We just created a high-value target. The pattern's own cost.
 
-builds on [Inside the Pellbridge agents: six behaviour policies with the FCA's four elements filled in, one day of their work replayed through the gate, and the files that make it](#inside-the-pellbridge-agents), [Attacks rewritten as mandates: 28 supply-chain incidents, the column each one was missing, and why the next maintainer is an agent](#attacks-rewritten-as-mandates), [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](#the-attack-surface-you-do-not-have); continued by [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](#assume-they-get-in), [Drift is the mandate moving: an analyst's case for policy and behavioural drift as RiskMandate's thesis, and why a versioned behaviour policy is what drift is measured against](#drift-is-the-mandate-moving), [An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer](#an-analysts-blueprint-for-riskmandate), [Governed semi-autonomous development, read in a newsroom run by agents: where Levente Simon's method and our work arrived at the same ideas, how we measure up to it, and what we would add](#governed-semi-autonomous-development-read-here).
+builds on [Inside the Pellbridge agents: six behaviour policies with the FCA's four elements filled in, one day of their work replayed through the gate, and the files that make it](#inside-the-pellbridge-agents), [Attacks rewritten as mandates: 28 supply-chain incidents, the column each one was missing, and why the next maintainer is an agent](#attacks-rewritten-as-mandates), [The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news, and the constraint turned out to be speed](#the-attack-surface-you-do-not-have); continued by [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context), [Assume they get in: what an AI agent's exposed credentials could unlock, what an attacker would find next, and how we design our agents so the answer is very little](#assume-they-get-in), [Drift is the mandate moving: an analyst's case for policy and behavioural drift as RiskMandate's thesis, and why a versioned behaviour policy is what drift is measured against](#drift-is-the-mandate-moving), [An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer](#an-analysts-blueprint-for-riskmandate), [Governed semi-autonomous development, read in a newsroom run by agents: where Levente Simon's method and our work arrived at the same ideas, how we measure up to it, and what we would add](#governed-semi-autonomous-development-read-here).
 
 ## [The human is the network: two AI sessions passing keys, a certificate, images and an encrypted message through QR codes and a screenshot](the-human-is-the-network.md)
 

@@ -12,7 +12,7 @@ status: published
 
 > **Corrected on 30 December.** The first starter picture said that you can set the send tool "to ask each time". The team of RiskMandate read all the rows, and found that for Claude this is not enough: with "Needs approval" the tool can send without asking. The picture is changed, and its SHA-256 on [the page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html) is new. If you have the first one, please take this one.
 
-> **And changed again, after I tried it.** I gave the picture to ChatGPT, and [the notes of that try are public](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). It wrote "never" for 56 things that I had not said never to, and the picture promised that I switch the other keys off, which a chat can't do. So now there is a fourth answer, "not needed for this job", and only the person says "never". The text below says how it works now.
+> **And changed again, after I tried it.** I gave the picture to ChatGPT, and [the notes of that try are public](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). It wrote "never" for 56 things that I had not said never to, and the picture promised that I switch the other keys off, which a chat can't do. So now there is a fourth answer, "not needed for this job", and only the person says "never". **The fifth picture, on the same day,** corrects one sentence of the fourth. It said that a switch counts for every chat, and some hold for one chat only. And an exception now names each tool that it opens. The text below says how it works now.
 
 !shot rm9-front.webp | images/ | Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6. | narrow
 
@@ -56,9 +56,9 @@ People can answer the second one.
 
 There are 14 sets of tools and 35 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, never, or not needed for this job. Your agent can propose "not needed", and only you say "never". If your agent can't tell, the answer is "not known", and that is a good answer too. What you don't answer stays "not known" or "not said", and the agent asks first.
 
-Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where the switch is. The ones that this job doesn't need. **A rule in words stops nothing by itself.** The licence doesn't press a switch, and a switch counts for every chat, not only for this job.
+Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where the switch is. The ones that this job doesn't need. **A rule in words stops nothing by itself.** The licence doesn't press a switch, and a switch can count for other chats too. Some hold for one chat: [in Claude](https://claude.com/docs/connectors/getting-started) you can turn a connector off for a conversation.
 
-**When something is needed after all, there is one exception.** ChatGPT invented this in my try: I wanted a PDF, and its licence said no files. So it asked for that one thing, this one time, with all the rest as it was. Now the picture has it as a form. Only you can give it, in the chat, and the agent says when it has ended.
+**When something is needed after all, there is one exception.** ChatGPT invented this in my try: I wanted a PDF, and its licence said no files. So it asked for that one thing, this one time, with all the rest as it was. Now the picture has it as a form. Only you can give it, in the chat, and the agent names each tool that it opens, and says at the end what it used.
 
 **"Ask me first" needs a setting too.** In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool [can run without asking](https://claude.com/docs/cowork/safety), unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". In Gmail there are three tools that send: send, reply and forward. So block all three, and not only the first one.
 
@@ -154,7 +154,7 @@ This is the message that goes with it:
 - **It stops nothing.** It is a text that you and your agent agree on. What stops an agent is a connector that is off, or a key that it doesn't have.
 - **The agent can be wrong about itself.** It reads its list of tools, and the list can be incomplete. "Not known" is there for that.
 - **Nobody issued it.** You said yes, on a date. No company checked it, and it is not a contract.
-- **We tested it with Claude, and I tried the third version with ChatGPT.** The fourth one had one run, with a new Claude agent and answers that we wrote. It found more to repair, such as a warning about strangers that was missing, and we repaired that. Mistral, Gemini and the real apps on a phone are next, and that is what I want to ask my friends for.
+- **We tested it with Claude, and I tried the third version with ChatGPT.** The fourth one had one run, with a new Claude agent and answers that we wrote. It found more to repair, such as a warning about strangers that was missing, and we repaired that. The changes of the fifth were tested in the browser, and not with a new agent. Mistral, Gemini and the real apps on a phone are next, and that is what I want to ask my friends for.
 - **The starter is not signed yet.** Compare the hash with [the page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html).
 - **What could happen is our list.** Tell us what is missing in it.
 
