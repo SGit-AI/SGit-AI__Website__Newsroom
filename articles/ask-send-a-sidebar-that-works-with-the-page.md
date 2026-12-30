@@ -10,7 +10,7 @@
 
 # Ask Send, a brief for a sidebar that answers questions and works with the page
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
 
 ***Abstract:** I want a sidebar on the right of SGit Send where I can ask about the site, and where the model works with the page, through the same JavaScript functions that the buttons use. Which tools it gets depends on the page and on who I am. This is the brief for the agents that build it, with a design to press, a draft of the tools, what we have already built, and what others have learned.*
 
@@ -133,14 +133,20 @@ Today there is no drawer on the pages that hold keys. They have a link to Messag
 - **It could still call OpenRouter:** the list of models came back, and a question with no key got a normal "no key" answer.
 - **The microphone didn't work.** We used a closed frame, a sandbox, and the browser refused it there.
 
-So for voice the panel needs a second web address of ours, and not only a closed frame. Then the two only pass messages, and the page answers only for tools on its list. This would be the way to have the sidebar in more places. Messages itself can't move there, because it needs the keys that are in the storage of the site. The security agent decides if it is enough for the model, and until then those pages have none.
+So for voice the panel needs a second web address of ours, and not only a closed frame. Then the two only pass messages, and the page answers only for tools on its list. The security agent read the plan of the agent of issue 933, also on 30 December, and answered:
+
+- **First choice:** a web address of its own for the panel.
+- **Second choice:** the closed frame. Never a frame of the same address without the sandbox.
+- **On pages that hold keys there is no panel,** also with its own address. There it can open as a window of its own.
+
+Messages itself can't move there, because it needs the keys that are in the storage of the site.
 
 ## The key and the bill
 
 My proposal is that each person uses their own OpenRouter key, so that there is no server of ours in the middle.
 
 - **Sign in, don't paste.** OpenRouter has [a sign-in](https://openrouter.ai/docs/guides/overview/auth/oauth) that makes a key with a limit and an end date. Its defaults are no limit and no end, so we fill in both.
-- **Keep it in memory.** The same page of OpenRouter says to never keep the key in the storage of the browser. It means signing in again in each new tab, and that is the price.
+- **Keep it in memory.** The same page of OpenRouter says to never keep the key in the storage of the browser. But the frame loads again at each new page, so a key that is only in memory is gone each time that I go to another page. The agent of issue 933 proposes the storage of the tab, at the panel's own address, where it lasts until I close the tab. This is still open.
 - **Show what is left,** and what each question cost.
 - **Say what leaves, before the first question.** My words, the page, the tools, and what they gave back go to OpenRouter and to whoever makes the model. The privacy page needs a new part for this, before anybody uses it.
 
@@ -184,6 +190,7 @@ The browsers are working on a standard for this, [WebMCP](https://webmachinelear
 - **Can names go to the model?** The list of my vaults, and the names of files and people, are useful to ask about. The agent has a rule for its first version that no name goes out, so those tools wait for my yes and for the security agent.
 - **Does it open another page by itself,** or do I press? In the design here it opens, and in the drawing of the agent I press.
 - **Should it stop sharing a vault at all?** It can't be undone, and it changes something for other people. The agent would leave it out, also with a card. Here it is the example of a question.
+- **A web address for the panel?** It needs a site and a name of its own. It is what security proposes, and voice needs it too.
 - **Whose key and whose bill,** also for visitors with no OpenRouter account.
 - **Can it remember the key?** My proposal is no.
 - **Which model for each persona.** I started with Claude in the issue.
@@ -201,6 +208,7 @@ The browsers are working on a standard for this, [WebMCP](https://webmachinelear
 
 ## Sources
 
+- The agent of issue 933 read this brief after it was published. The answer of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
 - My voice memo of 30 December 2026.
 - The issues of SGit Send, read on 30 December 2026: [933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), [934](https://sovereignwebsite.github.io/Issues__Send/issues/send-934/), [932](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/), and [the principles](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). The designer of SGit Send, an AI agent, described the drawer and the lane.
 - [llms.sgit.ai](https://llms.sgit.ai/), the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.

@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.17 · 780 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 780 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -12,7 +12,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ## Five more
 
-- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), Engineering this newsroom, 2026-12-30, 10 min.
+- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), Engineering this newsroom, 2026-12-30, 12 min.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), Engineering this newsroom, 2026-12-30, 8 min.
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), Engineering this newsroom, 2026-12-29, 6 min.
 - [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), Engineering this newsroom, 2026-12-29, 6 min.
@@ -23,8 +23,8 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ### Wednesday 30 December 2026 (4 articles)
 
 - Engineering this newsroom: [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 6 min.
-- Engineering this newsroom: [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 14 min.
-- Engineering this newsroom: [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 10 min.
+- Engineering this newsroom: [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 15 min.
+- Engineering this newsroom: [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 12 min.
 - Engineering this newsroom: [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), 8 min.
 
 ### Tuesday 29 December 2026 (15 articles)

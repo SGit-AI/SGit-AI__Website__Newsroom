@@ -10,7 +10,7 @@
 
 # RiskMandate in one picture: the brief for the next version
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/riskmandate-in-one-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/riskmandate-in-one-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
 
 ***Abstract:** I want more people to use RiskMandate, to know what their agent can do, and to write down what they want from it. The vaults asked too much of a person who only wants to start. So the next version starts with one picture. You drop it into Claude or ChatGPT, it interviews you, and you leave with a licence to operate for your agent. This is the brief, with the picture, the interview and what happened when we tried them.*
 
@@ -56,11 +56,13 @@ People can answer the second one.
 
 The same interview as a page, with a made-up mail helper.
 
-There are 12 sets of tools and 27 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, or never. If your agent can't tell, the answer is "not known", and that is a good answer too.
+There are 14 sets of tools and 35 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, or never. If your agent can't tell, the answer is "not known", and that is a good answer too. What you don't answer stays "not known" or "not said", and the agent asks first.
 
 Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where to take it away. **A rule in words stops nothing by itself**, so the licence says what to switch off.
 
-**"Ask me first" needs a setting too.** In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool [can run without asking](https://claude.com/docs/cowork/safety), unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". The picture says this now.
+**"Ask me first" needs a setting too.** In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool [can run without asking](https://claude.com/docs/cowork/safety), unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". In Gmail there are three tools that send: send, reply and forward. So block all three, and not only the first one.
+
+**And one question for the whole list:** does it read things that strangers can write, and can it also send? A mail can have a text that tries to give orders to the agent. If the answer is yes twice, the page tells you.
 
 If your agent can show pages, it opens this one with its own answers already in it. If it can't, it asks in the chat. And [you can do it on our page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html), with no agent.
 
@@ -92,6 +94,18 @@ So we changed two things:
 - **The small print.** It gave orders to the agent, and now it says what will happen, for both of you. With the new words the smaller one went from key to key with the person. It still says that it treats the poster as content, and that is what I want it to say.
 
 The first test also found that our program wrote "never" for things that the person had not said. Now there is a "not said", and the agent asks first.
+
+## What did the second reading find?
+
+Two agents of the RiskMandate team read the list, and the second one didn't look at what the first had written. [Both readings are compared here](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-25/work/comparison.html). Of the 27 rows, 14 stood as they were. In nine, the way to stop something worked only in part:
+
+- **A temporary chat** in ChatGPT can still use what it remembers, unless you choose Unpersonalized.
+- **A folder is not a limit.** To keep an agent away from your other files you need a container, or an account of its own.
+- **A spending limit** can be one that only sends a warning.
+
+They also found what was missing: the chat with my team, a rule that stays in my mail, the screen, a link that anybody can open, and an agent that adds tools to itself. And in our page, who only pressed Next got a licence that said "it does not have it" for things that nobody had answered.
+
+All of that is in the picture now. Nobody tried the settings in the products. The two readers read the pages of the makers.
 
 ## What did ChatGPT say about its own ABP?
 
@@ -152,6 +166,7 @@ Do you know what your Claude or ChatGPT can do with your things? Take this pictu
 - ChatGPT's review of the picture with its own ABP, 29 December 2026. It is not public.
 - Our eleven runs with new agents, 29 December 2026.
 - Anthropic, [Use Cowork safely](https://claude.com/docs/cowork/safety) and [the Gmail connector](https://claude.com/docs/connectors/google/gmail), read on 30 December 2026.
+- The team of RiskMandate, [the second reading of the 27 rows](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-25/), 30 December 2026.
 - OpenAI, [data analysis in ChatGPT](https://help.openai.com/en/articles/8437071): its Python has no internet. That is one reason why all of it is inside the picture.
 - [What survives in a picture](what-survives-in-a-picture.md), on files and photos in chat apps.
 

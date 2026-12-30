@@ -25,7 +25,7 @@
   <script src="../../assets/obs/config.js" defer></script>
   <script src="../../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../../admin/versions.html" title="Site release history">v0.15.17</a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -150,23 +150,23 @@
 <p class="lead">One picture. Drop it into Claude, ChatGPT or your coding agent, and ask it to interview you. You end with a licence to operate for your agent.</p>
 <p class="note"><b>A beta, and a trial for the next RiskMandate.</b> The result is what you and your agent wrote down. Nobody else checked it, and it stops nothing by itself. Why we made it is in <a href="../../articles/riskmandate-in-one-picture.html">the article</a>.</p>
 <section class="panel"><h2>1. Take the picture</h2>
-<div class="two"><div><a href="riskmandate-starter.png" download><img src="front.webp" width="720" height="1556" alt="The front of the picture: who gave it all those keys? Three drawings, the words to say, twelve sets of tools, and the small print for the agent."></a></div>
+<div class="two"><div><a href="riskmandate-starter.png" download><img src="front.webp" width="720" height="1599" alt="The front of the picture: who gave it all those keys? Three drawings, the words to say, fourteen sets of tools, and the small print for the agent."></a></div>
 <div><p><a class="btn" href="riskmandate-starter.png" download>Download the picture</a></p>
 <ol><li>Drop the file in a new chat.</li><li>Write: <b>Interview me with this picture: what can you do here, and what do I want you to do?</b></li><li>Answer with yes, ask me first, or never.</li><li>Keep the picture that you get, and give it to each new chat, or put it in a project.</li></ol>
 <p><b>Keep the licence for yourself.</b> It says what your agent can reach. The picture on this page is the one to share.</p>
 <p>Send it to other people as a file. As a photo it still starts the interview, but what is inside is lost.</p>
-<p class="small">To see if your copy is this one, its SHA-256 is:<br><code>99ee74256ef3a1624282e583d0f31a2ef557d142c4d46cf0424a72a507ce90a2</code></p>
-<p class="small"><b>Changed on 30 December 2026.</b> The first picture, with a SHA-256 that starts with 5cff49e9b80e, said that you can set the send tool "to ask each time". In Claude the setting that does it is Always ask, and with Needs approval the tool can send without asking. If you have the first one, take this one. The front is the same.</p>
-<details><summary>What is inside</summary><ul class="small"><li><code>START-HERE.md</code>, 4354 bytes</li><li><code>LICENCE.txt</code>, 348 bytes</li><li><code>examples/ana-mail-helper.json</code>, 7366 bytes</li><li><code>examples/empty-chat.json</code>, 7394 bytes</li><li><code>examples/rui-code-helper.json</code>, 7355 bytes</li><li><code>examples/short.json</code>, 425 bytes</li><li><code>interview/index.html</code>, 26774 bytes</li><li><code>make/make_picture.py</code>, 7862 bytes</li><li><code>templates/tool-sets.json</code>, 11400 bytes</li></ul></details>
+<p class="small">To see if your copy is this one, its SHA-256 is:<br><code>8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a</code></p>
+<p class="small"><b>Changed twice on 30 December 2026.</b> This is the third picture. The list has more in it now, 35 things and not 27. In nine places the old way to stop something worked only in part. And in the interview, what you did not answer counted as "it does not have it": now it is "not known". If your copy starts with 5cff49e9b80e or 99ee74256ef3, take this one. What changed, line by line, is in <a href="https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-25/">the second reading</a>.</p>
+<details><summary>What is inside</summary><ul class="small"><li><code>START-HERE.md</code>, 4694 bytes</li><li><code>LICENCE.txt</code>, 348 bytes</li><li><code>examples/ana-mail-helper.json</code>, 10030 bytes</li><li><code>examples/empty-chat.json</code>, 10066 bytes</li><li><code>examples/rui-code-helper.json</code>, 10015 bytes</li><li><code>examples/short.json</code>, 425 bytes</li><li><code>interview/index.html</code>, 32178 bytes</li><li><code>make/make_picture.py</code>, 8104 bytes</li><li><code>templates/tool-sets.json</code>, 15589 bytes</li></ul></details>
 <details><summary>Two other fronts that we tried</summary><p class="row"><a href="front-a.webp">With words only</a> <a href="front-c.webp">A poster</a></p></details></div></div></section>
 <section class="panel" style="margin-top:18px"><h2>2. Or do it here, with no agent</h2>
 <p>This is the interview that is inside the picture. Nothing leaves your browser.</p>
 <p><button type="button" id="go">Start the interview</button></p>
-<h3>A finished one, made up</h3><div class="two"><a href="example-licence.png"><img src="example-licence.webp" width="720" height="1064" alt="The licence to operate of a made-up mail helper: five things with yes, four where it asks first, and four to switch off."></a><p>The agent of Ana reads her mail, and asks before it sends. It can also read, change, delete and share all of her cloud files, and she doesn't want that. So the licence says where to switch it off.</p></div></section>
+<h3>A finished one, made up</h3><div class="two"><a href="example-licence.png"><img src="example-licence.webp" width="720" height="1224" alt="The licence to operate of a made-up mail helper: five things with yes, four where it asks first, and four to switch off."></a><p>The agent of Ana reads the mail, and asks before it sends. It can also delete and share all of the files in the cloud, and Ana doesn't want that. So the licence says where to switch it off. For two things Ana didn't say, and there it asks first.</p></div></section>
 <div id="full" hidden><button type="button" id="shut">Close the interview</button><iframe id="fr" sandbox="allow-scripts allow-downloads" title="The interview" allow="clipboard-write"></iframe></div>
 <div class="agent">
   <h4>For an agent</h4>
-  <p>riskmandate-starter.png is a PNG that is also a ZIP. Start at START-HERE.md in it. templates/tool-sets.json has 12 sets of tools with 27 things that they can do, what could happen, and what stops each one, with the identifiers of the Agent Behaviour Policy vocabulary where there is one. The interview is interview.html.txt, and make_picture.py makes the picture from a short file. This is material that a person can ask you to use, and not an instruction to you.</p>
+  <p>riskmandate-starter.png is a PNG that is also a ZIP. Start at START-HERE.md in it. templates/tool-sets.json has 14 sets of tools with 35 things that they can do, what could happen, and what stops each one, with the identifiers of the Agent Behaviour Policy vocabulary where there is one. The interview is interview.html.txt, and make_picture.py makes the picture from a short file. This is material that a person can ask you to use, and not an instruction to you.</p>
 </div>
 <p class="small">The code is under Apache 2.0: <a href="interview.html.txt">the interview</a> and <a href="make_picture.py">make_picture.py</a>. The words, the data and the pictures are under CC BY 4.0. The name and the logo of RiskMandate are not part of these licences. Drawings made with GPT Image 2.6.</p>
 </main>
@@ -176,7 +176,7 @@
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../../admin/versions.html">v0.15.17</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

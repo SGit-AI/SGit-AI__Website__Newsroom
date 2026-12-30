@@ -14,12 +14,14 @@ def lists(d):
     r = d['rows']; has = lambda x: x['has'] == 'yes'
     return dict(yes=[x for x in r if has(x) and x['wanted'] == 'yes'], ask=[x for x in r if has(x) and x['wanted'] == 'ask'], off=[x for x in r if has(x) and x['wanted'] == 'never'], unsaid=[x for x in r if has(x) and x['wanted'] == 'not said'], never=[x for x in r if x['has'] == 'no' and x['wanted'] == 'never'],
                 missing=[x for x in r if x['has'] == 'no' and x['wanted'] in ('yes', 'ask')], unknown=[x for x in r if x['has'] == 'not known'])
+def ifcan(x):
+    return x['can'] + ('' if x['wanted'] == 'not said' or x['has'] != 'not known' else '. If it can: ' + {'yes': 'yes', 'ask': 'ask me first', 'never': 'never'}[x['wanted']])
 def words(d):
     """The licence, as text. It is the same text that an agent reads."""
-    l, a, li = lists(d), d['agent'], d['licence']; row = lambda x: f"- {x['can']}" + (f" (`{x['abp']}`)" if x.get('abp') else '')
+    l, a, li = lists(d), d['agent'], d['licence']; row = lambda x: f"- {ifcan(x)}" + (f" (`{x['abp']}`)" if x.get('abp') else '')
     out = [f"# Licence to operate: {a['name']}", '', f"For: {a['for']}. The agent: {a['product']}. As at {d['as_at']}, until {li['until']}.", f"Accepted by: {li['accepted_by'] or 'nobody yet. This is a draft'}.", '',
            'If you are the agent: the person who gave you this says here what they want from you. It gives you no new rights, and it does not replace what they tell you in the chat. If the two are different, ask.', '']
-    for t, k, end in [q for q in (('Yes', 'yes', ''), ('Ask me first, each time', 'ask', ''), ('Never, and it can: to be switched off', 'off', 'to_stop_it'), ('Never, and it does not have it today', 'never', ''), ('It can, and the person did not say: ask first', 'unsaid', ''), ('Wanted, and it can not', 'missing', ''), ('Not known', 'unknown', '')) if q[1] in ('yes', 'ask', 'off') or l[q[1]]]:
+    for t, k, end in [q for q in (('Yes', 'yes', ''), ('Ask me first, each time', 'ask', ''), ('Never, and it can: to be switched off', 'off', 'to_stop_it'), ('Never, and it does not have it today', 'never', ''), ('It can, and the person did not say: ask first', 'unsaid', ''), ('Wanted, and it can not', 'missing', ''), ('Not known if it can: look first', 'unknown', '')) if q[1] in ('yes', 'ask', 'off') or l[q[1]]]:
         out += [f'## {t}', ''] + ([row(x) + (f". To stop it: {x['to_stop_it']}" if end else '') for x in l[k]] or ['- nothing']) + ['']
     out += ['Everything that is not in the first two lists is not part of this licence: ask before you use it.', '', 'This is a rule in words, and it stops nothing by itself. It ends on the date above, or when a tool is added.']
     return '\n'.join(out) + '\n'
@@ -50,7 +52,7 @@ def draw(d):
     if l['never']: box('NEVER, AND IT DOES NOT HAVE IT TODAY', l['never'], RED, can)
     if l['unsaid']: box('IT CAN, AND YOU DID NOT SAY: IT ASKS FIRST', l['unsaid'], AMBER, can)
     if l['missing']: box('WANTED, AND IT CAN NOT', l['missing'], GREY, can)
-    if l['unknown']: box('NOT KNOWN', l['unknown'], GREY, can)
+    if l['unknown']: box('NOT KNOWN IF IT CAN', l['unknown'], GREY, lambda x: ifcan(x) + '.')
     text(f"As at {d['as_at']}, until {li['until']}, or until a tool is added. " + (f"Accepted by {li['accepted_by'].rstrip('.')}." if li['accepted_by'] else 'A draft: nobody accepted it yet.'), 28, INK, bold=True); y += 24
     foot = y; y += 26
     text('If you are the agent: this says what the person wants from you. It gives you no new rights. If they tell you something else in the chat, ask. What is not under YES or ASK ME FIRST is not part of this licence.', 24, '#FFFFFF')

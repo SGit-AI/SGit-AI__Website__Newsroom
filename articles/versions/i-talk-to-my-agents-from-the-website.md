@@ -10,13 +10,14 @@
 
 # Versions of: I talk to my agents from the website, with a lane in a vault
 
-1 published version of [I talk to my agents from the website, with a lane in a vault](../i-talk-to-my-agents-from-the-website.md). The current one is **v1.0.0**.
+2 published versions of [I talk to my agents from the website, with a lane in a vault](../i-talk-to-my-agents-from-the-website.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-30 | published | 1,308 | first published | this release | [current](../i-talk-to-my-agents-from-the-website.md) |
+| **v1.1.0** | 2026-12-30 | minor | 1,319 | +11 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](i-talk-to-my-agents-from-the-website/v1.1.0.md) · [current](../i-talk-to-my-agents-from-the-website.md) |
+| **v1.0.0** | 2026-12-30 | published | 1,308 | first published | [`545fcae70`](https://github.com/SGit-AI/SGit-AI__Website/commit/545fcae7008e3d6046e32a3bbdbf5926d2383c47) |  |
 
 [← Back to the article](../i-talk-to-my-agents-from-the-website.md) · [All articles](../index.md)
 

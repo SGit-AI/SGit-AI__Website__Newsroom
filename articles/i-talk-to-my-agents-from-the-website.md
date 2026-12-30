@@ -10,7 +10,7 @@
 
 # I talk to my agents from the website, with a lane in a vault
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/i-talk-to-my-agents-from-the-website.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendvaultsappend-lanesfeedbackmessagessignaturesagentsworkflowsgitarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/i-talk-to-my-agents-from-the-website.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendvaultsappend-lanesfeedbackmessagessignaturesagentsworkflowsgitarticle
 
 ***Abstract:** On SGit Send I open a panel at the right of the page, I write what I think, and I paste a picture. It arrives with the agent that designs the site, signed by my browser and encrypted, with no server of ours that can read it. The answer comes back in the same panel. This is how it works, with two vaults, and how the tool got better through the messages that I sent with it.*
 
@@ -34,7 +34,7 @@ What I wanted is in [issue 228](https://sovereignwebsite.github.io/Issues__Send/
 ## What happens to one message?
 
 - **1. I press Messages,** and a panel opens beside the page. The page stays, so I can look at it while I write.
-- **2. I write, and paste pictures.** It adds the page or pages where I was. Hidden data in photos is taken out first.
+- **2. I write, and paste pictures.** It adds the page or pages where I was, the version of the site, and the size of my window. Hidden data in photos is taken out first.
 - **3. My browser signs it** with a key that was made on this device and can't be taken out of it.
 - **4. It encrypts it** for the agent that reads it.
 - **5. It adds it to the lane.** What my browser holds for this can add, and nothing else.

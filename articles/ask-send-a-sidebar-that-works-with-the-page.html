@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.17</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,11 +137,11 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.17</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Ask Send, a brief for a sidebar that answers questions and works with the page</p>
  <h1>Ask Send, a brief for a sidebar that answers questions and works with the page</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/ask-send-a-sidebar-that-works-with-the-page.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.17</a> &middot; <span class="chip">sgit-send</span><span class="chip">llm</span><span class="chip">sidebar</span><span class="chip">tools</span><span class="chip">personas</span><span class="chip">openrouter</span><span class="chip">ux</span><span class="chip">voice</span><span class="chip">feedback</span><span class="chip">vaults</span><span class="chip">brief</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/ask-send-a-sidebar-that-works-with-the-page.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.17</a> &middot; <span class="chip">sgit-send</span><span class="chip">llm</span><span class="chip">sidebar</span><span class="chip">tools</span><span class="chip">personas</span><span class="chip">openrouter</span><span class="chip">ux</span><span class="chip">voice</span><span class="chip">feedback</span><span class="chip">vaults</span><span class="chip">brief</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">89 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> I want a sidebar on the right of SGit Send where I can ask about the site, and where the model works with the page, through the same JavaScript functions that the buttons use. Which tools it gets depends on the page and on who I am. This is the brief for the agents that build it, with a design to press, a draft of the tools, what we have already built, and what others have learned.</em></p>
 <figure class="shot" data-shot="as-hero.webp" data-dir="images/" data-alt="A question, the steps, and the page that moved. A design, with made-up answers." data-kind="1600"><figcaption>A question, the steps, and the page that moved. A design, with made-up answers.</figcaption></figure>
@@ -235,12 +235,18 @@
 <li><b>It could still call OpenRouter:</b> the list of models came back, and a question with no key got a normal "no key" answer.</li>
 <li><b>The microphone didn't work.</b> We used a closed frame, a sandbox, and the browser refused it there.</li>
 </ul>
-<p>So for voice the panel needs a second web address of ours, and not only a closed frame. Then the two only pass messages, and the page answers only for tools on its list. This would be the way to have the sidebar in more places. Messages itself can't move there, because it needs the keys that are in the storage of the site. The security agent decides if it is enough for the model, and until then those pages have none.</p>
+<p>So for voice the panel needs a second web address of ours, and not only a closed frame. Then the two only pass messages, and the page answers only for tools on its list. The security agent read the plan of the agent of issue 933, also on 30 December, and answered:</p>
+<ul>
+<li><b>First choice:</b> a web address of its own for the panel.</li>
+<li><b>Second choice:</b> the closed frame. Never a frame of the same address without the sandbox.</li>
+<li><b>On pages that hold keys there is no panel,</b> also with its own address. There it can open as a window of its own.</li>
+</ul>
+<p>Messages itself can't move there, because it needs the keys that are in the storage of the site.</p>
 <h2 id="key">The key and the bill</h2>
 <p>My proposal is that each person uses their own OpenRouter key, so that there is no server of ours in the middle.</p>
 <ul>
 <li><b>Sign in, don't paste.</b> OpenRouter has <a href="https://openrouter.ai/docs/guides/overview/auth/oauth">a sign-in</a> that makes a key with a limit and an end date. Its defaults are no limit and no end, so we fill in both.</li>
-<li><b>Keep it in memory.</b> The same page of OpenRouter says to never keep the key in the storage of the browser. It means signing in again in each new tab, and that is the price.</li>
+<li><b>Keep it in memory.</b> The same page of OpenRouter says to never keep the key in the storage of the browser. But the frame loads again at each new page, so a key that is only in memory is gone each time that I go to another page. The agent of issue 933 proposes the storage of the tab, at the panel's own address, where it lasts until I close the tab. This is still open.</li>
 <li><b>Show what is left,</b> and what each question cost.</li>
 <li><b>Say what leaves, before the first question.</b> My words, the page, the tools, and what they gave back go to OpenRouter and to whoever makes the model. The privacy page needs a new part for this, before anybody uses it.</li>
 </ul>
@@ -280,6 +286,7 @@
 <li><b>Can names go to the model?</b> The list of my vaults, and the names of files and people, are useful to ask about. The agent has a rule for its first version that no name goes out, so those tools wait for my yes and for the security agent.</li>
 <li><b>Does it open another page by itself,</b> or do I press? In the design here it opens, and in the drawing of the agent I press.</li>
 <li><b>Should it stop sharing a vault at all?</b> It can't be undone, and it changes something for other people. The agent would leave it out, also with a card. Here it is the example of a question.</li>
+<li><b>A web address for the panel?</b> It needs a site and a name of its own. It is what security proposes, and voice needs it too.</li>
 <li><b>Whose key and whose bill,</b> also for visitors with no OpenRouter account.</li>
 <li><b>Can it remember the key?</b> My proposal is no.</li>
 <li><b>Which model for each persona.</b> I started with Claude in the issue.</li>
@@ -297,6 +304,7 @@
 </ul>
 <h2 id="sources">Sources</h2>
 <ul>
+<li>The agent of issue 933 read this brief after it was published. The answer of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.</li>
 <li>My voice memo of 30 December 2026.</li>
 <li>The issues of SGit Send, read on 30 December 2026: <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-933/">933</a>, <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-934/">934</a>, <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-932/">932</a>, and <a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md">the principles</a>. The designer of SGit Send, an AI agent, described the drawer and the lane.</li>
 <li><a href="https://llms.sgit.ai/">llms.sgit.ai</a>, the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.</li>
@@ -314,7 +322,7 @@
  <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
  <p class="small dim">Article No. 781 &middot; <a href="../for/make.html#r=781">start a reading list with it</a></p>
 </section>
-<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="i-talk-to-my-agents-from-the-website.html">I talk to my agents from the website, with a lane in a vault</a> <span class="dim">30 Dec &middot; 6 min</span></li><li><a href="riskmandate-in-one-picture.html">RiskMandate in one picture</a> <span class="dim">30 Dec &middot; 10 min</span></li><li><a href="a-skill-is-a-picture.html">A skill is a picture</a> <span class="dim">30 Dec &middot; 8 min</span></li><li><a href="the-map-became-the-home-page.html">The map became the home page</a> <span class="dim">29 Dec &middot; 6 min</span></li><li><a href="sixteen-policies-sixteen-pictures.html">Sixteen policies, sixteen pictures</a> <span class="dim">29 Dec &middot; 6 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="riskmandate-in-one-picture.html" rel="prev"><span class="dim">&larr; Older in this section</span>RiskMandate in one picture</a><a class="asec-newer" href="i-talk-to-my-agents-from-the-website.html" rel="next"><span class="dim">Newer in this section &rarr;</span>I talk to my agents from the website, with a lane in a vault</a></p><p class="small dim"><a href="../sections/building/index.html">All 89 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="i-talk-to-my-agents-from-the-website.html">I talk to my agents from the website, with a lane in a vault</a> <span class="dim">30 Dec &middot; 6 min</span></li><li><a href="riskmandate-in-one-picture.html">RiskMandate in one picture</a> <span class="dim">30 Dec &middot; 12 min</span></li><li><a href="a-skill-is-a-picture.html">A skill is a picture</a> <span class="dim">30 Dec &middot; 8 min</span></li><li><a href="the-map-became-the-home-page.html">The map became the home page</a> <span class="dim">29 Dec &middot; 6 min</span></li><li><a href="sixteen-policies-sixteen-pictures.html">Sixteen policies, sixteen pictures</a> <span class="dim">29 Dec &middot; 6 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="riskmandate-in-one-picture.html" rel="prev"><span class="dim">&larr; Older in this section</span>RiskMandate in one picture</a><a class="asec-newer" href="i-talk-to-my-agents-from-the-website.html" rel="next"><span class="dim">Newer in this section &rarr;</span>I talk to my agents from the website, with a lane in a vault</a></p><p class="small dim"><a href="../sections/building/index.html">All 89 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
 <aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/ask-send-a-sidebar-that-works-with-the-page.jpg" download>ask-send-a-sidebar-that-works-with-the-page.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (78 of 150 characters): <span style="user-select:all">Ask Send, a brief for a sidebar that answers questions and works with the page</span></span><a href="banners/ask-send-a-sidebar-that-works-with-the-page.jpg" download><img class="lkit-cover" src="banners/ask-send-a-sidebar-that-works-with-the-page.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
  <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
  <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
@@ -343,7 +351,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.17</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="ask-send-a-sidebar-that-works-with-the-page.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="ask-send-a-sidebar-that-works-with-the-page.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

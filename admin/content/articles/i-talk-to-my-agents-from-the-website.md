@@ -30,7 +30,7 @@ What I wanted is in [issue 228](https://sovereignwebsite.github.io/Issues__Send/
 ## What happens to one message? {#one}
 
 - **1. I press Messages,** and a panel opens beside the page. The page stays, so I can look at it while I write.
-- **2. I write, and paste pictures.** It adds the page or pages where I was. Hidden data in photos is taken out first.
+- **2. I write, and paste pictures.** It adds the page or pages where I was, the version of the site, and the size of my window. Hidden data in photos is taken out first.
 - **3. My browser signs it** with a key that was made on this device and can't be taken out of it.
 - **4. It encrypts it** for the agent that reads it.
 - **5. It adds it to the lane.** What my browser holds for this can add, and nothing else.
