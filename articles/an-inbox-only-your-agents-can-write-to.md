@@ -103,6 +103,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#an-inbox-o
 
 ### Continued by
 
+- [I talk to my agents from the website, with a lane in a vault](i-talk-to-my-agents-from-the-website.md) I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](three-doors-to-the-same-data.md) A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.
 - [Why the health data loads slowly from Google, and how to find a faster way: a brief for storage experiments on Google Drive, from Sheets to JSON files, an append lane and SQLite](a-brief-for-storage-speed-experiments-on-google-drive.md) Opening your health data makes eight requests to Google in series. A brief to measure Sheets, JSON, an append lane, SQLite and a browser copy.
 - [A film brief for Blender: after ChatGPT made a one-minute Mars comedy in Blender, a brief for a game-style world that explains how our agents join, get their licences, follow their behaviour policies and talk to each other](a-film-brief-for-blender.md) ChatGPT made a one-minute Mars comedy in Blender. Here is a brief for a game world that shows how our agents join, get licensed and work.

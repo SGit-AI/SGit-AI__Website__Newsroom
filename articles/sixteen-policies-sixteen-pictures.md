@@ -10,7 +10,7 @@
 
 # Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 2 versions](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v0.15.12](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.2.0, 3 versions](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v0.15.12](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
 
 ***Abstract:** We put the sixteen Agent Behaviour Policy templates of RiskMandate in sixteen pictures. The front says what the agent can do, what it was asked to do, and what is in the way. Inside there is the policy, a licence to fill in, the instructions for the agent, and a page where you correct the mandate and see the counts change.*
 
@@ -41,11 +41,11 @@ One of the sixteen: Claude Code on the web. This is a copy, and the one with the
 
 There is no score, because a policy describes and doesn't judge.
 
-Put the sixteen together, and there are 118 things that these agents can do. The draft mandates ask for 40 of them. **Of the 78 that nobody asked for, 76 have no boundary in the way.** The same thing can be in more than one policy, so this is a count of rows, and not of different risks. It is also a count of what the policies name, and not a test of the products.
+Put the sixteen together, and there are 118 things that these agents can do. The draft mandates ask for 40 of them. **Of the 78 that nobody asked for, there are 76 where the policy names nothing that stops the agent.** The same thing can be in more than one policy, so this is a count of rows, and not of different risks. It is also a count of what the policies say. We didn't test the products, so one of them can have a boundary that its policy doesn't name.
 
 The pictures still add up to 61, and that is what this article said first. The difference is 15 rows where the policy calls a permission a boundary. At Dropbox, what is named for "delete files" is the permission to write files, and that is the key that lets the agent delete them. The guide that is inside every policy says it well: "a key that permits a thing is not what stops it".
 
-By that rule, two of the 78 are left with a real boundary:
+By that rule, there are two of the 78 where the policy names a boundary:
 
 - **Claude Code on the web** can leave a job that starts by itself, and the container ends and takes the job with it.
 - **GitHub Actions** can change the files that it works on, and its token can only read, so the changes don't leave.

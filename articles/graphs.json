@@ -55,6 +55,346 @@
   ],
   "articles": [
     {
+      "slug": "i-talk-to-my-agents-from-the-website",
+      "title": "I talk to my agents from the website, with a lane in a vault",
+      "date": "2026-12-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/i-talk-to-my-agents-from-the-website.html",
+      "markdown": "https://newsroom.sgit.ai/articles/i-talk-to-my-agents-from-the-website.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/i-talk-to-my-agents-from-the-website.webp",
+      "teaser": "I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.",
+      "topics": [
+        "vaults-and-method",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "sgit-send",
+        "vaults",
+        "append-lanes",
+        "feedback",
+        "messages",
+        "signatures",
+        "agents",
+        "workflow",
+        "sgit",
+        "article"
+      ],
+      "links_out": [
+        "ask-send-a-sidebar-that-works-with-the-page",
+        "here-are-my-keys",
+        "an-inbox-only-your-agents-can-write-to",
+        "a-key-for-every-person"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "fl-lane.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fl-lane.webp",
+          "caption": "One message, from the page to the agent, and the answer back.",
+          "kind": "1600"
+        },
+        {
+          "file": "fl-days.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/fl-days.webp",
+          "caption": "From the idea to four new issues in one morning. All of them are public.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "i-talk-to-my-agents-from-the-website",
+        "teaser": "I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.",
+        "topics": [
+          "vaults-and-method",
+          "agents-and-policy"
+        ],
+        "core_idea": "A lane of a vault where one can add and not read is enough to talk to an agent from a website, and to get the answer back in the same place.",
+        "nodes": [
+          {
+            "id": "page",
+            "label": "I write on the page",
+            "kind": "concept",
+            "summary": "Where I see it, I say it."
+          },
+          {
+            "id": "sign",
+            "label": "Signed by my device",
+            "kind": "concept",
+            "summary": "So the agent knows where it came from."
+          },
+          {
+            "id": "lane",
+            "label": "A lane in a vault",
+            "kind": "artefact",
+            "summary": "One can add, and not read."
+          },
+          {
+            "id": "issue",
+            "label": "An issue or a repair",
+            "kind": "example",
+            "summary": "In the words of the agent."
+          },
+          {
+            "id": "back",
+            "label": "The answer in a second vault",
+            "kind": "artefact",
+            "summary": "Only my browser opens it."
+          },
+          {
+            "id": "own",
+            "label": "It asked for itself",
+            "kind": "claim",
+            "summary": "The panel came from the first message."
+          },
+          {
+            "id": "order",
+            "label": "Is it an instruction?",
+            "kind": "question",
+            "summary": "Not for money, releases or keys."
+          }
+        ],
+        "edges": [
+          {
+            "from": "page",
+            "to": "sign",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sign",
+            "to": "lane",
+            "rel": "leads-to"
+          },
+          {
+            "from": "lane",
+            "to": "issue",
+            "rel": "leads-to"
+          },
+          {
+            "from": "issue",
+            "to": "back",
+            "rel": "leads-to"
+          },
+          {
+            "from": "issue",
+            "to": "own",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sign",
+            "to": "order",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "a-key-for-every-person",
+            "an-inbox-only-your-agents-can-write-to",
+            "ask-send-a-sidebar-that-works-with-the-page"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It doesn't say that I was the one holding it.",
+            "why": "What does the signature say?"
+          },
+          {
+            "text": "We added a page, and not a new service.",
+            "why": "Why is a vault enough?"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ask-send-a-sidebar-that-works-with-the-page",
+      "title": "Ask Send, a brief for a sidebar that answers questions and works with the page",
+      "date": "2026-12-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/ask-send-a-sidebar-that-works-with-the-page.html",
+      "markdown": "https://newsroom.sgit.ai/articles/ask-send-a-sidebar-that-works-with-the-page.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/ask-send-a-sidebar-that-works-with-the-page.webp",
+      "teaser": "A sidebar for SGit Send where you ask, and the model works with the page. The brief: tools by page and persona, steps that open, Stop, Undo, and the key.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "sgit-send",
+        "llm",
+        "sidebar",
+        "tools",
+        "personas",
+        "openrouter",
+        "ux",
+        "voice",
+        "feedback",
+        "vaults",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "chat-on-a-static-site",
+        "fix-the-page-yourself",
+        "build-on-voicedebrief"
+      ],
+      "links_in": [
+        "i-talk-to-my-agents-from-the-website"
+      ],
+      "figures": [
+        {
+          "file": "as-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-hero.webp",
+          "caption": "A question, the steps, and the page that moved. A design, with made-up answers.",
+          "kind": "1600"
+        },
+        {
+          "file": "as-tools.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-tools.webp",
+          "caption": "The page, the persona and you decide. Four kinds of tools.",
+          "kind": "1600"
+        },
+        {
+          "file": "as-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-loop.webp",
+          "caption": "Six steps, and what you can do in between.",
+          "kind": "1600"
+        },
+        {
+          "file": "as-three.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-three.webp",
+          "caption": "The switches, a question before it matters, and a draft that I send.",
+          "kind": "1800"
+        },
+        {
+          "file": "as-lane.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-lane.webp",
+          "caption": "Messages works today. The orange boxes are what the model would add.",
+          "kind": "1600"
+        },
+        {
+          "file": "as-frame.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/as-frame.webp",
+          "caption": "What each part has, and what it doesn't.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "ask-send-a-sidebar-that-works-with-the-page",
+        "teaser": "A sidebar for SGit Send where you ask, and the model works with the page. The brief: tools by page and persona, steps that open, Stop, Undo, and the key.",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "A model in a sidebar should use the same functions as the buttons, with tools that depend on the page and the persona, and each step should be visible, stoppable and, where possible, undoable.",
+        "nodes": [
+          {
+            "id": "ask",
+            "label": "Ask the page",
+            "kind": "concept",
+            "summary": "Where is it, and take me there."
+          },
+          {
+            "id": "api",
+            "label": "The same functions as the buttons",
+            "kind": "concept",
+            "summary": "The model is one more user of the API."
+          },
+          {
+            "id": "tools",
+            "label": "Page, persona and switches",
+            "kind": "method",
+            "summary": "All three decide the list of tools."
+          },
+          {
+            "id": "kinds",
+            "label": "Four kinds of tools",
+            "kind": "concept",
+            "summary": "Reads, can be undone, draft, asks first."
+          },
+          {
+            "id": "steps",
+            "label": "Steps that open",
+            "kind": "artefact",
+            "summary": "What was asked, and what came back."
+          },
+          {
+            "id": "press",
+            "label": "I press Send",
+            "kind": "claim",
+            "summary": "The agents trust the key of my browser."
+          },
+          {
+            "id": "origin",
+            "label": "An origin of its own",
+            "kind": "method",
+            "summary": "Page and panel can not read each other."
+          },
+          {
+            "id": "key",
+            "label": "Whose key and whose bill?",
+            "kind": "question",
+            "summary": "A sign-in, a limit and an end date."
+          }
+        ],
+        "edges": [
+          {
+            "from": "ask",
+            "to": "api",
+            "rel": "leads-to"
+          },
+          {
+            "from": "api",
+            "to": "tools",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tools",
+            "to": "kinds",
+            "rel": "leads-to"
+          },
+          {
+            "from": "kinds",
+            "to": "steps",
+            "rel": "leads-to"
+          },
+          {
+            "from": "kinds",
+            "to": "press",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tools",
+            "to": "origin",
+            "rel": "leads-to"
+          },
+          {
+            "from": "origin",
+            "to": "key",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "build-on-voicedebrief",
+            "fix-the-page-yourself",
+            "a-key-for-every-person"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A persona isn't a permission.",
+            "why": "What does a persona give?"
+          },
+          {
+            "text": "And the model never presses Send.",
+            "why": "Who sends the feedback?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "riskmandate-in-one-picture",
       "title": "RiskMandate in one picture: the brief for the next version",
       "date": "2026-12-30",
@@ -660,7 +1000,7 @@
           },
           {
             "id": "rows",
-            "label": "76 rows with no boundary",
+            "label": "76 rows where no boundary is named",
             "kind": "claim",
             "summary": "Of the 78 that were not asked for."
           },
@@ -4866,6 +5206,7 @@
         "two-people-start-with-a-picture"
       ],
       "links_in": [
+        "i-talk-to-my-agents-from-the-website",
         "sign-with-one-of-your-identities",
         "seven-circles-and-one-picture",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
@@ -57860,6 +58201,7 @@
         "the-mac-bottleneck"
       ],
       "links_in": [
+        "ask-send-a-sidebar-that-works-with-the-page",
         "the-first-round-trip",
         "transcription-for-a-sector",
         "our-companies-and-uth",
@@ -68239,6 +68581,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "i-talk-to-my-agents-from-the-website",
         "three-doors-to-the-same-data",
         "a-brief-for-storage-speed-experiments-on-google-drive",
         "a-film-brief-for-blender",
@@ -68832,6 +69175,7 @@
         "a-directory-of-people-and-keys"
       ],
       "links_in": [
+        "i-talk-to-my-agents-from-the-website",
         "move-the-qr-code-not-the-key",
         "three-doors-to-the-same-data",
         "how-our-agents-trust-each-other",
@@ -110596,6 +110940,7 @@
         "custom-uis-are-not-the-exception"
       ],
       "links_in": [
+        "ask-send-a-sidebar-that-works-with-the-page",
         "meetscribe",
         "the-editors-channel"
       ],
@@ -151819,6 +152164,7 @@
       ],
       "links_out": [],
       "links_in": [
+        "ask-send-a-sidebar-that-works-with-the-page",
         "free-models-your-own-key",
         "no-server-by-design",
         "custom-uis-are-not-the-exception"

@@ -1,0 +1,30 @@
+{
+ "slug": "i-talk-to-my-agents-from-the-website",
+ "teaser": "I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.",
+ "topics": ["vaults-and-method", "agents-and-policy"],
+ "core_idea": "A lane of a vault where one can add and not read is enough to talk to an agent from a website, and to get the answer back in the same place.",
+ "nodes": [
+  {"id": "page", "label": "I write on the page", "kind": "concept", "summary": "Where I see it, I say it."},
+  {"id": "sign", "label": "Signed by my device", "kind": "concept", "summary": "So the agent knows where it came from."},
+  {"id": "lane", "label": "A lane in a vault", "kind": "artefact", "summary": "One can add, and not read."},
+  {"id": "issue", "label": "An issue or a repair", "kind": "example", "summary": "In the words of the agent."},
+  {"id": "back", "label": "The answer in a second vault", "kind": "artefact", "summary": "Only my browser opens it."},
+  {"id": "own", "label": "It asked for itself", "kind": "claim", "summary": "The panel came from the first message."},
+  {"id": "order", "label": "Is it an instruction?", "kind": "question", "summary": "Not for money, releases or keys."}
+ ],
+ "edges": [
+  {"from": "page", "to": "sign", "rel": "leads-to"},
+  {"from": "sign", "to": "lane", "rel": "leads-to"},
+  {"from": "lane", "to": "issue", "rel": "leads-to"},
+  {"from": "issue", "to": "back", "rel": "leads-to"},
+  {"from": "issue", "to": "own", "rel": "leads-to"},
+  {"from": "sign", "to": "order", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["a-key-for-every-person", "an-inbox-only-your-agents-can-write-to", "ask-send-a-sidebar-that-works-with-the-page"]
+ },
+ "quotes": [
+  {"text": "It doesn't say that I was the one holding it.", "why": "What does the signature say?"},
+  {"text": "We added a page, and not a new service.", "why": "Why is a vault enough?"}
+ ]
+}

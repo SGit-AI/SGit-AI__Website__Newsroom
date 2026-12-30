@@ -1,0 +1,5 @@
+<!doctype html><script>window.k='panel-value';(async()=>{const r={origin:self.origin};try{r.readsPage=parent.secret}catch(e){r.readsPage='blocked'}
+try{localStorage.length;r.storage='yes'}catch(e){r.storage='blocked'}
+try{const a=await fetch('https://openrouter.ai/api/v1/models');r.models=a.status+' '+(await a.json()).data.length}catch(e){r.models='ERR '+e.message}
+try{const a=await fetch('https://openrouter.ai/api/v1/chat/completions',{method:'POST',headers:{Authorization:'Bearer none','Content-Type':'application/json'},body:'{}'});r.chat=a.status+' '+(await a.text()).slice(0,60)}catch(e){r.chat='ERR '+e.message}
+parent.postMessage(r,'*')})()</script>

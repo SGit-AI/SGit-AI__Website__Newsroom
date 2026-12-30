@@ -41,7 +41,7 @@
     }
    ],
    "count": 255,
-   "secondary_count": 193,
+   "secondary_count": 195,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 129,
+   "count": 130,
    "secondary_count": 146,
    "series": [
     "homepage-rebuild",
@@ -143,7 +143,7 @@
      "why": "Where the argument lands on 11 October: agents will pay to read, because it is cheaper than not paying."
     }
    ],
-   "count": 96,
+   "count": 97,
    "secondary_count": 72,
    "series": [
     "reading-meter",
@@ -186,8 +186,8 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 476,
-  "vaults-and-method": 177,
+  "agents-and-policy": 478,
+  "vaults-and-method": 179,
   "news-and-evidence": 131,
   "startups-and-strategy": 331,
   "graphs-and-knowledge": 60,
@@ -649,10 +649,10 @@
     ],
     [
      "workflow",
-     17
+     18
     ]
    ],
-   "count": 87
+   "count": 88
   },
   {
    "id": "multi-agent",
@@ -944,7 +944,7 @@
     ],
     [
      "ux",
-     11
+     12
     ],
     [
      "usability",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 42
+   "count": 43
   },
   {
    "id": "client-side",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     19
+     20
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 100
+   "count": 101
   },
   {
    "id": "provenance",
@@ -1272,7 +1272,7 @@
    "absorbs": [
     [
      "append-lanes",
-     15
+     16
     ],
     [
      "partial-clones",
@@ -1287,7 +1287,7 @@
      5
     ]
    ],
-   "count": 21
+   "count": 22
   },
   {
    "id": "publishing-method",
@@ -1384,7 +1384,7 @@
    "absorbs": [
     [
      "personas",
-     21
+     22
     ],
     [
      "personalisation",
@@ -1399,7 +1399,7 @@
      14
     ]
    ],
-   "count": 43
+   "count": 44
   },
   {
    "id": "story-vault",
@@ -1544,10 +1544,10 @@
     ],
     [
      "openrouter",
-     5
+     6
     ]
    ],
-   "count": 89
+   "count": 90
   },
   {
    "id": "agent-readable-web",
@@ -1772,17 +1772,17 @@
  "rejected": [
   [
    "article",
-   770,
+   772,
    "format"
   ],
   [
    "agents",
-   355,
+   356,
    "too broad to choose from"
   ],
   [
    "vaults",
-   149,
+   151,
    "too broad to choose from"
   ],
   [
@@ -1792,12 +1792,12 @@
   ],
   [
    "sgit",
-   93,
+   94,
    "product"
   ],
   [
    "brief",
-   55,
+   56,
    "format"
   ],
   [
@@ -1822,7 +1822,7 @@
   ],
   [
    "llm",
-   4,
+   5,
    "too broad to choose from"
   ],
   [
@@ -3749,7 +3749,7 @@
   ],
   [
    "feedback",
-   4
+   6
   ],
   [
    "feedback-loop",
@@ -4721,6 +4721,10 @@
   ],
   [
    "merge",
+   1
+  ],
+  [
+   "messages",
    1
   ],
   [
@@ -6113,7 +6117,7 @@
   ],
   [
    "sgit-send",
-   9
+   11
   ],
   [
    "sgithub",
@@ -6137,6 +6141,10 @@
   ],
   [
    "side-effects",
+   1
+  ],
+  [
+   "sidebar",
    1
   ],
   [
@@ -6597,7 +6605,7 @@
   ],
   [
    "tools",
-   11
+   12
   ],
   [
    "topical",
@@ -6805,7 +6813,7 @@
   ],
   [
    "voice",
-   4
+   5
   ],
   [
    "voicedebrief",
@@ -7387,7 +7395,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 674,
+   "analysis": 676,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7397,11 +7405,80 @@
   }
  },
  "raw_tags": {
-  "distinct": 1602,
-  "uses": 7171,
-  "singletons": 883
+  "distinct": 1604,
+  "uses": 7193,
+  "singletons": 885
  },
  "articles": {
+  "i-talk-to-my-agents-from-the-website": {
+   "desk": "vaults",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 7, next Agent security & policy 1",
+   "tags": [
+    "vault-design",
+    "encryption-and-keys",
+    "agent-tooling"
+   ],
+   "products": [
+    "sgit"
+   ],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1299,
+   "minutes": 6,
+   "headings": [
+    "In short",
+    "Why not write it in the chat?",
+    "What happens to one message?",
+    "Why is this a good use of a vault?",
+    "The tool got better with its own messages",
+    "What was hard?",
+    "What is missing?",
+    "What does a signature say here?",
+    "What are the limits of this?",
+    "Sources"
+   ]
+  },
+  "ask-send-a-sidebar-that-works-with-the-page": {
+   "desk": "news",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: The future of news 5, next Agent security & policy 2",
+   "tags": [
+    "personas",
+    "the-newsroom",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 3223,
+   "minutes": 14,
+   "headings": [
+    "In short",
+    "What is it for?",
+    "What do we already have?",
+    "Which tools does it get?",
+    "What changes with who I am?",
+    "How does one question run?",
+    "Voice and pictures",
+    "Feedback, with the model in the middle",
+    "Where does it live?",
+    "The key and the bill",
+    "What can go wrong?",
+    "What to build, in this order",
+    "What do I still have to decide?",
+    "What are the limits of this?",
+    "Sources"
+   ]
+  },
   "riskmandate-in-one-picture": {
    "desk": "security",
    "desk2": "building",
@@ -7520,7 +7597,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1387,
+   "words": 1405,
    "minutes": 6,
    "headings": [
     "In short",

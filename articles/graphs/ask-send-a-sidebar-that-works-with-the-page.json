@@ -1,0 +1,153 @@
+{
+  "slug": "ask-send-a-sidebar-that-works-with-the-page",
+  "teaser": "A sidebar for SGit Send where you ask, and the model works with the page. The brief: tools by page and persona, steps that open, Stop, Undo, and the key.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "A model in a sidebar should use the same functions as the buttons, with tools that depend on the page and the persona, and each step should be visible, stoppable and, where possible, undoable.",
+  "nodes": [
+    {
+      "id": "ask",
+      "label": "Ask the page",
+      "kind": "concept",
+      "summary": "Where is it, and take me there."
+    },
+    {
+      "id": "api",
+      "label": "The same functions as the buttons",
+      "kind": "concept",
+      "summary": "The model is one more user of the API."
+    },
+    {
+      "id": "tools",
+      "label": "Page, persona and switches",
+      "kind": "method",
+      "summary": "All three decide the list of tools."
+    },
+    {
+      "id": "kinds",
+      "label": "Four kinds of tools",
+      "kind": "concept",
+      "summary": "Reads, can be undone, draft, asks first."
+    },
+    {
+      "id": "steps",
+      "label": "Steps that open",
+      "kind": "artefact",
+      "summary": "What was asked, and what came back."
+    },
+    {
+      "id": "press",
+      "label": "I press Send",
+      "kind": "claim",
+      "summary": "The agents trust the key of my browser."
+    },
+    {
+      "id": "origin",
+      "label": "An origin of its own",
+      "kind": "method",
+      "summary": "Page and panel can not read each other."
+    },
+    {
+      "id": "key",
+      "label": "Whose key and whose bill?",
+      "kind": "question",
+      "summary": "A sign-in, a limit and an end date."
+    }
+  ],
+  "edges": [
+    {
+      "from": "ask",
+      "to": "api",
+      "rel": "leads-to"
+    },
+    {
+      "from": "api",
+      "to": "tools",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tools",
+      "to": "kinds",
+      "rel": "leads-to"
+    },
+    {
+      "from": "kinds",
+      "to": "steps",
+      "rel": "leads-to"
+    },
+    {
+      "from": "kinds",
+      "to": "press",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tools",
+      "to": "origin",
+      "rel": "leads-to"
+    },
+    {
+      "from": "origin",
+      "to": "key",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "build-on-voicedebrief",
+      "fix-the-page-yourself",
+      "a-key-for-every-person"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A persona isn't a permission.",
+      "why": "What does a persona give?"
+    },
+    {
+      "text": "And the model never presses Send.",
+      "why": "Who sends the feedback?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "as-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-hero.webp",
+      "caption": "A question, the steps, and the page that moved. A design, with made-up answers.",
+      "kind": "1600"
+    },
+    {
+      "file": "as-tools.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-tools.webp",
+      "caption": "The page, the persona and you decide. Four kinds of tools.",
+      "kind": "1600"
+    },
+    {
+      "file": "as-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-loop.webp",
+      "caption": "Six steps, and what you can do in between.",
+      "kind": "1600"
+    },
+    {
+      "file": "as-three.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-three.webp",
+      "caption": "The switches, a question before it matters, and a draft that I send.",
+      "kind": "1800"
+    },
+    {
+      "file": "as-lane.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-lane.webp",
+      "caption": "Messages works today. The orange boxes are what the model would add.",
+      "kind": "1600"
+    },
+    {
+      "file": "as-frame.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/as-frame.webp",
+      "caption": "What each part has, and what it doesn't.",
+      "kind": "1600"
+    }
+  ]
+}

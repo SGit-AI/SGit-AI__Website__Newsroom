@@ -4,24 +4,26 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.16 · 778 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 780 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 2026-12-30, 10 min. One picture that you drop into Claude or ChatGPT. It interviews you about what your agent can do, and you leave with its licence to operate.
+- [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30, 6 min. I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.
 
 ## Five more
 
+- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), Engineering this newsroom, 2026-12-30, 10 min.
+- [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), Engineering this newsroom, 2026-12-30, 8 min.
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), Engineering this newsroom, 2026-12-29, 6 min.
 - [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), Engineering this newsroom, 2026-12-29, 6 min.
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](articles/each-one-builds-the-other.md), Engineering this newsroom, 2026-12-29, 8 min.
-- [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), Engineering this newsroom, 2026-12-29, 10 min.
-- [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](articles/sign-with-one-of-your-identities.md), Engineering this newsroom, 2026-12-29, 7 min.
 
 ## The last five days
 
-### Wednesday 30 December 2026 (2 articles)
+### Wednesday 30 December 2026 (4 articles)
 
+- Engineering this newsroom: [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 6 min.
+- Engineering this newsroom: [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 14 min.
 - Engineering this newsroom: [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 10 min.
 - Engineering this newsroom: [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), 8 min.
 
@@ -112,13 +114,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (87)
+### [Engineering this newsroom](sections/building/index.md) (89)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30.
+- [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30.
 - [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 2026-12-30.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), 2026-12-30.
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), 2026-12-29.
-- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), 2026-12-29.
-- [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](articles/each-one-builds-the-other.md), 2026-12-29.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

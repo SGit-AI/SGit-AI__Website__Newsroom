@@ -1,0 +1,1 @@
+<!doctype html><script>(async()=>{let r={o:self.origin,md:!!navigator.mediaDevices};try{const s=await navigator.mediaDevices.getUserMedia({audio:true});r.mic="ok "+s.getAudioTracks().length;r.rec=MediaRecorder.isTypeSupported("audio/webm")}catch(e){r.mic=e.name+" "+e.message}parent.postMessage(r,"*")})()</script>
