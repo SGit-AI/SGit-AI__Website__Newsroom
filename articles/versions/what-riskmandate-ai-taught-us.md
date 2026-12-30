@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-30 | minor | 2,286 | +16 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](what-riskmandate-ai-taught-us/v1.2.0.md) · [current](../what-riskmandate-ai-taught-us.md) |
+| **v1.2.0** | 2026-12-30 | minor | 2,286 | +16 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b19a1a304`](https://github.com/SGit-AI/SGit-AI__Website/commit/b19a1a304b0daadd9756d70cb14de4f82e6fdc8e) | [what changed](what-riskmandate-ai-taught-us/v1.2.0.md) · [current](../what-riskmandate-ai-taught-us.md) |
 | **v1.1.0** | 2026-12-30 | minor | 2,270 | +57 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`29821f0aa`](https://github.com/SGit-AI/SGit-AI__Website/commit/29821f0aa33bff2fcaeb70a2ad29be07d62b24ec) | [what changed](what-riskmandate-ai-taught-us/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 2,213 | first published | [`97594820b`](https://github.com/SGit-AI/SGit-AI__Website/commit/97594820b933ab313c9e4a4369f3aed67290ee3a) |  |
 

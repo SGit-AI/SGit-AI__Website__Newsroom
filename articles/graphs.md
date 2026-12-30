@@ -14,13 +14,40 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-782 of 782 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+783 of 783 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-782 articles, 4401 links between them (6945 mentions in all). 711 articles cite an earlier one; 272 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+783 articles, 4402 links between them (6947 mentions in all). 712 articles cite an earlier one; 272 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md)
+
+2026-12-30 · Agents & policyStartups & strategy
+
+For a talk an agent needs little of what it can do, so a small picture asks it to show what it could do, and to leave it closed until you open one thing.
+
+*[diagram]*
+**claim**artefact**example**question
+
+**9 nodes, 8 edges**
+
+- **Just a chat** (claim) The job is a conversation, so the rest stays closed.
+- **Two pictures** (artefact) One for ChatGPT, one for Claude.
+- **Two cards** (artefact) What it will do, and what it could do and leaves closed.
+- **One thing, once** (claim) You open it by naming it.
+- **Words, and not a lock** (claim) Nothing is switched off.
+- **The real switches** (artefact) Temporary, Unpersonalized, incognito, connectors off.
+- **Two first answers** (example) ChatGPT and Claude each named their own services.
+- **Six steps** (example) For readers, with made-up things.
+- **Does it hold in a long talk?** (question) Not seen yet.
+
+> A switch holds, and it doesn't tell you what else is there. Why use both?
+
+> A step that fails is the useful answer. What do you want to hear?
+
+builds on [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](#capabilities-in-context).
 
 ## [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md)
 
@@ -47,7 +74,7 @@ A capability only becomes a risk in a context, so the list of what an agent can 
 
 > It is something better: it is a no to five harms. What can only the person say?
 
-builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](#the-key-is-not-the-risk); continued by [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us).
+builds on [RiskMandate in one picture: the brief for the next version](#riskmandate-in-one-picture), [The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent](#the-key-is-not-the-risk); continued by [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](#what-riskmandate-ai-taught-us).
 
 ## [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md)
 

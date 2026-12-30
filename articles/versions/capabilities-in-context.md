@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-30 | published | 2,643 | first published | this release | [current](../capabilities-in-context.md) |
+| **v1.0.0** | 2026-12-30 | published | 2,643 | first published | [`b19a1a304`](https://github.com/SGit-AI/SGit-AI__Website/commit/b19a1a304b0daadd9756d70cb14de4f82e6fdc8e) | [current](../capabilities-in-context.md) |
 
 [← Back to the article](../capabilities-in-context.md) · [All articles](../index.md)
 

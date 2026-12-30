@@ -1,0 +1,152 @@
+{
+  "slug": "just-a-chat",
+  "teaser": "A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "For a talk an agent needs little of what it can do, so a small picture asks it to show what it could do, and to leave it closed until you open one thing.",
+  "nodes": [
+    {
+      "id": "job",
+      "label": "Just a chat",
+      "kind": "claim",
+      "summary": "The job is a conversation, so the rest stays closed."
+    },
+    {
+      "id": "picture",
+      "label": "Two pictures",
+      "kind": "artefact",
+      "summary": "One for ChatGPT, one for Claude."
+    },
+    {
+      "id": "cards",
+      "label": "Two cards",
+      "kind": "artefact",
+      "summary": "What it will do, and what it could do and leaves closed."
+    },
+    {
+      "id": "once",
+      "label": "One thing, once",
+      "kind": "claim",
+      "summary": "You open it by naming it."
+    },
+    {
+      "id": "words",
+      "label": "Words, and not a lock",
+      "kind": "claim",
+      "summary": "Nothing is switched off."
+    },
+    {
+      "id": "switch",
+      "label": "The real switches",
+      "kind": "artefact",
+      "summary": "Temporary, Unpersonalized, incognito, connectors off."
+    },
+    {
+      "id": "answers",
+      "label": "Two first answers",
+      "kind": "example",
+      "summary": "ChatGPT and Claude each named their own services."
+    },
+    {
+      "id": "try",
+      "label": "Six steps",
+      "kind": "example",
+      "summary": "For readers, with made-up things."
+    },
+    {
+      "id": "long",
+      "label": "Does it hold in a long talk?",
+      "kind": "question",
+      "summary": "Not seen yet."
+    }
+  ],
+  "edges": [
+    {
+      "from": "job",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "cards",
+      "rel": "leads-to"
+    },
+    {
+      "from": "cards",
+      "to": "once",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "answers",
+      "rel": "leads-to"
+    },
+    {
+      "from": "words",
+      "to": "switch",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "words",
+      "rel": "leads-to"
+    },
+    {
+      "from": "answers",
+      "to": "try",
+      "rel": "leads-to"
+    },
+    {
+      "from": "try",
+      "to": "long",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "capabilities-in-context",
+      "riskmandate-in-one-picture",
+      "what-riskmandate-ai-taught-us"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A switch holds, and it doesn't tell you what else is there.",
+      "why": "Why use both?"
+    },
+    {
+      "text": "A step that fails is the useful answer.",
+      "why": "What do you want to hear?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "jc-two.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jc-two.webp",
+      "caption": "Version 7, a beta. The left one is for ChatGPT, and the right one is for Claude.",
+      "kind": "1600"
+    },
+    {
+      "file": "jc-first.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jc-first.webp",
+      "caption": "I gave only the picture, with no words. Both screens go on below.",
+      "kind": "1600"
+    },
+    {
+      "file": "jc-versions.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jc-versions.webp",
+      "caption": "What changed from one version to the next, and why.",
+      "kind": "1600"
+    },
+    {
+      "file": "jc-try.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/jc-try.webp",
+      "caption": "The same six steps are inside the file, with the words to paste.",
+      "kind": "1600"
+    }
+  ]
+}

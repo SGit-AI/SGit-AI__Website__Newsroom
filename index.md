@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.23 · 782 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 783 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 2026-12-30, 9 min. ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.
+- [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30, 7 min. A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.
 
 ## Five more
 
+- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), Engineering this newsroom, 2026-12-30, 10 min.
 - [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), Engineering this newsroom, 2026-12-30, 6 min.
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), Engineering this newsroom, 2026-12-30, 16 min.
 - [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), Engineering this newsroom, 2026-12-30, 13 min.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](articles/a-skill-is-a-picture.md), Engineering this newsroom, 2026-12-30, 8 min.
-- [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), Engineering this newsroom, 2026-12-29, 6 min.
 
 ## The last five days
 
-### Wednesday 30 December 2026 (6 articles)
+### Wednesday 30 December 2026 (7 articles)
 
+- Engineering this newsroom: [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 7 min.
 - Engineering this newsroom: [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 9 min.
 - Engineering this newsroom: [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 10 min.
 - Engineering this newsroom: [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 6 min.
@@ -116,13 +117,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (91)
+### [Engineering this newsroom](sections/building/index.md) (92)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 2026-12-30.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 2026-12-30.
 - [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30.
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30.
-- [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 2026-12-30.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.
