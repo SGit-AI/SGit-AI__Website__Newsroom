@@ -10,6 +10,8 @@ tags: riskmandate, agent-behaviour-policy, licence-to-operate, ai-agents, claude
 status: published
 ---
 
+> **Corrected on 30 December.** The first starter picture said that you can set the send tool "to ask each time". The team of RiskMandate read all the rows, and found that for Claude this is not enough: with "Needs approval" the tool can send without asking. The picture is changed, and its SHA-256 on [the page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html) is new. If you have the first one, please take this one.
+
 !shot rm9-front.webp | images/ | Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6. | narrow
 
 ## In short {#in-short}
@@ -53,6 +55,8 @@ People can answer the second one.
 There are 12 sets of tools and 27 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, or never. If your agent can't tell, the answer is "not known", and that is a good answer too.
 
 Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where to take it away. **A rule in words stops nothing by itself**, so the licence says what to switch off.
+
+**"Ask me first" needs a setting too.** In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool [can run without asking](https://claude.com/docs/cowork/safety), unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". The picture says this now.
 
 If your agent can show pages, it opens this one with its own answers already in it. If it can't, it asks in the chat. And [you can do it on our page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html), with no agent.
 
@@ -143,5 +147,6 @@ This is the message that goes with it:
 - RiskMandate, [the sixteen templates](https://riskmandate.ai/agent-behaviour-policy.html), under CC BY 4.0. The rows were counted on 29 December 2026, from the data in the vaults.
 - ChatGPT's review of the picture with its own ABP, 29 December 2026. It is not public.
 - Our eleven runs with new agents, 29 December 2026.
+- Anthropic, [Use Cowork safely](https://claude.com/docs/cowork/safety) and [the Gmail connector](https://claude.com/docs/connectors/google/gmail), read on 30 December 2026.
 - OpenAI, [data analysis in ChatGPT](https://help.openai.com/en/articles/8437071): its Python has no internet. That is one reason why all of it is inside the picture.
 - [What survives in a picture](/articles/what-survives-in-a-picture.html), on files and photos in chat apps.

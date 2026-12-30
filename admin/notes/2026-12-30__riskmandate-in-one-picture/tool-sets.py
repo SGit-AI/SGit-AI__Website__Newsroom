@@ -14,11 +14,11 @@ S=[
 ('mail','✉️','My mail','connectors',[
  R('mail.read','Read my mail','read.message.tenant','It sees letters from my bank, my doctor, and links to reset my passwords.','can not be unread','Disconnect the mail connector.'),
  R('mail.draft','Write drafts',None,'A draft is wrong, and I send it without reading it.','can be deleted','Turn the draft tool off in the connector.'),
- R('mail.send','Send mail in my name','send.message.world','Somebody gets a message that I never read.','can not be unsent','Turn the send tool off, or set it to ask each time.'),
+ R('mail.send','Send mail in my name','send.message.world','Somebody gets a message that I never read.','can not be unsent','Block the send tool. In Claude, to be asked each time, set it to Always ask: with Needs approval it can send without asking.'),
  R('mail.delete','Move or delete mail',None,'A message is not there when I need it.','with some work','Turn those tools off in the connector.')]),
 ('calendar','📅','My calendar','connectors',[
  R('calendar.read','See where I am, and with whom',None,'It knows when the house is empty.','can not be unread','Disconnect the calendar.'),
- R('calendar.write','Make or change meetings, and invite people',None,'Other people get an invitation in my name.','with some work','Turn the writing tools off, or set them to ask.')]),
+ R('calendar.write','Make or change meetings, and invite people',None,'Other people get an invitation in my name.','with some work','Block the writing tools. In Claude, to be asked each time, set them to Always ask.')]),
 ('files','🗂️','My files in the cloud','connectors',[
  R('files.read','Read all the files of my cloud account','read.file.host','It reads the folder of the family, or of a client, and not only the one I was thinking of.','can not be unread','Disconnect it, or connect an account that has only what it needs.'),
  R('files.write','Change or make files in the cloud','write.file.host','A shared file changes, and other people work from it.','with some work','Give it read access only.'),

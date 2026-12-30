@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,852 | first published | [`a03e64a01`](https://github.com/SGit-AI/SGit-AI__Website/commit/a03e64a019fa9d9443521c03fd59cd272c2d690f) | [current](../each-one-builds-the-other.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,852 | first published | [`826a6a32e`](https://github.com/SGit-AI/SGit-AI__Website/commit/826a6a32ee755ccbc4983155647f5e7ae613a828) | [current](../each-one-builds-the-other.md) |
 
 [← Back to the article](../each-one-builds-the-other.md) · [All articles](../index.md)
 

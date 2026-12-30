@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.14</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,13 +137,14 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.14</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / RiskMandate in one picture: the brief for the next version</p>
  <h1>RiskMandate in one picture: the brief for the next version</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/riskmandate-in-one-picture.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.14</a> &middot; <span class="chip">riskmandate</span><span class="chip">agent-behaviour-policy</span><span class="chip">licence-to-operate</span><span class="chip">ai-agents</span><span class="chip">claude</span><span class="chip">chatgpt</span><span class="chip">polyglot</span><span class="chip">zip</span><span class="chip">user-experience</span><span class="chip">onboarding</span><span class="chip">brief</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/riskmandate-in-one-picture.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.14</a> &middot; <span class="chip">riskmandate</span><span class="chip">agent-behaviour-policy</span><span class="chip">licence-to-operate</span><span class="chip">ai-agents</span><span class="chip">claude</span><span class="chip">chatgpt</span><span class="chip">polyglot</span><span class="chip">zip</span><span class="chip">user-experience</span><span class="chip">onboarding</span><span class="chip">brief</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">87 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> I want more people to use RiskMandate, to know what their agent can do, and to write down what they want from it. The vaults asked too much of a person who only wants to start. So the next version starts with one picture. You drop it into Claude or ChatGPT, it interviews you, and you leave with a licence to operate for your agent. This is the brief, with the picture, the interview and what happened when we tried them.</em></p>
+<div class="note"><b>Corrected on 30 December.</b> The first starter picture said that you can set the send tool "to ask each time". The team of RiskMandate read all the rows, and found that for Claude this is not enough: with "Needs approval" the tool can send without asking. The picture is changed, and its SHA-256 on <a href="https://newsroom.sgit.ai/demos/riskmandate-starter/index.html">the page</a> is new. If you have the first one, please take this one.</div>
 <figure class="shot shot--narrow" data-shot="rm9-front.webp" data-dir="images/" data-alt="Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6."><figcaption>Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6.</figcaption></figure>
 <h2 id="in-short">In short</h2>
 <ul>
@@ -175,6 +176,7 @@
 <figure class="shot" data-shot="rm9-screens.webp" data-dir="images/" data-alt="The same interview as a page, with a made-up mail helper." data-kind="1600"><figcaption>The same interview as a page, with a made-up mail helper.</figcaption></figure>
 <p>There are 12 sets of tools and 27 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, or never. If your agent can't tell, the answer is "not known", and that is a good answer too.</p>
 <p>Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where to take it away. <b>A rule in words stops nothing by itself</b>, so the licence says what to switch off.</p>
+<p><b>"Ask me first" needs a setting too.</b> In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool <a href="https://claude.com/docs/cowork/safety">can run without asking</a>, unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". The picture says this now.</p>
 <p>If your agent can show pages, it opens this one with its own answers already in it. If it can't, it asks in the chat. And <a href="https://newsroom.sgit.ai/demos/riskmandate-starter/index.html">you can do it on our page</a>, with no agent.</p>
 <h2 id="licence">What do you get?</h2>
 <figure class="shot shot--narrow" data-shot="rm9-licence.webp" data-dir="images/" data-alt="The licence of a made-up mail helper. Behind the picture there is a ZIP with the same as data."><figcaption>The licence of a made-up mail helper. Behind the picture there is a ZIP with the same as data.</figcaption></figure>
@@ -243,6 +245,7 @@
 <li>RiskMandate, <a href="https://riskmandate.ai/agent-behaviour-policy.html">the sixteen templates</a>, under CC BY 4.0. The rows were counted on 29 December 2026, from the data in the vaults.</li>
 <li>ChatGPT's review of the picture with its own ABP, 29 December 2026. It is not public.</li>
 <li>Our eleven runs with new agents, 29 December 2026.</li>
+<li>Anthropic, <a href="https://claude.com/docs/cowork/safety">Use Cowork safely</a> and <a href="https://claude.com/docs/connectors/google/gmail">the Gmail connector</a>, read on 30 December 2026.</li>
 <li>OpenAI, <a href="https://help.openai.com/en/articles/8437071">data analysis in ChatGPT</a>: its Python has no internet. That is one reason why all of it is inside the picture.</li>
 <li><a href="what-survives-in-a-picture.html">What survives in a picture</a>, on files and photos in chat apps.</li>
 </ul>
@@ -284,7 +287,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.14</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="riskmandate-in-one-picture.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="riskmandate-in-one-picture.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

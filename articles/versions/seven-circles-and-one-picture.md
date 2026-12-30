@@ -16,11 +16,11 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-30 | minor | 2,741 | +122 / −0 words; 7 changed, 1 added, 0 removed paragraphs | this release | [what changed](seven-circles-and-one-picture/v1.2.0.md) · [current](../seven-circles-and-one-picture.md) |
-| **v1.1.1** | 2026-12-29 | patch | 2,619 | front matter only (the text is unchanged) | [`c53f03151`](https://github.com/SGit-AI/SGit-AI__Website/commit/c53f031517291fa36525783d8a0e2f5887f5bc33) | [what changed](seven-circles-and-one-picture/v1.1.1.md) |
-| **v1.1.0** | 2026-12-29 | minor | 2,619 | +1,027 / −161 words; 15 changed, 30 added, 4 removed paragraphs | [`1209c0c5c`](https://github.com/SGit-AI/SGit-AI__Website/commit/1209c0c5ca290ad6c29d1464347363c40f5bf487) | [what changed](seven-circles-and-one-picture/v1.1.0.md) |
-| **v1.0.1** | 2026-12-29 | patch | 1,753 | front matter only (the text is unchanged) | [`ec0a2a5c4`](https://github.com/SGit-AI/SGit-AI__Website/commit/ec0a2a5c4dd1d4be4e68ddcc4acce60fcec08747) | [what changed](seven-circles-and-one-picture/v1.0.1.md) |
-| **v1.0.0** | 2026-12-29 | published | 1,753 | first published | [`53252d03e`](https://github.com/SGit-AI/SGit-AI__Website/commit/53252d03ededc6bf2062ddf7acdc9bf14daacc3d) |  |
+| **v1.2.0** | 2026-12-30 | minor | 2,741 | +122 / −0 words; 7 changed, 1 added, 0 removed paragraphs | [`f56c9fb61`](https://github.com/SGit-AI/SGit-AI__Website/commit/f56c9fb6136ab300b223180a3a193f17af7c18d1) | [what changed](seven-circles-and-one-picture/v1.2.0.md) · [current](../seven-circles-and-one-picture.md) |
+| **v1.1.1** | 2026-12-29 | patch | 2,619 | front matter only (the text is unchanged) | [`539892f9e`](https://github.com/SGit-AI/SGit-AI__Website/commit/539892f9e03f165c11ca1ebbad8f1dc9ccac11ea) | [what changed](seven-circles-and-one-picture/v1.1.1.md) |
+| **v1.1.0** | 2026-12-29 | minor | 2,619 | +1,027 / −161 words; 15 changed, 30 added, 4 removed paragraphs | [`fa1327d08`](https://github.com/SGit-AI/SGit-AI__Website/commit/fa1327d08690c8e9789dc7c2b853076e7ab7370e) | [what changed](seven-circles-and-one-picture/v1.1.0.md) |
+| **v1.0.1** | 2026-12-29 | patch | 1,753 | front matter only (the text is unchanged) | [`e079ccd27`](https://github.com/SGit-AI/SGit-AI__Website/commit/e079ccd275bacbcb31dfe287b79d5cfee2d567b2) | [what changed](seven-circles-and-one-picture/v1.0.1.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,753 | first published | [`442dce916`](https://github.com/SGit-AI/SGit-AI__Website/commit/442dce9167d10b7778411a72c0f9ded7b70c20ab) |  |
 
 [← Back to the article](../seven-circles-and-one-picture.md) · [All articles](../index.md)
 

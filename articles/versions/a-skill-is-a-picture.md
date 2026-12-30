@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-30 | published | 1,780 | first published | this release | [current](../a-skill-is-a-picture.md) |
+| **v1.0.0** | 2026-12-30 | published | 1,780 | first published | [`f56c9fb61`](https://github.com/SGit-AI/SGit-AI__Website/commit/f56c9fb6136ab300b223180a3a193f17af7c18d1) | [current](../a-skill-is-a-picture.md) |
 
 [← Back to the article](../a-skill-is-a-picture.md) · [All articles](../index.md)
 

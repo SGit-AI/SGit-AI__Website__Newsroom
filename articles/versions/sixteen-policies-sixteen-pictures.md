@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,161 | first published | [`6d71a0539`](https://github.com/SGit-AI/SGit-AI__Website/commit/6d71a0539c61bb4d472034a3dd305eb84234e950) | [current](../sixteen-policies-sixteen-pictures.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,161 | first published | [`3aea43efc`](https://github.com/SGit-AI/SGit-AI__Website/commit/3aea43efc687f3f47c5fc464fa845aafabad7c45) | [current](../sixteen-policies-sixteen-pictures.md) |
 
 [← Back to the article](../sixteen-policies-sixteen-pictures.md) · [All articles](../index.md)
 
