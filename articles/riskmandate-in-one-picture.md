@@ -10,11 +10,13 @@
 
 # RiskMandate in one picture: the brief for the next version
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/riskmandate-in-one-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.3.0, 4 versions](versions/riskmandate-in-one-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
 
 ***Abstract:** I want more people to use RiskMandate, to know what their agent can do, and to write down what they want from it. The vaults asked too much of a person who only wants to start. So the next version starts with one picture. You drop it into Claude or ChatGPT, it interviews you, and you leave with a licence to operate for your agent. This is the brief, with the picture, the interview and what happened when we tried them.*
 
 **Corrected on 30 December.** The first starter picture said that you can set the send tool "to ask each time". The team of RiskMandate read all the rows, and found that for Claude this is not enough: with "Needs approval" the tool can send without asking. The picture is changed, and its SHA-256 on [the page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html) is new. If you have the first one, please take this one.
+
+**And changed again, after I tried it.** I gave the picture to ChatGPT, and [the notes of that try are public](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). It wrote "never" for 56 things that I had not said never to, and the picture promised that I switch the other keys off, which a chat can't do. So now there is a fourth answer, "not needed for this job", and only the person says "never". The text below says how it works now.
 
 Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6.
 
@@ -22,7 +24,7 @@ Drop this one into your agent. The file is on the page linked below. Drawings ma
 
 - **The number that counts:** how many people end with a licence to operate for their agent. That is what the next [RiskMandate](https://riskmandate.ai/) is for.
 - **It starts with one picture.** You drop it into the agent that you already use, and you say: "Interview me with this picture: what can you do here, and what do I want you to do?"
-- **It ends with another picture,** the licence: yes, ask me first, never, and not known. You give it to each new chat, or you put it in a project.
+- **It ends with another picture,** the licence: yes, ask me first, never, not needed, and not known. You give it to each new chat, or you put it in a project.
 - **Everything is inside.** The interview as a page, the list of what could happen, three examples and a small program. It needs no network and no account with us.
 - **It works today.** [The picture and the interview are here](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html). It is a beta, and this is the brief for the team.
 
@@ -56,13 +58,15 @@ People can answer the second one.
 
 The same interview as a page, with a made-up mail helper.
 
-There are 14 sets of tools and 35 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, or never. If your agent can't tell, the answer is "not known", and that is a good answer too. What you don't answer stays "not known" or "not said", and the agent asks first.
+There are 14 sets of tools and 35 things that they can do. Each one says what could happen, if it can be undone, and what stops it. The answers are yes, ask me first, never, or not needed for this job. Your agent can propose "not needed", and only you say "never". If your agent can't tell, the answer is "not known", and that is a good answer too. What you don't answer stays "not known" or "not said", and the agent asks first.
 
-Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where to take it away. **A rule in words stops nothing by itself**, so the licence says what to switch off.
+Then you see the gap, as keys. The ones that it has and you want. The ones where it asks. The ones that it has and you don't want, each with where the switch is. The ones that this job doesn't need. **A rule in words stops nothing by itself.** The licence doesn't press a switch, and a switch counts for every chat, not only for this job.
+
+**When something is needed after all, there is one exception.** ChatGPT invented this in my try: I wanted a PDF, and its licence said no files. So it asked for that one thing, this one time, with all the rest as it was. Now the picture has it as a form. Only you can give it, in the chat, and the agent says when it has ended.
 
 **"Ask me first" needs a setting too.** In Claude, a tool that sends mail starts at "Needs approval", and in the Auto mode that tool [can run without asking](https://claude.com/docs/cowork/safety), unless an automated check says that it is risky. "Always ask" is the setting that asks each time, and not every account has it. The other choice is "Blocked". In Gmail there are three tools that send: send, reply and forward. So block all three, and not only the first one.
 
-**And one question for the whole list:** does it read things that strangers can write, and can it also send? A mail can have a text that tries to give orders to the agent. If the answer is yes twice, the page tells you.
+**And one question for the whole list:** does it read things that strangers can write, and can it also send? A mail can have a text that tries to give orders to the agent. If the answer is yes twice, the page tells you, and the licence says it to the agent.
 
 If your agent can show pages, it opens this one with its own answers already in it. If it can't, it asks in the chat. And [you can do it on our page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html), with no agent.
 
@@ -154,7 +158,7 @@ Do you know what your Claude or ChatGPT can do with your things? Take this pictu
 - **It stops nothing.** It is a text that you and your agent agree on. What stops an agent is a connector that is off, or a key that it doesn't have.
 - **The agent can be wrong about itself.** It reads its list of tools, and the list can be incomplete. "Not known" is there for that.
 - **Nobody issued it.** You said yes, on a date. No company checked it, and it is not a contract.
-- **We tested it with Claude.** The ChatGPT part is one review of another picture. Mistral, Gemini and the real apps on a phone are next, and that is what I want to ask my friends for.
+- **We tested it with Claude, and I tried the third version with ChatGPT.** The fourth one had one run, with a new Claude agent and answers that we wrote. It found more to repair, such as a warning about strangers that was missing, and we repaired that. Mistral, Gemini and the real apps on a phone are next, and that is what I want to ask my friends for.
 - **The starter is not signed yet.** Compare the hash with [the page](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html).
 - **What could happen is our list.** Tell us what is missing in it.
 
@@ -164,7 +168,8 @@ Do you know what your Claude or ChatGPT can do with your things? Take this pictu
 - [The page with the starter picture](https://newsroom.sgit.ai/demos/riskmandate-starter/index.html), with the interview, the program and the examples.
 - RiskMandate, [the sixteen templates](https://riskmandate.ai/agent-behaviour-policy.html), under CC BY 4.0. The rows were counted on 29 December 2026, from the data in the vaults.
 - ChatGPT's review of the picture with its own ABP, 29 December 2026. It is not public.
-- Our eleven runs with new agents, 29 December 2026.
+- Our eleven runs with new agents, 29 December 2026, and one with the fourth version, 30 December 2026.
+- [My try with ChatGPT](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/), 30 December 2026, as the team of RiskMandate wrote it down.
 - Anthropic, [Use Cowork safely](https://claude.com/docs/cowork/safety) and [the Gmail connector](https://claude.com/docs/connectors/google/gmail), read on 30 December 2026.
 - The team of RiskMandate, [the second reading of the 27 rows](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-25/), 30 December 2026.
 - OpenAI, [data analysis in ChatGPT](https://help.openai.com/en/articles/8437071): its Python has no internet. That is one reason why all of it is inside the picture.

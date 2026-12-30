@@ -8,7 +8,7 @@ How the site is built and released: the pipeline, the checks, no-server design, 
 
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](../../articles/what-riskmandate-ai-taught-us.md), 2026-12-30, 10 min.
 - [I talk to my agents from the website, with a lane in a vault](../../articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30, 6 min.
-- [Ask Send, a brief for a sidebar that answers questions and works with the page](../../articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30, 15 min.
+- [Ask Send, a brief for a sidebar that answers questions and works with the page](../../articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30, 16 min.
 - [RiskMandate in one picture: the brief for the next version](../../articles/riskmandate-in-one-picture.md), 2026-12-30, 12 min.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](../../articles/a-skill-is-a-picture.md), 2026-12-30, 8 min.
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](../../articles/the-map-became-the-home-page.md), 2026-12-29, 6 min.

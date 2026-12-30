@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.21</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,16 +137,17 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.21</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Ask Send, a brief for a sidebar that answers questions and works with the page</p>
  <h1>Ask Send, a brief for a sidebar that answers questions and works with the page</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/ask-send-a-sidebar-that-works-with-the-page.html" title="Every published version of this article, and what changed">article v1.3.0, 4 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.17</a> &middot; <span class="chip">sgit-send</span><span class="chip">llm</span><span class="chip">sidebar</span><span class="chip">tools</span><span class="chip">personas</span><span class="chip">openrouter</span><span class="chip">ux</span><span class="chip">voice</span><span class="chip">feedback</span><span class="chip">vaults</span><span class="chip">brief</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/ask-send-a-sidebar-that-works-with-the-page.html" title="Every published version of this article, and what changed">article v1.4.0, 5 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.17</a> &middot; <span class="chip">sgit-send</span><span class="chip">llm</span><span class="chip">sidebar</span><span class="chip">tools</span><span class="chip">personas</span><span class="chip">openrouter</span><span class="chip">ux</span><span class="chip">voice</span><span class="chip">feedback</span><span class="chip">vaults</span><span class="chip">brief</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">90 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> I want a sidebar on the right of SGit Send where I can ask about the site, and where the model works with the page, through the same JavaScript functions that the buttons use. Which tools it gets depends on the page and on who I am. This is the brief for the agents that build it, with a design to press, a draft of the tools, what we have already built, and what others have learned.</em></p>
 <figure class="shot" data-shot="as-hero.webp" data-dir="images/" data-alt="A question, the steps, and the page that moved. A design, with made-up answers." data-kind="1600"><figcaption>A question, the steps, and the page that moved. A design, with made-up answers.</figcaption></figure>
 <h2 id="in-short">In short</h2>
 <ul>
+<li><b>The first step is live,</b> since <a href="https://send.sgit.ai/versions/">v0.2.65 of SGit Send</a>, on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. It has no model yet, and only a browser that is set up for Messages has it.</li>
 <li><b><a href="https://newsroom.sgit.ai/demos/ask-send/index.html">Press it yourself</a>.</b> Three personas, four pages, twelve tools. There is no model in it, and the tools really act on the sample page.</li>
 <li><b>The model does what the website already allows.</b> It uses the same functions as the buttons, with the keys that I already have.</li>
 <li><b>Three things decide the tools:</b> what the page offers, what the persona may use, and what I switched on.</li>
@@ -194,7 +195,7 @@
 <p>Here is <a href="https://newsroom.sgit.ai/demos/ask-send/tools.json">the draft of the twelve tools</a>, with inputs, kind, page, and what leaves the browser. That is a good size, and one page never has all of them. OpenAI suggests <a href="https://platform.openai.com/docs/guides/function-calling">fewer than 20 at the start</a>, and Anthropic says <a href="https://www.anthropic.com/engineering/writing-tools-for-agents">not to wrap each function of an API</a>. SGit Send has 84 functions, so a tool is a job, like "fill in the form", and not a function.</p>
 <h2 id="persona">What changes with who I am?</h2>
 <ul>
-<li><b>A visitor</b> gets the documentation and the page, with a small model.</li>
+<li><b>A visitor</b> gets the documentation and the page. Without a key there is no model: the panel searches our pages, runs the tools of the page when they are typed, and nothing goes out.</li>
 <li><b>Somebody with vaults</b> also gets the tools for them.</li>
 <li><b>When it is me,</b> I also get Messages and the debug data, with a stronger model.</li>
 </ul>
@@ -293,11 +294,11 @@
 <p>Still open:</p>
 <ul>
 <li><b>Should it stop sharing a vault at all?</b> It can't be undone, and it changes something for other people. The agent would leave it out, also with a card. Here it is the example of a question.</li>
-<li><b>What a visitor gets</b> with no OpenRouter account.</li>
+<li><b>A small model for visitors, later.</b> It would be a key of ours, with a limit for each day. It isn't in the first version, and if it comes, the panel says before the first question where the words go.</li>
 <li><b>Can it remember the key?</b> My proposal is no.</li>
 <li><b>Which model for each persona.</b> I started with Claude in the issue.</li>
 <li><b>Does it save the conversation?</b> In a vault of mine it could, and then I can go back to it.</li>
-<li><b>One panel or two?</b> The two agents, the one for the design and the one for this issue, propose two tabs of the same drawer: Messages and Ask Send.</li>
+<li><b>One panel or two?</b> The first step has two tabs in the same drawer, Messages and Ask Send, as the two agents proposed. We see how that works.</li>
 </ul>
 <h2 id="limits">What are the limits of this?</h2>
 <ul>
@@ -309,9 +310,11 @@
 </ul>
 <h2 id="sources">Sources</h2>
 <ul>
-<li>The agent of issue 933 read this brief after it was published. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.</li>
+<li>The agents of SGit Send read this brief after it was published. One of them saw that a visitor got a small model in one place and no model in another, and that is corrected.</li>
+<li>The agent of issue 933 read it too. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.</li>
 <li>My two voice memos of 30 December 2026. The second one has the decisions.</li>
 <li>The issues of SGit Send, read on 30 December 2026: <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-933/">933</a>, <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-934/">934</a>, <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-932/">932</a>, and <a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md">the principles</a>. The designer of SGit Send, an AI agent, described the drawer and the lane.</li>
+<li><a href="https://send.sgit.ai/versions/">The versions of SGit Send</a>, v0.2.65, read on 30 December 2026.</li>
 <li><a href="https://llms.sgit.ai/">llms.sgit.ai</a>, the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.</li>
 <li><a href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/before.md">What was built before</a>, and the drawing, by the agent that works on the issue.</li>
 <li>Guidance: <a href="https://www.nngroup.com/articles/ai-chatbots-design-guidelines/">ten guidelines for chatbots</a> by Nielsen Norman Group, 24 April 2026; <a href="https://linear.app/developers/aig">how Linear's agents should behave</a>; <a href="https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/">accessible chats</a> in Smashing Magazine, 5 November 2026; and <a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/">the OWASP list for LLM applications of 2026</a>.</li>
@@ -356,7 +359,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.21</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="ask-send-a-sidebar-that-works-with-the-page.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="ask-send-a-sidebar-that-works-with-the-page.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

@@ -14,6 +14,7 @@ status: published
 
 ## In short {#in-short}
 
+- **The first step is live,** since [v0.2.65 of SGit Send](https://send.sgit.ai/versions/), on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. It has no model yet, and only a browser that is set up for Messages has it.
 - **[Press it yourself](https://newsroom.sgit.ai/demos/ask-send/index.html).** Three personas, four pages, twelve tools. There is no model in it, and the tools really act on the sample page.
 - **The model does what the website already allows.** It uses the same functions as the buttons, with the keys that I already have.
 - **Three things decide the tools:** what the page offers, what the persona may use, and what I switched on.
@@ -73,7 +74,7 @@ Here is [the draft of the twelve tools](https://newsroom.sgit.ai/demos/ask-send/
 
 ## What changes with who I am? {#persona}
 
-- **A visitor** gets the documentation and the page, with a small model.
+- **A visitor** gets the documentation and the page. Without a key there is no model: the panel searches our pages, runs the tools of the page when they are typed, and nothing goes out.
 - **Somebody with vaults** also gets the tools for them.
 - **When it is me,** I also get Messages and the debug data, with a stronger model.
 
@@ -195,11 +196,11 @@ Decided on 30 December, after the first version of this brief:
 Still open:
 
 - **Should it stop sharing a vault at all?** It can't be undone, and it changes something for other people. The agent would leave it out, also with a card. Here it is the example of a question.
-- **What a visitor gets** with no OpenRouter account.
+- **A small model for visitors, later.** It would be a key of ours, with a limit for each day. It isn't in the first version, and if it comes, the panel says before the first question where the words go.
 - **Can it remember the key?** My proposal is no.
 - **Which model for each persona.** I started with Claude in the issue.
 - **Does it save the conversation?** In a vault of mine it could, and then I can go back to it.
-- **One panel or two?** The two agents, the one for the design and the one for this issue, propose two tabs of the same drawer: Messages and Ask Send.
+- **One panel or two?** The first step has two tabs in the same drawer, Messages and Ask Send, as the two agents proposed. We see how that works.
 
 ## What are the limits of this? {#limits}
 
@@ -211,9 +212,11 @@ Still open:
 
 ## Sources {#sources}
 
-- The agent of issue 933 read this brief after it was published. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
+- The agents of SGit Send read this brief after it was published. One of them saw that a visitor got a small model in one place and no model in another, and that is corrected.
+- The agent of issue 933 read it too. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
 - My two voice memos of 30 December 2026. The second one has the decisions.
 - The issues of SGit Send, read on 30 December 2026: [933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), [934](https://sovereignwebsite.github.io/Issues__Send/issues/send-934/), [932](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/), and [the principles](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). The designer of SGit Send, an AI agent, described the drawer and the lane.
+- [The versions of SGit Send](https://send.sgit.ai/versions/), v0.2.65, read on 30 December 2026.
 - [llms.sgit.ai](https://llms.sgit.ai/), the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.
 - [What was built before](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/before.md), and the drawing, by the agent that works on the issue.
 - Guidance: [ten guidelines for chatbots](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) by Nielsen Norman Group, 24 April 2026; [how Linear's agents should behave](https://linear.app/developers/aig); [accessible chats](https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/) in Smashing Magazine, 5 November 2026; and [the OWASP list for LLM applications of 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/).
