@@ -10,7 +10,7 @@
 
 # A skill is a picture: version, review and signature in one file that you can drop into a chat
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/a-skill-is-a-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · agent-skillsclaudechatgptpolyglotzipprovenancesignaturescode-reviewsupply-chainversionsopen-sourcearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/a-skill-is-a-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · agent-skillsclaudechatgptpolyglotzipprovenancesignaturescode-reviewsupply-chainversionsopen-sourcearticle
 
 ***Abstract:** A skill teaches your agent to do something, and it can also run programs. So what do you want to know before you install one? What it does, who made it, which version, and what somebody found who read all of it. We put that on the front of a picture, and the skill is behind it, signed. Here are the first five, and the skill that opens the others.*
 

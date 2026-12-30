@@ -4,7 +4,7 @@ date: 2026-12-30
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I want more people to use RiskMandate, to know what their agent can do, and to write down what they want from it. The vaults asked too much of a person who only wants to start. So the next version starts with one picture. You drop it into Claude or ChatGPT, it interviews you, and you leave with a licence to operate for your agent. This is the brief, with the picture, the interview and what happened when we tried them.
-version: v999.0.0
+version: v0.15.14
 license: https://creativecommons.org/licenses/by/4.0/
 tags: riskmandate, agent-behaviour-policy, licence-to-operate, ai-agents, claude, chatgpt, polyglot, zip, user-experience, onboarding, brief, article
 status: published

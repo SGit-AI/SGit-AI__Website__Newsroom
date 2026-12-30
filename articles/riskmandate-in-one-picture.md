@@ -10,7 +10,7 @@
 
 # RiskMandate in one picture: the brief for the next version
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/riskmandate-in-one-picture.md) · [newsroom v999.0.0](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/riskmandate-in-one-picture.md) · [newsroom v0.15.14](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policylicence-to-operateai-agentsclaudechatgptpolyglotzipuser-experienceonboardingbriefarticle
 
 ***Abstract:** I want more people to use RiskMandate, to know what their agent can do, and to write down what they want from it. The vaults asked too much of a person who only wants to start. So the next version starts with one picture. You drop it into Claude or ChatGPT, it interviews you, and you leave with a licence to operate for your agent. This is the brief, with the picture, the interview and what happened when we tried them.*
 

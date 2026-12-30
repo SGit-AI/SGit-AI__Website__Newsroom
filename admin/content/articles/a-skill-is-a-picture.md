@@ -4,7 +4,7 @@ date: 2026-12-30
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A skill teaches your agent to do something, and it can also run programs. So what do you want to know before you install one? What it does, who made it, which version, and what somebody found who read all of it. We put that on the front of a picture, and the skill is behind it, signed. Here are the first five, and the skill that opens the others.
-version: v999.0.0
+version: v0.15.14
 license: https://creativecommons.org/licenses/by/4.0/
 tags: agent-skills, claude, chatgpt, polyglot, zip, provenance, signatures, code-review, supply-chain, versions, open-source, article
 status: published
