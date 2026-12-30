@@ -114,7 +114,7 @@ A policy template is a draft, so it should arrive as one picture that anybody ca
 - **Sixteen templates** (artefact) Coding agents, connectors and automations.
 - **The policy in three numbers** (concept) It can do, asked for, not asked for.
 - **What is in the way?** (question) Nothing, a rule, a setting or a boundary.
-- **61 rows with no boundary** (claim) Of the 78 that were not asked for.
+- **76 rows with no boundary** (claim) Of the 78 that were not asked for.
 - **Correct the mandate** (method) The counts change, and the grant does not.
 - **The vault is the source** (concept) A button asks if it is still the same.
 - **A key of RiskMandate** (question) The next version should have it.

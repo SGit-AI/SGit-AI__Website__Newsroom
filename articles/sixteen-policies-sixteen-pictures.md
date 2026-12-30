@@ -10,7 +10,7 @@
 
 # Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.0.0](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v0.15.12](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-29 · [article v1.1.0, 2 versions](versions/sixteen-policies-sixteen-pictures.md) · [newsroom v0.15.12](https://newsroom.sgit.ai/admin/versions.html) · riskmandateagent-behaviour-policymandatelicence-to-operatesignaturesclaude-codeconnectorssgit-sendvaultstoolsarticle
 
 ***Abstract:** We put the sixteen Agent Behaviour Policy templates of RiskMandate in sixteen pictures. The front says what the agent can do, what it was asked to do, and what is in the way. Inside there is the policy, a licence to fill in, the instructions for the agent, and a page where you correct the mandate and see the counts change.*
 
@@ -35,13 +35,22 @@ A template lives in a vault, with its files and its history. That is right for t
 One of the sixteen: Claude Code on the web. This is a copy, and the one with the files is on the page.
 
 - **Three numbers.** It can do 15 things. 6 were asked for, and 9 were not.
-- **What is in the way.** Nothing, a rule in words, a setting, or a boundary. Only the last one is a control.
+- **What is in the way.** Nothing, a rule in words, a setting, or a boundary. Only the last one is a control, and a permission is not one: it is what lets the agent do the thing.
 - **What was not asked for,** in words that anybody can read.
 - **How we know.** For this one, 13 of the 15 were seen on the thing itself. For others it comes from documents, and the front says that too.
 
 There is no score, because a policy describes and doesn't judge.
 
-Put the sixteen together, and there are 118 things that these agents can do. The draft mandates ask for 40 of them. Of the 78 that nobody asked for, 61 have no boundary in the way. The same thing can be in more than one policy, so this is a count of rows, and not of different risks.
+Put the sixteen together, and there are 118 things that these agents can do. The draft mandates ask for 40 of them. **Of the 78 that nobody asked for, 76 have no boundary in the way.** The same thing can be in more than one policy, so this is a count of rows, and not of different risks. It is also a count of what the policies name, and not a test of the products.
+
+The pictures still add up to 61, and that is what this article said first. The difference is 15 rows where the policy calls a permission a boundary. At Dropbox, what is named for "delete files" is the permission to write files, and that is the key that lets the agent delete them. The guide that is inside every policy says it well: "a key that permits a thing is not what stops it".
+
+By that rule, two of the 78 are left with a real boundary:
+
+- **Claude Code on the web** can leave a job that starts by itself, and the container ends and takes the job with it.
+- **GitHub Actions** can change the files that it works on, and its token can only read, so the changes don't leave.
+
+So the fronts of eight pictures count too many boundaries. For Dropbox the front says that nothing is without a boundary, and by the rule it is four things. The team of RiskMandate found this, and the pictures change when they have finished with the sixteen.
 
 ## Correct it
 
@@ -67,6 +76,7 @@ One thing that we found: the copies on riskmandate.ai also say who holds each bl
 ## Where it doesn't fit
 
 - **A policy in a picture doesn't stop anything.** It says what is in the way. If the answer is "nothing", you need a setting or a boundary, outside the picture.
+- **The fronts count a permission as a boundary.** By the rule of the guide that is not one, and the number is higher. The count above is the one to use.
 - **These are from September.** Products change, and the numbers can be old. The button compares the picture with riskmandate.ai, and not with the product.
 - **They are not a review of a product.** They describe one way to use it, on one date.
 - **The key is ours, and not of RiskMandate.** A signature says that nothing changed since we packed it. The next version should have a key of RiskMandate.
@@ -87,6 +97,7 @@ Which one do you use? Open it, correct it, and tell me what we got wrong.
 - My message of 29 December 2026.
 - [The sixteen templates](https://riskmandate.ai/agent-behaviour-policy.html), by RiskMandate, under CC BY 4.0, read from their public vaults on 29 December 2026. They are dated 15 and 16 September 2026.
 - [What an Agent Behaviour Policy is](https://riskmandate.ai/abp.html), and [the licence to operate](https://riskmandate.ai/licence-to-operate.html).
+- The team of RiskMandate, a reading of the 28 rows that name a boundary, by two agents that worked apart, 30 December 2026. We compared the count with the data in the vaults.
 - [The page with the sixteen pictures](https://newsroom.sgit.ai/demos/policies-in-pictures/index.html), with the program that made them.
 - [Each one builds the other](each-one-builds-the-other.md) and [a ZIP with a viewer](a-zip-with-a-viewer.md).
 

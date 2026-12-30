@@ -9,7 +9,7 @@ How the site is built and released: the pipeline, the checks, no-server design, 
 - [RiskMandate in one picture: the brief for the next version](../../articles/riskmandate-in-one-picture.md), 2026-12-30, 10 min.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](../../articles/a-skill-is-a-picture.md), 2026-12-30, 8 min.
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](../../articles/the-map-became-the-home-page.md), 2026-12-29, 6 min.
-- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](../../articles/sixteen-policies-sixteen-pictures.md), 2026-12-29, 5 min.
+- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](../../articles/sixteen-policies-sixteen-pictures.md), 2026-12-29, 6 min.
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](../../articles/each-one-builds-the-other.md), 2026-12-29, 8 min.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](../../articles/the-debrief-in-a-picture.md), 2026-12-29, 10 min.
 - [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](../../articles/sign-with-one-of-your-identities.md), 2026-12-29, 7 min.

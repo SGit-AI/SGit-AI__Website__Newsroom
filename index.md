@@ -4,7 +4,7 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.15 · 778 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 778 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
@@ -13,7 +13,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ## Five more
 
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), Engineering this newsroom, 2026-12-29, 6 min.
-- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), Engineering this newsroom, 2026-12-29, 5 min.
+- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), Engineering this newsroom, 2026-12-29, 6 min.
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](articles/each-one-builds-the-other.md), Engineering this newsroom, 2026-12-29, 8 min.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), Engineering this newsroom, 2026-12-29, 10 min.
 - [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](articles/sign-with-one-of-your-identities.md), Engineering this newsroom, 2026-12-29, 7 min.
@@ -28,7 +28,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 ### Tuesday 29 December 2026 (15 articles)
 
 - Engineering this newsroom: [The map became the home page: a second design for SGit Send, with one thing to send and four choices](articles/the-map-became-the-home-page.md), 6 min.
-- Engineering this newsroom: [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), 5 min.
+- Engineering this newsroom: [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](articles/sixteen-policies-sixteen-pictures.md), 6 min.
 - Engineering this newsroom: [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](articles/each-one-builds-the-other.md), 8 min.
 - Engineering this newsroom: [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](articles/the-debrief-in-a-picture.md), 10 min.
 - Engineering this newsroom: [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](articles/sign-with-one-of-your-identities.md), 7 min.
