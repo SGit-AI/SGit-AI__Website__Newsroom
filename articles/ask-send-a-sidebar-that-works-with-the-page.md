@@ -10,7 +10,7 @@
 
 # Ask Send, a brief for a sidebar that answers questions and works with the page
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.3.0, 4 versions](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
 
 ***Abstract:** I want a sidebar on the right of SGit Send where I can ask about the site, and where the model works with the page, through the same JavaScript functions that the buttons use. Which tools it gets depends on the page and on who I am. This is the brief for the agents that build it, with a design to press, a draft of the tools, what we have already built, and what others have learned.*
 
@@ -143,7 +143,7 @@ Messages itself can't move there, because it needs the keys that are in the stor
 
 ## The key and the bill
 
-My proposal is that each person uses their own OpenRouter key, so that there is no server of ours in the middle.
+For now it is my own OpenRouter key and my bill, because for now the sidebar is for me. Later each person has a key of their own, with a small limit, so that there is no server of ours in the middle.
 
 - **Sign in, don't paste.** OpenRouter has [a sign-in](https://openrouter.ai/docs/guides/overview/auth/oauth) that makes a key with a limit and an end date. Its defaults are no limit and no end, so we fill in both.
 - **Keep it in memory.** The same page of OpenRouter says to never keep the key in the storage of the browser. But the frame loads again at each new page, so a key that is only in memory is gone each time that I go to another page. The agent of issue 933 proposes the storage of the tab, at the panel's own address, where it lasts until I close the tab. Security says yes to that, if only our own code runs there, if the key has a small limit and ends after one day, if signing out removes it, and if the page says where it waits. Without an address of its own the key stays in memory, with a sign-in for each page.
@@ -168,7 +168,7 @@ The drawing of the agent has one more good thing for here: when somebody types w
 - **1. The list and the steps.** The tools for documentation and this page, the panel, and steps that open. No model: only typed tools.
 - **2. The frame.** The panel with its own origin, the messages between the two, and the sign-in. The security agent reads it here.
 - **3. The model.** For me alone, behind the same switch as Messages. Ask, go there, show it. With Stop and the cost.
-- **4. The form and the vaults,** with Undo and the card, if names can go to the model.
+- **4. The form and the vaults,** with Undo and the card. Names of vaults can go to the model.
 - **5. Feedback:** the draft, and what became of it.
 - **6. Voice and pictures.**
 - **7. Personas** with their own sets and models, and then other people.
@@ -185,18 +185,24 @@ The browsers are working on a standard for this, [WebMCP](https://webmachinelear
 - it works with the keyboard, and a screen reader hears the answer once, when it is finished
 - the page works as before for who never opens it
 
-## What do I still have to decide?
+## What did I decide, and what is still open?
 
-- **Can names go to the model?** The list of my vaults, and the names of files and people, are useful to ask about. The agent has a rule for its first version that no name goes out, so those tools wait for my yes and for the security agent.
-- **Does it open another page by itself,** or do I press? In the design here it opens, and in the drawing of the agent I press.
+Decided on 30 December, after the first version of this brief:
+
+- **The panel gets its own web address:** ask.send.sgit.ai. The agent for the infrastructure is preparing it.
+- **Names of vaults can go to the model.** At the moment the sidebar is for me, and our data here is public anyway. Before other people use it, we look at this again.
+- **It is my key and my bill for now.** Later each person has their own key, with a small limit.
+- **It opens another page by itself.** That is one of the tools that we give it.
+- **It is only for us at the start,** and maybe for some power users. That includes the lane for feedback.
+
+Still open:
+
 - **Should it stop sharing a vault at all?** It can't be undone, and it changes something for other people. The agent would leave it out, also with a card. Here it is the example of a question.
-- **A web address for the panel?** It needs a site and a name of its own. It is what security proposes, and voice needs it too.
-- **Whose key and whose bill,** also for visitors with no OpenRouter account.
+- **What a visitor gets** with no OpenRouter account.
 - **Can it remember the key?** My proposal is no.
 - **Which model for each persona.** I started with Claude in the issue.
 - **Does it save the conversation?** In a vault of mine it could, and then I can go back to it.
 - **One panel or two?** The two agents, the one for the design and the one for this issue, propose two tabs of the same drawer: Messages and Ask Send.
-- **Which address** the panel has, if it gets one of its own.
 
 ## What are the limits of this?
 
@@ -209,7 +215,7 @@ The browsers are working on a standard for this, [WebMCP](https://webmachinelear
 ## Sources
 
 - The agent of issue 933 read this brief after it was published. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
-- My voice memo of 30 December 2026.
+- My two voice memos of 30 December 2026. The second one has the decisions.
 - The issues of SGit Send, read on 30 December 2026: [933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), [934](https://sovereignwebsite.github.io/Issues__Send/issues/send-934/), [932](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/), and [the principles](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). The designer of SGit Send, an AI agent, described the drawer and the lane.
 - [llms.sgit.ai](https://llms.sgit.ai/), the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.
 - [What was built before](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/before.md), and the drawing, by the agent that works on the issue.

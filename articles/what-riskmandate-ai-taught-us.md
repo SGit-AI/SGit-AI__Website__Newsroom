@@ -10,7 +10,7 @@
 
 # What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/what-riskmandate-ai-taught-us.md) · [newsroom v0.15.20](https://newsroom.sgit.ai/admin/versions.html) · riskmandatepost-mortemstartupspivotagent-behaviour-policylicence-to-operateinvestorsinsurancevaultsusagearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/what-riskmandate-ai-taught-us.md) · [newsroom v0.15.20](https://newsroom.sgit.ai/admin/versions.html) · riskmandatepost-mortemstartupspivotagent-behaviour-policylicence-to-operateinvestorsinsurancevaultsusagearticle
 
 ***Abstract:** The RiskMandate website has good ideas, and it shows where we want to go. It didn't bring the investors, the customers or the insurers that it was made for. This is a look back at half a year of work, with the dates, the pages and the experiments, my reasons why, and what the record says about each of them. And it is the start of the next phase, which is about people who use it.*
 
@@ -133,7 +133,7 @@ Written down now, so that the next post-mortem can check them:
 - **How many people visited, downloaded or wrote to us.** Nobody counted, and I can't get that back.
 - **Which reason weighs more.** We changed several things at the same time, so the record can't separate them.
 - **What the investors would say.** The first two reasons are what I took from it. Nobody has asked them in a way that I could show here.
-- **If the picture works with people.** It was tried with agents, and with answers that we wrote. The interview with real people is still to come.
+- **If the picture works with people.** Before today it was tried with agents, and with answers that we wrote. Today I gave it to ChatGPT myself, and [the notes of that try are public](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). It started from the job, and that was good. It also wrote "never" for 56 things that I had not said never to, so the next version of the picture gets a fourth answer: not needed for this job. Somebody who isn't one of us is still to come.
 
 ## Sources
 

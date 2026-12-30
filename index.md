@@ -4,11 +4,11 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.20 · 781 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 781 articles since 2026-08-17; the newest is 2026-12-30. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 2026-12-30, 9 min. RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.
+- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 2026-12-30, 10 min. RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.
 
 ## Five more
 
@@ -22,7 +22,7 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 ### Wednesday 30 December 2026 (5 articles)
 
-- Engineering this newsroom: [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 9 min.
+- Engineering this newsroom: [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 10 min.
 - Engineering this newsroom: [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), 6 min.
 - Engineering this newsroom: [Ask Send, a brief for a sidebar that answers questions and works with the page](articles/ask-send-a-sidebar-that-works-with-the-page.md), 15 min.
 - Engineering this newsroom: [RiskMandate in one picture: the brief for the next version](articles/riskmandate-in-one-picture.md), 12 min.
