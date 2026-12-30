@@ -184,6 +184,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#riskma
 
 ### Continued by
 
+- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md) RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](a-skill-is-a-picture.md) What does it do, who made it, which version, and what did somebody find who read it? A skill for your agent, in one signed picture that explains itself.
 
 [All articles](index.md) · [All graphs](graphs.md)

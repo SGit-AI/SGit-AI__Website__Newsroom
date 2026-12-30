@@ -55,6 +55,206 @@
   ],
   "articles": [
     {
+      "slug": "what-riskmandate-ai-taught-us",
+      "title": "What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to",
+      "date": "2026-12-30",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-riskmandate-ai-taught-us.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-riskmandate-ai-taught-us.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-riskmandate-ai-taught-us.webp",
+      "teaser": "RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "riskmandate",
+        "post-mortem",
+        "startups",
+        "pivot",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "investors",
+        "insurance",
+        "vaults",
+        "usage",
+        "article"
+      ],
+      "links_out": [
+        "riskmandate-in-one-picture",
+        "answering-a-draft",
+        "a-solution-not-a-problem",
+        "the-riskmandate-roadmap",
+        "the-way-in",
+        "each-one-builds-the-other"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "pm-cover.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-cover.webp",
+          "caption": "We had the delivery system. What we needed was the street. Made with GPT Image 2.6.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-now.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-now.webp",
+          "caption": "Six pages of the site, as they are on 30 December.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-time.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-time.webp",
+          "caption": "The versions per day, from the site's own list. Hours of work were not written down.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-homes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-homes.webp",
+          "caption": "The headlines of 11 September, 17 September, 2 October and 17 November.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-path.webp",
+          "caption": "Six steps from hearing about it to telling others. Dashed: where I see it stop.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-next.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-next.webp",
+          "caption": "What changes, and what stays.",
+          "kind": "1600"
+        },
+        {
+          "file": "pm-door.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pm-door.webp",
+          "caption": "A page from September and a page from today, on the same site.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-riskmandate-ai-taught-us",
+        "teaser": "RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A great way to deliver a policy doesn't help while few people ask for one, so the next phase of RiskMandate starts with use, and counts it.",
+        "nodes": [
+          {
+            "id": "site",
+            "label": "riskmandate.ai",
+            "kind": "artefact",
+            "summary": "181 versions on 42 days."
+          },
+          {
+            "id": "vault",
+            "label": "A great delivery system",
+            "kind": "claim",
+            "summary": "More than people need at the start."
+          },
+          {
+            "id": "count",
+            "label": "No counter",
+            "kind": "claim",
+            "summary": "Nobody knows how many came."
+          },
+          {
+            "id": "till",
+            "label": "A closed till",
+            "kind": "claim",
+            "summary": "Three of four prices had no link."
+          },
+          {
+            "id": "doors",
+            "label": "Four front doors",
+            "kind": "example",
+            "summary": "Four headlines in 67 days."
+          },
+          {
+            "id": "people",
+            "label": "Not enough people",
+            "kind": "claim",
+            "summary": "Investors, insurers and customers wait for the same."
+          },
+          {
+            "id": "picture",
+            "label": "One picture",
+            "kind": "artefact",
+            "summary": "Drop it into your own agent."
+          },
+          {
+            "id": "use",
+            "label": "Does use bring sales?",
+            "kind": "question",
+            "summary": "To be counted this time."
+          }
+        ],
+        "edges": [
+          {
+            "from": "site",
+            "to": "vault",
+            "rel": "leads-to"
+          },
+          {
+            "from": "site",
+            "to": "doors",
+            "rel": "leads-to"
+          },
+          {
+            "from": "vault",
+            "to": "people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "count",
+            "to": "people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "till",
+            "to": "people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "doors",
+            "to": "people",
+            "rel": "leads-to"
+          },
+          {
+            "from": "people",
+            "to": "picture",
+            "rel": "leads-to"
+          },
+          {
+            "from": "picture",
+            "to": "use",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "riskmandate-in-one-picture",
+            "the-way-in",
+            "a-solution-not-a-problem"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "we didn't have enough people who tried it and said \"I need this\".",
+            "why": "Why did it not work?"
+          },
+          {
+            "text": "But we changed the door without knowing how many people had walked through the last one.",
+            "why": "What did we not measure?"
+          }
+        ]
+      }
+    },
+    {
       "slug": "i-talk-to-my-agents-from-the-website",
       "title": "I talk to my agents from the website, with a lane in a vault",
       "date": "2026-12-30",
@@ -429,6 +629,7 @@
         "what-survives-in-a-picture"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "a-skill-is-a-picture"
       ],
       "figures": [
@@ -1127,6 +1328,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "sixteen-policies-sixteen-pictures"
       ],
       "figures": [
@@ -46923,6 +47125,7 @@
         "an-agentic-console"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "the-showroom"
       ],
       "figures": [
@@ -72671,6 +72874,7 @@
         "sellable-units"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "root-causes-not-another-ciso-role",
         "ask-for-another-one",
         "the-shop-that-sells-time",
@@ -95910,6 +96114,7 @@
         "jobs-that-never-scaled"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "a-newsroom-for-one",
         "the-delegation-record",
         "how-to-help",
@@ -98326,6 +98531,7 @@
         "three-policies-for-an-agent"
       ],
       "links_in": [
+        "what-riskmandate-ai-taught-us",
         "opus-and-sonnet-5-6-debriefed",
         "testing-past-dev-on-our-vaults",
         "insuring-agents-from-the-record-up",

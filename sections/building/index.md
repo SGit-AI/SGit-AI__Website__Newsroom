@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-89 articles, newest first.
+90 articles, newest first.
 
 ## December 2026
 
+- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](../../articles/what-riskmandate-ai-taught-us.md), 2026-12-30, 9 min.
 - [I talk to my agents from the website, with a lane in a vault](../../articles/i-talk-to-my-agents-from-the-website.md), 2026-12-30, 6 min.
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](../../articles/ask-send-a-sidebar-that-works-with-the-page.md), 2026-12-30, 15 min.
 - [RiskMandate in one picture: the brief for the next version](../../articles/riskmandate-in-one-picture.md), 2026-12-30, 12 min.

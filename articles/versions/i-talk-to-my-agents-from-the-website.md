@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-30 | minor | 1,324 | +5 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](i-talk-to-my-agents-from-the-website/v1.2.0.md) · [current](../i-talk-to-my-agents-from-the-website.md) |
+| **v1.2.0** | 2026-12-30 | minor | 1,324 | +5 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`11839aff7`](https://github.com/SGit-AI/SGit-AI__Website/commit/11839aff741024ea0618a641ec1a5a96b36c0b93) | [what changed](i-talk-to-my-agents-from-the-website/v1.2.0.md) · [current](../i-talk-to-my-agents-from-the-website.md) |
 | **v1.1.0** | 2026-12-30 | minor | 1,319 | +11 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`20c686ead`](https://github.com/SGit-AI/SGit-AI__Website/commit/20c686ead95d89ba3ae041c508cd31dd98a2a257) | [what changed](i-talk-to-my-agents-from-the-website/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 1,308 | first published | [`545fcae70`](https://github.com/SGit-AI/SGit-AI__Website/commit/545fcae7008e3d6046e32a3bbdbf5926d2383c47) |  |
 

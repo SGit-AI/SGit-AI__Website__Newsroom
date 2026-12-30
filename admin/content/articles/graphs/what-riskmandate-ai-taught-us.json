@@ -1,0 +1,33 @@
+{
+ "slug": "what-riskmandate-ai-taught-us",
+ "teaser": "RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.",
+ "topics": ["agents-and-policy", "startups-and-strategy"],
+ "core_idea": "A great way to deliver a policy doesn't help while few people ask for one, so the next phase of RiskMandate starts with use, and counts it.",
+ "nodes": [
+  {"id": "site", "label": "riskmandate.ai", "kind": "artefact", "summary": "181 versions on 42 days."},
+  {"id": "vault", "label": "A great delivery system", "kind": "claim", "summary": "More than people need at the start."},
+  {"id": "count", "label": "No counter", "kind": "claim", "summary": "Nobody knows how many came."},
+  {"id": "till", "label": "A closed till", "kind": "claim", "summary": "Three of four prices had no link."},
+  {"id": "doors", "label": "Four front doors", "kind": "example", "summary": "Four headlines in 67 days."},
+  {"id": "people", "label": "Not enough people", "kind": "claim", "summary": "Investors, insurers and customers wait for the same."},
+  {"id": "picture", "label": "One picture", "kind": "artefact", "summary": "Drop it into your own agent."},
+  {"id": "use", "label": "Does use bring sales?", "kind": "question", "summary": "To be counted this time."}
+ ],
+ "edges": [
+  {"from": "site", "to": "vault", "rel": "leads-to"},
+  {"from": "site", "to": "doors", "rel": "leads-to"},
+  {"from": "vault", "to": "people", "rel": "leads-to"},
+  {"from": "count", "to": "people", "rel": "leads-to"},
+  {"from": "till", "to": "people", "rel": "leads-to"},
+  {"from": "doors", "to": "people", "rel": "leads-to"},
+  {"from": "people", "to": "picture", "rel": "leads-to"},
+  {"from": "picture", "to": "use", "rel": "leads-to"}
+ ],
+ "links": {
+  "articles": ["riskmandate-in-one-picture", "the-way-in", "a-solution-not-a-problem"]
+ },
+ "quotes": [
+  {"text": "we didn't have enough people who tried it and said \"I need this\".", "why": "Why did it not work?"},
+  {"text": "But we changed the door without knowing how many people had walked through the last one.", "why": "What did we not measure?"}
+ ]
+}
