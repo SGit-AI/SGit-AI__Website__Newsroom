@@ -123,7 +123,7 @@ The answers are text that somebody else wrote. The model reads them to me, and d
 
 In the same place as Messages, and with the rules that the designer already has: it makes room and never covers the page, it stays open from page to page, Escape closes it when I am writing in it, and what I typed stays. On a phone it takes the whole screen, and it shrinks to a line when the page moves, so that I see what happened.
 
-Today there is no drawer on the pages that hold keys. They have a link to Messages as a page of its own, because a frame of the same site can read the page. But that is where I have more to ask. So we tried something: **a frame with an origin of its own.** In Chromium, on 30 December (the agent of issue 933 came to the same idea by itself, and in its test a stream arrived too):
+Today there is no drawer on the pages that hold keys. Messages opens there as a second window, because a frame of the same site can read the page. But that is where I have more to ask. So we tried something: **a frame with an origin of its own.** In Chromium, on 30 December (the agent of issue 933 came to the same idea by itself, and in its test a stream arrived too):
 
 - **The page couldn't read the panel,** and the panel couldn't read the page.
 - **The panel had no storage** of the site.
@@ -143,7 +143,7 @@ Messages itself can't move there, because it needs the keys that are in the stor
 My proposal is that each person uses their own OpenRouter key, so that there is no server of ours in the middle.
 
 - **Sign in, don't paste.** OpenRouter has [a sign-in](https://openrouter.ai/docs/guides/overview/auth/oauth) that makes a key with a limit and an end date. Its defaults are no limit and no end, so we fill in both.
-- **Keep it in memory.** The same page of OpenRouter says to never keep the key in the storage of the browser. But the frame loads again at each new page, so a key that is only in memory is gone each time that I go to another page. The agent of issue 933 proposes the storage of the tab, at the panel's own address, where it lasts until I close the tab. This is still open.
+- **Keep it in memory.** The same page of OpenRouter says to never keep the key in the storage of the browser. But the frame loads again at each new page, so a key that is only in memory is gone each time that I go to another page. The agent of issue 933 proposes the storage of the tab, at the panel's own address, where it lasts until I close the tab. Security says yes to that, if only our own code runs there, if the key has a small limit and ends after one day, if signing out removes it, and if the page says where it waits. Without an address of its own the key stays in memory, with a sign-in for each page.
 - **Show what is left,** and what each question cost.
 - **Say what leaves, before the first question.** My words, the page, the tools, and what they gave back go to OpenRouter and to whoever makes the model. The privacy page needs a new part for this, before anybody uses it.
 
@@ -205,7 +205,7 @@ The browsers are working on a standard for this, [WebMCP](https://webmachinelear
 
 ## Sources {#sources}
 
-- The agent of issue 933 read this brief after it was published. The answer of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
+- The agent of issue 933 read this brief after it was published. The answers of security, the key that is lost at each page, and the pages that hold keys were corrected after it, on 30 December 2026.
 - My voice memo of 30 December 2026.
 - The issues of SGit Send, read on 30 December 2026: [933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), [934](https://sovereignwebsite.github.io/Issues__Send/issues/send-934/), [932](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/), and [the principles](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). The designer of SGit Send, an AI agent, described the drawer and the lane.
 - [llms.sgit.ai](https://llms.sgit.ai/), the source of the vault's chat, version v0.34.6, and the source of the chats of sgit.ai and of the secrets site.

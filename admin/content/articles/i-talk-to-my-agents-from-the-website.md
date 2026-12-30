@@ -77,7 +77,7 @@ I asked the designer, and this is the list:
 - **Which part of the page I mean.** It knows the page, and not the button.
 - **More than one agent.** Each one needs its lane, and I want to send one message to several.
 - **Voice.** The dictation of the computer works in the box. A button in the page could send the sound to the maker of the browser, so it has to say it first.
-- **Pages that hold keys.** There I have a link to Messages as a page of its own. A second window beside them is built, and not live yet.
+- **Pages that hold keys.** There is no panel there. Since v0.2.61, from 30 December, Messages opens as a second window beside them, and on a phone it is a link to the page.
 
 ## What does a signature say here? {#signature}
 

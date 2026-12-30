@@ -10,7 +10,7 @@
 
 # I talk to my agents from the website, with a lane in a vault
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/i-talk-to-my-agents-from-the-website.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendvaultsappend-lanesfeedbackmessagessignaturesagentsworkflowsgitarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/i-talk-to-my-agents-from-the-website.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendvaultsappend-lanesfeedbackmessagessignaturesagentsworkflowsgitarticle
 
 ***Abstract:** On SGit Send I open a panel at the right of the page, I write what I think, and I paste a picture. It arrives with the agent that designs the site, signed by my browser and encrypted, with no server of ours that can read it. The answer comes back in the same panel. This is how it works, with two vaults, and how the tool got better through the messages that I sent with it.*
 
@@ -81,7 +81,7 @@ I asked the designer, and this is the list:
 - **Which part of the page I mean.** It knows the page, and not the button.
 - **More than one agent.** Each one needs its lane, and I want to send one message to several.
 - **Voice.** The dictation of the computer works in the box. A button in the page could send the sound to the maker of the browser, so it has to say it first.
-- **Pages that hold keys.** There I have a link to Messages as a page of its own. A second window beside them is built, and not live yet.
+- **Pages that hold keys.** There is no panel there. Since v0.2.61, from 30 December, Messages opens as a second window beside them, and on a phone it is a link to the page.
 
 ## What does a signature say here?
 

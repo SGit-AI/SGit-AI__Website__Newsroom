@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-30 | minor | 2,815 | +344 / −63 words; 1 changed, 10 added, 1 removed paragraphs | this release | [what changed](riskmandate-in-one-picture/v1.2.0.md) · [current](../riskmandate-in-one-picture.md) |
+| **v1.2.0** | 2026-12-30 | minor | 2,815 | +344 / −63 words; 1 changed, 10 added, 1 removed paragraphs | [`20c686ead`](https://github.com/SGit-AI/SGit-AI__Website/commit/20c686ead95d89ba3ae041c508cd31dd98a2a257) | [what changed](riskmandate-in-one-picture/v1.2.0.md) · [current](../riskmandate-in-one-picture.md) |
 | **v1.1.0** | 2026-12-30 | minor | 2,534 | +146 / −0 words; 0 changed, 3 added, 0 removed paragraphs | [`308adccd2`](https://github.com/SGit-AI/SGit-AI__Website/commit/308adccd2e11aed8260c850c79eef9f2f1b7d3a6) | [what changed](riskmandate-in-one-picture/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 2,388 | first published | [`f56c9fb61`](https://github.com/SGit-AI/SGit-AI__Website/commit/f56c9fb6136ab300b223180a3a193f17af7c18d1) |  |
 
