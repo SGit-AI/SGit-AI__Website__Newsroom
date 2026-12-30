@@ -27,7 +27,7 @@
  ],
  "what": "The map of everything a reader does on newsroom.sgit.ai, and the review of it: phase 0 of the move described in https://newsroom.sgit.ai/articles/explorer-to-villager-newsroom.html. Written by admin/build/api_map.py on every build. The hashes are the 'before' for the move's rule that the live site serves the same bytes after it: scripts, styles and JSON raw; pages with the site chrome and version stamps normalised.",
  "api_means": "client-side: components, formats and contracts the browser runs, with no server and nothing to deploy but files",
- "release": "v0.15.13",
+ "release": "v999.0.0",
  "date": "11 October 2026",
  "source": {
   "sgit_ai": "",
@@ -579,9 +579,9 @@
    "path": "articles/ids.json",
    "what": "A number for every article: the contract reading lists are built on",
    "from": "this site, generated",
-   "lines": 10890,
-   "bytes": 502350,
-   "sha256": "343628d60f570e25c4bcc895071ea2a57185fac9bd84bc676b07732e60afba2a",
+   "lines": 10918,
+   "bytes": 503396,
+   "sha256": "b9c430f1f5970a5d35a7882de7139ff3274ddfde31d332a7245c5cb96ea7393d",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -611,9 +611,9 @@
    "path": "articles/graphs.json",
    "what": "The feed the picks and the graph read: every article with topics, tags and citations",
    "from": "sgit.ai, imported",
-   "lines": 152606,
-   "bytes": 5625420,
-   "sha256": "e89e27fb1e1786e63ad77c71313db93a1f8cbec1c25f1a75a926bfac5e24f581",
+   "lines": 152965,
+   "bytes": 5636709,
+   "sha256": "88a1a4be8b22bf34730449b3762d6d53ff8676d63e592422709b6090f4dbeae0",
    "hosts": [],
    "fetch": 0,
    "storage": [],
@@ -1549,7 +1549,7 @@
  "loader": {
   "lines": 17,
   "sha256": "f114004ba2928d82754ef83afff66b889bed92db083064323e78440d488e1e91",
-  "pages_that_eval": 2523
+  "pages_that_eval": 2529
  },
  "frozen": [
   {
@@ -1697,7 +1697,7 @@
   "account": 1,
   "landing": 6,
   "newsroom": 1,
-  "page": 3446,
+  "page": 3453,
   "personas": 1,
   "share": 1,
   "topped-up": 1,
@@ -2419,7 +2419,7 @@
    "id": "R10",
    "severity": "high for the move",
    "area": "Content-Security-Policy",
-   "finding": "Every imported page loads assets/site.js, subscribe.js and shots.js by fetching the text and running it with (0, eval)(text) (the loader's bridge path), and the loader and the meter config are inline. A script-src policy without 'unsafe-eval' and without hashes breaks every page. frame-ancestors cannot be set in a meta tag at all, and GitHub Pages sets no headers, so framing (the Keep, Remove and Top up buttons under another site) is not prevented today. Three pages, demos/a-zip-with-a-viewer, demos/a-policy-in-a-picture and demos/policies-in-pictures, have a meta policy with frame-src 'none' and nothing about scripts.",
+   "finding": "Every imported page loads assets/site.js, subscribe.js and shots.js by fetching the text and running it with (0, eval)(text) (the loader's bridge path), and the loader and the meter config are inline. A script-src policy without 'unsafe-eval' and without hashes breaks every page. frame-ancestors cannot be set in a meta tag at all, and GitHub Pages sets no headers, so framing (the Keep, Remove and Top up buttons under another site) is not prevented today. Four pages, demos/riskmandate-starter, demos/a-zip-with-a-viewer, demos/a-policy-in-a-picture and demos/policies-in-pictures, have a meta policy with frame-src 'none' and nothing about scripts.",
    "evidence": "the loader IIFE on every imported page; subscribe/index.html",
    "pinned_by": "test_review.mjs R10 (counts the pages that eval)",
    "proposed": "load scripts with <script src> or import(); then a meta CSP for script-src and connect-src; frame-ancestors needs a host that sets headers"

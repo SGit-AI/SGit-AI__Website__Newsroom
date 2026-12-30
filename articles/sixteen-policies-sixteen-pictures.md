@@ -99,6 +99,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#sixtee
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
 - [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](a-zip-with-a-viewer.md) Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.
 
+### Continued by
+
+- [RiskMandate in one picture: the brief for the next version](riskmandate-in-one-picture.md) One picture that you drop into Claude or ChatGPT. It interviews you about what your agent can do, and you leave with its licence to operate.
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 777 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=777)

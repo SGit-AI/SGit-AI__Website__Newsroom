@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-29 | published | 1,366 | first published | this release | [current](../the-map-became-the-home-page.md) |
+| **v1.0.0** | 2026-12-29 | published | 1,366 | first published | [`1209c0c5c`](https://github.com/SGit-AI/SGit-AI__Website/commit/1209c0c5ca290ad6c29d1464347363c40f5bf487) | [current](../the-map-became-the-home-page.md) |
 
 [← Back to the article](../the-map-became-the-home-page.md) · [All articles](../index.md)
 

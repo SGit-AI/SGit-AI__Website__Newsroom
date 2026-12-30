@@ -156,6 +156,8 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#what-su
 
 ### Continued by
 
+- [RiskMandate in one picture: the brief for the next version](riskmandate-in-one-picture.md) One picture that you drop into Claude or ChatGPT. It interviews you about what your agent can do, and you leave with its licence to operate.
+- [A skill is a picture: version, review and signature in one file that you can drop into a chat](a-skill-is-a-picture.md) What does it do, who made it, which version, and what did somebody find who read it? A skill for your agent, in one signed picture that explains itself.
 - [A card that explains itself: the pictures that ChatGPT made, and what eight agents found in them](a-card-that-explains-itself.md) Five lines on a picture tell an agent how to read the message in it. ChatGPT made three such cards, and eight new agents tried ours and its own.
 - [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](a-picture-that-is-also-a-zip.md) A picture program starts at the front, and a ZIP program at the end. So one file can be both. We tried it with 15 ZIP readers, and with Shakespeare.
 - [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](what-can-a-picture-tell-an-agent.md) We make our pictures with a program. So where can we leave a clue for the agent that gets one, and what survives the trip?

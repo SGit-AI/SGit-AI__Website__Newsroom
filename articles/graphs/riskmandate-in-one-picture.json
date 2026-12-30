@@ -1,0 +1,145 @@
+{
+  "slug": "riskmandate-in-one-picture",
+  "teaser": "One picture that you drop into Claude or ChatGPT. It interviews you about what your agent can do, and you leave with its licence to operate.",
+  "topics": [
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "RiskMandate should start with one picture that any agent can turn into an interview, and end with a licence to operate that the person wrote.",
+  "nodes": [
+    {
+      "id": "kpi",
+      "label": "People with a licence",
+      "kind": "claim",
+      "summary": "The number that counts."
+    },
+    {
+      "id": "starter",
+      "label": "The starter picture",
+      "kind": "artefact",
+      "summary": "The interview, the list and the examples."
+    },
+    {
+      "id": "abp",
+      "label": "The ABP",
+      "kind": "concept",
+      "summary": "What the agent can do."
+    },
+    {
+      "id": "lto",
+      "label": "The licence to operate",
+      "kind": "concept",
+      "summary": "What you want from it."
+    },
+    {
+      "id": "gap",
+      "label": "The gap",
+      "kind": "question",
+      "summary": "What it can do and you do not want."
+    },
+    {
+      "id": "ask",
+      "label": "What could happen",
+      "kind": "method",
+      "summary": "The interview starts there."
+    },
+    {
+      "id": "unknown",
+      "label": "Not known",
+      "kind": "concept",
+      "summary": "A good answer."
+    },
+    {
+      "id": "runs",
+      "label": "Eleven runs",
+      "kind": "example",
+      "summary": "They changed the sentence and the small print."
+    }
+  ],
+  "edges": [
+    {
+      "from": "kpi",
+      "to": "starter",
+      "rel": "leads-to"
+    },
+    {
+      "from": "starter",
+      "to": "ask",
+      "rel": "leads-to"
+    },
+    {
+      "from": "ask",
+      "to": "gap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "abp",
+      "to": "gap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "lto",
+      "to": "gap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "abp",
+      "to": "unknown",
+      "rel": "leads-to"
+    },
+    {
+      "from": "starter",
+      "to": "runs",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-skill-is-a-picture",
+      "sixteen-policies-sixteen-pictures",
+      "give-your-agents-a-licence"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A rule in words stops nothing by itself",
+      "why": "What does a licence stop?"
+    },
+    {
+      "text": "What the person writes decides what happens.",
+      "why": "Why did we change the sentence?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "rm9-front.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm9-front.webp",
+      "caption": "Drop this one into your agent. The file is on the page linked below. Drawings made with GPT Image 2.6."
+    },
+    {
+      "file": "rm9-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm9-map.webp",
+      "caption": "The ABP says what the agent can do. The licence says what you want. The interview is in the middle.",
+      "kind": "1600"
+    },
+    {
+      "file": "rm9-screens.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm9-screens.webp",
+      "caption": "The same interview as a page, with a made-up mail helper.",
+      "kind": "1600"
+    },
+    {
+      "file": "rm9-licence.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm9-licence.webp",
+      "caption": "The licence of a made-up mail helper. Behind the picture there is a ZIP with the same as data."
+    },
+    {
+      "file": "rm9-three.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/rm9-three.webp",
+      "caption": "Three fronts, and the same content below. B is the one that we send.",
+      "kind": "1600"
+    }
+  ]
+}

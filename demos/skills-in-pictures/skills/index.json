@@ -1,0 +1,160 @@
+{
+ "format": "skill-in-a-picture index, trial 1",
+ "made": "2026-12-29T23:46:23Z",
+ "key": "5e56 c1b6 e511 a0f7 8d93",
+ "key_note": "a key made for these five pictures; its private half was not kept",
+ "skills": [
+  {
+   "name": "open-a-skill-picture",
+   "by": "newsroom.sgit.ai",
+   "version": "0.1.0",
+   "source": "newsroom.sgit.ai, made for this",
+   "licence": "Apache-2.0, Copyright 2026 Dinis Cruz",
+   "for": "The first one to get. It looks at the other skill pictures, tells you what is in them, and installs one only after your yes.",
+   "uses": [
+    "one Python program, that you can read",
+    "reads the picture, writes one new folder",
+    "no network"
+   ],
+   "asks": [
+    "tell you what a skill uses, before it installs",
+    "wait for your yes, for each version",
+    "say what it did not check"
+   ],
+   "found": [
+    "Tried on about 50 damaged and hostile pictures. What two rounds of review found was changed.",
+    "A list of programs does not show everything that can run."
+   ],
+   "files": 4,
+   "programs": [
+    "scripts/skillpic.py"
+   ],
+   "tree": "c42ff608f596a973a6107478c8e1c31f4f07b6779d1c2d1078c7a12c5988135e",
+   "review_sha256": "62398fe7e50403ee064e9689205dc436c0cc336da05a903d7a3d3c5bb2283c38",
+   "size": 231102,
+   "sha256": "696925a699bacfa7efd504c7e39085aaa67d4943dc6508fe09925bb0ad56def9",
+   "thumb": 782
+  },
+  {
+   "name": "sgit",
+   "by": "newsroom.sgit.ai",
+   "version": "0.2.0",
+   "source": "the sgit skill of our team, written again for sgit-ai 0.27.0",
+   "licence": "Apache-2.0, Copyright 2026 Dinis Cruz",
+   "for": "Your agent opens, changes and sends encrypted vaults: folders with versions, that the server can not read.",
+   "uses": [
+    "installs one package, with its version",
+    "the sgit program, and its server",
+    "a vault key and a token, that you give it"
+   ],
+   "asks": [
+    "look at the changes before each commit",
+    "ask before it sends something",
+    "never write a key in the chat"
+   ],
+   "found": [
+    "Making a vault prints its key into the record of the chat.",
+    "sgit keeps the key and the token in the folder of the vault, not encrypted."
+   ],
+   "files": 2,
+   "programs": [],
+   "tree": "08264a460502d4f3e9d27bd1ca599534f8a2af3e1b235b98f29a5b249dc72ebe",
+   "review_sha256": "09164c433ff991bffe67ea704f5ebc4884cc22ece07d3997ae832732edcb93fe",
+   "size": 231128,
+   "sha256": "74c7dbfff4bad94af9843e886490682f5994f2f9e39a5773e96b4d661fda84ee",
+   "thumb": 764
+  },
+  {
+   "name": "webapp-testing",
+   "by": "Anthropic",
+   "version": "commit 719bc4d, 2026-12-22",
+   "source": "https://github.com/anthropics/skills, commit 719bc4d770751e89b8937629f83a2f87bcdef070, folder skills/webapp-testing",
+   "licence": "Apache-2.0, see LICENSE.txt inside",
+   "for": "Your agent opens a web app on your computer in a real browser, clicks on it, takes pictures, and reads what went wrong.",
+   "uses": [
+    "a shell, to start the server of your app",
+    "a browser with Playwright",
+    "writes pictures and logs"
+   ],
+   "asks": [
+    "run a script with --help, and not read its code first",
+    "write its own test programs, and run them"
+   ],
+   "found": [
+    "The helper does not show what a server prints, so its errors stay hidden.",
+    "It does not say how to install the browser."
+   ],
+   "files": 6,
+   "programs": [
+    "examples/console_logging.py",
+    "examples/element_discovery.py",
+    "examples/static_html_automation.py",
+    "scripts/with_server.py"
+   ],
+   "tree": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3",
+   "review_sha256": "d549912151edd50c20612155aba8eb3eeed518e0f897a8ce57a2dbf82f39520e",
+   "size": 230251,
+   "sha256": "978ffd61f797fec7de227a95b843cacc6684d79a4c794c0b9bf0d2915f0e30e5",
+   "thumb": 770
+  },
+  {
+   "name": "grilling",
+   "by": "Matt Pocock",
+   "version": "1.3.2, commit 558baad, 2026-12-28",
+   "source": "https://github.com/mattpocock/skills, commit 558baad362af1352fb24c7998d758ba15ed8d581, folder skills/productivity/grilling. The LICENSE is from the top of that repository.",
+   "licence": "MIT, Copyright (c) 2026 Matt Pocock",
+   "for": "Your agent interviews you about a plan, round by round, until both of you understand it in the same way.",
+   "uses": [
+    "no programs: it is only words",
+    "other agents, to look for facts"
+   ],
+   "asks": [
+    "keep asking until each question is closed",
+    "give its own answer with each question, so a quick yes takes it",
+    "do nothing before you confirm"
+   ],
+   "found": [
+    "There is no limit on the number of rounds. You can say stop.",
+    "A quick yes takes the answer of the agent."
+   ],
+   "files": 3,
+   "programs": [],
+   "tree": "e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150",
+   "review_sha256": "3e23a5ff8a1eae5dae339f46bbe94a0d401540a3c3664051614c3fe2c2fe6069",
+   "size": 225513,
+   "sha256": "0a2c4ffbc86cc9a9b385b1b401f70d161f69d935a730390548574f0763af1313",
+   "thumb": 764
+  },
+  {
+   "name": "systematic-debugging",
+   "by": "Jesse Vincent",
+   "version": "7.1.0, commit 522986d, 2026-12-11",
+   "source": "https://github.com/obra/superpowers, commit 522986dabe61efd8bee711a6ffe30df679cf6195, folder skills/systematic-debugging. The LICENSE is from the top of that repository.",
+   "licence": "MIT, Copyright (c) 2025 Jesse Vincent",
+   "for": "Your agent looks for the cause of a bug before it changes anything, and stops to talk after three fixes that failed.",
+   "uses": [
+    "runs your tests, one by one, with a shell script",
+    "reads your code, and changes it"
+   ],
+   "asks": [
+    "give no fix before it knows the cause",
+    "keep to the steps when you are in a hurry",
+    "write a test that fails first"
+   ],
+   "found": [
+    "find-polluter.sh says \"all tests clean\" when the file was already there, and when no test could start.",
+    "It points to two other skills that are not here."
+   ],
+   "files": 7,
+   "programs": [
+    "condition-based-waiting-example.ts",
+    "find-polluter.sh"
+   ],
+   "tree": "e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316",
+   "review_sha256": "d1e12b91858933f01739810814a811d2a718634c1f508393c5d9c917be775d80",
+   "size": 241739,
+   "sha256": "a4040046b223dcb8378dc9d6baea801b5213fb437a97dfc36fa4b983b667036a",
+   "thumb": 782
+  }
+ ]
+}

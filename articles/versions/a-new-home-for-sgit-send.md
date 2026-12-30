@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-29 | minor | 1,489 | +26 / −0 words; 1 changed, 1 added, 0 removed paragraphs | this release | [what changed](a-new-home-for-sgit-send/v1.1.0.md) · [current](../a-new-home-for-sgit-send.md) |
+| **v1.1.0** | 2026-12-29 | minor | 1,489 | +26 / −0 words; 1 changed, 1 added, 0 removed paragraphs | [`1209c0c5c`](https://github.com/SGit-AI/SGit-AI__Website/commit/1209c0c5ca290ad6c29d1464347363c40f5bf487) | [what changed](a-new-home-for-sgit-send/v1.1.0.md) · [current](../a-new-home-for-sgit-send.md) |
 | **v1.0.0** | 2026-12-29 | published | 1,463 | first published | [`53252d03e`](https://github.com/SGit-AI/SGit-AI__Website/commit/53252d03ededc6bf2062ddf7acdc9bf14daacc3d) |  |
 
 [← Back to the article](../a-new-home-for-sgit-send.md) · [All articles](../index.md)

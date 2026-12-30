@@ -1,0 +1,129 @@
+{
+  "slug": "a-skill-is-a-picture",
+  "teaser": "What does it do, who made it, which version, and what did somebody find who read it? A skill for your agent, in one signed picture that explains itself.",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "A skill should arrive with its version, licence, review and signature in the same file, on a front that a person can read and an agent can explain.",
+  "nodes": [
+    {
+      "id": "skill",
+      "label": "A skill is a folder",
+      "kind": "concept",
+      "summary": "Text and programs for an agent."
+    },
+    {
+      "id": "missing",
+      "label": "What came with it?",
+      "kind": "question",
+      "summary": "Version, origin, review."
+    },
+    {
+      "id": "picture",
+      "label": "A skill in a picture",
+      "kind": "artefact",
+      "summary": "A PNG that is also a ZIP."
+    },
+    {
+      "id": "review",
+      "label": "The review is inside",
+      "kind": "concept",
+      "summary": "It names the hash of the files."
+    },
+    {
+      "id": "found",
+      "label": "Two of ours had to change",
+      "kind": "claim",
+      "summary": "The old sgit skill, and the importer."
+    },
+    {
+      "id": "opener",
+      "label": "The skill that opens the others",
+      "kind": "artefact",
+      "summary": "It looks, tells, asks and installs."
+    },
+    {
+      "id": "yes",
+      "label": "One yes, one version",
+      "kind": "method",
+      "summary": "A new version needs a new yes."
+    },
+    {
+      "id": "home",
+      "label": "A place for skills",
+      "kind": "question",
+      "summary": "Where each file came from."
+    }
+  ],
+  "edges": [
+    {
+      "from": "skill",
+      "to": "missing",
+      "rel": "leads-to"
+    },
+    {
+      "from": "missing",
+      "to": "picture",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "review",
+      "rel": "leads-to"
+    },
+    {
+      "from": "review",
+      "to": "found",
+      "rel": "leads-to"
+    },
+    {
+      "from": "picture",
+      "to": "opener",
+      "rel": "leads-to"
+    },
+    {
+      "from": "opener",
+      "to": "yes",
+      "rel": "leads-to"
+    },
+    {
+      "from": "yes",
+      "to": "home",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "skill-behaviour-policy",
+      "the-label-and-the-parcel",
+      "a-picture-that-is-also-a-zip"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A signature is not a safe skill.",
+      "why": "What does a signature say?"
+    },
+    {
+      "text": "One yes is for one version.",
+      "why": "What did you agree to?"
+    }
+  ],
+  "figures": [
+    {
+      "file": "skp-wall.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/skp-wall.webp",
+      "caption": "The first five. Each picture has the whole skill in it. Drawings made with Nano Banana Pro.",
+      "kind": "2000"
+    },
+    {
+      "file": "skp-anat.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/skp-anat.webp",
+      "caption": "The front is for you, and the rest is for your agent and for the checks.",
+      "kind": "1600"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ date: 2026-12-29
 author: Dinis Cruz
 author_url: /about/index.html
 summary: SGit Send started as a way to send a file that we can't read. Then it got keys, signatures, letters, pictures that explain themselves, and agents that can use all of it. So who do we compete with now? I see seven areas, and there are good tools in each of them. We looked at thirteen, and none of them has all seven. This is the map, corrected after a review, with what is live and what is on trial.
-version: v0.15.13
+version: v999.0.0
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, competitive-landscape, venn, encryption, pki, provenance, signatures, agents, open-source, sovereignty, webxdc, keybase, docusign, c2pa, positioning, article
 status: published
@@ -12,11 +12,11 @@ status: published
 
 !shot sc-venn.webp | images/ | Seven areas, some tools that are good at each one, and us in the middle. Made with Nano Banana 3. | 1700 | figure
 
-> **Corrected on 29 December.** The team of SGit Send reviewed this article, and [the review](https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/) found real mistakes. Then we checked the review too. 29 marks in the table are different now: 26 are about the other tools, and in three we had given ourselves too much. Some sentences said more about us than we have, and they are corrected below.
+> **Corrected on 29 December.** The team of SGit Send reviewed this article, and [the review](https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/) found real mistakes. Then we checked the review too. 30 marks in the table are different now: 27 are about the other tools, and in three we had given ourselves too much. Some sentences said more about us than we have, and they are corrected below. The last of the 30, Nextcloud and origin, came one release later, with what SGit Send can open since version 0.2.52.
 
 ## In short {#in-short}
 
-- **SGit Send is not only a way to send a file any more.** A picture can now say what it is, who it is from, and what to do with it. Our letters and debriefs do, and a normal file picture has no signature.
+- **SGit Send is not only a way to send a file any more.** A picture can now say what it is, who it is from, and what to do with it. Our letters and debriefs do. A normal file picture is signed only when it is for one person whose key you swapped with.
 - **I see seven circles:** send it, keys, origin, approve, explains itself, agents, and open.
 - **Each circle has good tools,** and some of them are far ahead of us in their part.
 - **None of the thirteen that we looked at has all seven.** Delta Chat, with its mini apps, has six of them, and Docusign has five.
@@ -60,7 +60,7 @@ The same table in words:
 - **Bitwarden Send.** Main: send it, open. A part, or on trial: agents.
 - **Volta Notes.** Main: send it, agents. A part, or on trial: open.
 - **passwd.page.** Main: send it, agents, open.
-- **Nextcloud.** Main: send it, open. A part, or on trial: keys, approve, agents.
+- **Nextcloud.** Main: send it, open. A part, or on trial: keys, origin, approve, agents.
 - **Proton Drive.** Main: send it. A part, or on trial: keys, origin, open.
 - **Keybase.** Main: send it, keys, origin. A part, or on trial: open.
 - **Sigstore.** Main: origin, open. A part, or on trial: keys, approve, agents.
@@ -70,9 +70,10 @@ The same table in words:
 
 The first version of this table was not fair to the others. We had read the main pages, and left empty what we didn't see there. The review went to the page of each maker, with the words for each mark. [All of it is here](https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/), also as data.
 
-We checked its 243 quotes against their pages, and 238 are there word for word. The other five are on pages that a script can't read, and we found the same facts somewhere else from the same makers. In three places our mark was not the one of the review, because we used the same rule for everybody, and the reviewer then agreed with us:
+We checked its 243 quotes against their pages, and 238 are there word for word. The other five are on pages that a script can't read, and we found the same facts somewhere else from the same makers. In a few places our mark was not the one of the review, because we used the same rule for everybody, and the reviewer then agreed with us:
 
 - **Delta Chat, origin: a part.** Each message is signed, and the proof is checked inside the app. Proton Drive has a part for the same thing.
+- **Nextcloud, origin: a part.** With LibreSign, an app that others make for it, a signed PDF says who signed. We had given Docusign and Tresorit a part for the same thing.
 - **Docusign, explains itself: empty.** It is a page on their service, and we don't count that for any tool. With the summary that it makes for the signer, somebody else would give it a part.
 - **SGit Send, send it: on trial.** The two free ways to send are on trial.
 
@@ -93,14 +94,14 @@ The difference is where it lives. In Delta Chat, both people use the same messen
 These are different pictures, and no single one does all seven. You can open each of them now:
 
 - **1. Send it.** [A file or a folder](https://send.sgit.ai/send/) in a picture, up to 20 MB, or through your own Google Drive, up to 100 MB. [A secret](https://send.sgit.ai/secret/share/) in a picture. [Vaults](https://send.sgit.ai/vaults/) for things that change.
-- **2. Keys.** [Your key as a picture](https://send.sgit.ai/keys/), [contacts](https://send.sgit.ai/contacts/), one number to compare, and personas in your browser.
+- **2. Keys.** [Your key as a picture](https://send.sgit.ai/keys/), [contacts](https://send.sgit.ai/contacts/), one number to compare, and personas in your browser. You can keep a persona in your own Google Drive too, but [read this first](https://send.sgit.ai/learn/security/): that file has the keys, and it is not encrypted. Google can read it, and so can whoever gets into your Google account.
 - **3. Origin.** [A letter](https://send.sgit.ai/learn/what-a-letter-proves/) shows who signed it, and [a page here](https://newsroom.sgit.ai/demos/who-signed-this-picture/index.html) reads who signed a photo.
 - **4. Approve.** [The parcel](https://newsroom.sgit.ai/demos/picture-parcel/index.html) keeps each approval. It is an experiment, the files in it are not encrypted, and what it is worth in law is a question for a lawyer. And [the signing page](https://newsroom.sgit.ai/demos/sign-a-document/index.html) has a chain of who vouches for whom.
 - **5. It explains itself.** [The debriefs of our own team](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/debriefs/), and [the ZIP with a viewer](https://newsroom.sgit.ai/demos/a-zip-with-a-viewer/index.html).
 - **6. Agents.** [A page for them](https://send.sgit.ai/agents/send/), [sentences to give to yours](https://send.sgit.ai/skills/), and [test agents](https://send.sgit.ai/test-agents/) to try it with.
 - **7. Open.** [The code](https://api.send.sgit.ai/) is Apache 2.0, our texts are CC BY, and you can run your own server.
 
-All of it is beta. SGit Send has [a page with every feature and its status](https://send.sgit.ai/about/reality/), and more of them say "trial" there than "shipped". The keys of people and the agents are on trial too. Numbers 4 and 5 are on this site and on the site of our team, and the next step is to bring them into SGit Send.
+All of it is beta. SGit Send has [a page with every feature and its status](https://send.sgit.ai/about/reality/), and more of them say "trial" there than "shipped". The keys of people and the agents are on trial too. Number 5 started on this site, and since version 0.2.52 SGit Send [opens such a picture](https://send.sgit.ai/open/) too: a signed one with several files, and it says who signed it. It is signed, and not encrypted. The approvals of number 4 are still on this site.
 
 ## Why the seventh circle matters {#open}
 
@@ -157,4 +158,4 @@ I would not start with those words for somebody who has a file to send. What tha
 - Delta Chat, [the help page](https://delta.chat/en/help), and webxdc, [the home page](https://webxdc.org/).
 - A2A, [the specification](https://a2a-protocol.org/latest/specification/), on files and signed cards.
 - Proton, [open source](https://proton.me/community/open-source) and [trusted keys](https://proton.me/support/address-verification).
-- SGit Send, [what exists](https://send.sgit.ai/about/reality/), read on 29 December 2026 at version 0.2.48.
+- SGit Send, [what exists](https://send.sgit.ai/about/reality/), read on 29 December 2026 at version 0.2.53.
