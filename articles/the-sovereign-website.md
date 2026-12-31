@@ -150,6 +150,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-sovereign-website
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](seven-circles-and-one-picture.md) Send, keys, origin, approve, explains itself, agents, open: a map of seven areas, who is good at each one, and the part that we have in all of them.
 - [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](keep-exploring-while-we-rebuild.md) An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.
 - [Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites](partners-sell-the-agents-build.md) A film for creative agencies, and the same partner offer for freelancers and anyone who wants to earn from making websites.

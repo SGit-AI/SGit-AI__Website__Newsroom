@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-31 | minor | 2,020 | +13 / −3 words; 3 changed, 0 added, 0 removed paragraphs | this release | [what changed](just-a-chat-against-the-defaults/v1.1.0.md) · [current](../just-a-chat-against-the-defaults.md) |
+| **v1.1.0** | 2026-12-31 | minor | 2,020 | +13 / −3 words; 3 changed, 0 added, 0 removed paragraphs | [`c796595b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/c796595b85750e6111150986af37242ba333064a) | [what changed](just-a-chat-against-the-defaults/v1.1.0.md) · [current](../just-a-chat-against-the-defaults.md) |
 | **v1.0.0** | 2026-12-30 | published | 2,010 | first published | [`aca9d4f5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/aca9d4f5b7f3c11220ee5b9930fa2c42a7f58fca) |  |
 
 [← Back to the article](../just-a-chat-against-the-defaults.md) · [All articles](../index.md)

@@ -155,6 +155,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#each-o
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](what-riskmandate-ai-taught-us.md) RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.
 - [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md) What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.
 

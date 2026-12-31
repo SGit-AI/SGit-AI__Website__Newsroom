@@ -129,6 +129,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-in
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](the-junior-myth.md) AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.
 - [A newsroom for decisions: why a big market for what we are building with PrompTugal.news is inside companies, where reporters, editors, historians and translators for each audience turn local facts into situational awareness for the people who decide](newsroom-for-decisions.md) A newsroom for decisions: the reporters, historians and translators in our agent teams belong inside companies, turning local facts into awareness.
 - [The Venn of a follow-up: why good ideas are not copied, why a good conversation rarely leads anywhere, and why that is my problem to fix, not theirs](the-venn-of-a-follow-up.md) Seeing an idea is not enough to copy it, and good conversations rarely lead anywhere: five circles must overlap. My job is to make it easy to help.

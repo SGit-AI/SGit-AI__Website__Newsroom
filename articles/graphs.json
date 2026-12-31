@@ -55,6 +55,274 @@
   ],
   "articles": [
     {
+      "slug": "wrapped-2026",
+      "title": "Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/wrapped-2026.html",
+      "markdown": "https://newsroom.sgit.ai/articles/wrapped-2026.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/wrapped-2026.webp",
+      "teaser": "520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "year-in-review",
+        "sgit-send",
+        "sgit",
+        "riskmandate",
+        "agent-teams",
+        "strategy",
+        "wardley-maps",
+        "open-source",
+        "article"
+      ],
+      "links_out": [
+        "what-riskmandate-ai-taught-us",
+        "from-send-to-sgit",
+        "my-knee-score-next-steps",
+        "google-as-the-data-store",
+        "send-with-no-server-of-ours",
+        "move-the-qr-code-not-the-key",
+        "send-0-2-the-first-release",
+        "the-site-factory-works",
+        "not-a-straight-line",
+        "the-intersection",
+        "ten-days-at-web-summit",
+        "promptugal-strategy",
+        "the-cell-is-the-unit",
+        "the-sovereign-website",
+        "each-one-builds-the-other",
+        "why-i-love-wardley-maps",
+        "the-agent-team-as-it-runs",
+        "stopping-a-hundred-agents",
+        "start-stop-slow-down",
+        "the-conductors-are-conducting",
+        "the-first-licences-to-operate",
+        "types-seats-and-sessions",
+        "we-run-on-issues-now",
+        "four-accounts-one-list",
+        "six-days-of-github-issues",
+        "the-image-is-the-invitation",
+        "my-article-became-the-rules",
+        "two-years-in-the-opposite"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "wr-cover.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-cover.webp",
+          "caption": "A year as one path, from an envelope to a picture with a key. Made with Nano Banana 3.",
+          "kind": "figure"
+        },
+        {
+          "file": "wr-numbers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-numbers.webp",
+          "caption": "The year, counted from public repositories and from this site.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-pulse.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-pulse.webp",
+          "caption": "Commits by month in the public repositories. A darker cell is a busier month for that group.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-tries.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-tries.webp",
+          "caption": "The same wish, four times: what each try was, and what it taught us.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-themes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-themes.webp",
+          "caption": "Ten themes, by their share of each month. Darker means a bigger share.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-fits.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-fits.webp",
+          "caption": "How one product led to the next.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-map-feb.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-map-feb.webp",
+          "caption": "February and March: one product, with our server under it.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-map-dec.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-map-dec.webp",
+          "caption": "December: several products, on parts that they share and on things that everybody has.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-agents.webp",
+          "caption": "Six steps in how I work with agents.",
+          "kind": "1600"
+        },
+        {
+          "file": "wr-hands.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/wr-hands.webp",
+          "caption": "In January two thirds of the commits have my name. In December, 14 of 39,678 do.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "wrapped-2026",
+        "teaser": "520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "In 2026 one app for sending a file became a set of products on shared parts, and running agents by hand became teams that run.",
+        "nodes": [
+          {
+            "id": "file",
+            "label": "One encrypted file",
+            "kind": "example",
+            "summary": "SG/Send, first commit on 8 February."
+          },
+          {
+            "id": "sgit",
+            "label": "Vaults and sgit",
+            "kind": "artefact",
+            "summary": "Sending a folder needed versions, so we copied Git."
+          },
+          {
+            "id": "news",
+            "label": "This newsroom",
+            "kind": "artefact",
+            "summary": "785 articles since 17 August."
+          },
+          {
+            "id": "rm",
+            "label": "RiskMandate",
+            "kind": "artefact",
+            "summary": "Behaviour policies for agents, from June."
+          },
+          {
+            "id": "summit",
+            "label": "Web Summit",
+            "kind": "example",
+            "summary": "Six people and around 250 agent names."
+          },
+          {
+            "id": "teams",
+            "label": "Teams of agents",
+            "kind": "claim",
+            "summary": "They wake, onboard and review each other."
+          },
+          {
+            "id": "drive",
+            "label": "Your own Drive",
+            "kind": "example",
+            "summary": "A knee score needed private storage."
+          },
+          {
+            "id": "send",
+            "label": "SGit Send",
+            "kind": "artefact",
+            "summary": "The picture is the envelope."
+          },
+          {
+            "id": "middle",
+            "label": "Own less of the middle",
+            "kind": "claim",
+            "summary": "Shared parts, and things that everybody has."
+          },
+          {
+            "id": "use",
+            "label": "Usage first",
+            "kind": "claim",
+            "summary": "What I take into 2027."
+          }
+        ],
+        "edges": [
+          {
+            "from": "file",
+            "to": "sgit",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sgit",
+            "to": "news",
+            "rel": "leads-to"
+          },
+          {
+            "from": "news",
+            "to": "rm",
+            "rel": "leads-to"
+          },
+          {
+            "from": "summit",
+            "to": "teams",
+            "rel": "leads-to"
+          },
+          {
+            "from": "rm",
+            "to": "teams",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sgit",
+            "to": "send",
+            "rel": "leads-to"
+          },
+          {
+            "from": "drive",
+            "to": "send",
+            "rel": "leads-to"
+          },
+          {
+            "from": "teams",
+            "to": "send",
+            "rel": "leads-to"
+          },
+          {
+            "from": "send",
+            "to": "middle",
+            "rel": "leads-to"
+          },
+          {
+            "from": "middle",
+            "to": "use",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "from-send-to-sgit",
+            "send-0-2-the-first-release",
+            "each-one-builds-the-other",
+            "we-run-on-issues-now",
+            "v0-14-in-numbers"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It was live on 13 February, five days after the first commit.",
+            "why": "How fast the first try was."
+          },
+          {
+            "text": "My pace didn't go up a hundred times.",
+            "why": "What the number of commits does and doesn't say."
+          },
+          {
+            "text": "In February I was the messenger.",
+            "why": "The start of the change in how I work with agents."
+          }
+        ]
+      }
+    },
+    {
       "slug": "what-a-default-session-can-do",
       "title": "What a default session can do, and what surprises people: a threat model for ChatGPT and Claude",
       "date": "2026-12-30",
@@ -829,7 +1097,9 @@
         "each-one-builds-the-other",
         "capabilities-in-context"
       ],
-      "links_in": [],
+      "links_in": [
+        "wrapped-2026"
+      ],
       "figures": [
         {
           "file": "pm-cover.webp",
@@ -2070,6 +2340,7 @@
         "a-policy-for-every-skill"
       ],
       "links_in": [
+        "wrapped-2026",
         "what-riskmandate-ai-taught-us",
         "sixteen-policies-sixteen-pictures"
       ],
@@ -6405,6 +6676,7 @@
         "here-are-my-keys"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-what-we-learned",
         "here-are-my-keys",
         "one-person-many-identities"
@@ -7205,6 +7477,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "the-cloud-is-the-message",
@@ -7405,6 +7678,7 @@
         "start-with-the-use-case"
       ],
       "links_in": [
+        "wrapped-2026",
         "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
@@ -8973,6 +9247,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "wrapped-2026",
         "each-one-builds-the-other",
         "six-days-of-github-issues",
         "dear-github-a-key-for-every-agent",
@@ -9675,6 +9950,7 @@
         "a-check-in-for-every-account"
       ],
       "links_in": [
+        "wrapped-2026",
         "six-days-of-github-issues",
         "four-accounts-one-list",
         "a-qr-code-for-copy-and-paste"
@@ -11558,6 +11834,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-what-we-learned",
         "send-it-to-somebody",
         "we-run-on-issues-now",
@@ -13997,6 +14274,7 @@
         "a-key-for-every-person"
       ],
       "links_in": [
+        "wrapped-2026",
         "a-secret-in-a-picture-interview",
         "the-image-is-the-invitation",
         "a-qr-code-for-copy-and-paste"
@@ -14798,6 +15076,7 @@
         "sending-three-gigabytes"
       ],
       "links_in": [
+        "wrapped-2026",
         "send-it-to-somebody",
         "where-send-fits",
         "storage-you-sign-in-with",
@@ -20164,6 +20443,7 @@
         "the-knee-club"
       ],
       "links_in": [
+        "wrapped-2026",
         "what-my-knee-score-can-see-in-your-google-account",
         "fork-my-knee-score"
       ],
@@ -27685,6 +27965,7 @@
         "omkneehealth-go-to-market"
       ],
       "links_in": [
+        "wrapped-2026",
         "send-with-no-server-of-ours",
         "synthetic-users-are-qa",
         "the-economics-of-a-health-cell",
@@ -29851,6 +30132,7 @@
         "inside-the-predictions-2027-vault"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-in-numbers",
         "a-factory-for-makers",
         "my-knee-score-next-steps",
@@ -34457,6 +34739,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "wrapped-2026",
         "riskmandate-in-one-picture",
         "each-one-builds-the-other",
         "sign-with-one-of-your-identities",
@@ -36310,6 +36593,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "wrapped-2026",
         "hierarchy-is-not-power",
         "gemini-on-a-workspace-account",
         "a-home-a-cell-and-a-workplace",
@@ -41336,6 +41620,7 @@
         "a-holacracy-of-agents"
       ],
       "links_in": [
+        "wrapped-2026",
         "rattle-debriefed",
         "a-check-in-for-every-account",
         "hierarchy-is-not-power",
@@ -46117,6 +46402,7 @@
         "promptugal-news-the-newsroom-we-ran"
       ],
       "links_in": [
+        "wrapped-2026",
         "learning-is-not-a-passive-sport",
         "government-the-school",
         "the-conductors-are-conducting",
@@ -51687,6 +51973,7 @@
         "start-with-an-interview"
       ],
       "links_in": [
+        "wrapped-2026",
         "seven-circles-and-one-picture",
         "keep-exploring-while-we-rebuild",
         "partners-sell-the-agents-build",
@@ -59908,6 +60195,7 @@
         "where-assist-becomes-execute"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-what-we-learned",
         "a-talk-made-overnight",
         "sane-small-and-controlled",
@@ -60473,6 +60761,7 @@
         "a-crm-for-us-and-our-agents"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-in-numbers",
         "the-junior-myth",
         "a-home-a-cell-and-a-workplace",
@@ -62100,6 +62389,7 @@
         "where-to-invest-in-sgit"
       ],
       "links_in": [
+        "wrapped-2026",
         "the-junior-myth",
         "newsroom-for-decisions",
         "the-venn-of-a-follow-up",
@@ -62298,6 +62588,7 @@
         "ci-behaviour-policies"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-in-numbers",
         "five-predictions-on-a-wardley-map",
         "hire-people-to-lead-the-agents",
@@ -67556,6 +67847,7 @@
         "meetscribe"
       ],
       "links_in": [
+        "wrapped-2026",
         "v0-14-in-numbers",
         "generation-zx",
         "we-already-live-there",
@@ -104290,6 +104582,7 @@
         "generation-z-developers-again"
       ],
       "links_in": [
+        "wrapped-2026",
         "villager-services-for-explorer-coders"
       ],
       "figures": [
@@ -120241,6 +120534,7 @@
         "the-agent-team-as-it-runs"
       ],
       "links_in": [
+        "wrapped-2026",
         "sending-three-gigabytes",
         "the-sgit-server-factory",
         "simple-on-top-of-years",
@@ -129505,6 +129799,7 @@
         "judo-for-small-countries"
       ],
       "links_in": [
+        "wrapped-2026",
         "a-pa-for-my-attention",
         "the-expert-founders",
         "every-link-points-back",
@@ -130798,6 +131093,7 @@
         "where-the-vault-keys-live"
       ],
       "links_in": [
+        "wrapped-2026",
         "a-trusted-brand-is-a-record",
         "which-person-answers-for-it",
         "two-years-in-the-opposite",
@@ -145019,6 +145315,7 @@
         "the-identity-we-wanted-to-give-the-agents"
       ],
       "links_in": [
+        "wrapped-2026",
         "the-conductors-are-conducting",
         "a-book-for-one-reader",
         "the-man-behind-the-curtain",

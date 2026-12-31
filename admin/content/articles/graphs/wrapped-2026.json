@@ -1,0 +1,147 @@
+{
+ "slug": "wrapped-2026",
+ "teaser": "520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps",
+ "topics": [
+  "startups-and-strategy",
+  "agents-and-policy",
+  "vaults-and-method"
+ ],
+ "core_idea": "In 2026 one app for sending a file became a set of products on shared parts, and running agents by hand became teams that run.",
+ "nodes": [
+  {
+   "id": "file",
+   "label": "One encrypted file",
+   "kind": "example",
+   "summary": "SG/Send, first commit on 8 February."
+  },
+  {
+   "id": "sgit",
+   "label": "Vaults and sgit",
+   "kind": "artefact",
+   "summary": "Sending a folder needed versions, so we copied Git."
+  },
+  {
+   "id": "news",
+   "label": "This newsroom",
+   "kind": "artefact",
+   "summary": "785 articles since 17 August."
+  },
+  {
+   "id": "rm",
+   "label": "RiskMandate",
+   "kind": "artefact",
+   "summary": "Behaviour policies for agents, from June."
+  },
+  {
+   "id": "summit",
+   "label": "Web Summit",
+   "kind": "example",
+   "summary": "Six people and around 250 agent names."
+  },
+  {
+   "id": "teams",
+   "label": "Teams of agents",
+   "kind": "claim",
+   "summary": "They wake, onboard and review each other."
+  },
+  {
+   "id": "drive",
+   "label": "Your own Drive",
+   "kind": "example",
+   "summary": "A knee score needed private storage."
+  },
+  {
+   "id": "send",
+   "label": "SGit Send",
+   "kind": "artefact",
+   "summary": "The picture is the envelope."
+  },
+  {
+   "id": "middle",
+   "label": "Own less of the middle",
+   "kind": "claim",
+   "summary": "Shared parts, and things that everybody has."
+  },
+  {
+   "id": "use",
+   "label": "Usage first",
+   "kind": "claim",
+   "summary": "What I take into 2027."
+  }
+ ],
+ "edges": [
+  {
+   "from": "file",
+   "to": "sgit",
+   "rel": "leads-to"
+  },
+  {
+   "from": "sgit",
+   "to": "news",
+   "rel": "leads-to"
+  },
+  {
+   "from": "news",
+   "to": "rm",
+   "rel": "leads-to"
+  },
+  {
+   "from": "summit",
+   "to": "teams",
+   "rel": "leads-to"
+  },
+  {
+   "from": "rm",
+   "to": "teams",
+   "rel": "leads-to"
+  },
+  {
+   "from": "sgit",
+   "to": "send",
+   "rel": "leads-to"
+  },
+  {
+   "from": "drive",
+   "to": "send",
+   "rel": "leads-to"
+  },
+  {
+   "from": "teams",
+   "to": "send",
+   "rel": "leads-to"
+  },
+  {
+   "from": "send",
+   "to": "middle",
+   "rel": "leads-to"
+  },
+  {
+   "from": "middle",
+   "to": "use",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "from-send-to-sgit",
+   "send-0-2-the-first-release",
+   "each-one-builds-the-other",
+   "we-run-on-issues-now",
+   "v0-14-in-numbers"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "It was live on 13 February, five days after the first commit.",
+   "why": "How fast the first try was."
+  },
+  {
+   "text": "My pace didn't go up a hundred times.",
+   "why": "What the number of commits does and doesn't say."
+  },
+  {
+   "text": "In February I was the messenger.",
+   "why": "The start of the change in how I work with agents."
+  }
+ ]
+}

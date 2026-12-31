@@ -207,6 +207,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#prompt
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [A factory for makers: selling the workflows we build for one farmer to the many farmers and craftsmen who already have products and customers, open source and Creative Commons, with sovereignty and no lock-in, so we never become the next middleman](a-factory-for-makers.md) The workflows we build for one olive oil farmer can serve many farmers and craftsmen: open source, sovereign, copy it, we run it or we build it, no lock-in.
 - [My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it](my-knee-score-next-steps.md) My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.

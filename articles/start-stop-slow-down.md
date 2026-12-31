@@ -93,6 +93,7 @@ Agents & policy[This article as a graph →](graphs.md#start-stop-slow-down)
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [Learning is not a passive sport: AI gives us two new abilities, to capture knowledge and to shape training to each person, and the ones who engage, people and companies, are the ones who change](learning-is-not-a-passive-sport.md) AI can make learning more engaged, not passive: capture knowledge, shape training to each person, and build paths into hybrid roles.
 - [Government as the school: a conversation with civil servants at Black Hat about using AI to do more, not to cut people, about entry jobs that can finally be interesting, and why cheaper onboarding and handover make the public-service deal stronger than ever](government-the-school.md) Civil servants at Black Hat see AI as a way to do more, not cut people. Why government should be the school for the next generation, now that handover is cheap.
 - [The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less](the-conductors-are-conducting.md) How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.

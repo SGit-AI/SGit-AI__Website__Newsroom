@@ -124,6 +124,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#ten-da
 
 ### Continued by
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [v0.14 in numbers, and what we wrote about: 430 articles and 408 releases in sixty days](v0-14-in-numbers.md) 430 articles in sixty days, in five parts, with a place to start in each one, and the numbers behind them.
 - [Generation ZX: the two generations at the start of something, Gen Z beginning their careers and Gen X not ready to stop, why I think they will build the next companies, and why those companies will be led by talent, not capital](generation-zx.md) Gen Z starting their careers, Gen X not ready to stop: why I think these two will build many of the next companies, led by talent, not capital.
 - [We already live there: a reply to Vijoy Pandey's two predictions and three wishes for 2027, how our agent teams already coordinate across accounts, owners and companies, the lessons that made it work, and the parts of his wishes we have not reached](we-already-live-there.md) A reply to Vijoy Pandey's 2027 wishes: our agent teams already coordinate across accounts, people and companies, by contract, not negotiation.

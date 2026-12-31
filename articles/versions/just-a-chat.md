@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-31 | minor | 1,995 | +124 / −23 words; 6 changed, 2 added, 1 removed paragraphs | this release | [what changed](just-a-chat/v1.2.0.md) · [current](../just-a-chat.md) |
+| **v1.2.0** | 2026-12-31 | minor | 1,995 | +124 / −23 words; 6 changed, 2 added, 1 removed paragraphs | [`c796595b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/c796595b85750e6111150986af37242ba333064a) | [what changed](just-a-chat/v1.2.0.md) · [current](../just-a-chat.md) |
 | **v1.1.0** | 2026-12-30 | minor | 1,894 | +125 / −0 words; 1 changed, 3 added, 0 removed paragraphs | [`aca9d4f5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/aca9d4f5b7f3c11220ee5b9930fa2c42a7f58fca) | [what changed](just-a-chat/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 1,769 | first published | [`192c7cc04`](https://github.com/SGit-AI/SGit-AI__Website/commit/192c7cc047c333c8cde470a40d60c5687a0011c6) |  |
 

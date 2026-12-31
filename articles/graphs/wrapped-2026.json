@@ -1,0 +1,211 @@
+{
+  "slug": "wrapped-2026",
+  "teaser": "520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps",
+  "topics": [
+    "startups-and-strategy",
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "In 2026 one app for sending a file became a set of products on shared parts, and running agents by hand became teams that run.",
+  "nodes": [
+    {
+      "id": "file",
+      "label": "One encrypted file",
+      "kind": "example",
+      "summary": "SG/Send, first commit on 8 February."
+    },
+    {
+      "id": "sgit",
+      "label": "Vaults and sgit",
+      "kind": "artefact",
+      "summary": "Sending a folder needed versions, so we copied Git."
+    },
+    {
+      "id": "news",
+      "label": "This newsroom",
+      "kind": "artefact",
+      "summary": "785 articles since 17 August."
+    },
+    {
+      "id": "rm",
+      "label": "RiskMandate",
+      "kind": "artefact",
+      "summary": "Behaviour policies for agents, from June."
+    },
+    {
+      "id": "summit",
+      "label": "Web Summit",
+      "kind": "example",
+      "summary": "Six people and around 250 agent names."
+    },
+    {
+      "id": "teams",
+      "label": "Teams of agents",
+      "kind": "claim",
+      "summary": "They wake, onboard and review each other."
+    },
+    {
+      "id": "drive",
+      "label": "Your own Drive",
+      "kind": "example",
+      "summary": "A knee score needed private storage."
+    },
+    {
+      "id": "send",
+      "label": "SGit Send",
+      "kind": "artefact",
+      "summary": "The picture is the envelope."
+    },
+    {
+      "id": "middle",
+      "label": "Own less of the middle",
+      "kind": "claim",
+      "summary": "Shared parts, and things that everybody has."
+    },
+    {
+      "id": "use",
+      "label": "Usage first",
+      "kind": "claim",
+      "summary": "What I take into 2027."
+    }
+  ],
+  "edges": [
+    {
+      "from": "file",
+      "to": "sgit",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sgit",
+      "to": "news",
+      "rel": "leads-to"
+    },
+    {
+      "from": "news",
+      "to": "rm",
+      "rel": "leads-to"
+    },
+    {
+      "from": "summit",
+      "to": "teams",
+      "rel": "leads-to"
+    },
+    {
+      "from": "rm",
+      "to": "teams",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sgit",
+      "to": "send",
+      "rel": "leads-to"
+    },
+    {
+      "from": "drive",
+      "to": "send",
+      "rel": "leads-to"
+    },
+    {
+      "from": "teams",
+      "to": "send",
+      "rel": "leads-to"
+    },
+    {
+      "from": "send",
+      "to": "middle",
+      "rel": "leads-to"
+    },
+    {
+      "from": "middle",
+      "to": "use",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "from-send-to-sgit",
+      "send-0-2-the-first-release",
+      "each-one-builds-the-other",
+      "we-run-on-issues-now",
+      "v0-14-in-numbers"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "It was live on 13 February, five days after the first commit.",
+      "why": "How fast the first try was."
+    },
+    {
+      "text": "My pace didn't go up a hundred times.",
+      "why": "What the number of commits does and doesn't say."
+    },
+    {
+      "text": "In February I was the messenger.",
+      "why": "The start of the change in how I work with agents."
+    }
+  ],
+  "figures": [
+    {
+      "file": "wr-cover.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-cover.webp",
+      "caption": "A year as one path, from an envelope to a picture with a key. Made with Nano Banana 3.",
+      "kind": "figure"
+    },
+    {
+      "file": "wr-numbers.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-numbers.webp",
+      "caption": "The year, counted from public repositories and from this site.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-pulse.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-pulse.webp",
+      "caption": "Commits by month in the public repositories. A darker cell is a busier month for that group.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-tries.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-tries.webp",
+      "caption": "The same wish, four times: what each try was, and what it taught us.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-themes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-themes.webp",
+      "caption": "Ten themes, by their share of each month. Darker means a bigger share.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-fits.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-fits.webp",
+      "caption": "How one product led to the next.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-map-feb.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-map-feb.webp",
+      "caption": "February and March: one product, with our server under it.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-map-dec.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-map-dec.webp",
+      "caption": "December: several products, on parts that they share and on things that everybody has.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-agents.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-agents.webp",
+      "caption": "Six steps in how I work with agents.",
+      "kind": "1600"
+    },
+    {
+      "file": "wr-hands.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/wr-hands.webp",
+      "caption": "In January two thirds of the commits have my name. In December, 14 of 39,678 do.",
+      "kind": "1600"
+    }
+  ]
+}

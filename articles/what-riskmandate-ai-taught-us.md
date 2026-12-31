@@ -155,6 +155,10 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#what-r
 - [Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send](each-one-builds-the-other.md) RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md) ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.
 
+### Continued by
+
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 783 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=783)

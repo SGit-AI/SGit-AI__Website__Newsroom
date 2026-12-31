@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-93 articles, newest first.
+94 articles, newest first.
 
 ## December 2026
 
+- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](../../articles/wrapped-2026.md), 2026-12-31, 10 min.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](../../articles/just-a-chat-against-the-defaults.md), 2026-12-30, 8 min.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](../../articles/just-a-chat.md), 2026-12-30, 8 min.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](../../articles/capabilities-in-context.md), 2026-12-30, 9 min.

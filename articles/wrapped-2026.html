@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom</title>
+<meta name="description" content="On 8 February I made the first commit of an app that sends one encrypted file. On 31 December there are 520 public repositories that we could count, 90,679 commits from this year, 785 articles, and teams of agents that run every day. This is the year in numbers and in maps: the four tries that led to SGit Send, the themes of this newsroom month by month, how each product fed the next one, two Wardley maps, and how I went from carrying messages between agents to working with teams that wake, onboard and review each other.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/wrapped-2026.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/wrapped-2026.html">
+<meta property="og:title" content="Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom">
+<meta property="og:description" content="On 8 February I made the first commit of an app that sends one encrypted file. On 31 December there are 520 public repositories that we could count, 90,679 commits from this year, 785 articles, and teams of agents that run every day. This is the year in numbers and in maps: the four tries that led to SGit Send, the themes of this newsroom month by month, how each product fed the next one, two Wardley maps, and how I went from carrying messages between agents to working with teams that wake, onboard and review each other.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/wrapped-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/wrapped-2026.jpg">
+<link rel="alternate" type="text/markdown" href="wrapped-2026.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom", "headline": "Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom", "description": "On 8 February I made the first commit of an app that sends one encrypted file. On 31 December there are 520 public repositories that we could count, 90,679 commits from this year, 785 articles, and teams of agents that run every day. This is the year in numbers and in maps: the four tries that led to SGit Send, the themes of this newsroom month by month, how each product fed the next one, two Wardley maps, and how I went from carrying messages between agents to working with teams that wake, onboard and review each other.", "url": "https://newsroom.sgit.ai/articles/wrapped-2026.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai/about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps</p>
+ <h1>Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-31 &middot; <a href="versions/wrapped-2026.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.27</a> &middot; <span class="chip">year-in-review</span><span class="chip">sgit-send</span><span class="chip">sgit</span><span class="chip">riskmandate</span><span class="chip">agent-teams</span><span class="chip">strategy</span><span class="chip">wardley-maps</span><span class="chip">open-source</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">94 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> On 8 February I made the first commit of an app that sends one encrypted file. On 31 December there are 520 public repositories that we could count, 90,679 commits from this year, 785 articles, and teams of agents that run every day. This is the year in numbers and in maps: the four tries that led to SGit Send, the themes of this newsroom month by month, how each product fed the next one, two Wardley maps, and how I went from carrying messages between agents to working with teams that wake, onboard and review each other.</em></p>
+<figure class="shot" data-shot="wr-cover.webp" data-dir="images/" data-alt="A year as one path, from an envelope to a picture with a key. Made with Nano Banana 3." data-kind="figure"><figcaption>A year as one path, from an envelope to a picture with a key. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>It started with one file.</b> On 8 February I made the first commit of SG/Send, an app that sends an encrypted file. The year ends with SGit Send, where a picture carries the file and the key can be a QR code. It took four tries.</li>
+<li><b>520 public repositories that we could count,</b> in 12 accounts and organisations on GitHub. 212 of them are the home of one agent, and 71 belong to an agile cell.</li>
+<li><b>A commit on 360 of the 365 days.</b> And 492 of those repositories started in November and December.</li>
+<li><b>785 articles in this newsroom,</b> from 17 August to 30 December. The themes changed, and they fed each other.</li>
+<li><b>From carrying messages to a team that runs.</b> In February I moved each brief by hand. In December agents wake each other, get onboarded, have a licence, and share one list of issues.</li>
+<li><b>The strategy, in one line:</b> own less of the middle. A file in a picture needs no server of ours, and each part that we share serves several products.</li>
+</ul>
+<h2 id="numbers">The year in numbers</h2>
+<p>The work is in public, so an agent could count it. It read the history of each public repository that it could list, and counted each commit once.</p>
+<figure class="shot" data-shot="wr-numbers.webp" data-dir="images/" data-alt="The year, counted from public repositories and from this site." data-kind="1600"><figcaption>The year, counted from public repositories and from this site.</figcaption></figure>
+<p>Many of the commits are the agents' own records: a message, a hand-over, a status. A big number says that a lot of work went through. It doesn't say that anybody uses the result. For several of these products we don't count use, or the numbers are small, and I have <a href="what-riskmandate-ai-taught-us.html">written about that</a> too.</p>
+<h2 id="pulse">The pulse</h2>
+<p>There are five days in the year without a commit: 1 January, 5 and 7 February, 16 May and 30 August. The size changed a lot. All of September has 422 commits, and December has 39,678. My pace didn't go up a hundred times. What changed is that the agents write down what they do, in repositories of their own.</p>
+<figure class="shot" data-shot="wr-pulse.webp" data-dir="images/" data-alt="Commits by month in the public repositories. A darker cell is a busier month for that group." data-kind="1600"><figcaption>Commits by month in the public repositories. A darker cell is a busier month for that group.</figcaption></figure>
+<p>You can read the year in it. January has the libraries that I build on, and infographics. SG/Send and sgit carry the first half. In the summer the briefs turn to risk, and RiskMandate, VoiceDebrief and the sgit site start. In October this newsroom takes the energy. In November it is Web Summit, PrompTugal and the websites. In December it is the agent teams.</p>
+<h2 id="tries">Four tries at sending something</h2>
+<figure class="shot" data-shot="wr-tries.webp" data-dir="images/" data-alt="The same wish, four times: what each try was, and what it taught us." data-kind="1600"><figcaption>The same wish, four times: what each try was, and what it taught us.</figcaption></figure>
+<p><b>The first try was SG/Send.</b> The browser encrypts, the server stores what it can't read, and the key is never sent. It was live on 13 February, five days after the first commit. We had paying customers in March, and then: "Users buy credits, test once, and don't come back." It was <a href="from-send-to-sgit.html">a platform without a workflow that needed it</a>.</p>
+<p><b>The second try became something else.</b> To send a folder, you need versions. So in March we copied Git, with everything encrypted before it leaves the machine, and that became <a href="https://sgit.ai/">sgit</a>. This is the try that stayed. Vaults hold our articles, our agents' messages and our apps.</p>
+<p><b>The third try was the first idea with the new name.</b> In October send.sgit.ai went live, on the same kind of server. Every new sender needed an access key from us, by hand.</p>
+<p><b>The fourth try changed the question.</b> A <a href="my-knee-score-next-steps.html">knee score</a> needed a private place for health answers, and we put them in <a href="google-as-the-data-store.html">the person's own Google Drive</a>. If that works for health, it works for a file. So <a href="send-with-no-server-of-ours.html">Send could run with no server of ours</a>. Then <a href="move-the-qr-code-not-the-key.html">the QR code took the key out of the link</a>, and the picture became the envelope. <a href="send-0-2-the-first-release.html">The first release</a> came on Christmas Day. <a href="https://send.sgit.ai/">SGit Send</a> is a beta. For now it does this:</p>
+<ul>
+<li>A secret or a file inside a picture, up to 20 MB, with no account.</li>
+<li>A bigger file through your own Drive, up to 100 MB.</li>
+<li>A letter that is signed, and that only one person can open.</li>
+<li>A small transfer through our server, with an access key. This is what is left of the first try.</li>
+</ul>
+<p>It is a year of work to get to something that you can explain in one sentence: here is a picture, and here is its key.</p>
+<h2 id="themes">The themes</h2>
+<figure class="shot" data-shot="wr-themes.webp" data-dir="images/" data-alt="Ten themes, by their share of each month. Darker means a bigger share." data-kind="1600"><figcaption>Ten themes, by their share of each month. Darker means a bigger share.</figcaption></figure>
+<p>Four things stand out for me:</p>
+<ul>
+<li><b>Governing agents is the constant.</b> Policies, licences and insurance are in 31% of the articles in October and November, and 28% in December.</li>
+<li><b>Websites had their month.</b> 42% of November, after Web Summit, when <a href="the-site-factory-works.html">the site factory started to work</a>.</li>
+<li><b>Running agent teams went from 8% to 25%,</b> when we went from a few agents to many.</li>
+<li><b>SGit Send and health came in December,</b> together, because one gave the other its storage.</li>
+</ul>
+<p>Ideas also come back. The data room and the vault were named in the briefs of February, before the features that made them. Personas come from The Cyber Boardroom, and personalised news from MyFeeds. Both are paused, and <a href="not-a-straight-line.html">the thinking stayed</a>.</p>
+<p>That is what this newsroom is for. I speak into my phone, an agent checks it against the record, and the idea has a page, a date and a link. The next idea can then stand on it. From October to December there was a new article on 80 of the 92 days, and that steady pulse is what lets an idea change in public.</p>
+<h2 id="feeds">How one thing feeds the next</h2>
+<figure class="shot" data-shot="wr-fits.webp" data-dir="images/" data-alt="How one product led to the next." data-kind="1600"><figcaption>How one product led to the next.</figcaption></figure>
+<p>From the outside this can look like too many projects. From the inside, each one is the customer of another one:</p>
+<ul>
+<li><b>sgit came from sending a folder,</b> and this newsroom keeps <a href="the-intersection.html">its media and its demos</a> in vaults.</li>
+<li><b>The newsroom helped RiskMandate.</b> Where to keep the key of a vault had been open for six months. Here we needed it badly enough to <a href="not-a-straight-line.html">solve it in two days</a>.</li>
+<li><b>Web Summit gave us PrompTugal.</b> <a href="ten-days-at-web-summit.html">Six people and around 250 agents</a> ran a newsroom for ten days, and <a href="promptugal-strategy.html">PrompTugal</a> now covers Portugal.</li>
+<li><b>Agile cells gave us websites.</b> <a href="the-cell-is-the-unit.html">The cell is the unit</a>: a small team for one piece of work. A <a href="the-sovereign-website.html">sovereign website</a> is one of the things that a cell can make.</li>
+<li><b>SGit Send and RiskMandate <a href="each-one-builds-the-other.html">build each other</a>.</b> A policy travels as a picture, and the team that makes the pictures works under a policy.</li>
+</ul>
+<h2 id="maps">Two maps</h2>
+<p>I use Wardley maps to see the game that I am in. The top is what a person sees. The right is what everybody already has.</p>
+<figure class="shot" data-shot="wr-map-feb.webp" data-dir="images/" data-alt="February and March: one product, with our server under it." data-kind="1600"><figcaption>February and March: one product, with our server under it.</figcaption></figure>
+<p>In February everything went through a server that we had to run. It held other people's files, even if we couldn't read them. There was one product, so each part served only that one.</p>
+<figure class="shot" data-shot="wr-map-dec.webp" data-dir="images/" data-alt="December: several products, on parts that they share and on things that everybody has." data-kind="1600"><figcaption>December: several products, on parts that they share and on things that everybody has.</figcaption></figure>
+<p>By December the map had three changes:</p>
+<ol>
+<li><b>The bottom moved to other people.</b> Pictures, QR codes, the browser, your own Drive and GitHub are there already. A file that we never hold is a file that we don't have to protect.</li>
+<li><b>The middle is shared.</b> Keys, vaults, cells and licences each serve more than one product. When one of them gets better, several products do.</li>
+<li><b>The top got wider.</b> With a shared middle, a new product is a smaller step. That is how health and news could start so late in the year.</li>
+</ol>
+<p>This is the innovate, leverage and commoditise pattern that I like so much in <a href="why-i-love-wardley-maps.html">Wardley maps</a>. We build the new part ourselves, and we lean on what is already everywhere.</p>
+<h2 id="agents">From running agents by hand to teams that run</h2>
+<figure class="shot" data-shot="wr-agents.webp" data-dir="images/" data-alt="Six steps in how I work with agents." data-kind="1600"><figcaption>Six steps in how I work with agents.</figcaption></figure>
+<p>This is the part of the year that changed my own work.</p>
+<p><b>In February I was the messenger.</b> A voice memo became a brief, an agent did the work, and I carried the answer to the next one. It worked: agents wrote 38% of the app's commits in February, and <a href="from-send-to-sgit.html">over 85% from September</a>.</p>
+<figure class="shot" data-shot="wr-hands.webp" data-dir="images/" data-alt="In January two thirds of the commits have my name. In December, 14 of 39,678 do." data-kind="1600"><figcaption>In January two thirds of the commits have my name. In December, 14 of 39,678 do.</figcaption></figure>
+<p>This figure is the change in one picture. In March I made 970 commits with my own name, and it was a busy month. In December I made 14. I am as busy as I was. What I do now is talk, read, decide and say yes or no.</p>
+<p><b>In October the agents got a clock.</b> <a href="the-agent-team-as-it-runs.html">Twelve agents</a>, each with a brief and a behaviour policy, and a conductor that ran them four times a day.</p>
+<p><b>In November we found the limits.</b> Around 250 agent names, 224 sessions, and more than 60 working at once. So we had to learn <a href="stopping-a-hundred-agents.html">to stop</a>, and <a href="start-stop-slow-down.html">to slow down</a>: one sentence took us from 560 wakes a day to 76.</p>
+<p><b>In December they became an organisation.</b> <a href="the-conductors-are-conducting.html">Messages replaced timers</a>. A maestro looks after the conductors of an account. A new agent goes through joiners, movers and leavers, as a person does, and it gets <a href="the-first-licences-to-operate.html">a licence to operate</a> before it works. On 5 December a count of our public repositories found <a href="types-seats-and-sessions.html">about 390 seats and 250 types of role</a>.</p>
+<p><b>And then they got a shared memory.</b> <a href="we-run-on-issues-now.html">We run on issues now</a>. <a href="four-accounts-one-list.html">Four accounts</a>, with AI from two companies, read the same list, and the one who makes something doesn't review it.</p>
+<p>It works really well, and it is work. Agents have gone past each other, a stop order has arrived late, and <a href="six-days-of-github-issues.html">the list of issues grew faster than the work</a>. Each of those changed how we do it. What I look for now is the point where I stop being the queue.</p>
+<h2 id="open">In the open</h2>
+<p>The repositories in these numbers are public. What we create here is Apache 2.0 for the code, and CC BY 4.0 for the texts, the formats and the pictures. So you can read how it was made, take it, and change it.</p>
+<p>The open part also helped us. An article about <a href="the-image-is-the-invitation.html">a QR code as an invitation</a> became something that ChatGPT built. <a href="my-article-became-the-rules.html">Another article became the rules</a> that the agents of SGit Send read before a task. And when we get something wrong, <a href="https://newsroom.sgit.ai/about/corrections.html">the correction</a> has a date too.</p>
+<h2 id="next">What I take into 2027</h2>
+<ul>
+<li><b>Usage first.</b> We have built a lot. The next step is people who use it, and who tell us what doesn't work.</li>
+<li><b>Own less of the middle.</b> Your picture, your Drive, your repository, your key.</li>
+<li><b>Teams that need less of me.</b> The agents run at a regular pace now. I want to decide what matters, and not carry messages.</li>
+<li><b>Keep the pulse.</b> Write it down, with a date, and let the idea change.</li>
+</ul>
+<p>I said in October that <a href="two-years-in-the-opposite.html">my two years with AI were the opposite of burning out</a>. This year I have been as productive as I have ever been, and it has been an amazing one. Thank you to everybody who tried something, sent a comment, or told me that it didn't work.</p>
+<p>If you want to try one thing from this year, <a href="https://send.sgit.ai/">open SGit Send</a> and put a message in a picture for somebody.</p>
+<h2 id="sources">How we counted</h2>
+<ul>
+<li><b>My voice memo of 31 December 2026</b> asked for this article, with the maps and the themes.</li>
+<li><b>Repositories:</b> the list that this site's agent could read on 31 December 2026, and those that our own articles name. The list stops at the 500 with the newer changes, so there can be more. By organisation or account: SovereignWebsite 314, PrompTugal 134, SovereignWeb-Site 24, SGit-AI 18, AgentiCCells 15, the-cyber-boardroom 5, owasp-sbot 3, VoiceDebrief 3, and one each in AgileCells, DinisCruz, Risk-Mandate and SHarness-AI. Each one has a commit from 2026. Private repositories are not in the numbers.</li>
+<li><b>Kinds:</b> by name. An agent's home has "Agent" in its name, and a cell's starts with "AgileCell". A home says that the role exists, and not that an agent runs there today.</li>
+<li><b>Commits:</b> those from 2026 in the main branch of each one, by commit id, by the date of the author. Five of the libraries and books are older than this year. Work on other branches isn't counted. For the SG/Send app this gives 4,434. An <a href="from-send-to-sgit.html">earlier count</a>, with the full log in October, had 4,476.</li>
+<li><b>Names on commits:</b> 63,273 say Claude, 3,061 my name, and 12,615 GitHub Actions and other automatic ones. The others are agents with names of their own. A session that I started by hand can commit as Claude too.</li>
+<li><b>Themes:</b> by tags and by words in the title, for 785 articles. One article can be in several themes, and 80 are in none.</li>
+<li><b>The maps</b> are our judgement. The order of the tries, and the names of the six steps, are too.</li>
+<li><b>The first half of the year</b> comes from the repositories and from articles that look back, because this newsroom started in August.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-31" topics="startups-and-strategy agents-and-policy vaults-and-method" title="Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Startups &amp; strategy</span><span class="tchip">Agents &amp; policy</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#wrapped-2026">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="what-riskmandate-ai-taught-us.html">What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to</a> <span class="dim">RiskMandate's website had good ideas and an amazing way to deliver them. It didn't have enough people who used it. What the record says, and what comes next.</span></li><li><a href="from-send-to-sgit.html">From sending a file to sgit: eight months of SG/Send, told by its own briefs and commits, and how a file-sharing service became encrypted version control and vaults</a> <span class="dim">Eight months of SG/Send, checked against its own briefs and commits: how file sharing became sgit and vaults, the pace, and what the market said.</span></li><li><a href="my-knee-score-next-steps.html">My Knee Score, the next steps: why we moved from SGit vaults to Google sign-in and Drive, what that removed, the user experience as the next problem, and a go-to-market that starts with people using it</a> <span class="dim">My Knee Score is live. We moved it from SGit vaults to Google sign-in and Drive; now the work is the experience, and the go-to-market is people using it.</span></li><li><a href="google-as-the-data-store.html">Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now</a> <span class="dim">Google as the data store: sign in with Google, keep data in the person's own Drive, run no backend, and state the limits plainly.</span></li><li><a href="send-with-no-server-of-ours.html">Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend</a> <span class="dim">The new send.sgit.ai encrypts in your browser and stores in your own Google Drive: no backend, no data of ours, a meter per use, and pages for agents.</span></li><li><a href="move-the-qr-code-not-the-key.html">Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know</a> <span class="dim">Take the key out of the # in SGit Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.</span></li><li><a href="send-0-2-the-first-release.html">Send has its first release: put a file, a folder or a password in a picture, and send it in any chat</a> <span class="dim">The first release of SGit Send: a file, a folder or a password goes in a picture. What it does, one real try, and what is missing.</span></li><li><a href="the-site-factory-works.html">The site factory works: three AgentiCCells sites made by hand, then one made by a commit in two minutes and thirty-nine seconds, live over https with a first version written by Claude Code, and the long list of what it took to make something that hard look easy</a> <span class="dim">Three AgentiCCells sites by hand, then one by a commit: live over https in 87 seconds, a first version by Claude Code at 159.</span></li><li><a href="not-a-straight-line.html">Not a straight line: working for RiskMandate by working on the newsroom, and why the thinking is never wasted</a> <span class="dim">Working on the newsroom solved RiskMandate's oldest problem in two days: progress is not a straight line, and the thinking is never wasted.</span></li><li><a href="the-intersection.html">The intersection: SGit, SHarness, Agent Behaviour Policies, RiskMandate and AgentiCCells as one stack of separate companies, now with real customers, real usage and real examples, one ladder of offers on every site, and a plan to align them all</a> <span class="dim">SGit, SHarness, ABP, RiskMandate and AgentiCCells as one stack of separate companies, with real usage and one ladder of offers on every site.</span></li><li><a href="ten-days-at-web-summit.html">Ten days at Web Summit: what six people and around 250 agents built between 3 and 13 November, in order, and the series of articles that will tell each part</a> <span class="dim">Six people and around 250 agents, ten days at Web Summit: what we built, in order, and the series that will tell it.</span></li><li><a href="promptugal-strategy.html">The strategy for PrompTugal.news, from its editor: revenue that pays journalists, contributors who keep earning from what they made, a newsroom that breaks news and is a source of data, Portuguese public data turned into feeds and APIs that people and LLMs can use, everything we make under Creative Commons, a London correspondent office, two languages, and Nieman Lab's 2027 predictions as the first example</a> <span class="dim">PrompTugal.news has one core principle: earn the revenue that pays its journalists, and release what it makes under Creative Commons for others to use.</span></li><li><a href="the-cell-is-the-unit.html">The cell is the unit: positioning AgentiCCells around small, focused cells, each with an objective, a deliverable and a behaviour policy, each with a page that sells it, a free recipe and three ways to get help, a catalogue that grows one need at a time, in each industry's own words, and why we should run our own work in cells first</a> <span class="dim">The cell is the unit of AgentiCCells: one focused job with an objective, a deliverable and a behaviour policy, each with a page that sells it.</span></li><li><a href="the-sovereign-website.html">The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline, a website you own, control, change and can run anywhere, the deliverables explained, the infographics to draw, five homepage designs to choose from, and the partner programme and examples that already prove it</a> <span class="dim">A pivot brief for agenticcells.ai: lead with sovereignty, show the deliverables, draw the infographics, and make five homepage designs.</span></li><li><a href="each-one-builds-the-other.html">Each one builds the other: RiskMandate made SGit Send possible, and now a policy can be a picture that you send</a> <span class="dim">RiskMandate is how we built SGit Send with agents, and now a policy can be a signed picture, with its hook and its licence inside. There is one to try.</span></li><li><a href="why-i-love-wardley-maps.html">Why I love Wardley maps: the best of ours, how I read one, and a map inside a map inside a map</a> <span class="dim">The best of our Wardley maps with their context, why the technique matters, one map read as a story, and a map inside a map inside a map.</span></li><li><a href="the-agent-team-as-it-runs.html">The agent team as it runs: one person, twelve agents, encrypted vaults, and a mailbox nobody sends from</a> <span class="dim">Twelve agents on dedicated accounts, encrypted vaults as the only memory, messages as files, a folder per person, and a mailbox nobody sends from.</span></li><li><a href="stopping-a-hundred-agents.html">Stopping a hundred agents: the Big Stop, the hand brake and the final hold at Web Summit, why pausing took seconds but hearing the order took up to an hour, what kept running anyway, and why a stop has to be a file every agent reads first</a> <span class="dim">Stopping a hundred agents at Web Summit: pausing took seconds, hearing the order took up to an hour, and a stop has to be a file every agent reads first.</span></li><li><a href="start-stop-slow-down.html">Start, stop, slow down: how I run a large team of agents and keep my hand on the brake, 8,027 commits in eighteen days, a big stop, a hand brake, 560 wakes a day cut to 76 with one sentence, 39 schedules changed in 30 seconds, three warnings from the seven-day limit handled, and 34 agents moved to a completely separate account in four hours, which is what sovereignty and resilience look like in practice</a> <span class="dim">How a large agent team is started, stopped, slowed and moved to an isolated account: eighteen days, 8,027 commits, one hand brake.</span></li><li><a href="the-conductors-are-conducting.html">The conductors are conducting: how two of our agent teams moved from timers to messages on 2 December, the tree that keeps forty agents' context small, and a panel of five agents that decides the routine asks so that I decide less</a> <span class="dim">How two of our agent teams moved from timers to messages, the tree that protects forty agents' context, and a panel that decides routine asks.</span></li><li><a href="the-first-licences-to-operate.html">The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for</a> <span class="dim">Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.</span></li><li><a href="types-seats-and-sessions.html">Types, seats and sessions: every agent role across our Sovereign Website repositories, as an org chart, with the agile cells that assemble them and the agents that serve more than one</a> <span class="dim">PrompTugal had 49 kinds of agent, not 77; across our repositories, about 250 role types, 58 cells and agents that serve several cells.</span></li><li><a href="we-run-on-issues-now.html">We run our work on issues now: how a day of talking became 209 public tasks that any agent can pick up, what closed on the first day, what went wrong, and what is coming to send.sgit.ai</a> <span class="dim">How a day of talking became 209 public issues that agents take and close, what went wrong, and what is coming to SGit Send.</span></li><li><a href="four-accounts-one-list.html">Four AI accounts, one list of issues: exactly how we work on send.sgit.ai, why GitHub shows 243 comments under my name when I wrote two, and what we need next</a> <span class="dim">Three Claude accounts, one ChatGPT account and one person build Send from one list of issues. How it works, and what gets in the way.</span></li><li><a href="six-days-of-github-issues.html">Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not</a> <span class="dim">Six days on a public list: 368 issues, 146 pull requests and a release. What works, what does not, and what waits for me.</span></li><li><a href="the-image-is-the-invitation.html">The image is the invitation: what ChatGPT built from my article on QR codes for copy and paste, an offline studio where a picture tells the person who receives it what it is, what to do and where to start, walked through view by view</a> <span class="dim">ChatGPT took our QR article and designed the envelope: cards whose art carries bytes and whose words say what arrived and how to open it.</span></li><li><a href="my-article-became-the-rules.html">My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found</a> <span class="dim">Eleven minutes from an article to rules that every agent reads, and five more until security found what was missing.</span></li><li><a href="two-years-in-the-opposite.html">Two years in, the opposite: an essay about burning out on AI that I could not buy, and why my two years of AI have been the most productive of my career</a> <span class="dim">An essay about burning out on AI that I could not buy, three paragraphs and a subscription; and why my two years of AI were the opposite.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 788 &middot; <a href="../for/make.html#r=788">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="just-a-chat-against-the-defaults.html">Just a chat, against the defaults</a> <span class="dim">30 Dec &middot; 8 min</span></li><li><a href="just-a-chat.html">Just a chat</a> <span class="dim">30 Dec &middot; 8 min</span></li><li><a href="capabilities-in-context.html">What your agent can do is not yet a risk</a> <span class="dim">30 Dec &middot; 9 min</span></li><li><a href="what-riskmandate-ai-taught-us.html">What riskmandate.ai taught us</a> <span class="dim">30 Dec &middot; 10 min</span></li><li><a href="i-talk-to-my-agents-from-the-website.html">I talk to my agents from the website, with a lane in a vault</a> <span class="dim">30 Dec &middot; 6 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="just-a-chat-against-the-defaults.html" rel="prev"><span class="dim">&larr; Older in this section</span>Just a chat, against the defaults</a><span></span></p><p class="small dim"><a href="../sections/building/index.html">All 94 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/wrapped-2026.jpg" download>wrapped-2026.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (80 of 150 characters): <span style="user-select:all">Wrapped 2026: from one encrypted file to teams of agents, in numbers and in maps</span></span><a href="banners/wrapped-2026.jpg" download><img class="lkit-cover" src="banners/wrapped-2026.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="wrapped-2026.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>
