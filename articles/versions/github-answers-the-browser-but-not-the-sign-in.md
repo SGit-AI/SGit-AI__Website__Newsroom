@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 1,680 | first published | this release | [current](../github-answers-the-browser-but-not-the-sign-in.md) |
+| **v1.0.0** | 2026-12-31 | published | 1,680 | first published | [`bffb28db0`](https://github.com/SGit-AI/SGit-AI__Website/commit/bffb28db074149f0eeeca49c785c836d9815af7a) | [current](../github-answers-the-browser-but-not-the-sign-in.md) |
 
 [← Back to the article](../github-answers-the-browser-but-not-the-sign-in.md) · [All articles](../index.md)
 

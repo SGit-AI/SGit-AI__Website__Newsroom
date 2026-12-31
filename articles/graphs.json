@@ -55,6 +55,178 @@
   ],
   "articles": [
     {
+      "slug": "pay-for-what-you-came-for",
+      "title": "Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/pay-for-what-you-came-for.html",
+      "markdown": "https://newsroom.sgit.ai/articles/pay-for-what-you-came-for.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/pay-for-what-you-came-for.webp",
+      "teaser": "We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed",
+      "topics": [
+        "startups-and-strategy",
+        "graphs-and-knowledge",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "business-model",
+        "pay-per-usage",
+        "billing",
+        "pricing",
+        "sgit-send",
+        "sellable-units",
+        "observability",
+        "semantic-graph",
+        "no-server",
+        "article"
+      ],
+      "links_out": [
+        "sign-in-and-bring-your-own-model",
+        "the-reading-account-as-built",
+        "sellable-units",
+        "paying-after-the-value"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "bu-two.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bu-two.webp",
+          "caption": "The bill of the machine, and the bill of the person. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "bu-ends.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bu-ends.webp",
+          "caption": "The same job, with four endings. The numbers are an example.",
+          "kind": "1600"
+        },
+        {
+          "file": "bu-jobs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bu-jobs.webp",
+          "caption": "One of the jobs in the first version, four levels deep. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "bu-know.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bu-know.webp",
+          "caption": "Three ways to know that a job is done, and how sure each one is.",
+          "kind": "1600"
+        },
+        {
+          "file": "bu-try.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/bu-try.webp",
+          "caption": "The draft of the page. The entries are made up, and nothing is paid.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "pay-for-what-you-came-for",
+        "teaser": "We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed",
+        "topics": [
+          "startups-and-strategy",
+          "graphs-and-knowledge",
+          "site-and-engineering"
+        ],
+        "core_idea": "Pay per usage can count the jobs that a person came for, made of steps and of other jobs, and charge the whole price only when the job worked.",
+        "nodes": [
+          {
+            "id": "machine",
+            "label": "The bill of the machine",
+            "kind": "example",
+            "summary": "Requests, gigabytes and tokens: a bad day costs more than a good one."
+          },
+          {
+            "id": "own",
+            "label": "Storage and model on your account",
+            "kind": "claim",
+            "summary": "There is no pile of technical costs to pass on."
+          },
+          {
+            "id": "job",
+            "label": "A job made of steps",
+            "kind": "claim",
+            "summary": "Each step costs a little, and the rest comes when it worked."
+          },
+          {
+            "id": "fractal",
+            "label": "Jobs inside jobs",
+            "kind": "claim",
+            "summary": "The price of the bigger job holds the parts."
+          },
+          {
+            "id": "file",
+            "label": "One file of jobs",
+            "kind": "artefact",
+            "summary": "Each website has its own list, with prices and what is on."
+          },
+          {
+            "id": "know",
+            "label": "How we know",
+            "kind": "claim",
+            "summary": "Seen here, left here, or the person says it."
+          },
+          {
+            "id": "page",
+            "label": "A page to click",
+            "kind": "artefact",
+            "summary": "One job, step by step, with made-up entries."
+          }
+        ],
+        "edges": [
+          {
+            "from": "machine",
+            "to": "job",
+            "rel": "leads-to"
+          },
+          {
+            "from": "own",
+            "to": "job",
+            "rel": "leads-to"
+          },
+          {
+            "from": "job",
+            "to": "fractal",
+            "rel": "leads-to"
+          },
+          {
+            "from": "job",
+            "to": "know",
+            "rel": "leads-to"
+          },
+          {
+            "from": "fractal",
+            "to": "file",
+            "rel": "leads-to"
+          },
+          {
+            "from": "file",
+            "to": "page",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sellable-units",
+            "paying-after-the-value",
+            "sign-in-and-bring-your-own-model",
+            "the-reading-account-as-built"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Half of the price only comes when you got what you came for.",
+            "why": "The rule in one line."
+          },
+          {
+            "text": "The bill itself stays in your browser.",
+            "why": "Who sees it."
+          }
+        ]
+      }
+    },
+    {
       "slug": "github-answers-the-browser-but-not-the-sign-in",
       "title": "GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token",
       "date": "2026-12-31",
@@ -286,6 +458,7 @@
         "ask-send-a-sidebar-that-works-with-the-page"
       ],
       "links_in": [
+        "pay-for-what-you-came-for",
         "github-answers-the-browser-but-not-the-sign-in",
         "ask-send-a-sidebar-that-works-with-the-page",
         "the-no-server-startup"
@@ -74946,6 +75119,7 @@
         "separate-ways-explained"
       ],
       "links_in": [
+        "pay-for-what-you-came-for",
         "it-was-not-ai-that-took-the-musicians-money",
         "promptugal-strategy",
         "a-teacher-and-agents-she-can-trust",
@@ -95652,6 +95826,7 @@
         "sixteen-notes-i-did-not-want-to-lose"
       ],
       "links_in": [
+        "pay-for-what-you-came-for",
         "the-top-up-came-after-the-value",
         "paid-by-the-read",
         "sellable-units",
@@ -122211,6 +122386,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "pay-for-what-you-came-for",
         "sign-in-and-bring-your-own-model",
         "we-run-on-issues-now",
         "send-with-no-server-of-ours",

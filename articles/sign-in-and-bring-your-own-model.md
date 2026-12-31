@@ -221,6 +221,7 @@ Startups & strategySite & engineeringVaults & method[This article as a graph →
 
 ### Continued by
 
+- [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md) We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](github-answers-the-browser-but-not-the-sign-in.md) A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](ask-send-a-sidebar-that-works-with-the-page.md) A sidebar for SGit Send where you ask, and the model works with the page. The brief: tools by page and persona, steps that open, Stop, Undo, and the key.
 - [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](the-no-server-startup.md) A blueprint for products with no server and no database of yours: static files, the user's own AI key and storage, and agents to build them.

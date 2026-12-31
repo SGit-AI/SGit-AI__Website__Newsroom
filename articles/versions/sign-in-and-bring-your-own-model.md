@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-31 | minor | 3,221 | +1,302 / −0 words; 3 changed, 51 added, 0 removed paragraphs | this release | [what changed](sign-in-and-bring-your-own-model/v1.1.0.md) · [current](../sign-in-and-bring-your-own-model.md) |
+| **v1.1.0** | 2026-12-31 | minor | 3,221 | +1,302 / −0 words; 3 changed, 51 added, 0 removed paragraphs | [`bffb28db0`](https://github.com/SGit-AI/SGit-AI__Website/commit/bffb28db074149f0eeeca49c785c836d9815af7a) | [what changed](sign-in-and-bring-your-own-model/v1.1.0.md) · [current](../sign-in-and-bring-your-own-model.md) |
 | **v1.0.0** | 2026-12-31 | published | 1,919 | first published | [`0fb6aa79b`](https://github.com/SGit-AI/SGit-AI__Website/commit/0fb6aa79bd65efbd3f0cdb2fe8d50a0ed2b792cf) |  |
 
 [← Back to the article](../sign-in-and-bring-your-own-model.md) · [All articles](../index.md)

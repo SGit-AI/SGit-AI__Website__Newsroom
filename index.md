@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.29 · 788 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 789 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](articles/github-answers-the-browser-but-not-the-sign-in.md), 2026-12-31, 7 min. A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused
+- [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](articles/pay-for-what-you-came-for.md), 2026-12-31, 8 min. We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 
 ## Five more
 
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), Engineering this newsroom, 2026-12-31, 14 min.
 - [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), Engineering this newsroom, 2026-12-31, 10 min.
 - [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), Agent security & behaviour policies, 2026-12-30, 10 min.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), Engineering this newsroom, 2026-12-30, 8 min.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), Engineering this newsroom, 2026-12-30, 8 min.
-- [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), Engineering this newsroom, 2026-12-30, 9 min.
 
 ## The last five days
 
-### Thursday 31 December 2026 (3 articles)
+### Thursday 31 December 2026 (4 articles)
 
+- Engineering this newsroom: [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](articles/pay-for-what-you-came-for.md), 8 min.
 - Engineering this newsroom: [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](articles/github-answers-the-browser-but-not-the-sign-in.md), 7 min.
 - Engineering this newsroom: [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 14 min.
 - Engineering this newsroom: [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), 10 min.
@@ -118,13 +119,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (96)
+### [Engineering this newsroom](sections/building/index.md) (97)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](articles/pay-for-what-you-came-for.md), 2026-12-31.
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](articles/github-answers-the-browser-but-not-the-sign-in.md), 2026-12-31.
 - [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 2026-12-31.
 - [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), 2026-12-31.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), 2026-12-30.
-- [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

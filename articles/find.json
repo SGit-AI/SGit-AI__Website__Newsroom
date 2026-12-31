@@ -41,7 +41,7 @@
     }
    ],
    "count": 261,
-   "secondary_count": 196,
+   "secondary_count": 197,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -178,7 +178,7 @@
      "why": "The founder answering ten hard questions about the company: what it does, and what it deliberately is not."
     }
    ],
-   "count": 175,
+   "count": 176,
    "secondary_count": 118,
    "series": [
     "startup-loop"
@@ -189,9 +189,9 @@
   "agents-and-policy": 485,
   "vaults-and-method": 182,
   "news-and-evidence": 132,
-  "startups-and-strategy": 337,
-  "graphs-and-knowledge": 60,
-  "site-and-engineering": 227
+  "startups-and-strategy": 338,
+  "graphs-and-knowledge": 61,
+  "site-and-engineering": 228
  },
  "vocabulary": [
   {
@@ -279,14 +279,14 @@
     ],
     [
      "observability",
-     7
+     8
     ],
     [
      "logs",
      2
     ]
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "prompt-injection",
@@ -1623,7 +1623,7 @@
    "absorbs": [
     [
      "pricing",
-     16
+     17
     ],
     [
      "economics",
@@ -1646,7 +1646,7 @@
      1
     ]
    ],
-   "count": 31
+   "count": 32
   },
   {
    "id": "wardley-maps",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   780,
+   781,
    "format"
   ],
   [
@@ -2497,7 +2497,7 @@
   ],
   [
    "billing",
-   5
+   6
   ],
   [
    "biosafety",
@@ -2649,7 +2649,7 @@
   ],
   [
    "business-model",
-   19
+   20
   ],
   [
    "business-models",
@@ -4981,7 +4981,7 @@
   ],
   [
    "no-server",
-   5
+   6
   ],
   [
    "non-competes",
@@ -5289,7 +5289,7 @@
   ],
   [
    "pay-per-usage",
-   1
+   2
   ],
   [
    "pay-per-use",
@@ -6081,10 +6081,14 @@
   ],
   [
    "sellable-units",
-   1
+   2
   ],
   [
    "selling",
+   1
+  ],
+  [
+   "semantic-graph",
    1
   ],
   [
@@ -6141,7 +6145,7 @@
   ],
   [
    "sgit-send",
-   13
+   14
   ],
   [
    "sgithub",
@@ -7431,7 +7435,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 683,
+   "analysis": 684,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7441,11 +7445,42 @@
   }
  },
  "raw_tags": {
-  "distinct": 1613,
-  "uses": 7273,
-  "singletons": 889
+  "distinct": 1614,
+  "uses": 7283,
+  "singletons": 888
  },
  "articles": {
+  "pay-for-what-you-came-for": {
+   "desk": "strategy",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Strategy & startups 5, next Agent security & policy 2",
+   "tags": [
+    "pricing",
+    "blast-radius"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1757,
+   "minutes": 8,
+   "headings": [
+    "In short",
+    "What the bill counts today",
+    "A job, and its steps",
+    "Jobs inside jobs",
+    "Every website has its own jobs",
+    "When has it worked?",
+    "The bill is also your history",
+    "We are not the first",
+    "Try it",
+    "What is still open",
+    "Sources"
+   ]
+  },
   "github-answers-the-browser-but-not-the-sign-in": {
    "desk": "security",
    "desk2": "news",

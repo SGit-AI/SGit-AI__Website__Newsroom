@@ -1,0 +1,104 @@
+{
+ "slug": "pay-for-what-you-came-for",
+ "teaser": "We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed",
+ "topics": [
+  "startups-and-strategy",
+  "graphs-and-knowledge",
+  "site-and-engineering"
+ ],
+ "core_idea": "Pay per usage can count the jobs that a person came for, made of steps and of other jobs, and charge the whole price only when the job worked.",
+ "nodes": [
+  {
+   "id": "machine",
+   "label": "The bill of the machine",
+   "kind": "example",
+   "summary": "Requests, gigabytes and tokens: a bad day costs more than a good one."
+  },
+  {
+   "id": "own",
+   "label": "Storage and model on your account",
+   "kind": "claim",
+   "summary": "There is no pile of technical costs to pass on."
+  },
+  {
+   "id": "job",
+   "label": "A job made of steps",
+   "kind": "claim",
+   "summary": "Each step costs a little, and the rest comes when it worked."
+  },
+  {
+   "id": "fractal",
+   "label": "Jobs inside jobs",
+   "kind": "claim",
+   "summary": "The price of the bigger job holds the parts."
+  },
+  {
+   "id": "file",
+   "label": "One file of jobs",
+   "kind": "artefact",
+   "summary": "Each website has its own list, with prices and what is on."
+  },
+  {
+   "id": "know",
+   "label": "How we know",
+   "kind": "claim",
+   "summary": "Seen here, left here, or the person says it."
+  },
+  {
+   "id": "page",
+   "label": "A page to click",
+   "kind": "artefact",
+   "summary": "One job, step by step, with made-up entries."
+  }
+ ],
+ "edges": [
+  {
+   "from": "machine",
+   "to": "job",
+   "rel": "leads-to"
+  },
+  {
+   "from": "own",
+   "to": "job",
+   "rel": "leads-to"
+  },
+  {
+   "from": "job",
+   "to": "fractal",
+   "rel": "leads-to"
+  },
+  {
+   "from": "job",
+   "to": "know",
+   "rel": "leads-to"
+  },
+  {
+   "from": "fractal",
+   "to": "file",
+   "rel": "leads-to"
+  },
+  {
+   "from": "file",
+   "to": "page",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "sellable-units",
+   "paying-after-the-value",
+   "sign-in-and-bring-your-own-model",
+   "the-reading-account-as-built"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "Half of the price only comes when you got what you came for.",
+   "why": "The rule in one line."
+  },
+  {
+   "text": "The bill itself stays in your browser.",
+   "why": "Who sees it."
+  }
+ ]
+}
