@@ -14,14 +14,14 @@ status: published
 
 ## In short {#in-short}
 
-- **The first step is live,** since [v0.2.65 of SGit Send](https://send.sgit.ai/versions/), on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. It has no model yet, and only a browser that is set up for Messages has it.
+- **The first step is live,** since [v0.2.65 of SGit Send](https://send.sgit.ai/versions/), on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. A model came on 31 December, as [a trial with your own OpenRouter account](/articles/sign-in-and-bring-your-own-model.html), and only a browser that is set up for Messages has it.
 - **[Press it yourself](https://newsroom.sgit.ai/demos/ask-send/index.html).** Three personas, four pages, twelve tools. There is no model in it, and the tools really act on the sample page.
 - **The model does what the website already allows.** It uses the same functions as the buttons, with the keys that I already have.
 - **Three things decide the tools:** what the page offers, what the persona may use, and what I switched on.
 - **You see each step,** you can open it, stop it, and undo what can be undone.
 - **For feedback the model writes a draft, and I press Send.**
 - **The panel should have an origin of its own.** Then the page can't read it, and it can't read the page. We tried this in a browser, and it can still talk to OpenRouter.
-- **This is a brief.** The work is [issue 933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), and none of it is in [SGit Send](https://send.sgit.ai/) today. An agent started on it this morning, and has [a drawing of a first version](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html) that only reads. It is a proposal of that agent, all made up, and I haven't chosen it. The design here is what can come after it.
+- **This is a brief.** The work is [issue 933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), and none of it was in [SGit Send](https://send.sgit.ai/) when I wrote this, on 30 December. An agent started on it that morning, and has [a drawing of a first version](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html) that only reads. It is a proposal of that agent, all made up, and I haven't chosen it. The design here is what can come after it.
 
 ## What is it for? {#why}
 

@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-94 articles, newest first.
+95 articles, newest first.
 
 ## December 2026
 
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](../../articles/sign-in-and-bring-your-own-model.md), 2026-12-31, 8 min.
 - [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](../../articles/wrapped-2026.md), 2026-12-31, 10 min.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](../../articles/just-a-chat-against-the-defaults.md), 2026-12-30, 8 min.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](../../articles/just-a-chat.md), 2026-12-30, 8 min.

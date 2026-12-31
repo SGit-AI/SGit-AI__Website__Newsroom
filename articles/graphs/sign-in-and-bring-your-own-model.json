@@ -1,0 +1,143 @@
+{
+  "slug": "sign-in-and-bring-your-own-model",
+  "teaser": "You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "When the person signs in with their own model account, key distribution and model costs leave our side, and pay per usage can charge for our work alone.",
+  "nodes": [
+    {
+      "id": "keys",
+      "label": "Handing out API keys",
+      "kind": "example",
+      "summary": "Our key, our server, or a key that we sell: each one put the bill or the data on our side."
+    },
+    {
+      "id": "stop",
+      "label": "VoiceDebrief stopped",
+      "kind": "example",
+      "summary": "Selling a key with a limit is reselling, and the terms do not allow it."
+    },
+    {
+      "id": "gap",
+      "label": "The gap of October",
+      "kind": "claim",
+      "summary": "The sign-in of OpenRouter documented no limit for a key."
+    },
+    {
+      "id": "signin",
+      "label": "Sign in with OpenRouter",
+      "kind": "artefact",
+      "summary": "The browser gets a key with a limit and an end, on the account of the person."
+    },
+    {
+      "id": "zero",
+      "label": "No model bill of ours",
+      "kind": "claim",
+      "summary": "The tokens are on the account of the person who asks."
+    },
+    {
+      "id": "meter",
+      "label": "Pay per usage",
+      "kind": "artefact",
+      "summary": "£5.00 to start, 5p a file, 2p a password, and opening is free."
+    },
+    {
+      "id": "two",
+      "label": "Two meters",
+      "kind": "claim",
+      "summary": "The model is one bill, and our work is another."
+    },
+    {
+      "id": "drive",
+      "label": "Your own Google Drive",
+      "kind": "example",
+      "summary": "The person brings the storage too."
+    }
+  ],
+  "edges": [
+    {
+      "from": "keys",
+      "to": "stop",
+      "rel": "leads-to"
+    },
+    {
+      "from": "stop",
+      "to": "gap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "gap",
+      "to": "signin",
+      "rel": "leads-to"
+    },
+    {
+      "from": "signin",
+      "to": "zero",
+      "rel": "leads-to"
+    },
+    {
+      "from": "zero",
+      "to": "two",
+      "rel": "leads-to"
+    },
+    {
+      "from": "meter",
+      "to": "two",
+      "rel": "leads-to"
+    },
+    {
+      "from": "drive",
+      "to": "two",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "the-key-is-the-billing-system",
+      "the-no-server-startup",
+      "ask-send-a-sidebar-that-works-with-the-page",
+      "paying-after-the-value"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "That is our problem, solved in one sentence by somebody else.",
+      "why": "Why the sign-in matters to us."
+    },
+    {
+      "text": "So now the person brings the storage, and the person brings the model.",
+      "why": "The business model in one line."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ow-cover.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-cover.webp",
+      "caption": "SGit Send on 31 December, with our meter at the top and the sign-in at the side.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-ways.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-ways.webp",
+      "caption": "Five ways to give a web page a model. We have looked at all of them, and we use the last two.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-flow.webp",
+      "caption": "Six steps, and none of them goes through a server of ours.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-money.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-money.webp",
+      "caption": "The model is between you and OpenRouter. Our work is between you and us.",
+      "kind": "1600"
+    }
+  ]
+}

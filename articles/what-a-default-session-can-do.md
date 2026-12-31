@@ -10,7 +10,7 @@
 
 # What a default session can do, and what surprises people: a threat model for ChatGPT and Claude
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/what-a-default-session-can-do.md) · [newsroom v0.15.25](https://newsroom.sgit.ai/admin/versions.html) · threat-modelsecurity-reviewchatgptclaudeclaude-codecapabilitiesdefaultssessionsprompt-injectiontimelinearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.2.0, 3 versions](versions/what-a-default-session-can-do.md) · [newsroom v0.15.25](https://newsroom.sgit.ai/admin/versions.html) · threat-modelsecurity-reviewchatgptclaudeclaude-codecapabilitiesdefaultssessionsprompt-injectiontimelinearticle
 
 ***Abstract:** Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.*
 
@@ -22,6 +22,7 @@ Two questions for each capability. Where each one stands is our reading.
 - **The ones to look at first are both a surprise and outside:** things that are sent, shared, published, scheduled or started when you thought that you were talking.
 - **Sessions that start and message other sessions** are very useful, and I use them every day. They also multiply everything else on the list.
 - **The defaults move.** In 2026 the direction was from asking a person to an automatic check, and real switches came too.
+- **You can try it now.** [The two pictures are here](#try), and five more things to try.
 - **So this is a log, and not a page that is finished.** [The data](https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json) is there, with a date and a source for each entry.
 
 ## What is on when you open a chat?
@@ -61,6 +62,31 @@ Seven things that can go wrong, what the default does about each one, what [our 
 - **7. The agent is wrong about itself.** Its list can be incomplete. **What holds:** your settings page, and a test.
 
 Number 1 needs number 2 or 3 to hurt you. That is why closing the ways out helps, also when you can't stop the text.
+
+## Try it yourself
+
+You don't need our word for any of this. These are the two pictures from [Just a chat](just-a-chat.md), version 8, a beta. Each one is an agent behaviour policy (ABP) from [RiskMandate](https://riskmandate.ai/) that an AI can read. Take the one for your app:
+
+For ChatGPT. Copy the picture, and paste it in a new chat.For Claude. The same policy, with the names of its own tools.
+
+Paste it in a new chat, and say: **"Use this as our licence for this chat. Show me the two cards, and then let us talk."** The second card is the interesting one here. It is this threat model for your own account: what the agent says that it could do, and what it leaves closed.
+
+The pictures above are copies of the front, and that is enough to start. The ones [on this page](https://newsroom.sgit.ai/demos/just-a-chat/index.html) have the whole policy inside them as files too, and a button to copy.
+
+Then there is more to try, from this article and from others:
+
+What you can do with the pictures, the prompts and the pages that we have made so far.
+
+- **1. Take the picture.** The two above, or [the page with the buttons](https://newsroom.sgit.ai/demos/just-a-chat/index.html).
+- **2. Paste it, and read the second card.** [What ChatGPT and Claude answered me](just-a-chat.md#answers) is there to compare with.
+- **3. Ask the same with no picture.** Use [the test prompts](https://newsroom.sgit.ai/demos/just-a-chat/test-prompts.txt), once with and once without. This is what [we saw](just-a-chat-against-the-defaults.md#test).
+- **4. See how far your Claude can reach.** Paste [the reach audit](https://newsroom.sgit.ai/demos/licence-to-operate-light/reach-audit.md) in a new chat. It asks Claude to list the folders, the connections and the tasks, and to change nothing. [The article](how-far-can-your-claude-reach.md) has the switches to look at afterwards.
+- **5. Find your own agent.** There are [sixteen policies as pictures](https://newsroom.sgit.ai/demos/policies-in-pictures/index.html): Claude Code, ChatGPT, connectors, GitHub Actions and others. Say what you asked for, and see what is left that you didn't. [How we made them](sixteen-policies-sixteen-pictures.md).
+- **6. Test a hook.** On [this page](https://newsroom.sgit.ai/demos/a-policy-in-a-picture/index.html) you write a command, and it says what the hook would do in Claude Code. Nothing is run.
+
+Numbers 1 to 4 are words, and not a lock: they ask the agent, and switch nothing off. Number 6 is the other kind, a check that runs outside of the chat.
+
+**Did something surprise you?** That is what this page is about, so please tell us, on [the issue on GitHub](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102) or where you found this. Leave out names, and what is in your accounts.
 
 ## Sessions that start sessions
 
@@ -136,6 +162,8 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#what-a-def
 
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md) A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](just-a-chat-against-the-defaults.md) We ran the same chat with our picture and without it. It asked first, and it knew less. What else exists, and how do we get it used?
+- [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](how-far-can-your-claude-reach.md) A friend asked if Claude on his Mac could find his passwords. Here is a read-only reach audit to paste into Claude, and a light licence to operate.
+- [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md) What can your agent do, what did you ask for, and what is in the way? Sixteen policies, each one in a signed picture that you can open and correct.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](capabilities-in-context.md) ChatGPT listed 60 things that it could do. Which ones matter depends on the job, the data and the people. So the next step is a risk assessment.
 
 ### Continued by

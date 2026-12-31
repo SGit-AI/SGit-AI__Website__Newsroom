@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 2,445 | first published | this release | [current](../wrapped-2026.md) |
+| **v1.0.0** | 2026-12-31 | published | 2,445 | first published | [`14cfba84a`](https://github.com/SGit-AI/SGit-AI__Website/commit/14cfba84acb9738ebf7a4470fd1d5286aec6a6cb) | [current](../wrapped-2026.md) |
 
 [← Back to the article](../wrapped-2026.md) · [All articles](../index.md)
 

@@ -55,6 +55,188 @@
   ],
   "articles": [
     {
+      "slug": "sign-in-and-bring-your-own-model",
+      "title": "Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/sign-in-and-bring-your-own-model.html",
+      "markdown": "https://newsroom.sgit.ai/articles/sign-in-and-bring-your-own-model.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/sign-in-and-bring-your-own-model.webp",
+      "teaser": "You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "sgit-send",
+        "openrouter",
+        "oauth",
+        "pkce",
+        "api-keys",
+        "business-model",
+        "pay-per-usage",
+        "no-server",
+        "llm",
+        "article"
+      ],
+      "links_out": [
+        "the-key-is-the-billing-system",
+        "the-no-server-startup",
+        "paying-after-the-value",
+        "send-with-no-server-of-ours",
+        "free-models-your-own-key",
+        "ask-send-a-sidebar-that-works-with-the-page"
+      ],
+      "links_in": [
+        "ask-send-a-sidebar-that-works-with-the-page",
+        "the-no-server-startup"
+      ],
+      "figures": [
+        {
+          "file": "ow-cover.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-cover.webp",
+          "caption": "SGit Send on 31 December, with our meter at the top and the sign-in at the side.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-ways.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-ways.webp",
+          "caption": "Five ways to give a web page a model. We have looked at all of them, and we use the last two.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-flow.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-flow.webp",
+          "caption": "Six steps, and none of them goes through a server of ours.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-money.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-money.webp",
+          "caption": "The model is between you and OpenRouter. Our work is between you and us.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "sign-in-and-bring-your-own-model",
+        "teaser": "You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering",
+          "vaults-and-method"
+        ],
+        "core_idea": "When the person signs in with their own model account, key distribution and model costs leave our side, and pay per usage can charge for our work alone.",
+        "nodes": [
+          {
+            "id": "keys",
+            "label": "Handing out API keys",
+            "kind": "example",
+            "summary": "Our key, our server, or a key that we sell: each one put the bill or the data on our side."
+          },
+          {
+            "id": "stop",
+            "label": "VoiceDebrief stopped",
+            "kind": "example",
+            "summary": "Selling a key with a limit is reselling, and the terms do not allow it."
+          },
+          {
+            "id": "gap",
+            "label": "The gap of October",
+            "kind": "claim",
+            "summary": "The sign-in of OpenRouter documented no limit for a key."
+          },
+          {
+            "id": "signin",
+            "label": "Sign in with OpenRouter",
+            "kind": "artefact",
+            "summary": "The browser gets a key with a limit and an end, on the account of the person."
+          },
+          {
+            "id": "zero",
+            "label": "No model bill of ours",
+            "kind": "claim",
+            "summary": "The tokens are on the account of the person who asks."
+          },
+          {
+            "id": "meter",
+            "label": "Pay per usage",
+            "kind": "artefact",
+            "summary": "£5.00 to start, 5p a file, 2p a password, and opening is free."
+          },
+          {
+            "id": "two",
+            "label": "Two meters",
+            "kind": "claim",
+            "summary": "The model is one bill, and our work is another."
+          },
+          {
+            "id": "drive",
+            "label": "Your own Google Drive",
+            "kind": "example",
+            "summary": "The person brings the storage too."
+          }
+        ],
+        "edges": [
+          {
+            "from": "keys",
+            "to": "stop",
+            "rel": "leads-to"
+          },
+          {
+            "from": "stop",
+            "to": "gap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "gap",
+            "to": "signin",
+            "rel": "leads-to"
+          },
+          {
+            "from": "signin",
+            "to": "zero",
+            "rel": "leads-to"
+          },
+          {
+            "from": "zero",
+            "to": "two",
+            "rel": "leads-to"
+          },
+          {
+            "from": "meter",
+            "to": "two",
+            "rel": "leads-to"
+          },
+          {
+            "from": "drive",
+            "to": "two",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-key-is-the-billing-system",
+            "the-no-server-startup",
+            "ask-send-a-sidebar-that-works-with-the-page",
+            "paying-after-the-value"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "That is our problem, solved in one sentence by somebody else.",
+            "why": "Why the sign-in matters to us."
+          },
+          {
+            "text": "So now the person brings the storage, and the person brings the model.",
+            "why": "The business model in one line."
+          }
+        ]
+      }
+    },
+    {
       "slug": "wrapped-2026",
       "title": "Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps",
       "date": "2026-12-31",
@@ -351,6 +533,8 @@
       "links_out": [
         "just-a-chat",
         "just-a-chat-against-the-defaults",
+        "how-far-can-your-claude-reach",
+        "sixteen-policies-sixteen-pictures",
         "capabilities-in-context"
       ],
       "links_in": [
@@ -361,6 +545,24 @@
           "file": "tm-grid.webp",
           "url": "https://newsroom.sgit.ai/articles/images/tm-grid.webp",
           "caption": "Two questions for each capability. Where each one stands is our reading.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-chatgpt.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-chatgpt.webp",
+          "caption": "For ChatGPT. Copy the picture, and paste it in a new chat.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-claude.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-claude.webp",
+          "caption": "For Claude. The same policy, with the names of its own tools.",
+          "kind": "1600"
+        },
+        {
+          "file": "tm-try.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tm-try.webp",
+          "caption": "What you can do with the pictures, the prompts and the pages that we have made so far.",
           "kind": "1600"
         },
         {
@@ -1444,11 +1646,13 @@
         "article"
       ],
       "links_out": [
+        "sign-in-and-bring-your-own-model",
         "chat-on-a-static-site",
         "fix-the-page-yourself",
         "build-on-voicedebrief"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "i-talk-to-my-agents-from-the-website"
       ],
       "figures": [
@@ -2164,6 +2368,7 @@
         "a-zip-with-a-viewer"
       ],
       "links_in": [
+        "what-a-default-session-can-do",
         "riskmandate-in-one-picture"
       ],
       "figures": [
@@ -12463,6 +12668,7 @@
         "why-my-agents-do-not-run-on-my-laptop"
       ],
       "links_in": [
+        "what-a-default-session-can-do",
         "give-claude-its-own-account"
       ],
       "figures": [
@@ -15076,6 +15282,7 @@
         "sending-three-gigabytes"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "wrapped-2026",
         "send-it-to-somebody",
         "where-send-fits",
@@ -101405,10 +101612,12 @@
         "explorer-coding",
         "your-own-newsroom",
         "paying-after-the-value",
+        "sign-in-and-bring-your-own-model",
         "the-vault-crosses-chrome-profiles",
         "inside-the-no-server-studio"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "applications-with-no-back-end",
         "our-work-and-ycs-requests",
         "no-tech-stack-to-maintain",
@@ -110052,6 +110261,7 @@
         "the-key-is-the-billing-system"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "gemini-neon-in-the-team",
         "nano-banana-3-in-the-factory",
         "deepseek-in-our-workflows",
@@ -121746,6 +121956,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "we-run-on-issues-now",
         "send-with-no-server-of-ours",
         "the-top-up-came-after-the-value",
@@ -132318,6 +132529,7 @@
         "pay-after-you-read"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "a-website-to-finish-the-book",
         "how-the-newsletter-is-made",
         "free-models-your-own-key",

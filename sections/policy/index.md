@@ -6,7 +6,7 @@ What an agent may do, who carries the risk, and how a policy is enforced: RiskMa
 
 ## December 2026
 
-- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](../../articles/what-a-default-session-can-do.md), 2026-12-30, 8 min.
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](../../articles/what-a-default-session-can-do.md), 2026-12-30, 10 min.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](../../articles/the-record-behind-a-rule.md), 2026-12-22, 12 min.
 - [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](../../articles/one-chat-is-one-desk.md), 2026-12-21, 11 min.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](../../articles/how-far-can-your-claude-reach.md), 2026-12-20, 9 min.

@@ -112,6 +112,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#sixtee
 
 ### Continued by
 
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](what-a-default-session-can-do.md) Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.
 - [RiskMandate in one picture: the brief for the next version](riskmandate-in-one-picture.md) One picture that you drop into Claude or ChatGPT. It interviews you about what your agent can do, and you leave with its licence to operate.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -4,29 +4,30 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.27 · 786 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 787 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), 2026-12-31, 10 min. 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 2026-12-31, 8 min. You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work
 
 ## Five more
 
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), Agent security & behaviour policies, 2026-12-30, 10 min.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), Engineering this newsroom, 2026-12-30, 8 min.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), Engineering this newsroom, 2026-12-30, 8 min.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), Engineering this newsroom, 2026-12-30, 9 min.
 - [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), Engineering this newsroom, 2026-12-30, 10 min.
-- [I talk to my agents from the website, with a lane in a vault](articles/i-talk-to-my-agents-from-the-website.md), Engineering this newsroom, 2026-12-30, 6 min.
 
 ## The last five days
 
-### Thursday 31 December 2026 (1 article)
+### Thursday 31 December 2026 (2 articles)
 
+- Engineering this newsroom: [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 8 min.
 - Engineering this newsroom: [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), 10 min.
 
 ### Wednesday 30 December 2026 (9 articles)
 
-- Agent security & behaviour policies: [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 8 min.
+- Agent security & behaviour policies: [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 10 min.
 - Engineering this newsroom: [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), 8 min.
 - Engineering this newsroom: [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 8 min.
 - Engineering this newsroom: [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 9 min.
@@ -116,13 +117,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (94)
+### [Engineering this newsroom](sections/building/index.md) (95)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 2026-12-31.
 - [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](articles/wrapped-2026.md), 2026-12-31.
 - [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](articles/just-a-chat-against-the-defaults.md), 2026-12-30.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](articles/just-a-chat.md), 2026-12-30.
 - [What your agent can do is not yet a risk: from the list, to the behaviour policy, to a risk assessment](articles/capabilities-in-context.md), 2026-12-30.
-- [What riskmandate.ai taught us: a great delivery system, and not enough people to deliver to](articles/what-riskmandate-ai-taught-us.md), 2026-12-30.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

@@ -155,6 +155,7 @@ Agents & policy[This article as a graph →](graphs.md#how-far-can-your-claude-r
 
 ### Continued by
 
+- [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](what-a-default-session-can-do.md) Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.
 - [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](give-claude-its-own-account.md) Use Claude on the web with a separate Google account made for it, a few connectors and only the folders you share, so the damage is bounded in advance.
 
 [All articles](index.md) · [All graphs](graphs.md)

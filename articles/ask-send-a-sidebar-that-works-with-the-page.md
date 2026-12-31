@@ -10,7 +10,7 @@
 
 # Ask Send, a brief for a sidebar that answers questions and works with the page
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.4.0, 5 versions](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.5.0, 6 versions](versions/ask-send-a-sidebar-that-works-with-the-page.md) · [newsroom v0.15.17](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendllmsidebartoolspersonasopenrouteruxvoicefeedbackvaultsbriefarticle
 
 ***Abstract:** I want a sidebar on the right of SGit Send where I can ask about the site, and where the model works with the page, through the same JavaScript functions that the buttons use. Which tools it gets depends on the page and on who I am. This is the brief for the agents that build it, with a design to press, a draft of the tools, what we have already built, and what others have learned.*
 
@@ -18,14 +18,14 @@ A question, the steps, and the page that moved. A design, with made-up answers.
 
 ## In short
 
-- **The first step is live,** since [v0.2.65 of SGit Send](https://send.sgit.ai/versions/), on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. It has no model yet, and only a browser that is set up for Messages has it.
+- **The first step is live,** since [v0.2.65 of SGit Send](https://send.sgit.ai/versions/), on the afternoon of 30 December. Ask Send is a second tab beside Messages, with sixteen ready answers from our own pages, and the steps that it took. A model came on 31 December, as [a trial with your own OpenRouter account](sign-in-and-bring-your-own-model.md), and only a browser that is set up for Messages has it.
 - **[Press it yourself](https://newsroom.sgit.ai/demos/ask-send/index.html).** Three personas, four pages, twelve tools. There is no model in it, and the tools really act on the sample page.
 - **The model does what the website already allows.** It uses the same functions as the buttons, with the keys that I already have.
 - **Three things decide the tools:** what the page offers, what the persona may use, and what I switched on.
 - **You see each step,** you can open it, stop it, and undo what can be undone.
 - **For feedback the model writes a draft, and I press Send.**
 - **The panel should have an origin of its own.** Then the page can't read it, and it can't read the page. We tried this in a browser, and it can still talk to OpenRouter.
-- **This is a brief.** The work is [issue 933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), and none of it is in [SGit Send](https://send.sgit.ai/) today. An agent started on it this morning, and has [a drawing of a first version](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html) that only reads. It is a proposal of that agent, all made up, and I haven't chosen it. The design here is what can come after it.
+- **This is a brief.** The work is [issue 933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/), and none of it was in [SGit Send](https://send.sgit.ai/) when I wrote this, on 30 December. An agent started on it that morning, and has [a drawing of a first version](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html) that only reads. It is a proposal of that agent, all made up, and I haven't chosen it. The design here is what can come after it.
 
 ## What is it for?
 
@@ -232,12 +232,14 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#ask-send-a
 
 ### Builds on
 
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](sign-in-and-bring-your-own-model.md) You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work
 - [A chat box on a site with no server, the plan, and the trade it makes](chat-on-a-static-site.md) sgit.ai has no server, so its directory chat runs a local matcher by default, takes your own key as an opt-in, and leaves the vault bridge unbuilt.
 - [Fix the page yourself: the bookmarklet trick from my security days, a page API every site should publish, and why the next user experience is the one the user customises, with six fixes running on this newsroom](fix-the-page-yourself.md) A bookmarklet from my security days, a page API every site should publish, and six fixes running on this newsroom: the next UX is the user's own.
 - [Build on VoiceDebrief: the techniques from our iPhone and iPad voice app that any team can take into its own, from recording without loss and transcribing offline on the device to debriefs by Apple Intelligence, controlling an app by voice, three layers of intelligence and a CI pipeline that lets agents build a native app without a Mac, with a prompt to point your own Claude at the code](build-on-voicedebrief.md) VoiceDebrief's techniques for any voice app: record without loss, transcribe offline, debrief with Apple Intelligence, voice control, CI.
 
 ### Continued by
 
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](sign-in-and-bring-your-own-model.md) You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work
 - [I talk to my agents from the website, with a lane in a vault](i-talk-to-my-agents-from-the-website.md) I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.
 
 [All articles](index.md) · [All graphs](graphs.md)
