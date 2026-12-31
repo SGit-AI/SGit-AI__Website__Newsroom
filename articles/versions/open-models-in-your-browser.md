@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 1,745 | first published | this release | [current](../open-models-in-your-browser.md) |
+| **v1.0.0** | 2026-12-31 | published | 1,745 | first published | [`a9bfde98b`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9bfde98bc7e05440be4df8138d71254a2f201fc) | [current](../open-models-in-your-browser.md) |
 
 [← Back to the article](../open-models-in-your-browser.md) · [All articles](../index.md)
 

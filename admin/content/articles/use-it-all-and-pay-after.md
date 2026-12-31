@@ -3,8 +3,8 @@ title: Use it all, see the count, and pay after: what kind of "free" SGit Send h
 date: 2026-12-31
 author: Dinis Cruz
 author_url: /about/index.html
-summary: All of SGit Send can be used for free, and it also has prices. You start with £5.00, each send takes something off, the number can go below zero, and nothing stops. If it was worth something, you pay, and you pay for what you already used. I wanted to know who did this before, so this is a map of trials, evaluation versions, honesty boxes and pay what you want, with the numbers that I found, the ones that stopped, and what is different in ours.
-version: v0.15.32
+summary: All of SGit Send can be used for free, and it also has prices. You start with £5.00, each thing that you do takes something off, the number can go below zero, and nothing stops. If it was worth something, you pay, and you pay for what you already used. I wanted to know who did this before, so this is a map of trials, evaluation versions, honesty boxes and pay what you want, with the numbers that I found, the ones that stopped, and what is different in ours.
+version: v0.15.34
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, business-model, pricing, honesty-box, pay-what-you-want, free, research, article
 status: published
@@ -15,7 +15,7 @@ status: published
 ## In short {#in-short}
 
 - **You can use all of it.** The sends, the tools, the files and the APIs. Nobody is forced to pay.
-- **And it has prices.** You start with £5.00, and you see how much each send takes off.
+- **And it has prices.** You start with £5.00, and you see how much each thing takes off: a send, a page, a press.
 - **Below zero nothing stops.** The number tells you something, and it doesn't lock anything.
 - **You pay after, and for what you used.** It isn't a payment for next month.
 - **Each part of this was done before.** I didn't find a well-known product with all of them together.
@@ -69,7 +69,7 @@ So paying after is a test of the product. If it was good, after is the better mo
 
 - **1. No lock-in.** An evaluation version has a line, and after it you are doing something wrong. Here there is no line. I don't want a hard lock on the person who uses it.
 - **2. You start with a positive balance.** You are not in debt from the first click. You have £5.00, and you see it going down slowly.
-- **3. The count has units.** Today it is 5p for a file and 2p for a password or a short text. You can agree or disagree with a number, and you can't disagree with "support us".
+- **3. The count has units.** Today it is 5p for a file, 2p for a password or a short text, 1p for a page and 0.1p for a press. You can agree or disagree with a number, and you can't disagree with "support us".
 - **4. We don't know.** The number is only in your browser. We don't see that you are at minus £3.00, so nobody will write to you about it.
 - **5. It costs us very little when you don't pay.** The site is static pages, and the file goes in a picture or to your own storage. A café has to buy the bread.
 
@@ -77,11 +77,17 @@ The fifth one is why I think that we can do this and a café couldn't. Panera ha
 
 ## Counting everything {#everything}
 
-Today only the sends are counted. Opening what somebody sent you, the tools and the cards are at zero, and [the price page](https://send.sgit.ai/use/pricing/) says that opening a link will not be charged.
+When I wrote this article, only the sends were counted. I wanted to try the other way: every action has a cost, also opening a page, or opening it again. A few hours later it was live, in version 0.2.79 of SGit Send. A page is 1p and a press is 0.1p.
 
-I want to try the other way: every action has a cost, also opening a page or opening it again. This isn't in contradiction with free, because the count doesn't force anybody. It lets us see what people expect, and what they think that each thing is worth. It is also a nice activity viewer: a list of what you did, on your machine and for you.
+!shot uaf-live.webp | images/ | The live page on 31 December, after opening four pages. The £5.00 went down to £4.96. | 1600 | figure
 
-It isn't on the site yet, and when it is, that sentence on the price page has to change first.
+This isn't in contradiction with free, because the count doesn't force anybody. It lets us see what people expect, and what they think that each thing is worth. It is also a nice activity viewer: a list of what you did, on your machine and for you.
+
+- **Opening what somebody sent you counts too,** because it is a page. But nobody ever has to pay for it, and the price page says so. The person who receives a link didn't choose this site.
+- **You are told.** On the first visit, one line says that this browser keeps a list, and what a page and a press cost.
+- **You can stop it, or clear it.** There is a button for each. When it is stopped, pages and presses cost nothing.
+- **It forgets.** After 30 days there are only totals, and after 90 days one number.
+- **It has the page, the hour and the price.** It never has what you type, a name or a key, and we never see it.
 
 ## What we don't know {#limits}
 

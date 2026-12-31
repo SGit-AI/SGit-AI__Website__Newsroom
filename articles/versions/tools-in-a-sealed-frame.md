@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-31 | minor | 2,079 | +334 / −85 words; 3 changed, 5 added, 2 removed paragraphs | this release | [what changed](tools-in-a-sealed-frame/v1.1.0.md) · [current](../tools-in-a-sealed-frame.md) |
+| **v1.1.0** | 2026-12-31 | minor | 2,079 | +334 / −85 words; 3 changed, 5 added, 2 removed paragraphs | [`a9bfde98b`](https://github.com/SGit-AI/SGit-AI__Website/commit/a9bfde98bc7e05440be4df8138d71254a2f201fc) | [what changed](tools-in-a-sealed-frame/v1.1.0.md) · [current](../tools-in-a-sealed-frame.md) |
 | **v1.0.0** | 2026-12-31 | published | 1,830 | first published | [`336c977b7`](https://github.com/SGit-AI/SGit-AI__Website/commit/336c977b70822954b52045736340a3d850c45509) |  |
 
 [← Back to the article](../tools-in-a-sealed-frame.md) · [All articles](../index.md)

@@ -10,7 +10,7 @@
 
 # Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-31 · [article v1.2.0, 3 versions](versions/sign-in-and-bring-your-own-model.md) · [newsroom v0.15.31](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendopenrouteroauthpkceapi-keysbusiness-modelpay-per-usageno-serverllmarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-31 · [article v1.3.0, 4 versions](versions/sign-in-and-bring-your-own-model.md) · [newsroom v0.15.34](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendopenrouteroauthpkceapi-keysbusiness-modelpay-per-usageno-serverllmarticle
 
 ***Abstract:** SGit Send now has a trial of a language model that answers questions about the site, and you sign in with your own OpenRouter account. Your browser gets a key with a limit of one dollar and one day, and the model is on your bill. That solves two problems that stopped us before, how to give people a key and who pays when they use it. It also changes the business model, because our pay per usage now only has to pay for our own work. OpenRouter is the first one where we have the whole workflow, from the account to the bill. This is how it works, what we can make with it, starting with pictures, and what is still open.*
 
@@ -98,7 +98,7 @@ It also changes what we can try. We can put a bigger model in the list, or let t
 
 ## Two meters
 
-Now the business model. SGit Send already has pay per usage. It is [the number at the top](https://send.sgit.ai/use/credit/): you start with £5.00, a file takes 5p off, a password takes 2p, and opening is always free. It comes from [paying after the value](paying-after-the-value.md), which this newsroom has used since October.
+Now the business model. SGit Send already has pay per usage. It is [the number at the top](https://send.sgit.ai/use/credit/): you start with £5.00, a file takes 5p off, a password 2p, a page 1p and a press 0.1p. Nobody has to pay, and nothing stops below zero. It comes from [paying after the value](paying-after-the-value.md), which this newsroom has used since October.
 
 If we were paying for the tokens, that model would break. Each price would need the cost of the model inside it, and that cost depends on which model, how long the question is, and how many pages it reads. We would have to stop people at zero, because below zero we would be losing real money.
 

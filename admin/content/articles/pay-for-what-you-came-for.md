@@ -3,8 +3,8 @@ title: Pay for what you came for: a bill made of jobs and not of megabytes, wher
 date: 2026-12-31
 author: Dinis Cruz
 author_url: /about/index.html
-summary: Pay as you go normally counts what the machine did: requests, megabytes, tokens. I want it to count what the person came for, such as a file sent or a password passed on. A job is made of small steps. Each step costs a little, the rest comes when the whole thing worked, and it costs nothing if it failed because of us. Jobs can sit inside other jobs, and the bill stays in your browser. This is the idea, the first version that you can click, and the questions that are still open.
-version: v0.15.30
+summary: Pay as you go normally counts what the machine did: requests, megabytes, tokens. I want it to count what the person came for, such as a file sent or a password passed on. A job is made of small steps. Each step costs a little, the rest comes when the whole thing worked, and it costs nothing if it failed because of us. Jobs can sit inside other jobs, and the bill stays in your browser. This is the idea, the first two jobs that are live on SGit Send, and the questions that are still open.
+version: v0.15.34
 license: https://creativecommons.org/licenses/by/4.0/
 tags: business-model, pay-per-usage, billing, pricing, sgit-send, sellable-units, observability, semantic-graph, no-server, article
 status: published
@@ -20,7 +20,7 @@ status: published
 - **It is fractal.** A job can hold other jobs, as deep as you want to go.
 - **Each website has its own list of jobs,** in one file that the site reads.
 - **The bill is also your history.** Everything that you do is on it, in your browser.
-- **There is a first version to click.** Nothing of it is on SGit Send, and the new prices in it are proposals.
+- **The first two jobs are live.** Sending a file and passing on a password are counted in this way on SGit Send since version 0.2.79. There is also a draft to click, with more of them.
 
 ## What the bill counts today {#today}
 
@@ -99,16 +99,22 @@ One of my agents made [a draft that you can click through](https://conductor.age
 
 !shot bu-try.webp | images/ | The draft of the page. The entries are made up, and nothing is paid. | 1600 | figure
 
-It will change as we decide things. There is also [the list of jobs](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/units/), with six jobs and all their steps, and the graph to walk through.
+The first two jobs of that draft are on SGit Send now. A person sees the total on [the page about the number](https://send.sgit.ai/use/credit/), and this is how it is counted:
+
+- **Send a file, 5p.** Open it, choose the file, choose the way, encrypt it, hand it over. Each of the five steps is half a penny, and the other 2.5p come when it worked.
+- **Send a password, 2p.** Type it, put it in a picture, hand it over. Three steps of half a penny, and the last half when it worked.
+- **If it failed because of us, it costs nothing.** And a file that goes with an access key of your own takes nothing off either.
+
+The other jobs are still in the draft. There is also [the list of jobs](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/units/), with six jobs and all their steps, and the graph to walk through.
 
 ## What is still open {#open}
 
-- **None of this is on SGit Send.** What it counts today is 5p for a file that you send, and 2p for a password or a short text. Pages and tools take nothing off, and paying is not open yet. I decided to keep the 5p for a file. How it is split into steps, and the other new numbers, are proposals of an agent, and I haven't approved them.
+- **Nobody has paid yet.** Paying isn't open. I decided that everything on the site costs something, and to keep the 5p for a file. The split into steps came from an agent, and it is a first try.
 - **Is it fair to charge for a step that nobody presses?** Encrypting the file is one of the five steps, and it happens by itself.
-- **How the small things and the jobs live together.** The draft has a penny for opening a page and a tenth of a penny for a press. The proposal is that they are not charged when they are a step of a job. That leaves the ones outside of any job, and what they should cost.
+- **How the small things and the jobs live together.** A page costs a penny and a press a tenth of a penny. When they belong to a job, they are not charged next to it. The question is if a penny is right for the pages outside of any job.
 - **We see that a file left, and not that it arrived.** So the word "worked" means a bit less than I would like.
 - **All or nothing.** Another way is that no step costs anything, and the whole price comes at the end. If you cancel half way, you pay nothing. That is for later.
-- **When does a job end that nobody finishes?** The proposal is after one day.
+- **When does a job end that nobody finishes?** The first proposal was after one day. On the live site it ends when you leave the page or cancel, and it goes on if you come back to it.
 
 ## Sources {#sources}
 

@@ -24,7 +24,7 @@ A debrief of the last days, with the open work. It was written when the main ses
 
 ## 4. Open, in this order
 
-- **When SGit Send v0.2.79 is live** (the billing agent of Send writes when it is), four articles have to change: `use-it-all-and-pay-after` ("Counting everything"), `pay-for-what-you-came-for` ("What it counts today", and when a job ends), `sign-in-and-bring-your-own-model` (it says that opening is always free), and a look at `make-something-and-send-it`. The billing agent reports that Dinis approved 1p for a page and 0.1p for a press. Check the live page before you write a number.
+- **SGit Send v0.2.79 is live** since the evening of 31 December, and it counts pages and presses. The three articles about the bill were changed in v0.15.34. If a price changes, they change again.
 - **The Pollinations sign-in** was never tried with a real account. Only Dinis can do that, in the proof of concept.
 - **Songs:** the terms of Google say that the direct access is not for consumer use. What that means through OpenRouter is not settled. Don't propose songs for a friend before it is.
 - **A signed licence for a tool:** the fingerprint in `demos/tool-box/tools.json` is on the same site as the tools. The next step is a signature by a key that is not there.

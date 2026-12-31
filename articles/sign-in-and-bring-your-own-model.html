@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.33</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,11 +137,11 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.33</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens</p>
  <h1>Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-31 &middot; <a href="versions/sign-in-and-bring-your-own-model.html" title="Every published version of this article, and what changed">article v1.2.0, 3 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.31</a> &middot; <span class="chip">sgit-send</span><span class="chip">openrouter</span><span class="chip">oauth</span><span class="chip">pkce</span><span class="chip">api-keys</span><span class="chip">business-model</span><span class="chip">pay-per-usage</span><span class="chip">no-server</span><span class="chip">llm</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-31 &middot; <a href="versions/sign-in-and-bring-your-own-model.html" title="Every published version of this article, and what changed">article v1.3.0, 4 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.34</a> &middot; <span class="chip">sgit-send</span><span class="chip">openrouter</span><span class="chip">oauth</span><span class="chip">pkce</span><span class="chip">api-keys</span><span class="chip">business-model</span><span class="chip">pay-per-usage</span><span class="chip">no-server</span><span class="chip">llm</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">106 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> SGit Send now has a trial of a language model that answers questions about the site, and you sign in with your own OpenRouter account. Your browser gets a key with a limit of one dollar and one day, and the model is on your bill. That solves two problems that stopped us before, how to give people a key and who pays when they use it. It also changes the business model, because our pay per usage now only has to pay for our own work. OpenRouter is the first one where we have the whole workflow, from the account to the bill. This is how it works, what we can make with it, starting with pictures, and what is still open.</em></p>
 <figure class="shot" data-shot="ow-cover.webp" data-dir="images/" data-alt="SGit Send on 31 December, with our meter at the top and the sign-in at the side." data-kind="1600"><figcaption>SGit Send on 31 December, with our meter at the top and the sign-in at the side.</figcaption></figure>
@@ -200,7 +200,7 @@
 <p>Our part of that is zero, for one person or for a million.</p>
 <p>It also changes what we can try. We can put a bigger model in the list, or let the panel do longer jobs, and we don't need a meeting about the budget first. The person picks the model, and sees what it costs.</p>
 <h2 id="meters">Two meters</h2>
-<p>Now the business model. SGit Send already has pay per usage. It is <a href="https://send.sgit.ai/use/credit/">the number at the top</a>: you start with £5.00, a file takes 5p off, a password takes 2p, and opening is always free. It comes from <a href="paying-after-the-value.html">paying after the value</a>, which this newsroom has used since October.</p>
+<p>Now the business model. SGit Send already has pay per usage. It is <a href="https://send.sgit.ai/use/credit/">the number at the top</a>: you start with £5.00, a file takes 5p off, a password 2p, a page 1p and a press 0.1p. Nobody has to pay, and nothing stops below zero. It comes from <a href="paying-after-the-value.html">paying after the value</a>, which this newsroom has used since October.</p>
 <p>If we were paying for the tokens, that model would break. Each price would need the cost of the model inside it, and that cost depends on which model, how long the question is, and how many pages it reads. We would have to stop people at zero, because below zero we would be losing real money.</p>
 <p>With the sign-in, these are two separate things:</p>
 <figure class="shot" data-shot="ow-pay.webp" data-dir="images/" data-alt="Two streams of money, and nothing between OpenRouter and us. Made with Nano Banana 3." data-kind="1600"><figcaption>Two streams of money, and nothing between OpenRouter and us. Made with Nano Banana 3.</figcaption></figure>
@@ -322,7 +322,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.33</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="sign-in-and-bring-your-own-model.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="sign-in-and-bring-your-own-model.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

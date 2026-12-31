@@ -10,13 +10,14 @@
 
 # Versions of: Pay for what you came for
 
-1 published version of [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](../pay-for-what-you-came-for.md). The current one is **v1.0.0**.
+2 published versions of [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](../pay-for-what-you-came-for.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 1,854 | first published | [`44cc585de`](https://github.com/SGit-AI/SGit-AI__Website/commit/44cc585de57c570a14bdb12679cb08a63aa12013) | [current](../pay-for-what-you-came-for.md) |
+| **v1.1.0** | 2026-12-31 | minor | 1,977 | +188 / −65 words; 5 changed, 5 added, 1 removed paragraphs | this release | [what changed](pay-for-what-you-came-for/v1.1.0.md) · [current](../pay-for-what-you-came-for.md) |
+| **v1.0.0** | 2026-12-31 | published | 1,854 | first published | [`44cc585de`](https://github.com/SGit-AI/SGit-AI__Website/commit/44cc585de57c570a14bdb12679cb08a63aa12013) |  |
 
 [← Back to the article](../pay-for-what-you-came-for.md) · [All articles](../index.md)
 
