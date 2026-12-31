@@ -55,6 +55,18 @@
    "label": "Your own Google Drive",
    "kind": "example",
    "summary": "The person brings the storage too."
+  },
+  {
+   "id": "around",
+   "label": "The work around the model",
+   "kind": "claim",
+   "summary": "For pictures: try, compare, keep, encrypt and share. The model does one step."
+  },
+  {
+   "id": "button",
+   "label": "One button, five problems",
+   "kind": "claim",
+   "summary": "The account, the money, the limit, the key and the models come with one sign-in."
   }
  ],
  "edges": [
@@ -92,6 +104,16 @@
    "from": "drive",
    "to": "two",
    "rel": "leads-to"
+  },
+  {
+   "from": "signin",
+   "to": "button",
+   "rel": "leads-to"
+  },
+  {
+   "from": "two",
+   "to": "around",
+   "rel": "leads-to"
   }
  ],
  "links": {
@@ -99,7 +121,8 @@
    "the-key-is-the-billing-system",
    "the-no-server-startup",
    "ask-send-a-sidebar-that-works-with-the-page",
-   "paying-after-the-value"
+   "paying-after-the-value",
+   "github-answers-the-browser-but-not-the-sign-in"
   ]
  },
  "quotes": [

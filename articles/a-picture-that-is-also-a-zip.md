@@ -178,6 +178,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-pictu
 
 ### Continued by
 
+- [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](sign-in-and-bring-your-own-model.md) You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work
 - [A skill is a picture: version, review and signature in one file that you can drop into a chat](a-skill-is-a-picture.md) What does it do, who made it, which version, and what did somebody find who read it? A skill for your agent, in one signed picture that explains itself.
 - [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](the-debrief-in-a-picture.md) An agent sends one picture. The front says where we are and what it needs from you, and the presentation is inside. An idea, with mockups.
 - [A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person](a-zip-with-a-viewer.md) Files, a small app that shows them, and a lock for each kind of reader, all in one picture. With a page to try it, and a test with a hostile app.

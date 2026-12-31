@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.2.0** | 2026-12-31 | minor | 2,381 | +462 / −0 words; 0 changed, 17 added, 0 removed paragraphs | this release | [what changed](what-a-default-session-can-do/v1.2.0.md) · [current](../what-a-default-session-can-do.md) |
+| **v1.2.0** | 2026-12-31 | minor | 2,381 | +462 / −0 words; 0 changed, 17 added, 0 removed paragraphs | [`0fb6aa79b`](https://github.com/SGit-AI/SGit-AI__Website/commit/0fb6aa79bd65efbd3f0cdb2fe8d50a0ed2b792cf) | [what changed](what-a-default-session-can-do/v1.2.0.md) · [current](../what-a-default-session-can-do.md) |
 | **v1.1.0** | 2026-12-31 | minor | 1,919 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`c796595b8`](https://github.com/SGit-AI/SGit-AI__Website/commit/c796595b85750e6111150986af37242ba333064a) | [what changed](what-a-default-session-can-do/v1.1.0.md) |
 | **v1.0.0** | 2026-12-30 | published | 1,917 | first published | [`aca9d4f5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/aca9d4f5b7f3c11220ee5b9930fa2c42a7f58fca) |  |
 

@@ -73,6 +73,39 @@
   ],
   "articles": [
     {
+      "slug": "github-answers-the-browser-but-not-the-sign-in",
+      "title": "GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token",
+      "date": "2026-12-31",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/github-answers-the-browser-but-not-the-sign-in.html",
+      "markdown": "https://newsroom.sgit.ai/articles/github-answers-the-browser-but-not-the-sign-in.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/github-answers-the-browser-but-not-the-sign-in.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/github-answers-the-browser-but-not-the-sign-in.json",
+      "teaser": "A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused",
+      "summary": "I wanted a page that works with your GitHub repositories and issues, where you sign in and there is no server of ours, like we do with Google Drive. It can't be done today. GitHub's API answers a web page, but the last step of its sign-in needs a secret and refuses browsers. So the option that is left is a token that you make by hand and give to the page. This is what the documentation says, the two ways that work, what a page should do to deserve that token, and a plan of GitHub that would fix it, and is paused.",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "oauth",
+        "pkce",
+        "cors",
+        "personal-access-tokens",
+        "no-server",
+        "google-drive",
+        "openrouter",
+        "security",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "sign-in-and-bring-your-own-model",
       "title": "Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens",
       "date": "2026-12-31",
@@ -83,7 +116,7 @@
       "card": "https://newsroom.sgit.ai/articles/cards/sign-in-and-bring-your-own-model.webp",
       "graph": "https://newsroom.sgit.ai/articles/graphs/sign-in-and-bring-your-own-model.json",
       "teaser": "You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work",
-      "summary": "SGit Send now has a trial of a language model that answers questions about the site, and you sign in with your own OpenRouter account. Your browser gets a key with a limit of one dollar and one day, and the model is on your bill. That solves two problems that stopped us before, how to give people a key and who pays when they use it. It also changes the business model, because our pay per usage now only has to pay for our own work. This is how it works, what it changes, and what is still open.",
+      "summary": "SGit Send now has a trial of a language model that answers questions about the site, and you sign in with your own OpenRouter account. Your browser gets a key with a limit of one dollar and one day, and the model is on your bill. That solves two problems that stopped us before, how to give people a key and who pays when they use it. It also changes the business model, because our pay per usage now only has to pay for our own work. OpenRouter is the first one where we have the whole workflow, from the account to the bill. This is how it works, what we can make with it, starting with pictures, and what is still open.",
       "topics": [
         "startups-and-strategy",
         "site-and-engineering",

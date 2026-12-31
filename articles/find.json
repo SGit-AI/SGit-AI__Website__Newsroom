@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 260,
+   "count": 261,
    "secondary_count": 196,
    "series": [
     "nadella-answer",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 98,
-   "secondary_count": 72,
+   "secondary_count": 73,
    "series": [
     "reading-meter",
     "local-news",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 484,
-  "vaults-and-method": 181,
+  "agents-and-policy": 485,
+  "vaults-and-method": 182,
   "news-and-evidence": 132,
   "startups-and-strategy": 337,
   "graphs-and-knowledge": 60,
-  "site-and-engineering": 226
+  "site-and-engineering": 227
  },
  "vocabulary": [
   {
@@ -412,7 +412,7 @@
    "absorbs": [
     [
      "security",
-     70
+     71
     ],
     [
      "threat-modelling",
@@ -451,7 +451,7 @@
      1
     ]
    ],
-   "count": 77
+   "count": 78
   },
   {
    "id": "ai-governance",
@@ -1544,10 +1544,10 @@
     ],
     [
      "openrouter",
-     7
+     8
     ]
    ],
-   "count": 91
+   "count": 92
   },
   {
    "id": "agent-readable-web",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   779,
+   780,
    "format"
   ],
   [
@@ -1801,14 +1801,14 @@
    "format"
   ],
   [
+   "github",
+   26,
+   "third-party name with no subject of its own"
+  ],
+  [
    "ai",
    25,
    "too broad to choose from"
-  ],
-  [
-   "github",
-   25,
-   "third-party name with no subject of its own"
   ],
   [
    "architecture",
@@ -3065,7 +3065,7 @@
   ],
   [
    "cors",
-   2
+   3
   ],
   [
    "cost-action",
@@ -3997,7 +3997,7 @@
   ],
   [
    "google-drive",
-   16
+   17
   ],
   [
    "google-meet",
@@ -4981,7 +4981,7 @@
   ],
   [
    "no-server",
-   4
+   5
   ],
   [
    "non-competes",
@@ -5001,7 +5001,7 @@
   ],
   [
    "oauth",
-   11
+   12
   ],
   [
    "obscurity",
@@ -5344,6 +5344,10 @@
    1
   ],
   [
+   "personal-access-tokens",
+   1
+  ],
+  [
    "personal-agent-protocol",
    1
   ],
@@ -5401,7 +5405,7 @@
   ],
   [
    "pkce",
-   3
+   4
   ],
   [
    "platform",
@@ -7427,7 +7431,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 682,
+   "analysis": 683,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7437,11 +7441,41 @@
   }
  },
  "raw_tags": {
-  "distinct": 1612,
-  "uses": 7263,
-  "singletons": 888
+  "distinct": 1613,
+  "uses": 7273,
+  "singletons": 889
  },
  "articles": {
+  "github-answers-the-browser-but-not-the-sign-in": {
+   "desk": "security",
+   "desk2": "news",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next The future of news 3",
+   "tags": [
+    "the-newsroom",
+    "threat-modelling"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1632,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "What I wanted",
+    "Where it stops",
+    "What works today",
+    "A link that fills in the form",
+    "What a page should do to deserve it",
+    "GitHub knows",
+    "Dear GitHub, one more request",
+    "What we checked",
+    "Sources"
+   ]
+  },
   "sign-in-and-bring-your-own-model": {
    "desk": "news",
    "desk2": "strategy",
@@ -7456,16 +7490,20 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 1857,
-   "minutes": 8,
+   "words": 3150,
+   "minutes": 14,
    "headings": [
     "In short",
     "The problem we kept hitting",
     "What changed",
+    "One sign-in, five problems",
     "How it works on SGit Send",
     "What it does to our costs",
     "Two meters",
     "It is the same idea as the Google Drive",
+    "What we bring is the work around the model",
+    "Where our pieces meet",
+    "Google and AWS should do this too",
     "What is still open",
     "What we checked",
     "Sources"

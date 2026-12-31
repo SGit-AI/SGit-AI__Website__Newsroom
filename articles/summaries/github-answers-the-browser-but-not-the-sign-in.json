@@ -1,0 +1,94 @@
+{
+ "slug": "github-answers-the-browser-but-not-the-sign-in",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 104,
+   "line": "I wanted a page that works with your GitHub…",
+   "para": "I wanted a page that works with your GitHub repositories and issues, where you sign in and there is no server of ours, like we do with Google Drive. It can't be done today. GitHub's API answers a web page, but the last step of its sign-in needs a secret and refuses browsers.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 124,
+   "line": "A page can use GitHub, but it can't sign you in.",
+   "para": "The API of GitHub answers a web page. The last step of the sign-in needs a secret and refuses browsers, so what works with no server is a token that you make by hand.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "want",
+   "label": "What I wanted",
+   "words": 103,
+   "line": "One button, and no server of ours.",
+   "para": "The same as with Google Drive and OpenRouter: the person signs in, and the page gets a token in the browser.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "stops",
+   "label": "Where it stops",
+   "words": 268,
+   "line": "Two of five steps fail in a page.",
+   "para": "The swap of the code for a token needs the client secret, also with PKCE, and the address for it does not answer browsers. The API itself does.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "works",
+   "label": "What works today",
+   "words": 193,
+   "line": "A token by hand, or a small server.",
+   "para": "A fine-grained token has chosen repositories, rights and an end. A GitHub App gives a real sign-in, but it needs a server that sees the token. An OAuth app opens all the repositories that a person can reach.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "link",
+   "label": "A link that fills in the form",
+   "words": 98,
+   "line": "A link can fill in the form at GitHub.",
+   "para": "Name, rights and days can be in the link. The person still chooses the repositories, and copies the token.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "deserve",
+   "label": "What a page should do to deserve it",
+   "words": 170,
+   "line": "Six things that a page owes you.",
+   "para": "A proposal: few rights, plain words, memory in place of storage, one address, open code and a way out. Our own page for this is in review.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "plan",
+   "label": "GitHub knows",
+   "words": 127,
+   "line": "GitHub has a public plan, and it is paused.",
+   "para": "Item 1153 of the roadmap describes PKCE without a secret, and an address that answers browsers. It has the label Paused.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "request",
+   "label": "Dear GitHub, one more request",
+   "words": 174,
+   "line": "Please take item 1153 off pause.",
+   "para": "A sign-in with no secret, an address that answers browsers, the person picks the repositories, and the page suggests few rights and a short life. OpenRouter shows how it can look.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "checked",
+   "label": "What we checked",
+   "words": 104,
+   "line": "From the documentation, and not from a test of our own.",
+   "para": "We read GitHub's pages, two discussions and the roadmap on 31 December. We built no app, and made no token with the link.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 52,
+   "line": "GitHub, Google and OpenRouter.",
+   "para": "Their documentation, and the brief of one of my agents.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

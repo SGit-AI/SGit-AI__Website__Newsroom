@@ -1,0 +1,159 @@
+{
+  "slug": "github-answers-the-browser-but-not-the-sign-in",
+  "teaser": "A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "GitHub's API is open to web pages, but the last step of its sign-in is not, so a page with no server has to ask for a token and has to deserve it.",
+  "nodes": [
+    {
+      "id": "want",
+      "label": "A page for GitHub, with no server",
+      "kind": "claim",
+      "summary": "Sign in, and work with repositories and issues in the browser."
+    },
+    {
+      "id": "google",
+      "label": "Google",
+      "kind": "example",
+      "summary": "Gives the token straight to the page."
+    },
+    {
+      "id": "router",
+      "label": "OpenRouter",
+      "kind": "example",
+      "summary": "Swaps a code for a key, with no fixed secret."
+    },
+    {
+      "id": "api",
+      "label": "GitHub's API",
+      "kind": "artefact",
+      "summary": "Answers a web page on any site."
+    },
+    {
+      "id": "swap",
+      "label": "The swap at GitHub",
+      "kind": "claim",
+      "summary": "Needs a client secret, and refuses browsers."
+    },
+    {
+      "id": "pat",
+      "label": "A fine-grained token",
+      "kind": "artefact",
+      "summary": "Made by hand, for chosen repositories, rights and days."
+    },
+    {
+      "id": "server",
+      "label": "A small server",
+      "kind": "example",
+      "summary": "Holds the secret, and sees the token."
+    },
+    {
+      "id": "owes",
+      "label": "What a page owes you",
+      "kind": "claim",
+      "summary": "Few rights, few days, memory, one address, open code, a way out."
+    },
+    {
+      "id": "plan",
+      "label": "Roadmap item 1153",
+      "kind": "artefact",
+      "summary": "Sign-in for single page apps, public and paused."
+    }
+  ],
+  "edges": [
+    {
+      "from": "google",
+      "to": "want",
+      "rel": "leads-to"
+    },
+    {
+      "from": "router",
+      "to": "want",
+      "rel": "leads-to"
+    },
+    {
+      "from": "want",
+      "to": "swap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "api",
+      "to": "swap",
+      "rel": "leads-to"
+    },
+    {
+      "from": "swap",
+      "to": "pat",
+      "rel": "leads-to"
+    },
+    {
+      "from": "swap",
+      "to": "server",
+      "rel": "leads-to"
+    },
+    {
+      "from": "pat",
+      "to": "owes",
+      "rel": "leads-to"
+    },
+    {
+      "from": "swap",
+      "to": "plan",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "sign-in-and-bring-your-own-model",
+      "google-as-the-data-store",
+      "dear-github-a-key-for-every-agent"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A secret inside a web page is not a secret, because everybody can open the page and read it.",
+      "why": "Why the swap can't happen in a page."
+    },
+    {
+      "text": "So the friendly button gives away a lot more than the token that you make by hand.",
+      "why": "The OAuth app compared with a fine-grained token."
+    }
+  ],
+  "figures": [
+    {
+      "file": "gd-cover.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gd-cover.webp",
+      "caption": "Google and OpenRouter give a page its token. GitHub doesn't, today.",
+      "kind": "1600"
+    },
+    {
+      "file": "gd-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gd-doors.webp",
+      "caption": "The way through the sign-in, and the way around it. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "gd-steps.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gd-steps.webp",
+      "caption": "Steps 1, 2 and 5 work in a page. Steps 3 and 4 don't.",
+      "kind": "1600"
+    },
+    {
+      "file": "gd-ways.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gd-ways.webp",
+      "caption": "The pasted token needs no server, and you choose the repositories.",
+      "kind": "1600"
+    },
+    {
+      "file": "gd-earn.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/gd-earn.webp",
+      "caption": "Six things that a page can do before, during and after.",
+      "kind": "1600"
+    }
+  ]
+}

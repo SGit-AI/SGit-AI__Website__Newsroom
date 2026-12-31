@@ -1,0 +1,56 @@
+{
+ "slug": "github-answers-the-browser-but-not-the-sign-in",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "A page can use GitHub, but it can't sign you in.",
+   "para": "The API of GitHub answers a web page. The last step of the sign-in needs a secret and refuses browsers, so what works with no server is a token that you make by hand.",
+   "hash": "77a38e094325"
+  },
+  "want": {
+   "line": "One button, and no server of ours.",
+   "para": "The same as with Google Drive and OpenRouter: the person signs in, and the page gets a token in the browser.",
+   "hash": "2e9d88644ae0"
+  },
+  "stops": {
+   "line": "Two of five steps fail in a page.",
+   "para": "The swap of the code for a token needs the client secret, also with PKCE, and the address for it does not answer browsers. The API itself does.",
+   "hash": "a06952e7deaa"
+  },
+  "works": {
+   "line": "A token by hand, or a small server.",
+   "para": "A fine-grained token has chosen repositories, rights and an end. A GitHub App gives a real sign-in, but it needs a server that sees the token. An OAuth app opens all the repositories that a person can reach.",
+   "hash": "84aa65164dd0"
+  },
+  "link": {
+   "line": "A link can fill in the form at GitHub.",
+   "para": "Name, rights and days can be in the link. The person still chooses the repositories, and copies the token.",
+   "hash": "64c7ffa65f4c"
+  },
+  "deserve": {
+   "line": "Six things that a page owes you.",
+   "para": "A proposal: few rights, plain words, memory in place of storage, one address, open code and a way out. Our own page for this is in review.",
+   "hash": "c18890677d62"
+  },
+  "plan": {
+   "line": "GitHub has a public plan, and it is paused.",
+   "para": "Item 1153 of the roadmap describes PKCE without a secret, and an address that answers browsers. It has the label Paused.",
+   "hash": "968a22ad99fd"
+  },
+  "request": {
+   "line": "Please take item 1153 off pause.",
+   "para": "A sign-in with no secret, an address that answers browsers, the person picks the repositories, and the page suggests few rights and a short life. OpenRouter shows how it can look.",
+   "hash": "7d0c08b3e41c"
+  },
+  "checked": {
+   "line": "From the documentation, and not from a test of our own.",
+   "para": "We read GitHub's pages, two discussions and the roadmap on 31 December. We built no app, and made no token with the link.",
+   "hash": "505001809831"
+  },
+  "sources": {
+   "line": "GitHub, Google and OpenRouter.",
+   "para": "Their documentation, and the brief of one of my agents.",
+   "hash": "797706bcf345"
+  }
+ }
+}

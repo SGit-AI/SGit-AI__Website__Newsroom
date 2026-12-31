@@ -55,6 +55,18 @@
       "label": "Your own Google Drive",
       "kind": "example",
       "summary": "The person brings the storage too."
+    },
+    {
+      "id": "around",
+      "label": "The work around the model",
+      "kind": "claim",
+      "summary": "For pictures: try, compare, keep, encrypt and share. The model does one step."
+    },
+    {
+      "id": "button",
+      "label": "One button, five problems",
+      "kind": "claim",
+      "summary": "The account, the money, the limit, the key and the models come with one sign-in."
     }
   ],
   "edges": [
@@ -92,6 +104,16 @@
       "from": "drive",
       "to": "two",
       "rel": "leads-to"
+    },
+    {
+      "from": "signin",
+      "to": "button",
+      "rel": "leads-to"
+    },
+    {
+      "from": "two",
+      "to": "around",
+      "rel": "leads-to"
     }
   ],
   "links": {
@@ -99,7 +121,8 @@
       "the-key-is-the-billing-system",
       "the-no-server-startup",
       "ask-send-a-sidebar-that-works-with-the-page",
-      "paying-after-the-value"
+      "paying-after-the-value",
+      "github-answers-the-browser-but-not-the-sign-in"
     ],
     "pages": [],
     "sites": []
@@ -128,15 +151,45 @@
       "kind": "1600"
     },
     {
+      "file": "ow-five.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-five.webp",
+      "caption": "What a page gets when a person signs in with OpenRouter. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-way.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-way.webp",
+      "caption": "The way of the key, from your browser to OpenRouter and back. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
       "file": "ow-flow.webp",
       "url": "https://newsroom.sgit.ai/articles/images/ow-flow.webp",
       "caption": "Six steps, and none of them goes through a server of ours.",
       "kind": "1600"
     },
     {
+      "file": "ow-pay.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-pay.webp",
+      "caption": "Two streams of money, and nothing between OpenRouter and us. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
       "file": "ow-money.webp",
       "url": "https://newsroom.sgit.ai/articles/images/ow-money.webp",
       "caption": "The model is between you and OpenRouter. Our work is between you and us.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-path.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-path.webp",
+      "caption": "The workflow for pictures that we are putting together. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "ow-meet.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ow-meet.webp",
+      "caption": "Five things that we have, and the place in the middle. Made with Nano Banana 3.",
       "kind": "1600"
     }
   ]

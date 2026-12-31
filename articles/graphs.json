@@ -55,6 +55,201 @@
   ],
   "articles": [
     {
+      "slug": "github-answers-the-browser-but-not-the-sign-in",
+      "title": "GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/github-answers-the-browser-but-not-the-sign-in.html",
+      "markdown": "https://newsroom.sgit.ai/articles/github-answers-the-browser-but-not-the-sign-in.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/github-answers-the-browser-but-not-the-sign-in.webp",
+      "teaser": "A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "github",
+        "oauth",
+        "pkce",
+        "cors",
+        "personal-access-tokens",
+        "no-server",
+        "google-drive",
+        "openrouter",
+        "security",
+        "article"
+      ],
+      "links_out": [
+        "google-as-the-data-store",
+        "sign-in-and-bring-your-own-model",
+        "six-days-of-github-issues",
+        "dear-github-a-key-for-every-agent"
+      ],
+      "links_in": [
+        "sign-in-and-bring-your-own-model"
+      ],
+      "figures": [
+        {
+          "file": "gd-cover.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gd-cover.webp",
+          "caption": "Google and OpenRouter give a page its token. GitHub doesn't, today.",
+          "kind": "1600"
+        },
+        {
+          "file": "gd-doors.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gd-doors.webp",
+          "caption": "The way through the sign-in, and the way around it. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "gd-steps.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gd-steps.webp",
+          "caption": "Steps 1, 2 and 5 work in a page. Steps 3 and 4 don't.",
+          "kind": "1600"
+        },
+        {
+          "file": "gd-ways.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gd-ways.webp",
+          "caption": "The pasted token needs no server, and you choose the repositories.",
+          "kind": "1600"
+        },
+        {
+          "file": "gd-earn.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gd-earn.webp",
+          "caption": "Six things that a page can do before, during and after.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "github-answers-the-browser-but-not-the-sign-in",
+        "teaser": "A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "GitHub's API is open to web pages, but the last step of its sign-in is not, so a page with no server has to ask for a token and has to deserve it.",
+        "nodes": [
+          {
+            "id": "want",
+            "label": "A page for GitHub, with no server",
+            "kind": "claim",
+            "summary": "Sign in, and work with repositories and issues in the browser."
+          },
+          {
+            "id": "google",
+            "label": "Google",
+            "kind": "example",
+            "summary": "Gives the token straight to the page."
+          },
+          {
+            "id": "router",
+            "label": "OpenRouter",
+            "kind": "example",
+            "summary": "Swaps a code for a key, with no fixed secret."
+          },
+          {
+            "id": "api",
+            "label": "GitHub's API",
+            "kind": "artefact",
+            "summary": "Answers a web page on any site."
+          },
+          {
+            "id": "swap",
+            "label": "The swap at GitHub",
+            "kind": "claim",
+            "summary": "Needs a client secret, and refuses browsers."
+          },
+          {
+            "id": "pat",
+            "label": "A fine-grained token",
+            "kind": "artefact",
+            "summary": "Made by hand, for chosen repositories, rights and days."
+          },
+          {
+            "id": "server",
+            "label": "A small server",
+            "kind": "example",
+            "summary": "Holds the secret, and sees the token."
+          },
+          {
+            "id": "owes",
+            "label": "What a page owes you",
+            "kind": "claim",
+            "summary": "Few rights, few days, memory, one address, open code, a way out."
+          },
+          {
+            "id": "plan",
+            "label": "Roadmap item 1153",
+            "kind": "artefact",
+            "summary": "Sign-in for single page apps, public and paused."
+          }
+        ],
+        "edges": [
+          {
+            "from": "google",
+            "to": "want",
+            "rel": "leads-to"
+          },
+          {
+            "from": "router",
+            "to": "want",
+            "rel": "leads-to"
+          },
+          {
+            "from": "want",
+            "to": "swap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "api",
+            "to": "swap",
+            "rel": "leads-to"
+          },
+          {
+            "from": "swap",
+            "to": "pat",
+            "rel": "leads-to"
+          },
+          {
+            "from": "swap",
+            "to": "server",
+            "rel": "leads-to"
+          },
+          {
+            "from": "pat",
+            "to": "owes",
+            "rel": "leads-to"
+          },
+          {
+            "from": "swap",
+            "to": "plan",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sign-in-and-bring-your-own-model",
+            "google-as-the-data-store",
+            "dear-github-a-key-for-every-agent"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A secret inside a web page is not a secret, because everybody can open the page and read it.",
+            "why": "Why the swap can't happen in a page."
+          },
+          {
+            "text": "So the friendly button gives away a lot more than the token that you make by hand.",
+            "why": "The OAuth app compared with a fine-grained token."
+          }
+        ]
+      }
+    },
+    {
       "slug": "sign-in-and-bring-your-own-model",
       "title": "Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens",
       "date": "2026-12-31",
@@ -85,10 +280,13 @@
         "the-no-server-startup",
         "paying-after-the-value",
         "send-with-no-server-of-ours",
+        "a-picture-that-is-also-a-zip",
+        "github-answers-the-browser-but-not-the-sign-in",
         "free-models-your-own-key",
         "ask-send-a-sidebar-that-works-with-the-page"
       ],
       "links_in": [
+        "github-answers-the-browser-but-not-the-sign-in",
         "ask-send-a-sidebar-that-works-with-the-page",
         "the-no-server-startup"
       ],
@@ -106,15 +304,45 @@
           "kind": "1600"
         },
         {
+          "file": "ow-five.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-five.webp",
+          "caption": "What a page gets when a person signs in with OpenRouter. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-way.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-way.webp",
+          "caption": "The way of the key, from your browser to OpenRouter and back. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
           "file": "ow-flow.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ow-flow.webp",
           "caption": "Six steps, and none of them goes through a server of ours.",
           "kind": "1600"
         },
         {
+          "file": "ow-pay.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-pay.webp",
+          "caption": "Two streams of money, and nothing between OpenRouter and us. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
           "file": "ow-money.webp",
           "url": "https://newsroom.sgit.ai/articles/images/ow-money.webp",
           "caption": "The model is between you and OpenRouter. Our work is between you and us.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-path.webp",
+          "caption": "The workflow for pictures that we are putting together. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "ow-meet.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ow-meet.webp",
+          "caption": "Five things that we have, and the place in the middle. Made with Nano Banana 3.",
           "kind": "1600"
         }
       ],
@@ -175,6 +403,18 @@
             "label": "Your own Google Drive",
             "kind": "example",
             "summary": "The person brings the storage too."
+          },
+          {
+            "id": "around",
+            "label": "The work around the model",
+            "kind": "claim",
+            "summary": "For pictures: try, compare, keep, encrypt and share. The model does one step."
+          },
+          {
+            "id": "button",
+            "label": "One button, five problems",
+            "kind": "claim",
+            "summary": "The account, the money, the limit, the key and the models come with one sign-in."
           }
         ],
         "edges": [
@@ -212,6 +452,16 @@
             "from": "drive",
             "to": "two",
             "rel": "leads-to"
+          },
+          {
+            "from": "signin",
+            "to": "button",
+            "rel": "leads-to"
+          },
+          {
+            "from": "two",
+            "to": "around",
+            "rel": "leads-to"
           }
         ],
         "links": {
@@ -219,7 +469,8 @@
             "the-key-is-the-billing-system",
             "the-no-server-startup",
             "ask-send-a-sidebar-that-works-with-the-page",
-            "paying-after-the-value"
+            "paying-after-the-value",
+            "github-answers-the-browser-but-not-the-sign-in"
           ],
           "pages": [],
           "sites": []
@@ -4250,6 +4501,7 @@
         "what-survives-in-a-picture"
       ],
       "links_in": [
+        "sign-in-and-bring-your-own-model",
         "a-skill-is-a-picture",
         "the-debrief-in-a-picture",
         "a-zip-with-a-viewer",
@@ -7682,6 +7934,7 @@
         "send-0-2-the-first-release"
       ],
       "links_in": [
+        "github-answers-the-browser-but-not-the-sign-in",
         "wrapped-2026",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
@@ -9653,6 +9906,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "github-answers-the-browser-but-not-the-sign-in",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "here-are-my-keys",
@@ -28172,6 +28426,7 @@
         "omkneehealth-go-to-market"
       ],
       "links_in": [
+        "github-answers-the-browser-but-not-the-sign-in",
         "wrapped-2026",
         "send-with-no-server-of-ours",
         "synthetic-users-are-qa",
