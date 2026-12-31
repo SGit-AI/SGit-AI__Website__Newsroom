@@ -1,0 +1,52 @@
+<style>
+:host{all:initial}*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+.w{container-type:inline-size;font:17px/1.5 Inter,"Helvetica Neue",Arial,sans-serif;color:#13242e;background:#fbf8f0;min-height:100%}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E0793F;outline-offset:2px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}h1{font-size:46px;margin-bottom:8px}h2{font-size:30px;margin-bottom:6px}h3{font-size:19px;letter-spacing:-.01em}.s{color:#46545c}.sm{font-size:15px;color:#46545c}
+.mock{background:#fff3df;border-bottom:1px solid #ecd9b4;font-size:14px;padding:7px 32px;color:#5b4520}
+.in{max-width:1160px;margin:0 auto;padding:0 32px}header{background:#fff;border-bottom:1px solid #e3e8ea}header .in{display:flex;align-items:center;gap:6px;height:62px}
+.logo{border:0;background:none;color:#0b6b62;padding:0;margin-right:auto;display:flex}.logo svg{width:150px;height:28px}
+nav button{font-weight:600;font-size:16px;border:0;background:none;padding:9px 13px;border-radius:10px}nav button.on,nav button:hover{background:#e4f3f0;color:#0b5a52}
+.bal{font-size:14px;border:1.5px solid #cfd8db;border-radius:99px;padding:4px 12px;margin-left:8px;white-space:nowrap}
+.p{display:none;padding:38px 0 60px}.p.on{display:block}
+.ask{display:flex;gap:10px;background:#fff;border:2px solid #13242e;border-radius:18px;padding:9px 9px 9px 20px;margin:22px 0 12px;max-width:860px}.ask input{flex:1;border:0;background:none;font-size:19px;min-width:0;outline:0}
+.b{background:#0F766E;color:#fff;border:0;border-radius:12px;font-weight:700;padding:12px 20px}.b:hover{background:#0b5a52}.b2{background:#fff;border:2px solid #cfd8db;border-radius:12px;font-weight:600;padding:10px 16px}.b2:hover{border-color:#0F766E}.b:disabled{opacity:.6}
+.t{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}.t button{text-align:left;background:#fff;border:1.5px solid #e0dac8;border-radius:18px;padding:0;overflow:hidden;display:flex;flex-direction:column}.t button:hover{border-color:#0F766E}.t i{display:block;height:104px;font-style:normal}.t span{padding:13px 16px 15px;display:block;font-size:15px;color:#46545c;line-height:1.4}.t b{display:block;font-size:18px;color:#13242e}.t em{font-style:normal;font-size:13px;color:#7a5316;display:block;margin-top:6px}
+.have{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-top:1px solid #e0dac8;padding-top:18px}
+.st{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:start}.panel label{display:block;font-weight:700;font-size:15px;margin:16px 0 6px}.panel input,.panel textarea{width:100%;border:1.5px solid #cfd8db;border-radius:11px;background:#fff;padding:10px 12px}.panel textarea{min-height:96px;resize:vertical}
+.ch{display:flex;flex-wrap:wrap;gap:7px}.ch button{border:1.5px solid #cfd8db;background:#fff;border-radius:99px;padding:6px 14px;font-size:15px}.ch button[aria-pressed=true]{background:#13242e;border-color:#13242e;color:#fff}
+.stage{background:#efe9da;border-radius:20px;padding:22px;text-align:center}.stage canvas,.stage img{max-width:100%;max-height:430px;border-radius:12px;box-shadow:0 14px 34px #13242e2e;background:#fff}
+.v{display:flex;gap:10px;margin-top:14px;justify-content:center;flex-wrap:wrap}.v button{border:3px solid transparent;border-radius:12px;padding:0;background:none;line-height:0;position:relative}.v img,.v canvas{width:128px;height:96px;object-fit:cover;border-radius:9px}.v button[aria-pressed=true]{border-color:#0F766E}
+.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff;border:1.5px solid #e0dac8;border-radius:16px;padding:13px 16px;margin-top:16px;text-align:left}.bar div{font-size:15px;color:#46545c}.bar b{color:#13242e}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:#fdeed8;color:#7a4a0e;border-radius:6px;padding:2px 8px}
+.chat{background:#fff;border:1.5px solid #e0dac8;border-radius:16px;padding:18px;text-align:left}.chat p{padding:11px 15px;border-radius:14px;margin-bottom:10px;max-width:84%}.chat .u{background:#13242e;color:#fff;margin-left:auto}.chat .m{background:#eef3f4}
+.send{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.opt{display:block;width:100%;text-align:left;border:2px solid #cfd8db;background:#fff;border-radius:14px;padding:12px 16px;margin-top:10px}.opt b{display:block}.opt[aria-pressed=true]{border-color:#0F766E;background:#eef8f5}.opt span{font-size:15px;color:#46545c}
+.words{font-weight:700;font-size:18px;background:#13242e;color:#fff;border-radius:12px;padding:12px 16px;margin-top:12px}.say{font-size:15px;min-height:23px;margin-top:10px}.say.bad{color:#A3324A}.out img{width:100%;border-radius:14px;box-shadow:0 14px 34px #13242e2e}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.phone{max-width:430px;margin:24px auto 0;background:#fff;border:9px solid #13242e;border-radius:38px;padding:26px 20px;text-align:center}.phone img,.phone canvas{max-width:100%;border-radius:12px}.phone audio,.stage audio{width:100%;margin-top:14px}.phone .letter{white-space:pre-wrap;text-align:left;background:#fbf8f0;border-radius:12px;padding:16px;margin-top:10px}
+.sh{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.sh div{background:#fff;border:1.5px solid #e0dac8;border-radius:16px;padding:12px;font-size:15px;color:#46545c}.sh img{width:100%;height:120px;object-fit:cover;border-radius:10px}.sh b{display:block;color:#13242e}
+@container (max-width:860px){.t,.sh{grid-template-columns:1fr 1fr}.st,.send{grid-template-columns:1fr}h1{font-size:36px}}
+@container (max-width:560px){.in{padding:0 16px}.mock{padding:7px 16px}h1{font-size:30px}h2{font-size:25px}.t i{height:74px}.t{gap:10px}.t span{padding:10px 12px 12px}.logo svg{width:104px}nav button{padding:8px 9px;font-size:15px}.bal{display:none}.ask{padding:8px 8px 8px 14px}.ask input{font-size:16px}.stage{padding:12px}.bar .b{width:100%}.sh{gap:10px}}
+</style>
+<div class="w">
+<p class="mock">A prototype, and not the real site. What has the mark "prepared" was made before. The rest happens in this page.</p>
+<header><div class="in"><button class="logo" data-go="home" aria-label="SGit Send, home">LOGO</button><nav aria-label="Prototype"><button data-go="home">Make</button><button data-go="open">Open</button><button data-go="shelf">My things</button></nav><span class="bal">Example balance £5.00</span></div></header>
+
+<section class="p" data-p="home"><div class="in"><h1>What do you want to make?</h1><p class="s">Make something, and send it to somebody in private. You don't need a file.</p>
+<form class="ask"><input aria-label="What do you want to make?" placeholder="A plan for our weekend in Porto, as a picture"><button class="b">Start</button></form>
+<p class="sm">Type a word like card, song, picture or letter, and it takes you to the right place.</p>
+<div class="t"></div>
+<div class="have"><b>I already have something.</b><button class="b2" data-file>Send a file</button><button class="b2" data-make="note">Send a password</button><input type="file" hidden></div></div></section>
+
+<section class="p" data-p="make"><div class="in"><div class="st"><div class="panel"></div><div><div class="stage"></div><div class="bar"><div class="cost"></div><button class="b" data-tosend>Send it to somebody</button></div></div></div></div></section>
+
+<section class="p" data-p="send"><div class="in"><h2>Who can open it?</h2><div class="send"><div>
+<button class="opt" data-who="words" aria-pressed="true"><b>Whoever has these words</b><span>You tell them the words in another way, for example on a call.</span></button>
+<button class="opt" data-who="one" aria-pressed="false"><b>Only Rui <span class="tag">works on SGit Send, not here</span></b><span>With the key on the contact card that Rui sent you.</span></button>
+<div class="words"></div><div class="row"><button class="b" data-enc>Encrypt it into a picture</button></div><p class="say" role="status"></p></div>
+<div class="out"><p class="s">Your picture will be here. Your friend sees a cover, and what you made is encrypted under it.</p></div></div></div></section>
+
+<section class="p" data-p="open"><div class="in"><h2>You got a picture</h2><p class="s">This is the page of your friend. Choose the picture that you got, or use the one that you just made.</p><div class="row"><button class="b2" data-last>Use the one I just made</button><button class="b2" data-pick>Choose a picture</button><input type="file" accept="image/png" hidden></div>
+<div class="phone"><div class="got"><p class="s">Nothing here yet.</p></div></div></div></section>
+
+<section class="p" data-p="shelf"><div class="in"><h2>My things</h2><p class="s">All that you made and sent, kept in your own storage. In this prototype it is gone when you close the page.</p><div class="sh"></div></div></section>
+</div>

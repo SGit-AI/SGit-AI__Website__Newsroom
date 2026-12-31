@@ -125,6 +125,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#the
 
 ### Continued by
 
+- [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
 - [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](a-new-home-for-sgit-send.md) A prototype of a new send.sgit.ai that you can press: what to say first, five pages, and a way to charge that is free until we do the work.
 
 [All articles](index.md) · [All graphs](graphs.md)

@@ -1,0 +1,171 @@
+{
+  "slug": "make-something-and-send-it",
+  "teaser": "People have no file to send when they find us. So the page should start with making something, and sending it is the last step",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "SGit Send can move from transport to creation and transport: a person makes something in static pages with their own model account, sends it encrypted, and the friend makes one back.",
+  "nodes": [
+    {
+      "id": "nofile",
+      "label": "No file to send",
+      "kind": "claim",
+      "summary": "At the moment that somebody finds the page, they have nothing to send."
+    },
+    {
+      "id": "make",
+      "label": "Start with making",
+      "kind": "claim",
+      "summary": "A picture, a song, a card, a letter or a chat."
+    },
+    {
+      "id": "door",
+      "label": "One sign-in",
+      "kind": "claim",
+      "summary": "OpenRouter gives a page text, pictures, voices, songs and films."
+    },
+    {
+      "id": "others",
+      "label": "The next doors",
+      "kind": "example",
+      "summary": "Pollinations, Hugging Face, Dropbox, SoundCloud and Spotify let a page sign in."
+    },
+    {
+      "id": "send",
+      "label": "Send is the last step",
+      "kind": "claim",
+      "summary": "What was made is encrypted into a picture."
+    },
+    {
+      "id": "back",
+      "label": "Make one back",
+      "kind": "claim",
+      "summary": "The friend who opens it can start too."
+    },
+    {
+      "id": "proto",
+      "label": "The prototype",
+      "kind": "artefact",
+      "summary": "The loop works in the browser, with no model."
+    },
+    {
+      "id": "test",
+      "label": "Three numbers",
+      "kind": "question",
+      "summary": "Who makes, who sends, and who makes one back."
+    }
+  ],
+  "edges": [
+    {
+      "from": "nofile",
+      "to": "make",
+      "rel": "leads-to"
+    },
+    {
+      "from": "door",
+      "to": "make",
+      "rel": "leads-to"
+    },
+    {
+      "from": "others",
+      "to": "make",
+      "rel": "leads-to"
+    },
+    {
+      "from": "make",
+      "to": "send",
+      "rel": "leads-to"
+    },
+    {
+      "from": "send",
+      "to": "back",
+      "rel": "leads-to"
+    },
+    {
+      "from": "back",
+      "to": "make",
+      "rel": "leads-to"
+    },
+    {
+      "from": "make",
+      "to": "proto",
+      "rel": "leads-to"
+    },
+    {
+      "from": "back",
+      "to": "test",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "sign-in-and-bring-your-own-model",
+      "pay-for-what-you-came-for",
+      "the-map-became-the-home-page",
+      "a-new-home-for-sgit-send"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Now you have a file to send.",
+      "why": "The turn in the story."
+    },
+    {
+      "text": "It becomes the last step, and not the first.",
+      "why": "What happens to sending."
+    }
+  ],
+  "figures": [
+    {
+      "file": "mk-home.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-home.webp",
+      "caption": "The first page of the prototype. The question is a different one.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-two.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-two.webp",
+      "caption": "The same person, on two pages. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-loop.webp",
+      "caption": "Five steps, and the last one brings a new person to the first. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-map.webp",
+      "caption": "Eight things to make. Three work today, one is on trial, and four are next or ideas.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-shop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-shop.webp",
+      "caption": "The sign-in is one door, and what is behind it grows without us. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-doors.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-doors.webp",
+      "caption": "Making, keeping and publishing. Seven let a page sign you in, and one needs a server.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-make.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-make.webp",
+      "caption": "A card, a picture, a song and a chat. They all have the same shape.",
+      "kind": "1600"
+    },
+    {
+      "file": "mk-send.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/mk-send.webp",
+      "caption": "The song is encrypted under the picture. On the right is the page of the friend.",
+      "kind": "1600"
+    }
+  ]
+}

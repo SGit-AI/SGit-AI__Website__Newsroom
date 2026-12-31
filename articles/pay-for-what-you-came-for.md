@@ -132,6 +132,10 @@ Startups & strategyGraphs & knowledgeSite & engineering[This article as a graph 
 - [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](sellable-units.md) The newsroom's reading meter on a composer's site: sellable units, pathways to a buyer, and CC BY with a paid licence.
 - [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](paying-after-the-value.md) Most purchases are bets on future value; a reading balance that can go negative asks for payment when the value is already in view.
 
+### Continued by
+
+- [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 791 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=791)

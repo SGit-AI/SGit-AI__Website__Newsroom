@@ -4,20 +4,20 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2502 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 3121 | 8614 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5806 | 36111 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2505 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 3123 | 8617 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5811 | 36124 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 264 | 742 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2744 × `sgit.ai/about/index.html`
-- 1423 × `sgit.ai/about/index.md`
+- 2745 × `sgit.ai/about/index.html`
+- 1424 × `sgit.ai/about/index.md`
 - 240 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 170 × `pki.sgit.ai/`
 - 134 × `sgit.ai/`
-- 101 × `sgit.ai//about/index.html`
+- 102 × `sgit.ai//about/index.html`
 - 78 × `graphs.sgit.ai/`
 - 72 × `sgit.ai/api/append-lanes.html`
 - 54 × `sgit.ai/demos/fractal-graphs/performance.html`
@@ -186,7 +186,6 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/sealed-on-send.md` (28)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-user-keeps-the-meter.md` (28)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/agentics-ready-to-sell.html` (27)
-- `desks/vaults.html` (27)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/every-risk-is-already-accepted.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/three-linkedin-pages.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/ids.json` (25)
@@ -198,4 +197,5 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-passkey-opens-the-vault.html` (24)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/what-sgit-is.html` (24)
 - `.claude/worktrees/agent-a7117ecf745e6b927/newsroom-api/map.json` (24)
+- `desks/vaults.html` (24)
 - `newsroom-api/map.json` (24)

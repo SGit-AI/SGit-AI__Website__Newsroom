@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-789 of 789 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+790 of 790 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-789 articles, 4456 links between them (7015 mentions in all). 718 articles cite an earlier one; 277 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+790 articles, 4460 links between them (7021 mentions in all). 719 articles cite an earlier one; 277 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md)
+
+2026-12-31 · Startups & strategySite & engineering
+
+SGit Send can move from transport to creation and transport: a person makes something in static pages with their own model account, sends it encrypted, and the friend makes one back.
+
+*[diagram]*
+**claim**artefact**example**question
+
+**8 nodes, 8 edges**
+
+- **No file to send** (claim) At the moment that somebody finds the page, they have nothing to send.
+- **Start with making** (claim) A picture, a song, a card, a letter or a chat.
+- **One sign-in** (claim) OpenRouter gives a page text, pictures, voices, songs and films.
+- **The next doors** (example) Pollinations, Hugging Face, Dropbox, SoundCloud and Spotify let a page sign in.
+- **Send is the last step** (claim) What was made is encrypted into a picture.
+- **Make one back** (claim) The friend who opens it can start too.
+- **The prototype** (artefact) The loop works in the browser, with no model.
+- **Three numbers** (question) Who makes, who sends, and who makes one back.
+
+> Now you have a file to send. The turn in the story.
+
+> It becomes the last step, and not the first. What happens to sending.
+
+builds on [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page).
 
 ## [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md)
 
@@ -45,7 +71,7 @@ Pay per usage can count the jobs that a person came for, made of steps and of ot
 
 > The bill itself stays in your browser. Who sees it.
 
-builds on [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [The reading account, as built: the meter, the credit, Stripe top-ups and the account in your own vault are running today; checking each payment and signing it is what is proposed](#the-reading-account-as-built), [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](#sellable-units), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value).
+builds on [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [The reading account, as built: the meter, the credit, Stripe top-ups and the account in your own vault are running today; checking each payment and signing it is what is proposed](#the-reading-account-as-built), [Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom, the pathways from a viewer to a buyer, and every lesson, score and master as something to sell](#sellable-units), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value); continued by [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it).
 
 ## [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](github-answers-the-browser-but-not-the-sign-in.md)
 
@@ -72,7 +98,7 @@ GitHub's API is open to web pages, but the last step of its sign-in is not, so a
 
 > So the friendly button gives away a lot more than the token that you make by hand. The OAuth app compared with a fine-grained token.
 
-builds on [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not](#six-days-of-github-issues), [Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site](#dear-github-a-key-for-every-agent); continued by [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model).
+builds on [Google as the data store: sign in with Google, keep the data in the person's own Drive, and run no backend at all, the open source pattern behind our health check, and why it replaces vaults for now](#google-as-the-data-store), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [Six days of GitHub issues: 368 tasks, 146 pull requests and 799 comments, what works, and what does not](#six-days-of-github-issues), [Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site](#dear-github-a-key-for-every-agent); continued by [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model).
 
 ## [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](sign-in-and-bring-your-own-model.md)
 
@@ -100,7 +126,7 @@ When the person signs in with their own model account, key distribution and mode
 
 > So now the person brings the storage, and the person brings the model. The business model in one line.
 
-builds on [The key is the billing system: VoiceDebrief, a product with no server, the one thing it cannot sell, and who could let it](#the-key-is-the-billing-system), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](#send-with-no-server-of-ours), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot](#free-models-your-own-key), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page); continued by [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup).
+builds on [The key is the billing system: VoiceDebrief, a product with no server, the one thing it cannot sell, and who could let it](#the-key-is-the-billing-system), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](#send-with-no-server-of-ours), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot](#free-models-your-own-key), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page); continued by [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup).
 
 ## [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md)
 
@@ -390,7 +416,7 @@ The home page should be the map: one thing to send, four choices that you add, a
 
 > It started in circle one. What was wrong with the first design?
 
-builds on [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture); continued by [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
+builds on [Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped](#seven-circles-and-one-picture), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send), [The debrief in a picture: you see where things are in the chat, and you open the same picture to see the rest](#the-debrief-in-a-picture); continued by [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge](#a-new-home-for-sgit-send).
 
 ## [Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct](sixteen-policies-sixteen-pictures.md)
 

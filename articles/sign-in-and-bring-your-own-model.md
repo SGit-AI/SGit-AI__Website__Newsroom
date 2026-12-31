@@ -10,7 +10,7 @@
 
 # Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-31 · [article v1.1.0, 2 versions](versions/sign-in-and-bring-your-own-model.md) · [newsroom v0.15.28](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendopenrouteroauthpkceapi-keysbusiness-modelpay-per-usageno-serverllmarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-31 · [article v1.2.0, 3 versions](versions/sign-in-and-bring-your-own-model.md) · [newsroom v0.15.31](https://newsroom.sgit.ai/admin/versions.html) · sgit-sendopenrouteroauthpkceapi-keysbusiness-modelpay-per-usageno-serverllmarticle
 
 ***Abstract:** SGit Send now has a trial of a language model that answers questions about the site, and you sign in with your own OpenRouter account. Your browser gets a key with a limit of one dollar and one day, and the model is on your bill. That solves two problems that stopped us before, how to give people a key and who pays when they use it. It also changes the business model, because our pay per usage now only has to pay for our own work. OpenRouter is the first one where we have the whole workflow, from the account to the bill. This is how it works, what we can make with it, starting with pictures, and what is still open.*
 
@@ -173,8 +173,9 @@ I looked for the same button in other places:
 - **AWS.** It has [many models in Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html), and people who already have an account and a bill. I found no button there for a person to give a web page a small budget. That would open Bedrock to every small tool on the web.
 - **Hugging Face.** This one is close. Its [sign-in](https://huggingface.co/docs/hub/en/oauth) works without a secret, and an app can ask to use models on the person's account. I didn't find a limit for each app.
 - **Puter.** It has [the same idea](https://docs.puter.com/user-pays-model/), called the user-pays model, and it includes storage. There, the account and the files are at Puter.
+- **Pollinations.** This is the one that we missed in the first version. [Its sign-in](https://github.com/pollinations/pollinations/blob/main/BRING_YOUR_OWN_POLLEN.md) works from a page with no server, with a budget and an end date that the person approves, and an app can earn 25% on top.
 
-So OpenRouter is not alone, and that is good. But it is the one where we have the five things together, running in our own page. If Google and AWS did the same, I would add them to the list the next day. They have the models, the accounts and the bills already. What is missing is the button.
+So OpenRouter is not alone, and that is good. It is the one that we use today, and Pollinations has the same five things. If Google and AWS did the same, I would add them to the list the next day. They have the models, the accounts and the bills already. What is missing is the button.
 
 This is also my request to GitHub, [in the article next to this one](github-answers-the-browser-but-not-the-sign-in.md). A good sign-in for pages with no server makes a lot of small tools possible.
 
@@ -184,7 +185,7 @@ This is also my request to GitHub, [in the article next to this one](github-answ
 - **There is a way with no bill at all.** Since version 0.1.3, which went live on the same day as this article, Ask Send also offers the model that is built into Chrome. It is free, needs no account, and runs on your computer. It is smaller, more often wrong, and Chrome asks for 22 GB of free space.
 - **The key is in the storage of the tab.** The guide of OpenRouter says not to do that, because any script at that address can read it. We do it because the panel loads again on each page. What limits it is the address of its own, the dollar, and the day. Signing out removes the key from the tab, and at OpenRouter it ends by itself.
 - **OpenRouter is one company.** It can change its fees and its terms. [Four free offers](free-models-your-own-key.md) of other companies changed in 2026 alone. The part of the code that talks to it is one file, so that another provider can take its place.
-- **We don't get a share.** We bring OpenRouter customers, and I found no programme in its documentation that pays an app for that. In October I called this a big opportunity, and that hasn't changed.
+- **We don't get a share.** We bring OpenRouter customers, and I found no programme in its documentation that pays an app for that. Pollinations has one. In October I called this a big opportunity, and that hasn't changed.
 - **The place for pictures is not there yet.** The pieces are, and joining them is the work.
 - **Paying us is not open yet.** The meter on SGit Send counts, and the button to top up is still to come.
 
@@ -193,7 +194,7 @@ This is also my request to GitHub, [in the article next to this one](github-answ
 - We pressed it on the live site on 31 December, with SGit Send v0.2.73 and Ask Send v0.1.2, up to the page of OpenRouter. We did not make an account or ask a question for this article.
 - Today it opens only in a browser that is set up for Messages, and with a command typed in the box.
 - We have not signed in to the infographics page or made a picture with it for this article. The ten cents is what the page shows.
-- What I say about Google, AWS, Hugging Face and Puter comes from their public pages on 31 December, and not from trying them. If the button exists and I missed it, tell me and I will correct this.
+- What I say about Google, AWS, Hugging Face and Puter comes from their public pages on 31 December, and not from trying them. The first version said that only OpenRouter has the five things together, and that was wrong: we had missed Pollinations. If the button exists and I missed it, tell me and I will correct this.
 - The steps, the limits and the check of the key come from the code that the site serves.
 - The cost of one to three cents is an estimate of the agent, in [its notes on issue 933](https://sovereignwebsite.github.io/Issues__Send/issues/send-933/work/cl-1.send.llm/). The rest is multiplication.
 
@@ -221,6 +222,7 @@ Startups & strategySite & engineeringVaults & method[This article as a graph →
 
 ### Continued by
 
+- [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md) We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](github-answers-the-browser-but-not-the-sign-in.md) A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused
 - [Ask Send, a brief for a sidebar that answers questions and works with the page](ask-send-a-sidebar-that-works-with-the-page.md) A sidebar for SGit Send where you ask, and the model works with the page. The brief: tools by page and persona, steps that open, Stop, Undo, and the key.

@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-97 articles, newest first.
+98 articles, newest first.
 
 ## December 2026
 
+- [You don't have a file to send today: why SGit Send should start with making something](../../articles/make-something-and-send-it.md), 2026-12-31, 10 min.
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](../../articles/pay-for-what-you-came-for.md), 2026-12-31, 8 min.
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](../../articles/github-answers-the-browser-but-not-the-sign-in.md), 2026-12-31, 7 min.
 - [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](../../articles/sign-in-and-bring-your-own-model.md), 2026-12-31, 14 min.

@@ -136,6 +136,7 @@ Site & engineeringAgents & policyVaults & method[This article as a graph →](gr
 
 ### Continued by
 
+- [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
 - [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](sign-in-and-bring-your-own-model.md) You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work
 
 [All articles](index.md) · [All graphs](graphs.md)
