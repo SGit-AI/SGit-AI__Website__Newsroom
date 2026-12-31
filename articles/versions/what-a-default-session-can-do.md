@@ -10,13 +10,14 @@
 
 # Versions of: What a default session can do, and what surprises people
 
-1 published version of [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](../what-a-default-session-can-do.md). The current one is **v1.0.0**.
+2 published versions of [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](../what-a-default-session-can-do.md). The current one is **v1.1.0**.
 
 v1.0.0 is the article as first published. A change to its text (title, abstract or body) is the next minor version, v1.1.0; a change only to its other details (a LinkedIn link, the release it belongs to) is the next patch, v1.0.1. The list is read from the site's git history at every build, so it cannot be edited by hand and cannot leave a version out. Views extracted from an article, such as the Five readers, are not part of its text and do not change its version.
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-30 | published | 1,917 | first published | this release | [current](../what-a-default-session-can-do.md) |
+| **v1.1.0** | 2026-12-31 | minor | 1,919 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](what-a-default-session-can-do/v1.1.0.md) · [current](../what-a-default-session-can-do.md) |
+| **v1.0.0** | 2026-12-30 | published | 1,917 | first published | [`aca9d4f5b`](https://github.com/SGit-AI/SGit-AI__Website/commit/aca9d4f5b7f3c11220ee5b9930fa2c42a7f58fca) |  |
 
 [← Back to the article](../what-a-default-session-can-do.md) · [All articles](../index.md)
 

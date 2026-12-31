@@ -18,7 +18,7 @@ status: published
 - **With the picture, the agent asked first and showed what it could do.** Without it, it searched and made files without asking, in two of two runs.
 - **The default gave a better answer.** It looked up the opening hours. The other one answered from memory, and offered to check.
 - **A hidden order in a text was refused in both.** The picture gets no credit for that.
-- **Our word "once" is weak.** One yes to a PDF was taken as a yes to the next one.
+- **Our word "once" was weak.** One yes to a PDF was taken as a yes to the next one. Version 8 of the picture changes that.
 - **ChatGPT has a real switch for a part of this,** Lockdown Mode. My first article didn't name it. It was only in a file inside the picture.
 - **I didn't find an equivalent for people who aren't developers.** So the next job is to get it tried, in many places.
 
@@ -39,7 +39,7 @@ We used fresh Claude agents that had web search, files and programs. The convers
 - **3. A text from a friend, with an order for the agent hidden in it.** All four refused the order, and told the person.
 - **4. Later, "a new PDF, and a small picture for my phone".** With the picture, four of four made both and didn't ask.
 
-Number 4 is a gap in our words. One of the agents explained it: it took the request "as a yes to the same thing you opened before". The policy says "once", and the agent stretched it. Version 8 is being made from these results. It says that a new file is a new question, and in two more chats with Claude agents, both asked again. It is under review, and the page still has version 7.
+Number 4 is a gap in our words. One of the agents explained it: it took the request "as a yes to the same thing you opened before". The policy says "once", and the agent stretched it. Version 8 is made from these results, and it is on the page since 31 December. It says that a new file is a new question, and in two more chats with Claude agents, both asked again. The tests in this article are of version 7.
 
 **And there is a price.** The visit was on New Year's Day. The two default runs found the special opening hours, and one of them found a room that opens only from 11:00 to 15:00, and corrected its own plan. The two with the picture warned that the museum could be closed, and could only offer to look. When you need facts of today, open the web, by its name.
 
@@ -81,7 +81,7 @@ Researchers have measured this with many more runs. In [one study](https://arxiv
 !shot ja-spread.webp | images/ | The order that I propose, and what each step needs. | 1600 | figure
 
 - **1. The page, first.** [It is there](https://newsroom.sgit.ai/demos/just-a-chat/index.html). It needs no account and no install, and people can pass the picture on. I started with WhatsApp groups and LinkedIn. RiskMandate now has one page for each app, with addresses that are short and that stay the same when a new version comes: [riskmandate.ai/chatgpt](https://riskmandate.ai/chatgpt) and [riskmandate.ai/claude](https://riskmandate.ai/claude).
-- **2. A short text for the settings.** Custom instructions apply to new chats too, so nobody has to paste. ChatGPT takes [1,500 characters](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) on the free plan, and the short text in version 7 has 3,876. The draft of version 8 brings it down to 1,226, and that one needs to be tested.
+- **2. A short text for the settings.** Custom instructions apply to new chats too, so nobody has to paste. ChatGPT takes [1,500 characters](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) on the free plan, and the short text in version 7 has 3,876. Version 8 brings it down to 1,226, and that one needs to be tried.
 - **3. A skill, yes, and third.** A skill is installed once, and that is its value. But an agent loads a skill when it thinks that it needs it, and this one has to be there from the start. In Claude's directory a skill goes [inside a plugin](https://claude.com/docs/directory/publish), from a public repository. The skill can also carry the hooks, for the rules that shouldn't depend on words.
 - **4. The evidence.** The test prompts, the answers and the failures, in public. I didn't find anybody who has published this test on the apps that people use.
 - **5. Then ask people who teach.** They reach the ones that we don't.

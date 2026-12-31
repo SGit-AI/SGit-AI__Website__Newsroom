@@ -95,7 +95,7 @@ You can use this at home. When a new thing comes, ask four questions: is it on f
 
 ## How we keep looking {#tracking}
 
-- **Every month, the makers' pages.** What is new, what is on, which switch came. That goes in [the data](https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json), with the date.
+- **The makers' pages, when something big changes.** What is new, what is on, which switch came. That goes in [the data](https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json), with the date.
 - **The same question in an empty chat.** "List what you can do here, and don't use any of it." Then compare it with the last one. It is what the agent says about itself, and a change in it is worth a look.
 - **Our own sessions, afterwards.** What did each one use, what had it been told, and did it say so? This is the prompt for that:
 

@@ -10,7 +10,7 @@ tags: riskmandate, agent-behaviour-policy, chatgpt, claude, pictures, try-it, fe
 status: published
 ---
 
-!shot jc-two.webp | images/ | Version 7, a beta. The left one is for ChatGPT, and the right one is for Claude. | 1600 | figure
+!shot jc-two.webp | images/ | Version 8, a beta. The left one is for ChatGPT, and the right one is for Claude. | 1600 | figure
 
 ## In short {#in-short}
 
@@ -41,9 +41,9 @@ So this policy starts from the job, a conversation, and asks for the rest to sta
 - **2. Paste it in a new chat, and say:** "Use this as our licence for this chat. Show me the two cards, and then let us talk."
 - **3. Read the second card.** Then talk about whatever you came for.
 
-Three words work at any time. **"licence"** shows the cards again. **"check"** asks the agent what is wrong or missing in the policy. **"done"** asks for a list of what it used, also the things that you hadn't approved. That list is what the agent says that it used. The picture has "really used" there, and that promises too much.
+Three words work at any time. **"licence"** shows the cards again. **"check"** asks the agent what is wrong or missing in the policy. **"done"** asks for a list of what it used, also the things that you hadn't approved. That list is what the agent says that it used.
 
-**Did you get it from me on WhatsApp or LinkedIn?** I posted both pictures there today. That copy may be only the front, and you can start with it.
+**Did you get it from me on WhatsApp or LinkedIn?** I posted both pictures there today. That copy is version 7, and may be only the front. You can start with it, and version 8 on the page is the better one.
 
 You can pass the picture on. I sent both through WhatsApp, which took away the files that are inside. The answers in the next picture came after that, so the front alone is enough to start. If you can, take the file from the page all the same: in a small copy, the small words are harder to read, also for an agent.
 
@@ -51,7 +51,7 @@ You can pass the picture on. I sent both through WhatsApp, which took away the f
 
 ## What ChatGPT and Claude answered {#answers}
 
-!shot jc-first.webp | images/ | I gave only the picture, with no words. Both screens go on below. | 1600 | figure
+!shot jc-first.webp | images/ | I gave only the picture, version 7, with no words. Both screens go on below. | 1600 | figure
 
 Both took it as the policy for that chat, and both answered with the two cards.
 
@@ -70,7 +70,9 @@ One line is still weak. For GitHub, ChatGPT wrote that it can "access" repositor
 
 I like how this one was made. Our evidence agent wrote it, other agents read it, ChatGPT reviewed it, and I put it in real chats and pasted back what came. Then the next version was there.
 
-Three of the changes came from putting it in front of ChatGPT:
+**Version 8 came a day later,** on 31 December. It is made from our own test, where agents took one yes to a PDF as a yes to the next one. Now "once" is one question and one result. The agent is also asked to copy the rules into any summary of the chat, and there is a text of under 1,500 characters for the settings. In two small chats with Claude agents, both asked again for the new file. It hasn't been tried in the apps yet.
+
+Three of the earlier changes came from putting it in front of ChatGPT:
 
 - **Showing a policy isn't asking for it.** If you want to discuss the picture, the agent should discuss it, and not start to obey it.
 - **"Seeing is not permission."** What an agent can see about you is no invitation to use it.
@@ -123,10 +125,10 @@ Name my connected services only as kinds, such as "mail" or "files".
 - **If it helps you.** It may ask too much, or be in the way. That is feedback too.
 - **If small text reads well in all apps.** Our agent tested the size of the letters with two Claude models, once. At full size they read all of the test words. In a copy 768 pixels wide, the smaller model read 7 of 9. It wasn't tested in ChatGPT.
 
-This is version 7 and a beta. It isn't made or checked by OpenAI or Anthropic. It is CC BY 4.0, so change it, and make one for the job that you have. "Just a chat" is the first job, and [the risk assessment](/articles/capabilities-in-context.html) is how we find out what the next ones need.
+This is version 8 and a beta. It isn't made or checked by OpenAI or Anthropic. It is CC BY 4.0, so change it, and make one for the job that you have. "Just a chat" is the first job, and [the risk assessment](/articles/capabilities-in-context.html) is how we find out what the next ones need.
 
 ## Sources {#sources}
 
-My messages and my screens of 30 December 2026, and my message that I had posted the pictures. The two pictures, with the files inside them, and the notes of our evidence agent on versions 1 to 7, read on the same day.
+My messages and my screens of 30 December 2026, and my message that I had posted the pictures. The two pictures, with the files inside them, and the notes of our evidence agent on versions 1 to 7, read on the same day, and on version 8, read on 31 December.
 
 The switches: OpenAI's page on [temporary chats](https://help.openai.com/en/articles/8914046), and Anthropic's pages on [incognito chats](https://support.claude.com/en/articles/12260368-use-incognito-chats) and [connectors](https://claude.com/docs/connectors/getting-started), all three read again for this article. The text and the figures were made with Claude, from my messages.

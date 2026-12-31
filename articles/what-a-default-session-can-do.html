@@ -32,7 +32,7 @@
   <script src="../assets/obs/config.js" defer></script>
   <script src="../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../admin/versions.html" title="Site release history">v0.15.25</a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -137,11 +137,11 @@
   <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
   </div>
 </div></nav>
-<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v0.15.25</span></a></div>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
 <main class="doc">
  <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a> / What a default session can do, and what surprises people: a threat model for ChatGPT and Claude</p>
  <h1>What a default session can do, and what surprises people: a threat model for ChatGPT and Claude</h1>
- <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/what-a-default-session-can-do.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.25</a> &middot; <span class="chip">threat-model</span><span class="chip">security-review</span><span class="chip">chatgpt</span><span class="chip">claude</span><span class="chip">claude-code</span><span class="chip">capabilities</span><span class="chip">defaults</span><span class="chip">sessions</span><span class="chip">prompt-injection</span><span class="chip">timeline</span><span class="chip">article</span></p>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-30 &middot; <a href="versions/what-a-default-session-can-do.html" title="Every published version of this article, and what changed">article v1.1.0, 2 versions</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.25</a> &middot; <span class="chip">threat-model</span><span class="chip">security-review</span><span class="chip">chatgpt</span><span class="chip">claude</span><span class="chip">claude-code</span><span class="chip">capabilities</span><span class="chip">defaults</span><span class="chip">sessions</span><span class="chip">prompt-injection</span><span class="chip">timeline</span><span class="chip">article</span></p>
 <nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/policy/index.html" style="--sc:#B91C1C">Agent security &amp; behaviour policies</a> <span class="dim">111 articles in this section</span></nav>
  <p class="abstract"><em><b>Abstract:</b> Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.</em></p>
 <figure class="shot" data-shot="tm-grid.webp" data-dir="images/" data-alt="Two questions for each capability. Where each one stands is our reading." data-kind="1600"><figcaption>Two questions for each capability. Where each one stands is our reading.</figcaption></figure>
@@ -214,7 +214,7 @@
 <p>You can use this at home. When a new thing comes, ask four questions: is it on for me? Did I choose that? Does it reach outside? Where is the switch?</p>
 <h2 id="tracking">How we keep looking</h2>
 <ul>
-<li><b>Every month, the makers' pages.</b> What is new, what is on, which switch came. That goes in <a href="https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json">the data</a>, with the date.</li>
+<li><b>The makers' pages, when something big changes.</b> What is new, what is on, which switch came. That goes in <a href="https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json">the data</a>, with the date.</li>
 <li><b>The same question in an empty chat.</b> "List what you can do here, and don't use any of it." Then compare it with the last one. It is what the agent says about itself, and a change in it is worth a look.</li>
 <li><b>Our own sessions, afterwards.</b> What did each one use, what had it been told, and did it say so? This is the prompt for that:</li>
 </ul>
@@ -275,7 +275,7 @@ import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../admin/versions.html">v0.15.25</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="what-a-default-session-can-do.md">this page as markdown</a></p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="what-a-default-session-can-do.md">this page as markdown</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

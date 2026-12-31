@@ -10,7 +10,7 @@
 
 # What a default session can do, and what surprises people: a threat model for ChatGPT and Claude
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.0.0](versions/what-a-default-session-can-do.md) · [newsroom v0.15.25](https://newsroom.sgit.ai/admin/versions.html) · threat-modelsecurity-reviewchatgptclaudeclaude-codecapabilitiesdefaultssessionsprompt-injectiontimelinearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2026-12-30 · [article v1.1.0, 2 versions](versions/what-a-default-session-can-do.md) · [newsroom v0.15.25](https://newsroom.sgit.ai/admin/versions.html) · threat-modelsecurity-reviewchatgptclaudeclaude-codecapabilitiesdefaultssessionsprompt-injectiontimelinearticle
 
 ***Abstract:** Not every capability of an agent is a problem, and not every dangerous one is a surprise. This is a first threat model of what a default ChatGPT or Claude session can do. It asks two questions of each capability, follows the one that I worry about, sessions that start other sessions, and begins a log of how the defaults change over time.*
 
@@ -99,7 +99,7 @@ You can use this at home. When a new thing comes, ask four questions: is it on f
 
 ## How we keep looking
 
-- **Every month, the makers' pages.** What is new, what is on, which switch came. That goes in [the data](https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json), with the date.
+- **The makers' pages, when something big changes.** What is new, what is on, which switch came. That goes in [the data](https://newsroom.sgit.ai/demos/just-a-chat/capabilities.json), with the date.
 - **The same question in an empty chat.** "List what you can do here, and don't use any of it." Then compare it with the last one. It is what the agent says about itself, and a change in it is worth a look.
 - **Our own sessions, afterwards.** What did each one use, what had it been told, and did it say so? This is the prompt for that:
 
