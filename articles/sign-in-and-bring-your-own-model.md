@@ -222,6 +222,8 @@ Startups & strategySite & engineeringVaults & method[This article as a graph →
 
 ### Continued by
 
+- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](tools-in-a-sealed-frame.md) Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence
+- [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](pollinations-a-briefing.md) Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept
 - [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md) We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](github-answers-the-browser-but-not-the-sign-in.md) A page with no server can sign in to Google and OpenRouter, but not to GitHub. What works today, and a plan that is paused

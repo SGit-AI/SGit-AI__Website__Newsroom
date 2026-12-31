@@ -134,6 +134,7 @@ Startups & strategyGraphs & knowledgeSite & engineering[This article as a graph 
 
 ### Continued by
 
+- [Use it all, see the count, and pay after: what kind of "free" SGit Send has](use-it-all-and-pay-after.md) Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different
 - [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step
 
 [All articles](index.md) · [All graphs](graphs.md)

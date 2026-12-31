@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom</title>
+<meta name="description" content="Public keys work when you know whose key it is, and people never had an easy place to put theirs. With what we have today there is one: your own site. You clone a small repository, publish it with GitHub Pages, and your key is at an address that people already connect with you. I read it from there, compare it with you once, and look again before I send something that matters. There is a working example, and a list of what is missing in SGit Send.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/publish-your-own-key.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/publish-your-own-key.html">
+<meta property="og:title" content="Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom">
+<meta property="og:description" content="Public keys work when you know whose key it is, and people never had an easy place to put theirs. With what we have today there is one: your own site. You clone a small repository, publish it with GitHub Pages, and your key is at an address that people already connect with you. I read it from there, compare it with you once, and look again before I send something that matters. There is a working example, and a list of what is missing in SGit Send.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/publish-your-own-key.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/publish-your-own-key.jpg">
+<link rel="alternate" type="text/markdown" href="publish-your-own-key.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom", "headline": "Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom", "description": "Public keys work when you know whose key it is, and people never had an easy place to put theirs. With what we have today there is one: your own site. You clone a small repository, publish it with GitHub Pages, and your key is at an address that people already connect with you. I read it from there, compare it with you once, and look again before I send something that matters. There is a working example, and a list of what is missing in SGit Send.", "url": "https://newsroom.sgit.ai/articles/publish-your-own-key.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Publish your own key: a page on your own site where people find your public key, and check later that it is still there</p>
+ <h1>Publish your own key: a page on your own site where people find your public key, and check later that it is still there</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-31 &middot; <a href="versions/publish-your-own-key.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.32</a> &middot; <span class="chip">pki</span><span class="chip">public-keys</span><span class="chip">identity</span><span class="chip">github-pages</span><span class="chip">well-known</span><span class="chip">did-web</span><span class="chip">sgit-send</span><span class="chip">contacts</span><span class="chip">agents</span><span class="chip">trust</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">103 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Public keys work when you know whose key it is, and people never had an easy place to put theirs. With what we have today there is one: your own site. You clone a small repository, publish it with GitHub Pages, and your key is at an address that people already connect with you. I read it from there, compare it with you once, and look again before I send something that matters. There is a working example, and a list of what is missing in SGit Send.</em></p>
+<figure class="shot" data-shot="pyk-hero.webp" data-dir="images/" data-alt="Take an open padlock from the door. Only the person inside can open it again. Made with Nano Banana 3." data-kind="1600"><figcaption>Take an open padlock from the door. Only the person inside can open it again. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Your public key goes on your own site.</b> At one known address, so that people and agents find it.</li>
+<li><b>Trust comes from what the site means to me.</b> If I know that it's your site, I have a good reason to believe that it's your key.</li>
+<li><b>We are in a position to do this now.</b> The keys, the contacts and the short text to compare exist. What is missing is small.</li>
+<li><b><a href="https://newsroom.sgit.ai/demos/your-own-key/index.html">There is a working example</a>.</b> It makes the files for your site, reads somebody else's, and tells you when a key changed.</li>
+<li><b>A key on a site is not a passport.</b> It shows who controls the site. The rest you check once, on a call.</li>
+</ul>
+<h2 id="problem">The problem was never the maths</h2>
+<p>A public key is like an open padlock. You give copies to everybody, they lock things with it, and only you can open them. It has worked for decades.</p>
+<p>What didn't work is the question before that: is this padlock really yours? The big answer was to pay a company to say so, and the other answer was a web of signatures that few people could use. In between there was nothing for a normal person.</p>
+<p>But people have something else now. They have a site, a profile, a repository, a page at work. I already know that a certain address is yours, because we have used it for years. So let the key live there. It is connectivity, and trust that comes from meaning.</p>
+<h2 id="how">Clone, publish, done</h2>
+<figure class="shot" data-shot="pyk-steps.webp" data-dir="images/" data-alt="Four steps for you, and three for the person who wants to send you something." data-kind="1600"><figcaption>Four steps for you, and three for the person who wants to send you something.</figcaption></figure>
+<p>This is how the example works:</p>
+<ul>
+<li><b>1. Make your key</b> on <a href="https://send.sgit.ai/keys/">SGit Send</a>. The private half stays in your browser.</li>
+<li><b>2. Copy the public half,</b> and paste it into <a href="https://newsroom.sgit.ai/demos/your-own-key/index.html">the example</a>, with the address of your site.</li>
+<li><b>3. Get a small site as a ZIP.</b> It has a page for people, a file for programs, and the steps for GitHub Pages. There is only the public half in it.</li>
+<li><b>4. Put it online.</b> In a new repository, or in the site that you have.</li>
+</ul>
+<p>Then I type your address. The page finds the file, calculates the fingerprint itself, and shows me the short text that we compare on a call. After that I save it for SGit Send.</p>
+<figure class="shot" data-shot="pyk-demo.webp" data-dir="images/" data-alt="Reading the key of a made-up doctor, at her own address." data-kind="1400"><figcaption>Reading the key of a made-up doctor, at her own address.</figcaption></figure>
+<p>We tried that last step with the code of SGit Send v0.2.77. Its Contacts page reads the file, shows who is in it, and says that a file can't prove whose key it is. That is the right thing to say.</p>
+<h2 id="where">One place to look</h2>
+<p>If each person puts the key in another place, nobody finds it. So there has to be a rule. Before we made one, we looked at who has one already:</p>
+<figure class="shot" data-shot="pyk-standards.webp" data-dir="images/" data-alt="Where a key is published today, in seven other places." data-kind="1600"><figcaption>Where a key is published today, in seven other places.</figcaption></figure>
+<p>There is no lack of standards. Each one is for another kind of key or another job, and none of them holds the pair that SGit Send uses, with a name and what each key is for.</p>
+<p>The one that is close to what we need is <code>did:web</code>. It has a rule that I like, because it works for a person with a domain and for a person with only a GitHub page:</p>
+<ul>
+<li><b>Your own domain:</b> <code>https://example.com/.well-known/send-card.json</code></li>
+<li><b>A folder on a site:</b> <code>https://name.github.io/my-key/send-card.json</code></li>
+</ul>
+<p>The name <code>send-card.json</code> isn't new. The team of SGit Send <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-412/">proposed it on 24 December</a>, and we kept it. So this is their idea with a working example, and it is still a proposal. If it is useful, the same file can also be written as <code>did.json</code> for programs that know that one.</p>
+<p>One detail for people who use GitHub Pages: a folder that starts with a dot can be left out when the site is published. It depends on how you publish, and <a href="https://github.com/actions/upload-pages-artifact/blob/main/action.yml">the current version of GitHub's own upload step leaves them out</a> if you don't say otherwise. The example writes the file in both places, so the address with a folder doesn't need the dot.</p>
+<h2 id="still">Is it still there?</h2>
+<p>This is the part that I like. A key that you got in a message is a copy, and you never know if it is still good. A key on a site is something that you can look at again.</p>
+<figure class="shot" data-shot="pyk-changes.webp" data-dir="images/" data-alt="What the page says, when it looks for the second time." data-kind="1600"><figcaption>What the page says, when it looks for the second time.</figcaption></figure>
+<p>So before I send you something that matters, my browser looks again. If it's the same key, nothing happens. If you say on your page that the old key ended and that there is a new one, I hear that, and we compare the new one. And if the key changed and nobody says why, it stops me.</p>
+<p>An old key isn't deleted. It stays in the list, with the word "ended". That connects to the page that we described in <a href="here-are-my-keys.html">Here are my keys</a>, where the owner says what each key is for, and until when.</p>
+<h2 id="doctor">A doctor, and her agent</h2>
+<p>Take Dr Ana, who doesn't exist. She has a small site for her practice. Today her patients send test results by email, or in a chat.</p>
+<p>With her key on her own site, a patient sends a document that only she can open. She changes nothing on her site except one file. When she sends a report back, and signs it, the patient can check that it comes from the same key that is on her page.</p>
+<p>And there are two keys in her file. The second one is for the agent that does her bookings. So the patient sees that the message comes from the agent and not from the doctor, and that it is an agent that she put on her own page. We already do a version of this: the keys of our agents are in our repositories, and SGit Send <a href="https://send.sgit.ai/contacts/">reads them again before each release</a>.</p>
+<p>This is a technical example, and not advice on health data. A practice has rules to follow that a key doesn't answer.</p>
+<h2 id="missing">What SGit Send still needs</h2>
+<p>I asked if we can do this without many changes. This is the list, and it is short:</p>
+<ul>
+<li><b>1. A field for an address in Contacts.</b> Type the site, and the key arrives. Today it takes a file, a picture or a text.</li>
+<li><b>2. Remember where a key came from,</b> and look again before sending.</li>
+<li><b>3. A button "Put it on my site"</b> next to the key, that gives you the files.</li>
+<li><b>4. The signing key in the file.</b> The two made-up people have one in theirs. The form of the example takes only the key that encrypts.</li>
+<li><b>5. The new key signed by the old one.</b> Then a change of key can prove itself, when the old one isn't lost.</li>
+</ul>
+<p>The first one needs a decision, and not only code. Today the Contacts page can't connect to anything, on purpose, and that is a good rule. To read a key from any site, a page has to be able to connect to any site. A small page apart, that only reads keys, is one way to keep the rule where it is.</p>
+<h2 id="limits">What it doesn't prove</h2>
+<ul>
+<li><b>It shows who controls the site.</b> If somebody takes over the site or its domain, they can change the key. People who saw the old one are stopped. A person who looks for the first time isn't.</li>
+<li><b>So the first time matters.</b> Compare the short text on a call, or in person. Once is enough for that key.</li>
+<li><b>A key isn't a person.</b> It shows that somebody has the private half.</li>
+<li><b>The site can see that you looked.</b> Your browser asks it for the file, so it sees your internet address.</li>
+<li><b>It isn't instant.</b> GitHub Pages lets a browser keep a file for 10 minutes. The example asks for a fresh copy.</li>
+<li><b>Not all sites allow it.</b> A page can only read the file if the other site lets it. GitHub Pages does.</li>
+<li><b>Who publishes a key also publishes a name.</b> If you don't want that connection to be public, give the key to people in a message.</li>
+</ul>
+<h2 id="kpi">The number to look at</h2>
+<p>One of our KPIs is how many pairs of keys get created. It has a problem: the browser makes them, and we never see them, which is how it should be.</p>
+<p>A published key is different. Its owner put it there for others to find. So the number that we can count, with no tracking at all, is how many people chose to publish one. It is also the better number, because a key that nobody can find doesn't help anyone.</p>
+<p>If you want to be one of the first, <a href="https://newsroom.sgit.ai/demos/your-own-key/index.html">start here</a>. The idea of cloning a small repository and making it yours is in <a href="clone-it-and-use-it.html">the article before this one</a>.</p>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li>My voice memo of 31 December 2026.</li>
+<li><a href="https://newsroom.sgit.ai/demos/your-own-key/index.html">The working example</a> and <a href="https://newsroom.sgit.ai/demos/your-own-key/app.js">its code</a>, Apache 2.0. It uses the key modules of SGit Send. Tried in Chromium, and with a clone of SGit Send v0.2.77 on our own machine. Nobody has published a site with it yet.</li>
+<li><a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-412/">Issue 412 of SGit Send</a>, with the registers of keys that the team looked at on 24 December 2026. It is closed as an idea that we keep.</li>
+<li><a href="https://www.iana.org/assignments/well-known-uris/well-known-uris.xhtml">The list of well-known addresses at IANA</a>, <a href="https://w3c-ccg.github.io/did-method-web/">did:web</a>, <a href="https://datatracker.ietf.org/doc/html/draft-koch-openpgp-webkey-service">the Web Key Directory</a>, <a href="https://www.rfc-editor.org/rfc/rfc9116.txt">security.txt</a>, <a href="https://github.com/nostr-protocol/nips/blob/master/05.md">NIP-05 of Nostr</a> and <a href="https://a2a-protocol.org/latest/specification/">the agent card of A2A</a>, read on 31 December 2026.</li>
+<li>Built, tried, written and drawn by Claude, from my memo.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-31" topics="agents-and-policy vaults-and-method" title="Publish your own key: a page on your own site where people find your public key, and check later that it is still there, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Agents &amp; policy</span><span class="tchip">Vaults &amp; method</span> <a href="graphs.html#publish-your-own-key">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="here-are-my-keys.html">Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable</a> <span class="dim">A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.</span></li><li><a href="clone-it-and-use-it.html">Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today</a> <span class="dim">We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business</span></li></ul></div><div><h3>Continued by</h3><ul><li><a href="clone-it-and-use-it.html">Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today</a> <span class="dim">We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 795 &middot; <a href="../for/make.html#r=795">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="use-it-all-and-pay-after.html">Use it all, see the count, and pay after</a> <span class="dim">31 Dec &middot; 7 min</span></li><li><a href="tools-in-a-sealed-frame.html">Tools in a sealed frame</a> <span class="dim">31 Dec &middot; 8 min</span></li><li><a href="pollinations-a-briefing.html">A briefing on Pollinations</a> <span class="dim">31 Dec &middot; 8 min</span></li><li><a href="clone-it-and-use-it.html">Clone it and use it</a> <span class="dim">31 Dec &middot; 6 min</span></li><li><a href="make-something-and-send-it.html">You don&#x27;t have a file to send today</a> <span class="dim">31 Dec &middot; 10 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="pollinations-a-briefing.html" rel="prev"><span class="dim">&larr; Older in this section</span>A briefing on Pollinations</a><a class="asec-newer" href="tools-in-a-sealed-frame.html" rel="next"><span class="dim">Newer in this section &rarr;</span>Tools in a sealed frame</a></p><p class="small dim"><a href="../sections/building/index.html">All 103 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/publish-your-own-key.jpg" download>publish-your-own-key.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (85 of 150 characters): <span style="user-select:all">Publish your own key, on your own site, where people can check that it is still there</span></span><a href="banners/publish-your-own-key.jpg" download><img class="lkit-cover" src="banners/publish-your-own-key.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="publish-your-own-key.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

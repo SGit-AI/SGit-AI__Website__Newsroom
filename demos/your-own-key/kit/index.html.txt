@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>My public key</title>
+<style>body{font:18px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 20px;color:#14212B;background:#FBF6EA}.k{background:#fff;border:2px solid #14212B;border-radius:16px;padding:18px;margin:16px 0}.c{font:700 22px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}button{font:inherit;font-weight:700;padding:10px 16px;border-radius:10px;border:0;background:#0F766E;color:#fff}</style></head>
+<body><h1 id="n">My public key</h1><p>With this key you can send me something that only I can open. It can't open anything, so it isn't a secret.</p><div id="k"></div>
+<h2>How to use it</h2><ol><li>Open <a href="https://send.sgit.ai/contacts/">Contacts on SGit Send</a>, and choose the option for a key as text.</li><li>Paste my key there.</li><li>Call me, and compare the short text on this page. Then you know that it is mine.</li></ol>
+<p>For programs and agents: the same key is in <a href="send-card.json">send-card.json</a>.</p>
+<script>
+(async()=>{const o=await(await fetch('send-card.json')).json();document.getElementById('n').textContent=o.name+': public key'
+for(const k of o.keys){const b=atob(k.key.slice(3).replace(/-/g,'+').replace(/_/g,'/')),der=Uint8Array.from(b,c=>c.charCodeAt(0)).slice(0,-2),h=new Uint8Array(await crypto.subtle.digest('SHA-256',der)),x=[...h.slice(0,16)].map(v=>v.toString(16).padStart(2,'0')).join('').match(/.{4}/g).join(' ')
+const d=document.createElement('div');d.className='k';const p=(t,c)=>{const e=document.createElement('p');e.textContent=t;if(c)e.className=c;d.append(e)};p(k.for+(k.status==='ended'?' (ended)':'')+(k.until?', until '+k.until:''));p(x,'c');const u=document.createElement('button');u.textContent='Copy the key';u.onclick=async()=>{await navigator.clipboard.writeText(k.key);u.textContent='Copied'};d.append(u);document.getElementById('k').append(d)}})()
+</script></body></html>

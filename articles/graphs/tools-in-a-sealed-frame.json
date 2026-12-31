@@ -1,0 +1,133 @@
+{
+  "slug": "tools-in-a-sealed-frame",
+  "teaser": "Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "Each small tool built by an agent is one file in a sealed frame with no connection, three words to the page, a behaviour policy that the page enforces, and a licence for one fingerprint.",
+  "nodes": [
+    {
+      "id": "build",
+      "label": "Agents build the tools",
+      "kind": "claim",
+      "summary": "Each tool has its own site, tests and small team."
+    },
+    {
+      "id": "words",
+      "label": "Three words",
+      "kind": "claim",
+      "summary": "Open, save and note are the whole interface."
+    },
+    {
+      "id": "frame",
+      "label": "A sealed frame",
+      "kind": "claim",
+      "summary": "No origin, no connection, no memory, and a second frame around it."
+    },
+    {
+      "id": "bad",
+      "label": "A bad tool, to test it",
+      "kind": "example",
+      "summary": "It tries fourteen ways to get data out."
+    },
+    {
+      "id": "webrtc",
+      "label": "What the rule did not stop",
+      "kind": "example",
+      "summary": "WebRTC, and new frames that bring it back, in Chromium."
+    },
+    {
+      "id": "abp",
+      "label": "A behaviour policy that is enforced",
+      "kind": "claim",
+      "summary": "The page refuses a file that the policy does not allow."
+    },
+    {
+      "id": "lto",
+      "label": "A licence for one fingerprint",
+      "kind": "claim",
+      "summary": "If the file changes, the tool does not start."
+    }
+  ],
+  "edges": [
+    {
+      "from": "build",
+      "to": "words",
+      "rel": "leads-to"
+    },
+    {
+      "from": "words",
+      "to": "frame",
+      "rel": "leads-to"
+    },
+    {
+      "from": "bad",
+      "to": "webrtc",
+      "rel": "leads-to"
+    },
+    {
+      "from": "abp",
+      "to": "lto",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "every-tool-its-own-website",
+      "the-first-licences-to-operate",
+      "make-something-and-send-it",
+      "pollinations-a-briefing"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "Ours is to give each tool less.",
+      "why": "The principle."
+    },
+    {
+      "text": "If one letter changes, the tool doesn't start, until somebody gives a licence to the new version.",
+      "why": "What the licence is for."
+    }
+  ],
+  "figures": [
+    {
+      "file": "tsf-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-hero.webp",
+      "caption": "One tool in each box, one small hatch, and a tag. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "tsf-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-map.webp",
+      "caption": "Twelve tools, in three groups: with no model, with one in the browser, and with your account.",
+      "kind": "1600"
+    },
+    {
+      "file": "tsf-frame.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-frame.webp",
+      "caption": "What is around a tool. The page has the files, and the tool gets only what the person opens.",
+      "kind": "1600"
+    },
+    {
+      "file": "tsf-leak.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-leak.webp",
+      "caption": "Each line adds one more thing around the tool. The surprises are in the middle.",
+      "kind": "1600"
+    },
+    {
+      "file": "tsf-bad.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-bad.webp",
+      "caption": "The bad tool in the toolbox. It tries fourteen things, and you can press the button yourself.",
+      "kind": "1600"
+    },
+    {
+      "file": "tsf-box.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/tsf-box.webp",
+      "caption": "The photo tool with its policy next to it. The picture of Porto was made with Nano Banana 3.",
+      "kind": "1600"
+    }
+  ]
+}

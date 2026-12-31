@@ -55,6 +55,795 @@
   ],
   "articles": [
     {
+      "slug": "use-it-all-and-pay-after",
+      "title": "Use it all, see the count, and pay after: what kind of \"free\" SGit Send has",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/use-it-all-and-pay-after.html",
+      "markdown": "https://newsroom.sgit.ai/articles/use-it-all-and-pay-after.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/use-it-all-and-pay-after.webp",
+      "teaser": "Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different",
+      "topics": [
+        "startups-and-strategy",
+        "news-and-evidence"
+      ],
+      "tags": [
+        "sgit-send",
+        "business-model",
+        "pricing",
+        "honesty-box",
+        "pay-what-you-want",
+        "free",
+        "research",
+        "article"
+      ],
+      "links_out": [
+        "paying-after-the-value",
+        "pay-for-what-you-came-for"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "uaf-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uaf-hero.webp",
+          "caption": "No door and no lock. There is a count, and a box. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "uaf-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uaf-loop.webp",
+          "caption": "Four steps. The third one is where other products stop you.",
+          "kind": "1600"
+        },
+        {
+          "file": "uaf-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uaf-map.webp",
+          "caption": "Seven ways to charge, and where SGit Send is. The last column is the one that surprised me.",
+          "kind": "1600"
+        },
+        {
+          "file": "uaf-seen.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uaf-seen.webp",
+          "caption": "Six that let you decide. Two of them stopped, and both are worth reading.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "use-it-all-and-pay-after",
+        "teaser": "Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different",
+        "topics": [
+          "startups-and-strategy",
+          "news-and-evidence"
+        ],
+        "core_idea": "SGit Send can be used for free with no lock, shows a count with prices that starts at £5.00, and asks people to pay after, for what they already used.",
+        "nodes": [
+          {
+            "id": "free",
+            "label": "Free to use, with prices",
+            "kind": "claim",
+            "summary": "Everything can be used, and each send shows what it costs."
+          },
+          {
+            "id": "after",
+            "label": "Pay after, for what you used",
+            "kind": "claim",
+            "summary": "The payment is for the past use, and not for next month."
+          },
+          {
+            "id": "nolock",
+            "label": "No lock",
+            "kind": "claim",
+            "summary": "The number goes below zero and nothing stops."
+          },
+          {
+            "id": "eval",
+            "label": "Evaluation versions",
+            "kind": "example",
+            "summary": "Sublime Text has no enforced time limit, REAPER gives 60 days."
+          },
+          {
+            "id": "box",
+            "label": "Honesty boxes",
+            "kind": "example",
+            "summary": "About 87% paid for the bagels in the summer of 2001."
+          },
+          {
+            "id": "counter",
+            "label": "The ones that stopped",
+            "kind": "example",
+            "summary": "Overcast changed after a year, and the Panera cafés closed."
+          },
+          {
+            "id": "test",
+            "label": "Paying after is a test of the product",
+            "kind": "claim",
+            "summary": "Studies found higher amounts after, when the value is high."
+          }
+        ],
+        "edges": [
+          {
+            "from": "free",
+            "to": "nolock",
+            "rel": "leads-to"
+          },
+          {
+            "from": "nolock",
+            "to": "after",
+            "rel": "leads-to"
+          },
+          {
+            "from": "after",
+            "to": "test",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "paying-after-the-value",
+            "pay-for-what-you-came-for"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "You pay after, for what you used already.",
+            "why": "The moment that makes the difference."
+          },
+          {
+            "text": "A café has to buy the bread.",
+            "why": "Why no lock is affordable for static pages."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tools-in-a-sealed-frame",
+      "title": "Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/tools-in-a-sealed-frame.html",
+      "markdown": "https://newsroom.sgit.ai/articles/tools-in-a-sealed-frame.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/tools-in-a-sealed-frame.webp",
+      "teaser": "Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "sgit-send",
+        "tools",
+        "agents",
+        "sandbox",
+        "iframe",
+        "csp",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "open-weights",
+        "hugging-face",
+        "webgpu",
+        "midi",
+        "article"
+      ],
+      "links_out": [
+        "make-something-and-send-it",
+        "every-tool-its-own-website",
+        "sign-in-and-bring-your-own-model",
+        "pollinations-a-briefing",
+        "the-first-licences-to-operate"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "tsf-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-hero.webp",
+          "caption": "One tool in each box, one small hatch, and a tag. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "tsf-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-map.webp",
+          "caption": "Twelve tools, in three groups: with no model, with one in the browser, and with your account.",
+          "kind": "1600"
+        },
+        {
+          "file": "tsf-frame.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-frame.webp",
+          "caption": "What is around a tool. The page has the files, and the tool gets only what the person opens.",
+          "kind": "1600"
+        },
+        {
+          "file": "tsf-leak.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-leak.webp",
+          "caption": "Each line adds one more thing around the tool. The surprises are in the middle.",
+          "kind": "1600"
+        },
+        {
+          "file": "tsf-bad.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-bad.webp",
+          "caption": "The bad tool in the toolbox. It tries fourteen things, and you can press the button yourself.",
+          "kind": "1600"
+        },
+        {
+          "file": "tsf-box.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/tsf-box.webp",
+          "caption": "The photo tool with its policy next to it. The picture of Porto was made with Nano Banana 3.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "tools-in-a-sealed-frame",
+        "teaser": "Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "Each small tool built by an agent is one file in a sealed frame with no connection, three words to the page, a behaviour policy that the page enforces, and a licence for one fingerprint.",
+        "nodes": [
+          {
+            "id": "build",
+            "label": "Agents build the tools",
+            "kind": "claim",
+            "summary": "Each tool has its own site, tests and small team."
+          },
+          {
+            "id": "words",
+            "label": "Three words",
+            "kind": "claim",
+            "summary": "Open, save and note are the whole interface."
+          },
+          {
+            "id": "frame",
+            "label": "A sealed frame",
+            "kind": "claim",
+            "summary": "No origin, no connection, no memory, and a second frame around it."
+          },
+          {
+            "id": "bad",
+            "label": "A bad tool, to test it",
+            "kind": "example",
+            "summary": "It tries fourteen ways to get data out."
+          },
+          {
+            "id": "webrtc",
+            "label": "What the rule did not stop",
+            "kind": "example",
+            "summary": "WebRTC, and new frames that bring it back, in Chromium."
+          },
+          {
+            "id": "abp",
+            "label": "A behaviour policy that is enforced",
+            "kind": "claim",
+            "summary": "The page refuses a file that the policy does not allow."
+          },
+          {
+            "id": "lto",
+            "label": "A licence for one fingerprint",
+            "kind": "claim",
+            "summary": "If the file changes, the tool does not start."
+          }
+        ],
+        "edges": [
+          {
+            "from": "build",
+            "to": "words",
+            "rel": "leads-to"
+          },
+          {
+            "from": "words",
+            "to": "frame",
+            "rel": "leads-to"
+          },
+          {
+            "from": "bad",
+            "to": "webrtc",
+            "rel": "leads-to"
+          },
+          {
+            "from": "abp",
+            "to": "lto",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "every-tool-its-own-website",
+            "the-first-licences-to-operate",
+            "make-something-and-send-it",
+            "pollinations-a-briefing"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "Ours is to give each tool less.",
+            "why": "The principle."
+          },
+          {
+            "text": "If one letter changes, the tool doesn't start, until somebody gives a licence to the new version.",
+            "why": "What the licence is for."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "publish-your-own-key",
+      "title": "Publish your own key: a page on your own site where people find your public key, and check later that it is still there",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/publish-your-own-key.html",
+      "markdown": "https://newsroom.sgit.ai/articles/publish-your-own-key.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/publish-your-own-key.webp",
+      "teaser": "Your public key, at your own address. People read it there, compare it once, and see later if it changed",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "pki",
+        "public-keys",
+        "identity",
+        "github-pages",
+        "well-known",
+        "did-web",
+        "sgit-send",
+        "contacts",
+        "agents",
+        "trust",
+        "article"
+      ],
+      "links_out": [
+        "here-are-my-keys",
+        "clone-it-and-use-it"
+      ],
+      "links_in": [
+        "clone-it-and-use-it"
+      ],
+      "figures": [
+        {
+          "file": "pyk-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pyk-hero.webp",
+          "caption": "Take an open padlock from the door. Only the person inside can open it again. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "pyk-steps.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pyk-steps.webp",
+          "caption": "Four steps for you, and three for the person who wants to send you something.",
+          "kind": "1600"
+        },
+        {
+          "file": "pyk-demo.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pyk-demo.webp",
+          "caption": "Reading the key of a made-up doctor, at her own address.",
+          "kind": "1400"
+        },
+        {
+          "file": "pyk-standards.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pyk-standards.webp",
+          "caption": "Where a key is published today, in seven other places.",
+          "kind": "1600"
+        },
+        {
+          "file": "pyk-changes.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pyk-changes.webp",
+          "caption": "What the page says, when it looks for the second time.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "publish-your-own-key",
+        "teaser": "Your public key, at your own address. People read it there, compare it once, and see later if it changed",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "A public key on a site that people already connect with you is found, compared once, and checked again before it matters, and what SGit Send has today is close to that.",
+        "nodes": [
+          {
+            "id": "site",
+            "label": "The key lives on your own site",
+            "kind": "claim",
+            "summary": "Trust comes from what the address already means."
+          },
+          {
+            "id": "how",
+            "label": "Clone, publish, done",
+            "kind": "example",
+            "summary": "The example makes a small site with a page and a file."
+          },
+          {
+            "id": "where",
+            "label": "One place to look",
+            "kind": "claim",
+            "summary": "A known address for a domain, and one for a folder."
+          },
+          {
+            "id": "still",
+            "label": "Is it still there?",
+            "kind": "claim",
+            "summary": "Look again, and stop when a key changed with no word about it."
+          },
+          {
+            "id": "doctor",
+            "label": "A doctor, and her agent",
+            "kind": "example",
+            "summary": "Made up: two keys on one page, one for the agent."
+          },
+          {
+            "id": "missing",
+            "label": "What SGit Send needs",
+            "kind": "claim",
+            "summary": "Five small things, and one decision on connections."
+          },
+          {
+            "id": "limits",
+            "label": "What it doesn't prove",
+            "kind": "claim",
+            "summary": "It shows who controls the site, and not who the person is."
+          }
+        ],
+        "edges": [
+          {
+            "from": "site",
+            "to": "how",
+            "rel": "leads-to"
+          },
+          {
+            "from": "how",
+            "to": "where",
+            "rel": "leads-to"
+          },
+          {
+            "from": "where",
+            "to": "still",
+            "rel": "leads-to"
+          },
+          {
+            "from": "still",
+            "to": "doctor",
+            "rel": "leads-to"
+          },
+          {
+            "from": "still",
+            "to": "missing",
+            "rel": "leads-to"
+          },
+          {
+            "from": "site",
+            "to": "limits",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "here-are-my-keys",
+            "clone-it-and-use-it",
+            "a-directory-of-people-and-keys"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It is connectivity, and trust that comes from meaning.",
+            "why": "The idea in one sentence."
+          },
+          {
+            "text": "A key on a site is something that you can look at again.",
+            "why": "What a site adds to a key in a message."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pollinations-a-briefing",
+      "title": "A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/pollinations-a-briefing.html",
+      "markdown": "https://newsroom.sgit.ai/articles/pollinations-a-briefing.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/pollinations-a-briefing.webp",
+      "teaser": "Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "pollinations",
+        "sgit-send",
+        "oauth",
+        "storage",
+        "encryption",
+        "agents",
+        "agent-behaviour-policy",
+        "no-server",
+        "research",
+        "proof-of-concept",
+        "article"
+      ],
+      "links_out": [
+        "sign-in-and-bring-your-own-model",
+        "make-something-and-send-it",
+        "system-prompts-as-behaviour-policies",
+        "give-your-agents-a-licence"
+      ],
+      "links_in": [
+        "tools-in-a-sealed-frame"
+      ],
+      "figures": [
+        {
+          "file": "pnb-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pnb-hero.webp",
+          "caption": "One page, a key with a limit, and what is behind it. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "pnb-map.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pnb-map.webp",
+          "caption": "Eight parts. In green, the four that matter for us now.",
+          "kind": "1600"
+        },
+        {
+          "file": "pnb-poc.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pnb-poc.webp",
+          "caption": "The proof of concept, here with the pretend account. The key panel is on the left.",
+          "kind": "1600"
+        },
+        {
+          "file": "pnb-store.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pnb-store.webp",
+          "caption": "Three places where the same encrypted file can wait for your friend.",
+          "kind": "1600"
+        },
+        {
+          "file": "pnb-agents.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/pnb-agents.webp",
+          "caption": "Seven lines of a behaviour policy, and what holds each of them.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "pollinations-a-briefing",
+        "teaser": "Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "Pollinations gives a static page a sign-in with a budget, models, 30-day storage and agents. With encryption in the browser and behaviour policies, it fits SGit Send.",
+        "nodes": [
+          {
+            "id": "door",
+            "label": "A sign-in with a budget",
+            "kind": "claim",
+            "summary": "OAuth with PKCE from a page with no server and no secret."
+          },
+          {
+            "id": "store",
+            "label": "Encrypted bytes on public links",
+            "kind": "claim",
+            "summary": "Files stay for 30 days, and are encrypted before they leave."
+          },
+          {
+            "id": "poc",
+            "label": "The proof of concept",
+            "kind": "example",
+            "summary": "Sign in, make, encrypt, keep, and open as a friend."
+          },
+          {
+            "id": "agents",
+            "label": "Our agents there",
+            "kind": "claim",
+            "summary": "From a text or a GitHub repo, and the caller pays."
+          },
+          {
+            "id": "abp",
+            "label": "A behaviour policy around them",
+            "kind": "claim",
+            "summary": "Some lines are held by the platform, and others are only words."
+          },
+          {
+            "id": "care",
+            "label": "What to be careful with",
+            "kind": "claim",
+            "summary": "New terms, no guarantee on uptime, and a key that can not end itself."
+          }
+        ],
+        "edges": [
+          {
+            "from": "door",
+            "to": "store",
+            "rel": "leads-to"
+          },
+          {
+            "from": "store",
+            "to": "poc",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agents",
+            "to": "abp",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "sign-in-and-bring-your-own-model",
+            "make-something-and-send-it",
+            "give-your-agents-a-licence"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So for us it is a place for encrypted bytes, and nothing else.",
+            "why": "The rule for the storage."
+          },
+          {
+            "text": "If a line is held by the platform, you can count on it more than on a sentence in a prompt.",
+            "why": "How to read a behaviour policy."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "clone-it-and-use-it",
+      "title": "Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/clone-it-and-use-it.html",
+      "markdown": "https://newsroom.sgit.ai/articles/clone-it-and-use-it.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/clone-it-and-use-it.webp",
+      "teaser": "We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "open-source",
+        "clone",
+        "fork",
+        "white-label",
+        "devrel",
+        "explorers-villagers",
+        "github-pages",
+        "sgit-send",
+        "business-model",
+        "article"
+      ],
+      "links_out": [
+        "fork-my-knee-score",
+        "villager-services-for-explorer-coders",
+        "your-own-newsroom",
+        "publish-your-own-key"
+      ],
+      "links_in": [
+        "publish-your-own-key"
+      ],
+      "figures": [
+        {
+          "file": "ciu-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ciu-hero.webp",
+          "caption": "Take a stall, paint it your way, and somebody can help you keep it. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "ciu-six.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ciu-six.webp",
+          "caption": "Six of our repositories, tried as a clone on 31 December 2026, in Chromium.",
+          "kind": "1600"
+        },
+        {
+          "file": "ciu-list.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ciu-list.webp",
+          "caption": "Eight things that a repository needs, before we ask people to clone it.",
+          "kind": "1600"
+        },
+        {
+          "file": "ciu-path.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ciu-path.webp",
+          "caption": "From the first clone to a version under your own name.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "clone-it-and-use-it",
+        "teaser": "We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "People should be able to clone one of our repositories and get value the same day, so each one needs to stand on its own, and the business comes when the clone starts to matter.",
+        "nodes": [
+          {
+            "id": "clone",
+            "label": "Clone it and get value",
+            "kind": "claim",
+            "summary": "A thing that works, on your address, with your name."
+          },
+          {
+            "id": "six",
+            "label": "Six repositories, tried",
+            "kind": "example",
+            "summary": "All open at their own address, and four break in a folder."
+          },
+          {
+            "id": "list",
+            "label": "Eight things a repository needs",
+            "kind": "claim",
+            "summary": "From one sentence at the top to somebody who looks after it."
+          },
+          {
+            "id": "vibe",
+            "label": "Vibe code on top",
+            "kind": "claim",
+            "summary": "The hard parts are there, and your agent works on yours."
+          },
+          {
+            "id": "business",
+            "label": "Explorers, then villagers",
+            "kind": "claim",
+            "summary": "Free to explore, a service when it matters, and white label."
+          },
+          {
+            "id": "devrel",
+            "label": "A job for developer relations",
+            "kind": "claim",
+            "summary": "Clone each one regularly as an outsider, and fix what hurts."
+          }
+        ],
+        "edges": [
+          {
+            "from": "clone",
+            "to": "six",
+            "rel": "leads-to"
+          },
+          {
+            "from": "six",
+            "to": "list",
+            "rel": "leads-to"
+          },
+          {
+            "from": "list",
+            "to": "vibe",
+            "rel": "leads-to"
+          },
+          {
+            "from": "vibe",
+            "to": "business",
+            "rel": "leads-to"
+          },
+          {
+            "from": "list",
+            "to": "devrel",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "fork-my-knee-score",
+            "villager-services-for-explorer-coders",
+            "your-own-newsroom",
+            "publish-your-own-key"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "A clone in use tells us more than a star on GitHub.",
+            "why": "Why adoption is the goal."
+          },
+          {
+            "text": "On the first day a clone is freedom. A year later it is an old copy.",
+            "why": "Why a repository has to explain updates."
+          }
+        ]
+      }
+    },
+    {
       "slug": "make-something-and-send-it",
       "title": "You don't have a file to send today: why SGit Send should start with making something",
       "date": "2026-12-31",
@@ -86,7 +875,10 @@
         "pay-for-what-you-came-for",
         "the-map-became-the-home-page"
       ],
-      "links_in": [],
+      "links_in": [
+        "tools-in-a-sealed-frame",
+        "pollinations-a-briefing"
+      ],
       "figures": [
         {
           "file": "mk-home.webp",
@@ -292,6 +1084,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "use-it-all-and-pay-after",
         "make-something-and-send-it"
       ],
       "figures": [
@@ -666,6 +1459,8 @@
         "ask-send-a-sidebar-that-works-with-the-page"
       ],
       "links_in": [
+        "tools-in-a-sealed-frame",
+        "pollinations-a-briefing",
         "make-something-and-send-it",
         "pay-for-what-you-came-for",
         "github-answers-the-browser-but-not-the-sign-in",
@@ -7261,6 +8056,7 @@
         "two-people-start-with-a-picture"
       ],
       "links_in": [
+        "publish-your-own-key",
         "i-talk-to-my-agents-from-the-website",
         "sign-with-one-of-your-identities",
         "seven-circles-and-one-picture",
@@ -20642,6 +21438,7 @@
         "my-knee-score-next-steps"
       ],
       "links_in": [
+        "clone-it-and-use-it",
         "opus-and-sonnet-5-6-debriefed",
         "four-environments-for-my-knee-score",
         "what-my-knee-score-can-see-in-your-google-account"
@@ -32715,6 +33512,7 @@
         "governing-autonomous-agents"
       ],
       "links_in": [
+        "pollinations-a-briefing",
         "riskmandate-in-one-picture",
         "rattle-debriefed",
         "a-check-in-for-every-account",
@@ -35584,6 +36382,7 @@
         "who-signs-for-this"
       ],
       "links_in": [
+        "tools-in-a-sealed-frame",
         "wrapped-2026",
         "riskmandate-in-one-picture",
         "each-one-builds-the-other",
@@ -50149,6 +50948,7 @@
         "a-secret-is-a-qr-code"
       ],
       "links_in": [
+        "tools-in-a-sealed-frame",
         "programmatic-stories",
         "learning-from-wikipedia",
         "the-showroom",
@@ -78162,6 +78962,7 @@
         "vibathon-algarve-2026"
       ],
       "links_in": [
+        "clone-it-and-use-it",
         "pay-the-project",
         "liability-or-asset-on-the-map",
         "selling-mini-agentic-teams",
@@ -119926,6 +120727,7 @@
         "omnichannel-programming"
       ],
       "links_in": [
+        "clone-it-and-use-it",
         "where-journalists-start",
         "versioned-api-sites",
         "from-lovable-to-your-own-newsroom",
@@ -122596,6 +123398,7 @@
         "pay-to-keep-your-persona"
       ],
       "links_in": [
+        "use-it-all-and-pay-after",
         "pay-for-what-you-came-for",
         "sign-in-and-bring-your-own-model",
         "we-run-on-issues-now",
@@ -124881,6 +125684,7 @@
         "re-anchoring-agent-behaviour-policies"
       ],
       "links_in": [
+        "pollinations-a-briefing",
         "proven-controls-for-agents",
         "our-first-customers"
       ],

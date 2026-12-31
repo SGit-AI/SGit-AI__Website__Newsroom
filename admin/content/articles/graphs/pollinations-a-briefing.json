@@ -1,0 +1,81 @@
+{
+ "slug": "pollinations-a-briefing",
+ "teaser": "Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept",
+ "topics": [
+  "site-and-engineering",
+  "agents-and-policy"
+ ],
+ "core_idea": "Pollinations gives a static page a sign-in with a budget, models, 30-day storage and agents. With encryption in the browser and behaviour policies, it fits SGit Send.",
+ "nodes": [
+  {
+   "id": "door",
+   "label": "A sign-in with a budget",
+   "kind": "claim",
+   "summary": "OAuth with PKCE from a page with no server and no secret."
+  },
+  {
+   "id": "store",
+   "label": "Encrypted bytes on public links",
+   "kind": "claim",
+   "summary": "Files stay for 30 days, and are encrypted before they leave."
+  },
+  {
+   "id": "poc",
+   "label": "The proof of concept",
+   "kind": "example",
+   "summary": "Sign in, make, encrypt, keep, and open as a friend."
+  },
+  {
+   "id": "agents",
+   "label": "Our agents there",
+   "kind": "claim",
+   "summary": "From a text or a GitHub repo, and the caller pays."
+  },
+  {
+   "id": "abp",
+   "label": "A behaviour policy around them",
+   "kind": "claim",
+   "summary": "Some lines are held by the platform, and others are only words."
+  },
+  {
+   "id": "care",
+   "label": "What to be careful with",
+   "kind": "claim",
+   "summary": "New terms, no guarantee on uptime, and a key that can not end itself."
+  }
+ ],
+ "edges": [
+  {
+   "from": "door",
+   "to": "store",
+   "rel": "leads-to"
+  },
+  {
+   "from": "store",
+   "to": "poc",
+   "rel": "leads-to"
+  },
+  {
+   "from": "agents",
+   "to": "abp",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "sign-in-and-bring-your-own-model",
+   "make-something-and-send-it",
+   "give-your-agents-a-licence"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "So for us it is a place for encrypted bytes, and nothing else.",
+   "why": "The rule for the storage."
+  },
+  {
+   "text": "If a line is held by the platform, you can count on it more than on a sentence in a prompt.",
+   "why": "How to read a behaviour policy."
+  }
+ ]
+}

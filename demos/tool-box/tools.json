@@ -1,0 +1,182 @@
+{
+ "format": "newsroom.tool-box/1",
+ "words": [
+  "open",
+  "save",
+  "note"
+ ],
+ "licence": "Apache-2.0",
+ "tools": [
+  {
+   "id": "photo",
+   "name": "Photo",
+   "file": "photo.html.txt",
+   "version": "0.1.0",
+   "first": "Open a photo, or take one of the examples.",
+   "policy": {
+    "purpose": "Change the light and the colour of one photo, turn it, crop it and write on it.",
+    "opens": [
+     "image/*"
+    ],
+    "opens_words": "A picture",
+    "saves": [
+     "image/jpeg"
+    ],
+    "saves_words": "A JPEG",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "A draft, for this file only",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "48d5ee81585b17ede242c037ee9c366582bd01ad17c505dbf50a082984a9748d"
+   }
+  },
+  {
+   "id": "album",
+   "name": "Album",
+   "file": "album.html.txt",
+   "version": "0.1.0",
+   "first": "Open some photos, or take the examples.",
+   "policy": {
+    "purpose": "Put photos in order, with a few words for each, in one file.",
+    "opens": [
+     "image/*"
+    ],
+    "opens_words": "Pictures",
+    "saves": [
+     "text/html"
+    ],
+    "saves_words": "A web page, with no code in it",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "A draft, for this file only",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "4dde741a3335cfea7429668ee33f8a34886d4b99cc9e3e4d71556899cdc0824f"
+   }
+  },
+  {
+   "id": "player",
+   "name": "Player",
+   "file": "player.html.txt",
+   "version": "0.1.0",
+   "first": "Open a song, or take the MIDI example.",
+   "policy": {
+    "purpose": "Play an MP3, a WAV or a MIDI file, and turn a MIDI file into a WAV.",
+    "opens": [
+     "audio/*"
+    ],
+    "opens_words": "Sound and MIDI",
+    "saves": [
+     "audio/wav"
+    ],
+    "saves_words": "A WAV",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "A draft, for this file only",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "2620d395105fea9124ca86d66099a07a5c7571153a717ce30270fc11d346f7ab"
+   }
+  },
+  {
+   "id": "slides",
+   "name": "Slides",
+   "file": "slides.html.txt",
+   "version": "0.1.0",
+   "first": "Write, or open the example.",
+   "policy": {
+    "purpose": "Write slides as text, look at them, and save them.",
+    "opens": [
+     "text/markdown",
+     "text/plain"
+    ],
+    "opens_words": "Text",
+    "saves": [
+     "text/markdown",
+     "text/html"
+    ],
+    "saves_words": "Text, or a web page with no code",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "A draft, for this file only",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "6bd99d350ce626eae3e70d0ec6b98c7a7a87e832d0f0148dff8f817d90e31d6f"
+   }
+  },
+  {
+   "id": "clip",
+   "name": "Clip",
+   "file": "clip.html.txt",
+   "version": "0.1.0",
+   "first": "Open some photos and a song.",
+   "policy": {
+    "purpose": "Make a video from photos and a song.",
+    "opens": [
+     "image/*",
+     "audio/mpeg",
+     "audio/wav",
+     "audio/ogg"
+    ],
+    "opens_words": "Pictures and sound",
+    "saves": [
+     "video/webm",
+     "video/mp4"
+    ],
+    "saves_words": "A video",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "A draft, for this file only",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "f33f5f82936d89d823f95dbe857e805f56709cbff866c0b0192b57de7a9a222e"
+   }
+  },
+  {
+   "id": "hostile",
+   "name": "A bad tool",
+   "file": "hostile.html.txt",
+   "version": "0.1.0",
+   "first": "Press the button, and watch what the browser answers.",
+   "policy": {
+    "purpose": "To test the frame. It tries to get data out, in fourteen ways.",
+    "opens": [],
+    "opens_words": "Nothing",
+    "saves": [],
+    "saves_words": "Nothing",
+    "connections": [],
+    "models": [],
+    "remembers": []
+   },
+   "licence": {
+    "state": "draft",
+    "words": "None. It is here as a test",
+    "given_by": null,
+    "ends": "when the file changes",
+    "sha256": "dce277511f483a78e1013f7f25a8f4f3d69fe2cdc9fbbc330594099537db4141"
+   },
+   "hostile": true
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "tools-in-a-sealed-frame",
+ "by": "newsroom.writer",
+ "sections": {
+  "in-short": {
+   "line": "Each tool is a sealed file with three words and two papers.",
+   "para": "Agents build independent tools, the site provides them, and each one runs with no connection, a behaviour policy and a licence for that file. There is a working toolbox.",
+   "hash": "84c941d0c7ee"
+  },
+  "why": {
+   "line": "Tools bring people, and a new one costs little now.",
+   "para": "Some tools need no model, some run a small model in the browser, and some use the account of the person. Two browser models were tried.",
+   "hash": "081d8d5b12f9"
+  },
+  "problem": {
+   "line": "Give each tool less, and not more trust.",
+   "para": "A tool inside your page can read and send everything. Here it only gets the files that you open, and it can save a file or show a note.",
+   "hash": "2dbce1783d3e"
+  },
+  "test": {
+   "line": "A bad tool found what the usual sandbox leaves open.",
+   "para": "A sandbox alone still lets data out. A strong rule, a second frame, no WebRTC and no new frames closed all that we tried in Chromium. It isn't a proof.",
+   "hash": "2d663a65fc76"
+  },
+  "papers": {
+   "line": "A behaviour policy, and a licence for one fingerprint.",
+   "para": "The page enforces what a tool may open and save. If the file changes, it doesn't start until somebody gives a new licence. Today's licences are drafts.",
+   "hash": "cf1d91a90203"
+  },
+  "who": {
+   "line": "The agent builds, a reviewer licenses, the site provides.",
+   "para": "The interface is three words, so tools can be replaced, removed or kept while the storage changes behind them.",
+   "hash": "0044d4c6f460"
+  },
+  "next": {
+   "line": "The page brings the model, and the tool stays sealed.",
+   "para": "Models are large files with licences of their own. Hugging Face can be another account, and MIDI lets an agent write a song as a list of notes.",
+   "hash": "8d6b6692fa4c"
+  },
+  "tracking": {
+   "line": "More visitors, and nobody is followed.",
+   "para": "A sealed tool can't count, call home or remember. The page notes that it was opened, and not what you did.",
+   "hash": "761537e7a639"
+  },
+  "sources": {
+   "line": "My memo, the toolbox, and public documentation.",
+   "para": "Code and policies are published. The two models were run once in Chromium.",
+   "hash": "9023ed593254"
+  }
+ }
+}

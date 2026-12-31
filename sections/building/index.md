@@ -2,10 +2,15 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-98 articles, newest first.
+103 articles, newest first.
 
 ## December 2026
 
+- [Use it all, see the count, and pay after: what kind of "free" SGit Send has](../../articles/use-it-all-and-pay-after.md), 2026-12-31, 7 min.
+- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](../../articles/tools-in-a-sealed-frame.md), 2026-12-31, 8 min.
+- [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](../../articles/publish-your-own-key.md), 2026-12-31, 8 min.
+- [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](../../articles/pollinations-a-briefing.md), 2026-12-31, 8 min.
+- [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](../../articles/clone-it-and-use-it.md), 2026-12-31, 6 min.
 - [You don't have a file to send today: why SGit Send should start with making something](../../articles/make-something-and-send-it.md), 2026-12-31, 10 min.
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](../../articles/pay-for-what-you-came-for.md), 2026-12-31, 8 min.
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](../../articles/github-answers-the-browser-but-not-the-sign-in.md), 2026-12-31, 7 min.

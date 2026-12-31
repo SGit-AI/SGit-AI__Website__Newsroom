@@ -180,6 +180,11 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#mak
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md) We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 - [The map became the home page: a second design for SGit Send, with one thing to send and four choices](the-map-became-the-home-page.md) We looked at our new home page with the map in our hand, and it was in the wrong place. Here is the second version, and you can press it.
 
+### Continued by
+
+- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](tools-in-a-sealed-frame.md) Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence
+- [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](pollinations-a-briefing.md) Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 792 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=792)

@@ -1,0 +1,136 @@
+{
+  "slug": "publish-your-own-key",
+  "teaser": "Your public key, at your own address. People read it there, compare it once, and see later if it changed",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "A public key on a site that people already connect with you is found, compared once, and checked again before it matters, and what SGit Send has today is close to that.",
+  "nodes": [
+    {
+      "id": "site",
+      "label": "The key lives on your own site",
+      "kind": "claim",
+      "summary": "Trust comes from what the address already means."
+    },
+    {
+      "id": "how",
+      "label": "Clone, publish, done",
+      "kind": "example",
+      "summary": "The example makes a small site with a page and a file."
+    },
+    {
+      "id": "where",
+      "label": "One place to look",
+      "kind": "claim",
+      "summary": "A known address for a domain, and one for a folder."
+    },
+    {
+      "id": "still",
+      "label": "Is it still there?",
+      "kind": "claim",
+      "summary": "Look again, and stop when a key changed with no word about it."
+    },
+    {
+      "id": "doctor",
+      "label": "A doctor, and her agent",
+      "kind": "example",
+      "summary": "Made up: two keys on one page, one for the agent."
+    },
+    {
+      "id": "missing",
+      "label": "What SGit Send needs",
+      "kind": "claim",
+      "summary": "Five small things, and one decision on connections."
+    },
+    {
+      "id": "limits",
+      "label": "What it doesn't prove",
+      "kind": "claim",
+      "summary": "It shows who controls the site, and not who the person is."
+    }
+  ],
+  "edges": [
+    {
+      "from": "site",
+      "to": "how",
+      "rel": "leads-to"
+    },
+    {
+      "from": "how",
+      "to": "where",
+      "rel": "leads-to"
+    },
+    {
+      "from": "where",
+      "to": "still",
+      "rel": "leads-to"
+    },
+    {
+      "from": "still",
+      "to": "doctor",
+      "rel": "leads-to"
+    },
+    {
+      "from": "still",
+      "to": "missing",
+      "rel": "leads-to"
+    },
+    {
+      "from": "site",
+      "to": "limits",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "here-are-my-keys",
+      "clone-it-and-use-it",
+      "a-directory-of-people-and-keys"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "It is connectivity, and trust that comes from meaning.",
+      "why": "The idea in one sentence."
+    },
+    {
+      "text": "A key on a site is something that you can look at again.",
+      "why": "What a site adds to a key in a message."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pyk-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pyk-hero.webp",
+      "caption": "Take an open padlock from the door. Only the person inside can open it again. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "pyk-steps.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pyk-steps.webp",
+      "caption": "Four steps for you, and three for the person who wants to send you something.",
+      "kind": "1600"
+    },
+    {
+      "file": "pyk-demo.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pyk-demo.webp",
+      "caption": "Reading the key of a made-up doctor, at her own address.",
+      "kind": "1400"
+    },
+    {
+      "file": "pyk-standards.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pyk-standards.webp",
+      "caption": "Where a key is published today, in seven other places.",
+      "kind": "1600"
+    },
+    {
+      "file": "pyk-changes.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pyk-changes.webp",
+      "caption": "What the page says, when it looks for the second time.",
+      "kind": "1600"
+    }
+  ]
+}

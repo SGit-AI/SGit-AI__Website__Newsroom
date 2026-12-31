@@ -1,0 +1,86 @@
+{
+ "slug": "pollinations-a-briefing",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 80,
+   "line": "Pollinations is an open source service where a person…",
+   "para": "Pollinations is an open source service where a person signs in, sets a budget, and a web page can then use models, storage and agents on that person's account. That is very close to how we want SGit Send to work.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 141,
+   "line": "A sign-in, models, storage and agents in one place.",
+   "para": "A page with no server can use Pollinations on the person's account. Storage is public, so we encrypt before. There is a proof of concept, and our agents fit there.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "what",
+   "label": "What is it?",
+   "words": 241,
+   "line": "An open source service with eight parts.",
+   "para": "Models, sign-in, storage, agents, sites, tools for agents, machines, and 25% for apps as balance. It is run by a company in Tallinn.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "key",
+   "label": "The sign-in and the key",
+   "words": 247,
+   "line": "The page gets a key with a budget and an end date.",
+   "para": "OAuth with PKCE and no secret. The key stays in memory, the code leaves the address first, and each request is shown. A key can't end itself.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "storage",
+   "label": "Can we use it as storage?",
+   "words": 211,
+   "line": "Good for encrypted bytes, for 30 days.",
+   "para": "All links are public, so the file is encrypted in the page and the key goes in your link. It isn't an archive, and they still see the size, the time and the account.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "agents",
+   "label": "Our agents, there",
+   "words": 349,
+   "line": "Our agents can live there, with a behaviour policy.",
+   "para": "The caller pays, and some checks can't be turned off. Some lines of a policy are held by the platform, and others are only words. A licence can be for one commit.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "careful",
+   "label": "What to be careful with",
+   "words": 143,
+   "line": "Five things to be careful with.",
+   "para": "It is a third party, the terms are new, there is no guarantee on uptime, the app has no name yet on the sign-in page, and earnings are balance.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "tested",
+   "label": "What was tested, and what wasn't",
+   "words": 88,
+   "line": "Tested up to the point where an account is needed.",
+   "para": "The real servers answer as expected, and the flow works with a stand-in. A real approved sign-in, picture and stored file were not tested.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "together",
+   "label": "Working together",
+   "words": 91,
+   "line": "Three ideas for working together.",
+   "para": "Encryption for public links, behaviour policies for their agents, and SGit Send as an app. We haven't talked with them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Where this comes from",
+   "words": 62,
+   "line": "My memos, and their public pages.",
+   "para": "Read on 31 December 2026. We have no agreement with them.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

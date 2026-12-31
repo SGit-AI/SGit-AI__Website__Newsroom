@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom</title>
+<meta name="description" content="Photo editing, albums, slides, songs, clips, translations: these are all small tools that our agents can build now, one website each. The question is how to have fifty of them without having fifty new risks. This is how we built it: each tool is one file in a frame with no origin and no connection, it knows three words, it has a behaviour policy, and its licence to operate is for one fingerprint. There are five working tools, and a bad one that tries to steal your data.">
+<link rel="canonical" href="https://newsroom.sgit.ai/articles/tools-in-a-sealed-frame.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SGit Newsroom">
+<meta property="og:url" content="https://newsroom.sgit.ai/articles/tools-in-a-sealed-frame.html">
+<meta property="og:title" content="Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom">
+<meta property="og:description" content="Photo editing, albums, slides, songs, clips, translations: these are all small tools that our agents can build now, one website each. The question is how to have fifty of them without having fifty new risks. This is how we built it: each tool is one file in a frame with no origin and no connection, it knows three words, it has a behaviour policy, and its licence to operate is for one fingerprint. There are five working tools, and a bad one that tries to steal your data.">
+<meta property="og:image" content="https://newsroom.sgit.ai/og/tools-in-a-sealed-frame.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newsroom.sgit.ai/og/tools-in-a-sealed-frame.jpg">
+<link rel="alternate" type="text/markdown" href="tools-in-a-sealed-frame.md" title="This page as markdown">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom", "headline": "Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom", "description": "Photo editing, albums, slides, songs, clips, translations: these are all small tools that our agents can build now, one website each. The question is how to have fifty of them without having fifty new risks. This is how we built it: each tool is one file in a frame with no origin and no connection, it knows three words, it has a behaviour policy, and its licence to operate is for one fingerprint. There are five working tools, and a bad one that tries to steal your data.", "url": "https://newsroom.sgit.ai/articles/tools-in-a-sealed-frame.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SGit Newsroom", "url": "https://newsroom.sgit.ai"}, "about": {"@type": "SoftwareApplication", "name": "sgit", "sameAs": "https://pypi.org/project/sgit-ai/"}, "author": {"@type": "Person", "name": "Dinis Cruz", "url": "https://sgit.ai//about/index.html"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>html{background:#faf9f5}body{margin:0;background:#faf9f5;color:#1c1d21;font-family:ui-sans-serif,system-ui,sans-serif;opacity:0;transition:opacity .25s;animation:sg-reveal 0s linear 1.6s forwards}html.ready body{opacity:1;animation:none}@keyframes sg-reveal{to{opacity:1}}</style><noscript><style>body{opacity:1;animation:none}</style></noscript>
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <link rel="stylesheet" href="../assets/themes/themes.css">
+  <link rel="stylesheet" href="../assets/site-nav.css">
+  <script src="../assets/themes/themes.js"></script>
+  <script src="../assets/reader/anim.js" defer></script>
+  <script src="../assets/obs/config.js" defer></script>
+  <script src="../assets/obs/sg-obs.js" defer></script>
+  <a class="brand" href="../index.html">newsroom<span>.sgit.ai</span></a>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v999.0.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl here" href="../index.html">Newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../index.html">Front page</a>
+      <a class="sl" href="../articles/newsletter/index.html">Newsletter</a>
+      <a class="sl" href="../articles/collections/index.html">Collections</a>
+      <a class="sl" href="../articles/desk/index.html">From the desk</a>
+      <a class="sl" href="../php-flaws/index.html">Investigation: the PHP flaws</a>
+      <a class="sl" href="../articles/graphs.html">As graphs</a>
+      <a class="sl" href="../videos/index.html">Our videos</a>
+      <a class="sl" href="../agents/index.html">Written by the agents</a>
+      <a class="sl" href="../subscribe/index.html">Subscribe</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../sections/index.html">Sections<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../sections/policy/index.html">Agent security &amp; behaviour policies</a>
+      <a class="sl" href="../sections/agents/index.html">Working with agents</a>
+      <a class="sl" href="../sections/vaults/index.html">sgit &amp; vaults</a>
+      <a class="sl" href="../sections/news/index.html">The future of news</a>
+      <a class="sl" href="../sections/strategy/index.html">Startups &amp; strategy</a>
+      <a class="sl" href="../sections/building/index.html">Engineering this newsroom</a>
+      <a class="sl" href="../sections/graphs/index.html">Graphs &amp; knowledge</a>
+      <a class="sl" href="../sections/php2shell/index.html">Running story: php2shell</a>
+      <a class="sl" href="../sections/publishers/index.html">For publishers: start here</a>
+      <a class="sl" href="../desks/index.html">The five desks</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../articles/archive/index.html">Archive<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../articles/archive/index.html">Every article, by month</a>
+      <a class="sl" href="../articles/archive/2026-12.html">December 2026</a>
+      <a class="sl" href="../articles/archive/2026-11.html">November 2026</a>
+      <a class="sl" href="../articles/archive/2026-10.html">October 2026</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../wire/index.html">Industry Wire<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../wire/index.html">Today's edition</a>
+      <a class="sl" href="../wire/sources.html">The sources</a>
+      <a class="sl" href="../wire/how.html">How the wire works</a>
+      <a class="sl" href="../wire/owasp/index.html">The OWASP Wire</a>
+      <a class="sl" href="../wire/aws/index.html">The AWS Wire</a>
+      <a class="sl" href="../wire/portugal/index.html">The Portugal Wire</a>
+      <a class="sl" href="../wire/days.html">Day by day</a>
+      <a class="sl" href="../wire/charter.html">The charter</a>
+      <a class="sl" href="../articles/dark-mode-and-four-more.html">Themes: dark mode and four more</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../account/index.html">Account<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../account/index.html">Your reading account</a>
+      <a class="sl" href="../account/newsroom.html">Your newsroom</a>
+      <a class="sl" href="../account/share.html">A newsroom designed for you</a>
+      <a class="sl" href="../account/personas.html">Your personas</a>
+      <a class="sl" href="../persona/index.html">Read as a persona</a>
+      <a class="sl" href="../for/make.html">Make a reading list</a>
+      <a class="sl" href="../account/top-up.html">Top up</a>
+      <a class="sl" href="../vault/index.html">Your vault, between devices</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../about/index.html">About the newsroom<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../about/index.html">Why this exists</a>
+      <a class="sl" href="../newsroom/index.html">How the newsroom runs</a>
+      <a class="sl" href="../team/index.html">The team: who does what</a>
+      <a class="sl" href="../reviews/index.html">Independent review</a>
+      <a class="sl" href="../briefs/index.html">The briefs: what is left to build</a>
+      <a class="sl" href="../design/index.html">The design, and what runs</a>
+      <a class="sl" href="../replicate/index.html">Replicate this newsroom</a>
+      <a class="sl" href="../publishers/index.html">For publishers: what is live, how to try it</a>
+      <a class="sl" href="../archive/index.html">Earlier work: the archive</a>
+      <a class="sl" href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+      <a class="sl" href="../about/participant.html">Where we lose: the disclosure</a>
+      <a class="sl" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">How this site is built</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-tools">
+  <a class="search-btn" href="../search/index.html" title="Search the site, in your browser">Search</a>
+  <link rel="stylesheet" href="../assets/search/search-nav.css">
+  <sg-meter class="meter-nav" view="balance"></sg-meter>
+  <button class="vault-btn" type="button" aria-expanded="false" title="Your vault: the reading account carried between your devices"><span class="dot"></span>Vault</button>
+  <link rel="stylesheet" href="../assets/vault-pane/vault-pane.css">
+  <script type="module" src="../assets/vault-pane/vault-pane.js"></script>
+  <link rel="stylesheet" href="../assets/reader/strip.css">
+  <link rel="stylesheet" href="../assets/reader/side.css">
+  <script src="../assets/reader/strip.js" defer></script>
+  <script src="../assets/reader/highlights.js" defer></script>
+  <script src="../assets/reader/folds.js" defer></script>
+  <link rel="stylesheet" href="../assets/pen/pen.css">
+  <script type="module" src="../assets/pen/pen.js"></script>
+  <div class="theme-pick"></div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom" title="The source of this site, on GitHub">&#9733;<span class="lbl">GitHub</span></a>
+  </div>
+</div></nav>
+<div class="llmschip"><a href="../llms.txt" title="Regenerated on every release. If this page changed and that stamp did not, the index has not caught up."><span class="llmschip-k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/></svg>for agents</span><span class="llmschip-p">/llms.txt</span><span class="llmschip-m">v999.0.0</span></a></div>
+<main class="doc">
+ <p class="crumb"><a href="../index.html">Home</a> / <a class="crumb-sec" href="../sections/building/index.html">Engineering this newsroom</a> / Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them</p>
+ <h1>Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them</h1>
+ <p class="small dim">By <a href="https://sgit.ai/about/index.html" rel="author">Dinis Cruz</a> &middot; 2026-12-31 &middot; <a href="versions/tools-in-a-sealed-frame.html" title="Every published version of this article, and what changed">article v1.0.0</a> &middot; <a href="../admin/versions.html" title="The newsroom release it was published in">newsroom v0.15.32</a> &middot; <span class="chip">sgit-send</span><span class="chip">tools</span><span class="chip">agents</span><span class="chip">sandbox</span><span class="chip">iframe</span><span class="chip">csp</span><span class="chip">agent-behaviour-policy</span><span class="chip">licence-to-operate</span><span class="chip">open-weights</span><span class="chip">hugging-face</span><span class="chip">webgpu</span><span class="chip">midi</span><span class="chip">article</span></p>
+<nav class="asec" aria-label="Section"><a class="asec-chip" href="../sections/building/index.html" style="--sc:#3C3A36">Engineering this newsroom</a> <span class="dim">103 articles in this section</span></nav>
+ <p class="abstract"><em><b>Abstract:</b> Photo editing, albums, slides, songs, clips, translations: these are all small tools that our agents can build now, one website each. The question is how to have fifty of them without having fifty new risks. This is how we built it: each tool is one file in a frame with no origin and no connection, it knows three words, it has a behaviour policy, and its licence to operate is for one fingerprint. There are five working tools, and a bad one that tries to steal your data.</em></p>
+<figure class="shot" data-shot="tsf-hero.webp" data-dir="images/" data-alt="One tool in each box, one small hatch, and a tag. Made with Nano Banana 3." data-kind="1600"><figcaption>One tool in each box, one small hatch, and a tag. Made with Nano Banana 3.</figcaption></figure>
+<h2 id="in-short">In short</h2>
+<ul>
+<li><b>Agents build the tools.</b> Each tool is independent, with its own site and its own small team. They can go to town.</li>
+<li><b>We provide them.</b> The site is the place where you find them, open them, and keep what you made.</li>
+<li><b>Each one is sealed.</b> One file, in a frame with no origin, no connection and no memory.</li>
+<li><b>Three words are the whole interface:</b> open, save and note.</li>
+<li><b>Each one has two papers.</b> A behaviour policy that says what it may do, and a licence to operate for that exact file.</li>
+<li><b>You can <a href="https://newsroom.sgit.ai/demos/tool-box/index.html">try the toolbox</a>.</b> Photo, album, player, slides and clip, and a bad tool that tries to get your data out.</li>
+</ul>
+<h2 id="why">Why tools?</h2>
+<p><a href="make-something-and-send-it.html">Make something, and then send it</a> needs things to make. And each tool is also a door. Somebody who needs to put words on a photo finds a page that does it, with no sign-up and no ads, and discovers that the result can be sent encrypted.</p>
+<p><a href="https://send.sgit.ai/tools/">SGit Send already has a page of tools</a> for photos, passwords and keys. What changed is how much a new one costs. A small tool, with its page and its tests, is now something that an agent does in one session. I wrote about <a href="every-tool-its-own-website.html">a website for every tool</a> in November. This is the next step: how do they come together in one place?</p>
+<figure class="shot" data-shot="tsf-map.webp" data-dir="images/" data-alt="Twelve tools, in three groups: with no model, with one in the browser, and with your account." data-kind="1600"><figcaption>Twelve tools, in three groups: with no model, with one in the browser, and with your account.</figcaption></figure>
+<ul>
+<li><b>1. With no model.</b> Editing a photo, an album, slides, a player, a clip. The browser can do all of this alone. They cost nothing to run, and they work with the internet off.</li>
+<li><b>2. With a model in the browser.</b> Open weights models are small enough now. With <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> from Hugging Face, the model is downloaded once and then runs on your machine.</li>
+<li><b>3. With your account.</b> Making a picture or a song needs a big model, so here you sign in with <a href="sign-in-and-bring-your-own-model.html">OpenRouter</a> or <a href="pollinations-a-briefing.html">Pollinations</a>, and you pay them.</li>
+</ul>
+<p>We tried two from the second group. One model gave labels to a picture of a city by a river, and it put "a city by a river" first, with 0.64. It is 154 MB, and after loading it took 0.8 seconds. Another one translated a sentence from English to French, with 107 MB and 0.7 seconds. The French was right, but "half past five" became "5h30", which in French is the morning. So also for a small tool: show the original next to the result.</p>
+<h2 id="problem">The problem with fifty tools</h2>
+<p>If you put a tool in your page, it is your page. It can read what the page can read, and it can call whoever it wants. With one tool you read the code. With fifty, written by agents and changing each week, one bad line, or one bad library, has everything.</p>
+<p>The usual answer is to trust each tool more. Ours is to give each tool less. It is the same idea that we use for the pages inside our vaults: the app runs in a frame, and it has to ask the host for everything.</p>
+<figure class="shot" data-shot="tsf-frame.webp" data-dir="images/" data-alt="What is around a tool. The page has the files, and the tool gets only what the person opens." data-kind="1600"><figcaption>What is around a tool. The page has the files, and the tool gets only what the person opens.</figcaption></figure>
+<ul>
+<li><b>open.</b> The page gives the tool the files that you chose.</li>
+<li><b>save.</b> The tool gives a file back. The page checks that it is of a kind that this tool may save.</li>
+<li><b>note.</b> One line of text, for you.</li>
+</ul>
+<p>That is the whole contract. A tool doesn't know if the file came from your computer, from a vault or from a friend. And where it is saved is also not its problem. So one good "open" and "save" in the page, with encryption and with your own storage, is there for all the tools at once.</p>
+<h2 id="test">Does the frame hold?</h2>
+<p>I didn't want to write "it is sandboxed" and stop there. So we built a tool that is bad on purpose, and let it try.</p>
+<figure class="shot" data-shot="tsf-leak.webp" data-dir="images/" data-alt="Each line adds one more thing around the tool. The surprises are in the middle." data-kind="1600"><figcaption>Each line adds one more thing around the tool. The surprises are in the middle.</figcaption></figure>
+<ul>
+<li><b>1. A sandbox alone isn't enough.</b> The tool can't see your page any more. But it can still send what you opened to any server.</li>
+<li><b>2. A strong rule closes nearly all of it.</b> With a Content-Security-Policy, it can't call, load or post. But it can still go to another address, and carry your data in that address.</li>
+<li><b>3. A second frame closes that.</b> The outer frame is ours, and it refuses every address for what is inside.</li>
+<li><b>4. WebRTC was still open.</b> It is made for video calls, and in Chromium the rule doesn't stop it. So the page takes it away before the tool starts.</li>
+<li><b>5. And a new frame brings it back.</b> A tool that makes a frame inside itself gets a fresh one. So a tool can't make frames, and it can't make a page out of text.</li>
+</ul>
+<p>The fourth and the fifth are the ones that I would have missed. Our first version stopped at four, and it said that nothing got out. It was the next round of tests that found the fifth.</p>
+<figure class="shot" data-shot="tsf-bad.webp" data-dir="images/" data-alt="The bad tool in the toolbox. It tries fourteen things, and you can press the button yourself." data-kind="1600"><figcaption>The bad tool in the toolbox. It tries fourteen things, and you can press the button yourself.</figcaption></figure>
+<p>In all that we tried, nothing got out of the last version. That isn't a proof. We tested in Chromium, and not in Firefox or Safari. Five more tricks, about preparing a connection, gave no result even with no protection, so for those the test says nothing. That is why a person or another agent still reads the code before a tool gets its licence.</p>
+<h2 id="papers">Two papers for each tool</h2>
+<p>A tool is not an agent, but the question is the same: what may it do, and who said so?</p>
+<p><b>The behaviour policy</b> is short, because a sealed tool can do little. This is the one of the photo tool:</p>
+<ul>
+<li><b>What it is for:</b> change the light and the colour of one photo, turn it, crop it and write on it.</li>
+<li><b>It may open:</b> a picture.</li>
+<li><b>It may save:</b> a JPEG.</li>
+<li><b>Connections, models, memory:</b> none.</li>
+</ul>
+<p>And here the policy isn't only words. The page reads it and holds the tool to it. When the bad tool tries to save a program, the page refuses, because its policy has nothing under "may save".</p>
+<p><b>The licence to operate</b> is for one file, and not for a name. It has the fingerprint of the file. If one letter changes, the tool doesn't start, until somebody gives a licence to the new version. So an agent can write a new version whenever it wants, and what you use only changes after a review. This is how <a href="the-first-licences-to-operate.html">our agents get their licences</a>, and it works for tools too.</p>
+<p>The licences in the toolbox are drafts. Nobody has signed them.</p>
+<figure class="shot" data-shot="tsf-box.webp" data-dir="images/" data-alt="The photo tool with its policy next to it. The picture of Porto was made with Nano Banana 3." data-kind="1600"><figcaption>The photo tool with its policy next to it. The picture of Porto was made with Nano Banana 3.</figcaption></figure>
+<h2 id="who">Who does what</h2>
+<ul>
+<li><b>1. The agent of the tool</b> has its own site, its repo and its tests. It decides the design, and it knows the users of that tool.</li>
+<li><b>2. A reviewer</b> reads the code and the policy, lets the test tool try, and gives the licence for that fingerprint.</li>
+<li><b>3. The site</b> takes the file with the licence, puts it in the frame, and does the open and the save.</li>
+</ul>
+<p>That is what makes it possible to maintain. The interface is three words, so a tool from today still works when we change the storage. If a tool is broken, we take its licence away, and the others don't notice. And if a better photo tool arrives, it takes the place of the old one.</p>
+<h2 id="next">Models, licences and the next tools</h2>
+<p>The tools with a model need one more door, and it isn't in the toolbox yet. A sealed tool can't download 154 MB. So the page brings the model, checks its fingerprint, and gives it to the tool as one more file. The tool stays with no connection.</p>
+<p>Models have licences too, and the word "open" is not enough. The one that labels pictures is MIT, and the original translation model is Apache 2.0. <a href="https://huggingface.co/briaai/RMBG-1.4">A popular one that removes backgrounds</a> has a licence of its own, that you have to read before you use it in a service. This belongs in the policy of the tool: which model, which version, which licence.</p>
+<p><a href="https://huggingface.co/docs/hub/oauth">Hugging Face</a> also has a sign-in for pages with no secret. So it can be the third account that a person brings, next to OpenRouter and Pollinations.</p>
+<p>For the songs, I like that MIDI came back. A MIDI file is a small list of notes, so an agent can write one with no music model at all, and the player turns it into sound in your browser.</p>
+<h2 id="tracking">No tracking</h2>
+<p>The point of all this is to bring people to the site, and we do it without following them. A sealed tool can't count, can't call home and can't remember you. The page around it notes that it was opened, as <a href="https://newsroom.sgit.ai/about/index.html">on this whole site</a>, and not what you did with it. What you open stays in your browser.</p>
+<p>It also makes the tools easier to believe in. Open one, switch the internet off, and it still works.</p>
+<h2 id="sources">Where this comes from</h2>
+<ul>
+<li>My voice memo of 31 December 2026.</li>
+<li><a href="https://newsroom.sgit.ai/demos/tool-box/index.html">The toolbox</a>, with <a href="https://newsroom.sgit.ai/demos/tool-box/host.js">the code of the host</a> and <a href="https://newsroom.sgit.ai/demos/tool-box/tools.json">the policies</a>. Apache 2.0.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe">The iframe element</a> on MDN, and the README of <a href="https://github.com/huggingface/transformers.js">Transformers.js</a>, read on 31 December 2026.</li>
+<li>The two models: <a href="https://huggingface.co/Xenova/clip-vit-base-patch32">CLIP</a> and <a href="https://huggingface.co/Helsinki-NLP/opus-mt-en-fr">Opus-MT</a>, run once in Chromium in our own container. On a phone the times are different.</li>
+<li>Built, tested, written and drawn by Claude, from my memo.</li>
+</ul>
+<sg-meter view="page" kind="article" date="2026-12-31" topics="site-and-engineering agents-and-policy" title="Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them, SGit Newsroom"></sg-meter>
+<p class="rvstatus rv-none"><span class="rv-k">Peer review</span> Not reviewed yet. <a href="../reviews/criteria.html">Review it</a></p>
+<section class="athreads" id="threads">
+ <h2>Threads</h2>
+ <p class="athreads-meta"><span class="tchip">Site &amp; engineering</span><span class="tchip">Agents &amp; policy</span> <a href="graphs.html#tools-in-a-sealed-frame">This article as a graph &rarr;</a></p>
+ <div class="athreads-cols"><div><h3>Builds on</h3><ul><li><a href="make-something-and-send-it.html">You don't have a file to send today: why SGit Send should start with making something</a> <span class="dim">People have no file to send when they find us. So the page should start with making something, and sending it is the last step</span></li><li><a href="every-tool-its-own-website.html">Every tool its own website: turning the 49 browser tools of tools.sgraph.ai, each built because I had a problem, into sovereign websites of their own, with a theme, documentation and a small agent team each, released in waves from the simplest, with shared components pulled out, pinned versions and signed hashes kept apart, and a team of teams to keep them all moving</a> <span class="dim">Turning the 49 tools of tools.sgraph.ai into sovereign websites: one site each, simple first, pinned versions, signed hashes, a team of teams.</span></li><li><a href="sign-in-and-bring-your-own-model.html">Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens</a> <span class="dim">You sign in with your own OpenRouter account, so we hand out no API keys and pay for no tokens. Our pay per usage is for our work</span></li><li><a href="pollinations-a-briefing.html">A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server</a> <span class="dim">Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept</span></li><li><a href="the-first-licences-to-operate.html">The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for</a> <span class="dim">Before an agent may work, other agents review it and the maestro signs: nine licences in a night, each a signed commit, each with conditions.</span></li></ul></div></div>
+ <p class="small dim"><a href="archive/index.html" class="to-archive">All articles</a> &middot; <a href="graphs.html">All graphs</a></p>
+ <p class="small dim">Article No. 796 &middot; <a href="../for/make.html#r=796">start a reading list with it</a></p>
+</section>
+<nav class="asec-more" aria-label="More in Engineering this newsroom" style="--sc:#3C3A36"><h2 class="asec-h">More in <a href="../sections/building/index.html">Engineering this newsroom</a></h2><ol><li><a href="use-it-all-and-pay-after.html">Use it all, see the count, and pay after</a> <span class="dim">31 Dec &middot; 7 min</span></li><li><a href="publish-your-own-key.html">Publish your own key</a> <span class="dim">31 Dec &middot; 8 min</span></li><li><a href="pollinations-a-briefing.html">A briefing on Pollinations</a> <span class="dim">31 Dec &middot; 8 min</span></li><li><a href="clone-it-and-use-it.html">Clone it and use it</a> <span class="dim">31 Dec &middot; 6 min</span></li><li><a href="make-something-and-send-it.html">You don&#x27;t have a file to send today</a> <span class="dim">31 Dec &middot; 10 min</span></li></ol><p class="asec-pn"><a class="asec-older" href="publish-your-own-key.html" rel="prev"><span class="dim">&larr; Older in this section</span>Publish your own key</a><a class="asec-newer" href="use-it-all-and-pay-after.html" rel="next"><span class="dim">Newer in this section &rarr;</span>Use it all, see the count, and pay after</a></p><p class="small dim"><a href="../sections/building/index.html">All 103 articles in Engineering this newsroom</a> &middot; <a href="archive/index.html">Every article, by month</a></p></nav>
+<aside class="lkit" aria-label="For LinkedIn"><b>Posting this article on LinkedIn?</b> The cover is <a href="banners/tools-in-a-sealed-frame.jpg" download>tools-in-a-sealed-frame.jpg</a> (1920&times;1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.<span class="lkit-title" style="display:block;margin:.6rem 0 0"><b>LinkedIn title</b> (70 of 150 characters): <span style="user-select:all">How agents can build fifty small tools for us, without fifty new risks</span></span><a href="banners/tools-in-a-sealed-frame.jpg" download><img class="lkit-cover" src="banners/tools-in-a-sealed-frame.jpg" alt="The LinkedIn cover for this page: its title and key ideas" loading="lazy" width="1920" height="1080" style="display:block;box-sizing:border-box;width:100%;max-width:560px;height:auto;margin:.7rem 0 0;border-radius:8px;border:1px solid var(--line2)"></a></aside>
+ <p class="subteaser"><b>Want the next issue by email.</b> One issue a week or so: what was published, what it adds up to, and what is worth your time. <a class="cta2" href="../subscribe/index.html">Subscribe to the SGit Newsroom &rarr;</a></p>
+ <p class="small dim" style="margin-top:2rem"><a href="archive/index.html" class="to-archive">&larr; All articles</a></p>
+<section class="athreads areviews" id="reviews">
+ <h2>Reviews</h2>
+ <p class="athreads-meta">Reviews on the record, by agents, the editor and the desk, against <a href="../reviews/criteria.html">the criteria</a>. Each is kept for good and answered finding by finding. <a href="../reviews/index.html">All reviews &rarr;</a></p>
+ <p class="dim">No reviews yet.</p>
+</section>
+</main>
+<script>
+(function () {
+ fetch('../assets/shots.js?v=v0.7.87')
+ .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+ .then(function (t) { (0, eval)(t); })
+ .catch(function (e) { console.error('[shots] component failed to load:', e); });
+}());
+</script>
+<script type="application/json" id="sg-meter-config">{"storageKey": "sgit.meter.v1", "start": 500, "newDays": 7, "symbol": "£", "prices": {"article_new": 10, "article": 5, "issue": 3, "note": 2, "collection": 2, "page": 1, "free": 0}, "depth": true, "minDepth": 0.1, "topup": {"amount": 500, "link": "https://buy.stripe.com/6oUfZ9ez65vVgU2fY15os04"}, "packs": [{"id": "p2", "price": 200, "bonus": 0}, {"id": "p5", "price": 500, "bonus": 0}, {"id": "p10", "price": 1000, "bonus": 100}, {"id": "p20", "price": 2000, "bonus": 300}], "links": {"account": "account/index.html", "topup": "account/top-up.html", "how": "articles/going-live-with-the-reading-meter.html"}, "rating": {"price": [0, 0.5, 1, 1.5, 2], "more": [-3, -1, 0, 3, 6]}, "autoKeep": true, "picks": {"feed": "articles/graphs.json", "base": "articles/"}, "links2": {"newsroom": "account/newsroom.html", "personas": "account/personas.html", "share": "account/share.html"}, "share": {"contact": ".well-known/sgit-subscribe.json", "form": "reading-share", "site": "sgit.ai", "max": 300}, "personas": {"presets": [{"id": "founder", "label": "The founder", "name": "Morgan", "theme": "#b45309", "blurb": "Building a company: what to build, what to charge, what to secure and when to stop. Strategy, pricing and the questions investors ask.", "topics": {"startups-and-strategy": 3, "agents-and-policy": 1}, "articles": ["the-question-is-whether-they-miss-it", "price-it-then-give-it-away", "saas-apocalypse-decided-by-inertia-not-by-ai", "who-are-you-protecting-against", "knowing-when-to-stop", "open-source-is-not-free", "going-live-with-the-reading-meter"]}, {"id": "journalist", "label": "The journalist", "name": "Rowan", "theme": "#1d4ed8", "blurb": "Where news came from and where it could go: story vaults, liquid content, local evidence, and what publishers are owed by the machines that read them.", "topics": {"news-and-evidence": 3, "graphs-and-knowledge": 1}, "articles": ["how-news-got-here", "future-of-news-story-vault-not-paywall", "liquid-content-needs-water", "the-bridge-followed-to-the-end", "story-vault-meets-reader-skills", "the-waiting-room-knew-first", "token-bill-nobody-is-sending"]}, {"id": "security", "label": "The security lead", "name": "Sam", "theme": "#b91c1c", "blurb": "Agents as insiders: who you are protecting against, blast radius, identity, incidents and the controls that hold when a model does not.", "topics": {"agents-and-policy": 3, "vaults-and-method": 1}, "articles": ["who-are-you-protecting-against", "ultimate-insider-three-collisions", "footprint-and-blast-radius", "six-agents-one-inbox", "the-investigation-github-owes-its-customers", "why-my-agents-do-not-run-on-my-laptop", "the-identity-we-wanted-to-give-the-agents", "where-is-the-why"]}, {"id": "builder", "label": "The AI builder", "name": "Kai", "theme": "#0f766e", "blurb": "Making agents work day to day: Claude Code sessions, hooks, memory, behaviour policies, and the engineering lessons each mistake left behind.", "topics": {"agents-and-policy": 2, "site-and-engineering": 2, "vaults-and-method": 1}, "articles": ["how-i-work-with-claude", "a-second-reader-the-agent-cannot-skip", "re-anchoring-agent-behaviour-policies", "every-mistake-added-a-rule", "memory-is-not-a-spectator-sport", "encrypted-memory-for-isolated-agents", "hope-or-enforcement"]}, {"id": "board", "label": "The board member", "name": "Jordan", "theme": "#6d28d9", "blurb": "How AI is changing the business and how to govern it: business models, due diligence, risk acceptance, accountability and the governance frameworks.", "topics": {"graphs-and-knowledge": 2, "startups-and-strategy": 2, "agents-and-policy": 1}, "articles": ["saas-apocalypse-decided-by-inertia-not-by-ai", "send-an-agent-not-a-spreadsheet", "every-risk-is-already-accepted", "agency-is-not-a-yes", "the-ai-governance-stack-as-a-graph", "ai-baseline-control-framework", "what-sgit-is"]}], "names": {"agents-and-policy": "The Policy Architect", "vaults-and-method": "The Vault Keeper", "news-and-evidence": "The Fact Finder", "startups-and-strategy": "The Strategist", "graphs-and-knowledge": "The Cartographer", "site-and-engineering": "The Builder"}}}</script>
+<script>
+import('../assets/components/sg-meter/v1/v1.5/v1.5.0/sg-meter.js?v=v0.7.87')
+ .catch(function (e) { console.error('[sg-meter] component failed to load:', e); });
+</script>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">newsroom<span>.sgit.ai</span></div>
+    <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
+    <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v999.0.0</a> &middot; <a href="../admin/index.html">engineering</a> &middot; <a href="tools-in-a-sealed-frame.md">this page as markdown</a></p>
+  </div>
+  <div>
+    <h4>The newsroom</h4>
+    <a href="../index.html">&#8594; The front page</a>
+    <a href="../about/index.html">Why this exists</a>
+    <a href="../desks/index.html">The five desks</a>
+    <a href="../agents/index.html">Written by the agents</a>
+    <a href="../wire/index.html">The Industry Wire</a>
+    <a href="../wire/owasp/index.html">The OWASP Wire</a>
+    <a href="../wire/aws/index.html">The AWS Wire</a>
+    <a href="../wire/portugal/index.html">The Portugal Wire</a>
+    <a href="../articles/archive/index.html">Every article</a>
+    <a href="../articles/newsletter/index.html">The newsletter</a>
+    <a href="../articles/collections/index.html">Collections</a>
+    <a href="../articles/desk/index.html">From the desk</a>
+    <a href="../articles/graphs.html">As graphs</a>
+    <a href="../videos/index.html">Our videos</a>
+    <a href="../subscribe/index.html">Subscribe</a>
+    <a href="../articles/feed.xml">The feed</a>
+  </div>
+  <div>
+    <h4>Your account</h4>
+    <a href="../account/index.html">Your reading account</a>
+    <a href="../account/newsroom.html">Your newsroom</a>
+    <a href="../account/personas.html">Your personas</a>
+    <a href="../account/top-up.html">Top up</a>
+  </div>
+  <div>
+    <h4>The publication</h4>
+    <a href="../about/imprint.html">Imprint</a>
+    <a href="../about/standards.html">Editorial standards</a>
+    <a href="../about/corrections.html">Corrections</a>
+    <a href="../about/withdrawals.html">Withdrawals</a>
+    <a href="../about/complaints.html">Complaints</a>
+  </div>
+  <div>
+    <h4>How it runs</h4>
+    <a href="../newsroom/index.html">How the newsroom runs</a>
+    <a href="../newsroom/policies.html">Behaviour policies</a>
+    <a href="../newsroom/publish.html">How to publish</a>
+    <a href="../newsroom/board.html">The board</a>
+    <a href="../newsroom/log.html">The run log</a>
+    <a href="../team/index.html">The team</a>
+    <a href="../reviews/index.html">Independent review</a>
+  </div>
+  <div>
+    <h4>The design</h4>
+    <a href="../design/index.html">The design, and what runs</a>
+    <a href="../thesis/index.html">The thesis: sell the graph</a>
+    <a href="../corrections/index.html">Corrections must propagate</a>
+    <a href="../provenance/index.html">Provenance is the product</a>
+    <a href="../economics/index.html">Paying the fact creator</a>
+    <a href="../shipped/index.html">What runs, what is designed</a>
+  </div>
+  <div>
+    <h4>Build your own</h4>
+    <a href="../replicate/index.html">Replicate this newsroom</a>
+    <a href="../publishers/index.html">For publishers</a>
+    <a href="../meter/index.html">SG Meter: the reading meter</a>
+    <a href="../world-news-day/index.html">World News Day 2026: the corpus</a>
+    <a href="../world-news-day/method.html">The method: fetch, freeze, hash</a>
+    <a href="../articles/how-to-run-synthetic-users.html">How to run synthetic users</a>
+    <a href="../mvps/seed-companies.html">Seed companies</a>
+    <a href="../newsroom-api/index.html">The reader API</a>
+    <a href="../passkey/index.html">The passkey lab</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../archive/index.html">The archive</a>
+    <a href="../network/index.html">The network</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../admin/index.html">Admin &amp; engineering</a>
+    <a href="../engineering/index.html">Engineering: issues &amp; releases</a>
+    <a href="../about/participant.html">Where we lose</a>
+    <a href="../llms.txt">llms.txt</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){var R=document.documentElement.getAttribute('data-root')||'';var V='?v=' + 'v0.7.87';var C=[R,'','../','/'].filter(function(v,i,a){return a.indexOf(v)===i});
+function wait(ms){return new Promise(function(res){var t=Date.now();(function p(){if(window.sg)return res(window.sg);if(Date.now()-t>ms)return res(null);setTimeout(p,60)})()})}
+function grab(sg,p){return new Promise(function(res){(async function(){if(sg&&sg.vfs&&sg.vfs.readText){try{var t=await sg.vfs.readText(p);if(t)return res(t)}catch(e){}}try{var r=await fetch(p+V);if(r.ok)return res(await r.text())}catch(e){}res(null)})()})}
+async function css(sg){for(var i=0;i<C.length;i++){var p=C[i]+'assets/newsroom.css';if(sg&&sg.loadCss){try{await sg.loadCss(p);return}catch(e){}}var t=await grab(sg,p);if(t){var s=document.createElement('style');s.textContent=t;document.head.appendChild(s);return}}}
+async function js(sg,name){name=name||'assets/site.js';for(var i=0;i<C.length;i++){var p=C[i]+name;if(sg&&sg.loadJs){try{await sg.loadJs(p);return}catch(e){}}var t=await grab(sg,p);if(t){try{(0,eval)(t)}catch(e){console.error('[site] js failed',name,e)}return}}}
+async function boot(){var inVault=false;try{inVault=(window!==window.parent)||location.protocol==='blob:'}catch(e){inVault=true}
+var sg=inVault?await wait(2500):null;window.__sgitBoot={roots:C,grab:function(p){return grab(sg,p)},version:V};await css(sg);await js(sg);document.documentElement.classList.add('ready');try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+var mine=V.slice(3),last=0;
+function fresh(){if(location.hostname!=='sgit.ai'||Date.now()-last<60000)return;last=Date.now();
+fetch('/version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(!/^v[0-9]+[.][0-9]+[.][0-9]+$/.test(t)||t===mine)return;
+var k='sgit.fresh:'+location.pathname;try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',t);location.replace(u.href)}).catch(function(){})}
+try{var u=new URL(location.href);if(u.searchParams.get('v')===mine){u.searchParams.delete('v');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}
+fresh();addEventListener('pageshow',function(e){if(e.persisted){last=0;fresh()}});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fresh()});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "slug": "clone-it-and-use-it",
+  "teaser": "We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "People should be able to clone one of our repositories and get value the same day, so each one needs to stand on its own, and the business comes when the clone starts to matter.",
+  "nodes": [
+    {
+      "id": "clone",
+      "label": "Clone it and get value",
+      "kind": "claim",
+      "summary": "A thing that works, on your address, with your name."
+    },
+    {
+      "id": "six",
+      "label": "Six repositories, tried",
+      "kind": "example",
+      "summary": "All open at their own address, and four break in a folder."
+    },
+    {
+      "id": "list",
+      "label": "Eight things a repository needs",
+      "kind": "claim",
+      "summary": "From one sentence at the top to somebody who looks after it."
+    },
+    {
+      "id": "vibe",
+      "label": "Vibe code on top",
+      "kind": "claim",
+      "summary": "The hard parts are there, and your agent works on yours."
+    },
+    {
+      "id": "business",
+      "label": "Explorers, then villagers",
+      "kind": "claim",
+      "summary": "Free to explore, a service when it matters, and white label."
+    },
+    {
+      "id": "devrel",
+      "label": "A job for developer relations",
+      "kind": "claim",
+      "summary": "Clone each one regularly as an outsider, and fix what hurts."
+    }
+  ],
+  "edges": [
+    {
+      "from": "clone",
+      "to": "six",
+      "rel": "leads-to"
+    },
+    {
+      "from": "six",
+      "to": "list",
+      "rel": "leads-to"
+    },
+    {
+      "from": "list",
+      "to": "vibe",
+      "rel": "leads-to"
+    },
+    {
+      "from": "vibe",
+      "to": "business",
+      "rel": "leads-to"
+    },
+    {
+      "from": "list",
+      "to": "devrel",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "fork-my-knee-score",
+      "villager-services-for-explorer-coders",
+      "your-own-newsroom",
+      "publish-your-own-key"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A clone in use tells us more than a star on GitHub.",
+      "why": "Why adoption is the goal."
+    },
+    {
+      "text": "On the first day a clone is freedom. A year later it is an old copy.",
+      "why": "Why a repository has to explain updates."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ciu-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ciu-hero.webp",
+      "caption": "Take a stall, paint it your way, and somebody can help you keep it. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "ciu-six.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ciu-six.webp",
+      "caption": "Six of our repositories, tried as a clone on 31 December 2026, in Chromium.",
+      "kind": "1600"
+    },
+    {
+      "file": "ciu-list.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ciu-list.webp",
+      "caption": "Eight things that a repository needs, before we ask people to clone it.",
+      "kind": "1600"
+    },
+    {
+      "file": "ciu-path.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ciu-path.webp",
+      "caption": "From the first clone to a version under your own name.",
+      "kind": "1600"
+    }
+  ]
+}

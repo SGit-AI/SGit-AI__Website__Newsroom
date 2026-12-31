@@ -1,0 +1,114 @@
+{
+  "slug": "use-it-all-and-pay-after",
+  "teaser": "Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different",
+  "topics": [
+    "startups-and-strategy",
+    "news-and-evidence"
+  ],
+  "core_idea": "SGit Send can be used for free with no lock, shows a count with prices that starts at £5.00, and asks people to pay after, for what they already used.",
+  "nodes": [
+    {
+      "id": "free",
+      "label": "Free to use, with prices",
+      "kind": "claim",
+      "summary": "Everything can be used, and each send shows what it costs."
+    },
+    {
+      "id": "after",
+      "label": "Pay after, for what you used",
+      "kind": "claim",
+      "summary": "The payment is for the past use, and not for next month."
+    },
+    {
+      "id": "nolock",
+      "label": "No lock",
+      "kind": "claim",
+      "summary": "The number goes below zero and nothing stops."
+    },
+    {
+      "id": "eval",
+      "label": "Evaluation versions",
+      "kind": "example",
+      "summary": "Sublime Text has no enforced time limit, REAPER gives 60 days."
+    },
+    {
+      "id": "box",
+      "label": "Honesty boxes",
+      "kind": "example",
+      "summary": "About 87% paid for the bagels in the summer of 2001."
+    },
+    {
+      "id": "counter",
+      "label": "The ones that stopped",
+      "kind": "example",
+      "summary": "Overcast changed after a year, and the Panera cafés closed."
+    },
+    {
+      "id": "test",
+      "label": "Paying after is a test of the product",
+      "kind": "claim",
+      "summary": "Studies found higher amounts after, when the value is high."
+    }
+  ],
+  "edges": [
+    {
+      "from": "free",
+      "to": "nolock",
+      "rel": "leads-to"
+    },
+    {
+      "from": "nolock",
+      "to": "after",
+      "rel": "leads-to"
+    },
+    {
+      "from": "after",
+      "to": "test",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "paying-after-the-value",
+      "pay-for-what-you-came-for"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "You pay after, for what you used already.",
+      "why": "The moment that makes the difference."
+    },
+    {
+      "text": "A café has to buy the bread.",
+      "why": "Why no lock is affordable for static pages."
+    }
+  ],
+  "figures": [
+    {
+      "file": "uaf-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/uaf-hero.webp",
+      "caption": "No door and no lock. There is a count, and a box. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "uaf-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/uaf-loop.webp",
+      "caption": "Four steps. The third one is where other products stop you.",
+      "kind": "1600"
+    },
+    {
+      "file": "uaf-map.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/uaf-map.webp",
+      "caption": "Seven ways to charge, and where SGit Send is. The last column is the one that surprised me.",
+      "kind": "1600"
+    },
+    {
+      "file": "uaf-seen.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/uaf-seen.webp",
+      "caption": "Six that let you decide. Two of them stopped, and both are worth reading.",
+      "kind": "1600"
+    }
+  ]
+}

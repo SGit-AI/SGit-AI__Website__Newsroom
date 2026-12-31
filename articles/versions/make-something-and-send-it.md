@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 2,414 | first published | this release | [current](../make-something-and-send-it.md) |
+| **v1.0.0** | 2026-12-31 | published | 2,414 | first published | [`68048fdb6`](https://github.com/SGit-AI/SGit-AI__Website/commit/68048fdb649aa36d6033a4426d8af11da3cc77dd) | [current](../make-something-and-send-it.md) |
 
 [← Back to the article](../make-something-and-send-it.md) · [All articles](../index.md)
 
