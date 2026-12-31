@@ -1,0 +1,110 @@
+{
+ "slug": "our-own-evals",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 114,
+   "line": "How hard is it to have our own tests…",
+   "para": "How hard is it to have our own tests for AI models? We did two small ones today. In the first, you bring your own pictures, three models draw on them, and you pick the right one before you see its name.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 97,
+   "line": "Two small tests that you can do today.",
+   "para": "One compares models on your own pictures. The other checks what a model does with a behaviour policy. The score lives beside both, in a vault.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "why",
+   "label": "What does the big benchmark not tell you?",
+   "words": 83,
+   "line": "The big tests do not know your rules.",
+   "para": "The people who do the job know the right answer, and a small test can use that.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pictures",
+   "label": "The first one: your own pictures",
+   "words": 146,
+   "line": "Pick first, see the name after.",
+   "para": "Three sizes of one model gave the same count of people. The fix was to cut the picture, and not to use a bigger model.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "policy",
+   "label": "The second one: does the policy work?",
+   "words": 146,
+   "line": "With one line, each model has its own club.",
+   "para": "They gave 8 to 12 of the 16 answers. With eight rules, two of them gave all 16, and the small one 13 or 14.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "guidance",
+   "label": "Who needs more guidance?",
+   "words": 257,
+   "line": "The small model needs more words.",
+   "para": "It missed the same two cases three times. One more sentence fixed one of them, and four examples did better.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "right",
+   "label": "And who is right?",
+   "words": 130,
+   "line": "The owner decides what is right.",
+   "para": "When a case splits the models, the policy may not be clear. And a good result can hide a broken rule.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "exists",
+   "label": "What exists already?",
+   "words": 52,
+   "line": "Six things to learn from.",
+   "para": "Inspect is free and ready for a bigger set. Hugging Face keeps scores as files.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "vault",
+   "label": "Why a vault?",
+   "words": 140,
+   "line": "One version for all the files.",
+   "para": "We committed two versions of the test in a new vault. An ABP gets evidence from this, and no mark.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "Where can we go from here?",
+   "words": 85,
+   "line": "People bring their cases.",
+   "para": "Ten requests from somebody who knows the job, one job at a time, run again when a model changes.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "Limits",
+   "words": 99,
+   "line": "It is small.",
+   "para": "16 requests and one to three runs, all at once, written by us, with three Claude models.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "data",
+   "label": "Do it again",
+   "words": 46,
+   "line": "The files are public.",
+   "para": "The cases, the answers and the four versions of the test.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 44,
+   "line": "A memo, 16 runs and five papers.",
+   "para": "The papers were read as abstracts.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

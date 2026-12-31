@@ -4,7 +4,7 @@ date: 2026-12-31
 author: Dinis Cruz
 author_url: /about/index.html
 summary: When somebody hears about SGit Send, we ask them to have a problem: do you have a file to send? At that moment they don't, and when they do, they already have a way to do it. My hypothesis is that we should start one step before. Make a picture, a song, a card or a chat, and then send it. This is the map of what a person could make, who lets a page with no server do it, a proposal for the UX, and a prototype where you can go through the whole loop.
-version: v0.15.31
+version: v0.15.33
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, positioning, business-model, ux, prototype, openrouter, no-server, music, infographics, encryption, article
 status: published
@@ -58,7 +58,7 @@ We already have more of this than I thought. These are the small tools that we h
 - **The first three need no model.** The card, the letter and the recording are made by your browser, so they are free for you and for us.
 - **The infographic is close.** We have [a page that makes them](https://dev.tools.sgraph.ai/en-gb/infographic-gen/index.html), and what is missing is the sign-in, and a way to keep and send the result.
 - **The chat is a good start for all the others.** You ask something, you get a good answer, and then you turn it into a picture or a letter. A chat that ends in something that you can send is worth more than a chat.
-- **Songs are the surprise.** For music we were ready to look for another provider. OpenRouter has it already, behind the same sign-in: [Lyria 4 of Google](https://openrouter.ai/google/lyria-4) makes a song of 45 seconds to 5 minutes, with a voice and words, for $0.10.
+- **Songs are the surprise.** For music we were ready to look for another provider. OpenRouter has it already, behind the same sign-in: [Lyria 4 of Google](https://openrouter.ai/google/lyria-4) makes a song of 45 seconds to 5 minutes, with a voice and words, for $0.10. There is a question to answer first: Google's terms for the direct access to these models say that it is [for professional or business purposes, not for consumer use](https://ai.google.dev/gemini-api/terms). We don't know yet what that means for a person who makes a song for a friend, with their own account at OpenRouter.
 
 ## One sign-in, a whole workshop {#workshop}
 
@@ -127,6 +127,7 @@ Our costs are different too. Each tool is a static page, so an idea that nobody 
 - **People make, and then don't send with us.** They save the picture and put it in WhatsApp. This is the big one. The answer has to be that our way gives something more: it is private, it plays on the page, and an answer can come back.
 - **We become one more page with AI in it.** There are many places to make a picture. Ours needs a reason, and I think that the reason is the whole way: your account, your storage, your keys, and your friend at the end.
 - **The model sees your words.** What we send is encrypted, but what you ask a model goes to that model. The page has to say so in the moment, and the card and the letter have to stay as the way with no model.
+- **A model can have terms that don't fit.** The song is the example: the model is there, and its terms may not be made for a birthday. So we read the terms of each model before it gets a tile.
 - **Too many tiles.** Eight are a lot. We could start with three.
 - **The clear message gets lost.** "Send a file" is easy to understand. "Make something, and send it in private" has to be as clear.
 
@@ -145,7 +146,7 @@ This is the order that we propose:
 - **1. Change the question.** Put the card, the letter and the recording on the home page, with a send button on each of them. No model is needed.
 - **2. Add "Make one back"** to the page where things are opened.
 - **3. The infographic, with the sign-in.** Three versions, choose one, send it.
-- **4. The song.** It is the one that people will show to others.
+- **4. The song,** when we know which model may be used for it. It is the one that people will show to others.
 - **5. The next door.** Pollinations first, because it is so close to what we have.
 
 After the first two we already have numbers for the questions above, and we have not touched a model.
@@ -161,6 +162,7 @@ After the first two we already have numbers for the questions above, and we have
 ## Sources {#sources}
 
 - My voice memo of 31 December 2026, about moving from transport to creation.
+- [The terms of Google's Gemini API](https://ai.google.dev/gemini-api/terms). The team of SGit Send found the sentence about consumer use, after the first version of this article. [The list of corrections](https://newsroom.sgit.ai/about/corrections.html) has it.
 - OpenRouter: [the models](https://openrouter.ai/models) and [Lyria 4](https://openrouter.ai/google/lyria-4).
 - The documentation of [Pollinations](https://github.com/pollinations/pollinations/blob/main/BRING_YOUR_OWN_POLLEN.md), [Hugging Face](https://huggingface.co/docs/hub/oauth), [Dropbox](https://www.dropbox.com/developers/reference/oauth-guide), [SoundCloud](https://developers.soundcloud.com/docs/api), [Spotify](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow) and [Canva](https://www.canva.dev/docs/connect/authentication/).
 - Before this: [the map that became the home page](/articles/the-map-became-the-home-page.html), [sign in and bring your own model](/articles/sign-in-and-bring-your-own-model.html) and [pay for what you came for](/articles/pay-for-what-you-came-for.html).

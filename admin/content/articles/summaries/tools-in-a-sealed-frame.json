@@ -15,17 +15,17 @@
   "problem": {
    "line": "Give each tool less, and not more trust.",
    "para": "A tool inside your page can read and send everything. Here it only gets the files that you open, and it can save a file or show a note.",
-   "hash": "2dbce1783d3e"
+   "hash": "aa9abd896879"
   },
   "test": {
    "line": "A bad tool found what the usual sandbox leaves open.",
-   "para": "A sandbox alone still lets data out. A strong rule, a second frame, no WebRTC and no new frames closed all that we tried in Chromium. It isn't a proof.",
-   "hash": "2d663a65fc76"
+   "para": "A sandbox alone still lets data out. A strong rule, a second frame, no WebRTC, no new frames, and a page that builds each saved file again closed all that we tried in Chromium. It isn't a proof.",
+   "hash": "d5e6c096aa28"
   },
   "papers": {
    "line": "A behaviour policy, and a licence for one fingerprint.",
-   "para": "The page enforces what a tool may open and save. If the file changes, it doesn't start until somebody gives a new licence. Today's licences are drafts.",
-   "hash": "cf1d91a90203"
+   "para": "The page enforces what a tool may open and save. If the file changes, it doesn't start until somebody gives a new licence. Today's licences are drafts, and they protect more when they are signed.",
+   "hash": "1defab66c895"
   },
   "who": {
    "line": "The agent builds, a reviewer licenses, the site provides.",
@@ -34,8 +34,8 @@
   },
   "next": {
    "line": "The page brings the model, and the tool stays sealed.",
-   "para": "Models are large files with licences of their own. Hugging Face can be another account, and MIDI lets an agent write a song as a list of notes.",
-   "hash": "8d6b6692fa4c"
+   "para": "Models are large files with licences of their own. The first sealed tool with a model works. Some things need an address of their own, such as a recorder.",
+   "hash": "609d0f3f4d5b"
   },
   "tracking": {
    "line": "More visitors, and nobody is followed.",
@@ -45,7 +45,7 @@
   "sources": {
    "line": "My memo, the toolbox, and public documentation.",
    "para": "Code and policies are published. The two models were run once in Chromium.",
-   "hash": "9023ed593254"
+   "hash": "5dc370f1b839"
   }
  }
 }

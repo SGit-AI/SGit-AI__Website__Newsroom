@@ -24,7 +24,7 @@
   <script src="../../assets/obs/config.js" defer></script>
   <script src="../../assets/obs/sg-obs.js" defer></script>
   <a class="brand" href="../../index.html">newsroom<span>.sgit.ai</span></a>
-  <a class="ver" href="../../admin/versions.html" title="Site release history">v0.15.32</a>
+  <a class="ver" href="../../admin/versions.html" title="Site release history">v999.0.0</a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
   <div class="nav-items">
     <div class="ni ni-has">
@@ -152,7 +152,7 @@
 <div class="two tb"><div><div id="stage"></div><p class="say" id="say" role="status"></p>
 <section class="panel" style="margin-top:18px!important"><h2>My files</h2><div class="row"><button class="go" id="pick">Open from my computer</button><input type="file" id="file" multiple aria-label="Open files"><button data-sample="photos">Example photos</button><button data-sample="midi">Example MIDI</button><button data-sample="slides">Example slides</button></div><div id="files"></div></section></div>
 <section class="panel"><h2>What this tool may do</h2><div id="policy"></div><p class="small">This is its behaviour policy, and the host holds the tool to it. The licence is for one fingerprint: if the file changes, the tool doesn't start. The licences here are drafts, and nobody has signed them.</p></section></div>
-<div class="agent"><h2>For an agent</h2><p>The host is <a href="host.js">host.js</a>, and the tools with their policies are in <a href="tools.json">tools.json</a>. A tool is one HTML fragment in the folder tools. It gets a global <code>tool</code> with <code>onOpen(files =&gt; …)</code>, <code>save(name, blob)</code> and <code>note(text)</code>. It runs in two frames with sandbox="allow-scripts", and both have a Content-Security-Policy with default-src 'none'. The outer frame is ours, and its frame-src 'none' stops the tool from going to another address. WebRTC is not stopped by a rule in Chromium, so the host takes it away before the tool starts, and refuses new frames, because a new frame would bring it back. It was tested in Chromium only. Read the code of a tool before you give it a licence.</p></div>
+<div class="agent"><h2>For an agent</h2><p>The host is <a href="host.js">host.js</a>, and the tools with their policies are in <a href="tools.json">tools.json</a>. A tool is one HTML fragment in the folder tools. It gets a global <code>tool</code> with <code>onOpen(files =&gt; …)</code>, <code>save(name, blob)</code> and <code>note(text)</code>. It runs in two frames with sandbox="allow-scripts", and both have a Content-Security-Policy with default-src 'none'. The outer frame is ours, and its frame-src 'none' stops the tool from going to another address. WebRTC is not stopped by a rule in Chromium, so the host takes it away before the tool starts, and refuses new frames, because a new frame would bring it back. What a tool saves goes through <a href="clean.js">clean.js</a>: a web page is built again from a short list of parts, a picture is drawn again, and other files must be what their label says. It was tested in Chromium only. Read the code of a tool before you give it a licence.</p></div>
 <p class="note">The code is under Apache 2.0, and the text is under CC BY 4.0. The photos of Porto were made with Nano Banana 3.</p></main>
 <script type="module" src="host.js"></script>
 <footer class="site"><div class="cols">
@@ -160,7 +160,7 @@
     <div class="brandline">newsroom<span>.sgit.ai</span></div>
     <p>The SGit Newsroom: one page, one argument, with the figures, the data and the links to check it. Articles by Dinis Cruz, written from his voice notes by an agent working as the newsroom; the roles and the rules they work under are public. The method is published so that anyone can run a newsroom like it. All content CC BY 4.0 unless a page states otherwise.</p>
     <p class="partnote">&#9888; Participant disclosure: published by the sgit project, which is building the stack this site argues for. <a href="../../about/participant.html" style="display:inline;padding:0">Read the disclosure</a>.</p>
-    <p class="verline">site <a href="../../admin/versions.html">v0.15.32</a> &middot; <a href="../../admin/index.html">engineering</a></p>
+    <p class="verline">site <a href="../../admin/versions.html">v999.0.0</a> &middot; <a href="../../admin/index.html">engineering</a></p>
   </div>
   <div>
     <h4>The newsroom</h4>

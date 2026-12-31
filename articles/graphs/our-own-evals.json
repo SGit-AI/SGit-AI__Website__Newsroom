@@ -1,0 +1,131 @@
+{
+  "slug": "our-own-evals",
+  "teaser": "16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault",
+  "topics": [
+    "agents-and-policy",
+    "vaults-and-method"
+  ],
+  "core_idea": "A small test written by the person who knows the job shows which model needs more guidance, and which sentence of the behaviour policy to change.",
+  "nodes": [
+    {
+      "id": "own",
+      "label": "Your own question",
+      "kind": "claim",
+      "summary": "A big benchmark does not know the rules of your club."
+    },
+    {
+      "id": "bake",
+      "label": "A bake-off with pictures",
+      "kind": "example",
+      "summary": "Pick the right drawing before you see the name of the model."
+    },
+    {
+      "id": "policy",
+      "label": "A policy, tested",
+      "kind": "example",
+      "summary": "8 to 12 of 16 with one line. All 16 for two models with the policy."
+    },
+    {
+      "id": "sentence",
+      "label": "One sentence more",
+      "kind": "claim",
+      "summary": "A case that was wrong three times became right three times."
+    },
+    {
+      "id": "vault",
+      "label": "The score in a vault",
+      "kind": "claim",
+      "summary": "Cases, policy, answers and count as one version."
+    },
+    {
+      "id": "limits",
+      "label": "Small on purpose",
+      "kind": "claim",
+      "summary": "It finds a gap, and does not name a winner."
+    }
+  ],
+  "edges": [
+    {
+      "from": "own",
+      "to": "bake",
+      "rel": "leads-to"
+    },
+    {
+      "from": "own",
+      "to": "policy",
+      "rel": "leads-to"
+    },
+    {
+      "from": "policy",
+      "to": "sentence",
+      "rel": "leads-to"
+    },
+    {
+      "from": "sentence",
+      "to": "vault",
+      "rel": "leads-to"
+    },
+    {
+      "from": "policy",
+      "to": "limits",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "just-a-chat-against-the-defaults",
+      "open-models-in-your-browser",
+      "opus-and-sonnet-5-6-debriefed"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "So a case that splits the models is also a question for you. Did you say what you want?",
+      "why": "A test also tests the policy."
+    },
+    {
+      "text": "And now it is a decision with data, and not a feeling.",
+      "why": "What an eval changes."
+    }
+  ],
+  "figures": [
+    {
+      "file": "ev-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-hero.webp",
+      "caption": "A bake-off: you taste first, and see the name after. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "ev-tool.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-tool.webp",
+      "caption": "Three sizes of the same model, in a different order for each picture.",
+      "kind": "1600"
+    },
+    {
+      "file": "ev-job.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-job.webp",
+      "caption": "The same 16 requests, and one line for the job. Each model has its own idea of the club.",
+      "kind": "1600"
+    },
+    {
+      "file": "ev-levels.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-levels.webp",
+      "caption": "Answers that are the same as the owner's, out of 16.",
+      "kind": "1600"
+    },
+    {
+      "file": "ev-bench.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-bench.webp",
+      "caption": "Six things to learn from. We start small, and can grow into the bigger ones.",
+      "kind": "1600"
+    },
+    {
+      "file": "ev-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/ev-loop.webp",
+      "caption": "Cases, run, misses, one sentence, and run again.",
+      "kind": "1600"
+    }
+  ]
+}

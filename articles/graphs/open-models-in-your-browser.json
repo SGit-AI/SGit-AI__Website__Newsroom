@@ -1,0 +1,131 @@
+{
+  "slug": "open-models-in-your-browser",
+  "teaser": "Drop a video of somebody working. An open model draws the body, measures an angle and counts, in your browser",
+  "topics": [
+    "site-and-engineering",
+    "startups-and-strategy"
+  ],
+  "core_idea": "Small open models can do useful work inside the browser of a person who knows their job, and a sealed frame lets them see a video without being able to send it anywhere.",
+  "nodes": [
+    {
+      "id": "why",
+      "label": "Why open models",
+      "kind": "claim",
+      "summary": "The data stays, the cost is low, and the file does not change."
+    },
+    {
+      "id": "tool",
+      "label": "See the movement",
+      "kind": "example",
+      "summary": "A video of a person, an angle over time, repetitions, and a report."
+    },
+    {
+      "id": "frame",
+      "label": "A sealed frame",
+      "kind": "claim",
+      "summary": "The code that sees the video can connect to nothing."
+    },
+    {
+      "id": "padel",
+      "label": "Four padel players",
+      "kind": "example",
+      "summary": "Two were found at first, and four when the picture was cut in pieces."
+    },
+    {
+      "id": "europe",
+      "label": "AMALIA and ten more",
+      "kind": "claim",
+      "summary": "Open files from Europe, and no service listed to try them."
+    },
+    {
+      "id": "limits",
+      "label": "Where it goes wrong",
+      "kind": "claim",
+      "summary": "One camera, a small test, and rules for medical use."
+    }
+  ],
+  "edges": [
+    {
+      "from": "why",
+      "to": "tool",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tool",
+      "to": "frame",
+      "rel": "leads-to"
+    },
+    {
+      "from": "tool",
+      "to": "padel",
+      "rel": "leads-to"
+    },
+    {
+      "from": "why",
+      "to": "europe",
+      "rel": "leads-to"
+    },
+    {
+      "from": "padel",
+      "to": "limits",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "tools-in-a-sealed-frame",
+      "sign-in-and-bring-your-own-model",
+      "our-own-evals"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The model comes to you, and not the other way round.",
+      "why": "The idea of the example."
+    },
+    {
+      "text": "So you can have the file, and there is no button to try it from your own page.",
+      "why": "The missing step for European models."
+    }
+  ],
+  "figures": [
+    {
+      "file": "omb-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-hero.webp",
+      "caption": "Four made-up players, found by an open model in a browser. Picture made with Seedream 5.5.",
+      "kind": "1600"
+    },
+    {
+      "file": "omb-jobs.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-jobs.webp",
+      "caption": "Six jobs that a small open model does in a browser. The licences are the ones on their pages.",
+      "kind": "1600"
+    },
+    {
+      "file": "omb-tool.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-tool.webp",
+      "caption": "A made-up person gets up from a chair three times. The faces are hidden from the start.",
+      "kind": "1600"
+    },
+    {
+      "file": "omb-people.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-people.webp",
+      "caption": "Six people and six uses. All made up, as a start for your own.",
+      "kind": "1600"
+    },
+    {
+      "file": "omb-europe.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-europe.webp",
+      "caption": "Eleven European language models. No service was listed on their pages on 31 December 2026.",
+      "kind": "1600"
+    },
+    {
+      "file": "omb-ways.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/omb-ways.webp",
+      "caption": "The two green ones are in the example of today.",
+      "kind": "1600"
+    }
+  ]
+}

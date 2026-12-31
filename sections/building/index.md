@@ -2,16 +2,19 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-103 articles, newest first.
+106 articles, newest first.
 
 ## December 2026
 
+- [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](../../articles/our-own-evals.md), 2026-12-31, 7 min.
+- [Open models in your browser: drop a video of somebody working, and see the movement](../../articles/open-models-in-your-browser.md), 2026-12-31, 7 min.
+- [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](../../articles/can-i-remix-a-film.md), 2026-12-31, 11 min.
 - [Use it all, see the count, and pay after: what kind of "free" SGit Send has](../../articles/use-it-all-and-pay-after.md), 2026-12-31, 7 min.
-- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](../../articles/tools-in-a-sealed-frame.md), 2026-12-31, 8 min.
+- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](../../articles/tools-in-a-sealed-frame.md), 2026-12-31, 9 min.
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](../../articles/publish-your-own-key.md), 2026-12-31, 8 min.
 - [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](../../articles/pollinations-a-briefing.md), 2026-12-31, 8 min.
 - [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](../../articles/clone-it-and-use-it.md), 2026-12-31, 6 min.
-- [You don't have a file to send today: why SGit Send should start with making something](../../articles/make-something-and-send-it.md), 2026-12-31, 10 min.
+- [You don't have a file to send today: why SGit Send should start with making something](../../articles/make-something-and-send-it.md), 2026-12-31, 11 min.
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](../../articles/pay-for-what-you-came-for.md), 2026-12-31, 8 min.
 - [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](../../articles/github-answers-the-browser-but-not-the-sign-in.md), 2026-12-31, 7 min.
 - [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](../../articles/sign-in-and-bring-your-own-model.md), 2026-12-31, 14 min.

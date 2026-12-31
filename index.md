@@ -4,30 +4,33 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.32 · 795 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 798 articles since 2026-08-17; the newest is 2026-12-31. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [Use it all, see the count, and pay after: what kind of "free" SGit Send has](articles/use-it-all-and-pay-after.md), 2026-12-31, 7 min. Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different
+- [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), 2026-12-31, 7 min. 16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault
 
 ## Five more
 
+- [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](articles/can-i-remix-a-film.md), Engineering this newsroom, 2026-12-31, 11 min.
+- [Use it all, see the count, and pay after: what kind of "free" SGit Send has](articles/use-it-all-and-pay-after.md), Engineering this newsroom, 2026-12-31, 7 min.
+- [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](articles/tools-in-a-sealed-frame.md), Engineering this newsroom, 2026-12-31, 9 min.
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](articles/publish-your-own-key.md), Engineering this newsroom, 2026-12-31, 8 min.
 - [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](articles/pollinations-a-briefing.md), Engineering this newsroom, 2026-12-31, 8 min.
-- [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](articles/clone-it-and-use-it.md), Engineering this newsroom, 2026-12-31, 6 min.
-- [You don't have a file to send today: why SGit Send should start with making something](articles/make-something-and-send-it.md), Engineering this newsroom, 2026-12-31, 10 min.
-- [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](articles/pay-for-what-you-came-for.md), Engineering this newsroom, 2026-12-31, 8 min.
 
 ## The last five days
 
-### Thursday 31 December 2026 (10 articles)
+### Thursday 31 December 2026 (13 articles)
 
+- Engineering this newsroom: [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), 7 min.
+- Engineering this newsroom: [Open models in your browser: drop a video of somebody working, and see the movement](articles/open-models-in-your-browser.md), 7 min.
+- Engineering this newsroom: [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](articles/can-i-remix-a-film.md), 11 min.
 - Engineering this newsroom: [Use it all, see the count, and pay after: what kind of "free" SGit Send has](articles/use-it-all-and-pay-after.md), 7 min.
-- Engineering this newsroom: [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](articles/tools-in-a-sealed-frame.md), 8 min.
+- Engineering this newsroom: [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](articles/tools-in-a-sealed-frame.md), 9 min.
 - Engineering this newsroom: [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](articles/publish-your-own-key.md), 8 min.
 - Engineering this newsroom: [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](articles/pollinations-a-briefing.md), 8 min.
 - Engineering this newsroom: [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](articles/clone-it-and-use-it.md), 6 min.
-- Engineering this newsroom: [You don't have a file to send today: why SGit Send should start with making something](articles/make-something-and-send-it.md), 10 min.
+- Engineering this newsroom: [You don't have a file to send today: why SGit Send should start with making something](articles/make-something-and-send-it.md), 11 min.
 - Engineering this newsroom: [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](articles/pay-for-what-you-came-for.md), 8 min.
 - Engineering this newsroom: [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](articles/github-answers-the-browser-but-not-the-sign-in.md), 7 min.
 - Engineering this newsroom: [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](articles/sign-in-and-bring-your-own-model.md), 14 min.
@@ -125,13 +128,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (103)
+### [Engineering this newsroom](sections/building/index.md) (106)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), 2026-12-31.
+- [Open models in your browser: drop a video of somebody working, and see the movement](articles/open-models-in-your-browser.md), 2026-12-31.
+- [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](articles/can-i-remix-a-film.md), 2026-12-31.
 - [Use it all, see the count, and pay after: what kind of "free" SGit Send has](articles/use-it-all-and-pay-after.md), 2026-12-31.
 - [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](articles/tools-in-a-sealed-frame.md), 2026-12-31.
-- [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](articles/publish-your-own-key.md), 2026-12-31.
-- [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](articles/pollinations-a-briefing.md), 2026-12-31.
-- [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](articles/clone-it-and-use-it.md), 2026-12-31.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

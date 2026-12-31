@@ -73,6 +73,107 @@
   ],
   "articles": [
     {
+      "slug": "our-own-evals",
+      "title": "Our own evals: write 16 cases, compare the models, and improve the behaviour policy",
+      "date": "2026-12-31",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/our-own-evals.html",
+      "markdown": "https://newsroom.sgit.ai/articles/our-own-evals.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/our-own-evals.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/our-own-evals.json",
+      "teaser": "16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault",
+      "summary": "How hard is it to have our own tests for AI models? We did two small ones today. In the first, you bring your own pictures, three models draw on them, and you pick the right one before you see its name. In the second, three Claude models work at the desk of a made-up padel club, first with one line, and then with a behaviour policy. With one line they gave 8 to 12 of the owner's 16 answers. With the policy, two of them gave all 16, and the small one missed the same two cases three times. That tells you which sentence to change, and it all fits in a vault.",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "evals",
+        "benchmarks",
+        "bake-off",
+        "agent-behaviour-policy",
+        "vault",
+        "claude",
+        "tau-bench",
+        "inspect",
+        "open-models",
+        "padel",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "open-models-in-your-browser",
+      "title": "Open models in your browser: drop a video of somebody working, and see the movement",
+      "date": "2026-12-31",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/open-models-in-your-browser.html",
+      "markdown": "https://newsroom.sgit.ai/articles/open-models-in-your-browser.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/open-models-in-your-browser.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/open-models-in-your-browser.json",
+      "teaser": "Drop a video of somebody working. An open model draws the body, measures an angle and counts, in your browser",
+      "summary": "There are thousands of open models that do one useful thing well, and it is still hard for a physiotherapist or a padel coach to use one. So we took one that sees how a body moves, and put it in a page. You drop a video, it draws the body, measures an angle, counts the repetitions, and makes a report that you can send encrypted. The video stays in your browser, and the model runs in a frame with no connection. This is how we built it, what else is out there, including AMALIA and the other European models, and where it goes wrong.",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "open-models",
+        "hugging-face",
+        "amalia",
+        "european-ai",
+        "pose",
+        "padel",
+        "healthcare",
+        "browser",
+        "webassembly",
+        "sandbox",
+        "sgit-send",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
+      "slug": "can-i-remix-a-film",
+      "title": "Can I remix a film with AI? The law, the money, and a short that needs nobody's permission",
+      "date": "2026-12-31",
+      "updated": "",
+      "author": "Dinis Cruz",
+      "url": "https://newsroom.sgit.ai/articles/can-i-remix-a-film.html",
+      "markdown": "https://newsroom.sgit.ai/articles/can-i-remix-a-film.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/can-i-remix-a-film.webp",
+      "graph": "https://newsroom.sgit.ai/articles/graphs/can-i-remix-a-film.json",
+      "teaser": "Famous actors, and Darth Vader in the office: who can say no, who gets the money, and why YouTube leaves it up",
+      "summary": "I saw two funny videos: Bud Spencer in a Star Wars trailer, and a Star Wars of 1969 with Bud Spencer, Terence Hill and a big pot of beans. Neither film exists. Can I make one with my Higgsfield account, or with an open model? The tool can do it. The law looks at six different things in one funny minute, and a parody covers only some of them. The face of a real actor is the hard one. And the Darth Vader videos about office life have hundreds of thousands of views, and are still up. This is what I found about who can say no, who pays whom, why YouTube leaves them there, and what I can make today.",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "copyright",
+        "parody",
+        "pastiche",
+        "deepfake",
+        "likeness",
+        "youtube",
+        "content-id",
+        "higgsfield",
+        "seedance",
+        "open-models",
+        "ai-video",
+        "article"
+      ],
+      "placement": [],
+      "linkedin": null,
+      "notes": []
+    },
+    {
       "slug": "use-it-all-and-pay-after",
       "title": "Use it all, see the count, and pay after: what kind of \"free\" SGit Send has",
       "date": "2026-12-31",

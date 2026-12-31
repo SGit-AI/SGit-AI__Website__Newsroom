@@ -4,53 +4,53 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2520 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 3133 | 9508 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5835 | 36184 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2529 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 3139 | 8787 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5846 | 36253 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 264 | 742 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2762 × `sgit.ai/about/index.html`
-- 1429 × `sgit.ai/about/index.md`
-- 288 × `sgit.ai/admin/versions.html`
+- 2755 × `sgit.ai/about/index.html`
+- 1432 × `sgit.ai/about/index.md`
+- 248 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 170 × `pki.sgit.ai/`
 - 134 × `sgit.ai/`
-- 107 × `sgit.ai//about/index.html`
+- 110 × `sgit.ai//about/index.html`
 - 78 × `graphs.sgit.ai/`
-- 78 × `sgit.ai/demos/fractal-graphs/performance.html`
-- 74 × `sgit.ai/demos/vaults/index.html`
-- 73 × `sgit.ai/team/index.html`
-- 73 × `sgit.ai/why/index.html`
 - 72 × `sgit.ai/api/append-lanes.html`
-- 70 × `sgit.ai/network/index.html`
-- 66 × `sgit.ai/security/index.html`
-- 61 × `sgit.ai/docs/credentials.html`
-- 54 × `sgit.ai/skills/index.html`
-- 51 × `sgit.ai/startups/business-plans.html`
-- 51 × `sgit.ai/updates/index.html`
+- 58 × `sgit.ai/demos/fractal-graphs/performance.html`
+- 54 × `sgit.ai/demos/vaults/index.html`
+- 51 × `sgit.ai/docs/credentials.html`
+- 50 × `sgit.ai/network/index.html`
 - 50 × `sgit.ai/demos/vaults/bridge-simulation/index.html`
-- 50 × `sgit.ai/compare/index.html`
-- 50 × `sgit.ai/docs/index.html`
 - 48 × `sgit.ai/demos/vaults/risk-acceptance/index.html`
-- 48 × `sgit.ai/docs/guidance/index.html`
 - 46 × `sgit.ai/demos/vaults/licence-to-operate/index.html`
-- 46 × `sgit.ai/docs/vault/index.html`
-- 46 × `sgit.ai/docs/briefs/index.html`
-- 46 × `sgit.ai/case-studies/index.html`
-- 46 × `sgit.ai/use-cases/index.html`
-- 46 × `sgit.ai/admin/index.html`
+- 46 × `sgit.ai/security/index.html`
 - 44 × `sgit.ai/docs/append-lane-messaging.html`
-- 41 × `sgit.ai/demos/fractal-graphs/index.html`
-- 39 × `sgit.ai/docs/surfaces.html`
+- 43 × `sgit.ai/team/index.html`
+- 43 × `sgit.ai/why/index.html`
+- 41 × `sgit.ai/startups/business-plans.html`
+- 41 × `sgit.ai/updates/index.html`
 - 38 × `nhi.sgit.ai/`
-- 37 × `sgit.ai/docs/vault/sub-vaults.html`
-- 37 × `sgit.ai/docs/limitations.html`
 - 36 × `sgit.ai/docs/append-lane-messaging.md`
-- 35 × `sgit.ai/docs/vault/vault-from-javascript.html`
-- 35 × `sgit.ai/docs/vault/static-hosting.html`
-- 35 × `sgit.ai/docs/vault/vault-apps.html`
+- 34 × `sgit.ai/demos/vaults/aiuc-1-conformance/index.html`
+- 34 × `sgit.ai/skills/index.html`
+- 32 × `graphs.sgit.ai/v2/books/index.html`
+- 32 × `graphs.sgit.ai/v1/docs/fractal-risk-registers.html`
+- 32 × `sgit.ai/demos/vaults/regulation-graph/index.html`
+- 31 × `sgit.ai/demos/fractal-graphs/index.html`
+- 30 × `sgit.ai/demos/vaults/risk-acceptance/index.md`
+- 30 × `sgit.ai/demos/vaults/code-review-graphs/index.html`
+- 30 × `sgit.ai/compare/index.html`
+- 30 × `sgit.ai/docs/index.html`
+- 29 × `sgit.ai/docs/surfaces.html`
+- 28 × `sgit.ai/docs/pki.md`
+- 28 × `sgit.ai/demos/vaults/hope-or-enforcement/index.html`
+- 28 × `sgit.ai/docs/guidance/index.html`
+- 28 × `sgit.ai/demos/vaults/how-much-evidence/index.html`
+- 28 × `sgit.ai/case-studies/live-vault-docs.html`
 
 ## Network links in pages this site writes itself
 
@@ -186,6 +186,7 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/sealed-on-send.md` (28)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-user-keeps-the-meter.md` (28)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/agentics-ready-to-sell.html` (27)
+- `desks/vaults.html` (27)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/every-risk-is-already-accepted.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/three-linkedin-pages.html` (26)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/ids.json` (25)
@@ -197,5 +198,4 @@ The pages this site can fix now (an imported page is fixed in the generator, whe
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/the-passkey-opens-the-vault.html` (24)
 - `.claude/worktrees/agent-a7117ecf745e6b927/articles/what-sgit-is.html` (24)
 - `.claude/worktrees/agent-a7117ecf745e6b927/newsroom-api/map.json` (24)
-- `desks/vaults.html` (24)
 - `newsroom-api/map.json` (24)

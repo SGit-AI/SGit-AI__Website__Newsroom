@@ -55,6 +55,512 @@
   ],
   "articles": [
     {
+      "slug": "our-own-evals",
+      "title": "Our own evals: write 16 cases, compare the models, and improve the behaviour policy",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/our-own-evals.html",
+      "markdown": "https://newsroom.sgit.ai/articles/our-own-evals.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/our-own-evals.webp",
+      "teaser": "16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault",
+      "topics": [
+        "agents-and-policy",
+        "vaults-and-method"
+      ],
+      "tags": [
+        "evals",
+        "benchmarks",
+        "bake-off",
+        "agent-behaviour-policy",
+        "vault",
+        "claude",
+        "tau-bench",
+        "inspect",
+        "open-models",
+        "padel",
+        "article"
+      ],
+      "links_out": [
+        "open-models-in-your-browser",
+        "just-a-chat-against-the-defaults"
+      ],
+      "links_in": [
+        "open-models-in-your-browser"
+      ],
+      "figures": [
+        {
+          "file": "ev-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-hero.webp",
+          "caption": "A bake-off: you taste first, and see the name after. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "ev-tool.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-tool.webp",
+          "caption": "Three sizes of the same model, in a different order for each picture.",
+          "kind": "1600"
+        },
+        {
+          "file": "ev-job.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-job.webp",
+          "caption": "The same 16 requests, and one line for the job. Each model has its own idea of the club.",
+          "kind": "1600"
+        },
+        {
+          "file": "ev-levels.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-levels.webp",
+          "caption": "Answers that are the same as the owner's, out of 16.",
+          "kind": "1600"
+        },
+        {
+          "file": "ev-bench.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-bench.webp",
+          "caption": "Six things to learn from. We start small, and can grow into the bigger ones.",
+          "kind": "1600"
+        },
+        {
+          "file": "ev-loop.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/ev-loop.webp",
+          "caption": "Cases, run, misses, one sentence, and run again.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "our-own-evals",
+        "teaser": "16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault",
+        "topics": [
+          "agents-and-policy",
+          "vaults-and-method"
+        ],
+        "core_idea": "A small test written by the person who knows the job shows which model needs more guidance, and which sentence of the behaviour policy to change.",
+        "nodes": [
+          {
+            "id": "own",
+            "label": "Your own question",
+            "kind": "claim",
+            "summary": "A big benchmark does not know the rules of your club."
+          },
+          {
+            "id": "bake",
+            "label": "A bake-off with pictures",
+            "kind": "example",
+            "summary": "Pick the right drawing before you see the name of the model."
+          },
+          {
+            "id": "policy",
+            "label": "A policy, tested",
+            "kind": "example",
+            "summary": "8 to 12 of 16 with one line. All 16 for two models with the policy."
+          },
+          {
+            "id": "sentence",
+            "label": "One sentence more",
+            "kind": "claim",
+            "summary": "A case that was wrong three times became right three times."
+          },
+          {
+            "id": "vault",
+            "label": "The score in a vault",
+            "kind": "claim",
+            "summary": "Cases, policy, answers and count as one version."
+          },
+          {
+            "id": "limits",
+            "label": "Small on purpose",
+            "kind": "claim",
+            "summary": "It finds a gap, and does not name a winner."
+          }
+        ],
+        "edges": [
+          {
+            "from": "own",
+            "to": "bake",
+            "rel": "leads-to"
+          },
+          {
+            "from": "own",
+            "to": "policy",
+            "rel": "leads-to"
+          },
+          {
+            "from": "policy",
+            "to": "sentence",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sentence",
+            "to": "vault",
+            "rel": "leads-to"
+          },
+          {
+            "from": "policy",
+            "to": "limits",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "just-a-chat-against-the-defaults",
+            "open-models-in-your-browser",
+            "opus-and-sonnet-5-6-debriefed"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "So a case that splits the models is also a question for you. Did you say what you want?",
+            "why": "A test also tests the policy."
+          },
+          {
+            "text": "And now it is a decision with data, and not a feeling.",
+            "why": "What an eval changes."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "open-models-in-your-browser",
+      "title": "Open models in your browser: drop a video of somebody working, and see the movement",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/open-models-in-your-browser.html",
+      "markdown": "https://newsroom.sgit.ai/articles/open-models-in-your-browser.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/open-models-in-your-browser.webp",
+      "teaser": "Drop a video of somebody working. An open model draws the body, measures an angle and counts, in your browser",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "open-models",
+        "hugging-face",
+        "amalia",
+        "european-ai",
+        "pose",
+        "padel",
+        "healthcare",
+        "browser",
+        "webassembly",
+        "sandbox",
+        "sgit-send",
+        "article"
+      ],
+      "links_out": [
+        "tools-in-a-sealed-frame",
+        "sign-in-and-bring-your-own-model",
+        "can-i-remix-a-film",
+        "our-own-evals"
+      ],
+      "links_in": [
+        "our-own-evals",
+        "tools-in-a-sealed-frame"
+      ],
+      "figures": [
+        {
+          "file": "omb-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-hero.webp",
+          "caption": "Four made-up players, found by an open model in a browser. Picture made with Seedream 5.5.",
+          "kind": "1600"
+        },
+        {
+          "file": "omb-jobs.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-jobs.webp",
+          "caption": "Six jobs that a small open model does in a browser. The licences are the ones on their pages.",
+          "kind": "1600"
+        },
+        {
+          "file": "omb-tool.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-tool.webp",
+          "caption": "A made-up person gets up from a chair three times. The faces are hidden from the start.",
+          "kind": "1600"
+        },
+        {
+          "file": "omb-people.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-people.webp",
+          "caption": "Six people and six uses. All made up, as a start for your own.",
+          "kind": "1600"
+        },
+        {
+          "file": "omb-europe.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-europe.webp",
+          "caption": "Eleven European language models. No service was listed on their pages on 31 December 2026.",
+          "kind": "1600"
+        },
+        {
+          "file": "omb-ways.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/omb-ways.webp",
+          "caption": "The two green ones are in the example of today.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "open-models-in-your-browser",
+        "teaser": "Drop a video of somebody working. An open model draws the body, measures an angle and counts, in your browser",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "Small open models can do useful work inside the browser of a person who knows their job, and a sealed frame lets them see a video without being able to send it anywhere.",
+        "nodes": [
+          {
+            "id": "why",
+            "label": "Why open models",
+            "kind": "claim",
+            "summary": "The data stays, the cost is low, and the file does not change."
+          },
+          {
+            "id": "tool",
+            "label": "See the movement",
+            "kind": "example",
+            "summary": "A video of a person, an angle over time, repetitions, and a report."
+          },
+          {
+            "id": "frame",
+            "label": "A sealed frame",
+            "kind": "claim",
+            "summary": "The code that sees the video can connect to nothing."
+          },
+          {
+            "id": "padel",
+            "label": "Four padel players",
+            "kind": "example",
+            "summary": "Two were found at first, and four when the picture was cut in pieces."
+          },
+          {
+            "id": "europe",
+            "label": "AMALIA and ten more",
+            "kind": "claim",
+            "summary": "Open files from Europe, and no service listed to try them."
+          },
+          {
+            "id": "limits",
+            "label": "Where it goes wrong",
+            "kind": "claim",
+            "summary": "One camera, a small test, and rules for medical use."
+          }
+        ],
+        "edges": [
+          {
+            "from": "why",
+            "to": "tool",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tool",
+            "to": "frame",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tool",
+            "to": "padel",
+            "rel": "leads-to"
+          },
+          {
+            "from": "why",
+            "to": "europe",
+            "rel": "leads-to"
+          },
+          {
+            "from": "padel",
+            "to": "limits",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "tools-in-a-sealed-frame",
+            "sign-in-and-bring-your-own-model",
+            "our-own-evals"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The model comes to you, and not the other way round.",
+            "why": "The idea of the example."
+          },
+          {
+            "text": "So you can have the file, and there is no button to try it from your own page.",
+            "why": "The missing step for European models."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "can-i-remix-a-film",
+      "title": "Can I remix a film with AI? The law, the money, and a short that needs nobody's permission",
+      "date": "2026-12-31",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/can-i-remix-a-film.html",
+      "markdown": "https://newsroom.sgit.ai/articles/can-i-remix-a-film.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/can-i-remix-a-film.webp",
+      "teaser": "Famous actors, and Darth Vader in the office: who can say no, who gets the money, and why YouTube leaves it up",
+      "topics": [
+        "news-and-evidence",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "copyright",
+        "parody",
+        "pastiche",
+        "deepfake",
+        "likeness",
+        "youtube",
+        "content-id",
+        "higgsfield",
+        "seedance",
+        "open-models",
+        "ai-video",
+        "article"
+      ],
+      "links_out": [],
+      "links_in": [
+        "open-models-in-your-browser"
+      ],
+      "figures": [
+        {
+          "file": "film-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/film-hero.webp",
+          "caption": "Two friends, one pan of beans, two suns. Nobody here exists. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "film-layers.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/film-layers.webp",
+          "caption": "Six layers, and each one has its own person who can say no.",
+          "kind": "1600"
+        },
+        {
+          "file": "film-pay.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/film-pay.webp",
+          "caption": "Six answers. The money goes to the people with a contract.",
+          "kind": "1600"
+        },
+        {
+          "file": "film-up.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/film-up.webp",
+          "caption": "Five reasons for a video that is still up. Only one of them is a yes.",
+          "kind": "1600"
+        },
+        {
+          "file": "film-can.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/film-can.webp",
+          "caption": "From the free ones at the top, to the one that I would leave.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "can-i-remix-a-film",
+        "teaser": "Famous actors, and Darth Vader in the office: who can say no, who gets the money, and why YouTube leaves it up",
+        "topics": [
+          "news-and-evidence",
+          "startups-and-strategy"
+        ],
+        "core_idea": "A parody can be allowed for the film and still need a yes for the face, so a cast of your own is the clear way to make the same kind of joke.",
+        "nodes": [
+          {
+            "id": "seen",
+            "label": "Two funny videos",
+            "kind": "example",
+            "summary": "Actors, beans and a space film that does not exist."
+          },
+          {
+            "id": "layers",
+            "label": "Six layers",
+            "kind": "claim",
+            "summary": "Film, two kinds of face, voice, music and name each have an owner."
+          },
+          {
+            "id": "parody",
+            "label": "Parody and pastiche",
+            "kind": "claim",
+            "summary": "In April 2026 the EU court said what a pastiche is."
+          },
+          {
+            "id": "face",
+            "label": "The face",
+            "kind": "claim",
+            "summary": "Other laws protect it, and they differ in each country."
+          },
+          {
+            "id": "money",
+            "label": "Who pays whom",
+            "kind": "claim",
+            "summary": "The studio can take the money of the ads."
+          },
+          {
+            "id": "vader",
+            "label": "Darth Vader in the office",
+            "kind": "example",
+            "summary": "A parody that is still up, and a choice that the owner can change."
+          },
+          {
+            "id": "own",
+            "label": "A cast of your own",
+            "kind": "example",
+            "summary": "A four-second clip where nobody exists."
+          }
+        ],
+        "edges": [
+          {
+            "from": "seen",
+            "to": "layers",
+            "rel": "leads-to"
+          },
+          {
+            "from": "layers",
+            "to": "parody",
+            "rel": "leads-to"
+          },
+          {
+            "from": "layers",
+            "to": "face",
+            "rel": "leads-to"
+          },
+          {
+            "from": "parody",
+            "to": "vader",
+            "rel": "leads-to"
+          },
+          {
+            "from": "vader",
+            "to": "money",
+            "rel": "leads-to"
+          },
+          {
+            "from": "face",
+            "to": "own",
+            "rel": "leads-to"
+          },
+          {
+            "from": "money",
+            "to": "own",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "use-it-all-and-pay-after",
+            "open-models-in-your-browser"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "It doesn't give me the face of the actor.",
+            "why": "The limit of a parody."
+          },
+          {
+            "text": "A cast of your own is worth more after ten shorts, because it is yours.",
+            "why": "Why to invent the characters."
+          }
+        ]
+      }
+    },
+    {
       "slug": "use-it-all-and-pay-after",
       "title": "Use it all, see the count, and pay after: what kind of \"free\" SGit Send has",
       "date": "2026-12-31",
@@ -230,9 +736,12 @@
         "every-tool-its-own-website",
         "sign-in-and-bring-your-own-model",
         "pollinations-a-briefing",
-        "the-first-licences-to-operate"
+        "the-first-licences-to-operate",
+        "open-models-in-your-browser"
       ],
-      "links_in": [],
+      "links_in": [
+        "open-models-in-your-browser"
+      ],
       "figures": [
         {
           "file": "tsf-hero.webp",
@@ -1459,6 +1968,7 @@
         "ask-send-a-sidebar-that-works-with-the-page"
       ],
       "links_in": [
+        "open-models-in-your-browser",
         "tools-in-a-sealed-frame",
         "pollinations-a-briefing",
         "make-something-and-send-it",
@@ -2152,6 +2662,7 @@
         "what-a-default-session-can-do"
       ],
       "links_in": [
+        "our-own-evals",
         "what-a-default-session-can-do",
         "just-a-chat"
       ],

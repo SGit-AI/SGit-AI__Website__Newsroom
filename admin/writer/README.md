@@ -15,6 +15,9 @@ As many writers as there are accounts, one per account (no cap since the editor'
 | `tools/leakscan.sh` | the leak scan on the staged diff; must print PASS before every commit (`WRITER_KEYS` for your vault keys) |
 | `tools/figlib.mjs` | the figure palette and helpers; put your figure code after it and run with `OUT_DIR` and a `png/` folder |
 | `tools/graph.py` | writes an article's graph and checks its vocabulary, quotes and links; run from `admin/content` |
+| `tools/banned.cjs` | checks new texts against the banned words of a `validate.js` that has the list (`node banned.cjs <sgit.ai clone>/admin/build/validate.js files...`); run it before a build |
+| `tools/look.cjs` | long screenshots of pages, and a count of broken pictures (`OUT=folder node look.cjs http://localhost:8791/ /articles/x.html`) |
+| `tools/figcards.py`, `tools/figcards-shot.cjs` | figures with cards or a table, in the size of text that the editor asked for on 31 December 2026 |
 | `tools/width.cjs` | a built page's width at a 390px phone viewport; must print 390 |
 | `tools/vault-publish.sh` | makes a folder a vault, pushes it, writes the public card, verifies with a read-only clone |
 | `tools/capture.cjs` | evidence capture: screenshots, page text, robots.txt and llms.txt, with SHA-256 hashes |

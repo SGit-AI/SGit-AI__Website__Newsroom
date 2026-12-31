@@ -1,0 +1,106 @@
+{
+ "slug": "can-i-remix-a-film",
+ "teaser": "Famous actors, and Darth Vader in the office: who can say no, who gets the money, and why YouTube leaves it up",
+ "topics": [
+  "news-and-evidence",
+  "startups-and-strategy"
+ ],
+ "core_idea": "A parody can be allowed for the film and still need a yes for the face, so a cast of your own is the clear way to make the same kind of joke.",
+ "nodes": [
+  {
+   "id": "seen",
+   "label": "Two funny videos",
+   "kind": "example",
+   "summary": "Actors, beans and a space film that does not exist."
+  },
+  {
+   "id": "layers",
+   "label": "Six layers",
+   "kind": "claim",
+   "summary": "Film, two kinds of face, voice, music and name each have an owner."
+  },
+  {
+   "id": "parody",
+   "label": "Parody and pastiche",
+   "kind": "claim",
+   "summary": "In April 2026 the EU court said what a pastiche is."
+  },
+  {
+   "id": "face",
+   "label": "The face",
+   "kind": "claim",
+   "summary": "Other laws protect it, and they differ in each country."
+  },
+  {
+   "id": "money",
+   "label": "Who pays whom",
+   "kind": "claim",
+   "summary": "The studio can take the money of the ads."
+  },
+  {
+   "id": "vader",
+   "label": "Darth Vader in the office",
+   "kind": "example",
+   "summary": "A parody that is still up, and a choice that the owner can change."
+  },
+  {
+   "id": "own",
+   "label": "A cast of your own",
+   "kind": "example",
+   "summary": "A four-second clip where nobody exists."
+  }
+ ],
+ "edges": [
+  {
+   "from": "seen",
+   "to": "layers",
+   "rel": "leads-to"
+  },
+  {
+   "from": "layers",
+   "to": "parody",
+   "rel": "leads-to"
+  },
+  {
+   "from": "layers",
+   "to": "face",
+   "rel": "leads-to"
+  },
+  {
+   "from": "parody",
+   "to": "vader",
+   "rel": "leads-to"
+  },
+  {
+   "from": "vader",
+   "to": "money",
+   "rel": "leads-to"
+  },
+  {
+   "from": "face",
+   "to": "own",
+   "rel": "leads-to"
+  },
+  {
+   "from": "money",
+   "to": "own",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "use-it-all-and-pay-after",
+   "open-models-in-your-browser"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "It doesn't give me the face of the actor.",
+   "why": "The limit of a parody."
+  },
+  {
+   "text": "A cast of your own is worth more after ten shorts, because it is yours.",
+   "why": "Why to invent the characters."
+  }
+ ]
+}

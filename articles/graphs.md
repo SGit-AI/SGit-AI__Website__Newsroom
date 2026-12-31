@@ -14,13 +14,86 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-795 of 795 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+798 of 798 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-795 articles, 4477 links between them (7039 mentions in all). 724 articles cite an earlier one; 278 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+798 articles, 4484 links between them (7046 mentions in all). 726 articles cite an earlier one; 280 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](our-own-evals.md)
+
+2026-12-31 · Agents & policyVaults & method
+
+A small test written by the person who knows the job shows which model needs more guidance, and which sentence of the behaviour policy to change.
+
+*[diagram]*
+**claim**example
+
+**6 nodes, 5 edges**
+
+- **Your own question** (claim) A big benchmark does not know the rules of your club.
+- **A bake-off with pictures** (example) Pick the right drawing before you see the name of the model.
+- **A policy, tested** (example) 8 to 12 of 16 with one line. All 16 for two models with the policy.
+- **One sentence more** (claim) A case that was wrong three times became right three times.
+- **The score in a vault** (claim) Cases, policy, answers and count as one version.
+- **Small on purpose** (claim) It finds a gap, and does not name a winner.
+
+> So a case that splits the models is also a question for you. Did you say what you want? A test also tests the policy.
+
+> And now it is a decision with data, and not a feeling. What an eval changes.
+
+builds on [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser), [Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used](#just-a-chat-against-the-defaults); continued by [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser).
+
+## [Open models in your browser: drop a video of somebody working, and see the movement](open-models-in-your-browser.md)
+
+2026-12-31 · Site & engineeringStartups & strategy
+
+Small open models can do useful work inside the browser of a person who knows their job, and a sealed frame lets them see a video without being able to send it anywhere.
+
+*[diagram]*
+**claim**example
+
+**6 nodes, 5 edges**
+
+- **Why open models** (claim) The data stays, the cost is low, and the file does not change.
+- **See the movement** (example) A video of a person, an angle over time, repetitions, and a report.
+- **A sealed frame** (claim) The code that sees the video can connect to nothing.
+- **Four padel players** (example) Two were found at first, and four when the picture was cut in pieces.
+- **AMALIA and ten more** (claim) Open files from Europe, and no service listed to try them.
+- **Where it goes wrong** (claim) One camera, a small test, and rules for medical use.
+
+> The model comes to you, and not the other way round. The idea of the example.
+
+> So you can have the file, and there is no button to try it from your own page. The missing step for European models.
+
+builds on [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](#can-i-remix-a-film), [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](#our-own-evals); continued by [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](#our-own-evals), [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame).
+
+## [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](can-i-remix-a-film.md)
+
+2026-12-31 · News & evidenceStartups & strategy
+
+A parody can be allowed for the film and still need a yes for the face, so a cast of your own is the clear way to make the same kind of joke.
+
+*[diagram]*
+**claim**example
+
+**7 nodes, 7 edges**
+
+- **Two funny videos** (example) Actors, beans and a space film that does not exist.
+- **Six layers** (claim) Film, two kinds of face, voice, music and name each have an owner.
+- **Parody and pastiche** (claim) In April 2026 the EU court said what a pastiche is.
+- **The face** (claim) Other laws protect it, and they differ in each country.
+- **Who pays whom** (claim) The studio can take the money of the ads.
+- **Darth Vader in the office** (example) A parody that is still up, and a choice that the owner can change.
+- **A cast of your own** (example) A four-second clip where nobody exists.
+
+> It doesn't give me the face of the actor. The limit of a parody.
+
+> A cast of your own is worth more after ten shorts, because it is yours. Why to invent the characters.
+
+continued by [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser).
 
 ## [Use it all, see the count, and pay after: what kind of "free" SGit Send has](use-it-all-and-pay-after.md)
 
@@ -70,7 +143,7 @@ Each small tool built by an agent is one file in a sealed frame with no connecti
 
 > If one letter changes, the tool doesn't start, until somebody gives a licence to the new version. What the licence is for.
 
-builds on [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Every tool its own website: turning the 49 browser tools of tools.sgraph.ai, each built because I had a problem, into sovereign websites of their own, with a theme, documentation and a small agent team each, released in waves from the simplest, with shared components pulled out, pinned versions and signed hashes kept apart, and a team of teams to keep them all moving](#every-tool-its-own-website), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate).
+builds on [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Every tool its own website: turning the 49 browser tools of tools.sgraph.ai, each built because I had a problem, into sovereign websites of their own, with a theme, documentation and a small agent team each, released in waves from the simplest, with shared components pulled out, pinned versions and signed hashes kept apart, and a team of teams to keep them all moving](#every-tool-its-own-website), [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing), [The first Licences to Operate: before an agent may work, other agents review it and the maestro signs, nine licences in twelve and a half hours on account C, each a signed commit, each with conditions, and the difference between what an agent can do and what it is for](#the-first-licences-to-operate), [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser); continued by [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser).
 
 ## [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](publish-your-own-key.md)
 
@@ -249,7 +322,7 @@ When the person signs in with their own model account, key distribution and mode
 
 > So now the person brings the storage, and the person brings the model. The business model in one line.
 
-builds on [The key is the billing system: VoiceDebrief, a product with no server, the one thing it cannot sell, and who could let it](#the-key-is-the-billing-system), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](#send-with-no-server-of-ours), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot](#free-models-your-own-key), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page); continued by [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing), [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup).
+builds on [The key is the billing system: VoiceDebrief, a product with no server, the one thing it cannot sell, and who could let it](#the-key-is-the-billing-system), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup), [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Send, with no server of ours: a file and secret service that runs in your browser and stores in your own Google account, so the data never touches us, charged per use, and plain enough for agents to recommend](#send-with-no-server-of-ours), [A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers](#a-picture-that-is-also-a-zip), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot](#free-models-your-own-key), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page); continued by [Open models in your browser: drop a video of somebody working, and see the movement](#open-models-in-your-browser), [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing), [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Ask Send, a brief for a sidebar that answers questions and works with the page](#ask-send-a-sidebar-that-works-with-the-page), [The no-server startup: a blueprint for products that run entirely in the browser, with no server and no database of yours, the user's own AI key, and a team of agents to build them](#the-no-server-startup).
 
 ## [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md)
 
@@ -330,7 +403,7 @@ A behaviour policy in words has to be compared with the default session, where a
 
 > The good end for this is that nobody needs our picture. Where should this go?
 
-builds on [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do); continued by [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do), [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat).
+builds on [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat), [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do); continued by [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](#our-own-evals), [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](#what-a-default-session-can-do), [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](#just-a-chat).
 
 ## [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md)
 

@@ -222,6 +222,7 @@ Startups & strategySite & engineeringVaults & method[This article as a graph →
 
 ### Continued by
 
+- [Open models in your browser: drop a video of somebody working, and see the movement](open-models-in-your-browser.md) Drop a video of somebody working. An open model draws the body, measures an angle and counts, in your browser
 - [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](tools-in-a-sealed-frame.md) Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence
 - [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](pollinations-a-briefing.md) Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept
 - [You don't have a file to send today: why SGit Send should start with making something](make-something-and-send-it.md) People have no file to send when they find us. So the page should start with making something, and sending it is the last step

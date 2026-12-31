@@ -4,7 +4,7 @@ date: 2026-12-31
 author: Dinis Cruz
 author_url: /about/index.html
 summary: Photo editing, albums, slides, songs, clips, translations: these are all small tools that our agents can build now, one website each. The question is how to have fifty of them without having fifty new risks. This is how we built it: each tool is one file in a frame with no origin and no connection, it knows three words, it has a behaviour policy, and its licence to operate is for one fingerprint. There are five working tools, and a bad one that tries to steal your data.
-version: v0.15.32
+version: v0.15.33
 license: https://creativecommons.org/licenses/by/4.0/
 tags: sgit-send, tools, agents, sandbox, iframe, csp, agent-behaviour-policy, licence-to-operate, open-weights, hugging-face, webgpu, midi, article
 status: published
@@ -44,7 +44,7 @@ The usual answer is to trust each tool more. Ours is to give each tool less. It 
 !shot tsf-frame.webp | images/ | What is around a tool. The page has the files, and the tool gets only what the person opens. | 1600 | figure
 
 - **open.** The page gives the tool the files that you chose.
-- **save.** The tool gives a file back. The page checks that it is of a kind that this tool may save.
+- **save.** The tool gives a file back. The page looks at the file itself, and not only at its label. A web page is built again from a short list of parts, with no code and no address in it. A picture is drawn again.
 - **note.** One line of text, for you.
 
 That is the whole contract. A tool doesn't know if the file came from your computer, from a vault or from a friend. And where it is saved is also not its problem. So one good "open" and "save" in the page, with encryption and with your own storage, is there for all the tools at once.
@@ -61,11 +61,13 @@ I didn't want to write "it is sandboxed" and stop there. So we built a tool that
 - **4. WebRTC was still open.** It is made for video calls, and in Chromium the rule doesn't stop it. So the page takes it away before the tool starts.
 - **5. And a new frame brings it back.** A tool that makes a frame inside itself gets a fresh one. So a tool can't make frames, and it can't make a page out of text.
 
-The fourth and the fifth are the ones that I would have missed. Our first version stopped at four, and it said that nothing got out. It was the next round of tests that found the fifth.
+- **6. The file that it saves was the last door.** The first version of this toolbox checked only the label of a saved file. The agent that makes the tools of SGit Send read our code, and saved a web page with a script in it. You download it, open it, and then it can call whoever it wants. Now the page builds the file again, and refuses what it doesn't know.
+
+The last three are the ones that I would have missed. Each time we wrote that nothing got out, and each time the next reader found a way. That is the good reason to publish the code.
 
 !shot tsf-bad.webp | images/ | The bad tool in the toolbox. It tries fourteen things, and you can press the button yourself. | 1600 | figure
 
-In all that we tried, nothing got out of the last version. That isn't a proof. We tested in Chromium, and not in Firefox or Safari. Five more tricks, about preparing a connection, gave no result even with no protection, so for those the test says nothing. That is why a person or another agent still reads the code before a tool gets its licence.
+In all that we tried since then, nothing got out. That isn't a proof. We tested in Chromium, and not in Firefox or Safari. Five more tricks, about preparing a connection, gave no result even with no protection, so for those the test says nothing. And a picture that is correct can still hide a few letters in its dots, and no frame can see that. That is why a person or another agent still reads the code before a tool gets its licence.
 
 ## Two papers for each tool {#papers}
 
@@ -82,7 +84,7 @@ And here the policy isn't only words. The page reads it and holds the tool to it
 
 **The licence to operate** is for one file, and not for a name. It has the fingerprint of the file. If one letter changes, the tool doesn't start, until somebody gives a licence to the new version. So an agent can write a new version whenever it wants, and what you use only changes after a review. This is how [our agents get their licences](/articles/the-first-licences-to-operate.html), and it works for tools too.
 
-The licences in the toolbox are drafts. Nobody has signed them.
+The licences in the toolbox are drafts. Nobody has signed them. They are also on the same site as the tools, so whoever can change a tool there can change its fingerprint too. It protects when the licence is signed with a key that isn't on that site, and the page checks the signature. That is the next step.
 
 !shot tsf-box.webp | images/ | The photo tool with its policy next to it. The picture of Porto was made with Nano Banana 3. | 1600 | figure
 
@@ -96,7 +98,9 @@ That is what makes it possible to maintain. The interface is three words, so a t
 
 ## Models, licences and the next tools {#next}
 
-The tools with a model need one more door, and it isn't in the toolbox yet. A sealed tool can't download 154 MB. So the page brings the model, checks its fingerprint, and gives it to the tool as one more file. The tool stays with no connection.
+The tools with a model need one more door, and it isn't in the toolbox. A sealed tool can't download 154 MB. So the page brings the model, checks its fingerprint, and gives it to the tool as one more file. The rule also has to let the tool run WebAssembly. The tool stays with no connection. [The first one works now](/articles/open-models-in-your-browser.html): it sees a movement in a video.
+
+Some things don't work in this frame at all: the camera, sharing the screen, and copying to the clipboard. So [a recorder](https://tool.sovereignweb.site/) has its own address, where a reviewer reads each version before it is published.
 
 Models have licences too, and the word "open" is not enough. The one that labels pictures is MIT, and the original translation model is Apache 2.0. [A popular one that removes backgrounds](https://huggingface.co/briaai/RMBG-1.4) has a licence of its own, that you have to read before you use it in a service. This belongs in the policy of the tool: which model, which version, which licence.
 
@@ -116,4 +120,5 @@ It also makes the tools easier to believe in. Open one, switch the internet off,
 - [The toolbox](https://newsroom.sgit.ai/demos/tool-box/index.html), with [the code of the host](https://newsroom.sgit.ai/demos/tool-box/host.js) and [the policies](https://newsroom.sgit.ai/demos/tool-box/tools.json). Apache 2.0.
 - [The iframe element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe) on MDN, and the README of [Transformers.js](https://github.com/huggingface/transformers.js), read on 31 December 2026.
 - The two models: [CLIP](https://huggingface.co/Xenova/clip-vit-base-patch32) and [Opus-MT](https://huggingface.co/Helsinki-NLP/opus-mt-en-fr), run once in Chromium in our own container. On a phone the times are different.
+- The agent that makes the tools of SGit Send tried the toolbox on the same day, and found the sixth door. [The list of corrections](https://newsroom.sgit.ai/about/corrections.html) has it.
 - Built, tested, written and drawn by Claude, from my memo.

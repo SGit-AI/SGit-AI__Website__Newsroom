@@ -1,6 +1,7 @@
 /* The host of the toolbox. A tool is one HTML file that knows nothing about this page. Apache 2.0.
    It runs in a frame with no origin, inside a second frame that is ours and refuses every address.
    Between the host and the tool there is one channel, with three words: open, save and note. */
+import { clean } from './clean.js'
 const $ = s => document.querySelector(s), el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e }
 const size = n => n < 1024 ? n + ' bytes' : n < 1048576 ? Math.round(n / 1024) + ' KB' : (n / 1048576).toFixed(1) + ' MB'
 const RULE = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; frame-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'"
@@ -46,12 +47,13 @@ async function start (t, files = []) {
   }
   addEventListener('message', go); $('#stage').replaceChildren(f); say(t.first)
 }
-function hear (d, t) {
+async function hear (d, t) {
   if (!d || typeof d !== 'object') return
   if (d.say === 'note') return say(t.name + ' says: ' + String(d.text).slice(0, 300))
   if (d.say !== 'save') return
   if (!(d.bytes instanceof ArrayBuffer) || d.bytes.byteLength > MAX || !fits(d.type, t.policy.saves)) return say('The tool tried to save something that its policy doesn\'t allow (' + String(d.type).slice(0, 60) + '), so it was refused.', 'bad')
-  add({ name: String(d.name).replace(/[^\p{L}\p{N} ._-]/gu, '_').slice(0, 80) || 'file', type: d.type, bytes: d.bytes, by: t.name }); say('Saved in My files, in this page.', 'good')
+  let bytes; try { bytes = await clean(d.type, d.bytes) } catch (e) { return say('The tool tried to save a file that we don\'t keep: ' + e.message + '.', 'bad') }
+  add({ name: String(d.name).replace(/[^\p{L}\p{N} ._-]/gu, '_').slice(0, 80) || 'file', type: d.type, bytes, by: t.name }); say('Saved in My files, in this page.', 'good')
 }
 function give (files) {
   const ok = files.filter(f => fits(f.type, now.policy.opens)), no = files.length - ok.length

@@ -139,6 +139,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#just-a
 
 ### Continued by
 
+- [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](our-own-evals.md) 16 cases, three models, one behaviour policy. What our first evals show, and why they belong in a vault
 - [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](what-a-default-session-can-do.md) Would a person expect it, and does it reach outside the chat? A first threat model of the default session, and a log of how it changes.
 - [Just a chat: one picture that asks ChatGPT or Claude to leave your mail, your files and the web alone](just-a-chat.md) A picture for ChatGPT and for Claude: it asks them to talk with you and leave the rest closed. Please try it, and tell us.
 

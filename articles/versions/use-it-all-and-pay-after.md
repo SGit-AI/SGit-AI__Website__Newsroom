@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2026-12-31 | published | 1,609 | first published | this release | [current](../use-it-all-and-pay-after.md) |
+| **v1.0.0** | 2026-12-31 | published | 1,609 | first published | [`336c977b7`](https://github.com/SGit-AI/SGit-AI__Website/commit/336c977b70822954b52045736340a3d850c45509) | [current](../use-it-all-and-pay-after.md) |
 
 [← Back to the article](../use-it-all-and-pay-after.md) · [All articles](../index.md)
 
