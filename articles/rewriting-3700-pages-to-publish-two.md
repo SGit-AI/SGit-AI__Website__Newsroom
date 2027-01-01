@@ -177,6 +177,10 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#rewriti
 - [Go slow to go fast: moving the newsroom from an explorer project to a villager one, with the brief to do it](explorer-to-villager-newsroom.md) The newsroom is live and charging. Move the reader code to its own repo, same bytes and same bugs, then map, test, review and refactor before new features.
 - [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](clone-it-and-use-it.md) We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business
 
+### Continued by
+
+- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](qa-keeps-the-documentation-true.md) Synthetic users walk the site, an AI says if a change was wanted, and the same walk makes the documentation. With the brief
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 803 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=803)

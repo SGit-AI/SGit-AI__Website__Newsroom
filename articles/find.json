@@ -41,7 +41,7 @@
     }
    ],
    "count": 266,
-   "secondary_count": 197,
+   "secondary_count": 198,
    "series": [
     "nadella-answer",
     "behaviour-policy-arc"
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 127,
+   "count": 128,
    "secondary_count": 173,
    "series": [
     "agent-team",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 491,
+  "agents-and-policy": 492,
   "vaults-and-method": 184,
   "news-and-evidence": 134,
   "startups-and-strategy": 345,
   "graphs-and-knowledge": 61,
-  "site-and-engineering": 235
+  "site-and-engineering": 236
  },
  "vocabulary": [
   {
@@ -279,14 +279,14 @@
     ],
     [
      "observability",
-     8
+     9
     ],
     [
      "logs",
      2
     ]
    ],
-   "count": 21
+   "count": 22
   },
   {
    "id": "prompt-injection",
@@ -932,7 +932,7 @@
    "absorbs": [
     [
      "synthetic-users",
-     9
+     10
     ],
     [
      "simulation",
@@ -940,7 +940,7 @@
     ],
     [
      "testing",
-     14
+     15
     ],
     [
      "ux",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 46
+   "count": 47
   },
   {
    "id": "client-side",
@@ -1255,14 +1255,14 @@
     ],
     [
      "semantic-graphs",
-     6
+     7
     ],
     [
      "ontology",
      7
     ]
    ],
-   "count": 65
+   "count": 66
   },
   {
    "id": "vault-design",
@@ -1384,7 +1384,7 @@
    "absorbs": [
     [
      "personas",
-     24
+     25
     ],
     [
      "personalisation",
@@ -1399,7 +1399,7 @@
      15
     ]
    ],
-   "count": 46
+   "count": 47
   },
   {
    "id": "story-vault",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   793,
+   794,
    "format"
   ],
   [
@@ -1782,7 +1782,7 @@
   ],
   [
    "vaults",
-   154,
+   155,
    "too broad to choose from"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   56,
+   57,
    "format"
   ],
   [
@@ -3477,7 +3477,7 @@
   ],
   [
    "documentation",
-   1
+   2
   ],
   [
    "documents",
@@ -5737,7 +5737,7 @@
   ],
   [
    "qa",
-   2
+   3
   ],
   [
    "qr",
@@ -6237,7 +6237,7 @@
   ],
   [
    "sgit-send",
-   23
+   24
   ],
   [
    "sgithub",
@@ -6940,6 +6940,10 @@
    1
   ],
   [
+   "visual-testing",
+   1
+  ],
+  [
    "visualisation",
    3
   ],
@@ -7539,7 +7543,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 696,
+   "analysis": 697,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7549,11 +7553,47 @@
   }
  },
  "raw_tags": {
-  "distinct": 1640,
-  "uses": 7417,
+  "distinct": 1641,
+  "uses": 7429,
   "singletons": 900
  },
  "articles": {
+  "qa-keeps-the-documentation-true": {
+   "desk": "building",
+   "desk2": "security",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next Agent security & policy 2",
+   "tags": [
+    "synthetic-users",
+    "personas",
+    "fractal-semantic-graphs",
+    "blast-radius"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2642,
+   "minutes": 11,
+   "headings": [
+    "In short",
+    "The team that goes first",
+    "What we learned this week",
+    "Was it supposed to change?",
+    "One walk, three results",
+    "The short list",
+    "A page for every screen",
+    "Many users, many levels",
+    "Then look at the real users",
+    "Where it all lives",
+    "The brief, for the SGit Send team",
+    "What can go wrong",
+    "And for your product",
+    "Sources"
+   ]
+  },
   "rewriting-3700-pages-to-publish-two": {
    "desk": "building",
    "desk2": "news",

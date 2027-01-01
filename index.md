@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.36 · 801 articles since 2026-08-17; the newest is 2027-01-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 802 articles since 2026-08-17; the newest is 2027-01-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](articles/rewriting-3700-pages-to-publish-two.md), 2027-01-01, 11 min. Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository
+- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](articles/qa-keeps-the-documentation-true.md), 2027-01-01, 11 min. Synthetic users walk the site, an AI says if a change was wanted, and the same walk makes the documentation. With the brief
 
 ## Five more
 
+- [You always have a persona: a website where nobody is anonymous and nobody has signed up](articles/you-always-have-a-persona.md), Engineering this newsroom, 2027-01-01, 9 min.
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](articles/a-website-with-levels.md), Engineering this newsroom, 2027-01-01, 7 min.
 - [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), Engineering this newsroom, 2026-12-31, 7 min.
 - [Open models in your browser: drop a video of somebody working, and see the movement](articles/open-models-in-your-browser.md), Engineering this newsroom, 2026-12-31, 7 min.
 - [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](articles/can-i-remix-a-film.md), Engineering this newsroom, 2026-12-31, 11 min.
-- [Use it all, see the count, and pay after: what kind of "free" SGit Send has](articles/use-it-all-and-pay-after.md), Engineering this newsroom, 2026-12-31, 7 min.
 
 ## The last five days
 
-### Friday 1 January 2027 (3 articles)
+### Friday 1 January 2027 (4 articles)
 
+- Engineering this newsroom: [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](articles/qa-keeps-the-documentation-true.md), 11 min.
 - Engineering this newsroom: [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](articles/rewriting-3700-pages-to-publish-two.md), 11 min.
 - Engineering this newsroom: [You always have a persona: a website where nobody is anonymous and nobody has signed up](articles/you-always-have-a-persona.md), 9 min.
 - Engineering this newsroom: [A website with levels: if nobody plays level 1, nobody will ask for level 2](articles/a-website-with-levels.md), 7 min.
@@ -129,13 +130,13 @@ Founders, funding, open source economics, Wardley maps, Portugal and Europe, leg
 - [Start with the use case: ten jobs that Send can do for companies, a drop box that fits on any website, and how we find the people who need it](articles/start-with-the-use-case.md), 2026-12-24.
 - [A free service that anybody can copy: who in the UK and Portugal could use Send, who I would talk to first, and why it needs to speak Portuguese](articles/a-free-service-anybody-can-copy.md), 2026-12-24.
 
-### [Engineering this newsroom](sections/building/index.md) (109)
+### [Engineering this newsroom](sections/building/index.md) (110)
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
+- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](articles/qa-keeps-the-documentation-true.md), 2027-01-01.
 - [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](articles/rewriting-3700-pages-to-publish-two.md), 2027-01-01.
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](articles/you-always-have-a-persona.md), 2027-01-01.
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](articles/a-website-with-levels.md), 2027-01-01.
 - [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), 2026-12-31.
-- [Open models in your browser: drop a video of somebody working, and see the movement](articles/open-models-in-your-browser.md), 2026-12-31.
 
 ### [Graphs & knowledge](sections/graphs/index.md) (18)
 Fractal semantic graphs, knowledge that maintains itself, search as navigation, and the research community around them.

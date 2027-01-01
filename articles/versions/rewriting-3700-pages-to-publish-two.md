@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2027-01-01 | published | 2,542 | first published | this release | [current](../rewriting-3700-pages-to-publish-two.md) |
+| **v1.0.0** | 2027-01-01 | published | 2,542 | first published | [`ef770e960`](https://github.com/SGit-AI/SGit-AI__Website/commit/ef770e960482b3b9d3270c45f7deb22ac83f6f79) | [current](../rewriting-3700-pages-to-publish-two.md) |
 
 [← Back to the article](../rewriting-3700-pages-to-publish-two.md) · [All articles](../index.md)
 

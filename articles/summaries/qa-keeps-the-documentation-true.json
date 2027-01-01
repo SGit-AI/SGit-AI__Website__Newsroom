@@ -1,0 +1,126 @@
+{
+ "slug": "qa-keeps-the-documentation-true",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 110,
+   "line": "I tried this years ago in a CI pipeline…",
+   "para": "I tried this years ago in a CI pipeline, with image comparison, and it didn't scale. The tools could tell me that the picture changed, and not if it was supposed to. Now an AI can look at both pictures, read what the release wanted to change, and tell me the difference.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 126,
+   "line": "One walk checks the release and makes the manual.",
+   "para": "Synthetic users walk the site, an AI says if each change was wanted, and QA publishes the documentation from the same walk.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "qa",
+   "label": "The team that goes first",
+   "words": 193,
+   "line": "QA signs off, with a better mandate.",
+   "para": "Three questions before a release: does what matters still work, is the new thing there, and did anything else change?",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "walks",
+   "label": "What we learned this week",
+   "words": 214,
+   "line": "Eleven workflows work, with 74 doubts.",
+   "para": "Programs walked SGit Send as a person would. Everything worked, and in 74 places a person would stop or doubt.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pixels",
+   "label": "Was it supposed to change?",
+   "words": 352,
+   "line": "Pixels can't tell what was wanted.",
+   "para": "The same home page differs from itself by 19.5%, and a renamed menu entry by 0.03%. An AI that knows the plan can tell them apart.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "walk",
+   "label": "One walk, three results",
+   "words": 166,
+   "line": "Four answers for each change.",
+   "para": "Expected and there, expected and missing, there and not expected, or something on the short list broke. Then the documentation is ready.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "always",
+   "label": "The short list",
+   "words": 155,
+   "line": "Five things that always have to work.",
+   "para": "Send a file, pass on a password, open what you got, keep your persona, and take your things with you. This list makes us fast.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "page",
+   "label": "A page for every screen",
+   "words": 160,
+   "line": "Everything we know about one screen.",
+   "para": "How it looks, its stories, graph, issues and numbers, and the version that comes next.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "levels",
+   "label": "Many users, many levels",
+   "words": 111,
+   "line": "The same walk, with many personas.",
+   "para": "Each synthetic user is a file with what they have and want. The short list runs for all of them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "real",
+   "label": "Then look at the real users",
+   "words": 145,
+   "line": "Synthetic users don't replace people.",
+   "para": "They tell us that a path works. Our own counting tells us if somebody uses it, and gives us the next hypothesis.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "where",
+   "label": "Where it all lives",
+   "words": 125,
+   "line": "Words in Git, pictures in a vault.",
+   "para": "The documentation has its own website, and goes live with the version that it describes.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "brief",
+   "label": "The brief, for the SGit Send team",
+   "words": 290,
+   "line": "Ten steps for the SGit Send team.",
+   "para": "Start with the walks of today, run them before each release, agree on the short list, and publish the documentation from them.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "limits",
+   "label": "What can go wrong",
+   "words": 111,
+   "line": "What can go wrong.",
+   "para": "An AI can misread a picture, a program is patient, a copy is not the real place, and a picture can show too much.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "yours",
+   "label": "And for your product",
+   "words": 67,
+   "line": "It works for your product too.",
+   "para": "Write down five things, let a program walk them, and publish the walk as your documentation.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 111,
+   "line": "A memo, eleven walks and two versions.",
+   "para": "Our comparison of v0.2.83 and v0.2.84, with copies of the published files.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

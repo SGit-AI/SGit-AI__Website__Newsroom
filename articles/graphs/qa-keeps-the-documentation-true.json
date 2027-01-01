@@ -1,0 +1,126 @@
+{
+  "slug": "qa-keeps-the-documentation-true",
+  "teaser": "Synthetic users walk the site, an AI says if a change was wanted, and the same walk makes the documentation. With the brief",
+  "topics": [
+    "site-and-engineering",
+    "agents-and-policy"
+  ],
+  "core_idea": "When synthetic users walk every release, and an AI compares what changed with what was supposed to change, QA can sign off the release and publish documentation that is true.",
+  "nodes": [
+    {
+      "id": "walk",
+      "label": "A synthetic user walks",
+      "kind": "concept",
+      "summary": "It does what a person would, with a picture at each step."
+    },
+    {
+      "id": "pixels",
+      "label": "19.5% different, and the same",
+      "kind": "example",
+      "summary": "Two loads of the same home page. By pixels, a reload looks like a release."
+    },
+    {
+      "id": "question",
+      "label": "Was it supposed to change?",
+      "kind": "question",
+      "summary": "A program finds the differences, and an AI says what they mean."
+    },
+    {
+      "id": "short",
+      "label": "The short list",
+      "kind": "method",
+      "summary": "Five things that have to work in every release."
+    },
+    {
+      "id": "docs",
+      "label": "QA produces the documentation",
+      "kind": "claim",
+      "summary": "The steps, words and pictures come from the walk that checked the release."
+    },
+    {
+      "id": "brief",
+      "label": "Ten steps for the team",
+      "kind": "artefact",
+      "summary": "From the eleven walks of today to films and a page for each screen."
+    }
+  ],
+  "edges": [
+    {
+      "from": "walk",
+      "to": "pixels",
+      "rel": "leads-to"
+    },
+    {
+      "from": "pixels",
+      "to": "question",
+      "rel": "leads-to"
+    },
+    {
+      "from": "question",
+      "to": "short",
+      "rel": "leads-to"
+    },
+    {
+      "from": "short",
+      "to": "docs",
+      "rel": "leads-to"
+    },
+    {
+      "from": "docs",
+      "to": "brief",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "synthetic-users-are-qa",
+      "you-always-have-a-persona",
+      "a-website-with-levels",
+      "rewriting-3700-pages-to-publish-two"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "A program finds the differences, and an AI says what they mean.",
+      "why": "What image comparison could not do alone."
+    },
+    {
+      "text": "It is what QA produces.",
+      "why": "Where the documentation comes from."
+    }
+  ],
+  "figures": [
+    {
+      "file": "qkd-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/qkd-hero.webp",
+      "caption": "They walk the page, QA compares, and the picture goes into the manual. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "qkd-pixels.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/qkd-pixels.webp",
+      "caption": "How many pixels differ, and what really changed. English pages, 390 pixels wide.",
+      "kind": "1600"
+    },
+    {
+      "file": "qkd-kept.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/qkd-kept.webp",
+      "caption": "The page that shows what SGit Send keeps, in v0.2.83 and v0.2.84.",
+      "kind": "1600"
+    },
+    {
+      "file": "qkd-loop.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/qkd-loop.webp",
+      "caption": "From a change to a release, and who does what.",
+      "kind": "1600"
+    },
+    {
+      "file": "qkd-page.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/qkd-page.webp",
+      "caption": "One page for each screen. A sketch, with what exists today and what is missing.",
+      "kind": "1600"
+    }
+  ]
+}
