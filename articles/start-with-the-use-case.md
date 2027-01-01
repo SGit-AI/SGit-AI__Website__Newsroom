@@ -220,7 +220,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#start-
 
 Article No. 746 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=746)
 
-**Posting this article on LinkedIn?** The cover is [start-with-the-use-case.jpg](banners/start-with-the-use-case.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [start-with-the-use-case.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/start-with-the-use-case.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (105 of 150 characters): Start with the use case: ten jobs that Send can do for companies, and a drop box that fits on any website
 

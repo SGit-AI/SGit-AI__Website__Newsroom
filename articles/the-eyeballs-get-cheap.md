@@ -121,7 +121,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-ey
 
 Article No. 125 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=125)
 
-**Posting this article on LinkedIn?** The cover is [the-eyeballs-get-cheap.jpg](banners/the-eyeballs-get-cheap.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-eyeballs-get-cheap.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-eyeballs-get-cheap.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (107 of 150 characters): The eyeballs get cheap: why open source is about to become the most secure software we have, and why secure
 

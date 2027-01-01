@@ -117,7 +117,7 @@ Startups & strategy[This article as a graph →](graphs.md#start-a-company)
 
 Article No. 208 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=208)
 
-**Posting this article on LinkedIn?** The cover is [start-a-company.jpg](banners/start-a-company.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [start-a-company.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/start-a-company.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (138 of 150 characters): Start a company: the UK, where it takes an afternoon, Portugal, where I learned the hard way, and Lithuania, where I would like to go next
 

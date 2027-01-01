@@ -115,7 +115,7 @@ Agents & policy[This article as a graph →](graphs.md#sane-small-and-controlled
 
 Article No. 575 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=575)
 
-**Posting this article on LinkedIn?** The cover is [sane-small-and-controlled.jpg](banners/sane-small-and-controlled.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sane-small-and-controlled.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sane-small-and-controlled.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Sane, small and controlled: a reply to Aditya K on personal agents, his three rules, and how our agent cells already work on the AI plans you pay for
 

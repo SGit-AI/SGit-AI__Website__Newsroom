@@ -220,7 +220,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#we-run-
 
 Article No. 738 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=738)
 
-**Posting this article on LinkedIn?** The cover is [we-run-on-issues-now.jpg](banners/we-run-on-issues-now.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [we-run-on-issues-now.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/we-run-on-issues-now.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): We run our work on issues now: a day of talking became 209 public tasks for agents, and what is coming to Send
 

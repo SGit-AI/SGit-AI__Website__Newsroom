@@ -141,7 +141,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#meta-t
 
 Article No. 302 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=302)
 
-**Posting this article on LinkedIn?** The cover is [meta-terms-and-the-news.jpg](banners/meta-terms-and-the-news.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [meta-terms-and-the-news.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/meta-terms-and-the-news.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (97 of 150 characters): Meta's new terms and the news: what the crawling clause says, what has happened since mid-October
 

@@ -88,7 +88,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-economics-of-a-he
 
 Article No. 643 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=643)
 
-**Posting this article on LinkedIn?** The cover is [the-economics-of-a-health-cell.jpg](banners/the-economics-of-a-health-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-economics-of-a-health-cell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-economics-of-a-health-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): The economics of a health cell: 25% RiskMandate, 75% OmKneeHealth, of gross profit, with LLM costs counted and no backend
 

@@ -143,7 +143,7 @@ News & evidence[This article as a graph →](graphs.md#slop-is-not-journalism)
 
 Article No. 632 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=632)
 
-**Posting this article on LinkedIn?** The cover is [slop-is-not-journalism.jpg](banners/slop-is-not-journalism.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [slop-is-not-journalism.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/slop-is-not-journalism.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (136 of 150 characters): AI slop is not journalism: a fair challenge answered. Agents should change how journalists work and think, with the journalist in charge
 

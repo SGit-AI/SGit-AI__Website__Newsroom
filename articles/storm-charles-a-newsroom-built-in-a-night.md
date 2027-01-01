@@ -162,7 +162,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#storm-char
 
 Article No. 392 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=392)
 
-**Posting this article on LinkedIn?** The cover is [storm-charles-a-newsroom-built-in-a-night.jpg](banners/storm-charles-a-newsroom-built-in-a-night.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [storm-charles-a-newsroom-built-in-a-night.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/storm-charles-a-newsroom-built-in-a-night.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): Storm Charles, a newsroom built in a night: one person, about thirty agents and a weather face over a data room
 

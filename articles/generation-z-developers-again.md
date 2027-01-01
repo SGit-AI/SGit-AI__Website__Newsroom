@@ -154,7 +154,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#genera
 
 Article No. 198 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=198)
 
-**Posting this article on LinkedIn?** The cover is [generation-z-developers-again.jpg](banners/generation-z-developers-again.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [generation-z-developers-again.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/generation-z-developers-again.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (117 of 150 characters): Generation Z Developers (AI edition): the 2018 book that said act like you are part of the company, what it got right
 

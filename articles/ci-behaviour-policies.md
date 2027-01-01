@@ -126,7 +126,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#ci-beha
 
 Article No. 425 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=425)
 
-**Posting this article on LinkedIn?** The cover is [ci-behaviour-policies.jpg](banners/ci-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ci-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ci-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): CI behaviour policies: to create one repository and one DNS record per request, our site factory's pipeline holds the power to create
 

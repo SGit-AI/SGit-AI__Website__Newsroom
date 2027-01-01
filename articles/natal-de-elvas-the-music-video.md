@@ -113,7 +113,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#natal-d
 
 Article No. 621 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=621)
 
-**Posting this article on LinkedIn?** The cover is [natal-de-elvas-the-music-video.jpg](banners/natal-de-elvas-the-music-video.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [natal-de-elvas-the-music-video.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/natal-de-elvas-the-music-video.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): Natal de Elvas: a Portuguese Christmas carol sung as a fado, painted in gouache and made into a music video by one Claude agent through Suno
 

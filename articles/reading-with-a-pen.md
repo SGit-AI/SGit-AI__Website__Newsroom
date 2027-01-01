@@ -113,7 +113,7 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#reading
 
 Article No. 210 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=210)
 
-**Posting this article on LinkedIn?** The cover is [reading-with-a-pen.jpg](banners/reading-with-a-pen.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [reading-with-a-pen.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/reading-with-a-pen.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (117 of 150 characters): Reading with a pen again: I mark the printed page, photograph it, and an agent does the part that always made me stop
 

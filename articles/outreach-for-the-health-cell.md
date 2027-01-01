@@ -96,7 +96,7 @@ Startups & strategy[This article as a graph →](graphs.md#outreach-for-the-heal
 
 Article No. 642 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=642)
 
-**Posting this article on LinkedIn?** The cover is [outreach-for-the-health-cell.jpg](banners/outreach-for-the-health-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [outreach-for-the-health-cell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/outreach-for-the-health-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): Outreach for the health cell: five audiences, five measures, and the rule that a person sends every message, not an agent
 

@@ -222,7 +222,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#where-jour
 
 Article No. 577 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=577)
 
-**Posting this article on LinkedIn?** The cover is [where-journalists-start.jpg](banners/where-journalists-start.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [where-journalists-start.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/where-journalists-start.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): Where to start: for journalists who read Yonatan Greenbaum's newsletter, the sites, the repositories, and prompts for Claude to talk to our newsroom
 

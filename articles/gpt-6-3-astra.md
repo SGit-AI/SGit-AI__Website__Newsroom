@@ -104,7 +104,7 @@ Agents & policy[This article as a graph →](graphs.md#gpt-6-3-astra)
 
 Article No. 629 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=629)
 
-**Posting this article on LinkedIn?** The cover is [gpt-6-3-astra.jpg](banners/gpt-6-3-astra.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [gpt-6-3-astra.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/gpt-6-3-astra.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): GPT-6.3 Astra, debriefed: what OpenAI released, and why its system card makes the case for boundaries above the agent, whatever the model
 

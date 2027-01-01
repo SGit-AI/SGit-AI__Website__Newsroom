@@ -150,7 +150,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-risk
 
 Article No. 684 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=684)
 
-**Posting this article on LinkedIn?** The cover is [a-riskmandate-demo.jpg](banners/a-riskmandate-demo.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-riskmandate-demo.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-riskmandate-demo.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): A RiskMandate demo, walked through: one line, six examples, an Agent Behaviour Policy in four words, a kernel, and a Licence to Operate
 

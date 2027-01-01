@@ -99,7 +99,7 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#the-new
 
 Article No. 405 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=405)
 
-**Posting this article on LinkedIn?** The cover is [the-new-data-lake.jpg](banners/the-new-data-lake.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-new-data-lake.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-new-data-lake.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): The new data lake: many small append-only lanes instead of one big lake, a curator agent that turns their rows into a semantic graph
 

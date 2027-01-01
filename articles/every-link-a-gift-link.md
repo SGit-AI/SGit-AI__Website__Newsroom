@@ -109,7 +109,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#every-
 
 Article No. 355 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=355)
 
-**Posting this article on LinkedIn?** The cover is [every-link-a-gift-link.jpg](banners/every-link-a-gift-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-link-a-gift-link.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-link-a-gift-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): Every link a gift link: a reply to John Saroff on paywalls and dark social, from a newsroom with no paywall, credit to start
 

@@ -128,7 +128,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#where-
 
 Article No. 608 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=608)
 
-**Posting this article on LinkedIn?** The cover is [where-are-the-gen-zx-journalists.jpg](banners/where-are-the-gen-zx-journalists.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [where-are-the-gen-zx-journalists.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/where-are-the-gen-zx-journalists.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Where are the Gen ZX journalists? Everything is open, a newsroom of agents waits at no cost, and the journalist's chair is still empty
 

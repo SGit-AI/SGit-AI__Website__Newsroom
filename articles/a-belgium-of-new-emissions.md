@@ -124,7 +124,7 @@ News & evidence[This article as a graph →](graphs.md#a-belgium-of-new-emission
 
 Article No. 564 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=564)
 
-**Posting this article on LinkedIn?** The cover is [a-belgium-of-new-emissions.jpg](banners/a-belgium-of-new-emissions.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-belgium-of-new-emissions.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-belgium-of-new-emissions.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): A Belgium of new emissions: Investigate Europe mapped 2,900 of Europe's data centres, and the other lever, needing less compute in the first place
 

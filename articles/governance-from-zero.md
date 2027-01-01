@@ -110,7 +110,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#govern
 
 Article No. 462 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=462)
 
-**Posting this article on LinkedIn?** The cover is [governance-from-zero.jpg](banners/governance-from-zero.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [governance-from-zero.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/governance-from-zero.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Governance from zero: Nina J. noticed that identity and behaviour policies come with our smallest £500 offer, not as a premium upgrade
 

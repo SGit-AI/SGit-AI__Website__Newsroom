@@ -106,7 +106,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#gemini-
 
 Article No. 663 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=663)
 
-**Posting this article on LinkedIn?** The cover is [gemini-neon-in-the-team.jpg](banners/gemini-neon-in-the-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [gemini-neon-in-the-team.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/gemini-neon-in-the-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (136 of 150 characters): Gemini Neon in the team: a debrief on Gemini 4 Neon and Antigravity, and how a Gemini agent could work in our repos the way ChatGPT does
 

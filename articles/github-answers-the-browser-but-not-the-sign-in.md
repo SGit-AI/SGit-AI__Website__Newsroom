@@ -143,7 +143,7 @@ Site & engineeringAgents & policyVaults & method[This article as a graph →](gr
 
 Article No. 790 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=790)
 
-**Posting this article on LinkedIn?** The cover is [github-answers-the-browser-but-not-the-sign-in.jpg](banners/github-answers-the-browser-but-not-the-sign-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [github-answers-the-browser-but-not-the-sign-in.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/github-answers-the-browser-but-not-the-sign-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token
 

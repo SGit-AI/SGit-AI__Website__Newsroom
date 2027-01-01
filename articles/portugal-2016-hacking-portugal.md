@@ -98,7 +98,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#portug
 
 Article No. 150 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=150)
 
-**Posting this article on LinkedIn?** The cover is [portugal-2016-hacking-portugal.jpg](banners/portugal-2016-hacking-portugal.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [portugal-2016-hacking-portugal.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/portugal-2016-hacking-portugal.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (96 of 150 characters): Hacking Portugal, 2016: my BSidesLisbon keynote and the book that stopped at 95%, slide by slide
 

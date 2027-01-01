@@ -115,7 +115,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#lovable
 
 Article No. 340 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=340)
 
-**Posting this article on LinkedIn?** The cover is [lovable-with-sharness.jpg](banners/lovable-with-sharness.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [lovable-with-sharness.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/lovable-with-sharness.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Lovable with SHarness, and the trojanised Claude Code extension: how to keep an app builder's code and an editor's extensions inside a policy
 

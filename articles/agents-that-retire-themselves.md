@@ -97,7 +97,7 @@ Agents & policy[This article as a graph →](graphs.md#agents-that-retire-themse
 
 Article No. 483 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=483)
 
-**Posting this article on LinkedIn?** The cover is [agents-that-retire-themselves.jpg](banners/agents-that-retire-themselves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agents-that-retire-themselves.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agents-that-retire-themselves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Agents that retire themselves: how the Storm Charles team's agents handed their roles to fresh sessions 106 times in 147 sessions
 

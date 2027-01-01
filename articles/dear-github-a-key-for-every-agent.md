@@ -352,7 +352,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#dear-githu
 
 Article No. 740 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=740)
 
-**Posting this article on LinkedIn?** The cover is [dear-github-a-key-for-every-agent.jpg](banners/dear-github-a-key-for-every-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [dear-github-a-key-for-every-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/dear-github-a-key-for-every-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): Dear GitHub, my agents need an identity: a key that I sign, rights and a budget that I choose, and a signed path from the request to the live site
 

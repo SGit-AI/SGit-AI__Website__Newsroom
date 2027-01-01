@@ -141,7 +141,7 @@ Agents & policy[This article as a graph →](graphs.md#answering-a-draft)
 
 Article No. 242 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=242)
 
-**Posting this article on LinkedIn?** The cover is [answering-a-draft.jpg](banners/answering-a-draft.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [answering-a-draft.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/answering-a-draft.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Answering a draft: three and a half weeks of agent@riskmandate.ai, 178 emails, 47 decisions, and the drafts folder as a work queue
 

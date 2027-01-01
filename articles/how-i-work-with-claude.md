@@ -198,7 +198,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#how-i-work
 
 Article No. 50 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=50)
 
-**Posting this article on LinkedIn?** The cover is [how-i-work-with-claude.jpg](banners/how-i-work-with-claude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-i-work-with-claude.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-i-work-with-claude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (87 of 150 characters): How I work with Claude: one session per topic, agents with names, and memory you curate
 

@@ -133,7 +133,7 @@ Vaults & method[This article as a graph →](graphs.md#what-sgit-is)
 
 Article No. 3 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=3)
 
-**Posting this article on LinkedIn?** The cover is [what-sgit-is.jpg](banners/what-sgit-is.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-sgit-is.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-sgit-is.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (39 of 150 characters): Git for things you cannot put on GitHub
 

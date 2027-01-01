@@ -181,7 +181,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#multica
 
 Article No. 584 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=584)
 
-**Posting this article on LinkedIn?** The cover is [multica-debriefed.jpg](banners/multica-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [multica-debriefed.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/multica-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): Multica debriefed: a team board where agents take issues, built two commits in three with agents, and what it shares with our estate
 

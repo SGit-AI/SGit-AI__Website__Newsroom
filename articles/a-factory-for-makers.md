@@ -126,7 +126,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#a-fact
 
 Article No. 720 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=720)
 
-**Posting this article on LinkedIn?** The cover is [a-factory-for-makers.jpg](banners/a-factory-for-makers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-factory-for-makers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-factory-for-makers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): A factory for makers: selling the workflows we build for one farmer to many farmers and craftsmen, open source, with no lock-in
 

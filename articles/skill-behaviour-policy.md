@@ -132,7 +132,7 @@ Agents & policy[This article as a graph →](graphs.md#skill-behaviour-policy)
 
 Article No. 123 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=123)
 
-**Posting this article on LinkedIn?** The cover is [skill-behaviour-policy.jpg](banners/skill-behaviour-policy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [skill-behaviour-policy.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/skill-behaviour-policy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): A skill behaviour policy: what a skill says it does, what it can do, what it is given, and the control that closes the gap, measured on 899 skills
 

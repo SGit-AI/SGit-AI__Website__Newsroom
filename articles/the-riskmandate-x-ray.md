@@ -93,7 +93,7 @@ Agents & policy[This article as a graph →](graphs.md#the-riskmandate-x-ray)
 
 Article No. 512 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=512)
 
-**Posting this article on LinkedIn?** The cover is [the-riskmandate-x-ray.jpg](banners/the-riskmandate-x-ray.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-riskmandate-x-ray.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-riskmandate-x-ray.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): The RiskMandate X-ray: type a company's name and see what its AI helpers can reach, what they were asked to do and where the two do not match
 

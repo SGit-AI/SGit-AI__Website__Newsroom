@@ -162,7 +162,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#a-trust
 
 Article No. 218 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=218)
 
-**Posting this article on LinkedIn?** The cover is [a-trusted-framework-for-agentic-finance.jpg](banners/a-trusted-framework-for-agentic-finance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-trusted-framework-for-agentic-finance.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-trusted-framework-for-agentic-finance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): A trusted framework for agentic finance: a reply to the FCA's Jessica Rusu, how our open behaviour policies line up with it
 

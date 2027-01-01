@@ -162,7 +162,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#deploy-
 
 Article No. 445 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=445)
 
-**Posting this article on LinkedIn?** The cover is [deploy-sgit-from-ci.jpg](banners/deploy-sgit-from-ci.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [deploy-sgit-from-ci.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/deploy-sgit-from-ci.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): Deploy sgit in your own environment, from a CI pipeline: one Docker image, ciphertext in your own S3 bucket in the region you choose
 

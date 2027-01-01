@@ -139,7 +139,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#agent-work
 
 Article No. 121 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=121)
 
-**Posting this article on LinkedIn?** The cover is [agent-workflows-on-ephemeral-vaults.jpg](banners/agent-workflows-on-ephemeral-vaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agent-workflows-on-ephemeral-vaults.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agent-workflows-on-ephemeral-vaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Agent workflows on ephemeral vaults: seven architectures from one agent to a swarm, a repository of recipes that gates sgit's releases
 

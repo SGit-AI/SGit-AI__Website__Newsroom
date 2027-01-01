@@ -147,7 +147,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#just-a
 
 Article No. 786 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=786)
 
-**Posting this article on LinkedIn?** The cover is [just-a-chat-against-the-defaults.jpg](banners/just-a-chat-against-the-defaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [just-a-chat-against-the-defaults.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/just-a-chat-against-the-defaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (101 of 150 characters): Just a chat, against the defaults: what one picture changes, what else exists, and how to get it used
 

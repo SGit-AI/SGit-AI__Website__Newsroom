@@ -147,7 +147,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#on-the
 
 Article No. 183 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=183)
 
-**Posting this article on LinkedIn?** The cover is [on-the-record.jpg](banners/on-the-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [on-the-record.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/on-the-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): On the record: signed opinions from experts, paid when readers value them, and a share for the people whose ideas an article uses
 

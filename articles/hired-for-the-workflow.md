@@ -119,7 +119,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#hired-
 
 Article No. 196 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=196)
 
-**Posting this article on LinkedIn?** The cover is [hired-for-the-workflow.jpg](banners/hired-for-the-workflow.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [hired-for-the-workflow.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/hired-for-the-workflow.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): Hired for the workflow: why October 2026 is the moment to get into agentic work, why you are more technical than you think
 

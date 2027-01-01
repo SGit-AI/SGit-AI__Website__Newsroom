@@ -134,7 +134,7 @@ News & evidenceVaults & method[This article as a graph →](graphs.md#inside-the
 
 Article No. 140 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=140)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-mesa-ranch-desk.jpg](banners/inside-the-mesa-ranch-desk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-mesa-ranch-desk.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-mesa-ranch-desk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Inside the Mesa Ranch desk: a page-by-page tour of an observation vault, from the cover to the knowledge graph you can play in time
 

@@ -157,7 +157,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#softwar
 
 Article No. 697 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=697)
 
-**Posting this article on LinkedIn?** The cover is [software-needs-a-grant-too.jpg](banners/software-needs-a-grant-too.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [software-needs-a-grant-too.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/software-needs-a-grant-too.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Software needs identities and grants too: reach and grant, applied to every program, from the server to the desktop
 

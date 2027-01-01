@@ -185,7 +185,7 @@ Vaults & methodStartups & strategySite & engineering[This article as a graph →
 
 Article No. 715 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=715)
 
-**Posting this article on LinkedIn?** The cover is [move-the-qr-code-not-the-key.jpg](banners/move-the-qr-code-not-the-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [move-the-qr-code-not-the-key.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/move-the-qr-code-not-the-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Move the QR code, not the key: sharing on Send with QR codes sealed to public keys, instead of keys after the # in links
 

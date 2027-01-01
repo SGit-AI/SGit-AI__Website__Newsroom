@@ -74,7 +74,7 @@ Startups & strategy[This article as a graph →](graphs.md#hire-humans-not-repla
 
 Article No. 638 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=638)
 
-**Posting this article on LinkedIn?** The cover is [hire-humans-not-replace-them.jpg](banners/hire-humans-not-replace-them.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [hire-humans-not-replace-them.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/hire-humans-not-replace-them.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): Hire humans, not replace them: our health revenue goes on UK jobs for physios, doctors and experts, made effective by a brief
 

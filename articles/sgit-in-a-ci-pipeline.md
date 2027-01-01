@@ -198,7 +198,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#sgit-in
 
 Article No. 109 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=109)
 
-**Posting this article on LinkedIn?** The cover is [sgit-in-a-ci-pipeline.jpg](banners/sgit-in-a-ci-pipeline.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sgit-in-a-ci-pipeline.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sgit-in-a-ci-pipeline.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): sgit in a CI pipeline: encrypted, versioned data in and out of GitHub Actions, between its jobs, through write-only lanes, and a key for every job
 

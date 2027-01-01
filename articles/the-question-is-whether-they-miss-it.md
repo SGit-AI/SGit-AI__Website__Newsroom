@@ -131,7 +131,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-question-is-wheth
 
 Article No. 10 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=10)
 
-**Posting this article on LinkedIn?** The cover is [the-question-is-whether-they-miss-it.jpg](banners/the-question-is-whether-they-miss-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-question-is-whether-they-miss-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-question-is-whether-they-miss-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (66 of 150 characters): For a startup, the most important question is whether they miss it
 

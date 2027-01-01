@@ -121,7 +121,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#a-b
 
 Article No. 190 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=190)
 
-**Posting this article on LinkedIn?** The cover is [a-browser-for-one.jpg](banners/a-browser-for-one.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-browser-for-one.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-browser-for-one.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): A browser for one: an iPhone app that only reads my newsroom, why I am building it now, and why I will still pay someone to keep it working
 

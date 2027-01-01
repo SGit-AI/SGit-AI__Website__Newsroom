@@ -161,7 +161,7 @@ Agents & policySite & engineeringVaults & method[This article as a graph →](gr
 
 Article No. 707 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=707)
 
-**Posting this article on LinkedIn?** The cover is [synthetic-users-are-qa.jpg](banners/synthetic-users-are-qa.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [synthetic-users-are-qa.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/synthetic-users-are-qa.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): Synthetic users are QA acting as the user: nine jobs, personas by behaviour, and a signed key for every synthetic user
 

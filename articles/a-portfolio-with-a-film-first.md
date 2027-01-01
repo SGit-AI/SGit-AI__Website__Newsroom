@@ -129,7 +129,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-p
 
 Article No. 441 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=441)
 
-**Posting this article on LinkedIn?** The cover is [a-portfolio-with-a-film-first.jpg](banners/a-portfolio-with-a-film-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-portfolio-with-a-film-first.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-portfolio-with-a-film-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (117 of 150 characters): A portfolio with a film first: Silvio Switha's site, made in under an hour by the site factory and five design agents
 

@@ -112,7 +112,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-ma
 
 Article No. 722 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=722)
 
-**Posting this article on LinkedIn?** The cover is [the-maker-holds-the-customer.jpg](banners/the-maker-holds-the-customer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-maker-holds-the-customer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-maker-holds-the-customer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): The maker holds the customer: why supply chains controlled the product, and why agents now let farmers and craftsmen connect directly
 

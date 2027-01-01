@@ -124,7 +124,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#secret
 
 Article No. 135 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=135)
 
-**Posting this article on LinkedIn?** The cover is [secrets-on-public-keys.jpg](banners/secrets-on-public-keys.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [secrets-on-public-keys.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/secrets-on-public-keys.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): secrets.sgit.ai on public keys: no more shared keys, eight ways a secret moves, a vault for the private key, and the commercial service it becomes
 

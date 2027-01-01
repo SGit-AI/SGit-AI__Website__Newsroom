@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2027-01-01 | published | 2,067 | first published | this release | [current](../you-always-have-a-persona.md) |
+| **v1.0.0** | 2027-01-01 | published | 2,067 | first published | [`735a00665`](https://github.com/SGit-AI/SGit-AI__Website/commit/735a0066523d6737e269e9ff6952a793c72b377a) | [current](../you-always-have-a-persona.md) |
 
 [← Back to the article](../you-always-have-a-persona.md) · [All articles](../index.md)
 

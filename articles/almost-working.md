@@ -119,7 +119,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#almost-wor
 
 Article No. 267 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=267)
 
-**Posting this article on LinkedIn?** The cover is [almost-working.jpg](banners/almost-working.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [almost-working.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/almost-working.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): Almost working: a researcher, a curator and a journalist on a schedule, the QR handshake that gives each agent its key
 

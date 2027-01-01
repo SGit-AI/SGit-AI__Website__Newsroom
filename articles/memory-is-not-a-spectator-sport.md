@@ -185,7 +185,7 @@ Graphs & knowledgeAgents & policy[This article as a graph →](graphs.md#memory-
 
 Article No. 24 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=24)
 
-**Posting this article on LinkedIn?** The cover is [memory-is-not-a-spectator-sport.jpg](banners/memory-is-not-a-spectator-sport.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [memory-is-not-a-spectator-sport.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/memory-is-not-a-spectator-sport.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Memory is not a spectator sport: how a web of open sites, graphs and vaults became the memory for sessions like this one
 

@@ -155,7 +155,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#what-if-an
 
 Article No. 164 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=164)
 
-**Posting this article on LinkedIn?** The cover is [what-if-an-agent-loses-its-workspace.jpg](banners/what-if-an-agent-loses-its-workspace.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-if-an-agent-loses-its-workspace.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-if-an-agent-loses-its-workspace.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): What if an agent loses its workspace? Mondweep Chakravorty's SGit × Ruflo proof of concept, step by step: memory saved encrypted, the project deleted
 

@@ -200,7 +200,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#a-wedding-
 
 Article No. 739 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=739)
 
-**Posting this article on LinkedIn?** The cover is [a-wedding-and-an-open-door.jpg](banners/a-wedding-and-an-open-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-wedding-and-an-open-door.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-wedding-and-an-open-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): A wedding and an open door: OpenAI's EIM1 agents, what is known, and my questions about containment and near misses
 

@@ -124,7 +124,7 @@ Site & engineering[This article as a graph →](graphs.md#the-attack-surface-you
 
 Article No. 243 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=243)
 
-**Posting this article on LinkedIn?** The cover is [the-attack-surface-you-do-not-have.jpg](banners/the-attack-surface-you-do-not-have.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-attack-surface-you-do-not-have.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-attack-surface-you-do-not-have.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): The attack surface you do not have: every CVE now makes me smile, because moving to the client side took my servers out of the news
 

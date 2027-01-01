@@ -124,7 +124,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#who-el
 
 Article No. 388 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=388)
 
-**Posting this article on LinkedIn?** The cover is [who-else-controls-ai-agents-at-web-summit.jpg](banners/who-else-controls-ai-agents-at-web-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-else-controls-ai-agents-at-web-summit.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-else-controls-ai-agents-at-web-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Who else controls AI agents at Web Summit? An outreach agent mapped eleven companies in an afternoon, in their own words
 

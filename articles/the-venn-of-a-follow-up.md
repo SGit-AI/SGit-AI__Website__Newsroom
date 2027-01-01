@@ -118,7 +118,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-venn-of-a-follow-
 
 Article No. 613 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=613)
 
-**Posting this article on LinkedIn?** The cover is [the-venn-of-a-follow-up.jpg](banners/the-venn-of-a-follow-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-venn-of-a-follow-up.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-venn-of-a-follow-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): The Venn of a follow-up: why good ideas are not copied, why good conversations rarely lead anywhere, and why that is mine to fix
 

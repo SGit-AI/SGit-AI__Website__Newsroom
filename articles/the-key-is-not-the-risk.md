@@ -117,7 +117,7 @@ Agents & policy[This article as a graph →](graphs.md#the-key-is-not-the-risk)
 
 Article No. 247 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=247)
 
-**Posting this article on LinkedIn?** The cover is [the-key-is-not-the-risk.jpg](banners/the-key-is-not-the-risk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-key-is-not-the-risk.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-key-is-not-the-risk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): The key is not the risk: credential injection for AI agents is a good pattern, and the first question is still what an attacker can do with the agent
 

@@ -114,7 +114,7 @@ Agents & policy[This article as a graph →](graphs.md#a-european-brain)
 
 Article No. 514 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=514)
 
-**Posting this article on LinkedIn?** The cover is [a-european-brain.jpg](banners/a-european-brain.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-european-brain.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-european-brain.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): A European brain for a sovereign website: why the model is a choice the owner makes, like the host, how Mistral fits at every level
 

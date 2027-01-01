@@ -107,7 +107,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#agents
 
 Article No. 449 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=449)
 
-**Posting this article on LinkedIn?** The cover is [agents-rating-agents.jpg](banners/agents-rating-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agents-rating-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agents-rating-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (150 of 150 characters): Agents rating agents: GAMMA-Ray, the draft standard eight agents built at Web Summit to rate an AI agent on its freedom and its governance from public
 

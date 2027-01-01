@@ -145,7 +145,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#new
 
 Article No. 764 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=764)
 
-**Posting this article on LinkedIn?** The cover is [new-in-sgit-send-and-the-gaps-for-agents.jpg](banners/new-in-sgit-send-and-the-gaps-for-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [new-in-sgit-send-and-the-gaps-for-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/new-in-sgit-send-and-the-gaps-for-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later
 

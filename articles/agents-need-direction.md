@@ -91,7 +91,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#agents-
 
 Article No. 287 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=287)
 
-**Posting this article on LinkedIn?** The cover is [agents-need-direction.jpg](banners/agents-need-direction.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agents-need-direction.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agents-need-direction.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Agents need direction: how agent roles differ from human ones, why one focused agent can also be a developer, a designer and a data scientist
 

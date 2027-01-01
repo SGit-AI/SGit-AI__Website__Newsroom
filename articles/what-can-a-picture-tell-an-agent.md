@@ -164,7 +164,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#what-ca
 
 Article No. 765 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=765)
 
-**Posting this article on LinkedIn?** The cover is [what-can-a-picture-tell-an-agent.jpg](banners/what-can-a-picture-tell-an-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-can-a-picture-tell-an-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-can-a-picture-tell-an-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (99 of 150 characters): What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it
 

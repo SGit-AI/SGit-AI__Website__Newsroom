@@ -125,7 +125,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#what-an-ag
 
 Article No. 304 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=304)
 
-**Posting this article on LinkedIn?** The cover is [what-an-agent-is.jpg](banners/what-an-agent-is.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-an-agent-is.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-an-agent-is.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): What an agent is: a session, a card, a loop and a key. How the PHP newsroom's agents now run on schedules and in one session
 

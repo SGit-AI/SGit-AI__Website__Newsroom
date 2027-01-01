@@ -131,7 +131,7 @@ Vaults & method[This article as a graph →](graphs.md#capture-first)
 
 Article No. 259 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=259)
 
-**Posting this article on LinkedIn?** The cover is [capture-first.jpg](banners/capture-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [capture-first.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/capture-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): Capture first: how a BBC live page at breakfast became an evidence vault, a section here and a site of its own by lunchtime
 

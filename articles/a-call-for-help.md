@@ -85,7 +85,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-call
 
 Article No. 286 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=286)
 
-**Posting this article on LinkedIn?** The cover is [a-call-for-help.jpg](banners/a-call-for-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-call-for-help.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-call-for-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): A call for help: journalists, editors, students and teachers wanted for a live newsroom run with agents, where every role should have a human
 

@@ -350,7 +350,7 @@ Article No. 38 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [the-behaviour-policy-is-the-business-logic.jpg](banners/the-behaviour-policy-is-the-business-logic.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-behaviour-policy-is-the-business-logic.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-behaviour-policy-is-the-business-logic.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (69 of 150 characters): Zoom into an agent's behaviour policy and you find the business logic
 

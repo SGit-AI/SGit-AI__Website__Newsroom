@@ -174,7 +174,7 @@ Startups & strategy[This article as a graph →](graphs.md#sell-dont-issue)
 
 Article No. 156 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=156)
 
-**Posting this article on LinkedIn?** The cover is [sell-dont-issue.jpg](banners/sell-dont-issue.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sell-dont-issue.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sell-dont-issue.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Sell, don't issue: a funding model for founders who have already won, where the investor buys the founder's shares
 

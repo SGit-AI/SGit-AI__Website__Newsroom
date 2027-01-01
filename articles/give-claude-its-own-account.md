@@ -164,7 +164,7 @@ Agents & policy[This article as a graph →](graphs.md#give-claude-its-own-accou
 
 Article No. 725 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=725)
 
-**Posting this article on LinkedIn?** The cover is [give-claude-its-own-account.jpg](banners/give-claude-its-own-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [give-claude-its-own-account.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/give-claude-its-own-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Give Claude its own account: Claude on the web, a separate Google account, few connectors, and only the folders you choose to share
 

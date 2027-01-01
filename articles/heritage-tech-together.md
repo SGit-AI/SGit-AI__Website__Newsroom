@@ -117,7 +117,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#herita
 
 Article No. 456 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=456)
 
-**Posting this article on LinkedIn?** The cover is [heritage-tech-together.jpg](banners/heritage-tech-together.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [heritage-tech-together.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/heritage-tech-together.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (82 of 150 characters): HeritageTech, together: how our open-source stack could plug into UAlgTec Heritage
 

@@ -201,7 +201,7 @@ Agents & policy[This article as a graph →](graphs.md#free-models-your-own-key)
 
 Article No. 177 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=177)
 
-**Posting this article on LinkedIn?** The cover is [free-models-your-own-key.jpg](banners/free-models-your-own-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [free-models-your-own-key.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/free-models-your-own-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (103 of 150 characters): Free models, your own key: what a reader can use from the browser in October 2026, and what they cannot
 

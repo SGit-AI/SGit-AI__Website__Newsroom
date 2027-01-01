@@ -107,7 +107,7 @@ Agents & policy[This article as a graph →](graphs.md#the-primitives-of-trust)
 
 Article No. 531 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=531)
 
-**Posting this article on LinkedIn?** The cover is [the-primitives-of-trust.jpg](banners/the-primitives-of-trust.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-primitives-of-trust.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-primitives-of-trust.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): The primitives of trust: why a web of trust between people works now when my earlier attempts at a key store did not, a site per person
 

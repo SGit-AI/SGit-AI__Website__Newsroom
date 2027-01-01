@@ -111,7 +111,7 @@ No other article links here yet.
 
 Article No. 299 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=299)
 
-**Posting this article on LinkedIn?** The cover is [what-the-bitcoin-bounty-actually-proves.jpg](banners/what-the-bitcoin-bounty-actually-proves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-the-bitcoin-bounty-actually-proves.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-the-bitcoin-bounty-actually-proves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): What the $2,000 bitcoin bounty actually proves: php2shell's real timeline, whether a firewall could have seen it coming
 

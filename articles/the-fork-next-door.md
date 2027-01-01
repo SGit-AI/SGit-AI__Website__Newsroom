@@ -170,7 +170,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-fork-next-door)
 
 Article No. 158 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=158)
 
-**Posting this article on LinkedIn?** The cover is [the-fork-next-door.jpg](banners/the-fork-next-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-fork-next-door.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-fork-next-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): The fork next door: why open source protects founders, customers and investors from each other, why forks only take hold when someone stops executing
 

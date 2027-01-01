@@ -129,7 +129,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#wso2-a
 
 Article No. 373 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=373)
 
-**Posting this article on LinkedIn?** The cover is [wso2-agent-manager-and-behaviour-policies.jpg](banners/wso2-agent-manager-and-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [wso2-agent-manager-and-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/wso2-agent-manager-and-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): WSO2 Agent Manager and behaviour policies: a review of an open control plane for agents, what is really open source, how its identity
 

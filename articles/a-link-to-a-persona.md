@@ -143,7 +143,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#a-link
 
 Article No. 66 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=66)
 
-**Posting this article on LinkedIn?** The cover is [a-link-to-a-persona.jpg](banners/a-link-to-a-persona.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-link-to-a-persona.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-link-to-a-persona.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (74 of 150 characters): A link to a persona: send people to the newsroom as someone, not as nobody
 

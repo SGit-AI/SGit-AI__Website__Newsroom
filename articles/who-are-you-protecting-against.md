@@ -151,7 +151,7 @@ Article No. 44 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [How agents decide, and when they stop](collections/how-agents-decide.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [who-are-you-protecting-against.jpg](banners/who-are-you-protecting-against.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-are-you-protecting-against.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-are-you-protecting-against.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): Who are you protecting against? Draw the security line where the attacker is, not above it
 

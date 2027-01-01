@@ -177,7 +177,7 @@ Article No. 35 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [The week to 7 October: the agent team, written up from the inside](desk/the-week-to-7-october.md) the week, 2026-10-07
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [why-my-agents-do-not-run-on-my-laptop.jpg](banners/why-my-agents-do-not-run-on-my-laptop.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [why-my-agents-do-not-run-on-my-laptop.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/why-my-agents-do-not-run-on-my-laptop.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Why my agents do not run on my laptop: chat, Cowork and Code in the cloud, a vault as the shared drive, and the two walls an operating system has
 

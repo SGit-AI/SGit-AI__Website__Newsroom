@@ -165,7 +165,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#approv
 
 Article No. 254 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=254)
 
-**Posting this article on LinkedIn?** The cover is [approved-business-mandates.jpg](banners/approved-business-mandates.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [approved-business-mandates.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/approved-business-mandates.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (69 of 150 characters): Approved business mandates: companies already have behaviour policies
 

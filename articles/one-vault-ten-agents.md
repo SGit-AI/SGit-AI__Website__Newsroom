@@ -115,7 +115,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#one-vau
 
 Article No. 153 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=153)
 
-**Posting this article on LinkedIn?** The cover is [one-vault-ten-agents.jpg](banners/one-vault-ten-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-vault-ten-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-vault-ten-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): One vault, ten agents, 35,000 objects: what sgit does when the repository is big and the clients are many, measured on the vault behind this newsroom
 

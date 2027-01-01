@@ -529,7 +529,7 @@ Article No. 43 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [Range is the feature, so the stop has to be designed](desk/range-is-the-feature-so-the-stop-is-designed.md) thread, 2026-10-08
 - [How agents decide, and when they stop](collections/how-agents-decide.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [every-mistake-added-a-rule.jpg](banners/every-mistake-added-a-rule.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-mistake-added-a-rule.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-mistake-added-a-rule.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (76 of 150 characters): Every mistake added a rule: complexity, agents, and the way back to shipping
 

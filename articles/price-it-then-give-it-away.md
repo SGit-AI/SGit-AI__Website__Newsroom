@@ -124,7 +124,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#price-
 
 Article No. 21 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=21)
 
-**Posting this article on LinkedIn?** The cover is [price-it-then-give-it-away.jpg](banners/price-it-then-give-it-away.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [price-it-then-give-it-away.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/price-it-then-give-it-away.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (96 of 150 characters): Price it, then give it away: the early access programme as the next step after "do they miss it"
 

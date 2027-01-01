@@ -254,7 +254,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#it-was
 
 Article No. 654 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=654)
 
-**Posting this article on LinkedIn?** The cover is [it-was-not-ai-that-took-the-musicians-money.jpg](banners/it-was-not-ai-that-took-the-musicians-money.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [it-was-not-ai-that-took-the-musicians-money.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/it-was-not-ai-that-took-the-musicians-money.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): It was not AI that took the musicians' money: drum machines, payola and three labels came first, and why Suno can put more musicians on stage
 

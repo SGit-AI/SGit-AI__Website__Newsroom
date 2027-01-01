@@ -91,7 +91,7 @@ News & evidenceSite & engineering[This article as a graph →](graphs.md#four-ip
 
 Article No. 359 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=359)
 
-**Posting this article on LinkedIn?** The cover is [four-iphones-and-an-ipad.jpg](banners/four-iphones-and-an-ipad.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [four-iphones-and-an-ipad.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/four-iphones-and-an-ipad.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): Four iPhones and an iPad: how my brother filmed a three-camera music video with old phones synced live to Final Cut Pro
 

@@ -102,7 +102,7 @@ Agents & policy[This article as a graph →](graphs.md#the-way-in)
 
 Article No. 517 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=517)
 
-**Posting this article on LinkedIn?** The cover is [the-way-in.jpg](banners/the-way-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-way-in.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-way-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): The way in: why sovereign websites matter so much to RiskMandate, what Web Summit validated and what it showed was missing, something to buy now
 

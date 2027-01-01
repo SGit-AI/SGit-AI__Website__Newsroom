@@ -169,7 +169,7 @@ Startups & strategy[This article as a graph →](graphs.md#connect-your-dots-bac
 
 Article No. 240 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=240)
 
-**Posting this article on LinkedIn?** The cover is [connect-your-dots-backwards.jpg](banners/connect-your-dots-backwards.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [connect-your-dots-backwards.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/connect-your-dots-backwards.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Connect your dots backwards: a look-back interview with your LLM, for founders, to find the non-linear path, the doors that were not what they seemed
 

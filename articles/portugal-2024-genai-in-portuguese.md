@@ -94,7 +94,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#portuga
 
 Article No. 151 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=151)
 
-**Posting this article on LinkedIn?** The cover is [portugal-2024-genai-in-portuguese.jpg](banners/portugal-2024-genai-in-portuguese.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [portugal-2024-genai-in-portuguese.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/portugal-2024-genai-in-portuguese.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): GenAI in Portuguese, 2024: my OWASP Global AppSec talk in Lisbon, the first public demo of The Cyber Boardroom, slide by slide
 

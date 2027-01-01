@@ -113,7 +113,7 @@ Agents & policy[This article as a graph →](graphs.md#sovereign-websites-the-in
 
 Article No. 499 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=499)
 
-**Posting this article on LinkedIn?** The cover is [sovereign-websites-the-investment-case.jpg](banners/sovereign-websites-the-investment-case.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sovereign-websites-the-investment-case.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sovereign-websites-the-investment-case.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Sovereign websites, the investment case: PrompTugal's investor decks rewritten for a deliverable that is needed everywhere, in every language
 

@@ -124,7 +124,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#govern
 
 Article No. 619 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=619)
 
-**Posting this article on LinkedIn?** The cover is [government-the-school.jpg](banners/government-the-school.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [government-the-school.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/government-the-school.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Government as the school: civil servants at Black Hat see AI as a way to do more, not cut people. With cheap handover, hire earlier and let them grow
 

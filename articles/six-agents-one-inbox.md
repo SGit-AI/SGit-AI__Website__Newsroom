@@ -194,7 +194,7 @@ Article No. 17 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [Create anywhere, edit your own: a rule learned in the inbox, applied to the newsroom](desk/create-anywhere-edit-your-own.md) thread, 2026-10-07
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [six-agents-one-inbox.jpg](banners/six-agents-one-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [six-agents-one-inbox.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/six-agents-one-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (84 of 150 characters): Six agents, one inbox: what a real multi-agent setup taught me about access policies
 

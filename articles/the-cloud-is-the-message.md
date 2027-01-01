@@ -137,7 +137,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 Article No. 751 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=751)
 
-**Posting this article on LinkedIn?** The cover is [the-cloud-is-the-message.jpg](banners/the-cloud-is-the-message.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-cloud-is-the-message.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-cloud-is-the-message.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (97 of 150 characters): The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot
 

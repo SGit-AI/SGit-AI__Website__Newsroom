@@ -100,7 +100,7 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 
 Article No. 602 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=602)
 
-**Posting this article on LinkedIn?** The cover is [the-crm-we-use-ourselves.jpg](banners/the-crm-we-use-ourselves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-crm-we-use-ourselves.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-crm-we-use-ourselves.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): The CRM we use ourselves: built against one real case, my Black Hat follow-ups, with a QR vault key for each new device
 

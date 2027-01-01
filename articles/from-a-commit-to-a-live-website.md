@@ -116,7 +116,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#from-a-
 
 Article No. 418 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=418)
 
-**Posting this article on LinkedIn?** The cover is [from-a-commit-to-a-live-website.jpg](banners/from-a-commit-to-a-live-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-a-commit-to-a-live-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-a-commit-to-a-live-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): From a commit to a live website: a site factory where a request file in a commit makes a CI pipeline create the GitHub repository
 

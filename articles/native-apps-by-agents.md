@@ -104,7 +104,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#native-
 
 Article No. 417 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=417)
 
-**Posting this article on LinkedIn?** The cover is [native-apps-by-agents.jpg](banners/native-apps-by-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [native-apps-by-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/native-apps-by-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Native apps by agents: four iPhone and iPad apps from one workspace and an Android tablet app in five days, from 1,164 lines of Swift to 48,230
 

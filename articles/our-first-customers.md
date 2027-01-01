@@ -113,7 +113,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#our-fi
 
 Article No. 224 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=224)
 
-**Posting this article on LinkedIn?** The cover is [our-first-customers.jpg](banners/our-first-customers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [our-first-customers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/our-first-customers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): Our first customers: an early access programme for Agent Behaviour Policies, with credit to spend, a start-here site, daily follow-up
 

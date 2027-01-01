@@ -124,7 +124,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#sellin
 
 Article No. 331 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=331)
 
-**Posting this article on LinkedIn?** The cover is [selling-less-code.jpg](banners/selling-less-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [selling-less-code.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/selling-less-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Selling less code: the economics of customised open source, where the customer pays for the features they use, the maker certifies what it ships
 

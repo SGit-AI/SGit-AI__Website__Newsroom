@@ -132,7 +132,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#the
 
 Article No. 778 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=778)
 
-**Posting this article on LinkedIn?** The cover is [the-map-became-the-home-page.jpg](banners/the-map-became-the-home-page.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-map-became-the-home-page.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-map-became-the-home-page.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (100 of 150 characters): The map became the home page: a second design for SGit Send, with one thing to send and four choices
 

@@ -46,6 +46,7 @@ PACK_OVERRIDES = {
     # because it reports on something already shipped rather than specifying anything.
     "newsroom-floor": "newsroom.sgit.ai technique debrief, 28 August 2026",
     "pt-newsroom": "newsroom.sgit.ai commissioning brief, 13 September 2026",
+    "new-repository": "newsroom.sgit.ai technical brief, 1 January 2027",
 }
 
 # slug, source file, title, kind, the single most important fact in it, why it is on the site
@@ -267,6 +268,15 @@ DOCS = [
      "the four agent tiers, the seal-a-credential rule with the gate that enforces it, and "
      "the rule that in a natively Portuguese publication the edge verbs are Portuguese "
      "verbs."),
+    ("new-repository", "16__a-new-repository-for-the-newsroom.md",
+     "Technical brief: a new repository for the newsroom",
+     "Technical brief &middot; 1 January 2027 &middot; recommendations",
+     "<b>A release with two new articles changed 3,701 old pages, and 3,564 of them only in the version number and "
+     "the menu.</b> Converting 705 articles from Markdown to HTML takes 0.6 seconds, so the text can go into the "
+     "pages at build time.",
+     "The details behind the article <a href=\"../articles/rewriting-3700-pages-to-publish-two.html\">From Explorer "
+     "to Villager</a>: the parts, the build for one article, how the old and the new site are compared, the order and "
+     "the risks. Recommendations, and only the first step is done."),
 ]
 
 HEAD = '''<!doctype html>

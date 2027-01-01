@@ -151,7 +151,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#sellab
 
 Article No. 360 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=360)
 
-**Posting this article on LinkedIn?** The cover is [sellable-units.jpg](banners/sellable-units.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sellable-units.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sellable-units.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Sellable units: applying api.newsroom.sgit.ai to my brother's website, the reading meter on a composer's site that does not look like a newsroom
 

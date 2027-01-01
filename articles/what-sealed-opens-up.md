@@ -162,7 +162,7 @@ Vaults & methodStartups & strategyNews & evidence[This article as a graph →](g
 
 Article No. 590 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=590)
 
-**Posting this article on LinkedIn?** The cover is [what-sealed-opens-up.jpg](banners/what-sealed-opens-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-sealed-opens-up.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-sealed-opens-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): What Sealed opens up: send a secret to a company, report a vulnerability, white label it, or clone the repository and host it
 

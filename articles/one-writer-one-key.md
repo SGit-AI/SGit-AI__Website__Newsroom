@@ -130,7 +130,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#one-wri
 
 Article No. 339 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=339)
 
-**Posting this article on LinkedIn?** The cover is [one-writer-one-key.jpg](banners/one-writer-one-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-writer-one-key.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-writer-one-key.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): One writer, one key: this newsroom now allows one journalist agent at a time, registered at my word and signing every release
 

@@ -205,7 +205,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#the-ag
 
 Article No. 71 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=71)
 
-**Posting this article on LinkedIn?** The cover is [the-agent-is-the-reader.jpg](banners/the-agent-is-the-reader.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-agent-is-the-reader.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-agent-is-the-reader.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): The agent is the reader: why agents will pay for graphs, personas and signed claims, because it is cheaper than not paying
 

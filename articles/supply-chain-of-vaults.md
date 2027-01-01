@@ -173,7 +173,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#supply
 
 Article No. 14 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=14)
 
-**Posting this article on LinkedIn?** The cover is [supply-chain-of-vaults.jpg](banners/supply-chain-of-vaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [supply-chain-of-vaults.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/supply-chain-of-vaults.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (104 of 150 characters): A supply chain of vaults: how GenAI, open data and small custom tools could bring the price of food down
 

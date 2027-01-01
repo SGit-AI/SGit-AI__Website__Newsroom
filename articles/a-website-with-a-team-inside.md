@@ -118,7 +118,7 @@ Agents & policy[This article as a graph →](graphs.md#a-website-with-a-team-ins
 
 Article No. 496 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=496)
 
-**Posting this article on LinkedIn?** The cover is [a-website-with-a-team-inside.jpg](banners/a-website-with-a-team-inside.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-website-with-a-team-inside.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-website-with-a-team-inside.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): A website with a team inside: why a Sovereign Agentic Website is delivered not as a site but as a site with six or seven agents already set up and
 

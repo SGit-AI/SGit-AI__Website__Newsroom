@@ -162,7 +162,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-sovereign-website
 
 Article No. 488 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=488)
 
-**Posting this article on LinkedIn?** The cover is [the-sovereign-website.jpg](banners/the-sovereign-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-sovereign-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-sovereign-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): The sovereign website: a pivot brief for agenticcells.ai, what the site says today and what it should say next, sovereignty as the headline
 

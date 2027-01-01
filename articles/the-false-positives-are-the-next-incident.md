@@ -115,7 +115,7 @@ News & evidence[This article as a graph →](graphs.md#the-false-positives-are-t
 
 Article No. 266 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=266)
 
-**Posting this article on LinkedIn?** The cover is [the-false-positives-are-the-next-incident.jpg](banners/the-false-positives-are-the-next-incident.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-false-positives-are-the-next-incident.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-false-positives-are-the-next-incident.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): The false positives are the next incident: Jeremiah Grossman's warning about php2shell scanners, checked against what the evidence holds a day later
 

@@ -148,7 +148,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#an-ipad
 
 Article No. 335 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=335)
 
-**Posting this article on LinkedIn?** The cover is [an-ipad-to-review-the-book.jpg](banners/an-ipad-to-review-the-book.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-ipad-to-review-the-book.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-ipad-to-review-the-book.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (98 of 150 characters): An iPad to review the book: a brief for an app that reads the PDFs, shows the comments on the page
 

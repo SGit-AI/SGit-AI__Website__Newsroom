@@ -121,7 +121,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#you-ar
 
 Article No. 209 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=209)
 
-**Posting this article on LinkedIn?** The cover is [you-are-a-developer.jpg](banners/you-are-a-developer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [you-are-a-developer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/you-are-a-developer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): You are a developer, you just do not call it that: what every GenAI founder I know does all day, the sausage factory they never saw
 

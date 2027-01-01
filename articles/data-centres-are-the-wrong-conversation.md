@@ -136,7 +136,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#data-ce
 
 Article No. 544 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=544)
 
-**Posting this article on LinkedIn?** The cover is [data-centres-are-the-wrong-conversation.jpg](banners/data-centres-are-the-wrong-conversation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [data-centres-are-the-wrong-conversation.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/data-centres-are-the-wrong-conversation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Data centres are the wrong conversation: use AI to explore, turn what works into efficient code, run it on the compute we already have
 

@@ -314,8 +314,7 @@ jobs:
           ref: ${{ needs.release.outputs.sha || github.sha }}
       - name: Assemble site artifact
         run: |
-          mkdir -p /tmp/site
-          rsync -a ./ /tmp/site/ --exclude '.git' --exclude '.github' --exclude '.sg_vault'
+          python3 admin/build/assemble_site.py /tmp/site
       - uses: actions/configure-pages@v5
         with:
           enablement: true

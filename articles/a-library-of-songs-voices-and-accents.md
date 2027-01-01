@@ -121,7 +121,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#a-libr
 
 Article No. 658 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=658)
 
-**Posting this article on LinkedIn?** The cover is [a-library-of-songs-voices-and-accents.jpg](banners/a-library-of-songs-voices-and-accents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-library-of-songs-voices-and-accents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-library-of-songs-voices-and-accents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): A library of songs, voices and accents: what making songs with AI showed me is being lost, and a project to record and teach it, region by region
 

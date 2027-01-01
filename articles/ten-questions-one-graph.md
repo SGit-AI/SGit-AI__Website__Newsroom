@@ -114,7 +114,7 @@ Graphs & knowledgeAgents & policy[This article as a graph →](graphs.md#ten-que
 
 Article No. 217 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=217)
 
-**Posting this article on LinkedIn?** The cover is [ten-questions-one-graph.jpg](banners/ten-questions-one-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ten-questions-one-graph.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ten-questions-one-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): Ten questions, one graph: Phil Venables' acid test for a CISO's management tool, answered as a graph of the company, with risk acceptance
 

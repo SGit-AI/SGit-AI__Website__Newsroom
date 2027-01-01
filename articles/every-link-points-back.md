@@ -121,7 +121,7 @@ Site & engineeringGraphs & knowledge[This article as a graph →](graphs.md#ever
 
 Article No. 106 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=106)
 
-**Posting this article on LinkedIn?** The cover is [every-link-points-back.jpg](banners/every-link-points-back.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-link-points-back.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-link-points-back.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): Every link points back: 566 links between 105 articles, 15 that point forward, and why an article should know what came next and what corrected it
 

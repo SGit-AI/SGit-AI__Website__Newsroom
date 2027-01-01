@@ -130,7 +130,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-rul
 
 Article No. 257 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=257)
 
-**Posting this article on LinkedIn?** The cover is [the-rules-of-the-game.jpg](banners/the-rules-of-the-game.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-rules-of-the-game.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-rules-of-the-game.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): The rules of the game: a policy for which files an agent may change, and the least GitHub can enforce today without a new tool
 

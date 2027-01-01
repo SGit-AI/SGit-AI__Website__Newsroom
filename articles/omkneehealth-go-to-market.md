@@ -115,7 +115,7 @@ Startups & strategy[This article as a graph →](graphs.md#omkneehealth-go-to-ma
 
 Article No. 641 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=641)
 
-**Posting this article on LinkedIn?** The cover is [omkneehealth-go-to-market.jpg](banners/omkneehealth-go-to-market.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [omkneehealth-go-to-market.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/omkneehealth-go-to-market.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Our go-to-market with OmKneeHealth: a free Digital Me, My Knee Score, blood tests and a knee club, on open source with no backend
 

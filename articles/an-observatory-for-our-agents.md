@@ -114,7 +114,7 @@ Agents & policy[This article as a graph →](graphs.md#an-observatory-for-our-ag
 
 Article No. 647 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=647)
 
-**Posting this article on LinkedIn?** The cover is [an-observatory-for-our-agents.jpg](banners/an-observatory-for-our-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-observatory-for-our-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-observatory-for-our-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): An observatory for our agents: 623 agent identities and 19,609 records in two weeks, drawn as a galaxy, a timeline and a network
 

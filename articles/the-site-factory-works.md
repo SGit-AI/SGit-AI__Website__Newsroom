@@ -128,7 +128,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 Article No. 426 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=426)
 
-**Posting this article on LinkedIn?** The cover is [the-site-factory-works.jpg](banners/the-site-factory-works.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-site-factory-works.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-site-factory-works.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): The site factory works: three AgentiCCells sites made by hand, then one made by a commit in two minutes and thirty-nine seconds
 

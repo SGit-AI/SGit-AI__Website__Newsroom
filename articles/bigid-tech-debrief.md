@@ -120,7 +120,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#bigid-
 
 Article No. 560 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=560)
 
-**Posting this article on LinkedIn?** The cover is [bigid-tech-debrief.jpg](banners/bigid-tech-debrief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [bigid-tech-debrief.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/bigid-tech-debrief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): BigID, a tech debrief: data discovery, DSPM and AgentIQ for securing AI agents' access to data, and where it meets our behaviour policies
 

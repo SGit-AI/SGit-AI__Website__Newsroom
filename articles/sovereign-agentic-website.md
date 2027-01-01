@@ -95,7 +95,7 @@ Agents & policy[This article as a graph →](graphs.md#sovereign-agentic-website
 
 Article No. 494 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=494)
 
-**Posting this article on LinkedIn?** The cover is [sovereign-agentic-website.jpg](banners/sovereign-agentic-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sovereign-agentic-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sovereign-agentic-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): Sovereign Agentic Website: the name for what we have been building, a website built by agents and owned by the person it is for
 

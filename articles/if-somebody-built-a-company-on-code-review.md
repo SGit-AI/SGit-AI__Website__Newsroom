@@ -276,7 +276,7 @@ Article No. 27 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [A model that can go in every direction needs someone with a direction](desk/a-model-that-can-go-in-every-direction.md) nugget, 2026-10-07
 - [Thinking with a Wardley map](collections/wardley-maps.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [if-somebody-built-a-company-on-code-review.jpg](banners/if-somebody-built-a-company-on-code-review.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [if-somebody-built-a-company-on-code-review.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/if-somebody-built-a-company-on-code-review.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (94 of 150 characters): If somebody built a company on code review: how I would do it, and why it is only now possible
 

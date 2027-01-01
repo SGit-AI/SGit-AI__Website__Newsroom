@@ -125,7 +125,7 @@ No other article links here yet.
 
 Article No. 281 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=281)
 
-**Posting this article on LinkedIn?** The cover is [the-side-stories-of-php2shell.jpg](banners/the-side-stories-of-php2shell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-side-stories-of-php2shell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-side-stories-of-php2shell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): The side stories of php2shell: provenance, features built against a real problem, who corrects their reporting, a crisis with no named victim
 

@@ -172,7 +172,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#applicatio
 
 Article No. 262 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=262)
 
-**Posting this article on LinkedIn?** The cover is [application-behaviour-policies.jpg](banners/application-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [application-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/application-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): Application behaviour policies: what a website can reach, what it is for, and what it would cost if it were fully taken over
 

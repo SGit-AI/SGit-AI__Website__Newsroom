@@ -108,7 +108,7 @@ Agents & policy[This article as a graph →](graphs.md#root-causes-not-another-c
 
 Article No. 651 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=651)
 
-**Posting this article on LinkedIn?** The cover is [root-causes-not-another-ciso-role.jpg](banners/root-causes-not-another-ciso-role.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [root-causes-not-another-ciso-role.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/root-causes-not-another-ciso-role.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): Root causes, not another CISO role: why executing my current strategy has a bigger impact right now, and why I am in the zone
 

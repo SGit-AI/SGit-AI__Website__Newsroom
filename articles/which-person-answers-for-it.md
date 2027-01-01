@@ -190,7 +190,7 @@ Agents & policy[This article as a graph →](graphs.md#which-person-answers-for-
 
 Article No. 649 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=649)
 
-**Posting this article on LinkedIn?** The cover is [which-person-answers-for-it.jpg](banners/which-person-answers-for-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [which-person-answers-for-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/which-person-answers-for-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): Which person answers for it: Markus Franz split my Wardley dot in two, and the human half is risk, insurance and decisions
 

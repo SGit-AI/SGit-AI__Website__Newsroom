@@ -119,7 +119,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#i-talk-to-
 
 Article No. 782 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=782)
 
-**Posting this article on LinkedIn?** The cover is [i-talk-to-my-agents-from-the-website.jpg](banners/i-talk-to-my-agents-from-the-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [i-talk-to-my-agents-from-the-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/i-talk-to-my-agents-from-the-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (60 of 150 characters): I talk to my agents from the website, with a lane in a vault
 

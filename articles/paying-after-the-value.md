@@ -134,7 +134,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#pay
 
 Article No. 126 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=126)
 
-**Posting this article on LinkedIn?** The cover is [paying-after-the-value.jpg](banners/paying-after-the-value.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [paying-after-the-value.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/paying-after-the-value.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it
 

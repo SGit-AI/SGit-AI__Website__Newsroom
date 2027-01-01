@@ -124,7 +124,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#run
 
 Article No. 349 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=349)
 
-**Posting this article on LinkedIn?** The cover is [running-an-ai-build-event.jpg](banners/running-an-ai-build-event.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [running-an-ai-build-event.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/running-an-ai-build-event.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (105 of 150 characters): Running an AI build event where everyone ships something someone else can use: guidance on the primitives
 

@@ -114,7 +114,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#coding-
 
 Article No. 393 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=393)
 
-**Posting this article on LinkedIn?** The cover is [coding-standards-are-behaviour-policies.jpg](banners/coding-standards-are-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [coding-standards-are-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/coding-standards-are-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (93 of 150 characters): Coding standards are behaviour policies: describe how your agents should write code as intent
 

@@ -82,7 +82,7 @@ Agents & policy[This article as a graph →](graphs.md#websites-for-the-moment)
 
 Article No. 508 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=508)
 
-**Posting this article on LinkedIn?** The cover is [websites-for-the-moment.jpg](banners/websites-for-the-moment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [websites-for-the-moment.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/websites-for-the-moment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Websites for the moment: an experiment in letting an agent team keep building topical sites, around what people are looking for now
 

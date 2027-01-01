@@ -126,7 +126,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-cust
 
 Article No. 143 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=143)
 
-**Posting this article on LinkedIn?** The cover is [a-custom-firefox-of-my-own.jpg](banners/a-custom-firefox-of-my-own.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-custom-firefox-of-my-own.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-custom-firefox-of-my-own.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): A custom Firefox of my own: the full plan to build one with a governed agent hive, for the laptop and the iPad
 

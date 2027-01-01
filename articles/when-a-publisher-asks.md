@@ -99,7 +99,7 @@ Agents & policy[This article as a graph →](graphs.md#when-a-publisher-asks)
 
 Article No. 505 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=505)
 
-**Posting this article on LinkedIn?** The cover is [when-a-publisher-asks.jpg](banners/when-a-publisher-asks.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [when-a-publisher-asks.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/when-a-publisher-asks.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): When a publisher asks: exploring offers to license a book that started on Leanpub, which technical publishers take books like this
 

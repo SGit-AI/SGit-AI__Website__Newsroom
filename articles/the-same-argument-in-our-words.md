@@ -183,7 +183,7 @@ Agents & policy[This article as a graph →](graphs.md#the-same-argument-in-our-
 
 Article No. 69 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=69)
 
-**Posting this article on LinkedIn?** The cover is [the-same-argument-in-our-words.jpg](banners/the-same-argument-in-our-words.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-same-argument-in-our-words.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-same-argument-in-our-words.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): The same argument, in our words: Satya Nadella on models as insider risks, translated into the language of RiskMandate
 

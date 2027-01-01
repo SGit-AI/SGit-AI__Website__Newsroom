@@ -124,7 +124,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#prompt
 
 Article No. 431 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=431)
 
-**Posting this article on LinkedIn?** The cover is [promptugal-news-the-next-phase.jpg](banners/promptugal-news-the-next-phase.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [promptugal-news-the-next-phase.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/promptugal-news-the-next-phase.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): PrompTugal.news, the next phase: a roadmap for the team that ran it at Web Summit and the people who want to join
 

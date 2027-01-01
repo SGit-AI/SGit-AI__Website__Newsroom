@@ -148,7 +148,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-code-y
 
 Article No. 181 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=181)
 
-**Posting this article on LinkedIn?** The cover is [the-code-you-do-not-ship.jpg](banners/the-code-you-do-not-ship.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-code-you-do-not-ship.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-code-you-do-not-ship.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): The code you do not ship: why the future of software is removing functionality, and who gets paid to keep it small
 

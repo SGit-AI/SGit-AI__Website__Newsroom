@@ -96,7 +96,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#memory-
 
 Article No. 446 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=446)
 
-**Posting this article on LinkedIn?** The cover is [memory-is-a-lifecycle.jpg](banners/memory-is-a-lifecycle.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [memory-is-a-lifecycle.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/memory-is-a-lifecycle.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): Memory is a lifecycle: a reply to Francois Vanderseypen on Neo4j's Relate, agreeing that a graph database is not agent memory
 

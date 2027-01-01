@@ -391,7 +391,7 @@ Article No. 34 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [What the human brings](collections/what-the-human-brings.md) collection, 4 articles
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [the-mandate-stack.jpg](banners/the-mandate-stack.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-mandate-stack.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-mandate-stack.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (69 of 150 characters): The Mandate Stack: a multi-agent system in production, layer by layer
 

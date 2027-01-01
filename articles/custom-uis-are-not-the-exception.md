@@ -222,7 +222,7 @@ Article No. 19 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [Thinking with a Wardley map](collections/wardley-maps.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [custom-uis-are-not-the-exception.jpg](banners/custom-uis-are-not-the-exception.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [custom-uis-are-not-the-exception.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/custom-uis-are-not-the-exception.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (93 of 150 characters): Custom UIs are not the exception: the inbox in 2026, where every message has its own universe
 

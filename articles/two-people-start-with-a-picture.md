@@ -155,7 +155,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#two-pe
 
 Article No. 756 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=756)
 
-**Posting this article on LinkedIn?** The cover is [two-people-start-with-a-picture.jpg](banners/two-people-start-with-a-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [two-people-start-with-a-picture.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/two-people-start-with-a-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Two people start with a picture: how to share files with no server of ours, and keep the security out of sight
 

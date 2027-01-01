@@ -108,7 +108,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#the-ci
 
 Article No. 127 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=127)
 
-**Posting this article on LinkedIn?** The cover is [the-citizen-developer.jpg](banners/the-citizen-developer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-citizen-developer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-citizen-developer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): The citizen developer is good news: the spreadsheet grown up, the best briefs ever written
 

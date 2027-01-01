@@ -142,7 +142,7 @@ Site & engineeringNews & evidence[This article as a graph →](graphs.md#the-inf
 
 Article No. 63 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=63)
 
-**Posting this article on LinkedIn?** The cover is [the-infographic-bake-off.jpg](banners/the-infographic-bake-off.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-infographic-bake-off.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-infographic-bake-off.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): The infographic bake-off: which image model for which job, judged blind on 10 October 2026
 

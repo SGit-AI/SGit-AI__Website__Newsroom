@@ -120,7 +120,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#from-a
 
 Article No. 470 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=470)
 
-**Posting this article on LinkedIn?** The cover is [from-a-feed-to-meaning.jpg](banners/from-a-feed-to-meaning.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-a-feed-to-meaning.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-a-feed-to-meaning.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): From a feed to meaning: what the Storm Charles site did with public data that our new data site does not do yet, finding a source, reading its terms
 

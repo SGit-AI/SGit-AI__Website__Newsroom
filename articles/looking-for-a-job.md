@@ -153,7 +153,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#loo
 
 Article No. 571 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=571)
 
-**Posting this article on LinkedIn?** The cover is [looking-for-a-job.jpg](banners/looking-for-a-job.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [looking-for-a-job.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/looking-for-a-job.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): Looking for a job? A website, a presentation and a short film that show the evidence: our offer for job seekers and recruiters
 

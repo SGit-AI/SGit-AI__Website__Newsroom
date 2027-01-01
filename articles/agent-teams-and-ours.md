@@ -117,7 +117,7 @@ Agents & policy[This article as a graph →](graphs.md#agent-teams-and-ours)
 
 Article No. 546 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=546)
 
-**Posting this article on LinkedIn?** The cover is [agent-teams-and-ours.jpg](banners/agent-teams-and-ours.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agent-teams-and-ours.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agent-teams-and-ours.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): Agent teams, and how we run ours: a reply to Heriberto Madrigal at Sanai, with our maestros across accounts, a conductor per project
 

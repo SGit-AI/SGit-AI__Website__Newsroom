@@ -100,7 +100,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-rec
 
 Article No. 93 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=93)
 
-**Posting this article on LinkedIn?** The cover is [the-records-ran-out.jpg](banners/the-records-ran-out.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-records-ran-out.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-records-ran-out.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): The records ran out: a fresh agent found the shared contract in two MCP calls, and where sgit and RiskMandate fit at the edges
 

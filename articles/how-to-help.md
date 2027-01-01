@@ -99,7 +99,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#how-to
 
 Article No. 250 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=250)
 
-**Posting this article on LinkedIn?** The cover is [how-to-help.jpg](banners/how-to-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-to-help.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-to-help.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): How to help: six steps for anyone who wants to be involved with sgit, Risk Mandate or this newsroom, and what they get back
 

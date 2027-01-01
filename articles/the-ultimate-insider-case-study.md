@@ -178,7 +178,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#the-ult
 
 Article No. 325 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=325)
 
-**Posting this article on LinkedIn?** The cover is [the-ultimate-insider-case-study.jpg](banners/the-ultimate-insider-case-study.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-ultimate-insider-case-study.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-ultimate-insider-case-study.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): A talk built in a day: the ultimate insider, from an empty repository at 00:16 to the stage at hack::soho at 19:00, by nine agents and one editor
 

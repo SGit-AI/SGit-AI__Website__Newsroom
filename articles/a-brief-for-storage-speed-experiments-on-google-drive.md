@@ -186,7 +186,7 @@ Site & engineeringVaults & method[This article as a graph →](graphs.md#a-brief
 
 Article No. 694 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=694)
 
-**Posting this article on LinkedIn?** The cover is [a-brief-for-storage-speed-experiments-on-google-drive.jpg](banners/a-brief-for-storage-speed-experiments-on-google-drive.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-brief-for-storage-speed-experiments-on-google-drive.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-brief-for-storage-speed-experiments-on-google-drive.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): Why health data loads slowly from Google Drive: ten experiments comparing Sheets, JSON files, an append lane and SQLite
 

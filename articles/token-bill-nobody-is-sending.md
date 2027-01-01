@@ -188,7 +188,7 @@ News & evidenceGraphs & knowledge[This article as a graph →](graphs.md#token-b
 
 Article No. 15 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=15)
 
-**Posting this article on LinkedIn?** The cover is [token-bill-nobody-is-sending.jpg](banners/token-bill-nobody-is-sending.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [token-bill-nobody-is-sending.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/token-bill-nobody-is-sending.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): Sixteen thousand fetches, ten clicks, and a token bill nobody is sending: the case for paying publishers to be easy to read
 

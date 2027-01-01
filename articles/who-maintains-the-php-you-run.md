@@ -181,7 +181,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#who-ma
 
 Article No. 265 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=265)
 
-**Posting this article on LinkedIn?** The cover is [who-maintains-the-php-you-run.jpg](banners/who-maintains-the-php-you-run.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-maintains-the-php-you-run.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-maintains-the-php-you-run.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): Who maintains the PHP you run? A version signed off by the people who maintain it, buyers who require that signature
 

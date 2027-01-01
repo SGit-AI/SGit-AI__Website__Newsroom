@@ -175,7 +175,7 @@ Agents & policyVaults & methodNews & evidence[This article as a graph →](graph
 
 Article No. 592 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=592)
 
-**Posting this article on LinkedIn?** The cover is [the-first-licences-to-operate.jpg](banners/the-first-licences-to-operate.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-first-licences-to-operate.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-first-licences-to-operate.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): The first Licences to Operate: agents review each new agent, the maestro signs, nine licences in a night, each with conditions
 

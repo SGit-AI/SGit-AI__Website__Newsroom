@@ -125,7 +125,7 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#inside-
 
 Article No. 216 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=216)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-thistlewood-twin.jpg](banners/inside-the-thistlewood-twin.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-thistlewood-twin.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-thistlewood-twin.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Inside the Thistlewood twin: Phil Venables' ten questions answered one by one on the graph of an invented retailer, with the plot
 

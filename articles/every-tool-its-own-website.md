@@ -119,7 +119,7 @@ Agents & policy[This article as a graph →](graphs.md#every-tool-its-own-websit
 
 Article No. 507 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=507)
 
-**Posting this article on LinkedIn?** The cover is [every-tool-its-own-website.jpg](banners/every-tool-its-own-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-tool-its-own-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-tool-its-own-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Every tool its own website: turning the 49 browser tools of tools.sgraph.ai, each built because I had a problem, into sovereign websites of their own
 

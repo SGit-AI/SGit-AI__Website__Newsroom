@@ -103,7 +103,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-mark
 
 Article No. 404 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=404)
 
-**Posting this article on LinkedIn?** The cover is [a-market-for-sweets.jpg](banners/a-market-for-sweets.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-market-for-sweets.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-market-for-sweets.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): A market for sweets: the opposite of a market for lemons, a semantic graph for one financial decision that gives the buyer the evidence
 

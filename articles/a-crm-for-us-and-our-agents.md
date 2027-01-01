@@ -140,7 +140,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#a-crm-
 
 Article No. 430 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=430)
 
-**Posting this article on LinkedIn?** The cover is [a-crm-for-us-and-our-agents.jpg](banners/a-crm-for-us-and-our-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-crm-for-us-and-our-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-crm-for-us-and-our-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (104 of 150 characters): A CRM for us and for our agents: why the next stage is a CRM of our own, built on vaults with an iOS app
 

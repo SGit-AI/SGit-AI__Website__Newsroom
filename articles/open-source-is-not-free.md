@@ -217,7 +217,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#open-s
 
 Article No. 59 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=59)
 
-**Posting this article on LinkedIn?** The cover is [open-source-is-not-free.jpg](banners/open-source-is-not-free.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [open-source-is-not-free.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/open-source-is-not-free.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (64 of 150 characters): Open source is not free: who pays to keep the long tail working?
 

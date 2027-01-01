@@ -134,7 +134,7 @@ News & evidenceSite & engineering[This article as a graph →](graphs.md#every-s
 
 Article No. 423 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=423)
 
-**Posting this article on LinkedIn?** The cover is [every-story-has-an-address.jpg](banners/every-story-has-an-address.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-story-has-an-address.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-story-has-an-address.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (89 of 150 characters): Every story has an address: a design proposal for PrompTugal.news as a ground-up newsroom
 

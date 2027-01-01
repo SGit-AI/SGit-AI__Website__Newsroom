@@ -130,7 +130,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#web-su
 
 Article No. 294 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=294)
 
-**Posting this article on LinkedIn?** The cover is [web-summit-2026-the-plan.jpg](banners/web-summit-2026-the-plan.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [web-summit-2026-the-plan.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/web-summit-2026-the-plan.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Web Summit 2026, the plan: a briefing for the team on usage first and the sale after, intelligence from public material, an asset
 

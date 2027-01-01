@@ -126,7 +126,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#specia
 
 Article No. 432 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=432)
 
-**Posting this article on LinkedIn?** The cover is [specialist-agents-for-every-team.jpg](banners/specialist-agents-for-every-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [specialist-agents-for-every-team.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/specialist-agents-for-every-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Specialist agents for every team: long-lived agents that keep one skill, design, UX, code, security, behaviour policies or writing
 

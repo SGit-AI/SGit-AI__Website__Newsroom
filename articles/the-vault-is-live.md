@@ -151,7 +151,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#the-vau
 
 Article No. 81 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=81)
 
-**Posting this article on LinkedIn?** The cover is [the-vault-is-live.jpg](banners/the-vault-is-live.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-vault-is-live.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-vault-is-live.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): The vault is live: from a design on 11 October to a reader's vault on newsroom.sgit.ai by two in the morning, and how all of it fits together
 

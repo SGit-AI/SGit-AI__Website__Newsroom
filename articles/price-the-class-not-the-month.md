@@ -223,7 +223,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#price-
 
 Article No. 701 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=701)
 
-**Posting this article on LinkedIn?** The cover is [price-the-class-not-the-month.jpg](banners/price-the-class-not-the-month.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [price-the-class-not-the-month.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/price-the-class-not-the-month.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): Price the class, not the month: a simulated Pilates studio, six ways to price it, and why every empty bed is money already spent
 

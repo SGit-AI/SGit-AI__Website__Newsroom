@@ -104,7 +104,7 @@ Agents & policy[This article as a graph →](graphs.md#can-you-find-me)
 
 Article No. 526 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=526)
 
-**Posting this article on LinkedIn?** The cover is [can-you-find-me.jpg](banners/can-you-find-me.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [can-you-find-me.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/can-you-find-me.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): Can you find me? A service that checks whether an anonymous profile can be traced back to its person before it is published
 

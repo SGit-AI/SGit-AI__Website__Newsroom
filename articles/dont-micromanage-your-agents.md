@@ -91,7 +91,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#dont-m
 
 Article No. 413 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=413)
 
-**Posting this article on LinkedIn?** The cover is [dont-micromanage-your-agents.jpg](banners/dont-micromanage-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [dont-micromanage-your-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/dont-micromanage-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): Don't micromanage your agents: what changed for Vicky Wang when she stopped reading everything her agents did and started managing them
 

@@ -98,7 +98,7 @@ Agents & policy[This article as a graph →](graphs.md#the-swarm-one-real-run-at
 
 Article No. 513 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=513)
 
-**Posting this article on LinkedIn?** The cover is [the-swarm-one-real-run-at-a-time.jpg](banners/the-swarm-one-real-run-at-a-time.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-swarm-one-real-run-at-a-time.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-swarm-one-real-run-at-a-time.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): The swarm, one real run at a time: the Web Summit demo that showed agents, the loops they start and the model calls they make, run for real
 

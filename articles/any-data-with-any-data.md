@@ -128,7 +128,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#any-da
 
 Article No. 459 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=459)
 
-**Posting this article on LinkedIn?** The cover is [any-data-with-any-data.jpg](banners/any-data-with-any-data.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [any-data-with-any-data.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/any-data-with-any-data.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Any data, with any data: why I am now comfortable saying we can connect any data source with any other, the nine steps from access to a vault
 

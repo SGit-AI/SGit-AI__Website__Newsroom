@@ -92,6 +92,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#explor
 
 ### Continued by
 
+- [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](rewriting-3700-pages-to-publish-two.md) Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository
 - [The junior myth: AI does not remove the entry-level job, it makes it worth having, and the companies that see it are hiring more juniors, not fewer, with the data for and against](the-junior-myth.md) AI takes the tasks that did not matter, not the junior job: with guardrails, juniors get meaningful work earlier, and some employers are hiring more.
 - [Keep exploring while we rebuild: an app built with Claude over four months, a quote of about 20K to clean it up, and why the move from explorer to villager should be a sequence the user never stops using, not a handover over the wall](keep-exploring-while-we-rebuild.md) An app built with Claude, a quote of about 20K to clean it up, and why moving from explorer to villager should be a sequence the user never stops using.
 - [More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, what the model leaves out about explorers, villagers and town planners, and why I work at two altitudes](more-roles-not-fewer.md) A reply to Vijoy Pandey on tiny teams with tokens: agents bring more roles, not fewer, each with a person, and the phase decides how deep a person goes.
@@ -127,7 +128,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#explor
 
 Article No. 144 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=144)
 
-**Posting this article on LinkedIn?** The cover is [explorer-coding.jpg](banners/explorer-coding.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [explorer-coding.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/explorer-coding.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (84 of 150 characters): Explorer coding: a better name for what people call vibe coding, what it is good for
 

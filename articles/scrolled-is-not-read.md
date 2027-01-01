@@ -233,7 +233,7 @@ Site & engineeringGraphs & knowledge[This article as a graph →](graphs.md#scro
 
 Article No. 159 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=159)
 
-**Posting this article on LinkedIn?** The cover is [scrolled-is-not-read.jpg](banners/scrolled-is-not-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [scrolled-is-not-read.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/scrolled-is-not-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Scrolled is not read: what the reading meter measures, what it should, highlights you can keep, and the page as the reader's own graph
 

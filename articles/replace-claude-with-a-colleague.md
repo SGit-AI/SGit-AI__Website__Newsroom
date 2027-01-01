@@ -102,7 +102,7 @@ No other article links here yet.
 
 Article No. 683 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=683)
 
-**Posting this article on LinkedIn?** The cover is [replace-claude-with-a-colleague.jpg](banners/replace-claude-with-a-colleague.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [replace-claude-with-a-colleague.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/replace-claude-with-a-colleague.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Replace Claude with a colleague: Verso's five rules for Claude Code are good management, and AI is making companies write that down
 

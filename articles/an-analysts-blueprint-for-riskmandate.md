@@ -170,7 +170,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#an-ana
 
 Article No. 251 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=251)
 
-**Posting this article on LinkedIn?** The cover is [an-analysts-blueprint-for-riskmandate.jpg](banners/an-analysts-blueprint-for-riskmandate.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-analysts-blueprint-for-riskmandate.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-analysts-blueprint-for-riskmandate.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): An analyst's blueprint for RiskMandate: what the companies at the WestCap CISO Summit suggest we build, the vendors already moving, and our answer
 

@@ -158,7 +158,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-pr
 
 Article No. 583 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=583)
 
-**Posting this article on LinkedIn?** The cover is [four-principles-in-one-file.jpg](banners/four-principles-in-one-file.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [four-principles-in-one-file.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/four-principles-in-one-file.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): Four principles in one file: a debrief of the Karpathy-inspired CLAUDE.md with about 239,000 stars, and what it adds to our behaviour policies
 

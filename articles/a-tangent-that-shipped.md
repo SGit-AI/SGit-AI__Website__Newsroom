@@ -99,7 +99,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#a-tange
 
 Article No. 272 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=272)
 
-**Posting this article on LinkedIn?** The cover is [a-tangent-that-shipped.jpg](banners/a-tangent-that-shipped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-tangent-that-shipped.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-tangent-that-shipped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (92 of 150 characters): A tangent that shipped: how sgit's pack mode went from a slow clone to a release in ten days
 

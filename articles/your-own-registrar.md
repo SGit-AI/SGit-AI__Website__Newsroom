@@ -87,7 +87,7 @@ Agents & policy[This article as a graph →](graphs.md#your-own-registrar)
 
 Article No. 493 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=493)
 
-**Posting this article on LinkedIn?** The cover is [your-own-registrar.jpg](banners/your-own-registrar.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [your-own-registrar.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/your-own-registrar.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Your own registrar: which domain registrar to recommend to a small business in Europe taking its website's domain into its own name
 

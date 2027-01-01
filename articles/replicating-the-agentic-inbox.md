@@ -196,7 +196,7 @@ Article No. 22 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [The week to 7 October: the agent team, written up from the inside](desk/the-week-to-7-october.md) the week, 2026-10-07
 
-**Posting this article on LinkedIn?** The cover is [replicating-the-agentic-inbox.jpg](banners/replicating-the-agentic-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [replicating-the-agentic-inbox.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/replicating-the-agentic-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Replicating the agentic inbox: a walkthrough from one Claude session to a team of agents that never press send
 

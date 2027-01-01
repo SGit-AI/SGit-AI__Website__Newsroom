@@ -147,7 +147,7 @@ Site & engineering[This article as a graph →](graphs.md#a-newsroom-to-think-in
 
 Article No. 731 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=731)
 
-**Posting this article on LinkedIn?** The cover is [a-newsroom-to-think-in-interview.jpg](banners/a-newsroom-to-think-in-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-newsroom-to-think-in-interview.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-newsroom-to-think-in-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): A newsroom to think in, the second interview: pushback, who it is for, why copying is fine, and whether every team needs one
 

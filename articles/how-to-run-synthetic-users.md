@@ -254,7 +254,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#how-to-
 
 Article No. 67 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=67)
 
-**Posting this article on LinkedIn?** The cover is [how-to-run-synthetic-users.jpg](banners/how-to-run-synthetic-users.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-to-run-synthetic-users.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-to-run-synthetic-users.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (102 of 150 characters): How to run synthetic users on your own site: five people who do not exist, a browser, and an afternoon
 

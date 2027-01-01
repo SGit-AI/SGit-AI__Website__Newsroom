@@ -226,7 +226,7 @@ Agents & policy[This article as a graph →](graphs.md#claude-skills-pyramid-map
 
 Article No. 627 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=627)
 
-**Posting this article on LinkedIn?** The cover is [claude-skills-pyramid-mapped.jpg](banners/claude-skills-pyramid-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [claude-skills-pyramid-mapped.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/claude-skills-pyramid-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): The Claude Skills Pyramid, mapped to how we work: Charlie Hills' 40 skills, our own skills and the check we owe
 

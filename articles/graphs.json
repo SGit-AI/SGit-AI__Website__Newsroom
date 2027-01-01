@@ -55,6 +55,167 @@
   ],
   "articles": [
     {
+      "slug": "rewriting-3700-pages-to-publish-two",
+      "title": "From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it",
+      "date": "2027-01-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/rewriting-3700-pages-to-publish-two.html",
+      "markdown": "https://newsroom.sgit.ai/articles/rewriting-3700-pages-to-publish-two.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/rewriting-3700-pages-to-publish-two.webp",
+      "teaser": "Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "explorer",
+        "villager",
+        "refactoring",
+        "newsroom",
+        "github",
+        "github-pages",
+        "ci",
+        "build",
+        "web-components",
+        "markdown",
+        "vaults",
+        "api",
+        "engineering",
+        "article"
+      ],
+      "links_out": [
+        "explorer-coding",
+        "explorer-to-villager-newsroom",
+        "clone-it-and-use-it"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "rtp-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtp-hero.webp",
+          "caption": "From the hut with all the paper to a workshop with a few doors. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "rtp-size.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtp-size.webp",
+          "caption": "What is in the history of the repository, and how much of it is in use. Measured on 1 January 2027.",
+          "kind": "1600"
+        },
+        {
+          "file": "rtp-pages.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtp-pages.webp",
+          "caption": "What v0.15.35 changed in the pages that already existed.",
+          "kind": "1600"
+        },
+        {
+          "file": "rtp-build.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtp-build.webp",
+          "caption": "The build of v0.15.35 on our machine, in minutes, step by step.",
+          "kind": "1600"
+        },
+        {
+          "file": "rtp-parts.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/rtp-parts.webp",
+          "caption": "One repository becomes a few parts, each with its own pace.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "rewriting-3700-pages-to-publish-two",
+        "teaser": "Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy"
+        ],
+        "core_idea": "A version number written into every page makes each release rewrite the whole site, so the newsroom makes room first and then moves to a new repository with the same functionality.",
+        "nodes": [
+          {
+            "id": "pages",
+            "label": "3,701 pages for two articles",
+            "kind": "example",
+            "summary": "3,564 of them changed only in the version and the menu."
+          },
+          {
+            "id": "build",
+            "label": "31 minutes",
+            "kind": "example",
+            "summary": "The same pages are made three times."
+          },
+          {
+            "id": "devops",
+            "label": "The DevOps agent",
+            "kind": "concept",
+            "summary": "It went through this with SGit Send, and answered eight questions."
+          },
+          {
+            "id": "words",
+            "label": "The words go in at build time",
+            "kind": "method",
+            "summary": "Markdown is the one source, and the text is put in the page when the site is built."
+          },
+          {
+            "id": "order",
+            "label": "Make room, then move",
+            "kind": "method",
+            "summary": "Pictures once, version out, comparison, new site, switch, archive."
+          },
+          {
+            "id": "rule",
+            "label": "Keep what people write",
+            "kind": "claim",
+            "summary": "A machine can make the rest again."
+          }
+        ],
+        "edges": [
+          {
+            "from": "pages",
+            "to": "build",
+            "rel": "leads-to"
+          },
+          {
+            "from": "build",
+            "to": "devops",
+            "rel": "leads-to"
+          },
+          {
+            "from": "devops",
+            "to": "words",
+            "rel": "leads-to"
+          },
+          {
+            "from": "devops",
+            "to": "order",
+            "rel": "leads-to"
+          },
+          {
+            "from": "order",
+            "to": "rule",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "explorer-to-villager-newsroom",
+            "a-villager-for-the-agents",
+            "clone-it-and-use-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The version number is hard-coded in the HTML, and the menu is too.",
+            "why": "What makes each release so large."
+          },
+          {
+            "text": "Keep in Git what people write. What a machine can make again, let it make again.",
+            "why": "The rule for the new source, by the DevOps agent."
+          }
+        ]
+      }
+    },
+    {
       "slug": "you-always-have-a-persona",
       "title": "You always have a persona: a website where nobody is anonymous and nobody has signed up",
       "date": "2027-01-01",
@@ -1516,6 +1677,7 @@
         "publish-your-own-key"
       ],
       "links_in": [
+        "rewriting-3700-pages-to-publish-two",
         "you-always-have-a-persona",
         "a-website-with-levels",
         "publish-your-own-key"
@@ -119370,6 +119532,7 @@
         "a-custom-firefox-of-my-own"
       ],
       "links_in": [
+        "rewriting-3700-pages-to-publish-two",
         "the-junior-myth",
         "keep-exploring-while-we-rebuild",
         "more-roles-not-fewer",
@@ -136442,6 +136605,7 @@
         "how-to-run-synthetic-users"
       ],
       "links_in": [
+        "rewriting-3700-pages-to-publish-two",
         "capture-first",
         "how-the-newsletter-is-made",
         "omnichannel-programming",

@@ -101,7 +101,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#two-ye
 
 Article No. 204 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=204)
 
-**Posting this article on LinkedIn?** The cover is [two-years-in-the-opposite.jpg](banners/two-years-in-the-opposite.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [two-years-in-the-opposite.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/two-years-in-the-opposite.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (81 of 150 characters): Two years in, the opposite: an essay about burning out on AI that I could not buy
 

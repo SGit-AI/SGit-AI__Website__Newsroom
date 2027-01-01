@@ -154,7 +154,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-book-o
 
 Article No. 326 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=326)
 
-**Posting this article on LinkedIn?** The cover is [the-book-of-the-talk-and-its-companion.jpg](banners/the-book-of-the-talk-and-its-companion.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-book-of-the-talk-and-its-companion.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-book-of-the-talk-and-its-companion.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): The book of the talk by morning: RC1 of The Ultimate Insider, written from the record, read cold by a second team
 

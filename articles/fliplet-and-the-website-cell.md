@@ -105,7 +105,7 @@ Startups & strategy[This article as a graph →](graphs.md#fliplet-and-the-websi
 
 Article No. 485 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=485)
 
-**Posting this article on LinkedIn?** The cover is [fliplet-and-the-website-cell.jpg](banners/fliplet-and-the-website-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [fliplet-and-the-website-cell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/fliplet-and-the-website-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Rent or own: Fliplet, an AI software builder advertised on the London Underground, against the AgentiCCells website cell
 

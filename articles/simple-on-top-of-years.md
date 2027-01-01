@@ -94,7 +94,7 @@ Agents & policy[This article as a graph →](graphs.md#simple-on-top-of-years)
 
 Article No. 498 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=498)
 
-**Posting this article on LinkedIn?** The cover is [simple-on-top-of-years.jpg](banners/simple-on-top-of-years.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [simple-on-top-of-years.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/simple-on-top-of-years.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): Simple on top of years: why a startup has to find something very easy, very narrow and able to scale, why building from the bottom up
 

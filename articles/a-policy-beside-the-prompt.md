@@ -180,7 +180,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-poli
 
 Article No. 102 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=102)
 
-**Posting this article on LinkedIn?** The cover is [a-policy-beside-the-prompt.jpg](banners/a-policy-beside-the-prompt.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-policy-beside-the-prompt.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-policy-beside-the-prompt.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): A policy beside the prompt: a proposal that every agent takes a behaviour policy as an input, with enforcement and liability attached
 

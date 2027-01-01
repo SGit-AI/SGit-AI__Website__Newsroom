@@ -141,7 +141,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sen
 
 Article No. 749 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=749)
 
-**Posting this article on LinkedIn?** The cover is [send-0-2-the-first-release.jpg](banners/send-0-2-the-first-release.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [send-0-2-the-first-release.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/send-0-2-the-first-release.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (100 of 150 characters): Send has its first release: put a file, a folder or a password in a picture, and send it in any chat
 

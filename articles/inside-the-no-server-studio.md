@@ -120,7 +120,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#inside
 
 Article No. 221 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=221)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-no-server-studio.jpg](banners/inside-the-no-server-studio.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-no-server-studio.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-no-server-studio.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): Inside the no-server studio: an infographic studio built to the no-server blueprint, what is real, what is simulated
 

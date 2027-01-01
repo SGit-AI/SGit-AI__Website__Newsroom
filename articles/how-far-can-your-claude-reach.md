@@ -162,7 +162,7 @@ Agents & policy[This article as a graph →](graphs.md#how-far-can-your-claude-r
 
 Article No. 726 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=726)
 
-**Posting this article on LinkedIn?** The cover is [how-far-can-your-claude-reach.jpg](banners/how-far-can-your-claude-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-far-can-your-claude-reach.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-far-can-your-claude-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): How far can your Claude reach? A read-only audit to paste into Claude, and a light licence to operate for the job you want done
 

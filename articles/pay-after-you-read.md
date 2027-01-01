@@ -209,7 +209,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#pay-af
 
 Article No. 65 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=65)
 
-**Posting this article on LinkedIn?** The cover is [pay-after-you-read.jpg](banners/pay-after-you-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [pay-after-you-read.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/pay-after-you-read.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): Pay after you read: how a reading meter became a working business model in one afternoon, one release at a time
 

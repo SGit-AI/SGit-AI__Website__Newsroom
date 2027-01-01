@@ -122,7 +122,7 @@ Agents & policy[This article as a graph →](graphs.md#the-second-run)
 
 Article No. 492 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=492)
 
-**Posting this article on LinkedIn?** The cover is [the-second-run.jpg](banners/the-second-run.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-second-run.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-second-run.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (88 of 150 characters): The second run: a forensic look at why a release of this newsroom takes about 24 minutes
 

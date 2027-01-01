@@ -139,7 +139,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#the-editor
 
 Article No. 182 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=182)
 
-**Posting this article on LinkedIn?** The cover is [the-editors-channel.jpg](banners/the-editors-channel.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-editors-channel.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-editors-channel.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (101 of 150 characters): The editor's channel: what I read, sign off and want changed, sent to the newsroom's agent in a vault
 

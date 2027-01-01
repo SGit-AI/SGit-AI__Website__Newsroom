@@ -148,7 +148,7 @@ Startups & strategyGraphs & knowledgeSite & engineering[This article as a graph 
 
 Article No. 791 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=791)
 
-**Posting this article on LinkedIn?** The cover is [pay-for-what-you-came-for.jpg](banners/pay-for-what-you-came-for.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [pay-for-what-you-came-for.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/pay-for-what-you-came-for.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked
 

@@ -333,7 +333,7 @@ Article No. 32 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [What the human brings](collections/what-the-human-brings.md) collection, 4 articles
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [the-agent-team-as-it-runs.jpg](banners/the-agent-team-as-it-runs.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-agent-team-as-it-runs.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-agent-team-as-it-runs.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (103 of 150 characters): The agent team as it runs: one person, twelve agents, encrypted vaults, and a mailbox nobody sends from
 

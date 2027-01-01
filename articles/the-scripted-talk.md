@@ -109,7 +109,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#the-scr
 
 Article No. 131 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=131)
 
-**Posting this article on LinkedIn?** The cover is [the-scripted-talk.jpg](banners/the-scripted-talk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-scripted-talk.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-scripted-talk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): The scripted talk: a presentation as a timeline that plays on a clock, the two vaults it grows out of, and a player built for tonight's ten minutes
 

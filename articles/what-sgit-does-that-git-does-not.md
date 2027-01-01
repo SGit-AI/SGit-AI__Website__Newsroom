@@ -204,7 +204,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#what-sg
 
 Article No. 308 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=308)
 
-**Posting this article on LinkedIn?** The cover is [what-sgit-does-that-git-does-not.jpg](banners/what-sgit-does-that-git-does-not.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-sgit-does-that-git-does-not.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-sgit-does-that-git-does-not.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): What sgit does that Git does not: ten releases in October, minutes turned into seconds, and an honest map of where Git is still ahead
 

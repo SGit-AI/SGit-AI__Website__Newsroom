@@ -119,7 +119,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#a-smal
 
 Article No. 222 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=222)
 
-**Posting this article on LinkedIn?** The cover is [a-small-slice-sets-the-price.jpg](banners/a-small-slice-sets-the-price.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-small-slice-sets-the-price.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-small-slice-sets-the-price.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (150 of 150 characters): A small slice sets the price: what the 2026 mega-listings actually sold, how much of each company changed hands, and what founders should take from it
 

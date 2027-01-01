@@ -105,7 +105,7 @@ No other article links here yet.
 
 Article No. 291 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=291)
 
-**Posting this article on LinkedIn?** The cover is [software-is-now-a-product.jpg](banners/software-is-now-a-product.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [software-is-now-a-product.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/software-is-now-a-product.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): Software is now a product: what the EU's new Product Liability Directive actually says about software, SaaS and updates
 

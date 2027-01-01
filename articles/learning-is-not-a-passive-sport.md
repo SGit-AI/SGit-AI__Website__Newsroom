@@ -116,7 +116,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#learni
 
 Article No. 717 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=717)
 
-**Posting this article on LinkedIn?** The cover is [learning-is-not-a-passive-sport.jpg](banners/learning-is-not-a-passive-sport.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [learning-is-not-a-passive-sport.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/learning-is-not-a-passive-sport.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Learning is not a passive sport: capturing knowledge, training shaped to each person, and hybrid roles for juniors
 

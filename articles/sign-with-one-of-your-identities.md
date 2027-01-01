@@ -142,7 +142,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#sign-wi
 
 Article No. 773 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=773)
 
-**Posting this article on LinkedIn?** The cover is [sign-with-one-of-your-identities.jpg](banners/sign-with-one-of-your-identities.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sign-with-one-of-your-identities.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sign-with-one-of-your-identities.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (96 of 150 characters): Sign with one of your identities: a key for today, that I vouch for, that my company vouches for
 

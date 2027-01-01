@@ -400,7 +400,7 @@ Vaults & methodAgents & policySite & engineering[This article as a graph →](gr
 
 Article No. 48 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=48)
 
-**Posting this article on LinkedIn?** The cover is [encrypted-memory-for-isolated-agents.jpg](banners/encrypted-memory-for-isolated-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [encrypted-memory-for-isolated-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/encrypted-memory-for-isolated-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (73 of 150 characters): ... the agent reads its memory, does one task, writes what it learned ...
 

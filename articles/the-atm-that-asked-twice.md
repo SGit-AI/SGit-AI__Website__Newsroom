@@ -107,7 +107,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-at
 
 Article No. 452 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=452)
 
-**Posting this article on LinkedIn?** The cover is [the-atm-that-asked-twice.jpg](banners/the-atm-that-asked-twice.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-atm-that-asked-twice.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-atm-that-asked-twice.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): The ATM that asked twice: a Portuguese cash machine offered me a 13.6% mark-up on 200 euros, twice, with a Union Jack beside it
 

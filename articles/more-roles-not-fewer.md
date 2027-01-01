@@ -154,7 +154,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#more-r
 
 Article No. 579 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=579)
 
-**Posting this article on LinkedIn?** The cover is [more-roles-not-fewer.jpg](banners/more-roles-not-fewer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [more-roles-not-fewer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/more-roles-not-fewer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): More roles, not fewer: a reply to Vijoy Pandey on tiny teams with tokens, explorers, villagers and town planners, and why I work at two altitudes
 

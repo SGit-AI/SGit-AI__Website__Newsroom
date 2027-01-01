@@ -120,7 +120,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#if-you
 
 Article No. 681 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=681)
 
-**Posting this article on LinkedIn?** The cover is [if-you-can-i-can.jpg](banners/if-you-can-i-can.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [if-you-can-i-can.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/if-you-can-i-can.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): If you can, I can: symmetric terms as a test of a fair deal, where the law already looks for asymmetry, and checking what really happened
 

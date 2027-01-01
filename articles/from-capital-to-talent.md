@@ -149,7 +149,7 @@ Startups & strategy[This article as a graph →](graphs.md#from-capital-to-talen
 
 Article No. 655 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=655)
 
-**Posting this article on LinkedIn?** The cover is [from-capital-to-talent.jpg](banners/from-capital-to-talent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-capital-to-talent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-capital-to-talent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): From capital to talent: why value went to the money, why agents let professionals build first and raise after, and people as the asset
 

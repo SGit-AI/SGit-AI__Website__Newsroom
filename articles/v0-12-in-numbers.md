@@ -126,7 +126,7 @@ Site & engineering[This article as a graph →](graphs.md#v0-12-in-numbers)
 
 Article No. 229 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=229)
 
-**Posting this article on LinkedIn?** The cover is [v0-12-in-numbers.jpg](banners/v0-12-in-numbers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [v0-12-in-numbers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/v0-12-in-numbers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): v0.12 in numbers: 159 releases in eight days, 131 articles, 292,000 words, and what the data says about how an agent-run newsroom works
 

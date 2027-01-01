@@ -191,7 +191,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#mak
 
 Article No. 792 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=792)
 
-**Posting this article on LinkedIn?** The cover is [make-something-and-send-it.jpg](banners/make-something-and-send-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [make-something-and-send-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/make-something-and-send-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): You don't have a file to send today: why SGit Send should start with making something
 

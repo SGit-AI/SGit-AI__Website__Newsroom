@@ -161,7 +161,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#three-deci
 
 Article No. 172 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=172)
 
-**Posting this article on LinkedIn?** The cover is [three-decisions-mapped.jpg](banners/three-decisions-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [three-decisions-mapped.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/three-decisions-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Three decisions, mapped: an agent's memory, this newsroom's release and a customer refund, through behaviour, decision and workflow
 

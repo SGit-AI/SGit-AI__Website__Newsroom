@@ -155,7 +155,7 @@ Site & engineeringNews & evidence[This article as a graph →](graphs.md#your-re
 
 Article No. 174 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=174)
 
-**Posting this article on LinkedIn?** The cover is [your-reading-your-controls.jpg](banners/your-reading-your-controls.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [your-reading-your-controls.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/your-reading-your-controls.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (138 of 150 characters): Your reading, your controls: the meter charges for what you read, you can pause or reset it, and what you have read folds away in six ways
 

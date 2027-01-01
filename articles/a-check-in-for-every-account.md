@@ -308,7 +308,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-check-in
 
 Article No. 736 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=736)
 
-**Posting this article on LinkedIn?** The cover is [a-check-in-for-every-account.jpg](banners/a-check-in-for-every-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-check-in-for-every-account.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-check-in-for-every-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (112 of 150 characters): A check-in for every account: one GitHub issue per account per day, to coordinate many accounts with many agents
 

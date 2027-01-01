@@ -120,7 +120,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#sgit-is
 
 Article No. 154 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=154)
 
-**Posting this article on LinkedIn?** The cover is [sgit-is-a-standard.jpg](banners/sgit-is-a-standard.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sgit-is-a-standard.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sgit-is-a-standard.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): sgit is a standard, not a server: everything in a vault is one hash away, any storage can serve it, and the server is the least interesting part
 

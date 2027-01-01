@@ -138,7 +138,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-n
 
 Article No. 774 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=774)
 
-**Posting this article on LinkedIn?** The cover is [a-new-home-for-sgit-send.jpg](banners/a-new-home-for-sgit-send.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-new-home-for-sgit-send.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-new-home-for-sgit-send.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (94 of 150 characters): A new home for SGit Send: a prototype of the main pages, what to say first, and when to charge
 

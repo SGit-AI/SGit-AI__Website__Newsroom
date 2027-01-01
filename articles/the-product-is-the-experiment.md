@@ -115,7 +115,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-product-is-the-ex
 
 Article No. 723 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=723)
 
-**Posting this article on LinkedIn?** The cover is [the-product-is-the-experiment.jpg](banners/the-product-is-the-experiment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-product-is-the-experiment.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-product-is-the-experiment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): The product is the experiment: when you buy direct from a maker, the story, the transparency and a product made for you are the point
 

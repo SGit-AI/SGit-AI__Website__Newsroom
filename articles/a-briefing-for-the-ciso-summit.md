@@ -128,7 +128,7 @@ Agents & policy[This article as a graph →](graphs.md#a-briefing-for-the-ciso-s
 
 Article No. 225 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=225)
 
-**Posting this article on LinkedIn?** The cover is [a-briefing-for-the-ciso-summit.jpg](banners/a-briefing-for-the-ciso-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-briefing-for-the-ciso-summit.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-briefing-for-the-ciso-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): A briefing for the WestCap CISO Summit: what RiskMandate and Agent Behaviour Policies are, said for each kind of person in the room
 

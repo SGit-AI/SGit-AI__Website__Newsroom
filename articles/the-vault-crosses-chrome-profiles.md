@@ -118,7 +118,7 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#the-vau
 
 Article No. 99 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=99)
 
-**Posting this article on LinkedIn?** The cover is [the-vault-crosses-chrome-profiles.jpg](banners/the-vault-crosses-chrome-profiles.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-vault-crosses-chrome-profiles.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-vault-crosses-chrome-profiles.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): The vault crosses Chrome profiles: state and memory between browser sessions, found by using it rather than by building it
 

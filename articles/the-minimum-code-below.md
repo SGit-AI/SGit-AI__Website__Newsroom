@@ -138,7 +138,7 @@ Site & engineeringGraphs & knowledge[This article as a graph →](graphs.md#the-
 
 Article No. 112 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=112)
 
-**Posting this article on LinkedIn?** The cover is [the-minimum-code-below.jpg](banners/the-minimum-code-below.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-minimum-code-below.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-minimum-code-below.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): The minimum code below: container security from the top down, from the user story to the immutable line, measured on one real tool
 

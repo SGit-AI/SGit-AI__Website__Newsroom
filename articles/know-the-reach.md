@@ -93,7 +93,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#know-t
 
 Article No. 399 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=399)
 
-**Posting this article on LinkedIn?** The cover is [know-the-reach.jpg](banners/know-the-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [know-the-reach.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/know-the-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Know the Reach: RiskMandate has a song on Spotify, and its music video is being made with AI, shot by shot, from about 2,300 words of human direction
 

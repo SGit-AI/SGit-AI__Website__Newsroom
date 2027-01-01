@@ -120,7 +120,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#workflo
 
 Article No. 542 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=542)
 
-**Posting this article on LinkedIn?** The cover is [workflows-locked-in-code.jpg](banners/workflows-locked-in-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [workflows-locked-in-code.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/workflows-locked-in-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (80 of 150 characters): Lock the workflow in code: a CRM for every cell on the file system, CRMs of CRMs
 

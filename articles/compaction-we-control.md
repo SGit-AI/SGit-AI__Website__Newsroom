@@ -113,7 +113,7 @@ Agents & policy[This article as a graph →](graphs.md#compaction-we-control)
 
 Article No. 555 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=555)
 
-**Posting this article on LinkedIn?** The cover is [compaction-we-control.jpg](banners/compaction-we-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [compaction-we-control.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/compaction-we-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Compaction we control: Claude Code now compacts near 400,000 tokens by default, and why a hand-over written on purpose still does more
 

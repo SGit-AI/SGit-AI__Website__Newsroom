@@ -157,7 +157,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#you-al
 
 Article No. 802 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=802)
 
-**Posting this article on LinkedIn?** The cover is [you-always-have-a-persona.jpg](banners/you-always-have-a-persona.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [you-always-have-a-persona.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/you-always-have-a-persona.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (97 of 150 characters): No visitor and no sign-up: you open the website, and you already have a persona with its own keys
 

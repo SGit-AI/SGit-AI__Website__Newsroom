@@ -97,7 +97,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#how-the
 
 Article No. 87 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=87)
 
-**Posting this article on LinkedIn?** The cover is [how-the-voice-works.jpg](banners/how-the-voice-works.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-the-voice-works.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-the-voice-works.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): How the voice works: why these articles sound like me, with a section in which Claude explains it from its side
 

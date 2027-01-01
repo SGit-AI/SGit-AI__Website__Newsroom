@@ -157,7 +157,7 @@ Agents & policyStartups & strategyGraphs & knowledge[This article as a graph →
 
 Article No. 269 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=269)
 
-**Posting this article on LinkedIn?** The cover is [underwriting-the-agent-economy-reviewed.jpg](banners/underwriting-the-agent-economy-reviewed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [underwriting-the-agent-economy-reviewed.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/underwriting-the-agent-economy-reviewed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Underwriting the agent economy, reviewed: the cliff notes of the AI insurance stack, the companies already selling AI agent cover
 

@@ -226,7 +226,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-brief-fo
 
 Article No. 763 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=763)
 
-**Posting this article on LinkedIn?** The cover is [a-brief-for-a-repo-and-a-skill-to-send-pictures.jpg](banners/a-brief-for-a-repo-and-a-skill-to-send-pictures.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-brief-for-a-repo-and-a-skill-to-send-pictures.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-brief-for-a-repo-and-a-skill-to-send-pictures.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (102 of 150 characters): A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted
 

@@ -124,7 +124,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#bringin
 
 Article No. 191 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=191)
 
-**Posting this article on LinkedIn?** The cover is [bringing-my-past-work-back.jpg](banners/bringing-my-past-work-back.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [bringing-my-past-work-back.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/bringing-my-past-work-back.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): Bringing my past work back: a daily worker that turns eighteen years of essays, talks, posts and tools into linkable articles
 

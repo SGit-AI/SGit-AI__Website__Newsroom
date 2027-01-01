@@ -125,7 +125,7 @@ Agents & policy[This article as a graph →](graphs.md#whose-event-is-it)
 
 Article No. 473 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=473)
 
-**Posting this article on LinkedIn?** The cover is [whose-event-is-it.jpg](banners/whose-event-is-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [whose-event-is-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/whose-event-is-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): Whose event is it? Why Luma, Eventbrite, Meetup and Partiful will not let a site like PrompTugal.news show the public events their organisers want
 

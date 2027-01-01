@@ -85,7 +85,7 @@ Startups & strategy[This article as a graph →](graphs.md#sites-on-the-data)
 
 Article No. 480 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=480)
 
-**Posting this article on LinkedIn?** The cover is [sites-on-the-data.jpg](banners/sites-on-the-data.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sites-on-the-data.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sites-on-the-data.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): Sites on the data: what happens when a data platform meets a factory that makes a site in minutes, a page that draws IPMA's data six ways
 

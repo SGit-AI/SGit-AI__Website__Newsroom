@@ -118,7 +118,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#the
 
 Article No. 553 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=553)
 
-**Posting this article on LinkedIn?** The cover is [the-part-we-use.jpg](banners/the-part-we-use.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-part-we-use.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-part-we-use.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): The part we actually use: building with AI only the small share of the big work suites our teams need, then letting it shrink until it is just code
 

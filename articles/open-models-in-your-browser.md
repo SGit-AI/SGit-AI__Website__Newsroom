@@ -126,7 +126,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#ope
 
 Article No. 799 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=799)
 
-**Posting this article on LinkedIn?** The cover is [open-models-in-your-browser.jpg](banners/open-models-in-your-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [open-models-in-your-browser.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/open-models-in-your-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (95 of 150 characters): Drop a video of somebody working, and an open model shows you the movement, in your own browser
 

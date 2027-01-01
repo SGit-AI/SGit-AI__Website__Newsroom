@@ -100,7 +100,7 @@ Agents & policy[This article as a graph →](graphs.md#riskmandate-and-kosmoy)
 
 Article No. 472 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=472)
 
-**Posting this article on LinkedIn?** The cover is [riskmandate-and-kosmoy.jpg](banners/riskmandate-and-kosmoy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [riskmandate-and-kosmoy.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/riskmandate-and-kosmoy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): RiskMandate and Kosmoy: two answers to "who controls the agents?", Kosmoy's self-hosted control plane for regulated enterprises, with an AI gateway
 

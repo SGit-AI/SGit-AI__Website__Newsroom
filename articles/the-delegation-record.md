@@ -147,7 +147,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-de
 
 Article No. 255 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=255)
 
-**Posting this article on LinkedIn?** The cover is [the-delegation-record.jpg](banners/the-delegation-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-delegation-record.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-delegation-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): The delegation record: RiskMandate's go-to-market plan, one workflow taken from an existing business rule to evidence that still holds after a change
 

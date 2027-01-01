@@ -213,7 +213,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#what-c
 
 Article No. 757 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=757)
 
-**Posting this article on LinkedIn?** The cover is [what-could-an-encrypted-picture-look-like.jpg](banners/what-could-an-encrypted-picture-look-like.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-could-an-encrypted-picture-look-like.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-could-an-encrypted-picture-look-like.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): What could an encrypted picture look like? A city, a garden, your brand, and a picture that teaches you to read the next ones
 

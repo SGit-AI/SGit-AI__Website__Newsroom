@@ -108,7 +108,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#sgit-ac
 
 Article No. 122 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=122)
 
-**Posting this article on LinkedIn?** The cover is [sgit-actions-side-by-side.jpg](banners/sgit-actions-side-by-side.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sgit-actions-side-by-side.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sgit-actions-side-by-side.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): sgit in GitHub Actions, side by side: a showcase repository and site that runs four ways of moving a vault between jobs on every run, measured
 

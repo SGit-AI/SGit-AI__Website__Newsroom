@@ -120,7 +120,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#who-wi
 
 Article No. 61 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=61)
 
-**Posting this article on LinkedIn?** The cover is [who-will-game-the-reading-meter.jpg](banners/who-will-game-the-reading-meter.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-will-game-the-reading-meter.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-will-game-the-reading-meter.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Who will game the reading meter? Eight kinds of reader, nine ways to cheat, and the risks that will actually happen
 

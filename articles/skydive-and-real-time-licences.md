@@ -263,7 +263,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#skydive-an
 
 Article No. 666 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=666)
 
-**Posting this article on LinkedIn?** The cover is [skydive-and-real-time-licences.jpg](banners/skydive-and-real-time-licences.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [skydive-and-real-time-licences.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/skydive-and-real-time-licences.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): Skydive and real-time licences: OpenAI's agent sees the screen live, its monitors check each action, and our Licences to Operate should too
 

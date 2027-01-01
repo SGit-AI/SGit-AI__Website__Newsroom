@@ -136,7 +136,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#out
 
 Article No. 536 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=536)
 
-**Posting this article on LinkedIn?** The cover is [out-of-the-box.jpg](banners/out-of-the-box.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [out-of-the-box.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/out-of-the-box.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Out of the box: the five stages it takes today to put a website and a local model on a Raspberry Pi from a Mac
 

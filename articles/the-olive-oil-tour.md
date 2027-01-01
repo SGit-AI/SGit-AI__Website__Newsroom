@@ -261,7 +261,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#the-ol
 
 Article No. 733 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=733)
 
-**Posting this article on LinkedIn?** The cover is [the-olive-oil-tour.jpg](banners/the-olive-oil-tour.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-olive-oil-tour.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-olive-oil-tour.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): The olive oil tour: ten articles in order, how they connect, and a prompt to start your own debate in ChatGPT or Claude
 

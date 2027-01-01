@@ -129,7 +129,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#resili
 
 Article No. 381 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=381)
 
-**Posting this article on LinkedIn?** The cover is [resilience-when-the-workforce-includes-agents.jpg](banners/resilience-when-the-workforce-includes-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [resilience-when-the-workforce-includes-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/resilience-when-the-workforce-includes-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): Resilience when the workforce includes agents: what Synergy Six Degrees rates with OCRR, recovers with NeuShield and protects with Actifile
 

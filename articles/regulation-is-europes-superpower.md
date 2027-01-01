@@ -133,7 +133,7 @@ Agents & policy[This article as a graph →](graphs.md#regulation-is-europes-sup
 
 Article No. 563 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=563)
 
-**Posting this article on LinkedIn?** The cover is [regulation-is-europes-superpower.jpg](banners/regulation-is-europes-superpower.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [regulation-is-europes-superpower.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/regulation-is-europes-superpower.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): Regulation is Europe's superpower, and now it can scale: how agent cells could make NIS2, the CRA and the AI Act workable for every company
 

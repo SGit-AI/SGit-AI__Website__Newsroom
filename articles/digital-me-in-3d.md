@@ -129,7 +129,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#digital
 
 Article No. 670 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=670)
 
-**Posting this article on LinkedIn?** The cover is [digital-me-in-3d.jpg](banners/digital-me-in-3d.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [digital-me-in-3d.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/digital-me-in-3d.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Digital Me in 3D: a rotating body to rate from 0 to 10, every rating an encrypted entry in your Drive, built in two days by agents
 

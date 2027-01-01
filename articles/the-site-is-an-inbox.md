@@ -150,7 +150,7 @@ News & evidenceGraphs & knowledgeVaults & method[This article as a graph →](gr
 
 Article No. 82 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=82)
 
-**Posting this article on LinkedIn?** The cover is [the-site-is-an-inbox.jpg](banners/the-site-is-an-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-site-is-an-inbox.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-site-is-an-inbox.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): The site is an inbox: deciding before reading, marks that build the reader's own graph, and why I could not write this brief until the vault existed
 

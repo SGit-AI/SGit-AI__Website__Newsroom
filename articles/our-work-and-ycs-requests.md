@@ -138,7 +138,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#our
 
 Article No. 552 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=552)
 
-**Posting this article on LinkedIn?** The cover is [our-work-and-ycs-requests.jpg](banners/our-work-and-ycs-requests.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [our-work-and-ycs-requests.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/our-work-and-ycs-requests.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): Our work against Y Combinator's Fall 2026 Requests for Startups: two close fits, four partial, and why most are stronger as open source
 

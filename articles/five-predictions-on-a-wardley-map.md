@@ -153,7 +153,7 @@ News & evidence[This article as a graph →](graphs.md#five-predictions-on-a-war
 
 Article No. 646 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=646)
 
-**Posting this article on LinkedIn?** The cover is [five-predictions-on-a-wardley-map.jpg](banners/five-predictions-on-a-wardley-map.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [five-predictions-on-a-wardley-map.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/five-predictions-on-a-wardley-map.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Five predictions on a Wardley map: Markus Franz maps newsroom AI for 2027. I agree with four, and bet against accountability staying in Genesis
 

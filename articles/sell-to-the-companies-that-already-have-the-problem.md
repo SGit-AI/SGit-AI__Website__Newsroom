@@ -105,7 +105,7 @@ Startups & strategy[This article as a graph →](graphs.md#sell-to-the-companies
 
 Article No. 346 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=346)
 
-**Posting this article on LinkedIn?** The cover is [sell-to-the-companies-that-already-have-the-problem.jpg](banners/sell-to-the-companies-that-already-have-the-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sell-to-the-companies-that-already-have-the-problem.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sell-to-the-companies-that-already-have-the-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Sell to the companies that already have the problem: how Algarve Evolution can match businesses adopting AI with the region's service providers
 

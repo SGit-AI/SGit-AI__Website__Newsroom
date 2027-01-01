@@ -91,7 +91,7 @@ Startups & strategy[This article as a graph →](graphs.md#paying-the-sources)
 
 Article No. 477 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=477)
 
-**Posting this article on LinkedIn?** The cover is [paying-the-sources.jpg](banners/paying-the-sources.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [paying-the-sources.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/paying-the-sources.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): Paying the sources: the business model behind PrompTugal.news's data, a reader's money flowing back to the sources the reader actually read
 

@@ -171,7 +171,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#agents-are
 
 Article No. 704 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=704)
 
-**Posting this article on LinkedIn?** The cover is [agents-are-not-people.jpg](banners/agents-are-not-people.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agents-are-not-people.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agents-are-not-people.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Agents are not people: an agent is unobservable software, so its identity belongs with devices and software licences, tied to someone accountable
 

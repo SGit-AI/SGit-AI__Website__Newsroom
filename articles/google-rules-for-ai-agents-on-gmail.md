@@ -162,7 +162,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#google-rul
 
 Article No. 680 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=680)
 
-**Posting this article on LinkedIn?** The cover is [google-rules-for-ai-agents-on-gmail.jpg](banners/google-rules-for-ai-agents-on-gmail.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [google-rules-for-ai-agents-on-gmail.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/google-rules-for-ai-agents-on-gmail.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): Google's new rules for AI agents on Gmail: what the Addendum says, my own digital twin, the law, Google's record, and whether the terms go both ways
 

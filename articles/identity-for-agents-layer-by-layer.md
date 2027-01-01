@@ -116,7 +116,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#identity-f
 
 Article No. 422 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=422)
 
-**Posting this article on LinkedIn?** The cover is [identity-for-agents-layer-by-layer.jpg](banners/identity-for-agents-layer-by-layer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [identity-for-agents-layer-by-layer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/identity-for-agents-layer-by-layer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Identity for AI agents, layer by layer: how our agent teams answer every row of Maya Dotan's map of 190 projects, with a key per agent
 

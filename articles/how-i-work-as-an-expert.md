@@ -146,7 +146,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#how-i-
 
 Article No. 622 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=622)
 
-**Posting this article on LinkedIn?** The cover is [how-i-work-as-an-expert.jpg](banners/how-i-work-as-an-expert.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-i-work-as-an-expert.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-i-work-as-an-expert.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): How I work as an expert: public material only, no NDAs, everything under Creative Commons, and why expert networks should sell vaults and data rooms
 

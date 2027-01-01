@@ -131,7 +131,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-refund
 
 Article No. 615 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=615)
 
-**Posting this article on LinkedIn?** The cover is [the-refund-desk-proof.jpg](banners/the-refund-desk-proof.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-refund-desk-proof.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-refund-desk-proof.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): The refund desk, end to end: a proof of concept with Summit Cognitive, joining signed decision receipts with our licences to operate
 

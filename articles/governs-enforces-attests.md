@@ -121,7 +121,7 @@ Agents & policy[This article as a graph →](graphs.md#governs-enforces-attests)
 
 Article No. 214 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=214)
 
-**Posting this article on LinkedIn?** The cover is [governs-enforces-attests.jpg](banners/governs-enforces-attests.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [governs-enforces-attests.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/governs-enforces-attests.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (109 of 150 characters): Governs, enforces, attests: what an Agent Behaviour Policy does, the three levels at which its rules are kept
 

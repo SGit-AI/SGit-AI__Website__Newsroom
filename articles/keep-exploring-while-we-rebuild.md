@@ -111,7 +111,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#kee
 
 Article No. 603 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=603)
 
-**Posting this article on LinkedIn?** The cover is [keep-exploring-while-we-rebuild.jpg](banners/keep-exploring-while-we-rebuild.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [keep-exploring-while-we-rebuild.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/keep-exploring-while-we-rebuild.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Keep exploring while we rebuild: an app built with Claude, a 20K quote to clean it up, and why the handover should never stop the user
 

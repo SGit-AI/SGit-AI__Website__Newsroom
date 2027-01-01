@@ -142,7 +142,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#legal-
 
 Article No. 306 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=306)
 
-**Posting this article on LinkedIn?** The cover is [legal-on-demand-for-startups.jpg](banners/legal-on-demand-for-startups.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [legal-on-demand-for-startups.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/legal-on-demand-for-startups.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Legal on demand for startups: agent teams that do the reading, lawyers who sign, and a meter instead of a retainer
 

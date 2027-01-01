@@ -598,7 +598,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#a-secon
 
 Article No. 55 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=55)
 
-**Posting this article on LinkedIn?** The cover is [a-second-reader-the-agent-cannot-skip.jpg](banners/a-second-reader-the-agent-cannot-skip.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-second-reader-the-agent-cannot-skip.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-second-reader-the-agent-cannot-skip.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (88 of 150 characters): A second reader the agent cannot skip: how two wrong emails became a gate on every draft
 

@@ -97,7 +97,7 @@ Startups & strategy[This article as a graph →](graphs.md#one-commit-one-site-o
 
 Article No. 476 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=476)
 
-**Posting this article on LinkedIn?** The cover is [one-commit-one-site-one-owner.jpg](banners/one-commit-one-site-one-owner.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-commit-one-site-one-owner.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-commit-one-site-one-owner.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (106 of 150 characters): One commit, one site, one owner: the small change to the AgentiCCells site factory that unblocked the most
 

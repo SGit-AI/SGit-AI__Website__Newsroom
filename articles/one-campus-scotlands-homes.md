@@ -100,7 +100,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#one-cam
 
 Article No. 545 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=545)
 
-**Posting this article on LinkedIn?** The cover is [one-campus-scotlands-homes.jpg](banners/one-campus-scotlands-homes.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-campus-scotlands-homes.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-campus-scotlands-homes.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): One campus could use Scotland's household electricity: a planned 1 GW data-centre campus against every home in Scotland, what a young viewer asked us
 

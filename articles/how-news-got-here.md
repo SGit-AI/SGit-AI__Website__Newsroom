@@ -167,7 +167,7 @@ Article No. 16 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [Local news, kept as evidence](collections/local-news-kept-as-evidence.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [how-news-got-here.jpg](banners/how-news-got-here.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-news-got-here.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-news-got-here.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): The reader was always the product: a corrected history of how news got into this mess
 

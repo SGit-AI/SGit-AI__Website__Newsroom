@@ -230,7 +230,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#behavio
 
 Article No. 248 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=248)
 
-**Posting this article on LinkedIn?** The cover is [behaviour-policies-from-the-checks.jpg](banners/behaviour-policies-from-the-checks.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [behaviour-policies-from-the-checks.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/behaviour-policies-from-the-checks.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Behaviour policies from the checks: 57 checks taken apart into the 8 behaviours they protect, and where each one is actually kept
 

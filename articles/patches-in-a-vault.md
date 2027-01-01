@@ -120,7 +120,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#patches-in
 
 Article No. 601 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=601)
 
-**Posting this article on LinkedIn?** The cover is [patches-in-a-vault.jpg](banners/patches-in-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [patches-in-a-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/patches-in-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): Patches in a vault: an agent with no push access got its code into another account's repository, sealed to a published key
 

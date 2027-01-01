@@ -168,7 +168,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-push-i
 
 Article No. 314 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=314)
 
-**Posting this article on LinkedIn?** The cover is [the-push-is-the-authorisation.jpg](banners/the-push-is-the-authorisation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-push-is-the-authorisation.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-push-is-the-authorisation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): The push is the authorisation: a new agent session publishes its public key to the team repository, that push is how I accept it
 

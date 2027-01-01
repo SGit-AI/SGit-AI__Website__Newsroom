@@ -84,7 +84,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-bo
 
 Article No. 397 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=397)
 
-**Posting this article on LinkedIn?** The cover is [the-book-is-on-leanpub.jpg](banners/the-book-is-on-leanpub.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-book-is-on-leanpub.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-book-is-on-leanpub.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): One Human, Nine Agents, Nineteen Hours is on Leanpub: the book of the day nine AI agents and I built a talk, free to download, pay what you want
 

@@ -100,7 +100,7 @@ Agents & policy[This article as a graph →](graphs.md#the-showroom)
 
 Article No. 519 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=519)
 
-**Posting this article on LinkedIn?** The cover is [the-showroom.jpg](banners/the-showroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-showroom.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-showroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): The showroom: what the Sovereign Website hub shows after its first days, 33 live sites from one pipeline, people's portfolios with five designs each
 

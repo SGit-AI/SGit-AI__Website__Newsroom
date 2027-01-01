@@ -110,7 +110,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#patient
 
 Article No. 450 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=450)
 
-**Posting this article on LinkedIn?** The cover is [patient-vaults-answered.jpg](banners/patient-vaults-answered.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [patient-vaults-answered.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/patient-vaults-answered.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (138 of 150 characters): Patient vaults, answered point by point: the seven questions a healthcare team asked before putting any real patient data into sgit vaults
 

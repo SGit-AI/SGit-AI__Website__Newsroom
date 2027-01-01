@@ -99,7 +99,7 @@ Agents & policy[This article as a graph →](graphs.md#a-guide-born-in-a-storm)
 
 Article No. 471 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=471)
 
-**Posting this article on LinkedIn?** The cover is [a-guide-born-in-a-storm.jpg](banners/a-guide-born-in-a-storm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-guide-born-in-a-storm.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-guide-born-in-a-storm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): A guide born in a storm: when Storm Charles cancelled Web Summit's second day, the whole team built Lisbon Tech Fringe
 

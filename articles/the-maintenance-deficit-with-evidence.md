@@ -115,7 +115,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-ma
 
 Article No. 264 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=264)
 
-**Posting this article on LinkedIn?** The cover is [the-maintenance-deficit-with-evidence.jpg](banners/the-maintenance-deficit-with-evidence.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-maintenance-deficit-with-evidence.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-maintenance-deficit-with-evidence.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (136 of 150 characters): The maintenance deficit, with evidence: a follow-up to Dion Wiggins on why open source's business model fails the people who maintain it
 

@@ -161,7 +161,7 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 
 Article No. 591 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=591)
 
-**Posting this article on LinkedIn?** The cover is [memory-that-knows-what-changed.jpg](banners/memory-that-knows-what-changed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [memory-that-knows-what-changed.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/memory-that-knows-what-changed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Memory that knows what changed: past.dev debriefed, mapped onto our vaults, a benchmark to run, and a services delivery around it
 

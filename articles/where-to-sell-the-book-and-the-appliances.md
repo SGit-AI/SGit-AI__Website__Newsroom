@@ -97,7 +97,7 @@ Agents & policy[This article as a graph →](graphs.md#where-to-sell-the-book-an
 
 Article No. 506 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=506)
 
-**Posting this article on LinkedIn?** The cover is [where-to-sell-the-book-and-the-appliances.jpg](banners/where-to-sell-the-book-and-the-appliances.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [where-to-sell-the-book-and-the-appliances.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/where-to-sell-the-book-and-the-appliances.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): Where to sell the book and the appliances: a map of the places a UK author and maker can sell physical products, printed copies of One Human
 

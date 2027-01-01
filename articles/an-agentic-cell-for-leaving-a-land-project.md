@@ -249,7 +249,7 @@ Agents & policyStartups & strategyNews & evidence[This article as a graph →](g
 
 Article No. 696 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=696)
 
-**Posting this article on LinkedIn?** The cover is [an-agentic-cell-for-leaving-a-land-project.jpg](banners/an-agentic-cell-for-leaving-a-land-project.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-agentic-cell-for-leaving-a-land-project.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-agentic-cell-for-leaving-a-land-project.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): Leaving a shared plot of land in Portugal: an agentic cell that reads the law and prepares a co-owner for every meeting
 

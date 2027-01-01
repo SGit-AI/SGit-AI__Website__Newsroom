@@ -130,7 +130,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#the-hom
 
 Article No. 129 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=129)
 
-**Posting this article on LinkedIn?** The cover is [the-homepage-is-a-vault.jpg](banners/the-homepage-is-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-homepage-is-a-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-homepage-is-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): The homepage is a vault: a fresh edition every morning, every past homepage one commit away, served from plain files
 

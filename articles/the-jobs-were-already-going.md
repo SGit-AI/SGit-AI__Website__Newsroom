@@ -130,7 +130,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#the-jo
 
 Article No. 558 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=558)
 
-**Posting this article on LinkedIn?** The cover is [the-jobs-were-already-going.jpg](banners/the-jobs-were-already-going.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-jobs-were-already-going.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-jobs-were-already-going.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): The jobs were already going: journalism's decline started long before AI news tools, and paying by use, not by rent, could create work
 

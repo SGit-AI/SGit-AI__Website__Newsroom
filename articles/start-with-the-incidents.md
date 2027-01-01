@@ -188,7 +188,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#start-
 
 Article No. 743 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=743)
 
-**Posting this article on LinkedIn?** The cover is [start-with-the-incidents.jpg](banners/start-with-the-incidents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [start-with-the-incidents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/start-with-the-incidents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Start with the incidents: my answer to Mike Miller, who asked what a new CISO does first at a company of 400 people
 

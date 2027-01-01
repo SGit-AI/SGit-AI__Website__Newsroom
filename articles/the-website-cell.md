@@ -152,7 +152,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-we
 
 Article No. 464 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=464)
 
-**Posting this article on LinkedIn?** The cover is [the-website-cell.jpg](banners/the-website-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-website-cell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-website-cell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): The website cell: what we now sell, a GitHub repository fully set up with a live site on its own address, a CLAUDE.md and a behaviour policy
 

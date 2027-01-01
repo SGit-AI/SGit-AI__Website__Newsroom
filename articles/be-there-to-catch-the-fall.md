@@ -100,7 +100,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#be-the
 
 Article No. 689 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=689)
 
-**Posting this article on LinkedIn?** The cover is [be-there-to-catch-the-fall.jpg](banners/be-there-to-catch-the-fall.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [be-there-to-catch-the-fall.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/be-there-to-catch-the-fall.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Be there to catch the fall: Suno blocked two Mozart melodies as recordings, ACE Music made them from the score
 

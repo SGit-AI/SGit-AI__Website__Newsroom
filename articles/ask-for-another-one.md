@@ -167,7 +167,7 @@ Startups & strategy[This article as a graph →](graphs.md#ask-for-another-one)
 
 Article No. 565 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=565)
 
-**Posting this article on LinkedIn?** The cover is [ask-for-another-one.jpg](banners/ask-for-another-one.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ask-for-another-one.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ask-for-another-one.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): Will they ask for another one? From more than a hundred sovereign websites to the Factory, where every request ends in something a customer can hold
 

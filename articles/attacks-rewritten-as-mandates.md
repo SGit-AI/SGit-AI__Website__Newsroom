@@ -131,7 +131,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#attacks-re
 
 Article No. 108 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=108)
 
-**Posting this article on LinkedIn?** The cover is [attacks-rewritten-as-mandates.jpg](banners/attacks-rewritten-as-mandates.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [attacks-rewritten-as-mandates.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/attacks-rewritten-as-mandates.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Attacks rewritten as mandates: 28 supply-chain incidents, the column each one was missing, and why the next maintainer is an agent
 

@@ -116,7 +116,7 @@ Vaults & method[This article as a graph →](graphs.md#seven-vaults-one-method)
 
 Article No. 2 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=2)
 
-**Posting this article on LinkedIn?** The cover is [seven-vaults-one-method.jpg](banners/seven-vaults-one-method.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [seven-vaults-one-method.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/seven-vaults-one-method.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (24 of 150 characters): Seven vaults, one method
 

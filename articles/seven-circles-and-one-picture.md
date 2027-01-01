@@ -189,7 +189,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#seven-
 
 Article No. 775 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=775)
 
-**Posting this article on LinkedIn?** The cover is [seven-circles-and-one-picture.jpg](banners/seven-circles-and-one-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [seven-circles-and-one-picture.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/seven-circles-and-one-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Seven circles and one picture: where SGit Send sits now, who is good at each part, and what we already shipped
 

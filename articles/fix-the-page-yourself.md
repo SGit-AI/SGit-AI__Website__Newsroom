@@ -144,7 +144,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#fix
 
 Article No. 168 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=168)
 
-**Posting this article on LinkedIn?** The cover is [fix-the-page-yourself.jpg](banners/fix-the-page-yourself.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [fix-the-page-yourself.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/fix-the-page-yourself.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (104 of 150 characters): Fix the page yourself: the bookmarklet trick from my security days, a page API every site should publish
 

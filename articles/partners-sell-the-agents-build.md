@@ -151,7 +151,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#par
 
 Article No. 570 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=570)
 
-**Posting this article on LinkedIn?** The cover is [partners-sell-the-agents-build.jpg](banners/partners-sell-the-agents-build.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [partners-sell-the-agents-build.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/partners-sell-the-agents-build.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): Partners sell, the agents build: a film for creative agencies, and the same offer for freelancers and anyone who wants to earn from making websites
 

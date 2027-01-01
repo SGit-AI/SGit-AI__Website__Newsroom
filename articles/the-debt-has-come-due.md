@@ -160,7 +160,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#the
 
 Article No. 549 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=549)
 
-**Posting this article on LinkedIn?** The cover is [the-debt-has-come-due.jpg](banners/the-debt-has-come-due.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-debt-has-come-due.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-debt-has-come-due.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): The debt has come due: we rewarded features over non-functional requirements for decades, and AI is now finding what nobody paid to fix
 

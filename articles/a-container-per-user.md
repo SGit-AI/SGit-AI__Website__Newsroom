@@ -126,7 +126,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#a-conta
 
 Article No. 605 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=605)
 
-**Posting this article on LinkedIn?** The cover is [a-container-per-user.jpg](banners/a-container-per-user.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-container-per-user.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-container-per-user.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): A container per user, keys per user: authorisation by encryption, so a tricked process still cannot read anyone else's data
 

@@ -169,7 +169,7 @@ Agents & policy[This article as a graph →](graphs.md#three-policies-for-an-age
 
 Article No. 173 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=173)
 
-**Posting this article on LinkedIn?** The cover is [three-policies-for-an-agent.jpg](banners/three-policies-for-an-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [three-policies-for-an-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/three-policies-for-an-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Three policies for an agent: behaviour says what it may do, decision says who chooses, workflow says in what order
 

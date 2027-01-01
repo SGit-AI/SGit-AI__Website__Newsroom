@@ -108,7 +108,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#every-
 
 Article No. 400 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=400)
 
-**Posting this article on LinkedIn?** The cover is [every-hour-is-twenty-years.jpg](banners/every-hour-is-twenty-years.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-hour-is-twenty-years.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-hour-is-twenty-years.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Every hour is twenty years: the human behind Know the Reach, and why making a song and its video with AI made them more Silvio Switha's, not less
 

@@ -107,7 +107,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#wha
 
 Article No. 96 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=96)
 
-**Posting this article on LinkedIn?** The cover is [what-open-source-is-and-is-not.jpg](banners/what-open-source-is-and-is-not.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-open-source-is-and-is-not.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-open-source-is-and-is-not.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): What open source is, and what it is not: six misconceptions, a little history, and why the point is that nobody can lock you in
 

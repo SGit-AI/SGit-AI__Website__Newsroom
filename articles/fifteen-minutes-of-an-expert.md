@@ -83,7 +83,7 @@ Agents & policy[This article as a graph →](graphs.md#fifteen-minutes-of-an-exp
 
 Article No. 510 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=510)
 
-**Posting this article on LinkedIn?** The cover is [fifteen-minutes-of-an-expert.jpg](banners/fifteen-minutes-of-an-expert.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [fifteen-minutes-of-an-expert.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/fifteen-minutes-of-an-expert.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): Fifteen minutes of an expert: how agents make a short review by someone with twenty years in a field worth acting on
 

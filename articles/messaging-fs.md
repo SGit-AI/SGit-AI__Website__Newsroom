@@ -227,7 +227,7 @@ Vaults & method[This article as a graph →](graphs.md#messaging-fs)
 
 Article No. 235 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=235)
 
-**Posting this article on LinkedIn?** The cover is [messaging-fs.jpg](banners/messaging-fs.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [messaging-fs.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/messaging-fs.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (82 of 150 characters): Messaging-FS: an encrypted messenger between vaults, built on append lanes and PKI
 

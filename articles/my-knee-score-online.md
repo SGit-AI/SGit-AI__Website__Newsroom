@@ -93,7 +93,7 @@ Startups & strategy[This article as a graph →](graphs.md#my-knee-score-online)
 
 Article No. 640 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=640)
 
-**Posting this article on LinkedIn?** The cover is [my-knee-score-online.jpg](banners/my-knee-score-online.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [my-knee-score-online.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/my-knee-score-online.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): My Knee Score comes online: a questionnaire, a 3D knee and a daily record the patient owns, with no doctor connection in phase one
 

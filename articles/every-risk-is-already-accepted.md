@@ -228,7 +228,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#every-r
 
 Article No. 13 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=13)
 
-**Posting this article on LinkedIn?** The cover is [every-risk-is-already-accepted.jpg](banners/every-risk-is-already-accepted.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-risk-is-already-accepted.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-risk-is-already-accepted.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (79 of 150 characters): Every risk is already accepted. The only question is by whom, and for how long.
 

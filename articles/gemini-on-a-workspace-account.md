@@ -159,7 +159,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#gemini
 
 Article No. 668 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=668)
 
-**Posting this article on LinkedIn?** The cover is [gemini-on-a-workspace-account.jpg](banners/gemini-on-a-workspace-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [gemini-on-a-workspace-account.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/gemini-on-a-workspace-account.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (106 of 150 characters): Gemini on a Workspace account: six cloud routes to Neon and Antigravity, the dead ends, and where to start
 

@@ -151,7 +151,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#the-lab
 
 Article No. 769 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=769)
 
-**Posting this article on LinkedIn?** The cover is [the-label-and-the-parcel.jpg](banners/the-label-and-the-parcel.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-label-and-the-parcel.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-label-and-the-parcel.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (104 of 150 characters): The label and the parcel: one picture that says what is in it, who approved it, and has the files inside
 

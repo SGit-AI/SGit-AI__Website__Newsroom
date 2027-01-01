@@ -115,7 +115,7 @@ Agents & policy[This article as a graph →](graphs.md#your-website-from-a-vault
 
 Article No. 497 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=497)
 
-**Posting this article on LinkedIn?** The cover is [your-website-from-a-vault.jpg](banners/your-website-from-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [your-website-from-a-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/your-website-from-a-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): Your website, from a vault: how to show someone five versions of their own website without publishing anything
 

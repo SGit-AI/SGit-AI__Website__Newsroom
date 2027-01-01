@@ -114,7 +114,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#rc2-go
 
 Article No. 387 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=387)
 
-**Posting this article on LinkedIn?** The cover is [rc2-goes-to-print.jpg](banners/rc2-goes-to-print.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [rc2-goes-to-print.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/rc2-goes-to-print.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): The book is printed: RC2 of One Human, Nine Agents, Nineteen Hours as two A4 review copies from Prontaprint Chiswick
 

@@ -194,7 +194,7 @@ Startups & strategyAgents & policyVaults & method[This article as a graph →](g
 
 Article No. 788 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=788)
 
-**Posting this article on LinkedIn?** The cover is [wrapped-2026.jpg](banners/wrapped-2026.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [wrapped-2026.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/wrapped-2026.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (80 of 150 characters): Wrapped 2026: from one encrypted file to teams of agents, in numbers and in maps
 

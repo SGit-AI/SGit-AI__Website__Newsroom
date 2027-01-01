@@ -158,7 +158,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-w
 
 Article No. 440 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=440)
 
-**Posting this article on LinkedIn?** The cover is [a-website-that-is-her.jpg](banners/a-website-that-is-her.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-website-that-is-her.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-website-that-is-her.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): A website that is her: how Yiheng Wang's site was made in three passes in one evening, by the site factory, five design agents and then her own agent
 

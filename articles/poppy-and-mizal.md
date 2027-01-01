@@ -151,7 +151,7 @@ Agents & policyNews & evidenceStartups & strategy[This article as a graph →](g
 
 Article No. 706 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=706)
 
-**Posting this article on LinkedIn?** The cover is [poppy-and-mizal.jpg](banners/poppy-and-mizal.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [poppy-and-mizal.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/poppy-and-mizal.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): Poppy and Mizal: a debrief on the Personal Agent Protocol, the company bringing it to newsrooms, and six ways our work could fit
 

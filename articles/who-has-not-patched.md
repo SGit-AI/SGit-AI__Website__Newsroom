@@ -108,7 +108,7 @@ No other article links here yet.
 
 Article No. 305 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=305)
 
-**Posting this article on LinkedIn?** The cover is [who-has-not-patched.jpg](banners/who-has-not-patched.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-has-not-patched.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-has-not-patched.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): Who has not patched? How good the "unpatched" numbers for php2shell are, what makes a website actually vulnerable
 

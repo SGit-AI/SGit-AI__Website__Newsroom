@@ -133,7 +133,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#sto
 
 Article No. 712 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=712)
 
-**Posting this article on LinkedIn?** The cover is [storage-you-sign-in-with.jpg](banners/storage-you-sign-in-with.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [storage-you-sign-in-with.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/storage-you-sign-in-with.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Which cloud drives let a browser app sign in, store an encrypted file and share it, with no server of ours: eleven providers tested
 

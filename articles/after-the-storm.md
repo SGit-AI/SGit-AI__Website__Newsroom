@@ -119,7 +119,7 @@ Agents & policy[This article as a graph →](graphs.md#after-the-storm)
 
 Article No. 463 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=463)
 
-**Posting this article on LinkedIn?** The cover is [after-the-storm.jpg](banners/after-the-storm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [after-the-storm.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/after-the-storm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (112 of 150 characters): After the storm: Storm Charles, part two, how a site built in a night kept growing the next day by spoken briefs
 

@@ -92,7 +92,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#patch-
 
 Article No. 274 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=274)
 
-**Posting this article on LinkedIn?** The cover is [patch-for-breakfast.jpg](banners/patch-for-breakfast.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [patch-for-breakfast.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/patch-for-breakfast.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Patch for breakfast: nobody refuses to patch because they want to, a patch is surgery without tests and a pipeline
 

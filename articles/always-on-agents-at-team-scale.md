@@ -158,7 +158,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#always-on-
 
 Article No. 401 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=401)
 
-**Posting this article on LinkedIn?** The cover is [always-on-agents-at-team-scale.jpg](banners/always-on-agents-at-team-scale.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [always-on-agents-at-team-scale.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/always-on-agents-at-team-scale.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (94 of 150 characters): Always-on agents at team scale: Anthropic's five primitives for an agent that sleeps and wakes
 

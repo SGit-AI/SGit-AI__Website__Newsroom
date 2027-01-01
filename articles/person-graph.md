@@ -118,7 +118,7 @@ Agents & policy[This article as a graph →](graphs.md#person-graph)
 
 Article No. 528 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=528)
 
-**Posting this article on LinkedIn?** The cover is [person-graph.jpg](banners/person-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [person-graph.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/person-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (117 of 150 characters): Person Graph: one picture of what we have been building, people and their agents with their own keys and repositories
 

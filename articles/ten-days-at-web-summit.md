@@ -164,7 +164,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#ten-da
 
 Article No. 395 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=395)
 
-**Posting this article on LinkedIn?** The cover is [ten-days-at-web-summit.jpg](banners/ten-days-at-web-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ten-days-at-web-summit.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ten-days-at-web-summit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (103 of 150 characters): Ten days at Web Summit: what six people and around 250 agents built between 3 and 13 November, in order
 

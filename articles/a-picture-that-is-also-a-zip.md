@@ -190,7 +190,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-pictu
 
 Article No. 767 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=767)
 
-**Posting this article on LinkedIn?** The cover is [a-picture-that-is-also-a-zip.jpg](banners/a-picture-that-is-also-a-zip.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-picture-that-is-also-a-zip.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-picture-that-is-also-a-zip.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (98 of 150 characters): A picture that is also a ZIP: we put Shakespeare in a JPEG again, and tried it with 15 ZIP readers
 

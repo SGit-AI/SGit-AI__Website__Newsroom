@@ -133,7 +133,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-skill-is
 
 Article No. 779 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=779)
 
-**Posting this article on LinkedIn?** The cover is [a-skill-is-a-picture.jpg](banners/a-skill-is-a-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-skill-is-a-picture.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-skill-is-a-picture.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (93 of 150 characters): A skill is a picture: version, review and signature in one file that you can drop into a chat
 

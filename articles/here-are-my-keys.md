@@ -259,7 +259,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#here-are-m
 
 Article No. 755 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=755)
 
-**Posting this article on LinkedIn?** The cover is [here-are-my-keys.jpg](banners/here-are-my-keys.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [here-are-my-keys.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/here-are-my-keys.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable
 

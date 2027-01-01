@@ -123,7 +123,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#assume-the
 
 Article No. 559 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=559)
 
-**Posting this article on LinkedIn?** The cover is [assume-they-get-in.jpg](banners/assume-they-get-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [assume-they-get-in.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/assume-they-get-in.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Assume they get in: what an AI agent's exposed credentials could unlock, and how we design our agents so the answer is very little
 

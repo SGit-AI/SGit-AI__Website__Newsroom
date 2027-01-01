@@ -109,7 +109,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#our-co
 
 Article No. 457 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=457)
 
-**Posting this article on LinkedIn?** The cover is [our-companies-and-uth.jpg](banners/our-companies-and-uth.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [our-companies-and-uth.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/our-companies-and-uth.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (73 of 150 characters): Our companies and UTH: each company, technology and website we have built
 

@@ -174,7 +174,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#a-r
 
 Article No. 74 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=74)
 
-**Posting this article on LinkedIn?** The cover is [a-reading-list-in-a-link.jpg](banners/a-reading-list-in-a-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-reading-list-in-a-link.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-reading-list-in-a-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): From me to you, in a link: a personal reading list, two briefs to build and use it, and the loop that makes it a day's work
 

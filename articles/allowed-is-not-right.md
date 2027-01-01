@@ -172,7 +172,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#allowed-is
 
 Article No. 175 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=175)
 
-**Posting this article on LinkedIn?** The cover is [allowed-is-not-right.jpg](banners/allowed-is-not-right.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [allowed-is-not-right.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/allowed-is-not-right.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (103 of 150 characters): Allowed is not right: an answer to Ashish Rajan's Northstar, with three policies and a twin you can run
 

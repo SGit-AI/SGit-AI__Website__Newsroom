@@ -141,7 +141,7 @@ Agents & policy[This article as a graph →](graphs.md#a-trusted-brand-is-a-reco
 
 Article No. 650 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=650)
 
-**Posting this article on LinkedIn?** The cover is [a-trusted-brand-is-a-record.jpg](banners/a-trusted-brand-is-a-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-trusted-brand-is-a-record.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-trusted-brand-is-a-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): A trusted brand is a record: a friend says only trusted news brands will do well, and how we help build trust anyone can check
 

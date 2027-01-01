@@ -215,7 +215,7 @@ Agents & policyVaults & methodStartups & strategy[This article as a graph →](g
 
 Article No. 671 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=671)
 
-**Posting this article on LinkedIn?** The cover is [a-crm-in-nine-views.jpg](banners/a-crm-in-nine-views.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-crm-in-nine-views.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-crm-in-nine-views.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): A CRM in nine views: mockups of a CRM whose data is a vault of files, from issues and boards to a record, a canvas and a graph
 

@@ -133,7 +133,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#our-own-ev
 
 Article No. 800 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=800)
 
-**Posting this article on LinkedIn?** The cover is [our-own-evals.jpg](banners/our-own-evals.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [our-own-evals.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/our-own-evals.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): 16 cases, three models, and one sentence to change: our first evals for a behaviour policy
 

@@ -403,7 +403,7 @@ Article No. 45 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [How agents decide, and when they stop](collections/how-agents-decide.md) collection, 6 articles
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [hope-or-enforcement.jpg](banners/hope-or-enforcement.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [hope-or-enforcement.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/hope-or-enforcement.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): Hope or enforcement: one customer service agent, three designs, and who keeps each promise
 

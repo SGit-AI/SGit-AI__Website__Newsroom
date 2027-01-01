@@ -150,7 +150,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#web-su
 
 Article No. 332 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=332)
 
-**Posting this article on LinkedIn?** The cover is [web-summit-team-brief.jpg](banners/web-summit-team-brief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [web-summit-team-brief.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/web-summit-team-brief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): A brief for the Web Summit team: an event site run by an ephemeral agent team, built from this week's template
 

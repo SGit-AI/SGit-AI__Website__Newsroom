@@ -112,7 +112,7 @@ Graphs & knowledgeSite & engineering[This article as a graph →](graphs.md#sear
 
 Article No. 185 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=185)
 
-**Posting this article on LinkedIn?** The cover is [search-as-navigation.jpg](banners/search-as-navigation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [search-as-navigation.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/search-as-navigation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (107 of 150 characters): Search as navigation: walking the newsroom's graph with no model, and why a clean graph should beat vectors
 

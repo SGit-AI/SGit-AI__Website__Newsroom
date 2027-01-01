@@ -97,7 +97,7 @@ Agents & policy[This article as a graph →](graphs.md#who-owns-the-record)
 
 Article No. 557 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=557)
 
-**Posting this article on LinkedIn?** The cover is [who-owns-the-record.jpg](banners/who-owns-the-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-owns-the-record.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-owns-the-record.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): Who owns the record: why a kill switch cannot stop a valid workflow acting on a tampered record, and why the answer is a signed mandate
 

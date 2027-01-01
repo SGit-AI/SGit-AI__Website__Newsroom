@@ -170,7 +170,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#security-t
 
 Article No. 762 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=762)
 
-**Posting this article on LinkedIn?** The cover is [security-that-people-can-use.jpg](banners/security-that-people-can-use.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [security-that-people-can-use.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/security-that-people-can-use.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (99 of 150 characters): Security that people can use: a secret looks just like the lunch menu, and that is a design problem
 

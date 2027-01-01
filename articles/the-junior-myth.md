@@ -216,7 +216,7 @@ Startups & strategyNews & evidenceAgents & policy[This article as a graph →](g
 
 Article No. 714 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=714)
 
-**Posting this article on LinkedIn?** The cover is [the-junior-myth.jpg](banners/the-junior-myth.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-junior-myth.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-junior-myth.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): The junior myth: AI does not remove the entry-level job, it makes it worth having, and some companies are hiring more juniors because of it
 

@@ -132,7 +132,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#markdow
 
 Article No. 610 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=610)
 
-**Posting this article on LinkedIn?** The cover is [markdown-is-compression-you-control.jpg](banners/markdown-is-compression-you-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [markdown-is-compression-you-control.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/markdown-is-compression-you-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): Markdown or raw text to save tokens? On our own files the format moves the count about 15%; what you choose to keep moves it 20 times
 

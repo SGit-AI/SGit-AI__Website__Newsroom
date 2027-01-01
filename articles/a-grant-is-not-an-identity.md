@@ -122,7 +122,7 @@ Agents & policy[This article as a graph →](graphs.md#a-grant-is-not-an-identit
 
 Article No. 659 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=659)
 
-**Posting this article on LinkedIn?** The cover is [a-grant-is-not-an-identity.jpg](banners/a-grant-is-not-an-identity.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-grant-is-not-an-identity.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-grant-is-not-an-identity.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): A grant is not an identity: a debrief on the Workload Authorization Grant Claude issues to agents, and a brief for our agents on how to adopt it
 

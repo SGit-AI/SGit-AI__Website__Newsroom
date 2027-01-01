@@ -99,7 +99,7 @@ Agents & policy[This article as a graph →](graphs.md#a-factory-that-films-its-
 
 Article No. 474 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=474)
 
-**Posting this article on LinkedIn?** The cover is [a-factory-that-films-its-work.jpg](banners/a-factory-that-films-its-work.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-factory-that-films-its-work.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-factory-that-films-its-work.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): A factory that films its work: a review of ESF, Mitko Vasilev's open-source Engineering Software Factory, one task into one microVM, one agent
 

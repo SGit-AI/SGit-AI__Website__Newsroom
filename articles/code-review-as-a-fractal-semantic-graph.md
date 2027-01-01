@@ -215,7 +215,7 @@ Article No. 23 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [The week to 7 October: the agent team, written up from the inside](desk/the-week-to-7-october.md) the week, 2026-10-07
 
-**Posting this article on LinkedIn?** The cover is [code-review-as-a-fractal-semantic-graph.jpg](banners/code-review-as-a-fractal-semantic-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [code-review-as-a-fractal-semantic-graph.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/code-review-as-a-fractal-semantic-graph.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): Code review as a fractal semantic graph: source code is already one, and the review should read every layer of it
 

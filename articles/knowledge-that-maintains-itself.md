@@ -121,7 +121,7 @@ Graphs & knowledgeVaults & method[This article as a graph →](graphs.md#knowled
 
 Article No. 113 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=113)
 
-**Posting this article on LinkedIn?** The cover is [knowledge-that-maintains-itself.jpg](banners/knowledge-that-maintains-itself.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [knowledge-that-maintains-itself.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/knowledge-that-maintains-itself.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Knowledge that maintains itself: semantic graphs for an organisation's policies and internal knowledge, briefing people and agents from the graph
 

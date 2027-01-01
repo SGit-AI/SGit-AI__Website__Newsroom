@@ -171,7 +171,7 @@ Agents & policy[This article as a graph →](graphs.md#approve-at-altitude)
 
 Article No. 170 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=170)
 
-**Posting this article on LinkedIn?** The cover is [approve-at-altitude.jpg](banners/approve-at-altitude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [approve-at-altitude.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/approve-at-altitude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): Approve at altitude: decisions at every level, from strategy to one agent's step, where each level may narrow the one above and never widen it
 

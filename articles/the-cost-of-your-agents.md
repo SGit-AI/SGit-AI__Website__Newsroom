@@ -123,7 +123,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-co
 
 Article No. 376 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=376)
 
-**Posting this article on LinkedIn?** The cover is [the-cost-of-your-agents.jpg](banners/the-cost-of-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-cost-of-your-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-cost-of-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (150 of 150 characters): The cost of your agents: a RiskMandate partner integration, where a company that reads agent logs and token spend meets the behaviour policy that says
 

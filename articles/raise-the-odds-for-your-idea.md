@@ -141,7 +141,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#raise-
 
 Article No. 700 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=700)
 
-**Posting this article on LinkedIn?** The cover is [raise-the-odds-for-your-idea.jpg](banners/raise-the-odds-for-your-idea.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [raise-the-odds-for-your-idea.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/raise-the-odds-for-your-idea.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): Raise the odds for your idea: openness to find the audience and the people, and a ledger to tell whether it is you or the idea
 

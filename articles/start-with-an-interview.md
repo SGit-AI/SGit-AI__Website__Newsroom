@@ -131,7 +131,7 @@ Startups & strategy[This article as a graph →](graphs.md#start-with-an-intervi
 
 Article No. 469 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=469)
 
-**Posting this article on LinkedIn?** The cover is [start-with-an-interview.jpg](banners/start-with-an-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [start-with-an-interview.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/start-with-an-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Start with an interview: how someone goes from "I want to try it" to editing their own site with Claude, by being interviewed by Claude first
 

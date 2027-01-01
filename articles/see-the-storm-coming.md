@@ -152,7 +152,7 @@ Agents & policy[This article as a graph →](graphs.md#see-the-storm-coming)
 
 Article No. 566 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=566)
 
-**Posting this article on LinkedIn?** The cover is [see-the-storm-coming.jpg](banners/see-the-storm-coming.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [see-the-storm-coming.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/see-the-storm-coming.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): See the storm coming: potential impact should be a forecast, and the major incident is the one that hits you without warning
 

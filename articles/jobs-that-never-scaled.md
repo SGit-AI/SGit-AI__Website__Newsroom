@@ -187,7 +187,7 @@ Startups & strategy[This article as a graph →](graphs.md#jobs-that-never-scale
 
 Article No. 238 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=238)
 
-**Posting this article on LinkedIn?** The cover is [jobs-that-never-scaled.jpg](banners/jobs-that-never-scaled.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [jobs-that-never-scaled.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/jobs-that-never-scaled.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (107 of 150 characters): The jobs that never scaled: on-demand expertise, the work before and after the meeting, and why a historian
 

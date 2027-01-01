@@ -165,7 +165,7 @@ Vaults & methodNews & evidenceAgents & policy[This article as a graph →](graph
 
 Article No. 80 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=80)
 
-**Posting this article on LinkedIn?** The cover is [two-agents-one-vault.jpg](banners/two-agents-one-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [two-agents-one-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/two-agents-one-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Two agents, one vault: the Industry Wire is written into an encrypted vault by one agent and drawn by newsroom.sgit.ai, which holds only the read key
 

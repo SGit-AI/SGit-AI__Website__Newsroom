@@ -1,0 +1,118 @@
+{
+ "slug": "rewriting-3700-pages-to-publish-two",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 125,
+   "line": "This newsroom has about 800 articles and a repository…",
+   "para": "This newsroom has about 800 articles and a repository that is far too large. I asked for the numbers, and they are crazy: to publish two articles today, we changed 3,701 pages that were already there, and in 3,564 of them the only news was a version number and a new month in the menu.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 132,
+   "line": "Make room first, then move.",
+   "para": "The version number in every page makes each release rewrite the site. The new repository has the same functionality and cleaner code.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "explorer",
+   "label": "It was right to build it like this",
+   "words": 112,
+   "line": "It was right to build it like this.",
+   "para": "About 800 articles and 800 releases in four months, as Explorers. Now the code needs the next phase.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "numbers",
+   "label": "The numbers",
+   "words": 208,
+   "line": "HTML is half of the history.",
+   "para": "1.6 million versions of 3,733 pages. The site is at the 1 GB limit of GitHub Pages, and all videos together are 0.6 MB.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "two",
+   "label": "Two articles, 3,701 pages",
+   "words": 144,
+   "line": "3,564 pages changed for nothing.",
+   "para": "The version number and one new line in the menu. Only 137 old pages had something new for the reader.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "build",
+   "label": "31 minutes, and where they go",
+   "words": 121,
+   "line": "The same pages, three times.",
+   "para": "18 of the 31 minutes go into it. In October each of these builds took 80 seconds.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "devops",
+   "label": "I asked somebody who has done this",
+   "words": 265,
+   "line": "It was the waiting, and not the tests.",
+   "para": "The DevOps agent of SGit Send shared what worked there, and what not to copy.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "markdown",
+   "label": "Where it changed the plan",
+   "words": 278,
+   "line": "The words go in at build time.",
+   "para": "My idea was that the browser loads the Markdown. The DevOps agent would put the words in the HTML, which also helps search. All the articles took 0.6 seconds, so we do it at build time.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "new",
+   "label": "What the new repository looks like",
+   "words": 192,
+   "line": "A few parts, each with its own pace.",
+   "para": "Articles, a newsroom API, a UI API with components, demos, and pictures in a vault.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "same",
+   "label": "The same newsroom, page by page",
+   "words": 114,
+   "line": "One to one, and a program proves it.",
+   "para": "The list of addresses comes from the live site, and the comparison has to fail when something is taken out.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "order",
+   "label": "The order that we recommend",
+   "words": 308,
+   "line": "Six steps, and the first one is done.",
+   "para": "Pictures once and the version out of the pages. Then the comparison, the new site, the switch and the archive.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "after",
+   "label": "And after that?",
+   "words": 98,
+   "line": "Ideas for later.",
+   "para": "Dates in the addresses, a site per year, release notes as data, and a newsroom that somebody else runs.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "yours",
+   "label": "What to take from this",
+   "words": 92,
+   "line": "Know what one release adds.",
+   "para": "When the part of the machine grows faster than what people write, take it out early.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 145,
+   "line": "Our repository, one release, and eight answers.",
+   "para": "Measured on 1 January 2027.",
+   "by": "newsroom.writer"
+  }
+ ]
+}

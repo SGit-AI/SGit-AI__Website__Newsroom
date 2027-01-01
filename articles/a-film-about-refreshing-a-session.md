@@ -122,7 +122,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#a-film-
 
 Article No. 538 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=538)
 
-**Posting this article on LinkedIn?** The cover is [a-film-about-refreshing-a-session.jpg](banners/a-film-about-refreshing-a-session.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-film-about-refreshing-a-session.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-film-about-refreshing-a-session.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (150 of 150 characters): How we refresh a session, the film: a long agent session handed to a fresh one with 86% less to re-read, and the film made in one day by an agile cell
 

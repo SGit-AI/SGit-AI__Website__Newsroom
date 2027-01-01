@@ -137,7 +137,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#web-su
 
 Article No. 337 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=337)
 
-**Posting this article on LinkedIn?** The cover is [web-summit-humans-and-their-agents.jpg](banners/web-summit-humans-and-their-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [web-summit-humans-and-their-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/web-summit-humans-and-their-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (99 of 150 characters): The Web Summit team, part two: seven people, each with their own agent, a designer with little time
 

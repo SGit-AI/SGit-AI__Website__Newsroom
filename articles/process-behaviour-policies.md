@@ -142,7 +142,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#proces
 
 Article No. 276 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=276)
 
-**Posting this article on LinkedIn?** The cover is [process-behaviour-policies.jpg](banners/process-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [process-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/process-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): Process behaviour policies: the most locked-down Linux process we could build inside Claude's own cloud container, derived from one traced run
 

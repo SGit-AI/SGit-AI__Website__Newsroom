@@ -154,7 +154,7 @@ News & evidence[This article as a graph →](graphs.md#the-evidence-behind-four-
 
 Article No. 301 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=301)
 
-**Posting this article on LinkedIn?** The cover is [the-evidence-behind-four-days.jpg](banners/the-evidence-behind-four-days.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-evidence-behind-four-days.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-evidence-behind-four-days.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): The evidence behind four days: Jeremiah Grossman's php2shell post, checked claim by claim against the data, with the provenance and the graphs
 

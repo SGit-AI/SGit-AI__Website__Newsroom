@@ -173,7 +173,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#the-tw
 
 Article No. 614 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=614)
 
-**Posting this article on LinkedIn?** The cover is [the-twenty-pound-fee.jpg](banners/the-twenty-pound-fee.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-twenty-pound-fee.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-twenty-pound-fee.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): The £20 fee: £300 a month, about £15 a use, two years, and three small charges that lost a loyal customer. A fine should change behaviour
 

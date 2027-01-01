@@ -119,7 +119,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#not
 
 Article No. 95 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=95)
 
-**Posting this article on LinkedIn?** The cover is [not-a-straight-line.jpg](banners/not-a-straight-line.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [not-a-straight-line.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/not-a-straight-line.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (109 of 150 characters): Not a straight line: working for RiskMandate by working on the newsroom, and why the thinking is never wasted
 

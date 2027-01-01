@@ -130,7 +130,7 @@ Startups & strategyGraphs & knowledge[This article as a graph →](graphs.md#the
 
 Article No. 698 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=698)
 
-**Posting this article on LinkedIn?** The cover is [the-zen-of-knowing-the-rules.jpg](banners/the-zen-of-knowing-the-rules.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-zen-of-knowing-the-rules.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-zen-of-knowing-the-rules.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): The calm of knowing the rules: model the system, replay it, and stop being surprised by what it was built to do
 

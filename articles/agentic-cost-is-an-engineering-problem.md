@@ -131,7 +131,7 @@ Startups & strategyAgents & policyVaults & method[This article as a graph →](g
 
 Article No. 88 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=88)
 
-**Posting this article on LinkedIn?** The cover is [agentic-cost-is-an-engineering-problem.jpg](banners/agentic-cost-is-an-engineering-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agentic-cost-is-an-engineering-problem.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agentic-cost-is-an-engineering-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): Agentic cost is an engineering problem: a business plan for a service that reads the logs a company already has and finds the money
 

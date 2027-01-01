@@ -158,7 +158,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#my-
 
 Article No. 682 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=682)
 
-**Posting this article on LinkedIn?** The cover is [my-knee-score-next-steps.jpg](banners/my-knee-score-next-steps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [my-knee-score-next-steps.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/my-knee-score-next-steps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (150 of 150 characters): My Knee Score, the next steps: from SGit vaults to Google sign-in and Drive, the experience as the next problem, and a go-to-market of people using it
 

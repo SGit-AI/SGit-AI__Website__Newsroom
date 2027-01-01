@@ -138,7 +138,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#aws-fro
 
 Article No. 574 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=574)
 
-**Posting this article on LinkedIn?** The cover is [aws-from-a-browser.jpg](banners/aws-from-a-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [aws-from-a-browser.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/aws-from-a-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): AWS from a browser: a progress report on our AWS site, where a Google sign-in gets small short-lived roles and every change is a plan you approve
 

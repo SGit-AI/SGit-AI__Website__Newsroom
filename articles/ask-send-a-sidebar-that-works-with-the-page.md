@@ -246,7 +246,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#ask-send-a
 
 Article No. 781 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=781)
 
-**Posting this article on LinkedIn?** The cover is [ask-send-a-sidebar-that-works-with-the-page.jpg](banners/ask-send-a-sidebar-that-works-with-the-page.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ask-send-a-sidebar-that-works-with-the-page.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ask-send-a-sidebar-that-works-with-the-page.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (78 of 150 characters): Ask Send, a brief for a sidebar that answers questions and works with the page
 

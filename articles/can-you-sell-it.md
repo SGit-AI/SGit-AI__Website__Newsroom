@@ -116,7 +116,7 @@ Startups & strategy[This article as a graph →](graphs.md#can-you-sell-it)
 
 Article No. 207 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=207)
 
-**Posting this article on LinkedIn?** The cover is [can-you-sell-it.jpg](banners/can-you-sell-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [can-you-sell-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/can-you-sell-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Can you sell it? Start selling what you have, however rough it is, because the point is not to sell, it is to learn
 

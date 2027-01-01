@@ -129,7 +129,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-teams-
 
 Article No. 398 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=398)
 
-**Posting this article on LinkedIn?** The cover is [the-teams-operating-system.jpg](banners/the-teams-operating-system.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-teams-operating-system.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-teams-operating-system.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): The team's operating system: web-summit.sgit.ai, the one site where six people and their agents ran Web Summit
 

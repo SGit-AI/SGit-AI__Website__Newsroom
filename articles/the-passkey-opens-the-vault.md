@@ -289,7 +289,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#the-pas
 
 Article No. 77 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=77)
 
-**Posting this article on LinkedIn?** The cover is [the-passkey-opens-the-vault.jpg](banners/the-passkey-opens-the-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-passkey-opens-the-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-passkey-opens-the-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (98 of 150 characters): The passkey opens the vault: a door per path, a master vault for every user, and no server of ours
 

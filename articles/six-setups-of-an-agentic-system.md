@@ -104,7 +104,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#six-set
 
 Article No. 408 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=408)
 
-**Posting this article on LinkedIn?** The cover is [six-setups-of-an-agentic-system.jpg](banners/six-setups-of-an-agentic-system.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [six-setups-of-an-agentic-system.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/six-setups-of-an-agentic-system.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Six setups of an agentic system: from a single task to one agent, sub-agents, several sessions, a conductor and its team
 

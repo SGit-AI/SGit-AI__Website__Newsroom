@@ -238,7 +238,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#the-record
 
 Article No. 734 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=734)
 
-**Posting this article on LinkedIn?** The cover is [the-record-behind-a-rule.jpg](banners/the-record-behind-a-rule.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-record-behind-a-rule.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-record-behind-a-rule.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): The record behind a rule: what an insurer would want to see when an editor's correction becomes a rule for an agent
 

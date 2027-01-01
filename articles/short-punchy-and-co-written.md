@@ -92,7 +92,7 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#short-p
 
 Article No. 203 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=203)
 
-**Posting this article on LinkedIn?** The cover is [short-punchy-and-co-written.jpg](banners/short-punchy-and-co-written.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [short-punchy-and-co-written.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/short-punchy-and-co-written.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): Short, punchy, and co-written with Claude: what Generation Z Developers (AI edition) has to be, and how we show it is not AI slop
 

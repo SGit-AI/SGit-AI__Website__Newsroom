@@ -124,7 +124,7 @@ Agents & policy[This article as a graph →](graphs.md#the-launch-plan-in-eleven
 
 Article No. 502 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=502)
 
-**Posting this article on LinkedIn?** The cover is [the-launch-plan-in-eleven-turns.jpg](banners/the-launch-plan-in-eleven-turns.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-launch-plan-in-eleven-turns.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-launch-plan-in-eleven-turns.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): The launch plan in eleven turns: how one afternoon took the plan for launching Sovereign Website from a £50 site on Kickstarter, through Indiegogo
 

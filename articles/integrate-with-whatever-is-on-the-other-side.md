@@ -104,7 +104,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#int
 
 Article No. 429 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=429)
 
-**Posting this article on LinkedIn?** The cover is [integrate-with-whatever-is-on-the-other-side.jpg](banners/integrate-with-whatever-is-on-the-other-side.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [integrate-with-whatever-is-on-the-other-side.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/integrate-with-whatever-is-on-the-other-side.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Integrate with whatever is on the other side: why we never start by asking a customer to move, how we build around the systems they already run
 

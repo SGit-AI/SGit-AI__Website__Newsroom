@@ -216,7 +216,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#rattle-
 
 Article No. 737 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=737)
 
-**Posting this article on LinkedIn?** The cover is [rattle-debriefed.jpg](banners/rattle-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [rattle-debriefed.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/rattle-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Rattle, debriefed: ten ideas from Anthropic's language for proved code, and what happened when we tried two of them
 

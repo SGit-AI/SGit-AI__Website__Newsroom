@@ -111,7 +111,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#scion-a
 
 Article No. 141 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=141)
 
-**Posting this article on LinkedIn?** The cover is [scion-and-sgit.jpg](banners/scion-and-sgit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [scion-and-sgit.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/scion-and-sgit.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (78 of 150 characters): Scion and sgit: Anthropic rebuilt source control for agents inside one company
 

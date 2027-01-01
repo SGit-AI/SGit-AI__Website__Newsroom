@@ -114,7 +114,7 @@ Startups & strategy[This article as a graph →](graphs.md#programming-taught-up
 
 Article No. 239 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=239)
 
-**Posting this article on LinkedIn?** The cover is [programming-taught-upside-down.jpg](banners/programming-taught-upside-down.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [programming-taught-upside-down.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/programming-taught-upside-down.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (114 of 150 characters): Programming, taught upside down: what Lockhart said about maths applies to code, the tools that got the loop right
 

@@ -104,7 +104,7 @@ Startups & strategy[This article as a graph →](graphs.md#sovereignty-you-can-m
 
 Article No. 487 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=487)
 
-**Posting this article on LinkedIn?** The cover is [sovereignty-you-can-move.jpg](banners/sovereignty-you-can-move.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sovereignty-you-can-move.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sovereignty-you-can-move.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): Sovereignty you can move: why where your data is hosted is not sovereignty, why being able to move the site, the data and the schema is
 

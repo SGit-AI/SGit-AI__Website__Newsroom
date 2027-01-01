@@ -127,7 +127,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#the-policy
 
 Article No. 163 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=163)
 
-**Posting this article on LinkedIn?** The cover is [the-policy-guards-the-door.jpg](banners/the-policy-guards-the-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-policy-guards-the-door.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-policy-guards-the-door.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): The policy guards the door; the command line uses the window: in the SGit × Ruflo run
 

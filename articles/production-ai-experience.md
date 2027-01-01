@@ -178,7 +178,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#produc
 
 Article No. 573 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=573)
 
-**Posting this article on LinkedIn?** The cover is [production-ai-experience.jpg](banners/production-ai-experience.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [production-ai-experience.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/production-ai-experience.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Production AI experience, the chicken and the egg: how our public projects give senior engineers real, verifiable experience, and what they give back
 

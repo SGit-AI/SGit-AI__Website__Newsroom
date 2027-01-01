@@ -120,7 +120,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-exit-is-when-you-
 
 Article No. 223 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=223)
 
-**Posting this article on LinkedIn?** The cover is [the-exit-is-when-you-sell-control.jpg](banners/the-exit-is-when-you-sell-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-exit-is-when-you-sell-control.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-exit-is-when-you-sell-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): The exit is when you sell control: why a founder should leave the day someone else is calling the shots, and why to negotiate that day at the start
 

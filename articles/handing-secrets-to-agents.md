@@ -132,7 +132,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#handing-se
 
 Article No. 134 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=134)
 
-**Posting this article on LinkedIn?** The cover is [handing-secrets-to-agents.jpg](banners/handing-secrets-to-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [handing-secrets-to-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/handing-secrets-to-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (108 of 150 characters): Handing secrets to agents and browsers: SG/Send's next focus, a key pair where the work runs, one-time drops
 

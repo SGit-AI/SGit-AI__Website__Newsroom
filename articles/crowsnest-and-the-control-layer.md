@@ -238,7 +238,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#crowsn
 
 Article No. 667 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=667)
 
-**Posting this article on LinkedIn?** The cover is [crowsnest-and-the-control-layer.jpg](banners/crowsnest-and-the-control-layer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [crowsnest-and-the-control-layer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/crowsnest-and-the-control-layer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (141 of 150 characters): Crowsnest and the control layer: a debrief on enforcement as code, standards mapping and on-prem evidence, and four use cases with our agents
 

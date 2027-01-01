@@ -120,7 +120,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#false-p
 
 Article No. 366 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=366)
 
-**Posting this article on LinkedIn?** The cover is [false-positives-and-the-harness.jpg](banners/false-positives-and-the-harness.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [false-positives-and-the-harness.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/false-positives-and-the-harness.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (70 of 150 characters): False positives and the harness: an answer to a question at hack::soho
 

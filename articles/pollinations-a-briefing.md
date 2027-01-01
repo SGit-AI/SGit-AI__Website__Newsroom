@@ -143,7 +143,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#pollina
 
 Article No. 794 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=794)
 
-**Posting this article on LinkedIn?** The cover is [pollinations-a-briefing.jpg](banners/pollinations-a-briefing.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [pollinations-a-briefing.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/pollinations-a-briefing.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (89 of 150 characters): Pollinations, a briefing: models, encrypted storage and agents from a page with no server
 

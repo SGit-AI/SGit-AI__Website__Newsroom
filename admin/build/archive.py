@@ -164,7 +164,12 @@ ENTRIES = [e for _, es in GROUPS for e in es]
 START, END = "<!--archived-->", "<!--/archived-->"
 
 
+NOT_ARCHIVED = {"documents/new-repository.html"}       # a current brief, in a folder that is archived
+
+
 def entry_for(rel):
+    if rel in NOT_ARCHIVED:
+        return None
     for e in ENTRIES:
         p = e["path"]
         if rel == p or (p.endswith("/") and rel.startswith(p)):

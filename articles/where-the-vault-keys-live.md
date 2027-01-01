@@ -220,7 +220,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#where-the-
 
 Article No. 64 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=64)
 
-**Posting this article on LinkedIn?** The cover is [where-the-vault-keys-live.jpg](banners/where-the-vault-keys-live.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [where-the-vault-keys-live.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/where-the-vault-keys-live.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (81 of 150 characters): Where the vault keys live: key management at sgit-ai v0.20.0, and what comes next
 

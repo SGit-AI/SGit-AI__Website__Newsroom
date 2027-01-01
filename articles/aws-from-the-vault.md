@@ -186,7 +186,7 @@ Vaults & method[This article as a graph →](graphs.md#aws-from-the-vault)
 
 Article No. 234 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=234)
 
-**Posting this article on LinkedIn?** The cover is [aws-from-the-vault.jpg](banners/aws-from-the-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [aws-from-the-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/aws-from-the-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): AWS from the vault: a proposed aws.twin.sgit.ai, where a temporary AWS session lives in the user's vault, the browser does the work
 

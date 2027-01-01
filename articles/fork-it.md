@@ -116,7 +116,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#for
 
 Article No. 437 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=437)
 
-**Posting this article on LinkedIn?** The cover is [fork-it.jpg](banners/fork-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [fork-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/fork-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): Fork it: making forking the way people adopt our cells and template sites, as GitHub made it the way people adopt code
 

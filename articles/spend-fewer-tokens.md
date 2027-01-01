@@ -96,7 +96,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#spend-f
 
 Article No. 416 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=416)
 
-**Posting this article on LinkedIn?** The cover is [spend-fewer-tokens.jpg](banners/spend-fewer-tokens.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [spend-fewer-tokens.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/spend-fewer-tokens.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): Spend fewer tokens: an agentic team's token bill is mostly a design choice, and the levers are files as memory, caching what repeats
 

@@ -91,7 +91,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#a-mete
 
 Article No. 57 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=57)
 
-**Posting this article on LinkedIn?** The cover is [a-meter-in-the-browser.jpg](banners/a-meter-in-the-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-meter-in-the-browser.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-meter-in-the-browser.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (89 of 150 characters): A meter in the browser: a penny a page, a history you keep, and a site that picks for you
 

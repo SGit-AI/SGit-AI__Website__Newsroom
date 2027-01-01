@@ -197,7 +197,7 @@ Article No. 26 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 - [Thinking with a Wardley map](collections/wardley-maps.md) collection, 6 articles
 - [What the human brings](collections/what-the-human-brings.md) collection, 4 articles
 
-**Posting this article on LinkedIn?** The cover is [how-much-of-this-did-i-write.jpg](banners/how-much-of-this-did-i-write.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-much-of-this-did-i-write.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-much-of-this-did-i-write.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): How much of this did I write? The numbers behind twenty articles in four weeks, and what the input actually was
 

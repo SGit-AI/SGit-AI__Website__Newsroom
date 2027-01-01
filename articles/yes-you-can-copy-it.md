@@ -164,7 +164,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#yes-yo
 
 Article No. 657 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=657)
 
-**Posting this article on LinkedIn?** The cover is [yes-you-can-copy-it.jpg](banners/yes-you-can-copy-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [yes-you-can-copy-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/yes-you-can-copy-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): Yes, you can copy it: share, sell, remix, modify and relicense your changes to anything I publish under Apache 2.0 or CC BY. Just credit it
 

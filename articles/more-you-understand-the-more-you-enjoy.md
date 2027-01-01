@@ -147,7 +147,7 @@ Startups & strategySite & engineeringNews & evidence[This article as a graph →
 
 Article No. 702 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=702)
 
-**Posting this article on LinkedIn?** The cover is [more-you-understand-the-more-you-enjoy.jpg](banners/more-you-understand-the-more-you-enjoy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [more-you-understand-the-more-you-enjoy.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/more-you-understand-the-more-you-enjoy.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): The more you understand, the more you enjoy: why I love padel, going back to basics, and a brief for a padel journal of my own
 

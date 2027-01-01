@@ -260,7 +260,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#from-t
 
 Article No. 721 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=721)
 
-**Posting this article on LinkedIn?** The cover is [from-the-can-to-the-table.jpg](banners/from-the-can-to-the-table.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-the-can-to-the-table.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-the-can-to-the-table.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): From the can to the table: how a farmer in Portugal could sell 400 litres of olive oil direct, with the law, the costs and a prototype shop
 

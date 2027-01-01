@@ -127,7 +127,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#sellin
 
 Article No. 384 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=384)
 
-**Posting this article on LinkedIn?** The cover is [selling-at-the-right-altitude.jpg](banners/selling-at-the-right-altitude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [selling-at-the-right-altitude.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/selling-at-the-right-altitude.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): Selling at the right altitude: why a small security firm's grand website is read by the people who will never buy from it
 

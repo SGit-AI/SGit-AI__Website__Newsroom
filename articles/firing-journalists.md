@@ -118,7 +118,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#firing
 
 Article No. 83 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=83)
 
-**Posting this article on LinkedIn?** The cover is [firing-journalists.jpg](banners/firing-journalists.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [firing-journalists.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/firing-journalists.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Firing journalists is the worst thing a publication can do: what a hiring decision says about where a publisher is going, and who to hire instead
 

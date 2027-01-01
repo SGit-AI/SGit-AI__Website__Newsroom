@@ -150,7 +150,7 @@ Article No. 25 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [What the human brings](collections/what-the-human-brings.md) collection, 4 articles
 
-**Posting this article on LinkedIn?** The cover is [the-wall-under-the-reply.jpg](banners/the-wall-under-the-reply.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-wall-under-the-reply.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-wall-under-the-reply.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (83 of 150 characters): The wall under the reply: end an email with the state of the thread, not the thread
 

@@ -88,7 +88,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#a-hub-
 
 Article No. 415 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=415)
 
-**Posting this article on LinkedIn?** The cover is [a-hub-for-agentic-sites.jpg](banners/a-hub-for-agentic-sites.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-hub-for-agentic-sites.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-hub-for-agentic-sites.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (116 of 150 characters): A hub for agentic sites: every site AgentiCCells builds in a repository and an sgit vault, served at its own address
 

@@ -122,7 +122,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#how-an-age
 
 Article No. 367 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=367)
 
-**Posting this article on LinkedIn?** The cover is [how-an-agent-team-briefs-its-people.jpg](banners/how-an-agent-team-briefs-its-people.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [how-an-agent-team-briefs-its-people.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/how-an-agent-team-briefs-its-people.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (92 of 150 characters): How an agent team briefs its people: one JSON file, one PDF, four questions in a fixed order
 

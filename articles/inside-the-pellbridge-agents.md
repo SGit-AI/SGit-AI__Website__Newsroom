@@ -240,7 +240,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#inside-the
 
 Article No. 219 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=219)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-pellbridge-agents.jpg](banners/inside-the-pellbridge-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-pellbridge-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-pellbridge-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): Inside the Pellbridge agents: six behaviour policies with the FCA's four elements filled in, one day of their work replayed through the gate
 

@@ -83,7 +83,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#sim
 
 Article No. 290 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=290)
 
-**Posting this article on LinkedIn?** The cover is [simplified-or-outsourced.jpg](banners/simplified-or-outsourced.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [simplified-or-outsourced.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/simplified-or-outsourced.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): Simplified, or outsourced? A reply to Nadzeya Stalbouskaya on removing servers and databases: the risk is real, so map it
 

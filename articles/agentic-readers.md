@@ -126,7 +126,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#agenti
 
 Article No. 351 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=351)
 
-**Posting this article on LinkedIn?** The cover is [agentic-readers.jpg](banners/agentic-readers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agentic-readers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agentic-readers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (90 of 150 characters): Agentic risk, or agentic readers? A reply to the publisher outlook Vincent Peyrègne shared
 

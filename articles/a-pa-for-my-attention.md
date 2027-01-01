@@ -204,7 +204,7 @@ Agents & policy[This article as a graph →](graphs.md#a-pa-for-my-attention)
 
 Article No. 648 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=648)
 
-**Posting this article on LinkedIn?** The cover is [a-pa-for-my-attention.jpg](banners/a-pa-for-my-attention.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-pa-for-my-attention.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-pa-for-my-attention.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): A PA for my attention: one list of what only I can answer, two or three things that matter today, and a job as a bundle of roles
 

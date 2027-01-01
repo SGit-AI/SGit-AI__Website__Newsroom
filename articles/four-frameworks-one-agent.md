@@ -180,7 +180,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#four-fr
 
 Article No. 107 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=107)
 
-**Posting this article on LinkedIn?** The cover is [four-frameworks-one-agent.jpg](banners/four-frameworks-one-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [four-frameworks-one-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/four-frameworks-one-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): Four frameworks, one agent: iason's comparison of the OECD classification, the NIST AI RMF, Japan's guidelines and the EU AI Act
 

@@ -136,7 +136,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#a-solu
 
 Article No. 363 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=363)
 
-**Posting this article on LinkedIn?** The cover is [a-solution-not-a-problem.jpg](banners/a-solution-not-a-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-solution-not-a-problem.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-solution-not-a-problem.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): A solution, not a problem: a coach sent me a link to a product he could not sell me, what that moment teaches about business, security teams
 

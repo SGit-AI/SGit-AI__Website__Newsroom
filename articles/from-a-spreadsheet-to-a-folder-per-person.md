@@ -147,7 +147,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#from-a-spr
 
 Article No. 86 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=86)
 
-**Posting this article on LinkedIn?** The cover is [from-a-spreadsheet-to-a-folder-per-person.jpg](banners/from-a-spreadsheet-to-a-folder-per-person.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-a-spreadsheet-to-a-folder-per-person.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-a-spreadsheet-to-a-folder-per-person.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): From a spreadsheet to a folder per person: how to run your contacts the way our agents do, with Google Drive, Gmail and the Claude app
 

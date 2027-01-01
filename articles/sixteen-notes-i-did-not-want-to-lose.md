@@ -133,7 +133,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#sixteen
 
 Article No. 105 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=105)
 
-**Posting this article on LinkedIn?** The cover is [sixteen-notes-i-did-not-want-to-lose.jpg](banners/sixteen-notes-i-did-not-want-to-lose.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sixteen-notes-i-did-not-want-to-lose.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sixteen-notes-i-did-not-want-to-lose.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (117 of 150 characters): Sixteen notes I did not want to lose: a request to send from any browser to my vault, why identity is still this hard
 

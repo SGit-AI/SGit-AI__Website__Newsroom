@@ -135,7 +135,7 @@ News & evidenceSite & engineering[This article as a graph →](graphs.md#the-nex
 
 Article No. 550 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=550)
 
-**Posting this article on LinkedIn?** The cover is [the-next-generation-of-tools.jpg](banners/the-next-generation-of-tools.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-next-generation-of-tools.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-next-generation-of-tools.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (105 of 150 characters): The next generation of tools: from Code Red to ARTEX, each wave cut the skill needed and raised the scale
 

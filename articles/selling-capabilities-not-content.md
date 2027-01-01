@@ -99,7 +99,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#sellin
 
 Article No. 420 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=420)
 
-**Posting this article on LinkedIn?** The cover is [selling-capabilities-not-content.jpg](banners/selling-capabilities-not-content.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [selling-capabilities-not-content.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/selling-capabilities-not-content.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (148 of 150 characters): Selling capabilities, not content: a reply to Florent Daudens' "We have the protocols. Where are the products?", from two newsrooms built for agents
 

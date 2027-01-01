@@ -106,7 +106,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#stop-c
 
 Article No. 414 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=414)
 
-**Posting this article on LinkedIn?** The cover is [stop-copying-and-pasting-between-your-agents.jpg](banners/stop-copying-and-pasting-between-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [stop-copying-and-pasting-between-your-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/stop-copying-and-pasting-between-your-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): Stop copying and pasting between your agents: if you are the wire between your AI sessions you are the bottleneck
 

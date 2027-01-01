@@ -229,7 +229,7 @@ News & evidenceGraphs & knowledge[This article as a graph →](graphs.md#one-art
 
 Article No. 58 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=58)
 
-**Posting this article on LinkedIn?** The cover is [one-article-five-readers.jpg](banners/one-article-five-readers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-article-five-readers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-article-five-readers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): One article, five readers: a librarian, a cartographer, a historian, an explainer and a storyteller read the same piece
 

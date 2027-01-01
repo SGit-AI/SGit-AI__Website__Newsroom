@@ -191,7 +191,7 @@ Article No. 39 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [How agents decide, and when they stop](collections/how-agents-decide.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [where-is-the-why.jpg](banners/where-is-the-why.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [where-is-the-why.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/where-is-the-why.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (77 of 150 characters): Where is the why? A permission prompt asked me to decide, and kept the reason
 

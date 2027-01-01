@@ -153,7 +153,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#we-already
 
 Article No. 618 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=618)
 
-**Posting this article on LinkedIn?** The cover is [we-already-live-there.jpg](banners/we-already-live-there.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [we-already-live-there.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/we-already-live-there.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): We already live there: a reply to Vijoy Pandey's 2027 wishes. Our agent teams coordinate across accounts, people and companies, by contract
 

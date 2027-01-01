@@ -119,6 +119,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#clo
 
 ### Continued by
 
+- [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](rewriting-3700-pages-to-publish-two.md) Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](you-always-have-a-persona.md) No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](a-website-with-levels.md) Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](publish-your-own-key.md) Your public key, at your own address. People read it there, compare it once, and see later if it changed
@@ -127,7 +128,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#clo
 
 Article No. 793 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=793)
 
-**Posting this article on LinkedIn?** The cover is [clone-it-and-use-it.jpg](banners/clone-it-and-use-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [clone-it-and-use-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/clone-it-and-use-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): Clone it and use it: what our repositories need before we ask people to build on them
 

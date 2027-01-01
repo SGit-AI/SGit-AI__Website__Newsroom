@@ -106,7 +106,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#open-s
 
 Article No. 212 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=212)
 
-**Posting this article on LinkedIn?** The cover is [open-source-so-you-keep-it.jpg](banners/open-source-so-you-keep-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [open-source-so-you-keep-it.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/open-source-so-you-keep-it.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): Open source what you build, even while you are employed: nobody copies it, and it is the only way you get to keep using it
 

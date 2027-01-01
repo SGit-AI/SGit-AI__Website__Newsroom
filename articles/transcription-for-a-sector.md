@@ -102,7 +102,7 @@ Agents & policy[This article as a graph →](graphs.md#transcription-for-a-secto
 
 Article No. 515 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=515)
 
-**Posting this article on LinkedIn?** The cover is [transcription-for-a-sector.jpg](banners/transcription-for-a-sector.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [transcription-for-a-sector.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/transcription-for-a-sector.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): Transcription for a sector, sold as a team: extending VoiceDebrief with what we have learnt from sovereign websites, a bundle for one industry
 

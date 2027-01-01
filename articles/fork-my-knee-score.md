@@ -135,7 +135,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#for
 
 Article No. 687 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=687)
 
-**Posting this article on LinkedIn?** The cover is [fork-my-knee-score.jpg](banners/fork-my-knee-score.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [fork-my-knee-score.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/fork-my-knee-score.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): Fork My Knee Score, make it yours, and pay someone to keep it current: forks, the open source tax and a business model
 

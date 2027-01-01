@@ -169,7 +169,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#official-p
 
 Article No. 617 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=617)
 
-**Posting this article on LinkedIn?** The cover is [official-publication-portugal-and-uk.jpg](banners/official-publication-portugal-and-uk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [official-publication-portugal-and-uk.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/official-publication-portugal-and-uk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Research: becoming an official publication in Portugal and the UK. Our intent, the fees, the regulators, and the questions we cannot yet answer
 

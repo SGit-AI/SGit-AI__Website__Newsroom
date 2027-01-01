@@ -162,7 +162,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#two-sof
 
 Article No. 569 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=569)
 
-**Posting this article on LinkedIn?** The cover is [two-software-factories.jpg](banners/two-software-factories.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [two-software-factories.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/two-software-factories.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Two software factories: what Ryzing Star Labs learnt building theirs, how each lesson maps to what our agents do, and what we will take from it
 

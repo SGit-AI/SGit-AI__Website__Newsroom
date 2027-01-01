@@ -127,7 +127,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#the-econom
 
 Article No. 607 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=607)
 
-**Posting this article on LinkedIn?** The cover is [the-economics-of-a-zero-day.jpg](banners/the-economics-of-a-zero-day.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-economics-of-a-zero-day.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-economics-of-a-zero-day.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): The economics of a zero-day: why we see so few, six tests before one pays an attacker, and why researchers are where the maths works
 

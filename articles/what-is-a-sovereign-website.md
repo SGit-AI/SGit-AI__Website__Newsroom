@@ -124,7 +124,7 @@ Agents & policy[This article as a graph →](graphs.md#what-is-a-sovereign-websi
 
 Article No. 500 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=500)
 
-**Posting this article on LinkedIn?** The cover is [what-is-a-sovereign-website.jpg](banners/what-is-a-sovereign-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-is-a-sovereign-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-is-a-sovereign-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): What is a sovereign website: defining the category the way serverless was defined, a website you own and can move
 

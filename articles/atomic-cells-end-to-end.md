@@ -117,7 +117,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#atomic
 
 Article No. 412 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=412)
 
-**Posting this article on LinkedIn?** The cover is [atomic-cells-end-to-end.jpg](banners/atomic-cells-end-to-end.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [atomic-cells-end-to-end.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/atomic-cells-end-to-end.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (138 of 150 characters): Atomic cells, end to end: the £500 website as AgentiCCells' first offering, an order on a queue, an agentic team that builds a public site
 

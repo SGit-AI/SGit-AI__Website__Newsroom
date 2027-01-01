@@ -110,7 +110,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#inside-eng
 
 Article No. 372 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=372)
 
-**Posting this article on LinkedIn?** The cover is [inside-english-with-ines.jpg](banners/inside-english-with-ines.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-english-with-ines.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-english-with-ines.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (105 of 150 characters): English with Inês, inside the vault: a teacher's site as a vault app, with an experiment for every lesson
 

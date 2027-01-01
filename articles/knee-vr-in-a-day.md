@@ -106,7 +106,7 @@ Site & engineering[This article as a graph →](graphs.md#knee-vr-in-a-day)
 
 Article No. 639 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=639)
 
-**Posting this article on LinkedIn?** The cover is [knee-vr-in-a-day.jpg](banners/knee-vr-in-a-day.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [knee-vr-in-a-day.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/knee-vr-in-a-day.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): Knee VR: a website that teaches the knee in 3D and VR, live about 24 hours after I asked, with a walkthrough of my own MRI
 

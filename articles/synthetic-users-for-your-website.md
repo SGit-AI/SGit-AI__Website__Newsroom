@@ -224,7 +224,7 @@ Vaults & methodStartups & strategy[This article as a graph →](graphs.md#synthe
 
 Article No. 383 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=383)
 
-**Posting this article on LinkedIn?** The cover is [synthetic-users-for-your-website.jpg](banners/synthetic-users-for-your-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [synthetic-users-for-your-website.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/synthetic-users-for-your-website.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): Synthetic users for your website: how to set up five invented visitors who read your site one screenshot at a time, with Claude
 

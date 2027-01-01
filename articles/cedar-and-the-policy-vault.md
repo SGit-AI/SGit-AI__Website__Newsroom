@@ -149,7 +149,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#cedar-and-
 
 Article No. 128 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=128)
 
-**Posting this article on LinkedIn?** The cover is [cedar-and-the-policy-vault.jpg](banners/cedar-and-the-policy-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [cedar-and-the-policy-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/cedar-and-the-policy-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Cedar and the policy vault: a debrief on the policy language agents are adopting, where our behaviour policies and sgit vaults meet it
 

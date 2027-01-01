@@ -120,7 +120,7 @@ Agents & policy[This article as a graph →](graphs.md#feature-behaviour-policie
 
 Article No. 490 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=490)
 
-**Posting this article on LinkedIn?** The cover is [feature-behaviour-policies.jpg](banners/feature-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [feature-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/feature-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Feature behaviour policies: taking the idea of agent behaviour policies down to every feature, bug fix and resource
 

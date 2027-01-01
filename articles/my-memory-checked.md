@@ -102,7 +102,7 @@ News & evidenceAgents & policy[This article as a graph →](graphs.md#my-memory-
 
 Article No. 133 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=133)
 
-**Posting this article on LinkedIn?** The cover is [my-memory-checked.jpg](banners/my-memory-checked.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [my-memory-checked.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/my-memory-checked.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): My memory, checked: thinking out loud in a voice memo, publishing only what the record supports, and why peer review has moved to before publishing
 

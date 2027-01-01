@@ -212,7 +212,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#the-pi
 
 Article No. 758 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=758)
 
-**Posting this article on LinkedIn?** The cover is [the-picture-is-the-label.jpg](banners/the-picture-is-the-label.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-picture-is-the-label.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-picture-is-the-label.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (106 of 150 characters): The picture is the label: data classification that you can see, compare and check, with a prototype to try
 

@@ -128,7 +128,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#an-alg
 
 Article No. 345 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=345)
 
-**Posting this article on LinkedIn?** The cover is [an-algarve-talent-map.jpg](banners/an-algarve-talent-map.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-algarve-talent-map.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-algarve-talent-map.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): An Algarve talent map: how Algarve Evolution can turn its mapping of services, mentors and investors into a public matchmaking site
 

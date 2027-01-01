@@ -140,7 +140,7 @@ Agents & policy[This article as a graph →](graphs.md#lawyers-in-the-loop)
 
 Article No. 535 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=535)
 
-**Posting this article on LinkedIn?** The cover is [lawyers-in-the-loop.jpg](banners/lawyers-in-the-loop.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [lawyers-in-the-loop.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/lawyers-in-the-loop.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Lawyers in the loop: a decisions agent that acts under a limited power of attorney signed with my key, a counsel agent that drafts and tests it
 

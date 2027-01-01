@@ -125,7 +125,7 @@ Agents & policy[This article as a graph →](graphs.md#jose-botas-two-agent-apps
 
 Article No. 354 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=354)
 
-**Posting this article on LinkedIn?** The cover is [jose-botas-two-agent-apps.jpg](banners/jose-botas-two-agent-apps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [jose-botas-two-agent-apps.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/jose-botas-two-agent-apps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): Two apps about what an agent can reach, built in a day: José Bota's Hack the Agent and ReachCheck, used, tested and reviewed
 

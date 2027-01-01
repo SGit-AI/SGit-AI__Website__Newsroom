@@ -93,7 +93,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#the-rea
 
 Article No. 252 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=252)
 
-**Posting this article on LinkedIn?** The cover is [the-reading-account-as-built.jpg](banners/the-reading-account-as-built.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-reading-account-as-built.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-reading-account-as-built.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): The reading account, as built: the meter, the credit, Stripe top-ups and the account in your own vault are running today
 

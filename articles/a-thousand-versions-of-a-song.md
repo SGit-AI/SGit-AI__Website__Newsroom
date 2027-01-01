@@ -177,7 +177,7 @@ News & evidenceStartups & strategy[This article as a graph →](graphs.md#a-thou
 
 Article No. 672 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=672)
 
-**Posting this article on LinkedIn?** The cover is [a-thousand-versions-of-a-song.jpg](banners/a-thousand-versions-of-a-song.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-thousand-versions-of-a-song.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-thousand-versions-of-a-song.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): A thousand versions of a song: the song you love was always one of many drafts; with AI the value moves to the version an artist re-records and plays
 

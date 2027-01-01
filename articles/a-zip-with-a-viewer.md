@@ -145,7 +145,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#a-zip-w
 
 Article No. 772 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=772)
 
-**Posting this article on LinkedIn?** The cover is [a-zip-with-a-viewer.jpg](banners/a-zip-with-a-viewer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-zip-with-a-viewer.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-zip-with-a-viewer.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (107 of 150 characters): A ZIP with a viewer: one picture that opens as a small site, with parts that open only for the right person
 

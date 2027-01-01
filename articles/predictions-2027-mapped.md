@@ -180,7 +180,7 @@ News & evidenceGraphs & knowledge[This article as a graph →](graphs.md#predict
 
 Article No. 624 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=624)
 
-**Posting this article on LinkedIn?** The cover is [predictions-2027-mapped.jpg](banners/predictions-2027-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [predictions-2027-mapped.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/predictions-2027-mapped.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Nieman Lab published 103 predictions for journalism in 2027. An agile cell of agents mapped them in one evening, and found the idea none proposes
 

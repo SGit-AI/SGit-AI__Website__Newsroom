@@ -115,7 +115,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#key
 
 Article No. 454 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=454)
 
-**Posting this article on LinkedIn?** The cover is [keys-after-payment.jpg](banners/keys-after-payment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [keys-after-payment.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/keys-after-payment.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (91 of 150 characters): Keys after payment: how to hand vault keys and access keys to customers once they have paid
 

@@ -171,7 +171,7 @@ Vaults & method[This article as a graph →](graphs.md#a-secret-in-a-picture-int
 
 Article No. 730 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=730)
 
-**Posting this article on LinkedIn?** The cover is [a-secret-in-a-picture-interview.jpg](banners/a-secret-in-a-picture-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-secret-in-a-picture-interview.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-secret-in-a-picture-interview.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (126 of 150 characters): A secret in a picture, the interview: the first key swap, why the easy way must be the safe way, and what the envelope may say
 

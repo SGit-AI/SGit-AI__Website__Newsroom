@@ -93,7 +93,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#transl
 
 Article No. 292 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=292)
 
-**Posting this article on LinkedIn?** The cover is [translate-the-assumption.jpg](banners/translate-the-assumption.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [translate-the-assumption.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/translate-the-assumption.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (147 of 150 characters): Translate the assumption, not the vocabulary: Adelina Chalmers' five stages of a CTO's mindset, what they mean for how we brief boards on php2shell
 

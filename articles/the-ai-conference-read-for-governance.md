@@ -127,7 +127,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#the-ai-con
 
 Article No. 160 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=160)
 
-**Posting this article on LinkedIn?** The cover is [the-ai-conference-read-for-governance.jpg](banners/the-ai-conference-read-for-governance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-ai-conference-read-for-governance.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-ai-conference-read-for-governance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): The AI Conference 2026, read for agent governance: six claims traced, five disagreements, and what the speaker notes say that the slides do not
 

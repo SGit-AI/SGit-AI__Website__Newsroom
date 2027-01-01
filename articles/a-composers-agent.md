@@ -106,7 +106,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#a-compo
 
 Article No. 352 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=352)
 
-**Posting this article on LinkedIn?** The cover is [a-composers-agent.jpg](banners/a-composers-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-composers-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-composers-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (110 of 150 characters): A composer's agent: a plan to read a piano score from a PDF into Sibelius, then the composer's own handwriting
 

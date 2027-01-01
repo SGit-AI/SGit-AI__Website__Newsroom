@@ -167,7 +167,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#ci-owns
 
 Article No. 309 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=309)
 
-**Posting this article on LinkedIn?** The cover is [ci-owns-the-version.jpg](banners/ci-owns-the-version.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [ci-owns-the-version.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/ci-owns-the-version.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): CI owns the version: the release scheme I wrote for OSBot-Utils in 2023, now on every site we run, and the technical debt that showed us why
 

@@ -156,7 +156,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#policy-
 
 Article No. 110 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=110)
 
-**Posting this article on LinkedIn?** The cover is [policy-as-code-needs-a-policy-first.jpg](banners/policy-as-code-needs-a-policy-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [policy-as-code-needs-a-policy-first.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/policy-as-code-needs-a-policy-first.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): R9: Never push to the sgit.ai repository. Why: sgit.ai is read-only for this session.
 

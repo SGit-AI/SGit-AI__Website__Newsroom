@@ -143,7 +143,7 @@ Vaults & methodGraphs & knowledge[This article as a graph →](graphs.md#inside-
 
 Article No. 623 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=623)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-predictions-2027-vault.jpg](banners/inside-the-predictions-2027-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-predictions-2027-vault.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-predictions-2027-vault.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): Inside the Predictions 2027 vault: 103 records, a graph per piece and per author, contradictions, evidence and a video, open to anyone
 

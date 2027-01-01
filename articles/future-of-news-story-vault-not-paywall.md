@@ -256,7 +256,7 @@ Article No. 11 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [Local news, kept as evidence](collections/local-news-kept-as-evidence.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [future-of-news-story-vault-not-paywall.jpg](banners/future-of-news-story-vault-not-paywall.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [future-of-news-story-vault-not-paywall.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/future-of-news-story-vault-not-paywall.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (54 of 150 characters): The future of news is the story vault, not the paywall
 

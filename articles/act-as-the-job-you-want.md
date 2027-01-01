@@ -112,7 +112,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#act-as
 
 Article No. 197 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=197)
 
-**Posting this article on LinkedIn?** The cover is [act-as-the-job-you-want.jpg](banners/act-as-the-job-you-want.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [act-as-the-job-you-want.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/act-as-the-job-you-want.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (112 of 150 characters): Act as the job you want: if you are looking for a job, you have time, so do the work in public, make it linkable
 

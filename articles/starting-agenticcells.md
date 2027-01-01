@@ -142,7 +142,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#starti
 
 Article No. 410 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=410)
 
-**Posting this article on LinkedIn?** The cover is [starting-agenticcells.jpg](banners/starting-agenticcells.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [starting-agenticcells.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/starting-agenticcells.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): Starting AgentiCCells: a company that sets up small agentic teams, cells, in the customer's own environment, with a control centre
 

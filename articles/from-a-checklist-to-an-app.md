@@ -111,7 +111,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#from-a
 
 Article No. 342 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=342)
 
-**Posting this article on LinkedIn?** The cover is [from-a-checklist-to-an-app.jpg](banners/from-a-checklist-to-an-app.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [from-a-checklist-to-an-app.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/from-a-checklist-to-an-app.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): From a checklist to an app you calibrate: your list is already an information system, so build its smallest version in half an hour, use it
 

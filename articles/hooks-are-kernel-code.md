@@ -168,7 +168,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#hooks-a
 
 Article No. 120 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=120)
 
-**Posting this article on LinkedIn?** The cover is [hooks-are-kernel-code.jpg](banners/hooks-are-kernel-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [hooks-are-kernel-code.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/hooks-are-kernel-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Hooks are kernel code: a maturity model, the first ten hooks mapped, and a brief for a hooks site and feed where you pay for state, never to run
 

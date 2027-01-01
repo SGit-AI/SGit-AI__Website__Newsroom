@@ -157,7 +157,7 @@ Site & engineeringVaults & methodAgents & policy[This article as a graph →](gr
 
 Article No. 586 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=586)
 
-**Posting this article on LinkedIn?** The cover is [the-board-without-a-server.jpg](banners/the-board-without-a-server.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-board-without-a-server.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-board-without-a-server.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): The same board without a server: Multica's Go server, PostgreSQL and Redis against our static pages, vaults, git and cloud sessions
 

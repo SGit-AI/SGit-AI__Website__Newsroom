@@ -131,7 +131,7 @@ Vaults & methodGraphs & knowledgeAgents & policy[This article as a graph →](gr
 
 Article No. 685 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=685)
 
-**Posting this article on LinkedIn?** The cover is [a-terms-analysis-engine.jpg](banners/a-terms-analysis-engine.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-terms-analysis-engine.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-terms-analysis-engine.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (132 of 150 characters): A terms analysis engine: 18 licences, an NDA, SLAs and Google's AI addendum read for symmetry, in a public vault, and a service idea
 

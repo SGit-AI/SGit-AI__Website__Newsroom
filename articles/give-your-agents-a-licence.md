@@ -153,7 +153,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#give-y
 
 Article No. 611 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=611)
 
-**Posting this article on LinkedIn?** The cover is [give-your-agents-a-licence.jpg](banners/give-your-agents-a-licence.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [give-your-agents-a-licence.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/give-your-agents-a-licence.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): Give your agents a licence to operate: may it run, who said so, what it may not do. Four phases of who issues one, and a proposed starter
 

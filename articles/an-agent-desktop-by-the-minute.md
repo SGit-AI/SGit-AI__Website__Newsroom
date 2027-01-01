@@ -158,7 +158,7 @@ Article No. 37 · [start a reading list with it](https://newsroom.sgit.ai/for/ma
 
 - [Behaviour policy in practice](collections/behaviour-policy-in-practice.md) collection, 11 articles
 
-**Posting this article on LinkedIn?** The cover is [an-agent-desktop-by-the-minute.jpg](banners/an-agent-desktop-by-the-minute.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-agent-desktop-by-the-minute.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-agent-desktop-by-the-minute.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (72 of 150 characters): A locked-down desktop for an agent, by the minute, is still hard to rent
 

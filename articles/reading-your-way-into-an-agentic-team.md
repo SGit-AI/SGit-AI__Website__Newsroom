@@ -98,7 +98,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#reading
 
 Article No. 411 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=411)
 
-**Posting this article on LinkedIn?** The cover is [reading-your-way-into-an-agentic-team.jpg](banners/reading-your-way-into-an-agentic-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [reading-your-way-into-an-agentic-team.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/reading-your-way-into-an-agentic-team.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (137 of 150 characters): Reading your way into an agentic team: eight public sites a new team should read before it builds anything, how an agent should read them
 

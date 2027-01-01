@@ -144,7 +144,7 @@ Article No. 9 · [start a reading list with it](https://newsroom.sgit.ai/for/mak
 
 - [Thinking with a Wardley map](collections/wardley-maps.md) collection, 6 articles
 
-**Posting this article on LinkedIn?** The cover is [saas-apocalypse-decided-by-inertia-not-by-ai.jpg](banners/saas-apocalypse-decided-by-inertia-not-by-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [saas-apocalypse-decided-by-inertia-not-by-ai.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/saas-apocalypse-decided-by-inertia-not-by-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (57 of 150 characters): The SaaS apocalypse will be decided by inertia, not by AI
 

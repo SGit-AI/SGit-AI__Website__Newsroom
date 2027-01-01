@@ -161,7 +161,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#who-is
 
 Article No. 675 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=675)
 
-**Posting this article on LinkedIn?** The cover is [who-is-missing-from-the-ai-conversation.jpg](banners/who-is-missing-from-the-ai-conversation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-is-missing-from-the-ai-conversation.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-is-missing-from-the-ai-conversation.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Who is missing from the AI conversation: the generations, cultures, countries and professions it could serve, and why today's models can start it
 

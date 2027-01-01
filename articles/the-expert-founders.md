@@ -129,7 +129,7 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#the-ex
 
 Article No. 137 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=137)
 
-**Posting this article on LinkedIn?** The cover is [the-expert-founders.jpg](banners/the-expert-founders.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-expert-founders.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-expert-founders.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): The expert founders: why the next startups will be built by the people who know the problem, and why Europe's slower, sceptical money suits them
 

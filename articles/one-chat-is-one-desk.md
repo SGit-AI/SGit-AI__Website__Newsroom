@@ -183,7 +183,7 @@ Agents & policy[This article as a graph →](graphs.md#one-chat-is-one-desk)
 
 Article No. 728 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=728)
 
-**Posting this article on LinkedIn?** The cover is [one-chat-is-one-desk.jpg](banners/one-chat-is-one-desk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-chat-is-one-desk.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-chat-is-one-desk.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): One chat is one desk: sessions, roles and agents explained for people new to ChatGPT and Claude, with an olive oil team
 

@@ -151,7 +151,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#llms-wr
 
 Article No. 540 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=540)
 
-**Posting this article on LinkedIn?** The cover is [llms-write-software-not-be-software.jpg](banners/llms-write-software-not-be-software.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [llms-write-software-not-be-software.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/llms-write-software-not-be-software.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (134 of 150 characters): We use LLMs to write software, not to be software: the numbers behind our film, about 5,000 times less energy to draw than to generate
 

@@ -143,7 +143,7 @@ Agents & policy[This article as a graph →](graphs.md#launching-the-sovereign-w
 
 Article No. 501 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=501)
 
-**Posting this article on LinkedIn?** The cover is [launching-the-sovereign-website-appliance.jpg](banners/launching-the-sovereign-website-appliance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [launching-the-sovereign-website-appliance.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/launching-the-sovereign-website-appliance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (145 of 150 characters): Launching the sovereign website appliance: the plan for a Kickstarter campaign that sells a sovereign website on a configured Android tablet or a
 

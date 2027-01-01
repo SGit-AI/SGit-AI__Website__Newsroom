@@ -118,7 +118,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#static
 
 Article No. 466 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=466)
 
-**Posting this article on LinkedIn?** The cover is [static-against-the-platforms.jpg](banners/static-against-the-platforms.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [static-against-the-platforms.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/static-against-the-platforms.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Static against the platforms: why a static site in your own repository, edited by Claude and watched by a security agent
 

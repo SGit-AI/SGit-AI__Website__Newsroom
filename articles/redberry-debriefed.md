@@ -252,7 +252,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#redber
 
 Article No. 581 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=581)
 
-**Posting this article on LinkedIn?** The cover is [redberry-debriefed.jpg](banners/redberry-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [redberry-debriefed.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/redberry-debriefed.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): Redberry, a tech debrief: insurance for AI agents priced one agent at a time, controls that count only when enforced, and where it meets our policies
 

@@ -256,7 +256,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#four-ac
 
 Article No. 741 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=741)
 
-**Posting this article on LinkedIn?** The cover is [four-accounts-one-list.jpg](banners/four-accounts-one-list.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [four-accounts-one-list.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/four-accounts-one-list.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): Four AI accounts, one list of issues: how we build Send, and why GitHub shows 243 comments by me when I wrote two
 

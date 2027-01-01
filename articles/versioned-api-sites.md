@@ -118,7 +118,7 @@ Site & engineering[This article as a graph →](graphs.md#versioned-api-sites)
 
 Article No. 533 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=533)
 
-**Posting this article on LinkedIn?** The cover is [versioned-api-sites.jpg](banners/versioned-api-sites.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [versioned-api-sites.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/versioned-api-sites.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): Versioned API sites, a month on: every release a complete copy that is never edited, 296 live files checked against their hashes
 

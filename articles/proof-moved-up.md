@@ -82,7 +82,7 @@ Site & engineeringVaults & method[This article as a graph →](graphs.md#proof-m
 
 Article No. 7 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=7)
 
-**Posting this article on LinkedIn?** The cover is [proof-moved-up.jpg](banners/proof-moved-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [proof-moved-up.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/proof-moved-up.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (79 of 150 characters): The proof moved up, the homepage after the rebuild, next to the before pictures
 

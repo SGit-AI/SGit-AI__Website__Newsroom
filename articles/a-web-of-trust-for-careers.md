@@ -133,7 +133,7 @@ Agents & policy[This article as a graph →](graphs.md#a-web-of-trust-for-career
 
 Article No. 524 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=524)
 
-**Posting this article on LinkedIn?** The cover is [a-web-of-trust-for-careers.jpg](banners/a-web-of-trust-for-careers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-web-of-trust-for-careers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-web-of-trust-for-careers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (130 of 150 characters): A web of trust for careers: everyone with their own keys and their own repository, links that count only when both sides sign them
 

@@ -192,7 +192,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#why
 
 Article No. 90 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=90)
 
-**Posting this article on LinkedIn?** The cover is [why-i-love-wardley-maps.jpg](banners/why-i-love-wardley-maps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [why-i-love-wardley-maps.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/why-i-love-wardley-maps.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (94 of 150 characters): Why I love Wardley maps: the best of ours, how I read one, and a map inside a map inside a map
 

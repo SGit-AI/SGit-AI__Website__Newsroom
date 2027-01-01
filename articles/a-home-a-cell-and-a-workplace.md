@@ -194,7 +194,7 @@ Agents & policy[This article as a graph →](graphs.md#a-home-a-cell-and-a-workp
 
 Article No. 652 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=652)
 
-**Posting this article on LinkedIn?** The cover is [a-home-a-cell-and-a-workplace.jpg](banners/a-home-a-cell-and-a-workplace.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-home-a-cell-and-a-workplace.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-home-a-cell-and-a-workplace.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (125 of 150 characters): A home, a cell and a workplace: how our agents and repositories fit together, and why our maestros and conductors now compact
 

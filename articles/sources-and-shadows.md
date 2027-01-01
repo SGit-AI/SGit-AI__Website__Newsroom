@@ -110,7 +110,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#source
 
 Article No. 280 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=280)
 
-**Posting this article on LinkedIn?** The cover is [sources-and-shadows.jpg](banners/sources-and-shadows.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sources-and-shadows.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sources-and-shadows.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (95 of 150 characters): Sources and their shadows: the licence, the access, the links and the quotes of every reference
 

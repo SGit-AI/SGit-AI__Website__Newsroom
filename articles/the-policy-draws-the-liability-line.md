@@ -141,7 +141,7 @@ Agents & policy[This article as a graph →](graphs.md#the-policy-draws-the-liab
 
 Article No. 101 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=101)
 
-**Posting this article on LinkedIn?** The cover is [the-policy-draws-the-liability-line.jpg](banners/the-policy-draws-the-liability-line.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-policy-draws-the-liability-line.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-policy-draws-the-liability-line.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (85 of 150 characters): The policy draws the liability line: an answer to Ralf Thomas on agent accountability
 

@@ -104,7 +104,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#town-pl
 
 Article No. 396 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=396)
 
-**Posting this article on LinkedIn?** The cover is [town-planners-for-mission-critical-code.jpg](banners/town-planners-for-mission-critical-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [town-planners-for-mission-critical-code.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/town-planners-for-mission-critical-code.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): Town planners for mission-critical code: the US ground stop of 13 November is a case for teams that read, certify and test every line
 

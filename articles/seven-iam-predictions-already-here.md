@@ -111,7 +111,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#seven-iam-
 
 Article No. 329 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=329)
 
-**Posting this article on LinkedIn?** The cover is [seven-iam-predictions-already-here.jpg](banners/seven-iam-predictions-already-here.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [seven-iam-predictions-already-here.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/seven-iam-predictions-already-here.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (115 of 150 characters): Seven IAM predictions for 2027, checked against an agent team that runs today: where we already are, where we agree
 

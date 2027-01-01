@@ -227,7 +227,7 @@ Agents & policyStartups & strategyVaults & method[This article as a graph →](g
 
 Article No. 688 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=688)
 
-**Posting this article on LinkedIn?** The cover is [riskmandate-and-mend.jpg](banners/riskmandate-and-mend.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [riskmandate-and-mend.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/riskmandate-and-mend.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (128 of 150 characters): RiskMandate and Mend.io: Mend sees and tests what agents can reach, we add what they are for; eight ideas and a proof of concept
 

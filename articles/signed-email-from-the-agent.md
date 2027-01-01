@@ -121,7 +121,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#signed-ema
 
 Article No. 333 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=333)
 
-**Posting this article on LinkedIn?** The cover is [signed-email-from-the-agent.jpg](banners/signed-email-from-the-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [signed-email-from-the-agent.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/signed-email-from-the-agent.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (93 of 150 characters): Signed by the agent, vouched for by the person: a brief to give every email agent its own key
 

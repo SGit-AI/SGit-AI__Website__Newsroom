@@ -174,7 +174,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#two-loo
 
 Article No. 735 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=735)
 
-**Posting this article on LinkedIn?** The cover is [two-loops-in-this-newsroom.jpg](banners/two-loops-in-this-newsroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [two-loops-in-this-newsroom.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/two-loops-in-this-newsroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): Two loops in this newsroom: the checks, the corrections that became rules, and the one that broke in three days
 

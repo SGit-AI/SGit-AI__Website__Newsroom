@@ -110,7 +110,7 @@ Startups & strategy[This article as a graph →](graphs.md#more-on-coffee-than-o
 
 Article No. 656 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=656)
 
-**Posting this article on LinkedIn?** The cover is [more-on-coffee-than-on-ai.jpg](banners/more-on-coffee-than-on-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [more-on-coffee-than-on-ai.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/more-on-coffee-than-on-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): More on coffee than on AI? If your latte costs more a month than your AI, you are missing a trick, and the question is the work you give it
 

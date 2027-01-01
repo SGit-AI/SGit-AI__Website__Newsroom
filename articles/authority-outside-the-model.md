@@ -211,7 +211,7 @@ Agents & policy[This article as a graph →](graphs.md#authority-outside-the-mod
 
 Article No. 68 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=68)
 
-**Posting this article on LinkedIn?** The cover is [authority-outside-the-model.jpg](banners/authority-outside-the-model.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [authority-outside-the-model.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/authority-outside-the-model.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): Authority outside the model: an answer to Satya Nadella on models as insider risks, principle by principle, with what we run
 

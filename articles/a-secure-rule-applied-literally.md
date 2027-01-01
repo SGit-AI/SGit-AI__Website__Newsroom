@@ -92,7 +92,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#a-secur
 
 Article No. 289 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=289)
 
-**Posting this article on LinkedIn?** The cover is [a-secure-rule-applied-literally.jpg](banners/a-secure-rule-applied-literally.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-secure-rule-applied-literally.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-secure-rule-applied-literally.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): A secure rule, applied literally: how the PHP story's security agent's sound rule about scripts led the developer agent to copy the same code into
 

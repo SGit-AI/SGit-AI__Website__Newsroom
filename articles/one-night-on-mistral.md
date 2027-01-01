@@ -119,7 +119,7 @@ Agents & policy[This article as a graph →](graphs.md#one-night-on-mistral)
 
 Article No. 518 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=518)
 
-**Posting this article on LinkedIn?** The cover is [one-night-on-mistral.jpg](banners/one-night-on-mistral.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [one-night-on-mistral.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/one-night-on-mistral.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (119 of 150 characters): One night on Mistral: how an agent team turned "a European brain for a sovereign website" into a working site overnight
 

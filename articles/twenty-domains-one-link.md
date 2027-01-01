@@ -128,7 +128,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#twe
 
 Article No. 576 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=576)
 
-**Posting this article on LinkedIn?** The cover is [twenty-domains-one-link.jpg](banners/twenty-domains-one-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [twenty-domains-one-link.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/twenty-domains-one-link.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (133 of 150 characters): Twenty domains, one link: an audit of our sites, which ones carry the story, what each needs to be sharp, and the page to answer with
 

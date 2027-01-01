@@ -127,7 +127,7 @@ Startups & strategyAgents & policySite & engineering[This article as a graph →
 
 Article No. 89 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=89)
 
-**Posting this article on LinkedIn?** The cover is [places-of-highest-leverage.jpg](banners/places-of-highest-leverage.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [places-of-highest-leverage.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/places-of-highest-leverage.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (120 of 150 characters): Places of highest leverage: where to focus when the agents can go in every direction, told with three days of real steps
 

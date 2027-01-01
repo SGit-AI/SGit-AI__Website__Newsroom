@@ -151,7 +151,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#books-for-
 
 Article No. 327 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=327)
 
-**Posting this article on LinkedIn?** The cover is [books-for-a-new-generation-of-publishing.jpg](banners/books-for-a-new-generation-of-publishing.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [books-for-a-new-generation-of-publishing.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/books-for-a-new-generation-of-publishing.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (118 of 150 characters): A book that looks like the team that made it: what the best visual books, Leanpub's Markua and learning research teach
 

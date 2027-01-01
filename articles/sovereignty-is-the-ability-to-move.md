@@ -130,7 +130,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#sov
 
 Article No. 94 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=94)
 
-**Posting this article on LinkedIn?** The cover is [sovereignty-is-the-ability-to-move.jpg](banners/sovereignty-is-the-ability-to-move.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sovereignty-is-the-ability-to-move.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sovereignty-is-the-ability-to-move.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (111 of 150 characters): Sovereignty is the ability to move: play where the ball is going, take away the dot, and keep a twin that works
 

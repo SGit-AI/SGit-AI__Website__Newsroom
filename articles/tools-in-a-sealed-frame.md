@@ -148,7 +148,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#tools-i
 
 Article No. 796 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=796)
 
-**Posting this article on LinkedIn?** The cover is [tools-in-a-sealed-frame.jpg](banners/tools-in-a-sealed-frame.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [tools-in-a-sealed-frame.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/tools-in-a-sealed-frame.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (70 of 150 characters): How agents can build fifty small tools for us, without fifty new risks
 

@@ -110,7 +110,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#signed
 
 Article No. 275 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=275)
 
-**Posting this article on LinkedIn?** The cover is [signed-by-the-source.jpg](banners/signed-by-the-source.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [signed-by-the-source.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/signed-by-the-source.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (103 of 150 characters): Signed by the source: asking the people and companies we quote to sign that we represent them correctly
 

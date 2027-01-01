@@ -155,7 +155,7 @@ Agents & policy[This article as a graph →](graphs.md#every-rule-needs-a-contro
 
 Article No. 598 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=598)
 
-**Posting this article on LinkedIn?** The cover is [every-rule-needs-a-control.jpg](banners/every-rule-needs-a-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [every-rule-needs-a-control.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/every-rule-needs-a-control.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (136 of 150 characters): Every rule needs a control: after a Black Hat session on sandboxes and hooks, I mapped our agents' rules to what actually holds each one
 

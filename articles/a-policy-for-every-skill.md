@@ -126,7 +126,7 @@ Agents & policyGraphs & knowledge[This article as a graph →](graphs.md#a-polic
 
 Article No. 111 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=111)
 
-**Posting this article on LinkedIn?** The cover is [a-policy-for-every-skill.jpg](banners/a-policy-for-every-skill.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-policy-for-every-skill.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-policy-for-every-skill.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (149 of 150 characters): A policy for every skill: Sean Turner's natural-language control for agent skills, the behaviour policy behind it, and using models to need them less
 

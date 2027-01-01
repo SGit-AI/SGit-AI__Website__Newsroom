@@ -145,7 +145,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#hire-p
 
 Article No. 620 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=620)
 
-**Posting this article on LinkedIn?** The cover is [hire-people-to-lead-the-agents.jpg](banners/hire-people-to-lead-the-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [hire-people-to-lead-the-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/hire-people-to-lead-the-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (140 of 150 characters): Ready for investment: I want to sell shares to hire people, each leading a team of agents, because the roles that never scaled can scale now
 

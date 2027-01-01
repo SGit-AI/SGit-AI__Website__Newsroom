@@ -160,7 +160,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#inside-the
 
 Article No. 176 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=176)
 
-**Posting this article on LinkedIn?** The cover is [inside-the-northstar-twin.jpg](banners/inside-the-northstar-twin.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [inside-the-northstar-twin.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/inside-the-northstar-twin.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (89 of 150 characters): Inside the Northstar twin: thirteen refunds, four designs, and every decision played back
 

@@ -132,7 +132,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#partne
 
 Article No. 465 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=465)
 
-**Posting this article on LinkedIn?** The cover is [partners-sell-we-build.jpg](banners/partners-sell-we-build.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [partners-sell-we-build.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/partners-sell-we-build.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Partners sell, we build: the AgentiCCells partner programme in full, three kinds of partner, a freelancer, a small consultancy and a larger firm
 

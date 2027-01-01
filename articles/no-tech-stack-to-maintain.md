@@ -112,7 +112,7 @@ Vaults & methodSite & engineering[This article as a graph →](graphs.md#no-tech
 
 Article No. 379 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=379)
 
-**Posting this article on LinkedIn?** The cover is [no-tech-stack-to-maintain.jpg](banners/no-tech-stack-to-maintain.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [no-tech-stack-to-maintain.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/no-tech-stack-to-maintain.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (123 of 150 characters): No tech stack to maintain: it is not that there is no backend, it is that the only code you own is HTML, CSS and JavaScript
 

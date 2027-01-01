@@ -213,7 +213,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#post-quant
 
 Article No. 708 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=708)
 
-**Posting this article on LinkedIn?** The cover is [post-quantum-in-practice.jpg](banners/post-quantum-in-practice.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [post-quantum-in-practice.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/post-quantum-in-practice.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): Post-quantum in practice: vault files hold up, RSA sealing does not, stacking is already standard, and RSA's replacements
 

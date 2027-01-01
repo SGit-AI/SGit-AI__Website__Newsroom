@@ -144,7 +144,7 @@ News & evidenceVaults & method[This article as a graph →](graphs.md#php-octobe
 
 Article No. 261 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=261)
 
-**Posting this article on LinkedIn?** The cover is [php-october-at-8pm.jpg](banners/php-october-at-8pm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [php-october-at-8pm.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/php-october-at-8pm.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (104 of 150 characters): PHP October 2026, at 8pm: where the php2shell story stands, and a guided tour of the site that tracks it
 

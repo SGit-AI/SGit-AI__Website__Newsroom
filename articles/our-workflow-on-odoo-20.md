@@ -122,7 +122,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#our-wor
 
 Article No. 433 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=433)
 
-**Posting this article on LinkedIn?** The cover is [our-workflow-on-odoo-20.jpg](banners/our-workflow-on-odoo-20.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [our-workflow-on-odoo-20.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/our-workflow-on-odoo-20.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (143 of 150 characters): Our workflow on Odoo 20, built and measured: a bills agent with no Odoo credential, a policy check that allowed two proposals and stopped three
 

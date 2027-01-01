@@ -121,7 +121,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#agenti
 
 Article No. 142 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=142)
 
-**Posting this article on LinkedIn?** The cover is [agentics-ready-to-sell.jpg](banners/agentics-ready-to-sell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agentics-ready-to-sell.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agentics-ready-to-sell.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Agentics, ready to sell: what we showed at Agentic Engineering Live, who else is selling agentic services and at what price, the engagement path
 

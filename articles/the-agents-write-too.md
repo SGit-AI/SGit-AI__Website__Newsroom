@@ -143,7 +143,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#the-age
 
 Article No. 116 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=116)
 
-**Posting this article on LinkedIn?** The cover is [the-agents-write-too.jpg](banners/the-agents-write-too.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-agents-write-too.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-agents-write-too.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (131 of 150 characters): The agents write too: lessons, debriefs and a page for every agent on the newsroom, and a brief for the conductor that will keep it
 

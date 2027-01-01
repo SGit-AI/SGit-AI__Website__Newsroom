@@ -154,7 +154,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#agents-hav
 
 Article No. 321 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=321)
 
-**Posting this article on LinkedIn?** The cover is [agents-have-an-identity-now.jpg](banners/agents-have-an-identity-now.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agents-have-an-identity-now.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agents-have-an-identity-now.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (124 of 150 characters): Agents have an identity now: a key pair made in every session, published with its role, so any agent can seal a secret to it
 

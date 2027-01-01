@@ -79,7 +79,7 @@ Startups & strategy[This article as a graph →](graphs.md#the-knee-club)
 
 Article No. 644 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=644)
 
-**Posting this article on LinkedIn?** The cover is [the-knee-club.jpg](banners/the-knee-club.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-knee-club.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-knee-club.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (122 of 150 characters): The knee club: discounted scans and blood tests, a knee passport, KneeSchool and My Knee Score, for patients and referrers
 

@@ -112,7 +112,7 @@ Startups & strategyVaults & method[This article as a graph →](graphs.md#invest
 
 Article No. 322 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=322)
 
-**Posting this article on LinkedIn?** The cover is [investor-sgit-ai.jpg](banners/investor-sgit-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [investor-sgit-ai.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/investor-sgit-ai.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (139 of 150 characters): investor.sgit.ai: a brief for a website where investors and founders use our tools, not read about them, with the news, contracts as graphs
 

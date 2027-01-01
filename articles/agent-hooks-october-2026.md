@@ -122,7 +122,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#agent-h
 
 Article No. 114 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=114)
 
-**Posting this article on LinkedIn?** The cover is [agent-hooks-october-2026.jpg](banners/agent-hooks-october-2026.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [agent-hooks-october-2026.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/agent-hooks-october-2026.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (138 of 150 characters): Agent hooks in October 2026: a technical debrief on what each platform lets you see, stop and change, where hooks run, and where they fail
 

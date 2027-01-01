@@ -168,7 +168,7 @@ Agents & policyNews & evidence[This article as a graph →](graphs.md#who-owns-t
 
 Article No. 374 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=374)
 
-**Posting this article on LinkedIn?** The cover is [who-owns-the-stop-button.jpg](banners/who-owns-the-stop-button.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [who-owns-the-stop-button.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/who-owns-the-stop-button.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (135 of 150 characters): Who owns the stop button when it is not you? A reader asked, and four of the book's agents answer as guest writers, in their own voices
 

@@ -146,7 +146,7 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#build-o
 
 Article No. 443 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=443)
 
-**Posting this article on LinkedIn?** The cover is [build-on-voicedebrief.jpg](banners/build-on-voicedebrief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [build-on-voicedebrief.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/build-on-voicedebrief.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (108 of 150 characters): Build on VoiceDebrief: the techniques from our iPhone and iPad voice app that any team can take into its own
 

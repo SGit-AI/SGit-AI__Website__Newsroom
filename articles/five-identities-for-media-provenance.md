@@ -223,7 +223,7 @@ Agents & policyGraphs & knowledgeVaults & method[This article as a graph →](gr
 
 Article No. 695 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=695)
 
-**Posting this article on LinkedIn?** The cover is [five-identities-for-media-provenance.jpg](banners/five-identities-for-media-provenance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [five-identities-for-media-provenance.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/five-identities-for-media-provenance.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (108 of 150 characters): A policy harness for media: five identities for everything in a production, signed into one provenance graph
 

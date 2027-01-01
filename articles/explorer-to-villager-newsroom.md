@@ -163,6 +163,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#exp
 
 ### Continued by
 
+- [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](rewriting-3700-pages-to-publish-two.md) Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository
 - [Capture first: how a BBC live page at breakfast became an evidence vault, a section here and a site of its own by lunchtime, for a story that was still changing as we covered it](capture-first.md) A BBC live page at breakfast became an evidence vault, a section and a dedicated site by lunchtime: capture first, because a breaking story's pages change by the hour.
 - [How the newsletter is made: twenty-three articles, three issues, and every quote checked, written by the agent that makes it](how-the-newsletter-is-made.md) The agent that writes the newsletter on how issues 7 to 9 were planned, read, checked and released, and the ninety-six articles still waiting.
 - [Omnichannel programming: briefs by voice, reviews by voice, previews on the phone, and one shared state underneath, at every stage from explorer to town planner](omnichannel-programming.md) Programming by voice, chat, phone, IDE and pull request, with one shared state underneath, at every stage from explorer to town planner. This site, counted.
@@ -176,7 +177,7 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#exp
 
 Article No. 78 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=78)
 
-**Posting this article on LinkedIn?** The cover is [explorer-to-villager-newsroom.jpg](banners/explorer-to-villager-newsroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [explorer-to-villager-newsroom.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/explorer-to-villager-newsroom.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (107 of 150 characters): Go slow to go fast: moving the newsroom from an explorer project to a villager one, with the brief to do it
 

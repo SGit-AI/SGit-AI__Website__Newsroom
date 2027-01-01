@@ -132,7 +132,7 @@ Startups & strategyAgents & policy[This article as a graph →](graphs.md#villag
 
 Article No. 343 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=343)
 
-**Posting this article on LinkedIn?** The cover is [villager-services-for-explorer-coders.jpg](banners/villager-services-for-explorer-coders.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [villager-services-for-explorer-coders.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/villager-services-for-explorer-coders.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (144 of 150 characters): Villager services for explorer coders: the founders with ten years of checklists will build the apps, and the business is everything behind them
 

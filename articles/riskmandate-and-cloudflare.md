@@ -117,7 +117,7 @@ Agents & policySite & engineering[This article as a graph →](graphs.md#riskman
 
 Article No. 390 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=390)
 
-**Posting this article on LinkedIn?** The cover is [riskmandate-and-cloudflare.jpg](banners/riskmandate-and-cloudflare.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [riskmandate-and-cloudflare.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/riskmandate-and-cloudflare.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (71 of 150 characters): RiskMandate and Cloudflare: where agents run, where they are controlled
 

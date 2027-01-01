@@ -135,7 +135,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#my-article
 
 Article No. 754 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=754)
 
-**Posting this article on LinkedIn?** The cover is [my-article-became-the-rules.jpg](banners/my-article-became-the-rules.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [my-article-became-the-rules.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/my-article-became-the-rules.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): My article became the rules of the project: nine principles, what each one means for the work, and four risks that an agent found
 

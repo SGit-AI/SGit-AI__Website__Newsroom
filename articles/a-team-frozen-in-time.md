@@ -105,7 +105,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-team
 
 Article No. 273 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=273)
 
-**Posting this article on LinkedIn?** The cover is [a-team-frozen-in-time.jpg](banners/a-team-frozen-in-time.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-team-frozen-in-time.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-team-frozen-in-time.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (105 of 150 characters): A team frozen in time: agent sessions with a mandate, a role and a repository, paused and picked up again
 

@@ -107,7 +107,7 @@ Site & engineering[This article as a graph →](graphs.md#the-sgit-ai-sites-in-n
 
 Article No. 237 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=237)
 
-**Posting this article on LinkedIn?** The cover is [the-sgit-ai-sites-in-numbers.jpg](banners/the-sgit-ai-sites-in-numbers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [the-sgit-ai-sites-in-numbers.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/the-sgit-ai-sites-in-numbers.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (146 of 150 characters): The sgit.ai sites in numbers: 53 repositories, 45 live sites, 1,679 commits and 5,419 pages in eleven weeks, and what the shape of the estate says
 

@@ -197,7 +197,7 @@ Agents & policy[This article as a graph →](graphs.md#what-can-your-agent-reach
 
 Article No. 178 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=178)
 
-**Posting this article on LinkedIn?** The cover is [what-can-your-agent-reach.jpg](banners/what-can-your-agent-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [what-can-your-agent-reach.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/what-can-your-agent-reach.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (113 of 150 characters): What can your agent reach? RiskMandate and the Agent Behaviour Policy, explained for the person who has to decide
 

@@ -119,7 +119,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#sixtee
 
 Article No. 777 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=777)
 
-**Posting this article on LinkedIn?** The cover is [sixteen-policies-sixteen-pictures.jpg](banners/sixteen-policies-sixteen-pictures.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [sixteen-policies-sixteen-pictures.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/sixteen-policies-sixteen-pictures.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (121 of 150 characters): Sixteen policies, sixteen pictures: the RiskMandate templates, each one in a signed picture that you can open and correct
 

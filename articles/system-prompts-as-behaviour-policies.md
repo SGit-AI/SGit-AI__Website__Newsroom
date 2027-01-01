@@ -166,7 +166,7 @@ Agents & policy[This article as a graph →](graphs.md#system-prompts-as-behavio
 
 Article No. 117 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=117)
 
-**Posting this article on LinkedIn?** The cover is [system-prompts-as-behaviour-policies.jpg](banners/system-prompts-as-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [system-prompts-as-behaviour-policies.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/system-prompts-as-behaviour-policies.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (127 of 150 characters): System prompts as behaviour policies: Claude's published prompt and a leaked ChatGPT one, mapped into rows, a taxonomy of rules
 

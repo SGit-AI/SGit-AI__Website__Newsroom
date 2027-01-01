@@ -120,7 +120,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#an-agentic
 
 Article No. 409 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=409)
 
-**Posting this article on LinkedIn?** The cover is [an-agentic-console.jpg](banners/an-agentic-console.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [an-agentic-console.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/an-agentic-console.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (129 of 150 characters): An agentic console: a simulated control room for a team of agentic teams, with time you can rewind, accounts drawn as trust zones
 

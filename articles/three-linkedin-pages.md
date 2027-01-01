@@ -251,7 +251,7 @@ Startups & strategy[This article as a graph →](graphs.md#three-linkedin-pages)
 
 Article No. 186 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=186)
 
-**Posting this article on LinkedIn?** The cover is [three-linkedin-pages.jpg](banners/three-linkedin-pages.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [three-linkedin-pages.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/three-linkedin-pages.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (93 of 150 characters): Three companies, three LinkedIn pages: the brief, the drafts and the first posts, in the open
 

@@ -158,7 +158,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#a-cred
 
 Article No. 578 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=578)
 
-**Posting this article on LinkedIn?** The cover is [a-credit-score-for-agents.jpg](banners/a-credit-score-for-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
+**Posting this article on LinkedIn?** The cover is [a-credit-score-for-agents.jpg](https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/articles/banners/a-credit-score-for-agents.jpg) (1920×1080, title and key ideas on it). Upload it as the article cover, paste the title, then select and copy the body from this page.
 
 **LinkedIn title** (142 of 150 characters): A credit score for AI agents: a reply to Max Niederhofer, how we would price an agent's mistake today, and the rating and loss record it needs
 
