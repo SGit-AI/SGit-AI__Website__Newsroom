@@ -40,7 +40,7 @@
      "why": "Where the desk had got to by 11 October: Satya Nadella's seven principles, answered with what runs and what is still design."
     }
    ],
-   "count": 265,
+   "count": 266,
    "secondary_count": 197,
    "series": [
     "nadella-answer",
@@ -74,7 +74,7 @@
      "why": "The warning that follows: when every mistake adds a rule, complexity wins, and the way back to shipping."
     }
    ],
-   "count": 125,
+   "count": 126,
    "secondary_count": 173,
    "series": [
     "agent-team",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 98,
-   "secondary_count": 75,
+   "secondary_count": 77,
    "series": [
     "reading-meter",
     "local-news",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 489,
+  "agents-and-policy": 490,
   "vaults-and-method": 184,
   "news-and-evidence": 134,
-  "startups-and-strategy": 343,
+  "startups-and-strategy": 345,
   "graphs-and-knowledge": 61,
-  "site-and-engineering": 233
+  "site-and-engineering": 234
  },
  "vocabulary": [
   {
@@ -572,7 +572,7 @@
    "absorbs": [
     [
      "identity",
-     36
+     37
     ],
     [
      "identity-platform",
@@ -607,7 +607,7 @@
      3
     ]
    ],
-   "count": 59
+   "count": 60
   },
   {
    "id": "agent-tooling",
@@ -944,7 +944,7 @@
     ],
     [
      "ux",
-     13
+     15
     ],
     [
      "usability",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 44
+   "count": 46
   },
   {
    "id": "client-side",
@@ -965,7 +965,7 @@
    "absorbs": [
     [
      "client-side",
-     11
+     12
     ],
     [
      "local-first",
@@ -1012,7 +1012,7 @@
      2
     ]
    ],
-   "count": 25
+   "count": 26
   },
   {
    "id": "shipping",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     65
+     66
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 104
+   "count": 105
   },
   {
    "id": "provenance",
@@ -1338,7 +1338,7 @@
     ],
     [
      "sovereignty",
-     26
+     27
     ],
     [
      "data-sovereignty",
@@ -1384,7 +1384,7 @@
    "absorbs": [
     [
      "personas",
-     22
+     24
     ],
     [
      "personalisation",
@@ -1396,10 +1396,10 @@
     ],
     [
      "onboarding",
-     14
+     15
     ]
    ],
-   "count": 44
+   "count": 46
   },
   {
    "id": "story-vault",
@@ -1544,10 +1544,10 @@
     ],
     [
      "openrouter",
-     9
+     10
     ]
    ],
-   "count": 93
+   "count": 94
   },
   {
    "id": "agent-readable-web",
@@ -1590,7 +1590,7 @@
    "absorbs": [
     [
      "startups",
-     46
+     47
     ],
     [
      "founders",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   790,
+   792,
    "format"
   ],
   [
@@ -1782,7 +1782,7 @@
   ],
   [
    "vaults",
-   152,
+   153,
    "too broad to choose from"
   ],
   [
@@ -2605,7 +2605,7 @@
   ],
   [
    "browser",
-   4
+   5
   ],
   [
    "browser-agents",
@@ -4037,7 +4037,7 @@
   ],
   [
    "google-drive",
-   17
+   18
   ],
   [
    "google-meet",
@@ -4577,6 +4577,10 @@
   ],
   [
    "letters",
+   1
+  ],
+  [
+   "levels",
    1
   ],
   [
@@ -5617,7 +5621,7 @@
   ],
   [
    "product",
-   15
+   16
   ],
   [
    "product-market-fit",
@@ -5637,6 +5641,10 @@
   ],
   [
    "programming",
+   1
+  ],
+  [
+   "progressive-disclosure",
    1
   ],
   [
@@ -6229,7 +6237,7 @@
   ],
   [
    "sgit-send",
-   21
+   23
   ],
   [
    "sgithub",
@@ -7527,7 +7535,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 693,
+   "analysis": 695,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7537,11 +7545,77 @@
   }
  },
  "raw_tags": {
-  "distinct": 1637,
-  "uses": 7382,
-  "singletons": 900
+  "distinct": 1639,
+  "uses": 7403,
+  "singletons": 902
  },
  "articles": {
+  "you-always-have-a-persona": {
+   "desk": "security",
+   "desk2": "news",
+   "debatable": true,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Agent security & policy 3, next The future of news 3",
+   "tags": [
+    "personas",
+    "identity-and-secrets",
+    "encryption-and-keys",
+    "synthetic-users",
+    "client-side"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2042,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "The mode that I want to remove",
+    "It is a bunch of config files",
+    "Three names on three pages",
+    "What I want to change",
+    "What should it be called?",
+    "Isn't this a guest account?",
+    "Why people come back",
+    "You can have this on your website",
+    "What comes next",
+    "Sources"
+   ]
+  },
+  "a-website-with-levels": {
+   "desk": "building",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Building with agents 4, next The future of news 3",
+   "tags": [
+    "synthetic-users",
+    "personas",
+    "the-newsroom"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1640,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "We design for people with things",
+    "Five levels",
+    "Level 3 in front of level 1",
+    "The page looks at what you have",
+    "The rules that I want",
+    "Others did parts of this",
+    "Is anybody playing?",
+    "The same for your website",
+    "Next: who tests the levels?",
+    "Sources"
+   ]
+  },
   "our-own-evals": {
    "desk": "security",
    "desk2": "building",

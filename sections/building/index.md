@@ -2,7 +2,12 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-106 articles, newest first.
+108 articles, newest first.
+
+## January 2027
+
+- [You always have a persona: a website where nobody is anonymous and nobody has signed up](../../articles/you-always-have-a-persona.md), 2027-01-01, 9 min.
+- [A website with levels: if nobody plays level 1, nobody will ask for level 2](../../articles/a-website-with-levels.md), 2027-01-01, 7 min.
 
 ## December 2026
 

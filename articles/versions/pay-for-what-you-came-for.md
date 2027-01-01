@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.0** | 2026-12-31 | minor | 1,977 | +188 / −65 words; 5 changed, 5 added, 1 removed paragraphs | this release | [what changed](pay-for-what-you-came-for/v1.1.0.md) · [current](../pay-for-what-you-came-for.md) |
+| **v1.1.0** | 2026-12-31 | minor | 1,977 | +188 / −65 words; 5 changed, 5 added, 1 removed paragraphs | [`075d8d15e`](https://github.com/SGit-AI/SGit-AI__Website/commit/075d8d15e123fb8fc659f891bc56a8cc5011b25b) | [what changed](pay-for-what-you-came-for/v1.1.0.md) · [current](../pay-for-what-you-came-for.md) |
 | **v1.0.0** | 2026-12-31 | published | 1,854 | first published | [`44cc585de`](https://github.com/SGit-AI/SGit-AI__Website/commit/44cc585de57c570a14bdb12679cb08a63aa12013) |  |
 
 [← Back to the article](../pay-for-what-you-came-for.md) · [All articles](../index.md)

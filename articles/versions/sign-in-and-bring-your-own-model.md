@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.3.0** | 2026-12-31 | minor | 3,293 | +10 / −0 words; 1 changed, 0 added, 0 removed paragraphs | this release | [what changed](sign-in-and-bring-your-own-model/v1.3.0.md) · [current](../sign-in-and-bring-your-own-model.md) |
+| **v1.3.0** | 2026-12-31 | minor | 3,293 | +10 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`075d8d15e`](https://github.com/SGit-AI/SGit-AI__Website/commit/075d8d15e123fb8fc659f891bc56a8cc5011b25b) | [what changed](sign-in-and-bring-your-own-model/v1.3.0.md) · [current](../sign-in-and-bring-your-own-model.md) |
 | **v1.2.0** | 2026-12-31 | minor | 3,283 | +121 / −59 words; 2 changed, 2 added, 1 removed paragraphs | [`68048fdb6`](https://github.com/SGit-AI/SGit-AI__Website/commit/68048fdb649aa36d6033a4426d8af11da3cc77dd) | [what changed](sign-in-and-bring-your-own-model/v1.2.0.md) |
 | **v1.1.0** | 2026-12-31 | minor | 3,221 | +1,302 / −0 words; 3 changed, 51 added, 0 removed paragraphs | [`bffb28db0`](https://github.com/SGit-AI/SGit-AI__Website/commit/bffb28db074149f0eeeca49c785c836d9815af7a) | [what changed](sign-in-and-bring-your-own-model/v1.1.0.md) |
 | **v1.0.0** | 2026-12-31 | published | 1,919 | first published | [`0fb6aa79b`](https://github.com/SGit-AI/SGit-AI__Website/commit/0fb6aa79bd65efbd3f0cdb2fe8d50a0ed2b792cf) |  |

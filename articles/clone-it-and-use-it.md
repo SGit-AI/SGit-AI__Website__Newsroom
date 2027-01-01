@@ -119,6 +119,8 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#clo
 
 ### Continued by
 
+- [You always have a persona: a website where nobody is anonymous and nobody has signed up](you-always-have-a-persona.md) No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make
+- [A website with levels: if nobody plays level 1, nobody will ask for level 2](a-website-with-levels.md) Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](publish-your-own-key.md) Your public key, at your own address. People read it there, compare it once, and see later if it changed
 
 [All articles](index.md) · [All graphs](graphs.md)

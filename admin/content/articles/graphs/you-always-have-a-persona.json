@@ -1,0 +1,80 @@
+{
+ "slug": "you-always-have-a-persona",
+ "teaser": "No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make",
+ "topics": [
+  "startups-and-strategy",
+  "agents-and-policy"
+ ],
+ "core_idea": "A website can give everybody a persona with keys in the first second, because the browser makes it, and then the product works from the first page.",
+ "nodes": [
+  {
+   "id": "mode",
+   "label": "No mode without a persona",
+   "kind": "claim",
+   "summary": "Visitor and user are one thing."
+  },
+  {
+   "id": "files",
+   "label": "A few files",
+   "kind": "concept",
+   "summary": "A name, keys, contacts and settings, made in the browser."
+  },
+  {
+   "id": "today",
+   "label": "Three names on three pages",
+   "kind": "example",
+   "summary": "SGit Send v0.2.84 makes a new persona on each page until you keep one."
+  },
+  {
+   "id": "change",
+   "label": "The same one from page one",
+   "kind": "method",
+   "summary": "It starts in the tab, and stays when you use it."
+  },
+  {
+   "id": "sell",
+   "label": "On your website",
+   "kind": "concept",
+   "summary": "No user database, and help to make it yours."
+  }
+ ],
+ "edges": [
+  {
+   "from": "mode",
+   "to": "files",
+   "rel": "leads-to"
+  },
+  {
+   "from": "files",
+   "to": "today",
+   "rel": "leads-to"
+  },
+  {
+   "from": "today",
+   "to": "change",
+   "rel": "leads-to"
+  },
+  {
+   "from": "change",
+   "to": "sell",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "one-person-many-identities",
+   "a-website-with-levels",
+   "clone-it-and-use-it"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "What we do know is that the user exists.",
+   "why": "Why anonymous is the wrong word."
+  },
+  {
+   "text": "I don't have a persona. I have a new one on each page.",
+   "why": "What is still wrong today."
+  }
+ ]
+}

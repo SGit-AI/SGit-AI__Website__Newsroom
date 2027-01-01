@@ -1,0 +1,103 @@
+{
+  "slug": "a-website-with-levels",
+  "teaser": "Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you",
+  "topics": [
+    "startups-and-strategy",
+    "site-and-engineering"
+  ],
+  "core_idea": "Each level of a website solves a problem that people only have because they used the level before, so the first one has to be used first.",
+  "nodes": [
+    {
+      "id": "things",
+      "label": "People with things",
+      "kind": "claim",
+      "summary": "We design for users who already have a lot."
+    },
+    {
+      "id": "levels",
+      "label": "Five levels",
+      "kind": "concept",
+      "summary": "Arrive, come back, your own place, your tools, with others."
+    },
+    {
+      "id": "wrong",
+      "label": "Level 3 before level 1",
+      "kind": "example",
+      "summary": "The large button asked for a Google sign-in on the first send."
+    },
+    {
+      "id": "page",
+      "label": "The page looks at the persona",
+      "kind": "method",
+      "summary": "What it did, has, connected and chose."
+    },
+    {
+      "id": "measure",
+      "label": "Is anybody playing?",
+      "kind": "question",
+      "summary": "One number for each door."
+    }
+  ],
+  "edges": [
+    {
+      "from": "things",
+      "to": "levels",
+      "rel": "leads-to"
+    },
+    {
+      "from": "levels",
+      "to": "wrong",
+      "rel": "leads-to"
+    },
+    {
+      "from": "levels",
+      "to": "page",
+      "rel": "leads-to"
+    },
+    {
+      "from": "page",
+      "to": "measure",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "you-always-have-a-persona",
+      "sign-in-and-bring-your-own-model",
+      "pay-for-what-you-came-for",
+      "synthetic-users-for-your-website"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "When you build a product you live in its last level.",
+      "why": "Why pages are made for people with things."
+    },
+    {
+      "text": "Here you get it because you need it.",
+      "why": "How this differs from a game."
+    }
+  ],
+  "figures": [
+    {
+      "file": "awl-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awl-hero.webp",
+      "caption": "Five rooms, and every door is open. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "awl-levels.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awl-levels.webp",
+      "caption": "Five levels of SGit Send, and the question that opens the next one. Limits of v0.2.84.",
+      "kind": "1600"
+    },
+    {
+      "file": "awl-button.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/awl-button.webp",
+      "caption": "A sketch of the same screen for two people. This is an idea, and not how it looks today.",
+      "kind": "1600"
+    }
+  ]
+}

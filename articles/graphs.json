@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,287 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "you-always-have-a-persona",
+      "title": "You always have a persona: a website where nobody is anonymous and nobody has signed up",
+      "date": "2027-01-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/you-always-have-a-persona.html",
+      "markdown": "https://newsroom.sgit.ai/articles/you-always-have-a-persona.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/you-always-have-a-persona.webp",
+      "teaser": "No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make",
+      "topics": [
+        "startups-and-strategy",
+        "agents-and-policy"
+      ],
+      "tags": [
+        "personas",
+        "identity",
+        "pki",
+        "sgit-send",
+        "ux",
+        "browser",
+        "client-side",
+        "sovereignty",
+        "startups",
+        "article"
+      ],
+      "links_out": [
+        "one-person-many-identities",
+        "pay-for-what-you-came-for",
+        "clone-it-and-use-it",
+        "a-website-with-levels"
+      ],
+      "links_in": [
+        "a-website-with-levels"
+      ],
+      "figures": [
+        {
+          "file": "yap-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/yap-hero.webp",
+          "caption": "Everybody who comes in gets a badge and a key, robots too. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "yap-files.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/yap-files.webp",
+          "caption": "What a persona holds, and who made each part.",
+          "kind": "1600"
+        },
+        {
+          "file": "yap-today.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/yap-today.webp",
+          "caption": "The same browser, four moments. The name changes until somebody presses \"Keep this one\".",
+          "kind": "2400"
+        },
+        {
+          "file": "yap-three.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/yap-three.webp",
+          "caption": "A visitor, a guest account, and a persona.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "you-always-have-a-persona",
+        "teaser": "No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make",
+        "topics": [
+          "startups-and-strategy",
+          "agents-and-policy"
+        ],
+        "core_idea": "A website can give everybody a persona with keys in the first second, because the browser makes it, and then the product works from the first page.",
+        "nodes": [
+          {
+            "id": "mode",
+            "label": "No mode without a persona",
+            "kind": "claim",
+            "summary": "Visitor and user are one thing."
+          },
+          {
+            "id": "files",
+            "label": "A few files",
+            "kind": "concept",
+            "summary": "A name, keys, contacts and settings, made in the browser."
+          },
+          {
+            "id": "today",
+            "label": "Three names on three pages",
+            "kind": "example",
+            "summary": "SGit Send v0.2.84 makes a new persona on each page until you keep one."
+          },
+          {
+            "id": "change",
+            "label": "The same one from page one",
+            "kind": "method",
+            "summary": "It starts in the tab, and stays when you use it."
+          },
+          {
+            "id": "sell",
+            "label": "On your website",
+            "kind": "concept",
+            "summary": "No user database, and help to make it yours."
+          }
+        ],
+        "edges": [
+          {
+            "from": "mode",
+            "to": "files",
+            "rel": "leads-to"
+          },
+          {
+            "from": "files",
+            "to": "today",
+            "rel": "leads-to"
+          },
+          {
+            "from": "today",
+            "to": "change",
+            "rel": "leads-to"
+          },
+          {
+            "from": "change",
+            "to": "sell",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "one-person-many-identities",
+            "a-website-with-levels",
+            "clone-it-and-use-it"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "What we do know is that the user exists.",
+            "why": "Why anonymous is the wrong word."
+          },
+          {
+            "text": "I don't have a persona. I have a new one on each page.",
+            "why": "What is still wrong today."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-website-with-levels",
+      "title": "A website with levels: if nobody plays level 1, nobody will ask for level 2",
+      "date": "2027-01-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/a-website-with-levels.html",
+      "markdown": "https://newsroom.sgit.ai/articles/a-website-with-levels.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/a-website-with-levels.webp",
+      "teaser": "Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you",
+      "topics": [
+        "startups-and-strategy",
+        "site-and-engineering"
+      ],
+      "tags": [
+        "ux",
+        "onboarding",
+        "levels",
+        "personas",
+        "progressive-disclosure",
+        "sgit-send",
+        "google-drive",
+        "openrouter",
+        "vaults",
+        "product",
+        "article"
+      ],
+      "links_out": [
+        "you-always-have-a-persona",
+        "sign-in-and-bring-your-own-model",
+        "clone-it-and-use-it"
+      ],
+      "links_in": [
+        "you-always-have-a-persona"
+      ],
+      "figures": [
+        {
+          "file": "awl-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awl-hero.webp",
+          "caption": "Five rooms, and every door is open. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "awl-levels.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awl-levels.webp",
+          "caption": "Five levels of SGit Send, and the question that opens the next one. Limits of v0.2.84.",
+          "kind": "1600"
+        },
+        {
+          "file": "awl-button.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/awl-button.webp",
+          "caption": "A sketch of the same screen for two people. This is an idea, and not how it looks today.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "a-website-with-levels",
+        "teaser": "Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you",
+        "topics": [
+          "startups-and-strategy",
+          "site-and-engineering"
+        ],
+        "core_idea": "Each level of a website solves a problem that people only have because they used the level before, so the first one has to be used first.",
+        "nodes": [
+          {
+            "id": "things",
+            "label": "People with things",
+            "kind": "claim",
+            "summary": "We design for users who already have a lot."
+          },
+          {
+            "id": "levels",
+            "label": "Five levels",
+            "kind": "concept",
+            "summary": "Arrive, come back, your own place, your tools, with others."
+          },
+          {
+            "id": "wrong",
+            "label": "Level 3 before level 1",
+            "kind": "example",
+            "summary": "The large button asked for a Google sign-in on the first send."
+          },
+          {
+            "id": "page",
+            "label": "The page looks at the persona",
+            "kind": "method",
+            "summary": "What it did, has, connected and chose."
+          },
+          {
+            "id": "measure",
+            "label": "Is anybody playing?",
+            "kind": "question",
+            "summary": "One number for each door."
+          }
+        ],
+        "edges": [
+          {
+            "from": "things",
+            "to": "levels",
+            "rel": "leads-to"
+          },
+          {
+            "from": "levels",
+            "to": "wrong",
+            "rel": "leads-to"
+          },
+          {
+            "from": "levels",
+            "to": "page",
+            "rel": "leads-to"
+          },
+          {
+            "from": "page",
+            "to": "measure",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "you-always-have-a-persona",
+            "sign-in-and-bring-your-own-model",
+            "pay-for-what-you-came-for",
+            "synthetic-users-for-your-website"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "When you build a product you live in its last level.",
+            "why": "Why pages are made for people with things."
+          },
+          {
+            "text": "Here you get it because you need it.",
+            "why": "How this differs from a game."
+          }
+        ]
+      }
+    },
     {
       "slug": "our-own-evals",
       "title": "Our own evals: write 16 cases, compare the models, and improve the behaviour policy",
@@ -1235,6 +1516,8 @@
         "publish-your-own-key"
       ],
       "links_in": [
+        "you-always-have-a-persona",
+        "a-website-with-levels",
         "publish-your-own-key"
       ],
       "figures": [
@@ -1599,6 +1882,7 @@
         "paying-after-the-value"
       ],
       "links_in": [
+        "you-always-have-a-persona",
         "use-it-all-and-pay-after",
         "make-something-and-send-it"
       ],
@@ -1974,6 +2258,7 @@
         "ask-send-a-sidebar-that-works-with-the-page"
       ],
       "links_in": [
+        "a-website-with-levels",
         "open-models-in-your-browser",
         "tools-in-a-sealed-frame",
         "pollinations-a-briefing",
@@ -9018,6 +9303,7 @@
         "sovereignty-you-can-move"
       ],
       "links_in": [
+        "you-always-have-a-persona",
         "sign-with-one-of-your-identities",
         "new-in-sgit-send-and-the-gaps-for-agents",
         "v0-14-what-we-learned",
