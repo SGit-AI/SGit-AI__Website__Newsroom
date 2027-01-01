@@ -199,6 +199,7 @@ Agents & policyStartups & strategy[This article as a graph →](graphs.md#types-
 
 ### Continued by
 
+- [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](you-asked-for-an-ai-gateway.md) A gateway sees the call when the tokens are already in it. Start with what each agent is for, and use what Claude already has
 - [Wrapped 2026: from one encrypted file to a team of agents, in numbers and in maps](wrapped-2026.md) 520 public repositories, 785 articles, four tries at sending a file, and teams of agents: the year in numbers and in two maps
 - [Hierarchy is not power: the Peter principle, servant leadership, and an org chart of agents where the ones at the top are told not to do the work](hierarchy-is-not-power.md) Promotion takes people out of what they do well, and our agent org chart shows the top coordinating while the executors hold the power.
 - [Gemini on a Workspace account: a map of the ways a team on Google Workspace Business Starter can use Gemini 4 Neon and Antigravity in the cloud, with seats, agent accounts and repositories, what is true in my assumptions, what is not, and where I would start](gemini-on-a-workspace-account.md) Our accounts are on Workspace Business Starter. Google's agent seats live elsewhere. Six cloud routes to Neon, the dead ends, and where I would start.

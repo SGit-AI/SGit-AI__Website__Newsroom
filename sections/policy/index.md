@@ -2,7 +2,11 @@
 
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
 
-111 articles, newest first.
+112 articles, newest first.
+
+## January 2027
+
+- [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](../../articles/you-asked-for-an-ai-gateway.md), 2027-01-01, 12 min.
 
 ## December 2026
 

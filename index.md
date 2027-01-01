@@ -4,24 +4,25 @@
 
 The reading meter charges a few pence a page from credit kept in your browser, by how far you read and how useful you said it was. Nothing to sign up for.
 
-> newsroom.sgit.ai · site v0.15.37 · 802 articles since 2026-08-17; the newest is 2027-01-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
+> newsroom.sgit.ai · site v999.0.0 · 803 articles since 2026-08-17; the newest is 2027-01-01. Three views of this page: Broadsheet, Briefing, Your desk (https://newsroom.sgit.ai/).
 
 ## The lead
 
-- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](articles/qa-keeps-the-documentation-true.md), 2027-01-01, 11 min. Synthetic users walk the site, an AI says if a change was wanted, and the same walk makes the documentation. With the brief
+- [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](articles/you-asked-for-an-ai-gateway.md), 2027-01-01, 12 min. A gateway sees the call when the tokens are already in it. Start with what each agent is for, and use what Claude already has
 
 ## Five more
 
+- [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](articles/rewriting-3700-pages-to-publish-two.md), Engineering this newsroom, 2027-01-01, 11 min.
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](articles/you-always-have-a-persona.md), Engineering this newsroom, 2027-01-01, 9 min.
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](articles/a-website-with-levels.md), Engineering this newsroom, 2027-01-01, 7 min.
 - [Our own evals: write 16 cases, compare the models, and improve the behaviour policy](articles/our-own-evals.md), Engineering this newsroom, 2026-12-31, 7 min.
 - [Open models in your browser: drop a video of somebody working, and see the movement](articles/open-models-in-your-browser.md), Engineering this newsroom, 2026-12-31, 7 min.
-- [Can I remix a film with AI? The law, the money, and a short that needs nobody's permission](articles/can-i-remix-a-film.md), Engineering this newsroom, 2026-12-31, 11 min.
 
 ## The last five days
 
-### Friday 1 January 2027 (4 articles)
+### Friday 1 January 2027 (5 articles)
 
+- Agent security & behaviour policies: [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](articles/you-asked-for-an-ai-gateway.md), 12 min.
 - Engineering this newsroom: [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](articles/qa-keeps-the-documentation-true.md), 11 min.
 - Engineering this newsroom: [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](articles/rewriting-3700-pages-to-publish-two.md), 11 min.
 - Engineering this newsroom: [You always have a persona: a website where nobody is anonymous and nobody has signed up](articles/you-always-have-a-persona.md), 9 min.
@@ -90,13 +91,13 @@ The reading meter charges a few pence a page from credit kept in your browser, b
 
 Every article is in exactly one of eight sections, by topic.
 
-### [Agent security & behaviour policies](sections/policy/index.md) (111)
+### [Agent security & behaviour policies](sections/policy/index.md) (112)
 What an agent may do, who carries the risk, and how a policy is enforced: RiskMandate, Agent Behaviour Policies, hooks, accountability, governance.
+- [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](articles/you-asked-for-an-ai-gateway.md), 2027-01-01.
 - [What a default session can do, and what surprises people: a threat model for ChatGPT and Claude](articles/what-a-default-session-can-do.md), 2026-12-30.
 - [The record behind a rule: a reply to Markus Franz, who asked what an insurer would want to see when an editor's correction becomes a rule for an agent, and why the approval is one line in a longer record](articles/the-record-behind-a-rule.md), 2026-12-22.
 - [One chat is one desk: explaining sessions, roles and agents to someone who has just started with ChatGPT or Claude, why a fresh conversation gives better answers, and how a team of agents for selling olive oil is just a map of the work, with code taking over as the process matures](articles/one-chat-is-one-desk.md), 2026-12-21.
 - [How far can your Claude reach? A friend who is not technical fell in love with Claude on his only Mac, then asked whether it could find his passwords, so here is a read-only audit he can paste into Claude, and a light licence to operate that keeps it to the job he wants done](articles/how-far-can-your-claude-reach.md), 2026-12-20.
-- [Give Claude its own account: why I tell people who are not technical to use Claude on the web, with a separate Google account made for it, a few connectors and only the folders they choose to share, so the damage it could do is bounded before anything goes wrong](articles/give-claude-its-own-account.md), 2026-12-20.
 
 ### [Working with agents](sections/agents/index.md) (94)
 Agent teams in practice: how they run, what they remember, where they go wrong, and the workflows that work.

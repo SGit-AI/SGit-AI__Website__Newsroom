@@ -55,6 +55,182 @@
   ],
   "articles": [
     {
+      "slug": "you-asked-for-an-ai-gateway",
+      "title": "You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do",
+      "date": "2027-01-01",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/you-asked-for-an-ai-gateway.html",
+      "markdown": "https://newsroom.sgit.ai/articles/you-asked-for-an-ai-gateway.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/you-asked-for-an-ai-gateway.webp",
+      "teaser": "A gateway sees the call when the tokens are already in it. Start with what each agent is for, and use what Claude already has",
+      "topics": [
+        "agents-and-policy",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "ai-gateway",
+        "tokens",
+        "roi",
+        "cost",
+        "finops",
+        "agent-behaviour-policy",
+        "licence-to-operate",
+        "riskmandate",
+        "claude",
+        "claude-code",
+        "sessions",
+        "governance",
+        "article"
+      ],
+      "links_out": [
+        "types-seats-and-sessions",
+        "compaction-we-control",
+        "route-the-reads",
+        "agents-that-retire-themselves",
+        "the-cost-of-your-agents",
+        "every-agent-on-the-map-needs-a-licence",
+        "the-tokens-hook",
+        "four-accounts-one-list"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "gwr-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gwr-hero.webp",
+          "caption": "Small desks, clear jobs, and a gate that has little to do. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "gwr-sessions.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gwr-sessions.webp",
+          "caption": "The same 300 turns, in one session or in several. A calculation, not a measurement.",
+          "kind": "1600"
+        },
+        {
+          "file": "gwr-split.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gwr-split.webp",
+          "caption": "What belongs in the agent's own layer, and what belongs in a gateway.",
+          "kind": "1600"
+        },
+        {
+          "file": "gwr-abp.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/gwr-abp.webp",
+          "caption": "One agent, seven rows, and who keeps each one. A made-up example.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "you-asked-for-an-ai-gateway",
+        "teaser": "A gateway sees the call when the tokens are already in it. Start with what each agent is for, and use what Claude already has",
+        "topics": [
+          "agents-and-policy",
+          "startups-and-strategy"
+        ],
+        "core_idea": "The return on tokens comes from decisions at the edge, where the context is, and a gateway is much more effective when a behaviour policy tells it what is normal for each agent.",
+        "nodes": [
+          {
+            "id": "ask",
+            "label": "I need an AI gateway",
+            "kind": "question",
+            "summary": "Many agents, several providers, and tons of tokens."
+          },
+          {
+            "id": "roi",
+            "label": "Cost for each good result",
+            "kind": "concept",
+            "summary": "Measure what the agent is for, and not only its tokens."
+          },
+          {
+            "id": "sessions",
+            "label": "Small sessions, memory in files",
+            "kind": "method",
+            "summary": "Six sessions in place of one read 73% fewer tokens, in a calculation."
+          },
+          {
+            "id": "split",
+            "label": "Edge and gateway",
+            "kind": "claim",
+            "summary": "Context at the edge. Keys, hard limits and one log in the gateway."
+          },
+          {
+            "id": "abp",
+            "label": "One policy, many places",
+            "kind": "artefact",
+            "summary": "The ABP is written once, and each row goes to the place that can keep it."
+          },
+          {
+            "id": "claude",
+            "label": "Claude has a lot of it",
+            "kind": "claim",
+            "summary": "Limits, reports, managed settings, hooks, and a gateway that one can host."
+          },
+          {
+            "id": "pilot",
+            "label": "Three agents, two weeks",
+            "kind": "method",
+            "summary": "Then ask about the gateway, with a short list of what is missing."
+          }
+        ],
+        "edges": [
+          {
+            "from": "ask",
+            "to": "roi",
+            "rel": "leads-to"
+          },
+          {
+            "from": "roi",
+            "to": "sessions",
+            "rel": "leads-to"
+          },
+          {
+            "from": "roi",
+            "to": "split",
+            "rel": "leads-to"
+          },
+          {
+            "from": "split",
+            "to": "abp",
+            "rel": "leads-to"
+          },
+          {
+            "from": "abp",
+            "to": "claude",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sessions",
+            "to": "pilot",
+            "rel": "leads-to"
+          },
+          {
+            "from": "claude",
+            "to": "pilot",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "the-cost-of-your-agents",
+            "the-tokens-hook",
+            "route-the-reads",
+            "spend-fewer-tokens"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "You write the ABP once, and each row goes to the place that can keep it.",
+            "why": "Why the policy outlives the gateway."
+          },
+          {
+            "text": "An agent that reads less also leaks less.",
+            "why": "Cost and risk fall with the same change."
+          }
+        ]
+      }
+    },
+    {
       "slug": "qa-keeps-the-documentation-true",
       "title": "QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted",
       "date": "2027-01-01",
@@ -12014,6 +12190,7 @@
         "agents-have-an-identity-now"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "wrapped-2026",
         "each-one-builds-the-other",
         "six-days-of-github-issues",
@@ -24279,6 +24456,7 @@
         "who-carries-the-risk"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "testing-past-dev-on-our-vaults"
       ],
       "figures": [
@@ -39368,6 +39546,7 @@
         "one-person-many-accounts"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "wrapped-2026",
         "hierarchy-is-not-power",
         "gemini-on-a-workspace-account",
@@ -39862,6 +40041,7 @@
         "the-tokens-hook"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "gemini-neon-in-the-team",
         "redberry-debriefed"
       ],
@@ -44568,6 +44748,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "the-olive-oil-tour",
         "one-chat-is-one-desk",
         "a-home-a-cell-and-a-workplace",
@@ -55926,6 +56107,7 @@
         "pennies-against-dollars"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "v0-14-what-we-learned",
         "v0-14-in-numbers",
         "classifying-our-own-control-incidents",
@@ -74166,6 +74348,7 @@
         "a-payout-for-every-row"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "start-stop-slow-down",
         "resilience-when-the-workforce-includes-agents"
       ],
@@ -123784,6 +123967,7 @@
         "hooks-are-kernel-code"
       ],
       "links_in": [
+        "you-asked-for-an-ai-gateway",
         "memory-that-knows-what-changed",
         "route-the-reads",
         "the-cost-of-your-agents",

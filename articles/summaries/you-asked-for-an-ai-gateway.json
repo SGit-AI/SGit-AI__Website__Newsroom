@@ -1,0 +1,118 @@
+{
+ "slug": "you-asked-for-an-ai-gateway",
+ "what": "The sections of this article, each with a line and a paragraph, for showing what the reader has already read. Built by admin/build/summaries.py from admin/content/articles/summaries/.",
+ "sections": [
+  {
+   "id": "top",
+   "label": "The opening",
+   "words": 124,
+   "line": "A founder asked on LinkedIn for an AI gateway…",
+   "para": "A founder asked on LinkedIn for an AI gateway: many agents, several providers, and tons of tokens. I understand the request, and I wouldn't start there. A gateway sees a call when the tokens are already in it, and it doesn't know what the agent is trying to do.",
+   "by": "extract"
+  },
+  {
+   "id": "in-short",
+   "label": "In short",
+   "words": 112,
+   "line": "Start with behaviour, and add the gateway later.",
+   "para": "Write what each agent is for, split long sessions, and use what Claude already has. A gateway works better after that.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "request",
+   "label": "The request",
+   "words": 149,
+   "line": "Somebody who asks for a proxy is asking for control.",
+   "para": "Cost, data, and who is responsible. Good worries, and the gateway is the second step.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "roi",
+   "label": "Ask for the return, not for the price",
+   "words": 155,
+   "line": "What did we get for these tokens?",
+   "para": "Cost for each good result is the number to look at, and for that somebody has to write down what the agent is for.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "wrong",
+   "label": "Where it usually goes wrong",
+   "words": 223,
+   "line": "Wrong place, no context, and a target of zero.",
+   "para": "The waste happens before the call, the gateway has to guess, and reducing is enough to start.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sessions",
+   "label": "What we saw with our own agents",
+   "words": 363,
+   "line": "We stopped having massive long sessions.",
+   "para": "One job for each session, with memory in files. We measured pieces of the effect, and a calculation shows why it works.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "split",
+   "label": "Who decides what",
+   "words": 156,
+   "line": "Context at the edge, limits in the gateway.",
+   "para": "Data leakage needs both, and the rules need an owner who is not the agent.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "riskmandate",
+   "label": "What we do at RiskMandate",
+   "words": 212,
+   "line": "The ABP says what is normal. The LtO says who agreed.",
+   "para": "RiskMandate writes the policy once, and each row goes to a hook, a setting or a gateway.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "claude",
+   "label": "If you use Claude, you already have a lot",
+   "words": 412,
+   "line": "You already have a lot of a gateway.",
+   "para": "Limits for each workspace, reports, managed settings and hooks. And a gateway that you can host, for Claude models.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "modes",
+   "label": "Three ways to run it",
+   "words": 130,
+   "line": "None, the provider's, or your own.",
+   "para": "Start with none. Your own gateway makes sense with several providers, and what you learnt goes into it.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "ciso",
+   "label": "For the CISO",
+   "words": 111,
+   "line": "The same order works for data.",
+   "para": "A gateway sees what was sent. The ABP says what the agent can reach, and an agent that reads less also leaks less.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "pilot",
+   "label": "Start with a pilot",
+   "words": 145,
+   "line": "Three agents, two weeks.",
+   "para": "Count, write three ABPs, split the sessions, and compare the cost for each good result.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "next",
+   "label": "What we still have to do",
+   "words": 110,
+   "line": "Measure it, and distribute the work.",
+   "para": "We have no full before and after yet. And I want work to go to the account with room and the right context.",
+   "by": "newsroom.writer"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "words": 126,
+   "line": "Anthropic's documentation, and a calculation.",
+   "para": "Read on 1 January 2027. We have not run a gateway ourselves.",
+   "by": "newsroom.writer"
+  }
+ ]
+}
