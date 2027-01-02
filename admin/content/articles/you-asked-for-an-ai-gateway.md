@@ -4,7 +4,7 @@ date: 2027-01-01
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A founder asked on LinkedIn for an AI gateway: many agents, several providers, and tons of tokens. I understand the request, and I wouldn't start there. A gateway sees a call when the tokens are already in it, and it doesn't know what the agent is trying to do. Start with the behaviour: what is each agent for, what should it read, when does it start again, and what is the result worth? That is what we do at RiskMandate with the Agent Behaviour Policy and the Licence to Operate. It gives you a return with no gateway at all, and it makes a gateway much more effective if you add one. And if you use Claude, you already have a lot of it.
-version: v0.15.38
+version: v0.15.40
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai-gateway, tokens, roi, cost, finops, agent-behaviour-policy, licence-to-operate, riskmandate, claude, claude-code, sessions, governance, article
 status: published
@@ -94,7 +94,7 @@ The edge has its weak side as well. If an agent can change its own rules, they a
 
 This is what we do at [RiskMandate](https://riskmandate.ai/), so you know where I'm coming from.
 
-We write an **[Agent Behaviour Policy](https://riskmandate.ai/agent-behaviour-policy.html)** for each agent, the ABP. It says what the agent is for, what it can reach, what it's allowed to do, and which checks keep each rule. We also add [a row for the cost](/articles/the-cost-of-your-agents.html): what is one unit of work, how many tokens should it take, and with which models.
+We write an **[Agent Behaviour Policy](https://riskmandate.ai/agent-behaviour-policy.html)** for each agent, the ABP. It says what the agent is for, what it can reach, what it's allowed to do, and which checks keep each rule. We also want to add [a row for the cost](/articles/the-cost-of-your-agents.html): what is one unit of work, how many tokens should it take, and with which models.
 
 Then comes the **[Licence to Operate](/articles/every-agent-on-the-map-needs-a-licence.html)**, the LtO. A person with a name looks at the ABP and at the evidence, and says: yes, this agent can run, for this job.
 

@@ -184,6 +184,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#mak
 
 ### Continued by
 
+- [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](what-do-you-want-to-make.md) 42 versions of SGit Send: make something and send it, a key you give away, and a LinkedIn post with a message that opens
 - [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](tools-in-a-sealed-frame.md) Agents can build fifty small tools for us. Each one is a sealed file with three words, a behaviour policy and a licence
 - [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](pollinations-a-briefing.md) Models, encrypted storage and agents, on the account of the person, from a page with no server. With a proof of concept
 

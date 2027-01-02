@@ -4,7 +4,7 @@ date: 2027-01-01
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I tried this years ago in a CI pipeline, with image comparison, and it didn't scale. The tools could tell me that the picture changed, and not if it was supposed to. Now an AI can look at both pictures, read what the release wanted to change, and tell me the difference. So the synthetic users that walk SGit Send can do three jobs in one walk: check that what always has to work still works, find the side effects, and make the documentation with its text, pictures and films. This is the idea, a small experiment with two real versions, and the brief for the team that builds it.
-version: v0.15.38
+version: v0.15.40
 license: https://creativecommons.org/licenses/by/4.0/
 tags: synthetic-users, qa, documentation, testing, visual-testing, personas, sgit-send, vaults, semantic-graphs, observability, brief, article
 status: published
@@ -50,7 +50,7 @@ One example: you type a password, and no button is in sight. It's there, 681 pix
 
 So we still don't have our synthetic users completely right. We have had them for months, and these things were live. Everybody asked if the features work. Nobody walked the whole way and looked. [The findings are public](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-1324/work/cl-2.send.conductor/findings.md), and so are [the programs](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-1324/work/cl-2.send.crm/README.md).
 
-The first one on that list was a sentence about a backup that said too much. It was repaired on the same day, in v0.2.85.
+The first one on that list was a sentence about a backup that said too much. It was repaired on the same day, in v0.2.85 and v0.2.86.
 
 ## Was it supposed to change? {#pixels}
 

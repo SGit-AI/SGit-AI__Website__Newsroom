@@ -10,7 +10,7 @@
 
 # You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.0.0](versions/you-asked-for-an-ai-gateway.md) · [newsroom v0.15.38](https://newsroom.sgit.ai/admin/versions.html) · ai-gatewaytokensroicostfinopsagent-behaviour-policylicence-to-operateriskmandateclaudeclaude-codesessionsgovernancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.1.0, 2 versions](versions/you-asked-for-an-ai-gateway.md) · [newsroom v0.15.40](https://newsroom.sgit.ai/admin/versions.html) · ai-gatewaytokensroicostfinopsagent-behaviour-policylicence-to-operateriskmandateclaudeclaude-codesessionsgovernancearticle
 
 ***Abstract:** A founder asked on LinkedIn for an AI gateway: many agents, several providers, and tons of tokens. I understand the request, and I wouldn't start there. A gateway sees a call when the tokens are already in it, and it doesn't know what the agent is trying to do. Start with the behaviour: what is each agent for, what should it read, when does it start again, and what is the result worth? That is what we do at RiskMandate with the Agent Behaviour Policy and the Licence to Operate. It gives you a return with no gateway at all, and it makes a gateway much more effective if you add one. And if you use Claude, you already have a lot of it.*
 
@@ -98,7 +98,7 @@ The edge has its weak side as well. If an agent can change its own rules, they a
 
 This is what we do at [RiskMandate](https://riskmandate.ai/), so you know where I'm coming from.
 
-We write an **[Agent Behaviour Policy](https://riskmandate.ai/agent-behaviour-policy.html)** for each agent, the ABP. It says what the agent is for, what it can reach, what it's allowed to do, and which checks keep each rule. We also add [a row for the cost](the-cost-of-your-agents.md): what is one unit of work, how many tokens should it take, and with which models.
+We write an **[Agent Behaviour Policy](https://riskmandate.ai/agent-behaviour-policy.html)** for each agent, the ABP. It says what the agent is for, what it can reach, what it's allowed to do, and which checks keep each rule. We also want to add [a row for the cost](the-cost-of-your-agents.md): what is one unit of work, how many tokens should it take, and with which models.
 
 Then comes the **[Licence to Operate](every-agent-on-the-map-needs-a-licence.md)**, the LtO. A person with a name looks at the ABP and at the evidence, and says: yes, this agent can run, for this job.
 

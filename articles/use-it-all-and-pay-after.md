@@ -117,6 +117,10 @@ Startups & strategyNews & evidence[This article as a graph →](graphs.md#use-it
 - [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](paying-after-the-value.md) Most purchases are bets on future value; a reading balance that can go negative asks for payment when the value is already in view.
 - [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md) We want to bill the job that a person came for, in small steps, with the rest only when it worked, and nothing when we failed
 
+### Continued by
+
+- [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](what-do-you-want-to-make.md) 42 versions of SGit Send: make something and send it, a key you give away, and a LinkedIn post with a message that opens
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 797 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=797)

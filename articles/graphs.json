@@ -1,6 +1,6 @@
 {
   "site": "https://sgit.ai",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "site_version": "v0.7.87",
   "schema": "https://newsroom.sgit.ai/articles/graphs.html",
   "topics": [
@@ -54,6 +54,188 @@
     "produces"
   ],
   "articles": [
+    {
+      "slug": "what-do-you-want-to-make",
+      "title": "What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside",
+      "date": "2027-01-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/what-do-you-want-to-make.html",
+      "markdown": "https://newsroom.sgit.ai/articles/what-do-you-want-to-make.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/what-do-you-want-to-make.webp",
+      "teaser": "42 versions of SGit Send: make something and send it, a key you give away, and a LinkedIn post with a message that opens",
+      "topics": [
+        "site-and-engineering",
+        "startups-and-strategy"
+      ],
+      "tags": [
+        "send",
+        "encryption",
+        "pictures",
+        "linkedin",
+        "carousel",
+        "public-keys",
+        "personas",
+        "google-drive",
+        "agents",
+        "pricing",
+        "beta",
+        "article"
+      ],
+      "links_out": [
+        "make-something-and-send-it",
+        "you-always-have-a-persona",
+        "use-it-all-and-pay-after",
+        "new-in-sgit-send-and-the-gaps-for-agents"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "smk-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/smk-hero.webp",
+          "caption": "Three pages of today's carousel: a message, something to make, and who can open it.",
+          "kind": "1600"
+        },
+        {
+          "file": "smk-linkedin.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/smk-linkedin.webp",
+          "caption": "My post on LinkedIn, and what the page shows when you open a screenshot of it.",
+          "kind": "1600"
+        },
+        {
+          "file": "smk-key.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/smk-key.webp",
+          "caption": "The key is an open padlock. A larger file goes to your own Google Drive.",
+          "kind": "1600"
+        },
+        {
+          "file": "smk-agent.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/smk-agent.webp",
+          "caption": "What you can ask an agent today, and the honesty box.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "what-do-you-want-to-make",
+        "teaser": "42 versions of SGit Send: make something and send it, a key you give away, and a LinkedIn post with a message that opens",
+        "topics": [
+          "site-and-engineering",
+          "startups-and-strategy"
+        ],
+        "core_idea": "SGit Send now starts with making something, gives each person a key from the first visit, and puts the message in a picture that still opens from a screenshot of a LinkedIn post.",
+        "nodes": [
+          {
+            "id": "q",
+            "label": "What do you want to make?",
+            "kind": "question",
+            "summary": "The new question on the home page."
+          },
+          {
+            "id": "make",
+            "label": "Card, letter, recording",
+            "kind": "artefact",
+            "summary": "Things to make on the page when you have no file."
+          },
+          {
+            "id": "who",
+            "label": "Who can open it",
+            "kind": "concept",
+            "summary": "Whoever has the picture, two pictures in two chats, or one person."
+          },
+          {
+            "id": "key",
+            "label": "A key you give away",
+            "kind": "concept",
+            "summary": "An open padlock with your name, from the first visit."
+          },
+          {
+            "id": "post",
+            "label": "The message in the post",
+            "kind": "example",
+            "summary": "A real message in the first page of a LinkedIn carousel, opened from a screenshot."
+          },
+          {
+            "id": "agent",
+            "label": "Ask your agent for a password",
+            "kind": "example",
+            "summary": "Your agent makes it, and only your key opens it."
+          },
+          {
+            "id": "box",
+            "label": "The honesty box",
+            "kind": "concept",
+            "summary": "Five pounds to start with, a price for each thing, and nobody has to pay."
+          },
+          {
+            "id": "gaps",
+            "label": "What is still missing",
+            "kind": "claim",
+            "summary": "Several people at once, a PDF on the page, and a review from outside."
+          }
+        ],
+        "edges": [
+          {
+            "from": "q",
+            "to": "make",
+            "rel": "leads-to"
+          },
+          {
+            "from": "make",
+            "to": "who",
+            "rel": "leads-to"
+          },
+          {
+            "from": "who",
+            "to": "key",
+            "rel": "leads-to"
+          },
+          {
+            "from": "who",
+            "to": "post",
+            "rel": "leads-to"
+          },
+          {
+            "from": "key",
+            "to": "agent",
+            "rel": "leads-to"
+          },
+          {
+            "from": "make",
+            "to": "box",
+            "rel": "leads-to"
+          },
+          {
+            "from": "agent",
+            "to": "gaps",
+            "rel": "leads-to"
+          },
+          {
+            "from": "post",
+            "to": "gaps",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "new-in-sgit-send-and-the-gaps-for-agents",
+            "make-something-and-send-it",
+            "you-always-have-a-persona",
+            "use-it-all-and-pay-after"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The picture on the left is my own screenshot, and it opened as it is.",
+            "why": "The message survives what LinkedIn does to a picture."
+          },
+          {
+            "text": "You can post it in a chat, because it opens nothing.",
+            "why": "Why a public key can be given to everybody."
+          }
+        ]
+      }
+    },
     {
       "slug": "you-asked-for-an-ai-gateway",
       "title": "You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do",
@@ -586,6 +768,7 @@
         "a-website-with-levels"
       ],
       "links_in": [
+        "what-do-you-want-to-make",
         "qa-keeps-the-documentation-true",
         "a-website-with-levels"
       ],
@@ -1370,7 +1553,9 @@
         "paying-after-the-value",
         "pay-for-what-you-came-for"
       ],
-      "links_in": [],
+      "links_in": [
+        "what-do-you-want-to-make"
+      ],
       "figures": [
         {
           "file": "uaf-hero.webp",
@@ -2177,6 +2362,7 @@
         "the-map-became-the-home-page"
       ],
       "links_in": [
+        "what-do-you-want-to-make",
         "tools-in-a-sealed-frame",
         "pollinations-a-briefing"
       ],
@@ -7537,6 +7723,7 @@
         "a-brief-for-a-repo-and-a-skill-to-send-pictures"
       ],
       "links_in": [
+        "what-do-you-want-to-make",
         "what-can-a-picture-tell-an-agent",
         "a-brief-for-a-repo-and-a-skill-to-send-pictures",
         "send-0-2-the-first-release"

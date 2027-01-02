@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 130,
+   "count": 131,
    "secondary_count": 148,
    "series": [
     "homepage-rebuild",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 98,
-   "secondary_count": 79,
+   "secondary_count": 80,
    "series": [
     "reading-meter",
     "local-news",
@@ -189,9 +189,9 @@
   "agents-and-policy": 493,
   "vaults-and-method": 184,
   "news-and-evidence": 134,
-  "startups-and-strategy": 346,
+  "startups-and-strategy": 347,
   "graphs-and-knowledge": 61,
-  "site-and-engineering": 236
+  "site-and-engineering": 237
  },
  "vocabulary": [
   {
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     32
+     33
     ],
     [
      "zero-knowledge",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 105
+   "count": 106
   },
   {
    "id": "provenance",
@@ -1384,7 +1384,7 @@
    "absorbs": [
     [
      "personas",
-     25
+     26
     ],
     [
      "personalisation",
@@ -1399,7 +1399,7 @@
      15
     ]
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "story-vault",
@@ -1623,7 +1623,7 @@
    "absorbs": [
     [
      "pricing",
-     18
+     19
     ],
     [
      "economics",
@@ -1646,7 +1646,7 @@
      1
     ]
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "wardley-maps",
@@ -1772,12 +1772,12 @@
  "rejected": [
   [
    "article",
-   795,
+   796,
    "format"
   ],
   [
    "agents",
-   360,
+   361,
    "too broad to choose from"
   ],
   [
@@ -2497,7 +2497,7 @@
   ],
   [
    "beta",
-   1
+   2
   ],
   [
    "bigid",
@@ -2714,6 +2714,10 @@
   [
    "careers",
    19
+  ],
+  [
+   "carousel",
+   1
   ],
   [
    "case-law",
@@ -4037,7 +4041,7 @@
   ],
   [
    "google-drive",
-   18
+   19
   ],
   [
    "google-meet",
@@ -4609,7 +4613,7 @@
   ],
   [
    "linkedin",
-   4
+   5
   ],
   [
    "links",
@@ -5449,7 +5453,7 @@
   ],
   [
    "pictures",
-   16
+   17
   ],
   [
    "pilates",
@@ -5705,7 +5709,7 @@
   ],
   [
    "public-keys",
-   11
+   12
   ],
   [
    "public-sector",
@@ -6189,7 +6193,7 @@
   ],
   [
    "send",
-   22
+   23
   ],
   [
    "send-sgit-ai",
@@ -7547,7 +7551,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 698,
+   "analysis": 699,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7557,11 +7561,43 @@
   }
  },
  "raw_tags": {
-  "distinct": 1642,
-  "uses": 7442,
+  "distinct": 1643,
+  "uses": 7454,
   "singletons": 900
  },
  "articles": {
+  "what-do-you-want-to-make": {
+   "desk": "vaults",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 3, next The future of news 2",
+   "tags": [
+    "encryption-and-keys",
+    "personas",
+    "pricing"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 1690,
+   "minutes": 7,
+   "headings": [
+    "In short",
+    "The message in my post",
+    "From sending to making",
+    "Who can open it",
+    "Your key, and you give it away",
+    "Where your things are",
+    "Your agent, and five pounds",
+    "Can you check it?",
+    "What is still missing",
+    "Try it",
+    "Sources"
+   ]
+  },
   "you-asked-for-an-ai-gateway": {
    "desk": "security",
    "desk2": "news",
@@ -7582,7 +7618,7 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2705,
+   "words": 2707,
    "minutes": 12,
    "headings": [
     "In short",
@@ -7617,8 +7653,8 @@
    "format": "analysis",
    "format_label": "Analysis",
    "format_by": "default",
-   "words": 2642,
-   "minutes": 11,
+   "words": 2646,
+   "minutes": 12,
    "headings": [
     "In short",
     "The team that goes first",

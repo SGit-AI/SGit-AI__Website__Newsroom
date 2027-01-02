@@ -14,13 +14,39 @@ Every article here has a semantic graph beside it: the ideas it rests on, the cl
 
 The graphs are data first and pictures second. Take them as JSON: [all articles in one file](graphs.json), with the topics, the teasers and the links between articles resolved, or one file per article at `articles/graphs/<slug>.json` (for example [this one](graphs/footprint-and-blast-radius.json)). The pages on this site are rendered from the same files at build time; nothing here is hand-written HTML. Since v0.7.77 each graph also carries the article's `figures`: file, URL, caption, the kind the author gave it (`wardley-map`, for one) and every frame of a multi-frame figure, so a picture and its context travel together and "every Wardley map on this site" is a filter, not a reading list.
 
-803 of 803 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
+804 of 804 articles have a graph. The map draws every article in date order round the circle, oldest at the top and clockwise from there, sized by how many other articles link to it. Teal edges run from an article to an earlier one it cites; amber edges run the other way, from an older article that was updated to point at a newer one. Thicker edges are articles that mention each other more than once.
 
 ## How the articles connect
 
 *[diagram]*
 
-803 articles, 4506 links between them (7068 mentions in all). 731 articles cite an earlier one; 281 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+804 articles, 4510 links between them (7072 mentions in all). 732 articles cite an earlier one; 281 links in amber run from an older article to a newer one, which means the older page was updated after the newer one existed. Most linked: [What can your agent reach? RiskMandate and the…](#what-can-your-agent-reach) (54 articles link to it). Most linking: [v0.14 in numbers, and what we wrote about](#v0-14-in-numbers) (35 links out). 12 articles not yet linked either way.
+
+## [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](what-do-you-want-to-make.md)
+
+2027-01-02 · Site & engineeringStartups & strategy
+
+SGit Send now starts with making something, gives each person a key from the first visit, and puts the message in a picture that still opens from a screenshot of a LinkedIn post.
+
+*[diagram]*
+**concept**claim**artefact**example**question
+
+**8 nodes, 8 edges**
+
+- **What do you want to make?** (question) The new question on the home page.
+- **Card, letter, recording** (artefact) Things to make on the page when you have no file.
+- **Who can open it** (concept) Whoever has the picture, two pictures in two chats, or one person.
+- **A key you give away** (concept) An open padlock with your name, from the first visit.
+- **The message in the post** (example) A real message in the first page of a LinkedIn carousel, opened from a screenshot.
+- **Ask your agent for a password** (example) Your agent makes it, and only your key opens it.
+- **The honesty box** (concept) Five pounds to start with, a price for each thing, and nobody has to pay.
+- **What is still missing** (claim) Several people at once, a PDF on the page, and a review from outside.
+
+> The picture on the left is my own screenshot, and it opened as it is. The message survives what LinkedIn does to a picture.
+
+> You can post it in a chat, because it opens nothing. Why a public key can be given to everybody.
+
+builds on [You don't have a file to send today: why SGit Send should start with making something](#make-something-and-send-it), [You always have a persona: a website where nobody is anonymous and nobody has signed up](#you-always-have-a-persona), [Use it all, see the count, and pay after: what kind of "free" SGit Send has](#use-it-all-and-pay-after), [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](#new-in-sgit-send-and-the-gaps-for-agents).
 
 ## [You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do](you-asked-for-an-ai-gateway.md)
 
@@ -116,7 +142,7 @@ A website can give everybody a persona with keys in the first second, because th
 
 > I don't have a persona. I have a new one on each page. What is still wrong today.
 
-builds on [One person, many identities: choose who you are in each tab, and keep each identity where you want](#one-person-many-identities), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](#clone-it-and-use-it), [A website with levels: if nobody plays level 1, nobody will ask for level 2](#a-website-with-levels); continued by [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](#qa-keeps-the-documentation-true), [A website with levels: if nobody plays level 1, nobody will ask for level 2](#a-website-with-levels).
+builds on [One person, many identities: choose who you are in each tab, and keep each identity where you want](#one-person-many-identities), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](#clone-it-and-use-it), [A website with levels: if nobody plays level 1, nobody will ask for level 2](#a-website-with-levels); continued by [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](#what-do-you-want-to-make), [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](#qa-keeps-the-documentation-true), [A website with levels: if nobody plays level 1, nobody will ask for level 2](#a-website-with-levels).
 
 ## [A website with levels: if nobody plays level 1, nobody will ask for level 2](a-website-with-levels.md)
 
@@ -237,7 +263,7 @@ SGit Send can be used for free with no lock, shows a count with prices that star
 
 > A café has to buy the bread. Why no lock is affordable for static pages.
 
-builds on [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for).
+builds on [Paying after the value: why a balance that can go negative feels different from a subscription, the psychology behind it, and the experiment this newsroom is running](#paying-after-the-value), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for); continued by [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](#what-do-you-want-to-make).
 
 ## [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](tools-in-a-sealed-frame.md)
 
@@ -361,7 +387,7 @@ SGit Send can move from transport to creation and transport: a person makes some
 
 > It becomes the last step, and not the first. What happens to sending.
 
-builds on [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page); continued by [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing).
+builds on [Sign in, and bring your own model: we don't hand out API keys any more, and we don't pay for the tokens](#sign-in-and-bring-your-own-model), [GitHub answers the browser, and its sign-in doesn't: why a page with no server still has to ask for your token](#github-answers-the-browser-but-not-the-sign-in), [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](#pay-for-what-you-came-for), [The map became the home page: a second design for SGit Send, with one thing to send and four choices](#the-map-became-the-home-page); continued by [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](#what-do-you-want-to-make), [Tools in a sealed frame: how agents can build many small tools for us, and we can still maintain and trust them](#tools-in-a-sealed-frame), [A briefing on Pollinations: models, storage, agents and a sign-in that works from a page with no server](#pollinations-a-briefing).
 
 ## [Pay for what you came for: a bill made of jobs and not of megabytes, where the full price comes only when it worked](pay-for-what-you-came-for.md)
 
@@ -1098,7 +1124,7 @@ Agents come in through the address that they have, so a page for agents behind t
 
 > Now it finds the page and reads it. What changed.
 
-builds on [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](#send-0-2-the-first-release), [One person, many identities: choose who you are in each tab, and keep each identity where you want](#one-person-many-identities), [The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot](#the-cloud-is-the-message), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](#a-brief-for-a-repo-and-a-skill-to-send-pictures); continued by [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](#a-brief-for-a-repo-and-a-skill-to-send-pictures), [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](#send-0-2-the-first-release).
+builds on [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](#send-0-2-the-first-release), [One person, many identities: choose who you are in each tab, and keep each identity where you want](#one-person-many-identities), [The rocket's cloud is the message: four greetings on LinkedIn that you can open from a screenshot](#the-cloud-is-the-message), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](#a-brief-for-a-repo-and-a-skill-to-send-pictures); continued by [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](#what-do-you-want-to-make), [What can a picture tell an agent? Where to put a clue, what survives the trip, and a tool to try it](#what-can-a-picture-tell-an-agent), [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](#a-brief-for-a-repo-and-a-skill-to-send-pictures), [Send has its first release: put a file, a folder or a password in a picture, and send it in any chat](#send-0-2-the-first-release).
 
 ## [A brief for a repo and a skill: everything you need to send information as pictures, open or encrypted](a-brief-for-a-repo-and-a-skill-to-send-pictures.md)
 

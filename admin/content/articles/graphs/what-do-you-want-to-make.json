@@ -1,0 +1,119 @@
+{
+ "slug": "what-do-you-want-to-make",
+ "teaser": "42 versions of SGit Send: make something and send it, a key you give away, and a LinkedIn post with a message that opens",
+ "topics": [
+  "site-and-engineering",
+  "startups-and-strategy"
+ ],
+ "core_idea": "SGit Send now starts with making something, gives each person a key from the first visit, and puts the message in a picture that still opens from a screenshot of a LinkedIn post.",
+ "nodes": [
+  {
+   "id": "q",
+   "label": "What do you want to make?",
+   "kind": "question",
+   "summary": "The new question on the home page."
+  },
+  {
+   "id": "make",
+   "label": "Card, letter, recording",
+   "kind": "artefact",
+   "summary": "Things to make on the page when you have no file."
+  },
+  {
+   "id": "who",
+   "label": "Who can open it",
+   "kind": "concept",
+   "summary": "Whoever has the picture, two pictures in two chats, or one person."
+  },
+  {
+   "id": "key",
+   "label": "A key you give away",
+   "kind": "concept",
+   "summary": "An open padlock with your name, from the first visit."
+  },
+  {
+   "id": "post",
+   "label": "The message in the post",
+   "kind": "example",
+   "summary": "A real message in the first page of a LinkedIn carousel, opened from a screenshot."
+  },
+  {
+   "id": "agent",
+   "label": "Ask your agent for a password",
+   "kind": "example",
+   "summary": "Your agent makes it, and only your key opens it."
+  },
+  {
+   "id": "box",
+   "label": "The honesty box",
+   "kind": "concept",
+   "summary": "Five pounds to start with, a price for each thing, and nobody has to pay."
+  },
+  {
+   "id": "gaps",
+   "label": "What is still missing",
+   "kind": "claim",
+   "summary": "Several people at once, a PDF on the page, and a review from outside."
+  }
+ ],
+ "edges": [
+  {
+   "from": "q",
+   "to": "make",
+   "rel": "leads-to"
+  },
+  {
+   "from": "make",
+   "to": "who",
+   "rel": "leads-to"
+  },
+  {
+   "from": "who",
+   "to": "key",
+   "rel": "leads-to"
+  },
+  {
+   "from": "who",
+   "to": "post",
+   "rel": "leads-to"
+  },
+  {
+   "from": "key",
+   "to": "agent",
+   "rel": "leads-to"
+  },
+  {
+   "from": "make",
+   "to": "box",
+   "rel": "leads-to"
+  },
+  {
+   "from": "agent",
+   "to": "gaps",
+   "rel": "leads-to"
+  },
+  {
+   "from": "post",
+   "to": "gaps",
+   "rel": "leads-to"
+  }
+ ],
+ "links": {
+  "articles": [
+   "new-in-sgit-send-and-the-gaps-for-agents",
+   "make-something-and-send-it",
+   "you-always-have-a-persona",
+   "use-it-all-and-pay-after"
+  ]
+ },
+ "quotes": [
+  {
+   "text": "The picture on the left is my own screenshot, and it opened as it is.",
+   "why": "The message survives what LinkedIn does to a picture."
+  },
+  {
+   "text": "You can post it in a chat, because it opens nothing.",
+   "why": "Why a public key can be given to everybody."
+  }
+ ]
+}

@@ -2,11 +2,12 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-110 articles, newest first.
+111 articles, newest first.
 
 ## January 2027
 
-- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](../../articles/qa-keeps-the-documentation-true.md), 2027-01-01, 11 min.
+- [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](../../articles/what-do-you-want-to-make.md), 2027-01-02, 7 min.
+- [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](../../articles/qa-keeps-the-documentation-true.md), 2027-01-01, 12 min.
 - [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](../../articles/rewriting-3700-pages-to-publish-two.md), 2027-01-01, 11 min.
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](../../articles/you-always-have-a-persona.md), 2027-01-01, 9 min.
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](../../articles/a-website-with-levels.md), 2027-01-01, 7 min.
