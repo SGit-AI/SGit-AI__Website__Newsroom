@@ -137,6 +137,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#a-key-for-
 
 ### Continued by
 
+- [Connect once: how to make PKI usable, and what to call it](connect-once.md) One exchange, and then you can send each other anything. What to call it, and how companies can say who works there
 - [I talk to my agents from the website, with a lane in a vault](i-talk-to-my-agents-from-the-website.md) I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.
 - [Move the QR code, not the key: a brief for taking the key out of the # in Send's links, and sharing public keys, file IDs and sealed secrets as QR codes on a site you already know](move-the-qr-code-not-the-key.md) Take the key out of the # in SGit Send's links: give people the site and a QR code, sealed to their public key, as pki.sgit.ai already does.
 - [Three doors to the same data: a website, a chat and an app, one record in your own Google Drive, and the QR handshake that lets Claude or ChatGPT in](three-doors-to-the-same-data.md) A website to look, a chat to talk, an app to carry: three doors to one record in your own Google Drive, and the QR handshake that lets an LLM in.

@@ -1,0 +1,164 @@
+{
+  "slug": "connect-once",
+  "teaser": "One exchange, and then you can send each other anything. What to call it, and how companies can say who works there",
+  "topics": [
+    "vaults-and-method",
+    "agents-and-policy",
+    "startups-and-strategy"
+  ],
+  "core_idea": "PKI gets usable when we talk about connecting once with somebody, and when keys are published where people and companies are already known.",
+  "nodes": [
+    {
+      "id": "q",
+      "label": "What do we call the exchange?",
+      "kind": "question",
+      "summary": "The moment when two people connect for the first time."
+    },
+    {
+      "id": "once",
+      "label": "Connect once",
+      "kind": "concept",
+      "summary": "One exchange, and from then on you can send each other things."
+    },
+    {
+      "id": "res",
+      "label": "The research since 1999",
+      "kind": "example",
+      "summary": "Keys, padlocks and short explanations were tried, and did not help much."
+    },
+    {
+      "id": "opt",
+      "label": "Six ways to say it",
+      "kind": "artefact",
+      "summary": "Connect, invite, letterbox, one locks and one opens, introduce yourself, no name."
+    },
+    {
+      "id": "test",
+      "label": "Ask before and after",
+      "kind": "method",
+      "summary": "Look for what people learned, and for what they knew before and lost."
+    },
+    {
+      "id": "reg",
+      "label": "A registry with pull requests",
+      "kind": "concept",
+      "summary": "You add your own card, a check runs, and the history shows each change."
+    },
+    {
+      "id": "gh",
+      "label": "The keys on GitHub",
+      "kind": "method",
+      "summary": "Sign a contact card with an SSH key that your account has already."
+    },
+    {
+      "id": "comp",
+      "label": "A page for every company",
+      "kind": "concept",
+      "summary": "The company signs the cards of the people who work there."
+    },
+    {
+      "id": "badge",
+      "label": "A badge, and not a list of staff",
+      "kind": "claim",
+      "summary": "The person carries it, and the company says if it still counts."
+    },
+    {
+      "id": "who",
+      "label": "Each one says what they know",
+      "kind": "claim",
+      "summary": "Send, GitHub, a company and a friend each say one thing, and you decide."
+    }
+  ],
+  "edges": [
+    {
+      "from": "q",
+      "to": "once",
+      "rel": "leads-to"
+    },
+    {
+      "from": "res",
+      "to": "once",
+      "rel": "leads-to"
+    },
+    {
+      "from": "once",
+      "to": "opt",
+      "rel": "leads-to"
+    },
+    {
+      "from": "opt",
+      "to": "test",
+      "rel": "leads-to"
+    },
+    {
+      "from": "once",
+      "to": "reg",
+      "rel": "leads-to"
+    },
+    {
+      "from": "gh",
+      "to": "reg",
+      "rel": "extends"
+    },
+    {
+      "from": "reg",
+      "to": "comp",
+      "rel": "leads-to"
+    },
+    {
+      "from": "comp",
+      "to": "badge",
+      "rel": "produces"
+    },
+    {
+      "from": "badge",
+      "to": "who",
+      "rel": "leads-to"
+    },
+    {
+      "from": "gh",
+      "to": "who",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "a-page-that-gets-people-to-use-keys",
+      "publish-your-own-key",
+      "here-are-my-keys",
+      "a-key-for-every-person"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "From that moment on, I can send you things.",
+      "why": "The whole idea in one sentence, with no key in it."
+    },
+    {
+      "text": "You didn't make a new identity. You connected a new card to one that people know.",
+      "why": "Why the SSH key that a developer has already is a good start."
+    }
+  ],
+  "figures": [
+    {
+      "file": "cone-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cone-hero.webp",
+      "caption": "You meet once, and after that everything can go both ways. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "cone-ways.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cone-ways.webp",
+      "caption": "Six ways to say the same thing. The maths behind them is the same.",
+      "kind": "1600"
+    },
+    {
+      "file": "cone-vouch.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/cone-vouch.webp",
+      "caption": "Each one says only what they know. The people and companies here are made up.",
+      "kind": "1600"
+    }
+  ]
+}

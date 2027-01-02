@@ -155,6 +155,10 @@ Site & engineeringVaults & method[This article as a graph →](graphs.md#a-page-
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](you-always-have-a-persona.md) No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make
 - [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 
+### Continued by
+
+- [Connect once: how to make PKI usable, and what to call it](connect-once.md) One exchange, and then you can send each other anything. What to call it, and how companies can say who works there
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 807 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=807)

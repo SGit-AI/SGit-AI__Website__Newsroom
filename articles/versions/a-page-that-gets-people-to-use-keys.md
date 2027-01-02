@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.0** | 2027-01-02 | published | 2,129 | first published | this release | [current](../a-page-that-gets-people-to-use-keys.md) |
+| **v1.0.0** | 2027-01-02 | published | 2,129 | first published | [`cc413e391`](https://github.com/SGit-AI/SGit-AI__Website/commit/cc413e391f73f4c672487c33b5df45e952b36753) | [current](../a-page-that-gets-people-to-use-keys.md) |
 
 [← Back to the article](../a-page-that-gets-people-to-use-keys.md) · [All articles](../index.md)
 

@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 132,
+   "count": 133,
    "secondary_count": 148,
    "series": [
     "homepage-rebuild",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 98,
-   "secondary_count": 81,
+   "secondary_count": 82,
    "series": [
     "reading-meter",
     "local-news",
@@ -186,10 +186,10 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 493,
-  "vaults-and-method": 185,
+  "agents-and-policy": 494,
+  "vaults-and-method": 186,
   "news-and-evidence": 134,
-  "startups-and-strategy": 347,
+  "startups-and-strategy": 348,
   "graphs-and-knowledge": 61,
   "site-and-engineering": 238
  },
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     67
+     68
     ],
     [
      "public-key-cryptography",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 107
+   "count": 108
   },
   {
    "id": "provenance",
@@ -1396,10 +1396,10 @@
     ],
     [
      "onboarding",
-     16
+     17
     ]
    ],
-   "count": 49
+   "count": 50
   },
   {
    "id": "story-vault",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   797,
+   798,
    "format"
   ],
   [
@@ -1797,12 +1797,12 @@
   ],
   [
    "brief",
-   57,
+   58,
    "format"
   ],
   [
    "github",
-   27,
+   28,
    "third-party name with no subject of its own"
   ],
   [
@@ -2921,6 +2921,10 @@
   ],
   [
    "company-brain",
+   1
+  ],
+  [
+   "company-identity",
    1
   ],
   [
@@ -4424,6 +4428,10 @@
    1
   ],
   [
+   "key-registry",
+   1
+  ],
+  [
    "keybase",
    1
   ],
@@ -5713,7 +5721,7 @@
   ],
   [
    "public-key",
-   1
+   2
   ],
   [
    "public-keys",
@@ -5973,7 +5981,7 @@
   ],
   [
    "research",
-   21
+   22
   ],
   [
    "researchers",
@@ -6253,7 +6261,7 @@
   ],
   [
    "sgit-send",
-   25
+   26
   ],
   [
    "sgithub",
@@ -6461,6 +6469,10 @@
   ],
   [
    "squarespace",
+   1
+  ],
+  [
+   "ssh-keys",
    1
   ],
   [
@@ -6684,6 +6696,10 @@
    1
   ],
   [
+   "terminology",
+   1
+  ],
+  [
    "terms",
    4
   ],
@@ -6845,7 +6861,7 @@
   ],
   [
    "usable-security",
-   3
+   4
   ],
   [
    "usage",
@@ -7563,17 +7579,50 @@
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
-   "how-to": 28,
+   "how-to": 29,
    "interview": 3,
    "desk-note": 0
   }
  },
  "raw_tags": {
-  "distinct": 1645,
-  "uses": 7466,
-  "singletons": 901
+  "distinct": 1649,
+  "uses": 7479,
+  "singletons": 904
  },
  "articles": {
+  "connect-once": {
+   "desk": "vaults",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 5, next The future of news 2",
+   "tags": [
+    "encryption-and-keys",
+    "personas"
+   ],
+   "products": [],
+   "series": [],
+   "format": "how-to",
+   "format_label": "How-to",
+   "format_by": "title or teaser says \"how to\"",
+   "words": 3038,
+   "minutes": 13,
+   "headings": [
+    "In short",
+    "It is a one-off exchange",
+    "What the research says",
+    "What others call it",
+    "Six ways to say it",
+    "How to find out",
+    "A place for PKI on the site",
+    "A registry of people",
+    "The keys that are on GitHub already",
+    "Every company should have a PKI page",
+    "Who vouches for what",
+    "What I would like from the team",
+    "Sources"
+   ]
+  },
   "a-page-that-gets-people-to-use-keys": {
    "desk": "vaults",
    "desk2": "news",

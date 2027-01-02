@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.1.1** | 2027-01-02 | patch | 2,738 | front matter only (the text is unchanged) | this release | [what changed](you-asked-for-an-ai-gateway/v1.1.1.md) · [current](../you-asked-for-an-ai-gateway.md) |
+| **v1.1.1** | 2027-01-02 | patch | 2,738 | front matter only (the text is unchanged) | [`cc413e391`](https://github.com/SGit-AI/SGit-AI__Website/commit/cc413e391f73f4c672487c33b5df45e952b36753) | [what changed](you-asked-for-an-ai-gateway/v1.1.1.md) · [current](../you-asked-for-an-ai-gateway.md) |
 | **v1.1.0** | 2027-01-02 | minor | 2,738 | +2 / −0 words; 1 changed, 0 added, 0 removed paragraphs | [`b38869648`](https://github.com/SGit-AI/SGit-AI__Website/commit/b38869648d80c79d314d3eae34fcb6bbe6b99af4) | [what changed](you-asked-for-an-ai-gateway/v1.1.0.md) |
 | **v1.0.0** | 2027-01-01 | published | 2,736 | first published | [`fb9a263ca`](https://github.com/SGit-AI/SGit-AI__Website/commit/fb9a263ca9cf0b5ae76918657343eda5f6a3daaa) |  |
 

@@ -16,7 +16,7 @@ v1.0.0 is the article as first published. A change to its text (title, abstract 
 
 | Version | Date | Kind | Words | Change from the version before | Commit |  |
 |---|---|---|---|---|---|---|
-| **v1.0.1** | 2027-01-02 | patch | 1,763 | front matter only (the text is unchanged) | this release | [what changed](what-do-you-want-to-make/v1.0.1.md) · [current](../what-do-you-want-to-make.md) |
+| **v1.0.1** | 2027-01-02 | patch | 1,763 | front matter only (the text is unchanged) | [`cc413e391`](https://github.com/SGit-AI/SGit-AI__Website/commit/cc413e391f73f4c672487c33b5df45e952b36753) | [what changed](what-do-you-want-to-make/v1.0.1.md) · [current](../what-do-you-want-to-make.md) |
 | **v1.0.0** | 2027-01-02 | published | 1,763 | first published | [`b38869648`](https://github.com/SGit-AI/SGit-AI__Website/commit/b38869648d80c79d314d3eae34fcb6bbe6b99af4) |  |
 
 [← Back to the article](../what-do-you-want-to-make.md) · [All articles](../index.md)
