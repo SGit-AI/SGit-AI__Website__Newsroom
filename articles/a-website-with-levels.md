@@ -141,6 +141,7 @@ Startups & strategySite & engineering[This article as a graph →](graphs.md#a-w
 
 ### Continued by
 
+- [Where am I, how did I get here, and what comes next? Why we need to map the user journeys](map-the-user-journeys.md) Each page should say which journeys go through it, how you got there, what comes next, and who has signed it
 - [QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted](qa-keeps-the-documentation-true.md) Synthetic users walk the site, an AI says if a change was wanted, and the same walk makes the documentation. With the brief
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](you-always-have-a-persona.md) No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make
 

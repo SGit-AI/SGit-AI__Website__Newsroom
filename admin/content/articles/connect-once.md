@@ -4,7 +4,7 @@ date: 2027-01-02
 author: Dinis Cruz
 author_url: /about/index.html
 summary: You do one exchange with somebody, and from that moment on you can send each other anything. That is what public keys give us, and we keep explaining it with keys and padlocks. This is a brief for the SGit Send team, and the start of a debate. It has what the research says since 1999, what other products call it, six ways to say it that we can try, and how to find out which one works. Then the bigger idea: a registry of people that anybody can join with a pull request, the keys that developers already have on GitHub, and a page for every company that says who works there.
-version: v0.15.41
+version: v0.15.42
 license: https://creativecommons.org/licenses/by/4.0/
 tags: pki, public-key, usable-security, onboarding, terminology, key-registry, github, ssh-keys, company-identity, sgit-send, brief, research, article
 status: published
@@ -96,7 +96,7 @@ So there are products that do this already, and the words are still open. That's
 - Good: there is nothing to misunderstand.
 - To watch: when something goes wrong, people have no idea why. And it doesn't help them to understand what they have.
 
-They can be mixed. My starting point is the first one, with the fourth one in small text for the technical reader. **But I would like us to try them, and not to choose by taste.**
+They can be mixed. **We start with three: connect, letterbox, and no name at all.** They are very different from each other, so a test will teach us more. The other three are there too, and not as the main ones. And we try them, and don't choose by taste.
 
 ## How to find out {#test}
 
@@ -200,7 +200,7 @@ None of them says everything. The page should show what each one said, and leave
 
 ## What I would like from the team {#brief}
 
-- **1. Pick two or three of the six options,** and make the page with each of them.
+- **1. Make the page with the three options that we start with:** connect, letterbox, and no name at all. Keep the other three in it, as other ways to say it.
 - **2. Try them** with the questions above, before and after.
 - **3. Plan the section** on PKI, with what we have and what is missing.
 - **4. Design the registry:** the file, the check, and how somebody leaves.

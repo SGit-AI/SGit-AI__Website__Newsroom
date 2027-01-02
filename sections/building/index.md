@@ -2,10 +2,11 @@
 
 How the site is built and released: the pipeline, the checks, no-server design, the numbers.
 
-113 articles, newest first.
+114 articles, newest first.
 
 ## January 2027
 
+- [Where am I, how did I get here, and what comes next? Why we need to map the user journeys](../../articles/map-the-user-journeys.md), 2027-01-02, 10 min.
 - [Connect once: how to make PKI usable, and what to call it](../../articles/connect-once.md), 2027-01-02, 13 min.
 - [Here is my key, write me something: a page that gets people to use PKI](../../articles/a-page-that-gets-people-to-use-keys.md), 2027-01-02, 9 min.
 - [What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside](../../articles/what-do-you-want-to-make.md), 2027-01-02, 7 min.

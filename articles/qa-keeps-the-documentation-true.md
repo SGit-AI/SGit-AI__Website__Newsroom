@@ -205,6 +205,10 @@ Site & engineeringAgents & policy[This article as a graph →](graphs.md#qa-keep
 - [A website with levels: if nobody plays level 1, nobody will ask for level 2](a-website-with-levels.md) Five levels, and every door is open. What opens the next one is a question that you ask, and the whole page changes with you
 - [From Explorer to Villager: this newsroom rewrites 3,700 pages to publish two, and how we fix it](rewriting-3700-pages-to-publish-two.md) Two new articles changed 3,701 old pages, and in 3,564 only the version and the menu. The numbers, and the move to a new repository
 
+### Continued by
+
+- [Where am I, how did I get here, and what comes next? Why we need to map the user journeys](map-the-user-journeys.md) Each page should say which journeys go through it, how you got there, what comes next, and who has signed it
+
 [All articles](index.md) · [All graphs](graphs.md)
 
 Article No. 804 · [start a reading list with it](https://newsroom.sgit.ai/for/make.html#r=804)

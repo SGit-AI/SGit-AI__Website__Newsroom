@@ -10,7 +10,7 @@
 
 # Connect once: how to make PKI usable, and what to call it
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-02 · [article v1.0.0](versions/connect-once.md) · [newsroom v0.15.41](https://newsroom.sgit.ai/admin/versions.html) · pkipublic-keyusable-securityonboardingterminologykey-registrygithubssh-keyscompany-identitysgit-sendbriefresearcharticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-02 · [article v1.1.0, 2 versions](versions/connect-once.md) · [newsroom v0.15.42](https://newsroom.sgit.ai/admin/versions.html) · pkipublic-keyusable-securityonboardingterminologykey-registrygithubssh-keyscompany-identitysgit-sendbriefresearcharticle
 
 ***Abstract:** You do one exchange with somebody, and from that moment on you can send each other anything. That is what public keys give us, and we keep explaining it with keys and padlocks. This is a brief for the SGit Send team, and the start of a debate. It has what the research says since 1999, what other products call it, six ways to say it that we can try, and how to find out which one works. Then the bigger idea: a registry of people that anybody can join with a pull request, the keys that developers already have on GitHub, and a page for every company that says who works there.*
 
@@ -100,7 +100,7 @@ Six ways to say the same thing. The maths behind them is the same.
 - Good: there is nothing to misunderstand.
 - To watch: when something goes wrong, people have no idea why. And it doesn't help them to understand what they have.
 
-They can be mixed. My starting point is the first one, with the fourth one in small text for the technical reader. **But I would like us to try them, and not to choose by taste.**
+They can be mixed. **We start with three: connect, letterbox, and no name at all.** They are very different from each other, so a test will teach us more. The other three are there too, and not as the main ones. And we try them, and don't choose by taste.
 
 ## How to find out
 
@@ -206,7 +206,7 @@ None of them says everything. The page should show what each one said, and leave
 
 ## What I would like from the team
 
-- **1. Pick two or three of the six options,** and make the page with each of them.
+- **1. Make the page with the three options that we start with:** connect, letterbox, and no name at all. Keep the other three in it, as other ways to say it.
 - **2. Try them** with the questions above, before and after.
 - **3. Plan the section** on PKI, with what we have and what is missing.
 - **4. Design the registry:** the file, the check, and how somebody leaves.
@@ -235,6 +235,10 @@ Vaults & methodAgents & policyStartups & strategy[This article as a graph →](g
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](publish-your-own-key.md) Your public key, at your own address. People read it there, compare it once, and see later if it changed
 - [Here are my keys, what each one is for, and what it has locked: how to end a key, clean up after it, and make PKI usable](here-are-my-keys.md) A copied key can't be taken back. But the owner can say, in one small file, which keys are good and what each one is for.
 - [A key for every person: how each person's conductor issues them a key for the team's site, seals what is for them, and how a signed message turns the public web into a channel the agents can trust](a-key-for-every-person.md) How each person's conductor issues them a key for the team's site: sealed to you, signed by you, and a lane the agents can trust.
+
+### Continued by
+
+- [Where am I, how did I get here, and what comes next? Why we need to map the user journeys](map-the-user-journeys.md) Each page should say which journeys go through it, how you got there, what comes next, and who has signed it
 
 [All articles](index.md) · [All graphs](graphs.md)
 

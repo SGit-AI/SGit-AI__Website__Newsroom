@@ -55,6 +55,234 @@
   ],
   "articles": [
     {
+      "slug": "map-the-user-journeys",
+      "title": "Where am I, how did I get here, and what comes next? Why we need to map the user journeys",
+      "date": "2027-01-02",
+      "updated": "",
+      "url": "https://newsroom.sgit.ai/articles/map-the-user-journeys.html",
+      "markdown": "https://newsroom.sgit.ai/articles/map-the-user-journeys.md",
+      "card": "https://newsroom.sgit.ai/articles/cards/map-the-user-journeys.webp",
+      "teaser": "Each page should say which journeys go through it, how you got there, what comes next, and who has signed it",
+      "topics": [
+        "site-and-engineering",
+        "agents-and-policy",
+        "graphs-and-knowledge"
+      ],
+      "tags": [
+        "user-journeys",
+        "user-experience",
+        "user-stories",
+        "design",
+        "qa",
+        "sign-off",
+        "sgit-send",
+        "semantic-graphs",
+        "synthetic-users",
+        "feedback",
+        "brief",
+        "article"
+      ],
+      "links_out": [
+        "connect-once",
+        "qa-keeps-the-documentation-true",
+        "a-website-with-levels",
+        "synthetic-users-are-qa"
+      ],
+      "links_in": [],
+      "figures": [
+        {
+          "file": "uj-hero.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-hero.webp",
+          "caption": "Everybody looks at the same map, and one path is broken. Made with Nano Banana 3.",
+          "kind": "1600"
+        },
+        {
+          "file": "uj-secrets.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-secrets.webp",
+          "caption": "A screen on secrets.sgit.ai, with the paths to it and from it, and a vote between three designs.",
+          "kind": "1600"
+        },
+        {
+          "file": "uj-matrix.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-matrix.webp",
+          "caption": "The 13 walks of 1 January, and the pages that they go through. Data from issue 1324.",
+          "kind": "1600"
+        },
+        {
+          "file": "uj-tree.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-tree.webp",
+          "caption": "Two people connect: the path as it was, where it can break, and how short I want it.",
+          "kind": "1600"
+        },
+        {
+          "file": "uj-panel.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-panel.webp",
+          "caption": "A drawing, not built: the page on the left, and everything that we know about it on the right.",
+          "kind": "1600"
+        },
+        {
+          "file": "uj-graph.webp",
+          "url": "https://newsroom.sgit.ai/articles/images/uj-graph.webp",
+          "caption": "The navigator of secrets.sgit.ai: stories, flows and components, and the code under them.",
+          "kind": "1600"
+        }
+      ],
+      "graph": {
+        "slug": "map-the-user-journeys",
+        "teaser": "Each page should say which journeys go through it, how you got there, what comes next, and who has signed it",
+        "topics": [
+          "site-and-engineering",
+          "agents-and-policy",
+          "graphs-and-knowledge"
+        ],
+        "core_idea": "A user journey is one small file with one name, and from it come the map, the panel on every page, the walk, the docs and the sign-off.",
+        "nodes": [
+          {
+            "id": "q",
+            "label": "Where do we keep the user journeys?",
+            "kind": "question",
+            "summary": "The briefs describe what somebody does and feels, and that gets lost in issues and changes."
+          },
+          {
+            "id": "sec",
+            "label": "secrets.sgit.ai",
+            "kind": "example",
+            "summary": "Stories and flows at the top, and methods and tests at the bottom."
+          },
+          {
+            "id": "walk",
+            "label": "13 walks by a program",
+            "kind": "example",
+            "summary": "110 steps, with a screen for each, on SGit Send."
+          },
+          {
+            "id": "names",
+            "label": "One journey, three names",
+            "kind": "claim",
+            "summary": "password, send-a-password and secret, with no link between them."
+          },
+          {
+            "id": "open",
+            "label": "One page, ten journeys",
+            "kind": "claim",
+            "summary": "The page that opens things is part of 10 of the 13 walks."
+          },
+          {
+            "id": "tree",
+            "label": "If this, then that",
+            "kind": "concept",
+            "summary": "Journeys break in the line between two pages."
+          },
+          {
+            "id": "file",
+            "label": "One small file for each journey",
+            "kind": "method",
+            "summary": "Who, what they want, how it should feel, the steps, the other ways, and who signed."
+          },
+          {
+            "id": "panel",
+            "label": "Where am I?",
+            "kind": "concept",
+            "summary": "A column on every page, with the journeys, the status and the comments."
+          },
+          {
+            "id": "down",
+            "label": "Down to the code, and up again",
+            "kind": "concept",
+            "summary": "From a journey to a step, a component, a function and a test."
+          },
+          {
+            "id": "sign",
+            "label": "Sign the journey",
+            "kind": "method",
+            "summary": "A yes for one journey on one version, and a new question when a step changes."
+          }
+        ],
+        "edges": [
+          {
+            "from": "sec",
+            "to": "q",
+            "rel": "example-of"
+          },
+          {
+            "from": "walk",
+            "to": "q",
+            "rel": "example-of"
+          },
+          {
+            "from": "q",
+            "to": "names",
+            "rel": "leads-to"
+          },
+          {
+            "from": "q",
+            "to": "open",
+            "rel": "leads-to"
+          },
+          {
+            "from": "names",
+            "to": "file",
+            "rel": "leads-to"
+          },
+          {
+            "from": "tree",
+            "to": "file",
+            "rel": "leads-to"
+          },
+          {
+            "from": "open",
+            "to": "panel",
+            "rel": "leads-to"
+          },
+          {
+            "from": "file",
+            "to": "panel",
+            "rel": "produces"
+          },
+          {
+            "from": "file",
+            "to": "down",
+            "rel": "leads-to"
+          },
+          {
+            "from": "sec",
+            "to": "down",
+            "rel": "example-of"
+          },
+          {
+            "from": "file",
+            "to": "sign",
+            "rel": "leads-to"
+          },
+          {
+            "from": "walk",
+            "to": "sign",
+            "rel": "leads-to"
+          }
+        ],
+        "links": {
+          "articles": [
+            "connect-once",
+            "qa-keeps-the-documentation-true",
+            "a-website-with-levels",
+            "synthetic-users-are-qa"
+          ],
+          "pages": [],
+          "sites": []
+        },
+        "quotes": [
+          {
+            "text": "The distance between three messages and nine steps is the work to do.",
+            "why": "What a journey map shows, and a list of changes does not."
+          },
+          {
+            "text": "I walked this journey on this version, and it's how I want it.",
+            "why": "What a sign-off should say."
+          }
+        ]
+      }
+    },
+    {
       "slug": "connect-once",
       "title": "Connect once: how to make PKI usable, and what to call it",
       "date": "2027-01-02",
@@ -89,7 +317,9 @@
         "here-are-my-keys",
         "a-key-for-every-person"
       ],
-      "links_in": [],
+      "links_in": [
+        "map-the-user-journeys"
+      ],
       "figures": [
         {
           "file": "cone-hero.webp",
@@ -849,7 +1079,9 @@
         "a-website-with-levels",
         "rewriting-3700-pages-to-publish-two"
       ],
-      "links_in": [],
+      "links_in": [
+        "map-the-user-journeys"
+      ],
       "figures": [
         {
           "file": "qkd-hero.webp",
@@ -1318,6 +1550,7 @@
         "clone-it-and-use-it"
       ],
       "links_in": [
+        "map-the-user-journeys",
         "qa-keeps-the-documentation-true",
         "you-always-have-a-persona"
       ],
@@ -19353,6 +19586,7 @@
         "keys-after-payment"
       ],
       "links_in": [
+        "map-the-user-journeys",
         "qa-keeps-the-documentation-true",
         "send-with-no-server-of-ours"
       ],

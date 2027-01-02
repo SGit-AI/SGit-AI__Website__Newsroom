@@ -75,7 +75,7 @@
     }
    ],
    "count": 128,
-   "secondary_count": 173,
+   "secondary_count": 174,
    "series": [
     "agent-team",
     "where-agents-run",
@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 133,
+   "count": 134,
    "secondary_count": 148,
    "series": [
     "homepage-rebuild",
@@ -186,12 +186,12 @@
   }
  ],
  "topics_today": {
-  "agents-and-policy": 494,
+  "agents-and-policy": 495,
   "vaults-and-method": 186,
   "news-and-evidence": 134,
   "startups-and-strategy": 348,
-  "graphs-and-knowledge": 61,
-  "site-and-engineering": 238
+  "graphs-and-knowledge": 62,
+  "site-and-engineering": 239
  },
  "vocabulary": [
   {
@@ -932,7 +932,7 @@
    "absorbs": [
     [
      "synthetic-users",
-     10
+     11
     ],
     [
      "simulation",
@@ -955,7 +955,7 @@
      3
     ]
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "client-side",
@@ -1255,14 +1255,14 @@
     ],
     [
      "semantic-graphs",
-     7
+     8
     ],
     [
      "ontology",
      7
     ]
    ],
-   "count": 66
+   "count": 67
   },
   {
    "id": "vault-design",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   798,
+   799,
    "format"
   ],
   [
@@ -1797,7 +1797,7 @@
   ],
   [
    "brief",
-   58,
+   59,
    "format"
   ],
   [
@@ -3397,7 +3397,7 @@
   ],
   [
    "design",
-   20
+   21
   ],
   [
    "design-agent",
@@ -3797,7 +3797,7 @@
   ],
   [
    "feedback",
-   7
+   8
   ],
   [
    "feedback-loop",
@@ -5757,7 +5757,7 @@
   ],
   [
    "qa",
-   3
+   4
   ],
   [
    "qr",
@@ -6261,7 +6261,7 @@
   ],
   [
    "sgit-send",
-   26
+   27
   ],
   [
    "sgithub",
@@ -6289,6 +6289,10 @@
   ],
   [
    "sidebar",
+   1
+  ],
+  [
+   "sign-off",
    1
   ],
   [
@@ -6885,10 +6889,18 @@
   ],
   [
    "user-experience",
-   3
+   4
   ],
   [
    "user-interface",
+   1
+  ],
+  [
+   "user-journeys",
+   1
+  ],
+  [
+   "user-stories",
    1
   ],
   [
@@ -7575,7 +7587,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 700,
+   "analysis": 701,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7585,11 +7597,43 @@
   }
  },
  "raw_tags": {
-  "distinct": 1649,
-  "uses": 7479,
-  "singletons": 904
+  "distinct": 1652,
+  "uses": 7491,
+  "singletons": 907
  },
  "articles": {
+  "map-the-user-journeys": {
+   "desk": "vaults",
+   "desk2": "building",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next Building with agents 3",
+   "tags": [
+    "fractal-semantic-graphs",
+    "synthetic-users"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2371,
+   "minutes": 10,
+   "headings": [
+    "In short",
+    "How I brief, and where it gets lost",
+    "What we have already",
+    "Why they fall through the cracks",
+    "One journey, as a tree",
+    "One small file for each journey",
+    "On every page: where am I?",
+    "All the way down to the code",
+    "Sign the journey, and not the list of changes",
+    "The main journeys",
+    "What I would like from the team",
+    "Sources"
+   ]
+  },
   "connect-once": {
    "desk": "vaults",
    "desk2": "news",
@@ -7605,7 +7649,7 @@
    "format": "how-to",
    "format_label": "How-to",
    "format_by": "title or teaser says \"how to\"",
-   "words": 3038,
+   "words": 3066,
    "minutes": 13,
    "headings": [
     "In short",
