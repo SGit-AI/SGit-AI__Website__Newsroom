@@ -10,7 +10,7 @@
 
 # QA keeps the documentation true: synthetic users walk the site, and an AI says if the change was the one we wanted
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.2.0, 3 versions](versions/qa-keeps-the-documentation-true.md) · [newsroom v0.15.40](https://newsroom.sgit.ai/admin/versions.html) · synthetic-usersqadocumentationtestingvisual-testingpersonassgit-sendvaultssemantic-graphsobservabilitybriefarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.2.1, 4 versions](versions/qa-keeps-the-documentation-true.md) · [newsroom v0.15.39](https://newsroom.sgit.ai/admin/versions.html) · synthetic-usersqadocumentationtestingvisual-testingpersonassgit-sendvaultssemantic-graphsobservabilitybriefarticle
 
 ***Abstract:** I tried this years ago in a CI pipeline, with image comparison, and it didn't scale. The tools could tell me that the picture changed, and not if it was supposed to. Now an AI can look at both pictures, read what the release wanted to change, and tell me the difference. So the synthetic users that walk SGit Send can do three jobs in one walk: check that what always has to work still works, find the side effects, and make the documentation with its text, pictures and films. This is the idea, a small experiment with two real versions, and the brief for the team that builds it.*
 

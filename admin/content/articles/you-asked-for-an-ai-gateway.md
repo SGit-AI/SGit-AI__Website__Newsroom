@@ -4,7 +4,7 @@ date: 2027-01-01
 author: Dinis Cruz
 author_url: /about/index.html
 summary: A founder asked on LinkedIn for an AI gateway: many agents, several providers, and tons of tokens. I understand the request, and I wouldn't start there. A gateway sees a call when the tokens are already in it, and it doesn't know what the agent is trying to do. Start with the behaviour: what is each agent for, what should it read, when does it start again, and what is the result worth? That is what we do at RiskMandate with the Agent Behaviour Policy and the Licence to Operate. It gives you a return with no gateway at all, and it makes a gateway much more effective if you add one. And if you use Claude, you already have a lot of it.
-version: v0.15.40
+version: v0.15.39
 license: https://creativecommons.org/licenses/by/4.0/
 tags: ai-gateway, tokens, roi, cost, finops, agent-behaviour-policy, licence-to-operate, riskmandate, claude, claude-code, sessions, governance, article
 status: published

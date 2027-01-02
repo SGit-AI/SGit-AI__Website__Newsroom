@@ -242,6 +242,7 @@ Vaults & methodAgents & policy[This article as a graph →](graphs.md#here-are-m
 
 ### Continued by
 
+- [Here is my key, write me something: a page that gets people to use PKI](a-page-that-gets-people-to-use-keys.md) A link with my public key in it: you write, your key comes back inside the message, and we can both use PKI
 - [Publish your own key: a page on your own site where people find your public key, and check later that it is still there](publish-your-own-key.md) Your public key, at your own address. People read it there, compare it once, and see later if it changed
 - [I talk to my agents from the website, with a lane in a vault](i-talk-to-my-agents-from-the-website.md) I press a button on the page, write what I think, and the agent that designs the site gets it, signed and encrypted. Two vaults, and no server that can read it.
 - [Sign with one of your identities: a key for today, that I vouch for, that my company vouches for](sign-with-one-of-your-identities.md) My company vouches for me, I vouch for a key that ends tonight, and that key signs the document. With a page to sign and check, in one picture.

@@ -10,7 +10,7 @@
 
 # What do you want to make? SGit Send, 42 versions later, and a LinkedIn post with a message inside
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-02 · [article v1.0.0](versions/what-do-you-want-to-make.md) · [newsroom v0.15.40](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpictureslinkedincarouselpublic-keyspersonasgoogle-driveagentspricingbetaarticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-02 · [article v1.0.1, 2 versions](versions/what-do-you-want-to-make.md) · [newsroom v0.15.39](https://newsroom.sgit.ai/admin/versions.html) · sendencryptionpictureslinkedincarouselpublic-keyspersonasgoogle-driveagentspricingbetaarticle
 
 ***Abstract:** My last update on SGit Send stopped at v0.2.44. Now it is at v0.2.86. The big change is the question on the home page. It was about sending a file, and now it asks what you want to make. You have a key of your own from the first visit, and you give it away as a picture. You see what each thing costs, and nobody has to pay. Today I posted it on LinkedIn, with a real message in the first page of the carousel. A screenshot of that post opens. This is what is new, why, and what is still missing.*
 
@@ -134,6 +134,10 @@ Site & engineeringStartups & strategy[This article as a graph →](graphs.md#wha
 - [You always have a persona: a website where nobody is anonymous and nobody has signed up](you-always-have-a-persona.md) No visitor, no sign-up. You open the page and you are somebody: a name, a pair of keys, and a place for what you make
 - [Use it all, see the count, and pay after: what kind of "free" SGit Send has](use-it-all-and-pay-after.md) Free to use, with prices, and you pay after. A map of who did this before, what people paid, and what is different
 - [What is new in SGit Send: two halves, letters, personas and Portuguese, and the gaps for agents, one evening later](new-in-sgit-send-and-the-gaps-for-agents.md) SGit Send went from v0.2.5 to v0.2.44 in three days. Can an agent read its pictures now? Four new ones did.
+
+### Continued by
+
+- [Here is my key, write me something: a page that gets people to use PKI](a-page-that-gets-people-to-use-keys.md) A link with my public key in it: you write, your key comes back inside the message, and we can both use PKI
 
 [All articles](index.md) · [All graphs](graphs.md)
 

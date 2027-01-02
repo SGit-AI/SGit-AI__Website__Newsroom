@@ -4,20 +4,20 @@ Written by `admin/build/deps.py`; do not edit. The rule: the newsroom is self-co
 
 | kind | files | references | what it is |
 |---|---:|---:|---|
-| generator | 2547 | | pages imported from sgit.ai's build; goes when the generator is ported here |
-| network | 3151 | 8809 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
-| words | 5864 | 36381 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
+| generator | 2550 | | pages imported from sgit.ai's build; goes when the generator is ported here |
+| network | 3153 | 8812 | links to sgit.ai's pages and the network sites (1451 files this site writes itself) |
+| words | 5880 | 36434 | sgit.ai or the sgit project named in prose: the disclosure, the kit, the method |
 | vault | 264 | 742 | links to a vault: the one dependency that stays |
 
 ## Network links, by target
 
-- 2763 × `sgit.ai/about/index.html`
-- 1440 × `sgit.ai/about/index.md`
+- 2764 × `sgit.ai/about/index.html`
+- 1441 × `sgit.ai/about/index.md`
 - 248 × `sgit.ai/admin/versions.html`
 - 196 × `sgit.ai/admin/versions.md`
 - 170 × `pki.sgit.ai/`
 - 134 × `sgit.ai/`
-- 116 × `sgit.ai//about/index.html`
+- 117 × `sgit.ai//about/index.html`
 - 78 × `graphs.sgit.ai/`
 - 72 × `sgit.ai/api/append-lanes.html`
 - 58 × `sgit.ai/demos/fractal-graphs/performance.html`

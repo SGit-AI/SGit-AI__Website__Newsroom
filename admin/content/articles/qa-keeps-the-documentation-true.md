@@ -4,7 +4,7 @@ date: 2027-01-01
 author: Dinis Cruz
 author_url: /about/index.html
 summary: I tried this years ago in a CI pipeline, with image comparison, and it didn't scale. The tools could tell me that the picture changed, and not if it was supposed to. Now an AI can look at both pictures, read what the release wanted to change, and tell me the difference. So the synthetic users that walk SGit Send can do three jobs in one walk: check that what always has to work still works, find the side effects, and make the documentation with its text, pictures and films. This is the idea, a small experiment with two real versions, and the brief for the team that builds it.
-version: v0.15.40
+version: v0.15.39
 license: https://creativecommons.org/licenses/by/4.0/
 tags: synthetic-users, qa, documentation, testing, visual-testing, personas, sgit-send, vaults, semantic-graphs, observability, brief, article
 status: published

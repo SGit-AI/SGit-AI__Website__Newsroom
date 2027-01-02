@@ -4,7 +4,7 @@ date: 2027-01-02
 author: Dinis Cruz
 author_url: /about/index.html
 summary: My last update on SGit Send stopped at v0.2.44. Now it is at v0.2.86. The big change is the question on the home page. It was about sending a file, and now it asks what you want to make. You have a key of your own from the first visit, and you give it away as a picture. You see what each thing costs, and nobody has to pay. Today I posted it on LinkedIn, with a real message in the first page of the carousel. A screenshot of that post opens. This is what is new, why, and what is still missing.
-version: v0.15.40
+version: v0.15.39
 license: https://creativecommons.org/licenses/by/4.0/
 tags: send, encryption, pictures, linkedin, carousel, public-keys, personas, google-drive, agents, pricing, beta, article
 status: published

@@ -1,0 +1,164 @@
+{
+  "slug": "a-page-that-gets-people-to-use-keys",
+  "teaser": "A link with my public key in it: you write, your key comes back inside the message, and we can both use PKI",
+  "topics": [
+    "site-and-engineering",
+    "vaults-and-method"
+  ],
+  "core_idea": "A working page where your keys are ready when you arrive, a link carries a public key, and the first message is also the key exchange.",
+  "nodes": [
+    {
+      "id": "q",
+      "label": "How do we get people to use PKI?",
+      "kind": "question",
+      "summary": "A page that you can send to colleagues with one sentence."
+    },
+    {
+      "id": "link",
+      "label": "A link with a key in it",
+      "kind": "method",
+      "summary": "The public key of the sender is after the # in the link."
+    },
+    {
+      "id": "letter",
+      "label": "The letter brings a key back",
+      "kind": "concept",
+      "summary": "A letter has the message, the whole key card and a signature."
+    },
+    {
+      "id": "first",
+      "label": "Keys made on arrival",
+      "kind": "concept",
+      "summary": "In the memory of the page first, and in the browser when you say so."
+    },
+    {
+      "id": "two",
+      "label": "Two people on one screen",
+      "kind": "example",
+      "summary": "Each with their own keys, and you drag the pictures across."
+    },
+    {
+      "id": "parts",
+      "label": "Web components",
+      "kind": "artefact",
+      "summary": "Your key, write, open and people, each for one person."
+    },
+    {
+      "id": "ref",
+      "label": "The refresher",
+      "kind": "artefact",
+      "summary": "Two keys explained in four pictures, and then tried with your own."
+    },
+    {
+      "id": "limit",
+      "label": "Compare once",
+      "kind": "claim",
+      "summary": "A key does not say who somebody is, so two people compare a number."
+    },
+    {
+      "id": "brief",
+      "label": "The brief for SGit Send",
+      "kind": "artefact",
+      "summary": "Things to add to the page about PKI that the Send team is making."
+    }
+  ],
+  "edges": [
+    {
+      "from": "q",
+      "to": "link",
+      "rel": "leads-to"
+    },
+    {
+      "from": "link",
+      "to": "letter",
+      "rel": "leads-to"
+    },
+    {
+      "from": "q",
+      "to": "first",
+      "rel": "leads-to"
+    },
+    {
+      "from": "first",
+      "to": "two",
+      "rel": "leads-to"
+    },
+    {
+      "from": "parts",
+      "to": "two",
+      "rel": "leads-to"
+    },
+    {
+      "from": "two",
+      "to": "ref",
+      "rel": "leads-to"
+    },
+    {
+      "from": "letter",
+      "to": "limit",
+      "rel": "leads-to"
+    },
+    {
+      "from": "link",
+      "to": "brief",
+      "rel": "leads-to"
+    },
+    {
+      "from": "ref",
+      "to": "brief",
+      "rel": "leads-to"
+    }
+  ],
+  "links": {
+    "articles": [
+      "what-do-you-want-to-make",
+      "you-always-have-a-persona",
+      "publish-your-own-key",
+      "here-are-my-keys"
+    ],
+    "pages": [],
+    "sites": []
+  },
+  "quotes": [
+    {
+      "text": "The first message is the key exchange.",
+      "why": "One link and one picture are enough for two people to have the key of each other."
+    },
+    {
+      "text": "You don't read that only the private key opens it. You try the wrong side, and it says no.",
+      "why": "Why two people on one screen explain it."
+    }
+  ],
+  "figures": [
+    {
+      "file": "pki-hero.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pki-hero.webp",
+      "caption": "You give away the padlocks, and you keep the key. Made with Nano Banana 3.",
+      "kind": "1600"
+    },
+    {
+      "file": "pki-flow.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pki-flow.webp",
+      "caption": "The link has the key of one person. The picture that comes back has the key of the other.",
+      "kind": "1600"
+    },
+    {
+      "file": "pki-pair.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pki-pair.webp",
+      "caption": "Two people on one screen, each with their own keys. You drag the pictures across.",
+      "kind": "1600"
+    },
+    {
+      "file": "pki-my-key.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pki-my-key.webp",
+      "caption": "My public key. Save it, and drop it on the page or on SGit Send.",
+      "kind": "1200"
+    },
+    {
+      "file": "pki-refresher.webp",
+      "url": "https://newsroom.sgit.ai/articles/images/pki-refresher.webp",
+      "caption": "The refresher: four pictures, and then your own keys to try it with.",
+      "kind": "1600"
+    }
+  ]
+}

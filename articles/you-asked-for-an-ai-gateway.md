@@ -10,7 +10,7 @@
 
 # You asked for an AI gateway. Start with the return on your tokens, and the gateway will have less to do
 
-By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.1.0, 2 versions](versions/you-asked-for-an-ai-gateway.md) · [newsroom v0.15.40](https://newsroom.sgit.ai/admin/versions.html) · ai-gatewaytokensroicostfinopsagent-behaviour-policylicence-to-operateriskmandateclaudeclaude-codesessionsgovernancearticle
+By [Dinis Cruz](https://sgit.ai/about/index.md) · 2027-01-01 · [article v1.1.1, 3 versions](versions/you-asked-for-an-ai-gateway.md) · [newsroom v0.15.39](https://newsroom.sgit.ai/admin/versions.html) · ai-gatewaytokensroicostfinopsagent-behaviour-policylicence-to-operateriskmandateclaudeclaude-codesessionsgovernancearticle
 
 ***Abstract:** A founder asked on LinkedIn for an AI gateway: many agents, several providers, and tons of tokens. I understand the request, and I wouldn't start there. A gateway sees a call when the tokens are already in it, and it doesn't know what the agent is trying to do. Start with the behaviour: what is each agent for, what should it read, when does it start again, and what is the result worth? That is what we do at RiskMandate with the Agent Behaviour Policy and the Licence to Operate. It gives you a return with no gateway at all, and it makes a gateway much more effective if you add one. And if you use Claude, you already have a lot of it.*
 

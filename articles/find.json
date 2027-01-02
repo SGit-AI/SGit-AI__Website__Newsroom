@@ -109,7 +109,7 @@
      "why": "Where the method stands now: no database, no back end, and servers that cannot read your data."
     }
    ],
-   "count": 131,
+   "count": 132,
    "secondary_count": 148,
    "series": [
     "homepage-rebuild",
@@ -144,7 +144,7 @@
     }
    ],
    "count": 98,
-   "secondary_count": 80,
+   "secondary_count": 81,
    "series": [
     "reading-meter",
     "local-news",
@@ -187,11 +187,11 @@
  ],
  "topics_today": {
   "agents-and-policy": 493,
-  "vaults-and-method": 184,
+  "vaults-and-method": 185,
   "news-and-evidence": 134,
   "startups-and-strategy": 347,
   "graphs-and-knowledge": 61,
-  "site-and-engineering": 237
+  "site-and-engineering": 238
  },
  "vocabulary": [
   {
@@ -1149,7 +1149,7 @@
    "absorbs": [
     [
      "encryption",
-     33
+     34
     ],
     [
      "zero-knowledge",
@@ -1173,7 +1173,7 @@
     ],
     [
      "pki",
-     66
+     67
     ],
     [
      "public-key-cryptography",
@@ -1181,7 +1181,7 @@
     ],
     [
      "signatures",
-     20
+     21
     ],
     [
      "ed25519",
@@ -1204,7 +1204,7 @@
      1
     ]
    ],
-   "count": 106
+   "count": 107
   },
   {
    "id": "provenance",
@@ -1396,10 +1396,10 @@
     ],
     [
      "onboarding",
-     15
+     16
     ]
    ],
-   "count": 48
+   "count": 49
   },
   {
    "id": "story-vault",
@@ -1772,7 +1772,7 @@
  "rejected": [
   [
    "article",
-   796,
+   797,
    "format"
   ],
   [
@@ -4429,7 +4429,7 @@
   ],
   [
    "keys",
-   15
+   16
   ],
   [
    "kgell",
@@ -5600,6 +5600,10 @@
    1
   ],
   [
+   "private-key",
+   1
+  ],
+  [
    "probes",
    1
   ],
@@ -5693,7 +5697,7 @@
   ],
   [
    "prototype",
-   9
+   10
   ],
   [
    "prov",
@@ -5705,6 +5709,10 @@
   ],
   [
    "public-domain",
+   1
+  ],
+  [
+   "public-key",
    1
   ],
   [
@@ -6245,7 +6253,7 @@
   ],
   [
    "sgit-send",
-   24
+   25
   ],
   [
    "sgithub",
@@ -6837,7 +6845,7 @@
   ],
   [
    "usable-security",
-   2
+   3
   ],
   [
    "usage",
@@ -7005,7 +7013,7 @@
   ],
   [
    "web-components",
-   1
+   2
   ],
   [
    "web-crypto",
@@ -7551,7 +7559,7 @@
   "counts": {
    "field-report": 18,
    "explainer": 10,
-   "analysis": 699,
+   "analysis": 700,
    "business-plan": 7,
    "rfc": 1,
    "response": 38,
@@ -7561,11 +7569,42 @@
   }
  },
  "raw_tags": {
-  "distinct": 1643,
-  "uses": 7454,
-  "singletons": 900
+  "distinct": 1645,
+  "uses": 7466,
+  "singletons": 901
  },
  "articles": {
+  "a-page-that-gets-people-to-use-keys": {
+   "desk": "vaults",
+   "desk2": "news",
+   "debatable": false,
+   "desk_by": "rule",
+   "desk_why": "Highest score: Vaults & provenance 4, next The future of news 2",
+   "tags": [
+    "encryption-and-keys",
+    "personas"
+   ],
+   "products": [],
+   "series": [],
+   "format": "analysis",
+   "format_label": "Analysis",
+   "format_by": "default",
+   "words": 2032,
+   "minutes": 9,
+   "headings": [
+    "In short",
+    "The message that I want to send",
+    "One link out, one picture back",
+    "Be the two people",
+    "Make the key as soon as they arrive",
+    "A page with people to write to",
+    "Two keys, in one minute",
+    "What it doesn't do",
+    "What goes to SGit Send",
+    "What we tried",
+    "Sources"
+   ]
+  },
   "what-do-you-want-to-make": {
    "desk": "vaults",
    "desk2": "news",

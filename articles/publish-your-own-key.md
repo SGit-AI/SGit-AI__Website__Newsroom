@@ -135,6 +135,7 @@ Agents & policyVaults & method[This article as a graph →](graphs.md#publish-yo
 
 ### Continued by
 
+- [Here is my key, write me something: a page that gets people to use PKI](a-page-that-gets-people-to-use-keys.md) A link with my public key in it: you write, your key comes back inside the message, and we can both use PKI
 - [Clone it and use it: we want people to build on top of our repositories, and here is what a clone needs today](clone-it-and-use-it.md) We tried six of our repositories as an outsider would. What a clone needs, and how it becomes a business
 
 [All articles](index.md) · [All graphs](graphs.md)
